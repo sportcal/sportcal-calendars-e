@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:AFC Wimbledon · Լիգայի գավաթ
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:leaguecup-20260808-afc-wimbledon-newport-county-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20260808
+DTEND;VALUE=DATE:20260809
+SUMMARY:WIMBLEDON | Լիգայի գավաթ | Առաջին փուլ - Հա
+ րավային հատված | 🏟️ | Newport County 🇬🇧
+DESCRIPTION:Սկիզբ: 16:00 (Europe/Madrid) · Լիգայի գավաթ\n
+ Մարզադաշտ: Plough Lane\, Wimbledon
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20260808-afc-wimbledon-newport-county@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20260808T140000Z
+DTEND:20260808T154500Z
+SUMMARY:AFC Wimbledon 1-1 Newport County
+DESCRIPTION:Լիգայի գավաթ
+LOCATION:Plough Lane\, Wimbledon
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20260827-fulham-afc-wimbledon-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20260827
+DTEND;VALUE=DATE:20260828
+SUMMARY:WIMBLEDON | Լիգայի գավաթ | Երկրորդ փուլ - Հ
+ արավային հատված | ✈️ | Fulham 🇬🇧
+DESCRIPTION:Սկիզբ: 21:00 (Europe/Madrid) · Լիգայի գավաթ\n
+ Մարզադաշտ: Craven Cottage\, Fulham
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20260827-fulham-afc-wimbledon@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20260827T190000Z
+DTEND:20260827T204500Z
+SUMMARY:Fulham 3-0 AFC Wimbledon
+DESCRIPTION:Լիգայի գավաթ
+LOCATION:Craven Cottage\, Fulham
+END:VEVENT
+END:VCALENDAR

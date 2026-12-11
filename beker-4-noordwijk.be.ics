@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:(4) Noordwijk · КНВБ Бекер
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:beker-20260902-goes-4-noordwijk-dia@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART;VALUE=DATE:20260902
+DTEND;VALUE=DATE:20260903
+SUMMARY:NOORDWIJK | КНВБ Бекер | Першы папярэдні р
+ аўнд | ✈️ | GOES 🇳🇱
+DESCRIPTION:Пачатак: 20:00 (Europe/Madrid) · КНВБ Бекер\n
+ Стадыён: Goes
+END:VEVENT
+BEGIN:VEVENT
+UID:beker-20260902-goes-4-noordwijk@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART:20260902T180000Z
+DTEND:20260902T194500Z
+SUMMARY:GOES 0-1 (4) Noordwijk
+DESCRIPTION:КНВБ Бекер
+LOCATION:Goes
+END:VEVENT
+BEGIN:VEVENT
+UID:beker-20261029-gvvv-4-noordwijk-dia@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART;VALUE=DATE:20261029
+DTEND;VALUE=DATE:20261030
+SUMMARY:NOORDWIJK | КНВБ Бекер | Першы раўнд | ✈️ | 
+ GVVV 🇳🇱
+DESCRIPTION:Пачатак: 20:00 (Europe/Madrid) · КНВБ Бекер\n
+ Стадыён: Sportpark Panhuis\, Veenendaal
+END:VEVENT
+BEGIN:VEVENT
+UID:beker-20261029-gvvv-4-noordwijk@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART:20261029T190000Z
+DTEND:20261029T204500Z
+SUMMARY:GVVV 3-0 (4) Noordwijk
+DESCRIPTION:КНВБ Бекер
+LOCATION:Sportpark Panhuis\, Veenendaal
+END:VEVENT
+END:VCALENDAR

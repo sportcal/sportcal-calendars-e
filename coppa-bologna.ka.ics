@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Bologna · კოპა იტალია
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:coppa-20261215-bologna-palermo-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:BOLOGNA | კოპა იტალია | 1/8 ფინალი 
+ | 🏟️ | Palermo 🇮🇹
+DESCRIPTION:დაწყება: 21:00 (Europe/Madrid) · კოპა 
+ იტალია\nსტადიონი: Stadio Renato Dall'Ara\, Bol
+ ogna
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20261215-bologna-palermo@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20261215T200000Z
+DTEND:20261215T214500Z
+SUMMARY:Bologna - Palermo
+DESCRIPTION:კოპა იტალია
+LOCATION:Stadio Renato Dall'Ara\, Bologna
+END:VEVENT
+END:VCALENDAR

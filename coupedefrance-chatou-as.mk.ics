@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Chatou AS · Куп де Франс
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:coupedefrance-20261115-chatou-as-co-les-ulis-dia@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART;VALUE=DATE:20261115
+DTEND;VALUE=DATE:20261116
+SUMMARY:CHATOU | Куп де Франс | Коло 7 | 🏟️ | CO Les Uli
+ s 🇫🇷
+DESCRIPTION:Почеток: 14:00 (Europe/Madrid) · Куп де Франс
+ \nСтадион: Stade Charles Finaltéri\, Chatou
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20261115-chatou-as-co-les-ulis@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART:20261115T130000Z
+DTEND:20261115T144500Z
+SUMMARY:Chatou AS 0-0 CO Les Ulis
+DESCRIPTION:Куп де Франс
+LOCATION:Stade Charles Finaltéri\, Chatou
+END:VEVENT
+END:VCALENDAR

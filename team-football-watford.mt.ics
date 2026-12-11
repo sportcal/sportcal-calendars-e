@@ -1,0 +1,64 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Watford · Totes les competicions
+X-WR-CALDESC:Totes les competicions: FA Cup\, League Cup.
+X-SPORTCAL-COMBINED:facup,leaguecup
+BEGIN:VEVENT
+UID:leaguecup-20260808-watford-crawley-town-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20260808
+DTEND;VALUE=DATE:20260809
+SUMMARY:WATFORD | Tazza tal-Lig | L-ewwel rawnd - Sezzjoni tan-Nofsinhar | 
+ 🏟️ | Crawley Town 🇬🇧
+DESCRIPTION:Bidu tal-logħba: 16:00 (Europe/Madrid) · Tazza tal-Lig\nStadj
+ um: Vicarage Road\, Watford
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20260808-watford-crawley-town@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20260808T140000Z
+DTEND:20260808T154500Z
+SUMMARY:Watford 1-0 Crawley Town
+DESCRIPTION:Tazza tal-Lig
+LOCATION:Vicarage Road\, Watford
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20260825-watford-peterborough-united-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20260825
+DTEND;VALUE=DATE:20260826
+SUMMARY:WATFORD | Tazza tal-Lig | It-tieni rawnd - Sezzjoni tan-Nofsinhar |
+  🏟️ | Peterborough United 🇬🇧
+DESCRIPTION:Bidu tal-logħba: 20:45 (Europe/Madrid) · Tazza tal-Lig\nStadj
+ um: Vicarage Road\, Watford
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20260825-watford-peterborough-united@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20260825T184500Z
+DTEND:20260825T203000Z
+SUMMARY:Watford 1-5 Peterborough United
+DESCRIPTION:Tazza tal-Lig
+LOCATION:Vicarage Road\, Watford
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20270109-wrexham-watford-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:WATFORD | FA Cup | It-tielet rawnd | ✈️ | Wrexham 🇬🇧
+DESCRIPTION:Ħin għad irid jiġi kkonfermat · FA Cup
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20270109-wrexham-watford@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:Wrexham - Watford · TBD
+DESCRIPTION:Qed jistenna konferma: il-ħin tal-bidu għadu mhux uffiċjali.
+  · FA Cup
+END:VEVENT
+END:VCALENDAR

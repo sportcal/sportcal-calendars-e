@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Aarau · Швајцарски куп
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:swisscup-20261018-aarau-zurich-dia@sportcal
+DTSTAMP:20261211T112022Z
+DTSTART;VALUE=DATE:20261018
+DTEND;VALUE=DATE:20261019
+SUMMARY:AARAU | Швајцарски куп | Второ коло | 🏟️
+  | Zürich 🇨🇭
+DESCRIPTION:Почеток: 14:00 (Europe/Madrid) · Швајцарски 
+ куп\nСтадион: Brügglifeld\, Aarau
+END:VEVENT
+BEGIN:VEVENT
+UID:swisscup-20261018-aarau-zurich@sportcal
+DTSTAMP:20261211T112022Z
+DTSTART:20261018T120000Z
+DTEND:20261018T134500Z
+SUMMARY:Aarau 2-0 Zürich
+DESCRIPTION:Швајцарски куп
+LOCATION:Brügglifeld\, Aarau
+END:VEVENT
+BEGIN:VEVENT
+UID:swisscup-20261201-bruhl-pl-aarau-dia@sportcal
+DTSTAMP:20261211T112022Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:AARAU | Швајцарски куп | Трето коло | ✈️ 
+ | Brühl (PL) 🇨🇭
+DESCRIPTION:Почеток: 19:00 (Europe/Madrid) · Швајцарски 
+ куп\nСтадион: Paul-Grüninger-Stadion\, St. Gallen
+END:VEVENT
+BEGIN:VEVENT
+UID:swisscup-20261201-bruhl-pl-aarau@sportcal
+DTSTAMP:20261211T112022Z
+DTSTART:20261201T180000Z
+DTEND:20261201T194500Z
+SUMMARY:Brühl (PL) 1-0 Aarau
+DESCRIPTION:Швајцарски куп
+LOCATION:Paul-Grüninger-Stadion\, St. Gallen
+END:VEVENT
+END:VCALENDAR

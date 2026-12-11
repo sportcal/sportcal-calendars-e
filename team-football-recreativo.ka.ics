@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Recreativo · Totes les competicions
+X-WR-CALDESC:Totes les competicions: Colombino\, Copa del Rey.
+X-SPORTCAL-COMBINED:colombino,copadelrey
+BEGIN:VEVENT
+UID:colombino-20260722-recreativo-real-betis-dia@sportcal
+DTSTAMP:20261211T114612Z
+DTSTART;VALUE=DATE:20260722
+DTEND;VALUE=DATE:20260723
+SUMMARY:RECREATIVO | კოლომბინო | ფინალი | 
+ 🏟️ | Real Betis 🇪🇸
+DESCRIPTION:დაწყება: 20:30 (Europe/Madrid) · Trofeo Colombin
+ o\nსტადიონი: Nuevo Colombino\, Huelva
+END:VEVENT
+BEGIN:VEVENT
+UID:colombino-20260722-recreativo-real-betis@sportcal
+DTSTAMP:20261211T114612Z
+DTSTART:20260722T183000Z
+DTEND:20260722T201500Z
+SUMMARY:Recreativo 0-1 Real Betis
+DESCRIPTION:Trofeo Colombino
+LOCATION:Nuevo Colombino\, Huelva
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20261027-recreativo-rayo-vallecano-dia@sportcal
+DTSTAMP:20261211T112035Z
+DTSTART;VALUE=DATE:20261027
+DTEND;VALUE=DATE:20261028
+SUMMARY:RECREATIVO | კოპა დელ რეი | Პირველ
+ ი რაუნდი - Grup 4 | 🏟️ | Rayo Vallecano 🇪🇸
+DESCRIPTION:დაწყება: 21:00 (Europe/Madrid) · კოპა 
+ დელ რეი\nსტადიონი: Nuevo Colombino\, Huelva
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20261027-recreativo-rayo-vallecano@sportcal
+DTSTAMP:20261211T112035Z
+DTSTART:20261027T200000Z
+DTEND:20261027T214500Z
+SUMMARY:Recreativo 2-3 Rayo Vallecano
+DESCRIPTION:კოპა დელ რეი
+LOCATION:Nuevo Colombino\, Huelva
+END:VEVENT
+END:VCALENDAR

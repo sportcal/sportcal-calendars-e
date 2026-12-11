@@ -1,0 +1,45 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Wrexham · Totes les competicions
+X-WR-CALDESC:Totes les competicions: FA Cup\, League Cup.
+X-SPORTCAL-COMBINED:facup,leaguecup
+BEGIN:VEVENT
+UID:leaguecup-20260807-middlesbrough-wrexham-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20260807
+DTEND;VALUE=DATE:20260808
+SUMMARY:WREXHAM | Cwpan y Gynghrair | Rownd gyntaf - Adran y gogledd | ✈
+ ️ | Middlesbrough 🇬🇧
+DESCRIPTION:Cic gyntaf: 21:00 (Europe/Madrid) · Cwpan y Gynghrair\nStadiwm
+ : Riverside Stadium\, Middlesbrough
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20260807-middlesbrough-wrexham@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20260807T190000Z
+DTEND:20260807T204500Z
+SUMMARY:Middlesbrough 1-0 Wrexham
+DESCRIPTION:Cwpan y Gynghrair
+LOCATION:Riverside Stadium\, Middlesbrough
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20270109-wrexham-watford-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:WREXHAM | FA Cup | Rownd drydedd | 🏟️ | Watford 🇬🇧
+DESCRIPTION:Amser i'w gadarnhau · FA Cup
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20270109-wrexham-watford@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:Wrexham - Watford · TBD
+DESCRIPTION:Yn aros am gadarnhad: nid yw'r amser dechrau'n swyddogol eto. 
+ · FA Cup
+END:VEVENT
+END:VCALENDAR

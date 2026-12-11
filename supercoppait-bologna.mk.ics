@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Bologna · Суперкопа
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:supercoppait-20251219-bologna-inter-dia@sportcal
+DTSTAMP:20261211T184357Z
+DTSTART;VALUE=DATE:20251219
+DTEND;VALUE=DATE:20251220
+SUMMARY:BOLOGNA | Суперкопа | Полуфиналиња | 🏟️ |
+  Inter 🇮🇹
+DESCRIPTION:Почеток: 20:00 (Europe/Madrid) · Supercoppa Italiana\n
+ Стадион: King Saud University Stadium\, Riyadh
+END:VEVENT
+BEGIN:VEVENT
+UID:supercoppait-20251219-bologna-inter@sportcal
+DTSTAMP:20261211T184357Z
+DTSTART:20251219T190000Z
+DTEND:20251219T204500Z
+SUMMARY:Bologna 1-1 Inter
+DESCRIPTION:Supercoppa Italiana\nBologna won 3–2 on penalties.
+LOCATION:King Saud University Stadium\, Riyadh
+END:VEVENT
+BEGIN:VEVENT
+UID:supercoppait-20251222-napoli-bologna-dia@sportcal
+DTSTAMP:20261211T184357Z
+DTSTART;VALUE=DATE:20251222
+DTEND;VALUE=DATE:20251223
+SUMMARY:BOLOGNA | Суперкопа | Финале | ✈️ | Napoli 🇮
+ 🇹
+DESCRIPTION:Почеток: 20:00 (Europe/Madrid) · Supercoppa Italiana\n
+ Стадион: King Saud University Stadium\, Riyadh
+END:VEVENT
+BEGIN:VEVENT
+UID:supercoppait-20251222-napoli-bologna@sportcal
+DTSTAMP:20261211T184357Z
+DTSTART:20251222T190000Z
+DTEND:20251222T204500Z
+SUMMARY:Napoli 2-0 Bologna
+DESCRIPTION:Supercoppa Italiana
+LOCATION:King Saud University Stadium\, Riyadh
+END:VEVENT
+END:VCALENDAR

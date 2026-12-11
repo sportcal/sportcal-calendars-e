@@ -1,0 +1,45 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Portsmouth · Totes les competicions
+X-WR-CALDESC:Totes les competicions: FA Cup\, League Cup.
+X-SPORTCAL-COMBINED:facup,leaguecup
+BEGIN:VEVENT
+UID:leaguecup-20260808-west-ham-united-portsmouth-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20260808
+DTEND;VALUE=DATE:20260809
+SUMMARY:PORTSMOUTH | Cwpan y Gynghrair | Rownd gyntaf - Adran y de | ✈️
+  | West Ham United 🇬🇧
+DESCRIPTION:Cic gyntaf: 16:00 (Europe/Madrid) · Cwpan y Gynghrair\nStadiwm
+ : London Stadium\, Stratford
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20260808-west-ham-united-portsmouth@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20260808T140000Z
+DTEND:20260808T154500Z
+SUMMARY:West Ham United 3-1 Portsmouth
+DESCRIPTION:Cwpan y Gynghrair
+LOCATION:London Stadium\, Stratford
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20270109-luton-town-portsmouth-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:PORTSMOUTH | FA Cup | Rownd drydedd | ✈️ | Luton Town 🇬🇧
+DESCRIPTION:Amser i'w gadarnhau · FA Cup
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20270109-luton-town-portsmouth@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:Luton Town - Portsmouth · TBD
+DESCRIPTION:Yn aros am gadarnhad: nid yw'r amser dechrau'n swyddogol eto. 
+ · FA Cup
+END:VEVENT
+END:VCALENDAR

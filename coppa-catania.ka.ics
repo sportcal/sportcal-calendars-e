@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Catania · კოპა იტალია
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:coppa-20260808-vicenza-catania-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20260808
+DTEND;VALUE=DATE:20260809
+SUMMARY:CATANIA | კოპა იტალია | წინასწა
+ რი რაუნდი | ✈️ | Vicenza 🇮🇹
+DESCRIPTION:დაწყება: 20:00 (Europe/Madrid) · კოპა 
+ იტალია\nსტადიონი: Stadio Romeo Menti\, Vicenza
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20260808-vicenza-catania@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20260808T180000Z
+DTEND:20260808T194500Z
+SUMMARY:Vicenza 1-1 Catania
+DESCRIPTION:კოპა იტალია
+LOCATION:Stadio Romeo Menti\, Vicenza
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20260814-parma-catania-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20260814
+DTEND;VALUE=DATE:20260815
+SUMMARY:CATANIA | კოპა იტალია | Პირველი 
+ რაუნდი | ✈️ | Parma 🇮🇹
+DESCRIPTION:დაწყება: 18:00 (Europe/Madrid) · კოპა 
+ იტალია\nსტადიონი: Stadio Ennio Tardini\, Parma
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20260814-parma-catania@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20260814T160000Z
+DTEND:20260814T174500Z
+SUMMARY:Parma 2-0 Catania
+DESCRIPTION:კოპა იტალია
+LOCATION:Stadio Ennio Tardini\, Parma
+END:VEVENT
+END:VCALENDAR

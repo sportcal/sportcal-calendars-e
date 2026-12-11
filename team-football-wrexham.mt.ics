@@ -1,0 +1,45 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Wrexham · Totes les competicions
+X-WR-CALDESC:Totes les competicions: FA Cup\, League Cup.
+X-SPORTCAL-COMBINED:facup,leaguecup
+BEGIN:VEVENT
+UID:leaguecup-20260807-middlesbrough-wrexham-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20260807
+DTEND;VALUE=DATE:20260808
+SUMMARY:WREXHAM | Tazza tal-Lig | L-ewwel rawnd - Sezzjoni tat-Tramuntana |
+  ✈️ | Middlesbrough 🇬🇧
+DESCRIPTION:Bidu tal-logħba: 21:00 (Europe/Madrid) · Tazza tal-Lig\nStadj
+ um: Riverside Stadium\, Middlesbrough
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20260807-middlesbrough-wrexham@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20260807T190000Z
+DTEND:20260807T204500Z
+SUMMARY:Middlesbrough 1-0 Wrexham
+DESCRIPTION:Tazza tal-Lig
+LOCATION:Riverside Stadium\, Middlesbrough
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20270109-wrexham-watford-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:WREXHAM | FA Cup | It-tielet rawnd | 🏟️ | Watford 🇬🇧
+DESCRIPTION:Ħin għad irid jiġi kkonfermat · FA Cup
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20270109-wrexham-watford@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:Wrexham - Watford · TBD
+DESCRIPTION:Qed jistenna konferma: il-ħin tal-bidu għadu mhux uffiċjali.
+  · FA Cup
+END:VEVENT
+END:VCALENDAR

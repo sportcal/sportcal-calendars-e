@@ -1,0 +1,46 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Portsmouth · Totes les competicions
+X-WR-CALDESC:Totes les competicions: FA Cup\, League Cup.
+X-SPORTCAL-COMBINED:facup,leaguecup
+BEGIN:VEVENT
+UID:leaguecup-20260808-west-ham-united-portsmouth-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20260808
+DTEND;VALUE=DATE:20260809
+SUMMARY:PORTSMOUTH | Լիգայի գավաթ | Առաջին փուլ - Հա
+ րավային հատված | ✈️ | West Ham United 🇬🇧
+DESCRIPTION:Սկիզբ: 16:00 (Europe/Madrid) · Լիգայի գավաթ\n
+ Մարզադաշտ: London Stadium\, Stratford
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20260808-west-ham-united-portsmouth@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20260808T140000Z
+DTEND:20260808T154500Z
+SUMMARY:West Ham United 3-1 Portsmouth
+DESCRIPTION:Լիգայի գավաթ
+LOCATION:London Stadium\, Stratford
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20270109-luton-town-portsmouth-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:PORTSMOUTH | FA գավաթ | Երրորդ փուլ | ✈️ | Luton
+  Town 🇬🇧
+DESCRIPTION:Ժամը սպասում է հաստատման · FA գավաթ
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20270109-luton-town-portsmouth@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:Luton Town - Portsmouth · TBD
+DESCRIPTION:Սպասում է հաստատման. սկզբի ժամը դե
+ ռ պաշտոնական չէ։ · FA գավաթ
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Samsunspor · Турски куп
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:turkishcup-20261202-eskisehir-anadolu-samsunspor-dia@sportcal
+DTSTAMP:20261211T112022Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:SAMSUNSPOR | Турски куп | Четврто коло | ✈️
+  | Eskişehir Anadolu 🇹🇷
+DESCRIPTION:Почеток: 12:00 (Europe/Madrid) · Турски куп\n
+ Стадион: Osmangazi Üniversitesi\, Eskisehir
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20261202-eskisehir-anadolu-samsunspor@sportcal
+DTSTAMP:20261211T112022Z
+DTSTART:20261202T110000Z
+DTEND:20261202T124500Z
+SUMMARY:Eskişehir Anadolu 0-3 Samsunspor
+DESCRIPTION:Турски куп
+LOCATION:Osmangazi Üniversitesi\, Eskisehir
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20261223-sivasspor-samsunspor-dia@sportcal
+DTSTAMP:20261211T112022Z
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+SUMMARY:SAMSUNSPOR | Турски куп | Петто коло | ✈️ | S
+ ivasspor 🇹🇷
+DESCRIPTION:Почеток: 13:00 (Europe/Madrid) · Турски куп\n
+ Стадион: BG Grup 4 Eylül\, Sivas
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20261223-sivasspor-samsunspor@sportcal
+DTSTAMP:20261211T112022Z
+DTSTART:20261223T120000Z
+DTEND:20261223T134500Z
+SUMMARY:Sivasspor - Samsunspor
+DESCRIPTION:Турски куп
+LOCATION:BG Grup 4 Eylül\, Sivas
+END:VEVENT
+END:VCALENDAR

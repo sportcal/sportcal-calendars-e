@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:(3) Katwijk · КНВБ Бекер
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:beker-20260902-togb-3-katwijk-dia@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART;VALUE=DATE:20260902
+DTEND;VALUE=DATE:20260903
+SUMMARY:KATWIJK | КНВБ Бекер | Прво прелиминарно 
+ коло | ✈️ | TOGB 🇳🇱
+DESCRIPTION:Почеток: 20:00 (Europe/Madrid) · КНВБ Бекер\n
+ Стадион: Berkel en Rodenrijs
+END:VEVENT
+BEGIN:VEVENT
+UID:beker-20260902-togb-3-katwijk@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART:20260902T180000Z
+DTEND:20260902T194500Z
+SUMMARY:TOGB 3-2 (3) Katwijk
+DESCRIPTION:КНВБ Бекер
+LOCATION:Berkel en Rodenrijs
+END:VEVENT
+END:VCALENDAR
