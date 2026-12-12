@@ -4,9 +4,9 @@ PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Torreense · Totes les competicions
-X-WR-CALDESC:Totes les competicions: Europa League\, Supertaça\, Taça de 
- Portugal.
-X-SPORTCAL-COMBINED:europa,supertaca,tacadeportugal
+X-WR-CALDESC:Totes les competicions: Europa League\, Liga Portugal 2\, Supe
+ rtaça\, Taça de Portugal.
+X-SPORTCAL-COMBINED:europa,ligaportugal2,supertaca,tacadeportugal
 BEGIN:VEVENT
 UID:supertaca-20260801-fc-porto-torreense-dia@sportcal
 DTSTAMP:20261211T184357Z
@@ -27,6 +27,120 @@ DESCRIPTION:Սուպերտասա
 LOCATION:Estádio Cidade de Coimbra\, Coimbra
 END:VEVENT
 BEGIN:VEVENT
+UID:ligaportugal2-20260809-farense-torreense-dia@sportcal
+DTSTAMP:20261211T233525Z
+DTSTART;VALUE=DATE:20260809
+DTEND;VALUE=DATE:20260810
+SUMMARY:TORREENSE | Լիգա Պորտուգալիա 2 | Տ1 | ✈️ | Fare
+ nse 🇵🇹
+DESCRIPTION:Սկիզբ: 12:00 (Europe/Madrid) · Լիգա Պորտուգա
+ լիա 2\nՄարզադաշտ: Estádio de São Luís
+END:VEVENT
+BEGIN:VEVENT
+UID:ligaportugal2-20260809-farense-torreense@sportcal
+DTSTAMP:20261211T233525Z
+DTSTART:20260809T100000Z
+DTEND:20260809T114500Z
+SUMMARY:Farense 2-1 Torreense
+DESCRIPTION:Լիգա Պորտուգալիա 2
+LOCATION:Estádio de São Luís
+END:VEVENT
+BEGIN:VEVENT
+UID:ligaportugal2-20260815-torreense-penafiel-dia@sportcal
+DTSTAMP:20261211T233525Z
+DTSTART;VALUE=DATE:20260815
+DTEND;VALUE=DATE:20260816
+SUMMARY:TORREENSE | Լիգա Պորտուգալիա 2 | Տ2 | 🏟️ | Pen
+ afiel 🇵🇹
+DESCRIPTION:Սկիզբ: 12:00 (Europe/Madrid) · Լիգա Պորտուգա
+ լիա 2\nՄարզադաշտ: Estádio Manuel Marques
+END:VEVENT
+BEGIN:VEVENT
+UID:ligaportugal2-20260815-torreense-penafiel@sportcal
+DTSTAMP:20261211T233525Z
+DTSTART:20260815T100000Z
+DTEND:20260815T114500Z
+SUMMARY:Torreense 2-2 Penafiel
+DESCRIPTION:Լիգա Պորտուգալիա 2
+LOCATION:Estádio Manuel Marques
+END:VEVENT
+BEGIN:VEVENT
+UID:ligaportugal2-20260822-lusitania-de-lourosa-torreense-dia@sportcal
+DTSTAMP:20261211T233525Z
+DTSTART;VALUE=DATE:20260822
+DTEND;VALUE=DATE:20260823
+SUMMARY:TORREENSE | Լիգա Պորտուգալիա 2 | Տ3 | ✈️ | Lusi
+ tânia de Lourosa 🇵🇹
+DESCRIPTION:Սկիզբ: 19:00 (Europe/Madrid) · Լիգա Պորտուգա
+ լիա 2\nՄարզադաշտ: Estádio do Lusitânia de Lourosa FC
+END:VEVENT
+BEGIN:VEVENT
+UID:ligaportugal2-20260822-lusitania-de-lourosa-torreense@sportcal
+DTSTAMP:20261211T233525Z
+DTSTART:20260822T170000Z
+DTEND:20260822T184500Z
+SUMMARY:Lusitânia de Lourosa 2-2 Torreense
+DESCRIPTION:Լիգա Պորտուգալիա 2
+LOCATION:Estádio do Lusitânia de Lourosa FC
+END:VEVENT
+BEGIN:VEVENT
+UID:ligaportugal2-20260829-torreense-vizela-dia@sportcal
+DTSTAMP:20261211T233525Z
+DTSTART;VALUE=DATE:20260829
+DTEND;VALUE=DATE:20260830
+SUMMARY:TORREENSE | Լիգա Պորտուգալիա 2 | Տ4 | 🏟️ | Viz
+ ela 🇵🇹
+DESCRIPTION:Սկիզբ: 21:30 (Europe/Madrid) · Լիգա Պորտուգա
+ լիա 2\nՄարզադաշտ: Estádio Manuel Marques
+END:VEVENT
+BEGIN:VEVENT
+UID:ligaportugal2-20260829-torreense-vizela@sportcal
+DTSTAMP:20261211T233525Z
+DTSTART:20260829T193000Z
+DTEND:20260829T211500Z
+SUMMARY:Torreense 0-3 Vizela
+DESCRIPTION:Լիգա Պորտուգալիա 2
+LOCATION:Estádio Manuel Marques
+END:VEVENT
+BEGIN:VEVENT
+UID:ligaportugal2-20260905-benfica-b-torreense-dia@sportcal
+DTSTAMP:20261211T233525Z
+DTSTART;VALUE=DATE:20260905
+DTEND;VALUE=DATE:20260906
+SUMMARY:TORREENSE | Լիգա Պորտուգալիա 2 | Տ5 | ✈️ | Benf
+ ica B 🇵🇹
+DESCRIPTION:Սկիզբ: 16:30 (Europe/Madrid) · Լիգա Պորտուգա
+ լիա 2\nՄարզադաշտ: Benfica Campus
+END:VEVENT
+BEGIN:VEVENT
+UID:ligaportugal2-20260905-benfica-b-torreense@sportcal
+DTSTAMP:20261211T233525Z
+DTSTART:20260905T143000Z
+DTEND:20260905T161500Z
+SUMMARY:Benfica B 0-2 Torreense
+DESCRIPTION:Լիգա Պորտուգալիա 2
+LOCATION:Benfica Campus
+END:VEVENT
+BEGIN:VEVENT
+UID:ligaportugal2-20260911-torreense-leixoes-dia@sportcal
+DTSTAMP:20261211T233525Z
+DTSTART;VALUE=DATE:20260911
+DTEND;VALUE=DATE:20260912
+SUMMARY:TORREENSE | Լիգա Պորտուգալիա 2 | Տ6 | 🏟️ | Lei
+ xões 🇵🇹
+DESCRIPTION:Սկիզբ: 19:45 (Europe/Madrid) · Լիգա Պորտուգա
+ լիա 2\nՄարզադաշտ: Estádio Manuel Marques
+END:VEVENT
+BEGIN:VEVENT
+UID:ligaportugal2-20260911-torreense-leixoes@sportcal
+DTSTAMP:20261211T233525Z
+DTSTART:20260911T174500Z
+DTEND:20260911T193000Z
+SUMMARY:Torreense 0-0 Leixões
+DESCRIPTION:Լիգա Պորտուգալիա 2
+LOCATION:Estádio Manuel Marques
+END:VEVENT
+BEGIN:VEVENT
 UID:europa-20260917-lillestrom-torreense-dia@sportcal
 DTSTAMP:20261211T175857Z
 DTSTART;VALUE=DATE:20260917
@@ -43,6 +157,25 @@ DTSTART:20260917T190000Z
 DTEND:20260917T204500Z
 SUMMARY:Lillestrom 1-2 Torreense
 DESCRIPTION:ՈւԵՖԱ-ի Եվրոպա լիգա
+END:VEVENT
+BEGIN:VEVENT
+UID:ligaportugal2-20261010-tondela-torreense-dia@sportcal
+DTSTAMP:20261211T233525Z
+DTSTART;VALUE=DATE:20261010
+DTEND;VALUE=DATE:20261011
+SUMMARY:TORREENSE | Լիգա Պորտուգալիա 2 | Տ7 | ✈️ | Tond
+ ela 🇵🇹
+DESCRIPTION:Սկիզբ: 12:00 (Europe/Madrid) · Լիգա Պորտուգա
+ լիա 2\nՄարզադաշտ: Estádio João Cardoso
+END:VEVENT
+BEGIN:VEVENT
+UID:ligaportugal2-20261010-tondela-torreense@sportcal
+DTSTAMP:20261211T233525Z
+DTSTART:20261010T100000Z
+DTEND:20261010T114500Z
+SUMMARY:Tondela 1-0 Torreense
+DESCRIPTION:Լիգա Պորտուգալիա 2
+LOCATION:Estádio João Cardoso
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20261015-torreense-sunderland-dia@sportcal
@@ -81,6 +214,44 @@ SUMMARY:Ferencvarosi 4-1 Torreense
 DESCRIPTION:ՈւԵՖԱ-ի Եվրոպա լիգա
 END:VEVENT
 BEGIN:VEVENT
+UID:ligaportugal2-20261026-torreense-amarante-dia@sportcal
+DTSTAMP:20261211T233525Z
+DTSTART;VALUE=DATE:20261026
+DTEND;VALUE=DATE:20261027
+SUMMARY:TORREENSE | Լիգա Պորտուգալիա 2 | Տ8 | 🏟️ | Ama
+ rante 🇵🇹
+DESCRIPTION:Սկիզբ: 21:45 (Europe/Madrid) · Լիգա Պորտուգա
+ լիա 2\nՄարզադաշտ: Estádio Manuel Marques
+END:VEVENT
+BEGIN:VEVENT
+UID:ligaportugal2-20261026-torreense-amarante@sportcal
+DTSTAMP:20261211T233525Z
+DTSTART:20261026T204500Z
+DTEND:20261026T223000Z
+SUMMARY:Torreense 1-0 Amarante
+DESCRIPTION:Լիգա Պորտուգալիա 2
+LOCATION:Estádio Manuel Marques
+END:VEVENT
+BEGIN:VEVENT
+UID:ligaportugal2-20261031-portimonense-torreense-dia@sportcal
+DTSTAMP:20261211T233525Z
+DTSTART;VALUE=DATE:20261031
+DTEND;VALUE=DATE:20261101
+SUMMARY:TORREENSE | Լիգա Պորտուգալիա 2 | Տ9 | ✈️ | Port
+ imonense 🇵🇹
+DESCRIPTION:Սկիզբ: 15:00 (Europe/Madrid) · Լիգա Պորտուգա
+ լիա 2\nՄարզադաշտ: Estádio Municipal de Portimão
+END:VEVENT
+BEGIN:VEVENT
+UID:ligaportugal2-20261031-portimonense-torreense@sportcal
+DTSTAMP:20261211T233525Z
+DTSTART:20261031T140000Z
+DTEND:20261031T154500Z
+SUMMARY:Portimonense 0-0 Torreense
+DESCRIPTION:Լիգա Պորտուգալիա 2
+LOCATION:Estádio Municipal de Portimão
+END:VEVENT
+BEGIN:VEVENT
 UID:europa-20261105-torreense-fc-ararat-armenia-dia@sportcal
 DTSTAMP:20261211T175857Z
 DTSTART;VALUE=DATE:20261105
@@ -97,6 +268,25 @@ DTSTART:20261105T200000Z
 DTEND:20261105T214500Z
 SUMMARY:Torreense 3-2 FC Ararat-Armenia
 DESCRIPTION:ՈւԵՖԱ-ի Եվրոպա լիգա
+END:VEVENT
+BEGIN:VEVENT
+UID:ligaportugal2-20261109-torreense-uniao-de-leiria-dia@sportcal
+DTSTAMP:20261211T233525Z
+DTSTART;VALUE=DATE:20261109
+DTEND;VALUE=DATE:20261110
+SUMMARY:TORREENSE | Լիգա Պորտուգալիա 2 | Տ10 | 🏟️ | Un
+ ião de Leiria 🇵🇹
+DESCRIPTION:Սկիզբ: 21:15 (Europe/Madrid) · Լիգա Պորտուգա
+ լիա 2\nՄարզադաշտ: Estádio Manuel Marques
+END:VEVENT
+BEGIN:VEVENT
+UID:ligaportugal2-20261109-torreense-uniao-de-leiria@sportcal
+DTSTAMP:20261211T233525Z
+DTSTART:20261109T201500Z
+DTEND:20261109T220000Z
+SUMMARY:Torreense 2-3 União de Leiria
+DESCRIPTION:Լիգա Պորտուգալիա 2
+LOCATION:Estádio Manuel Marques
 END:VEVENT
 BEGIN:VEVENT
 UID:tacadeportugal-20261122-torreense-benfica-dia@sportcal
@@ -133,6 +323,44 @@ SUMMARY:Torreense 1-2 Celtic
 DESCRIPTION:ՈւԵՖԱ-ի Եվրոպա լիգա
 END:VEVENT
 BEGIN:VEVENT
+UID:ligaportugal2-20261130-academica-torreense-dia@sportcal
+DTSTAMP:20261211T233525Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+SUMMARY:TORREENSE | Լիգա Պորտուգալիա 2 | Տ12 | ✈️ | Aca
+ démica 🇵🇹
+DESCRIPTION:Սկիզբ: 19:00 (Europe/Madrid) · Լիգա Պորտուգա
+ լիա 2\nՄարզադաշտ: Estádio Cidade de Coimbra
+END:VEVENT
+BEGIN:VEVENT
+UID:ligaportugal2-20261130-academica-torreense@sportcal
+DTSTAMP:20261211T233525Z
+DTSTART:20261130T180000Z
+DTEND:20261130T194500Z
+SUMMARY:Académica 0-0 Torreense
+DESCRIPTION:Լիգա Պորտուգալիա 2
+LOCATION:Estádio Cidade de Coimbra
+END:VEVENT
+BEGIN:VEVENT
+UID:ligaportugal2-20261206-torreense-sporting-b-dia@sportcal
+DTSTAMP:20261211T233525Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+SUMMARY:TORREENSE | Լիգա Պորտուգալիա 2 | Տ13 | 🏟️ | Sp
+ orting B 🇵🇹
+DESCRIPTION:Սկիզբ: 19:00 (Europe/Madrid) · Լիգա Պորտուգա
+ լիա 2\nՄարզադաշտ: Estádio Manuel Marques
+END:VEVENT
+BEGIN:VEVENT
+UID:ligaportugal2-20261206-torreense-sporting-b@sportcal
+DTSTAMP:20261211T233525Z
+DTSTART:20261206T180000Z
+DTEND:20261206T194500Z
+SUMMARY:Torreense 3-2 Sporting B
+DESCRIPTION:Լիգա Պորտուգալիա 2
+LOCATION:Estádio Manuel Marques
+END:VEVENT
+BEGIN:VEVENT
 UID:europa-20261210-real-sociedad-torreense-dia@sportcal
 DTSTAMP:20261211T175857Z
 DTSTART;VALUE=DATE:20261210
@@ -149,6 +377,101 @@ DTSTART:20261210T200000Z
 DTEND:20261210T214500Z
 SUMMARY:Real Sociedad 3-2 Torreense
 DESCRIPTION:ՈւԵՖԱ-ի Եվրոպա լիգա
+END:VEVENT
+BEGIN:VEVENT
+UID:ligaportugal2-20261214-felgueiras-torreense-dia@sportcal
+DTSTAMP:20261211T233525Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:TORREENSE | Լիգա Պորտուգալիա 2 | Տ14 | ✈️ | Fel
+ gueiras 🇵🇹
+DESCRIPTION:Սկիզբ: 19:45 (Europe/Madrid) · Լիգա Պորտուգա
+ լիա 2\nՄարզադաշտ: Estádio Dr. Machado de Matos
+END:VEVENT
+BEGIN:VEVENT
+UID:ligaportugal2-20261214-felgueiras-torreense@sportcal
+DTSTAMP:20261211T233525Z
+DTSTART:20261214T184500Z
+DTEND:20261214T203000Z
+SUMMARY:Felgueiras - Torreense
+DESCRIPTION:Լիգա Պորտուգալիա 2
+LOCATION:Estádio Dr. Machado de Matos
+END:VEVENT
+BEGIN:VEVENT
+UID:ligaportugal2-20261220-torreense-feirense-dia@sportcal
+DTSTAMP:20261211T233525Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:TORREENSE | Լիգա Պորտուգալիա 2 | Տ15 | 🏟️ | Fe
+ irense 🇵🇹
+DESCRIPTION:Սկիզբ: 19:00 (Europe/Madrid) · Լիգա Պորտուգա
+ լիա 2\nՄարզադաշտ: Estádio Manuel Marques
+END:VEVENT
+BEGIN:VEVENT
+UID:ligaportugal2-20261220-torreense-feirense@sportcal
+DTSTAMP:20261211T233525Z
+DTSTART:20261220T180000Z
+DTEND:20261220T194500Z
+SUMMARY:Torreense - Feirense
+DESCRIPTION:Լիգա Պորտուգալիա 2
+LOCATION:Estádio Manuel Marques
+END:VEVENT
+BEGIN:VEVENT
+UID:ligaportugal2-20261227-chaves-torreense-dia@sportcal
+DTSTAMP:20261211T233525Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+SUMMARY:TORREENSE | Լիգա Պորտուգալիա 2 | Տ16 | ✈️ | Cha
+ ves 🇵🇹
+DESCRIPTION:Սկիզբ: 12:00 (Europe/Madrid) · Լիգա Պորտուգա
+ լիա 2\nՄարզադաշտ: Estádio Municipal de Chaves
+END:VEVENT
+BEGIN:VEVENT
+UID:ligaportugal2-20261227-chaves-torreense@sportcal
+DTSTAMP:20261211T233525Z
+DTSTART:20261227T110000Z
+DTEND:20261227T124500Z
+SUMMARY:Chaves - Torreense
+DESCRIPTION:Լիգա Պորտուգալիա 2
+LOCATION:Estádio Municipal de Chaves
+END:VEVENT
+BEGIN:VEVENT
+UID:ligaportugal2-20270103-porto-b-torreense-dia@sportcal
+DTSTAMP:20261211T233525Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:TORREENSE | Լիգա Պորտուգալիա 2 | Տ11 | ✈️ | Por
+ to B 🇵🇹
+DESCRIPTION:Ժամը սպասում է հաստատման · Լիգա Պո
+ րտուգալիա 2
+END:VEVENT
+BEGIN:VEVENT
+UID:ligaportugal2-20270103-porto-b-torreense@sportcal
+DTSTAMP:20261211T233525Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:Porto B - Torreense · TBD
+DESCRIPTION:Սպասում է հաստատման. սկզբի ժամը դե
+ ռ պաշտոնական չէ։ · Լիգա Պորտուգալիա 2
+END:VEVENT
+BEGIN:VEVENT
+UID:ligaportugal2-20270108-torreense-avs-dia@sportcal
+DTSTAMP:20261211T233525Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:TORREENSE | Լիգա Պորտուգալիա 2 | Տ17 | 🏟️ | AV
+ S 🇵🇹
+DESCRIPTION:Ժամը սպասում է հաստատման · Լիգա Պո
+ րտուգալիա 2
+END:VEVENT
+BEGIN:VEVENT
+UID:ligaportugal2-20270108-torreense-avs@sportcal
+DTSTAMP:20261211T233525Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:Torreense - AVS · TBD
+DESCRIPTION:Սպասում է հաստատման. սկզբի ժամը դե
+ ռ պաշտոնական չէ։ · Լիգա Պորտուգալիա 2
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20270121-lech-poznan-torreense-dia@sportcal
