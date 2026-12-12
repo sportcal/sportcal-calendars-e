@@ -1,0 +1,63 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Kerry · Totes les competicions
+X-WR-CALDESC:Totes les competicions: FAI Cup\, Welsh Cup.
+X-SPORTCAL-COMBINED:faicup,welshcup
+BEGIN:VEVENT
+UID:faicup-20260717-kerry-shelbourne-dia@sportcal
+DTSTAMP:20261212T025212Z
+DTSTART;VALUE=DATE:20260717
+DTEND;VALUE=DATE:20260718
+SUMMARY:KERRY | Cwpan Iwerddon | Rownd ail | 🏟️ | Shelbourne 🇮🇪
+DESCRIPTION:Cic gyntaf: 20:45 (Europe/Madrid) · Cwpan Iwerddon\nStadiwm: M
+ ounthawk Park\, Tralee\, County Kerry
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20260717-kerry-shelbourne@sportcal
+DTSTAMP:20261212T025212Z
+DTSTART:20260717T184500Z
+DTEND:20260717T203000Z
+SUMMARY:Kerry 2-2 Shelbourne
+DESCRIPTION:Cwpan Iwerddon\nKerry won 6–5 on penalties.
+LOCATION:Mounthawk Park\, Tralee\, County Kerry
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20260725-kerry-cerrigydrudion-dia@sportcal
+DTSTAMP:20261212T025340Z
+DTSTART;VALUE=DATE:20260725
+DTEND;VALUE=DATE:20260726
+SUMMARY:KERRY | Cwpan Wales | Rownd gymhwyso gyntaf | 🏟️ | Cerrigydrud
+ ion 🇬🇧
+DESCRIPTION:Cwpan Wales
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20260725-kerry-cerrigydrudion@sportcal
+DTSTAMP:20261212T025340Z
+DTSTART;VALUE=DATE:20260725
+DTEND;VALUE=DATE:20260726
+SUMMARY:Kerry 2-2 Cerrigydrudion
+DESCRIPTION:Cwpan Wales\nCerrigydrudion won 3–1 on penalties.
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20260815-sligo-rovers-kerry-dia@sportcal
+DTSTAMP:20261212T025212Z
+DTSTART;VALUE=DATE:20260815
+DTEND;VALUE=DATE:20260816
+SUMMARY:KERRY | Cwpan Iwerddon | Rownd drydedd | ✈️ | Sligo Rovers 🇮
+ 🇪
+DESCRIPTION:Cic gyntaf: 20:45 (Europe/Madrid) · Cwpan Iwerddon\nStadiwm: T
+ he Showgrounds\, Sligo\, County Sligo
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20260815-sligo-rovers-kerry@sportcal
+DTSTAMP:20261212T025212Z
+DTSTART:20260815T184500Z
+DTEND:20260815T203000Z
+SUMMARY:Sligo Rovers 4-0 Kerry
+DESCRIPTION:Cwpan Iwerddon
+LOCATION:The Showgrounds\, Sligo\, County Sligo
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,66 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Vestri · Totes les competicions
+X-WR-CALDESC:Totes les competicions: Icelandic Cup\, Icelandic Super Cup.
+X-SPORTCAL-COMBINED:icelandiccup,icelandicsupercup
+BEGIN:VEVENT
+UID:icelandicsupercup-20260329-vikingur-reykjavik-vestri-dia@sportcal
+DTSTAMP:20261212T025220Z
+DTSTART;VALUE=DATE:20260329
+DTEND;VALUE=DATE:20260330
+SUMMARY:VESTRI | Суперкуп Исланд | Финале | ✈️ | V
+ íkingur Reykjavík 🇮🇸
+DESCRIPTION:Почеток: 16:00 (Europe/Madrid) · Суперкуп Ис
+ ланд\nСтадион: Víkingsvöllur
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandicsupercup-20260329-vikingur-reykjavik-vestri@sportcal
+DTSTAMP:20261212T025220Z
+DTSTART:20260329T140000Z
+DTEND:20260329T154500Z
+SUMMARY:Víkingur Reykjavík 4-0 Vestri
+DESCRIPTION:Суперкуп Исланд
+LOCATION:Víkingsvöllur
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20260411-vestri-leiknir-r-dia@sportcal
+DTSTAMP:20261212T025218Z
+DTSTART;VALUE=DATE:20260411
+DTEND;VALUE=DATE:20260412
+SUMMARY:VESTRI | Куп Исланд | 1/16-финале | 🏟️ | Leikni
+ r R. 🇮🇸
+DESCRIPTION:Почеток: 18:00 (Europe/Madrid) · Куп Исланд\n
+ Стадион: Kerecisvöllurinn
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20260411-vestri-leiknir-r@sportcal
+DTSTAMP:20261212T025218Z
+DTSTART:20260411T160000Z
+DTEND:20260411T174500Z
+SUMMARY:Vestri 1-0 Leiknir R.
+DESCRIPTION:Куп Исланд
+LOCATION:Kerecisvöllurinn
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20260514-vestri-grotta-dia@sportcal
+DTSTAMP:20261212T025218Z
+DTSTART;VALUE=DATE:20260514
+DTEND;VALUE=DATE:20260515
+SUMMARY:VESTRI | Куп Исланд | Осминафинале | 🏟️ |
+  Grótta 🇮🇸
+DESCRIPTION:Почеток: 16:00 (Europe/Madrid) · Куп Исланд\n
+ Стадион: Kerecisvöllurinn
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20260514-vestri-grotta@sportcal
+DTSTAMP:20261212T025218Z
+DTSTART:20260514T140000Z
+DTEND:20260514T154500Z
+SUMMARY:Vestri 0-4 Grótta
+DESCRIPTION:Куп Исланд
+LOCATION:Kerecisvöllurinn
+END:VEVENT
+END:VCALENDAR

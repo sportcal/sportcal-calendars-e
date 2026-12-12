@@ -1,0 +1,43 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Super Cup il-Belarussja
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org and ru.wikipedia.org)\, 
+ licensed under CC BY-SA 4.0
+BEGIN:VEVENT
+UID:belarusiansupercup-dia-20250222-final@sportcal
+DTSTAMP:20261212T025303Z
+DTSTART;VALUE=DATE:20250222
+DTEND;VALUE=DATE:20250223
+SUMMARY:🇧🇾 SUPER CUP IL-BELARUSSJA | Finali
+DESCRIPTION:15:00 Neman Grodno - Dinamo Minsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiansupercup-dia-20260228-final@sportcal
+DTSTAMP:20261212T025303Z
+DTSTART;VALUE=DATE:20260228
+DTEND;VALUE=DATE:20260301
+SUMMARY:🇧🇾 SUPER CUP IL-BELARUSSJA | Finali
+DESCRIPTION:Maxline Vitebsk 2-2 Neman Grodno
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiansupercup-20250222-neman-grodno-dinamo-minsk@sportcal
+DTSTAMP:20261212T025303Z
+DTSTART:20250222T140000Z
+DTEND:20250222T154500Z
+SUMMARY:Neman Grodno 0-2 Dinamo Minsk
+DESCRIPTION:Super Cup il-Belarussja
+LOCATION:Stadyen FK Minsk\, Minsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiansupercup-20260228-maxline-vitebsk-neman-grodno@sportcal
+DTSTAMP:20261212T025303Z
+DTSTART;VALUE=DATE:20260228
+DTEND;VALUE=DATE:20260301
+SUMMARY:Maxline Vitebsk 2-2 Neman Grodno
+DESCRIPTION:Super Cup il-Belarussja\nNeman Grodno won 5–4 on penalties.
+LOCATION:Dinamo-Yuni\, Minsk
+END:VEVENT
+END:VCALENDAR
