@@ -4,11 +4,12 @@ PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Bradford City · Totes les competicions
-X-WR-CALDESC:Totes les competicions: EFL Trophy\, FA Cup\, League Cup.
-X-SPORTCAL-COMBINED:efltrophy,facup,leaguecup
+X-WR-CALDESC:Totes les competicions: EFL Trophy\, FA Cup\, League Cup\, Lea
+ gue One.
+X-SPORTCAL-COMBINED:efltrophy,facup,leaguecup,leagueone
 BEGIN:VEVENT
 UID:leaguecup-20260808-bradford-city-rochdale-dia@sportcal
-DTSTAMP:20261212T074903Z
+DTSTAMP:20261213T145109Z
 DTSTART;VALUE=DATE:20260808
 DTEND;VALUE=DATE:20260809
 SUMMARY:BRADFORD | Лига куп | Прво коло - Северна с
@@ -18,7 +19,7 @@ DESCRIPTION:Почеток: 16:00 (Europe/Madrid) · Лига куп\nСт
 END:VEVENT
 BEGIN:VEVENT
 UID:leaguecup-20260808-bradford-city-rochdale@sportcal
-DTSTAMP:20261212T074903Z
+DTSTAMP:20261213T145109Z
 DTSTART:20260808T140000Z
 DTEND:20260808T154500Z
 SUMMARY:Bradford City 2-0 Rochdale
@@ -26,8 +27,45 @@ DESCRIPTION:Лига куп
 LOCATION:Valley Parade\, Bradford
 END:VEVENT
 BEGIN:VEVENT
+UID:leagueone-20260815-bradford-city-peterborough-united-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20260815
+DTEND;VALUE=DATE:20260816
+SUMMARY:BRADFORD | League One | К1 | 🏟️ | Peterborough United 🇬
+ 🇧
+DESCRIPTION:Почеток: 16:00 (Europe/Madrid) · EFL League One\nСта
+ дион: Mbanq Valley Parade
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20260815-bradford-city-peterborough-united@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20260815T140000Z
+DTEND:20260815T154500Z
+SUMMARY:Bradford City 2-0 Peterborough United
+DESCRIPTION:EFL League One
+LOCATION:Mbanq Valley Parade
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20260820-sheffield-wednesday-bradford-city-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20260820
+DTEND;VALUE=DATE:20260821
+SUMMARY:BRADFORD | League One | К2 | ✈️ | Sheffield Wednesday 🇬🇧
+DESCRIPTION:Почеток: 21:00 (Europe/Madrid) · EFL League One\nСта
+ дион: Hillsborough
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20260820-sheffield-wednesday-bradford-city@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20260820T190000Z
+DTEND:20260820T204500Z
+SUMMARY:Sheffield Wednesday 0-1 Bradford City
+DESCRIPTION:EFL League One
+LOCATION:Hillsborough
+END:VEVENT
+BEGIN:VEVENT
 UID:leaguecup-20260826-bradford-city-burnley-dia@sportcal
-DTSTAMP:20261212T074903Z
+DTSTAMP:20261213T145109Z
 DTSTART;VALUE=DATE:20260826
 DTEND;VALUE=DATE:20260827
 SUMMARY:BRADFORD | Лига куп | Второ коло - Северна 
@@ -37,7 +75,7 @@ DESCRIPTION:Почеток: 20:45 (Europe/Madrid) · Лига куп\nСт
 END:VEVENT
 BEGIN:VEVENT
 UID:leaguecup-20260826-bradford-city-burnley@sportcal
-DTSTAMP:20261212T074903Z
+DTSTAMP:20261213T145109Z
 DTSTART:20260826T184500Z
 DTEND:20260826T203000Z
 SUMMARY:Bradford City 0-0 Burnley
@@ -45,8 +83,62 @@ DESCRIPTION:Лига куп
 LOCATION:Valley Parade\, Bradford
 END:VEVENT
 BEGIN:VEVENT
+UID:leagueone-20260829-plymouth-argyle-bradford-city-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20260829
+DTEND;VALUE=DATE:20260830
+SUMMARY:BRADFORD | League One | К3 | ✈️ | Plymouth Argyle 🇬🇧
+DESCRIPTION:Почеток: 16:00 (Europe/Madrid) · EFL League One\nСта
+ дион: Home Park
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20260829-plymouth-argyle-bradford-city@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20260829T140000Z
+DTEND:20260829T154500Z
+SUMMARY:Plymouth Argyle 2-0 Bradford City
+DESCRIPTION:EFL League One
+LOCATION:Home Park
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20260901-bradford-city-cambridge-united-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20260901
+DTEND;VALUE=DATE:20260902
+SUMMARY:BRADFORD | League One | К4 | 🏟️ | Cambridge United 🇬🇧
+DESCRIPTION:Почеток: 20:45 (Europe/Madrid) · EFL League One\nСта
+ дион: Mbanq Valley Parade
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20260901-bradford-city-cambridge-united@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20260901T184500Z
+DTEND:20260901T203000Z
+SUMMARY:Bradford City 1-2 Cambridge United
+DESCRIPTION:EFL League One
+LOCATION:Mbanq Valley Parade
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20260905-bradford-city-mansfield-town-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20260905
+DTEND;VALUE=DATE:20260906
+SUMMARY:BRADFORD | League One | К5 | 🏟️ | Mansfield Town 🇬🇧
+DESCRIPTION:Почеток: 16:00 (Europe/Madrid) · EFL League One\nСта
+ дион: Mbanq Valley Parade
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20260905-bradford-city-mansfield-town@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20260905T140000Z
+DTEND:20260905T154500Z
+SUMMARY:Bradford City 1-0 Mansfield Town
+DESCRIPTION:EFL League One
+LOCATION:Mbanq Valley Parade
+END:VEVENT
+BEGIN:VEVENT
 UID:leaguecup-20260908-leyton-orient-bradford-city-dia@sportcal
-DTSTAMP:20261212T074903Z
+DTSTAMP:20261213T145109Z
 DTSTART;VALUE=DATE:20260908
 DTEND;VALUE=DATE:20260909
 SUMMARY:BRADFORD | Лига куп | Трето коло | ✈️ | Leyton 
@@ -56,7 +148,7 @@ DESCRIPTION:Почеток: 20:45 (Europe/Madrid) · Лига куп\nСт
 END:VEVENT
 BEGIN:VEVENT
 UID:leaguecup-20260908-leyton-orient-bradford-city@sportcal
-DTSTAMP:20261212T074903Z
+DTSTAMP:20261213T145109Z
 DTSTART:20260908T184500Z
 DTEND:20260908T203000Z
 SUMMARY:Leyton Orient 1-3 Bradford City
@@ -64,8 +156,44 @@ DESCRIPTION:Лига куп
 LOCATION:Brisbane Road\, Leyton
 END:VEVENT
 BEGIN:VEVENT
+UID:leagueone-20260912-notts-county-bradford-city-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20260912
+DTEND;VALUE=DATE:20260913
+SUMMARY:BRADFORD | League One | К6 | ✈️ | Notts County 🇬🇧
+DESCRIPTION:Почеток: 13:30 (Europe/Madrid) · EFL League One\nСта
+ дион: Meadow Lane
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20260912-notts-county-bradford-city@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20260912T113000Z
+DTEND:20260912T131500Z
+SUMMARY:Notts County 0-1 Bradford City
+DESCRIPTION:EFL League One
+LOCATION:Meadow Lane
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20260919-luton-town-bradford-city-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20260919
+DTEND;VALUE=DATE:20260920
+SUMMARY:BRADFORD | League One | К7 | ✈️ | Luton Town 🇬🇧
+DESCRIPTION:Почеток: 16:00 (Europe/Madrid) · EFL League One\nСта
+ дион: Kenilworth Road
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20260919-luton-town-bradford-city@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20260919T140000Z
+DTEND:20260919T154500Z
+SUMMARY:Luton Town 0-1 Bradford City
+DESCRIPTION:EFL League One
+LOCATION:Kenilworth Road
+END:VEVENT
+BEGIN:VEVENT
 UID:efltrophy-20260922-bradford-city-newcastle-united-u21-dia@sportcal
-DTSTAMP:20261212T074903Z
+DTSTAMP:20261213T145109Z
 DTSTART;VALUE=DATE:20260922
 DTEND;VALUE=DATE:20260923
 SUMMARY:BRADFORD | ЕФЛ Трофеј | Групна фаза - Север
@@ -75,7 +203,7 @@ DESCRIPTION:Почеток: 20:30 (Europe/Madrid) · ЕФЛ Трофеј\n
 END:VEVENT
 BEGIN:VEVENT
 UID:efltrophy-20260922-bradford-city-newcastle-united-u21@sportcal
-DTSTAMP:20261212T074903Z
+DTSTAMP:20261213T145109Z
 DTSTART:20260922T183000Z
 DTEND:20260922T201500Z
 SUMMARY:Bradford City 2-1 Newcastle United U21
@@ -83,8 +211,26 @@ DESCRIPTION:ЕФЛ Трофеј
 LOCATION:Valley Parade\, Bradford
 END:VEVENT
 BEGIN:VEVENT
+UID:leagueone-20261003-reading-bradford-city-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20261003
+DTEND;VALUE=DATE:20261004
+SUMMARY:BRADFORD | League One | К9 | ✈️ | Reading 🇬🇧
+DESCRIPTION:Почеток: 16:00 (Europe/Madrid) · EFL League One\nСта
+ дион: Select Car Leasing Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20261003-reading-bradford-city@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20261003T140000Z
+DTEND:20261003T154500Z
+SUMMARY:Reading 1-1 Bradford City
+DESCRIPTION:EFL League One
+LOCATION:Select Car Leasing Stadium
+END:VEVENT
+BEGIN:VEVENT
 UID:efltrophy-20261006-rotherham-united-bradford-city-dia@sportcal
-DTSTAMP:20261212T074903Z
+DTSTAMP:20261213T145109Z
 DTSTART;VALUE=DATE:20261006
 DTEND;VALUE=DATE:20261007
 SUMMARY:BRADFORD | ЕФЛ Трофеј | Групна фаза - Север
@@ -94,7 +240,7 @@ DESCRIPTION:Почеток: 20:00 (Europe/Madrid) · ЕФЛ Трофеј\n
 END:VEVENT
 BEGIN:VEVENT
 UID:efltrophy-20261006-rotherham-united-bradford-city@sportcal
-DTSTAMP:20261212T074903Z
+DTSTAMP:20261213T145109Z
 DTSTART:20261006T180000Z
 DTEND:20261006T194500Z
 SUMMARY:Rotherham United 0-4 Bradford City
@@ -102,8 +248,80 @@ DESCRIPTION:ЕФЛ Трофеј
 LOCATION:New York Stadium\, Rotherham
 END:VEVENT
 BEGIN:VEVENT
+UID:leagueone-20261010-bradford-city-leyton-orient-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20261010
+DTEND;VALUE=DATE:20261011
+SUMMARY:BRADFORD | League One | К10 | 🏟️ | Leyton Orient 🇬🇧
+DESCRIPTION:Почеток: 16:00 (Europe/Madrid) · EFL League One\nСта
+ дион: Mbanq Valley Parade
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20261010-bradford-city-leyton-orient@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20261010T140000Z
+DTEND:20261010T154500Z
+SUMMARY:Bradford City 0-0 Leyton Orient
+DESCRIPTION:EFL League One
+LOCATION:Mbanq Valley Parade
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20261017-bradford-city-stevenage-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20261017
+DTEND;VALUE=DATE:20261018
+SUMMARY:BRADFORD | League One | К11 | 🏟️ | Stevenage 🇬🇧
+DESCRIPTION:Почеток: 16:00 (Europe/Madrid) · EFL League One\nСта
+ дион: Mbanq Valley Parade
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20261017-bradford-city-stevenage@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20261017T140000Z
+DTEND:20261017T154500Z
+SUMMARY:Bradford City 2-0 Stevenage
+DESCRIPTION:EFL League One
+LOCATION:Mbanq Valley Parade
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20261020-burton-albion-bradford-city-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20261020
+DTEND;VALUE=DATE:20261021
+SUMMARY:BRADFORD | League One | К12 | ✈️ | Burton Albion 🇬🇧
+DESCRIPTION:Почеток: 20:45 (Europe/Madrid) · EFL League One\nСта
+ дион: Pirelli Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20261020-burton-albion-bradford-city@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20261020T184500Z
+DTEND:20261020T203000Z
+SUMMARY:Burton Albion 0-0 Bradford City
+DESCRIPTION:EFL League One
+LOCATION:Pirelli Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20261024-oxford-united-bradford-city-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20261024
+DTEND;VALUE=DATE:20261025
+SUMMARY:BRADFORD | League One | К13 | ✈️ | Oxford United 🇬🇧
+DESCRIPTION:Почеток: 16:00 (Europe/Madrid) · EFL League One\nСта
+ дион: The Kassam Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20261024-oxford-united-bradford-city@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20261024T140000Z
+DTEND:20261024T154500Z
+SUMMARY:Oxford United 0-0 Bradford City
+DESCRIPTION:EFL League One
+LOCATION:The Kassam Stadium
+END:VEVENT
+BEGIN:VEVENT
 UID:leaguecup-20261027-bradford-city-peterborough-united-dia@sportcal
-DTSTAMP:20261212T074903Z
+DTSTAMP:20261213T145109Z
 DTSTART;VALUE=DATE:20261027
 DTEND;VALUE=DATE:20261028
 SUMMARY:BRADFORD | Лига куп | Четврто коло | 🏟️ | Pe
@@ -113,7 +331,7 @@ DESCRIPTION:Почеток: 20:45 (Europe/Madrid) · Лига куп\nСт
 END:VEVENT
 BEGIN:VEVENT
 UID:leaguecup-20261027-bradford-city-peterborough-united@sportcal
-DTSTAMP:20261212T074903Z
+DTSTAMP:20261213T145109Z
 DTSTART:20261027T194500Z
 DTEND:20261027T213000Z
 SUMMARY:Bradford City 2-0 Peterborough United
@@ -121,8 +339,26 @@ DESCRIPTION:Лига куп
 LOCATION:Valley Parade\, Bradford
 END:VEVENT
 BEGIN:VEVENT
+UID:leagueone-20261031-bradford-city-huddersfield-town-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20261031
+DTEND;VALUE=DATE:20261101
+SUMMARY:BRADFORD | League One | К14 | 🏟️ | Huddersfield Town 🇬🇧
+DESCRIPTION:Почеток: 13:30 (Europe/Madrid) · EFL League One\nСта
+ дион: Mbanq Valley Parade
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20261031-bradford-city-huddersfield-town@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20261031T123000Z
+DTEND:20261031T141500Z
+SUMMARY:Bradford City 0-3 Huddersfield Town
+DESCRIPTION:EFL League One
+LOCATION:Mbanq Valley Parade
+END:VEVENT
+BEGIN:VEVENT
 UID:facup-20261107-bradford-city-marine-dia@sportcal
-DTSTAMP:20261212T074903Z
+DTSTAMP:20261213T145109Z
 DTSTART;VALUE=DATE:20261107
 DTEND;VALUE=DATE:20261108
 SUMMARY:BRADFORD | ФА Куп | Прво коло | 🏟️ | Marine 🇬
@@ -132,7 +368,7 @@ DESCRIPTION:Почеток: 16:00 (Europe/Madrid) · ФА Куп\nСтад
 END:VEVENT
 BEGIN:VEVENT
 UID:facup-20261107-bradford-city-marine@sportcal
-DTSTAMP:20261212T074903Z
+DTSTAMP:20261213T145109Z
 DTSTART:20261107T150000Z
 DTEND:20261107T164500Z
 SUMMARY:Bradford City 7-0 Marine
@@ -141,7 +377,7 @@ LOCATION:Valley Parade\, Bradford
 END:VEVENT
 BEGIN:VEVENT
 UID:efltrophy-20261110-bradford-city-york-city-dia@sportcal
-DTSTAMP:20261212T074903Z
+DTSTAMP:20261213T145109Z
 DTSTART;VALUE=DATE:20261110
 DTEND;VALUE=DATE:20261111
 SUMMARY:BRADFORD | ЕФЛ Трофеј | Групна фаза - Север
@@ -151,7 +387,7 @@ DESCRIPTION:Почеток: 20:30 (Europe/Madrid) · ЕФЛ Трофеј\n
 END:VEVENT
 BEGIN:VEVENT
 UID:efltrophy-20261110-bradford-city-york-city@sportcal
-DTSTAMP:20261212T074903Z
+DTSTAMP:20261213T145109Z
 DTSTART:20261110T193000Z
 DTEND:20261110T211500Z
 SUMMARY:Bradford City 4-0 York City
@@ -159,8 +395,81 @@ DESCRIPTION:ЕФЛ Трофеј
 LOCATION:Valley Parade\, Bradford
 END:VEVENT
 BEGIN:VEVENT
+UID:leagueone-20261121-bradford-city-doncaster-rovers-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20261121
+DTEND;VALUE=DATE:20261122
+SUMMARY:BRADFORD | League One | К16 | 🏟️ | Doncaster Rovers 🇬🇧
+DESCRIPTION:Почеток: 16:00 (Europe/Madrid) · EFL League One\nСта
+ дион: Mbanq Valley Parade
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20261121-bradford-city-doncaster-rovers@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20261121T150000Z
+DTEND:20261121T164500Z
+SUMMARY:Bradford City 2-2 Doncaster Rovers
+DESCRIPTION:EFL League One
+LOCATION:Mbanq Valley Parade
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20261124-bradford-city-barnsley-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+SUMMARY:BRADFORD | League One | К8 | 🏟️ | Barnsley 🇬🇧
+DESCRIPTION:Почеток: 20:45 (Europe/Madrid) · EFL League One\nСта
+ дион: Mbanq Valley Parade
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20261124-bradford-city-barnsley@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20261124T194500Z
+DTEND:20261124T213000Z
+SUMMARY:Bradford City 3-0 Barnsley
+DESCRIPTION:EFL League One
+LOCATION:Mbanq Valley Parade
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20261128-wycombe-wanderers-bradford-city-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:BRADFORD | League One | К17 | ✈️ | Wycombe Wanderers 🇬🇧
+DESCRIPTION:Почеток: 16:00 (Europe/Madrid) · EFL League One\nСта
+ дион: Adams Park
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20261128-wycombe-wanderers-bradford-city@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20261128T150000Z
+DTEND:20261128T164500Z
+SUMMARY:Wycombe Wanderers 2-2 Bradford City
+DESCRIPTION:EFL League One
+LOCATION:Adams Park
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20261201-bradford-city-milton-keynes-dons-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:BRADFORD | League One | К18 | 🏟️ | Milton Keynes Dons 🇬
+ 🇧
+DESCRIPTION:Почеток: 20:45 (Europe/Madrid) · EFL League One\nСта
+ дион: Mbanq Valley Parade
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20261201-bradford-city-milton-keynes-dons@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20261201T194500Z
+DTEND:20261201T213000Z
+SUMMARY:Bradford City 1-1 Milton Keynes Dons
+DESCRIPTION:EFL League One
+LOCATION:Mbanq Valley Parade
+END:VEVENT
+BEGIN:VEVENT
 UID:facup-20261204-wimborne-town-bradford-city-dia@sportcal
-DTSTAMP:20261212T074903Z
+DTSTAMP:20261213T145109Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:BRADFORD | ФА Куп | Второ коло | ✈️ | Wimborne To
@@ -170,7 +479,7 @@ DESCRIPTION:Почеток: 20:30 (Europe/Madrid) · ФА Куп\nСтад
 END:VEVENT
 BEGIN:VEVENT
 UID:facup-20261204-wimborne-town-bradford-city@sportcal
-DTSTAMP:20261212T074903Z
+DTSTAMP:20261213T145109Z
 DTSTART:20261204T193000Z
 DTEND:20261204T211500Z
 SUMMARY:Wimborne Town 0-2 Bradford City
@@ -179,7 +488,7 @@ LOCATION:The Wyatt Homes Stadium\, Wimborne Minster
 END:VEVENT
 BEGIN:VEVENT
 UID:efltrophy-20261208-bradford-city-nottingham-forest-u21-dia@sportcal
-DTSTAMP:20261212T074903Z
+DTSTAMP:20261213T145109Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:BRADFORD | ЕФЛ Трофеј | 1/16-финале - Северна
@@ -189,7 +498,7 @@ DESCRIPTION:Почеток: 20:30 (Europe/Madrid) · ЕФЛ Трофеј\n
 END:VEVENT
 BEGIN:VEVENT
 UID:efltrophy-20261208-bradford-city-nottingham-forest-u21@sportcal
-DTSTAMP:20261212T074903Z
+DTSTAMP:20261213T145109Z
 DTSTART:20261208T193000Z
 DTEND:20261208T211500Z
 SUMMARY:Bradford City 4-2 Nottingham Forest U21
@@ -197,8 +506,26 @@ DESCRIPTION:ЕФЛ Трофеј
 LOCATION:Valley Parade\, Bradford
 END:VEVENT
 BEGIN:VEVENT
+UID:leagueone-20261212-bradford-city-afc-wimbledon-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:BRADFORD | League One | К19 | 🏟️ | AFC Wimbledon 🇬🇧
+DESCRIPTION:Почеток: 16:00 (Europe/Madrid) · EFL League One\nСта
+ дион: Mbanq Valley Parade
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20261212-bradford-city-afc-wimbledon@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20261212T150000Z
+DTEND:20261212T164500Z
+SUMMARY:Bradford City 2-1 AFC Wimbledon
+DESCRIPTION:EFL League One
+LOCATION:Mbanq Valley Parade
+END:VEVENT
+BEGIN:VEVENT
 UID:leaguecup-20261215-manchester-city-bradford-city-dia@sportcal
-DTSTAMP:20261212T074903Z
+DTSTAMP:20261213T145109Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:BRADFORD | Лига куп | Четвртфиналиња | ✈️ 
@@ -208,7 +535,7 @@ DESCRIPTION:Почеток: 21:00 (Europe/Madrid) · Лига куп\nСт
 END:VEVENT
 BEGIN:VEVENT
 UID:leaguecup-20261215-manchester-city-bradford-city@sportcal
-DTSTAMP:20261212T074903Z
+DTSTAMP:20261213T145109Z
 DTSTART:20261215T200000Z
 DTEND:20261215T214500Z
 SUMMARY:Manchester City - Bradford City
@@ -216,8 +543,80 @@ DESCRIPTION:Лига куп
 LOCATION:Etihad Stadium\, Manchester
 END:VEVENT
 BEGIN:VEVENT
+UID:leagueone-20261219-bromley-bradford-city-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:BRADFORD | League One | К20 | ✈️ | Bromley 🇬🇧
+DESCRIPTION:Почеток: 16:00 (Europe/Madrid) · EFL League One\nСта
+ дион: Copperjax Community Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20261219-bromley-bradford-city@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20261219T150000Z
+DTEND:20261219T164500Z
+SUMMARY:Bromley - Bradford City
+DESCRIPTION:EFL League One
+LOCATION:Copperjax Community Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20261226-bradford-city-stockport-county-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:BRADFORD | League One | К21 | 🏟️ | Stockport County 🇬🇧
+DESCRIPTION:Почеток: 16:00 (Europe/Madrid) · EFL League One\nСта
+ дион: Mbanq Valley Parade
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20261226-bradford-city-stockport-county@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20261226T150000Z
+DTEND:20261226T164500Z
+SUMMARY:Bradford City - Stockport County
+DESCRIPTION:EFL League One
+LOCATION:Mbanq Valley Parade
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20261229-blackpool-bradford-city-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+SUMMARY:BRADFORD | League One | К22 | ✈️ | Blackpool 🇬🇧
+DESCRIPTION:Почеток: 20:45 (Europe/Madrid) · EFL League One\nСта
+ дион: Bloomfield Road
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20261229-blackpool-bradford-city@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20261229T194500Z
+DTEND:20261229T213000Z
+SUMMARY:Blackpool - Bradford City
+DESCRIPTION:EFL League One
+LOCATION:Bloomfield Road
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20270101-wigan-athletic-bradford-city-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:BRADFORD | League One | К23 | ✈️ | Wigan Athletic 🇬🇧
+DESCRIPTION:Почеток: 16:00 (Europe/Madrid) · EFL League One\nСта
+ дион: The Brick Community Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20270101-wigan-athletic-bradford-city@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20270101T150000Z
+DTEND:20270101T164500Z
+SUMMARY:Wigan Athletic - Bradford City
+DESCRIPTION:EFL League One
+LOCATION:The Brick Community Stadium
+END:VEVENT
+BEGIN:VEVENT
 UID:facup-20270108-bradford-city-arsenal-dia@sportcal
-DTSTAMP:20261212T074903Z
+DTSTAMP:20261213T145109Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:BRADFORD | ФА Куп | Трето коло | 🏟️ | Arsenal 
@@ -227,11 +626,427 @@ DESCRIPTION:Почеток: 20:45 (Europe/Madrid) · ФА Куп\nСтад
 END:VEVENT
 BEGIN:VEVENT
 UID:facup-20270108-bradford-city-arsenal@sportcal
-DTSTAMP:20261212T074903Z
+DTSTAMP:20261213T145109Z
 DTSTART:20270108T194500Z
 DTEND:20270108T213000Z
 SUMMARY:Bradford City - Arsenal
 DESCRIPTION:ФА Куп
 LOCATION:Valley Parade\, Bradford
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20270109-bradford-city-bromley-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:BRADFORD | League One | К24 | 🏟️ | Bromley 🇬🇧
+DESCRIPTION:Почеток: 16:00 (Europe/Madrid) · EFL League One\nСта
+ дион: Mbanq Valley Parade
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20270109-bradford-city-bromley@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20270109T150000Z
+DTEND:20270109T164500Z
+SUMMARY:Bradford City - Bromley
+DESCRIPTION:EFL League One
+LOCATION:Mbanq Valley Parade
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20270116-stevenage-bradford-city-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:BRADFORD | League One | К25 | ✈️ | Stevenage 🇬🇧
+DESCRIPTION:Почеток: 16:00 (Europe/Madrid) · EFL League One\nСта
+ дион: SPORTA Arena
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20270116-stevenage-bradford-city@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20270116T150000Z
+DTEND:20270116T164500Z
+SUMMARY:Stevenage - Bradford City
+DESCRIPTION:EFL League One
+LOCATION:SPORTA Arena
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20270119-bradford-city-burton-albion-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+SUMMARY:BRADFORD | League One | К26 | 🏟️ | Burton Albion 🇬🇧
+DESCRIPTION:Почеток: 20:45 (Europe/Madrid) · EFL League One\nСта
+ дион: Mbanq Valley Parade
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20270119-bradford-city-burton-albion@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20270119T194500Z
+DTEND:20270119T213000Z
+SUMMARY:Bradford City - Burton Albion
+DESCRIPTION:EFL League One
+LOCATION:Mbanq Valley Parade
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20270123-bradford-city-oxford-united-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:BRADFORD | League One | К27 | 🏟️ | Oxford United 🇬🇧
+DESCRIPTION:Почеток: 16:00 (Europe/Madrid) · EFL League One\nСта
+ дион: Mbanq Valley Parade
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20270123-bradford-city-oxford-united@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20270123T150000Z
+DTEND:20270123T164500Z
+SUMMARY:Bradford City - Oxford United
+DESCRIPTION:EFL League One
+LOCATION:Mbanq Valley Parade
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20270130-huddersfield-town-bradford-city-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:BRADFORD | League One | К28 | ✈️ | Huddersfield Town 🇬🇧
+DESCRIPTION:Почеток: 13:30 (Europe/Madrid) · EFL League One\nСта
+ дион: Accu Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20270130-huddersfield-town-bradford-city@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20270130T123000Z
+DTEND:20270130T141500Z
+SUMMARY:Huddersfield Town - Bradford City
+DESCRIPTION:EFL League One
+LOCATION:Accu Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20270206-bradford-city-plymouth-argyle-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:BRADFORD | League One | К29 | 🏟️ | Plymouth Argyle 🇬🇧
+DESCRIPTION:Почеток: 16:00 (Europe/Madrid) · EFL League One\nСта
+ дион: Mbanq Valley Parade
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20270206-bradford-city-plymouth-argyle@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20270206T150000Z
+DTEND:20270206T164500Z
+SUMMARY:Bradford City - Plymouth Argyle
+DESCRIPTION:EFL League One
+LOCATION:Mbanq Valley Parade
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20270209-cambridge-united-bradford-city-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270210
+SUMMARY:BRADFORD | League One | К30 | ✈️ | Cambridge United 🇬🇧
+DESCRIPTION:Почеток: 20:45 (Europe/Madrid) · EFL League One\nСта
+ дион: Cledara Abbey Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20270209-cambridge-united-bradford-city@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20270209T194500Z
+DTEND:20270209T213000Z
+SUMMARY:Cambridge United - Bradford City
+DESCRIPTION:EFL League One
+LOCATION:Cledara Abbey Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20270213-mansfield-town-bradford-city-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270214
+SUMMARY:BRADFORD | League One | К31 | ✈️ | Mansfield Town 🇬🇧
+DESCRIPTION:Почеток: 13:30 (Europe/Madrid) · EFL League One\nСта
+ дион: One Call Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20270213-mansfield-town-bradford-city@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20270213T123000Z
+DTEND:20270213T141500Z
+SUMMARY:Mansfield Town - Bradford City
+DESCRIPTION:EFL League One
+LOCATION:One Call Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20270220-bradford-city-notts-county-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+SUMMARY:BRADFORD | League One | К32 | 🏟️ | Notts County 🇬🇧
+DESCRIPTION:Почеток: 16:00 (Europe/Madrid) · EFL League One\nСта
+ дион: Mbanq Valley Parade
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20270220-bradford-city-notts-county@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20270220T150000Z
+DTEND:20270220T164500Z
+SUMMARY:Bradford City - Notts County
+DESCRIPTION:EFL League One
+LOCATION:Mbanq Valley Parade
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20270227-bradford-city-leicester-city-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270228
+SUMMARY:BRADFORD | League One | К33 | 🏟️ | Leicester City 🇬🇧
+DESCRIPTION:Почеток: 16:00 (Europe/Madrid) · EFL League One\nСта
+ дион: Mbanq Valley Parade
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20270227-bradford-city-leicester-city@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20270227T150000Z
+DTEND:20270227T164500Z
+SUMMARY:Bradford City - Leicester City
+DESCRIPTION:EFL League One
+LOCATION:Mbanq Valley Parade
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20270306-peterborough-united-bradford-city-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270307
+SUMMARY:BRADFORD | League One | К34 | ✈️ | Peterborough United 🇬
+ 🇧
+DESCRIPTION:Почеток: 16:00 (Europe/Madrid) · EFL League One\nСта
+ дион: Weston Homes Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20270306-peterborough-united-bradford-city@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20270306T150000Z
+DTEND:20270306T164500Z
+SUMMARY:Peterborough United - Bradford City
+DESCRIPTION:EFL League One
+LOCATION:Weston Homes Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20270313-bradford-city-sheffield-wednesday-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270314
+SUMMARY:BRADFORD | League One | К35 | 🏟️ | Sheffield Wednesday 🇬
+ 🇧
+DESCRIPTION:Почеток: 16:00 (Europe/Madrid) · EFL League One\nСта
+ дион: Mbanq Valley Parade
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20270313-bradford-city-sheffield-wednesday@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20270313T150000Z
+DTEND:20270313T164500Z
+SUMMARY:Bradford City - Sheffield Wednesday
+DESCRIPTION:EFL League One
+LOCATION:Mbanq Valley Parade
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20270320-doncaster-rovers-bradford-city-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+SUMMARY:BRADFORD | League One | К36 | ✈️ | Doncaster Rovers 🇬🇧
+DESCRIPTION:Почеток: 16:00 (Europe/Madrid) · EFL League One\nСта
+ дион: Club Doncaster Sports Village
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20270320-doncaster-rovers-bradford-city@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20270320T150000Z
+DTEND:20270320T164500Z
+SUMMARY:Doncaster Rovers - Bradford City
+DESCRIPTION:EFL League One
+LOCATION:Club Doncaster Sports Village
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20270326-bradford-city-wigan-athletic-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270327
+SUMMARY:BRADFORD | League One | К37 | 🏟️ | Wigan Athletic 🇬🇧
+DESCRIPTION:Почеток: 16:00 (Europe/Madrid) · EFL League One\nСта
+ дион: Mbanq Valley Parade
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20270326-bradford-city-wigan-athletic@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20270326T150000Z
+DTEND:20270326T164500Z
+SUMMARY:Bradford City - Wigan Athletic
+DESCRIPTION:EFL League One
+LOCATION:Mbanq Valley Parade
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20270329-stockport-county-bradford-city-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20270329
+DTEND;VALUE=DATE:20270330
+SUMMARY:BRADFORD | League One | К38 | ✈️ | Stockport County 🇬🇧
+DESCRIPTION:Почеток: 16:00 (Europe/Madrid) · EFL League One\nСта
+ дион: Edgeley Park
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20270329-stockport-county-bradford-city@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20270329T140000Z
+DTEND:20270329T154500Z
+SUMMARY:Stockport County - Bradford City
+DESCRIPTION:EFL League One
+LOCATION:Edgeley Park
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20270403-bradford-city-blackpool-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20270403
+DTEND;VALUE=DATE:20270404
+SUMMARY:BRADFORD | League One | К39 | 🏟️ | Blackpool 🇬🇧
+DESCRIPTION:Почеток: 16:00 (Europe/Madrid) · EFL League One\nСта
+ дион: Mbanq Valley Parade
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20270403-bradford-city-blackpool@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20270403T140000Z
+DTEND:20270403T154500Z
+SUMMARY:Bradford City - Blackpool
+DESCRIPTION:EFL League One
+LOCATION:Mbanq Valley Parade
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20270410-afc-wimbledon-bradford-city-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20270410
+DTEND;VALUE=DATE:20270411
+SUMMARY:BRADFORD | League One | К40 | ✈️ | AFC Wimbledon 🇬🇧
+DESCRIPTION:Почеток: 16:00 (Europe/Madrid) · EFL League One\nСта
+ дион: The Cherry Red Records Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20270410-afc-wimbledon-bradford-city@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20270410T140000Z
+DTEND:20270410T154500Z
+SUMMARY:AFC Wimbledon - Bradford City
+DESCRIPTION:EFL League One
+LOCATION:The Cherry Red Records Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20270413-barnsley-bradford-city-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20270413
+DTEND;VALUE=DATE:20270414
+SUMMARY:BRADFORD | League One | К41 | ✈️ | Barnsley 🇬🇧
+DESCRIPTION:Почеток: 20:45 (Europe/Madrid) · EFL League One\nСта
+ дион: Oakwell
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20270413-barnsley-bradford-city@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20270413T184500Z
+DTEND:20270413T203000Z
+SUMMARY:Barnsley - Bradford City
+DESCRIPTION:EFL League One
+LOCATION:Oakwell
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20270417-bradford-city-luton-town-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20270417
+DTEND;VALUE=DATE:20270418
+SUMMARY:BRADFORD | League One | К42 | 🏟️ | Luton Town 🇬🇧
+DESCRIPTION:Почеток: 16:00 (Europe/Madrid) · EFL League One\nСта
+ дион: Mbanq Valley Parade
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20270417-bradford-city-luton-town@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20270417T140000Z
+DTEND:20270417T154500Z
+SUMMARY:Bradford City - Luton Town
+DESCRIPTION:EFL League One
+LOCATION:Mbanq Valley Parade
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20270424-leyton-orient-bradford-city-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20270424
+DTEND;VALUE=DATE:20270425
+SUMMARY:BRADFORD | League One | К43 | ✈️ | Leyton Orient 🇬🇧
+DESCRIPTION:Почеток: 16:00 (Europe/Madrid) · EFL League One\nСта
+ дион: BetWright Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20270424-leyton-orient-bradford-city@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20270424T140000Z
+DTEND:20270424T154500Z
+SUMMARY:Leyton Orient - Bradford City
+DESCRIPTION:EFL League One
+LOCATION:BetWright Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20270427-bradford-city-reading-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20270427
+DTEND;VALUE=DATE:20270428
+SUMMARY:BRADFORD | League One | К44 | 🏟️ | Reading 🇬🇧
+DESCRIPTION:Почеток: 20:45 (Europe/Madrid) · EFL League One\nСта
+ дион: Mbanq Valley Parade
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20270427-bradford-city-reading@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20270427T184500Z
+DTEND:20270427T203000Z
+SUMMARY:Bradford City - Reading
+DESCRIPTION:EFL League One
+LOCATION:Mbanq Valley Parade
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20270501-bradford-city-wycombe-wanderers-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:BRADFORD | League One | К45 | 🏟️ | Wycombe Wanderers 🇬🇧
+DESCRIPTION:Почеток: 16:00 (Europe/Madrid) · EFL League One\nСта
+ дион: Mbanq Valley Parade
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20270501-bradford-city-wycombe-wanderers@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20270501T140000Z
+DTEND:20270501T154500Z
+SUMMARY:Bradford City - Wycombe Wanderers
+DESCRIPTION:EFL League One
+LOCATION:Mbanq Valley Parade
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20270508-milton-keynes-dons-bradford-city-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20270508
+DTEND;VALUE=DATE:20270509
+SUMMARY:BRADFORD | League One | К46 | ✈️ | Milton Keynes Dons 🇬🇧
+DESCRIPTION:Почеток: 13:30 (Europe/Madrid) · EFL League One\nСта
+ дион: Stadium MK
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20270508-milton-keynes-dons-bradford-city@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20270508T113000Z
+DTEND:20270508T131500Z
+SUMMARY:Milton Keynes Dons - Bradford City
+DESCRIPTION:EFL League One
+LOCATION:Stadium MK
 END:VEVENT
 END:VCALENDAR

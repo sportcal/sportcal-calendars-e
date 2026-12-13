@@ -4,11 +4,12 @@ PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Plymouth Argyle · Totes les competicions
-X-WR-CALDESC:Totes les competicions: EFL Trophy\, FA Cup\, League Cup.
-X-SPORTCAL-COMBINED:efltrophy,facup,leaguecup
+X-WR-CALDESC:Totes les competicions: EFL Trophy\, FA Cup\, League Cup\, Lea
+ gue One.
+X-SPORTCAL-COMBINED:efltrophy,facup,leaguecup,leagueone
 BEGIN:VEVENT
 UID:leaguecup-20260810-plymouth-argyle-exeter-city-dia@sportcal
-DTSTAMP:20261211T112020Z
+DTSTAMP:20261213T145109Z
 DTSTART;VALUE=DATE:20260810
 DTEND;VALUE=DATE:20260811
 SUMMARY:PLYMOUTH | Kupa e Ligës | Raundi i parë - Seksioni jugor | 🏟
@@ -18,7 +19,7 @@ DESCRIPTION:Fillimi: 21:00 (Europe/Madrid) · Kupa e Ligës\nStadiumi: Home
 END:VEVENT
 BEGIN:VEVENT
 UID:leaguecup-20260810-plymouth-argyle-exeter-city@sportcal
-DTSTAMP:20261211T112020Z
+DTSTAMP:20261213T145109Z
 DTSTART:20260810T190000Z
 DTEND:20260810T204500Z
 SUMMARY:Plymouth Argyle 2-0 Exeter City
@@ -26,8 +27,44 @@ DESCRIPTION:Kupa e Ligës
 LOCATION:Home Park\, Plymouth
 END:VEVENT
 BEGIN:VEVENT
+UID:leagueone-20260815-plymouth-argyle-stockport-county-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20260815
+DTEND;VALUE=DATE:20260816
+SUMMARY:PLYMOUTH | League One | J1 | 🏟️ | Stockport County 🇬🇧
+DESCRIPTION:Fillimi: 16:00 (Europe/Madrid) · EFL League One\nStadiumi: Hom
+ e Park
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20260815-plymouth-argyle-stockport-county@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20260815T140000Z
+DTEND:20260815T154500Z
+SUMMARY:Plymouth Argyle 1-3 Stockport County
+DESCRIPTION:EFL League One
+LOCATION:Home Park
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20260822-wycombe-wanderers-plymouth-argyle-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20260822
+DTEND;VALUE=DATE:20260823
+SUMMARY:PLYMOUTH | League One | J2 | ✈️ | Wycombe Wanderers 🇬🇧
+DESCRIPTION:Fillimi: 16:00 (Europe/Madrid) · EFL League One\nStadiumi: Ada
+ ms Park
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20260822-wycombe-wanderers-plymouth-argyle@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20260822T140000Z
+DTEND:20260822T154500Z
+SUMMARY:Wycombe Wanderers 1-1 Plymouth Argyle
+DESCRIPTION:EFL League One
+LOCATION:Adams Park
+END:VEVENT
+BEGIN:VEVENT
 UID:leaguecup-20260825-plymouth-argyle-coventry-city-dia@sportcal
-DTSTAMP:20261211T112020Z
+DTSTAMP:20261213T145109Z
 DTSTART;VALUE=DATE:20260825
 DTEND;VALUE=DATE:20260826
 SUMMARY:PLYMOUTH | Kupa e Ligës | Raundi i dytë - Seksioni jugor | 🏟
@@ -37,7 +74,7 @@ DESCRIPTION:Fillimi: 20:45 (Europe/Madrid) · Kupa e Ligës\nStadiumi: Home
 END:VEVENT
 BEGIN:VEVENT
 UID:leaguecup-20260825-plymouth-argyle-coventry-city@sportcal
-DTSTAMP:20261211T112020Z
+DTSTAMP:20261213T145109Z
 DTSTART:20260825T184500Z
 DTEND:20260825T203000Z
 SUMMARY:Plymouth Argyle 2-4 Coventry City
@@ -45,8 +82,98 @@ DESCRIPTION:Kupa e Ligës
 LOCATION:Home Park\, Plymouth
 END:VEVENT
 BEGIN:VEVENT
+UID:leagueone-20260829-plymouth-argyle-bradford-city-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20260829
+DTEND;VALUE=DATE:20260830
+SUMMARY:PLYMOUTH | League One | J3 | 🏟️ | Bradford City 🇬🇧
+DESCRIPTION:Fillimi: 16:00 (Europe/Madrid) · EFL League One\nStadiumi: Hom
+ e Park
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20260829-plymouth-argyle-bradford-city@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20260829T140000Z
+DTEND:20260829T154500Z
+SUMMARY:Plymouth Argyle 2-0 Bradford City
+DESCRIPTION:EFL League One
+LOCATION:Home Park
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20260901-leicester-city-plymouth-argyle-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20260901
+DTEND;VALUE=DATE:20260902
+SUMMARY:PLYMOUTH | League One | J4 | ✈️ | Leicester City 🇬🇧
+DESCRIPTION:Fillimi: 20:45 (Europe/Madrid) · EFL League One\nStadiumi: Kin
+ g Power Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20260901-leicester-city-plymouth-argyle@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20260901T184500Z
+DTEND:20260901T203000Z
+SUMMARY:Leicester City 2-0 Plymouth Argyle
+DESCRIPTION:EFL League One
+LOCATION:King Power Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20260905-doncaster-rovers-plymouth-argyle-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20260905
+DTEND;VALUE=DATE:20260906
+SUMMARY:PLYMOUTH | League One | J5 | ✈️ | Doncaster Rovers 🇬🇧
+DESCRIPTION:Fillimi: 16:00 (Europe/Madrid) · EFL League One\nStadiumi: Clu
+ b Doncaster Sports Village
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20260905-doncaster-rovers-plymouth-argyle@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20260905T140000Z
+DTEND:20260905T154500Z
+SUMMARY:Doncaster Rovers 2-3 Plymouth Argyle
+DESCRIPTION:EFL League One
+LOCATION:Club Doncaster Sports Village
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20260912-plymouth-argyle-barnsley-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20260912
+DTEND;VALUE=DATE:20260913
+SUMMARY:PLYMOUTH | League One | J6 | 🏟️ | Barnsley 🇬🇧
+DESCRIPTION:Fillimi: 16:00 (Europe/Madrid) · EFL League One\nStadiumi: Hom
+ e Park
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20260912-plymouth-argyle-barnsley@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20260912T140000Z
+DTEND:20260912T154500Z
+SUMMARY:Plymouth Argyle 3-0 Barnsley
+DESCRIPTION:EFL League One
+LOCATION:Home Park
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20260919-blackpool-plymouth-argyle-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20260919
+DTEND;VALUE=DATE:20260920
+SUMMARY:PLYMOUTH | League One | J7 | ✈️ | Blackpool 🇬🇧
+DESCRIPTION:Fillimi: 16:00 (Europe/Madrid) · EFL League One\nStadiumi: Blo
+ omfield Road
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20260919-blackpool-plymouth-argyle@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20260919T140000Z
+DTEND:20260919T154500Z
+SUMMARY:Blackpool 2-4 Plymouth Argyle
+DESCRIPTION:EFL League One
+LOCATION:Bloomfield Road
+END:VEVENT
+BEGIN:VEVENT
 UID:efltrophy-20260922-plymouth-argyle-crystal-palace-u21-dia@sportcal
-DTSTAMP:20261211T112021Z
+DTSTAMP:20261213T145109Z
 DTSTART;VALUE=DATE:20260922
 DTEND;VALUE=DATE:20260923
 SUMMARY:PLYMOUTH | EFL Trophy | Faza e grupeve - Seksioni jugor | 🏟️ |
@@ -56,7 +183,7 @@ DESCRIPTION:Fillimi: 20:00 (Europe/Madrid) · EFL Trophy\nStadiumi: Home Pa
 END:VEVENT
 BEGIN:VEVENT
 UID:efltrophy-20260922-plymouth-argyle-crystal-palace-u21@sportcal
-DTSTAMP:20261211T112021Z
+DTSTAMP:20261213T145109Z
 DTSTART:20260922T180000Z
 DTEND:20260922T194500Z
 SUMMARY:Plymouth Argyle 5-1 Crystal Palace U21
@@ -64,8 +191,44 @@ DESCRIPTION:EFL Trophy
 LOCATION:Home Park\, Plymouth
 END:VEVENT
 BEGIN:VEVENT
+UID:leagueone-20260926-plymouth-argyle-burton-albion-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20260926
+DTEND;VALUE=DATE:20260927
+SUMMARY:PLYMOUTH | League One | J8 | 🏟️ | Burton Albion 🇬🇧
+DESCRIPTION:Fillimi: 16:00 (Europe/Madrid) · EFL League One\nStadiumi: Hom
+ e Park
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20260926-plymouth-argyle-burton-albion@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20260926T140000Z
+DTEND:20260926T154500Z
+SUMMARY:Plymouth Argyle 0-1 Burton Albion
+DESCRIPTION:EFL League One
+LOCATION:Home Park
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20261003-leyton-orient-plymouth-argyle-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20261003
+DTEND;VALUE=DATE:20261004
+SUMMARY:PLYMOUTH | League One | J9 | ✈️ | Leyton Orient 🇬🇧
+DESCRIPTION:Fillimi: 16:00 (Europe/Madrid) · EFL League One\nStadiumi: Bet
+ Wright Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20261003-leyton-orient-plymouth-argyle@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20261003T140000Z
+DTEND:20261003T154500Z
+SUMMARY:Leyton Orient 0-2 Plymouth Argyle
+DESCRIPTION:EFL League One
+LOCATION:BetWright Stadium
+END:VEVENT
+BEGIN:VEVENT
 UID:efltrophy-20261006-newport-county-plymouth-argyle-dia@sportcal
-DTSTAMP:20261211T112021Z
+DTSTAMP:20261213T145109Z
 DTSTART;VALUE=DATE:20261006
 DTEND;VALUE=DATE:20261007
 SUMMARY:PLYMOUTH | EFL Trophy | Faza e grupeve - Seksioni jugor | ✈️ | 
@@ -75,7 +238,7 @@ DESCRIPTION:Fillimi: 20:00 (Europe/Madrid) · EFL Trophy\nStadiumi: Rodney
 END:VEVENT
 BEGIN:VEVENT
 UID:efltrophy-20261006-newport-county-plymouth-argyle@sportcal
-DTSTAMP:20261211T112021Z
+DTSTAMP:20261213T145109Z
 DTSTART:20261006T180000Z
 DTEND:20261006T194500Z
 SUMMARY:Newport County 2-2 Plymouth Argyle
@@ -83,8 +246,98 @@ DESCRIPTION:EFL Trophy
 LOCATION:Rodney Parade\, Newport
 END:VEVENT
 BEGIN:VEVENT
+UID:leagueone-20261010-plymouth-argyle-afc-wimbledon-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20261010
+DTEND;VALUE=DATE:20261011
+SUMMARY:PLYMOUTH | League One | J10 | 🏟️ | AFC Wimbledon 🇬🇧
+DESCRIPTION:Fillimi: 13:30 (Europe/Madrid) · EFL League One\nStadiumi: Hom
+ e Park
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20261010-plymouth-argyle-afc-wimbledon@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20261010T113000Z
+DTEND:20261010T131500Z
+SUMMARY:Plymouth Argyle 2-1 AFC Wimbledon
+DESCRIPTION:EFL League One
+LOCATION:Home Park
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20261017-plymouth-argyle-huddersfield-town-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20261017
+DTEND;VALUE=DATE:20261018
+SUMMARY:PLYMOUTH | League One | J11 | 🏟️ | Huddersfield Town 🇬🇧
+DESCRIPTION:Fillimi: 16:00 (Europe/Madrid) · EFL League One\nStadiumi: Hom
+ e Park
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20261017-plymouth-argyle-huddersfield-town@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20261017T140000Z
+DTEND:20261017T154500Z
+SUMMARY:Plymouth Argyle 0-2 Huddersfield Town
+DESCRIPTION:EFL League One
+LOCATION:Home Park
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20261020-stevenage-plymouth-argyle-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20261020
+DTEND;VALUE=DATE:20261021
+SUMMARY:PLYMOUTH | League One | J12 | ✈️ | Stevenage 🇬🇧
+DESCRIPTION:Fillimi: 20:45 (Europe/Madrid) · EFL League One\nStadiumi: SPO
+ RTA Arena
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20261020-stevenage-plymouth-argyle@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20261020T184500Z
+DTEND:20261020T203000Z
+SUMMARY:Stevenage 3-0 Plymouth Argyle
+DESCRIPTION:EFL League One
+LOCATION:SPORTA Arena
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20261024-cambridge-united-plymouth-argyle-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20261024
+DTEND;VALUE=DATE:20261025
+SUMMARY:PLYMOUTH | League One | J13 | ✈️ | Cambridge United 🇬🇧
+DESCRIPTION:Fillimi: 16:00 (Europe/Madrid) · EFL League One\nStadiumi: Cle
+ dara Abbey Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20261024-cambridge-united-plymouth-argyle@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20261024T140000Z
+DTEND:20261024T154500Z
+SUMMARY:Cambridge United 2-3 Plymouth Argyle
+DESCRIPTION:EFL League One
+LOCATION:Cledara Abbey Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20261031-plymouth-argyle-reading-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20261031
+DTEND;VALUE=DATE:20261101
+SUMMARY:PLYMOUTH | League One | J14 | 🏟️ | Reading 🇬🇧
+DESCRIPTION:Fillimi: 13:30 (Europe/Madrid) · EFL League One\nStadiumi: Hom
+ e Park
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20261031-plymouth-argyle-reading@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20261031T123000Z
+DTEND:20261031T141500Z
+SUMMARY:Plymouth Argyle 0-0 Reading
+DESCRIPTION:EFL League One
+LOCATION:Home Park
+END:VEVENT
+BEGIN:VEVENT
 UID:facup-20261107-plymouth-argyle-alvechurch-dia@sportcal
-DTSTAMP:20261211T112020Z
+DTSTAMP:20261213T145109Z
 DTSTART;VALUE=DATE:20261107
 DTEND;VALUE=DATE:20261108
 SUMMARY:PLYMOUTH | FA Cup | Raundi i parë | 🏟️ | Alvechurch 🇬🇧
@@ -93,7 +346,7 @@ DESCRIPTION:Fillimi: 16:00 (Europe/Madrid) · FA Cup\nStadiumi: Home Park\,
 END:VEVENT
 BEGIN:VEVENT
 UID:facup-20261107-plymouth-argyle-alvechurch@sportcal
-DTSTAMP:20261211T112020Z
+DTSTAMP:20261213T145109Z
 DTSTART:20261107T150000Z
 DTEND:20261107T164500Z
 SUMMARY:Plymouth Argyle 4-0 Alvechurch
@@ -102,7 +355,7 @@ LOCATION:Home Park\, Plymouth
 END:VEVENT
 BEGIN:VEVENT
 UID:efltrophy-20261110-plymouth-argyle-swindon-town-dia@sportcal
-DTSTAMP:20261211T112021Z
+DTSTAMP:20261213T145109Z
 DTSTART;VALUE=DATE:20261110
 DTEND;VALUE=DATE:20261111
 SUMMARY:PLYMOUTH | EFL Trophy | Faza e grupeve - Seksioni jugor | 🏟️ |
@@ -112,7 +365,7 @@ DESCRIPTION:Fillimi: 20:00 (Europe/Madrid) · EFL Trophy\nStadiumi: Home Pa
 END:VEVENT
 BEGIN:VEVENT
 UID:efltrophy-20261110-plymouth-argyle-swindon-town@sportcal
-DTSTAMP:20261211T112021Z
+DTSTAMP:20261213T145109Z
 DTSTART:20261110T190000Z
 DTEND:20261110T204500Z
 SUMMARY:Plymouth Argyle 2-1 Swindon Town
@@ -120,8 +373,81 @@ DESCRIPTION:EFL Trophy
 LOCATION:Home Park\, Plymouth
 END:VEVENT
 BEGIN:VEVENT
+UID:leagueone-20261114-sheffield-wednesday-plymouth-argyle-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20261114
+DTEND;VALUE=DATE:20261115
+SUMMARY:PLYMOUTH | League One | J15 | ✈️ | Sheffield Wednesday 🇬🇧
+DESCRIPTION:Fillimi: 16:00 (Europe/Madrid) · EFL League One\nStadiumi: Hil
+ lsborough
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20261114-sheffield-wednesday-plymouth-argyle@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20261114T150000Z
+DTEND:20261114T164500Z
+SUMMARY:Sheffield Wednesday 3-0 Plymouth Argyle
+DESCRIPTION:EFL League One
+LOCATION:Hillsborough
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20261121-plymouth-argyle-peterborough-united-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20261121
+DTEND;VALUE=DATE:20261122
+SUMMARY:PLYMOUTH | League One | J16 | 🏟️ | Peterborough United 🇬
+ 🇧
+DESCRIPTION:Fillimi: 16:00 (Europe/Madrid) · EFL League One\nStadiumi: Hom
+ e Park
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20261121-plymouth-argyle-peterborough-united@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20261121T150000Z
+DTEND:20261121T164500Z
+SUMMARY:Plymouth Argyle 0-2 Peterborough United
+DESCRIPTION:EFL League One
+LOCATION:Home Park
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20261128-wigan-athletic-plymouth-argyle-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:PLYMOUTH | League One | J17 | ✈️ | Wigan Athletic 🇬🇧
+DESCRIPTION:Fillimi: 16:00 (Europe/Madrid) · EFL League One\nStadiumi: The
+  Brick Community Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20261128-wigan-athletic-plymouth-argyle@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20261128T150000Z
+DTEND:20261128T164500Z
+SUMMARY:Wigan Athletic 1-1 Plymouth Argyle
+DESCRIPTION:EFL League One
+LOCATION:The Brick Community Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20261201-plymouth-argyle-bromley-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:PLYMOUTH | League One | J18 | 🏟️ | Bromley 🇬🇧
+DESCRIPTION:Fillimi: 20:45 (Europe/Madrid) · EFL League One\nStadiumi: Hom
+ e Park
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20261201-plymouth-argyle-bromley@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20261201T194500Z
+DTEND:20261201T213000Z
+SUMMARY:Plymouth Argyle 2-2 Bromley
+DESCRIPTION:EFL League One
+LOCATION:Home Park
+END:VEVENT
+BEGIN:VEVENT
 UID:facup-20261206-crewe-alexandra-plymouth-argyle-dia@sportcal
-DTSTAMP:20261211T112020Z
+DTSTAMP:20261213T145109Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:PLYMOUTH | FA Cup | Raundi i dytë | ✈️ | Crewe Alexandra 🇬
@@ -131,7 +457,7 @@ DESCRIPTION:Fillimi: 16:15 (Europe/Madrid) · FA Cup\nStadiumi: Gresty Road
 END:VEVENT
 BEGIN:VEVENT
 UID:facup-20261206-crewe-alexandra-plymouth-argyle@sportcal
-DTSTAMP:20261211T112020Z
+DTSTAMP:20261213T145109Z
 DTSTART:20261206T151500Z
 DTEND:20261206T170000Z
 SUMMARY:Crewe Alexandra 3-2 Plymouth Argyle
@@ -140,7 +466,7 @@ LOCATION:Gresty Road\, Crewe
 END:VEVENT
 BEGIN:VEVENT
 UID:efltrophy-20261209-plymouth-argyle-peterborough-united-dia@sportcal
-DTSTAMP:20261211T112021Z
+DTSTAMP:20261213T145109Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
 SUMMARY:PLYMOUTH | EFL Trophy | 1/16 e finales - Seksioni jugor | 🏟️ |
@@ -150,11 +476,516 @@ DESCRIPTION:Fillimi: 20:00 (Europe/Madrid) · EFL Trophy\nStadiumi: Home Pa
 END:VEVENT
 BEGIN:VEVENT
 UID:efltrophy-20261209-plymouth-argyle-peterborough-united@sportcal
-DTSTAMP:20261211T112021Z
+DTSTAMP:20261213T145109Z
 DTSTART:20261209T190000Z
 DTEND:20261209T204500Z
 SUMMARY:Plymouth Argyle 3-3 Peterborough United
 DESCRIPTION:EFL Trophy
 LOCATION:Home Park\, Plymouth
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20261212-notts-county-plymouth-argyle-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:PLYMOUTH | League One | J19 | ✈️ | Notts County 🇬🇧
+DESCRIPTION:Fillimi: 16:00 (Europe/Madrid) · EFL League One\nStadiumi: Mea
+ dow Lane
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20261212-notts-county-plymouth-argyle@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20261212T150000Z
+DTEND:20261212T164500Z
+SUMMARY:Notts County 1-0 Plymouth Argyle
+DESCRIPTION:EFL League One
+LOCATION:Meadow Lane
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20261219-plymouth-argyle-mansfield-town-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:PLYMOUTH | League One | J20 | 🏟️ | Mansfield Town 🇬🇧
+DESCRIPTION:Fillimi: 16:00 (Europe/Madrid) · EFL League One\nStadiumi: Hom
+ e Park
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20261219-plymouth-argyle-mansfield-town@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20261219T150000Z
+DTEND:20261219T164500Z
+SUMMARY:Plymouth Argyle - Mansfield Town
+DESCRIPTION:EFL League One
+LOCATION:Home Park
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20261226-oxford-united-plymouth-argyle-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:PLYMOUTH | League One | J21 | ✈️ | Oxford United 🇬🇧
+DESCRIPTION:Fillimi: 16:00 (Europe/Madrid) · EFL League One\nStadiumi: The
+  Kassam Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20261226-oxford-united-plymouth-argyle@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20261226T150000Z
+DTEND:20261226T164500Z
+SUMMARY:Oxford United - Plymouth Argyle
+DESCRIPTION:EFL League One
+LOCATION:The Kassam Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20261229-plymouth-argyle-milton-keynes-dons-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+SUMMARY:PLYMOUTH | League One | J22 | 🏟️ | Milton Keynes Dons 🇬🇧
+DESCRIPTION:Fillimi: 20:45 (Europe/Madrid) · EFL League One\nStadiumi: Hom
+ e Park
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20261229-plymouth-argyle-milton-keynes-dons@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20261229T194500Z
+DTEND:20261229T213000Z
+SUMMARY:Plymouth Argyle - Milton Keynes Dons
+DESCRIPTION:EFL League One
+LOCATION:Home Park
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20270102-plymouth-argyle-luton-town-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:PLYMOUTH | League One | J23 | 🏟️ | Luton Town 🇬🇧
+DESCRIPTION:Fillimi: 16:00 (Europe/Madrid) · EFL League One\nStadiumi: Hom
+ e Park
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20270102-plymouth-argyle-luton-town@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20270102T150000Z
+DTEND:20270102T164500Z
+SUMMARY:Plymouth Argyle - Luton Town
+DESCRIPTION:EFL League One
+LOCATION:Home Park
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20270109-mansfield-town-plymouth-argyle-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:PLYMOUTH | League One | J24 | ✈️ | Mansfield Town 🇬🇧
+DESCRIPTION:Fillimi: 16:00 (Europe/Madrid) · EFL League One\nStadiumi: One
+  Call Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20270109-mansfield-town-plymouth-argyle@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20270109T150000Z
+DTEND:20270109T164500Z
+SUMMARY:Mansfield Town - Plymouth Argyle
+DESCRIPTION:EFL League One
+LOCATION:One Call Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20270116-huddersfield-town-plymouth-argyle-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:PLYMOUTH | League One | J25 | ✈️ | Huddersfield Town 🇬🇧
+DESCRIPTION:Fillimi: 16:00 (Europe/Madrid) · EFL League One\nStadiumi: Acc
+ u Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20270116-huddersfield-town-plymouth-argyle@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20270116T150000Z
+DTEND:20270116T164500Z
+SUMMARY:Huddersfield Town - Plymouth Argyle
+DESCRIPTION:EFL League One
+LOCATION:Accu Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20270119-plymouth-argyle-stevenage-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+SUMMARY:PLYMOUTH | League One | J26 | 🏟️ | Stevenage 🇬🇧
+DESCRIPTION:Fillimi: 20:45 (Europe/Madrid) · EFL League One\nStadiumi: Hom
+ e Park
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20270119-plymouth-argyle-stevenage@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20270119T194500Z
+DTEND:20270119T213000Z
+SUMMARY:Plymouth Argyle - Stevenage
+DESCRIPTION:EFL League One
+LOCATION:Home Park
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20270125-plymouth-argyle-cambridge-united-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
+SUMMARY:PLYMOUTH | League One | J27 | 🏟️ | Cambridge United 🇬🇧
+DESCRIPTION:Fillimi: 21:00 (Europe/Madrid) · EFL League One\nStadiumi: Hom
+ e Park
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20270125-plymouth-argyle-cambridge-united@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20270125T200000Z
+DTEND:20270125T214500Z
+SUMMARY:Plymouth Argyle - Cambridge United
+DESCRIPTION:EFL League One
+LOCATION:Home Park
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20270130-reading-plymouth-argyle-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:PLYMOUTH | League One | J28 | ✈️ | Reading 🇬🇧
+DESCRIPTION:Fillimi: 16:00 (Europe/Madrid) · EFL League One\nStadiumi: Sel
+ ect Car Leasing Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20270130-reading-plymouth-argyle@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20270130T150000Z
+DTEND:20270130T164500Z
+SUMMARY:Reading - Plymouth Argyle
+DESCRIPTION:EFL League One
+LOCATION:Select Car Leasing Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20270206-bradford-city-plymouth-argyle-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:PLYMOUTH | League One | J29 | ✈️ | Bradford City 🇬🇧
+DESCRIPTION:Fillimi: 16:00 (Europe/Madrid) · EFL League One\nStadiumi: Mba
+ nq Valley Parade
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20270206-bradford-city-plymouth-argyle@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20270206T150000Z
+DTEND:20270206T164500Z
+SUMMARY:Bradford City - Plymouth Argyle
+DESCRIPTION:EFL League One
+LOCATION:Mbanq Valley Parade
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20270210-plymouth-argyle-leicester-city-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270211
+SUMMARY:PLYMOUTH | League One | J30 | 🏟️ | Leicester City 🇬🇧
+DESCRIPTION:Fillimi: 21:00 (Europe/Madrid) · EFL League One\nStadiumi: Hom
+ e Park
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20270210-plymouth-argyle-leicester-city@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20270210T200000Z
+DTEND:20270210T214500Z
+SUMMARY:Plymouth Argyle - Leicester City
+DESCRIPTION:EFL League One
+LOCATION:Home Park
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20270213-plymouth-argyle-doncaster-rovers-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270214
+SUMMARY:PLYMOUTH | League One | J31 | 🏟️ | Doncaster Rovers 🇬🇧
+DESCRIPTION:Fillimi: 16:00 (Europe/Madrid) · EFL League One\nStadiumi: Hom
+ e Park
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20270213-plymouth-argyle-doncaster-rovers@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20270213T150000Z
+DTEND:20270213T164500Z
+SUMMARY:Plymouth Argyle - Doncaster Rovers
+DESCRIPTION:EFL League One
+LOCATION:Home Park
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20270220-barnsley-plymouth-argyle-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+SUMMARY:PLYMOUTH | League One | J32 | ✈️ | Barnsley 🇬🇧
+DESCRIPTION:Fillimi: 16:00 (Europe/Madrid) · EFL League One\nStadiumi: Oak
+ well
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20270220-barnsley-plymouth-argyle@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20270220T150000Z
+DTEND:20270220T164500Z
+SUMMARY:Barnsley - Plymouth Argyle
+DESCRIPTION:EFL League One
+LOCATION:Oakwell
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20270227-plymouth-argyle-sheffield-wednesday-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270228
+SUMMARY:PLYMOUTH | League One | J33 | 🏟️ | Sheffield Wednesday 🇬
+ 🇧
+DESCRIPTION:Fillimi: 16:00 (Europe/Madrid) · EFL League One\nStadiumi: Hom
+ e Park
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20270227-plymouth-argyle-sheffield-wednesday@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20270227T150000Z
+DTEND:20270227T164500Z
+SUMMARY:Plymouth Argyle - Sheffield Wednesday
+DESCRIPTION:EFL League One
+LOCATION:Home Park
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20270306-stockport-county-plymouth-argyle-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270307
+SUMMARY:PLYMOUTH | League One | J34 | ✈️ | Stockport County 🇬🇧
+DESCRIPTION:Fillimi: 16:00 (Europe/Madrid) · EFL League One\nStadiumi: Edg
+ eley Park
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20270306-stockport-county-plymouth-argyle@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20270306T150000Z
+DTEND:20270306T164500Z
+SUMMARY:Stockport County - Plymouth Argyle
+DESCRIPTION:EFL League One
+LOCATION:Edgeley Park
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20270313-plymouth-argyle-wycombe-wanderers-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270314
+SUMMARY:PLYMOUTH | League One | J35 | 🏟️ | Wycombe Wanderers 🇬🇧
+DESCRIPTION:Fillimi: 16:00 (Europe/Madrid) · EFL League One\nStadiumi: Hom
+ e Park
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20270313-plymouth-argyle-wycombe-wanderers@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20270313T150000Z
+DTEND:20270313T164500Z
+SUMMARY:Plymouth Argyle - Wycombe Wanderers
+DESCRIPTION:EFL League One
+LOCATION:Home Park
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20270320-peterborough-united-plymouth-argyle-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+SUMMARY:PLYMOUTH | League One | J36 | ✈️ | Peterborough United 🇬🇧
+DESCRIPTION:Fillimi: 16:00 (Europe/Madrid) · EFL League One\nStadiumi: Wes
+ ton Homes Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20270320-peterborough-united-plymouth-argyle@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20270320T150000Z
+DTEND:20270320T164500Z
+SUMMARY:Peterborough United - Plymouth Argyle
+DESCRIPTION:EFL League One
+LOCATION:Weston Homes Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20270326-luton-town-plymouth-argyle-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270327
+SUMMARY:PLYMOUTH | League One | J37 | ✈️ | Luton Town 🇬🇧
+DESCRIPTION:Fillimi: 16:00 (Europe/Madrid) · EFL League One\nStadiumi: Ken
+ ilworth Road
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20270326-luton-town-plymouth-argyle@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20270326T150000Z
+DTEND:20270326T164500Z
+SUMMARY:Luton Town - Plymouth Argyle
+DESCRIPTION:EFL League One
+LOCATION:Kenilworth Road
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20270329-plymouth-argyle-notts-county-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20270329
+DTEND;VALUE=DATE:20270330
+SUMMARY:PLYMOUTH | League One | J38 | 🏟️ | Notts County 🇬🇧
+DESCRIPTION:Fillimi: 16:00 (Europe/Madrid) · EFL League One\nStadiumi: Hom
+ e Park
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20270329-plymouth-argyle-notts-county@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20270329T140000Z
+DTEND:20270329T154500Z
+SUMMARY:Plymouth Argyle - Notts County
+DESCRIPTION:EFL League One
+LOCATION:Home Park
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20270403-milton-keynes-dons-plymouth-argyle-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20270403
+DTEND;VALUE=DATE:20270404
+SUMMARY:PLYMOUTH | League One | J39 | ✈️ | Milton Keynes Dons 🇬🇧
+DESCRIPTION:Fillimi: 16:00 (Europe/Madrid) · EFL League One\nStadiumi: Sta
+ dium MK
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20270403-milton-keynes-dons-plymouth-argyle@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20270403T140000Z
+DTEND:20270403T154500Z
+SUMMARY:Milton Keynes Dons - Plymouth Argyle
+DESCRIPTION:EFL League One
+LOCATION:Stadium MK
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20270410-plymouth-argyle-oxford-united-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20270410
+DTEND;VALUE=DATE:20270411
+SUMMARY:PLYMOUTH | League One | J40 | 🏟️ | Oxford United 🇬🇧
+DESCRIPTION:Fillimi: 16:00 (Europe/Madrid) · EFL League One\nStadiumi: Hom
+ e Park
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20270410-plymouth-argyle-oxford-united@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20270410T140000Z
+DTEND:20270410T154500Z
+SUMMARY:Plymouth Argyle - Oxford United
+DESCRIPTION:EFL League One
+LOCATION:Home Park
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20270413-burton-albion-plymouth-argyle-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20270413
+DTEND;VALUE=DATE:20270414
+SUMMARY:PLYMOUTH | League One | J41 | ✈️ | Burton Albion 🇬🇧
+DESCRIPTION:Fillimi: 20:45 (Europe/Madrid) · EFL League One\nStadiumi: Pir
+ elli Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20270413-burton-albion-plymouth-argyle@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20270413T184500Z
+DTEND:20270413T203000Z
+SUMMARY:Burton Albion - Plymouth Argyle
+DESCRIPTION:EFL League One
+LOCATION:Pirelli Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20270417-plymouth-argyle-blackpool-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20270417
+DTEND;VALUE=DATE:20270418
+SUMMARY:PLYMOUTH | League One | J42 | 🏟️ | Blackpool 🇬🇧
+DESCRIPTION:Fillimi: 16:00 (Europe/Madrid) · EFL League One\nStadiumi: Hom
+ e Park
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20270417-plymouth-argyle-blackpool@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20270417T140000Z
+DTEND:20270417T154500Z
+SUMMARY:Plymouth Argyle - Blackpool
+DESCRIPTION:EFL League One
+LOCATION:Home Park
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20270424-afc-wimbledon-plymouth-argyle-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20270424
+DTEND;VALUE=DATE:20270425
+SUMMARY:PLYMOUTH | League One | J43 | ✈️ | AFC Wimbledon 🇬🇧
+DESCRIPTION:Fillimi: 16:00 (Europe/Madrid) · EFL League One\nStadiumi: The
+  Cherry Red Records Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20270424-afc-wimbledon-plymouth-argyle@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20270424T140000Z
+DTEND:20270424T154500Z
+SUMMARY:AFC Wimbledon - Plymouth Argyle
+DESCRIPTION:EFL League One
+LOCATION:The Cherry Red Records Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20270427-plymouth-argyle-leyton-orient-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20270427
+DTEND;VALUE=DATE:20270428
+SUMMARY:PLYMOUTH | League One | J44 | 🏟️ | Leyton Orient 🇬🇧
+DESCRIPTION:Fillimi: 20:45 (Europe/Madrid) · EFL League One\nStadiumi: Hom
+ e Park
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20270427-plymouth-argyle-leyton-orient@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20270427T184500Z
+DTEND:20270427T203000Z
+SUMMARY:Plymouth Argyle - Leyton Orient
+DESCRIPTION:EFL League One
+LOCATION:Home Park
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20270501-plymouth-argyle-wigan-athletic-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:PLYMOUTH | League One | J45 | 🏟️ | Wigan Athletic 🇬🇧
+DESCRIPTION:Fillimi: 16:00 (Europe/Madrid) · EFL League One\nStadiumi: Hom
+ e Park
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20270501-plymouth-argyle-wigan-athletic@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20270501T140000Z
+DTEND:20270501T154500Z
+SUMMARY:Plymouth Argyle - Wigan Athletic
+DESCRIPTION:EFL League One
+LOCATION:Home Park
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20270508-bromley-plymouth-argyle-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20270508
+DTEND;VALUE=DATE:20270509
+SUMMARY:PLYMOUTH | League One | J46 | ✈️ | Bromley 🇬🇧
+DESCRIPTION:Fillimi: 13:30 (Europe/Madrid) · EFL League One\nStadiumi: Cop
+ perjax Community Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20270508-bromley-plymouth-argyle@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20270508T113000Z
+DTEND:20270508T131500Z
+SUMMARY:Bromley - Plymouth Argyle
+DESCRIPTION:EFL League One
+LOCATION:Copperjax Community Stadium
 END:VEVENT
 END:VCALENDAR

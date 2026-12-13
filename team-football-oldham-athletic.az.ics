@@ -4,11 +4,12 @@ PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Oldham Athletic · Totes les competicions
-X-WR-CALDESC:Totes les competicions: EFL Trophy\, FA Cup\, League Cup.
-X-SPORTCAL-COMBINED:efltrophy,facup,leaguecup
+X-WR-CALDESC:Totes les competicions: EFL Trophy\, FA Cup\, League Cup\, Lea
+ gue Two.
+X-SPORTCAL-COMBINED:efltrophy,facup,leaguecup,leaguetwo
 BEGIN:VEVENT
 UID:leaguecup-20260808-stoke-city-oldham-athletic-dia@sportcal
-DTSTAMP:20261211T112020Z
+DTSTAMP:20261213T145109Z
 DTSTART;VALUE=DATE:20260808
 DTEND;VALUE=DATE:20260809
 SUMMARY:OLDHAM | Liqa Kuboku | Birinci mərhələ - Şimal bölməsi | ✈
@@ -18,7 +19,7 @@ DESCRIPTION:Başlanğıc: 16:00 (Europe/Madrid) · Liqa Kuboku\nStadion: Be
 END:VEVENT
 BEGIN:VEVENT
 UID:leaguecup-20260808-stoke-city-oldham-athletic@sportcal
-DTSTAMP:20261211T112020Z
+DTSTAMP:20261213T145109Z
 DTSTART:20260808T140000Z
 DTEND:20260808T154500Z
 SUMMARY:Stoke City 2-0 Oldham Athletic
@@ -26,8 +27,134 @@ DESCRIPTION:Liqa Kuboku
 LOCATION:Bet365 Stadium\, Stoke-on-Trent
 END:VEVENT
 BEGIN:VEVENT
+UID:leaguetwo-20260815-oldham-athletic-port-vale-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20260815
+DTEND;VALUE=DATE:20260816
+SUMMARY:OLDHAM | League Two | T1 | 🏟️ | Port Vale 🇬🇧
+DESCRIPTION:Başlanğıc: 13:30 (Europe/Madrid) · EFL League Two\nStadion:
+  Boundary Park
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20260815-oldham-athletic-port-vale@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20260815T113000Z
+DTEND:20260815T131500Z
+SUMMARY:Oldham Athletic 2-0 Port Vale
+DESCRIPTION:EFL League Two
+LOCATION:Boundary Park
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20260822-colchester-united-oldham-athletic-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20260822
+DTEND;VALUE=DATE:20260823
+SUMMARY:OLDHAM | League Two | T2 | ✈️ | Colchester United 🇬🇧
+DESCRIPTION:Başlanğıc: 16:00 (Europe/Madrid) · EFL League Two\nStadion:
+  JobServe Community Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20260822-colchester-united-oldham-athletic@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20260822T140000Z
+DTEND:20260822T154500Z
+SUMMARY:Colchester United 2-1 Oldham Athletic
+DESCRIPTION:EFL League Two
+LOCATION:JobServe Community Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20260829-oldham-athletic-swindon-town-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20260829
+DTEND;VALUE=DATE:20260830
+SUMMARY:OLDHAM | League Two | T3 | 🏟️ | Swindon Town 🇬🇧
+DESCRIPTION:Başlanğıc: 16:00 (Europe/Madrid) · EFL League Two\nStadion:
+  Boundary Park
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20260829-oldham-athletic-swindon-town@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20260829T140000Z
+DTEND:20260829T154500Z
+SUMMARY:Oldham Athletic 3-0 Swindon Town
+DESCRIPTION:EFL League Two
+LOCATION:Boundary Park
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20260901-fleetwood-town-oldham-athletic-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20260901
+DTEND;VALUE=DATE:20260902
+SUMMARY:OLDHAM | League Two | T4 | ✈️ | Fleetwood Town 🇬🇧
+DESCRIPTION:Başlanğıc: 20:45 (Europe/Madrid) · EFL League Two\nStadion:
+  Highbury Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20260901-fleetwood-town-oldham-athletic@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20260901T184500Z
+DTEND:20260901T203000Z
+SUMMARY:Fleetwood Town 1-1 Oldham Athletic
+DESCRIPTION:EFL League Two
+LOCATION:Highbury Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20260905-tranmere-rovers-oldham-athletic-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20260905
+DTEND;VALUE=DATE:20260906
+SUMMARY:OLDHAM | League Two | T5 | ✈️ | Tranmere Rovers 🇬🇧
+DESCRIPTION:Başlanğıc: 16:00 (Europe/Madrid) · EFL League Two\nStadion:
+  Prenton Park
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20260905-tranmere-rovers-oldham-athletic@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20260905T140000Z
+DTEND:20260905T154500Z
+SUMMARY:Tranmere Rovers 2-0 Oldham Athletic
+DESCRIPTION:EFL League Two
+LOCATION:Prenton Park
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20260912-oldham-athletic-chesterfield-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20260912
+DTEND;VALUE=DATE:20260913
+SUMMARY:OLDHAM | League Two | T6 | 🏟️ | Chesterfield 🇬🇧
+DESCRIPTION:Başlanğıc: 16:00 (Europe/Madrid) · EFL League Two\nStadion:
+  Boundary Park
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20260912-oldham-athletic-chesterfield@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20260912T140000Z
+DTEND:20260912T154500Z
+SUMMARY:Oldham Athletic 1-2 Chesterfield
+DESCRIPTION:EFL League Two
+LOCATION:Boundary Park
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20260919-rochdale-oldham-athletic-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20260919
+DTEND;VALUE=DATE:20260920
+SUMMARY:OLDHAM | League Two | T7 | ✈️ | Rochdale 🇬🇧
+DESCRIPTION:Başlanğıc: 13:30 (Europe/Madrid) · EFL League Two\nStadion:
+  Crown Oil Arena
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20260919-rochdale-oldham-athletic@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20260919T113000Z
+DTEND:20260919T131500Z
+SUMMARY:Rochdale 2-0 Oldham Athletic
+DESCRIPTION:EFL League Two
+LOCATION:Crown Oil Arena
+END:VEVENT
+BEGIN:VEVENT
 UID:efltrophy-20260922-oldham-athletic-fleetwood-town-dia@sportcal
-DTSTAMP:20261211T112021Z
+DTSTAMP:20261213T145109Z
 DTSTART;VALUE=DATE:20260922
 DTEND;VALUE=DATE:20260923
 SUMMARY:OLDHAM | EFL Trophy | Qrup mərhələsi - Şimal bölməsi | 🏟
@@ -37,7 +164,7 @@ DESCRIPTION:Başlanğıc: 20:00 (Europe/Madrid) · EFL Trophy\nStadion: Bou
 END:VEVENT
 BEGIN:VEVENT
 UID:efltrophy-20260922-oldham-athletic-fleetwood-town@sportcal
-DTSTAMP:20261211T112021Z
+DTSTAMP:20261213T145109Z
 DTSTART:20260922T180000Z
 DTEND:20260922T194500Z
 SUMMARY:Oldham Athletic 1-0 Fleetwood Town
@@ -45,8 +172,44 @@ DESCRIPTION:EFL Trophy
 LOCATION:Boundary Park\, Oldham
 END:VEVENT
 BEGIN:VEVENT
+UID:leaguetwo-20260926-oldham-athletic-salford-city-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20260926
+DTEND;VALUE=DATE:20260927
+SUMMARY:OLDHAM | League Two | T8 | 🏟️ | Salford City 🇬🇧
+DESCRIPTION:Başlanğıc: 18:30 (Europe/Madrid) · EFL League Two\nStadion:
+  Boundary Park
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20260926-oldham-athletic-salford-city@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20260926T163000Z
+DTEND:20260926T181500Z
+SUMMARY:Oldham Athletic 1-4 Salford City
+DESCRIPTION:EFL League Two
+LOCATION:Boundary Park
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20261010-oldham-athletic-accrington-stanley-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20261010
+DTEND;VALUE=DATE:20261011
+SUMMARY:OLDHAM | League Two | T10 | 🏟️ | Accrington Stanley 🇬🇧
+DESCRIPTION:Başlanğıc: 13:30 (Europe/Madrid) · EFL League Two\nStadion:
+  Boundary Park
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20261010-oldham-athletic-accrington-stanley@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20261010T113000Z
+DTEND:20261010T131500Z
+SUMMARY:Oldham Athletic 0-0 Accrington Stanley
+DESCRIPTION:EFL League Two
+LOCATION:Boundary Park
+END:VEVENT
+BEGIN:VEVENT
 UID:efltrophy-20261013-oldham-athletic-leeds-united-u21-dia@sportcal
-DTSTAMP:20261211T112021Z
+DTSTAMP:20261213T145109Z
 DTSTART;VALUE=DATE:20261013
 DTEND;VALUE=DATE:20261014
 SUMMARY:OLDHAM | EFL Trophy | Qrup mərhələsi - Şimal bölməsi | 🏟
@@ -56,7 +219,7 @@ DESCRIPTION:Başlanğıc: 20:00 (Europe/Madrid) · EFL Trophy\nStadion: Bou
 END:VEVENT
 BEGIN:VEVENT
 UID:efltrophy-20261013-oldham-athletic-leeds-united-u21@sportcal
-DTSTAMP:20261211T112021Z
+DTSTAMP:20261213T145109Z
 DTSTART:20261013T180000Z
 DTEND:20261013T194500Z
 SUMMARY:Oldham Athletic 4-2 Leeds United U21
@@ -64,8 +227,98 @@ DESCRIPTION:EFL Trophy
 LOCATION:Boundary Park\, Oldham
 END:VEVENT
 BEGIN:VEVENT
+UID:leaguetwo-20261017-oldham-athletic-cheltenham-town-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20261017
+DTEND;VALUE=DATE:20261018
+SUMMARY:OLDHAM | League Two | T11 | 🏟️ | Cheltenham Town 🇬🇧
+DESCRIPTION:Başlanğıc: 16:00 (Europe/Madrid) · EFL League Two\nStadion:
+  Boundary Park
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20261017-oldham-athletic-cheltenham-town@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20261017T140000Z
+DTEND:20261017T154500Z
+SUMMARY:Oldham Athletic 4-1 Cheltenham Town
+DESCRIPTION:EFL League Two
+LOCATION:Boundary Park
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20261020-walsall-oldham-athletic-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20261020
+DTEND;VALUE=DATE:20261021
+SUMMARY:OLDHAM | League Two | T12 | ✈️ | Walsall 🇬🇧
+DESCRIPTION:Başlanğıc: 20:45 (Europe/Madrid) · EFL League Two\nStadion:
+  Pallet-Track Bescot Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20261020-walsall-oldham-athletic@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20261020T184500Z
+DTEND:20261020T203000Z
+SUMMARY:Walsall 3-0 Oldham Athletic
+DESCRIPTION:EFL League Two
+LOCATION:Pallet-Track Bescot Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20261024-barnet-oldham-athletic-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20261024
+DTEND;VALUE=DATE:20261025
+SUMMARY:OLDHAM | League Two | T13 | ✈️ | Barnet 🇬🇧
+DESCRIPTION:Başlanğıc: 16:00 (Europe/Madrid) · EFL League Two\nStadion:
+  The Hive Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20261024-barnet-oldham-athletic@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20261024T140000Z
+DTEND:20261024T154500Z
+SUMMARY:Barnet 1-1 Oldham Athletic
+DESCRIPTION:EFL League Two
+LOCATION:The Hive Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20261031-oldham-athletic-crawley-town-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20261031
+DTEND;VALUE=DATE:20261101
+SUMMARY:OLDHAM | League Two | T14 | 🏟️ | Crawley Town 🇬🇧
+DESCRIPTION:Başlanğıc: 16:00 (Europe/Madrid) · EFL League Two\nStadion:
+  Boundary Park
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20261031-oldham-athletic-crawley-town@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20261031T150000Z
+DTEND:20261031T164500Z
+SUMMARY:Oldham Athletic 0-1 Crawley Town
+DESCRIPTION:EFL League Two
+LOCATION:Boundary Park
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20261103-northampton-town-oldham-athletic-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20261103
+DTEND;VALUE=DATE:20261104
+SUMMARY:OLDHAM | League Two | T9 | ✈️ | Northampton Town 🇬🇧
+DESCRIPTION:Başlanğıc: 20:45 (Europe/Madrid) · EFL League Two\nStadion:
+  Sixfields Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20261103-northampton-town-oldham-athletic@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20261103T194500Z
+DTEND:20261103T213000Z
+SUMMARY:Northampton Town 0-1 Oldham Athletic
+DESCRIPTION:EFL League Two
+LOCATION:Sixfields Stadium
+END:VEVENT
+BEGIN:VEVENT
 UID:facup-20261108-oldham-athletic-sheffield-wednesday-dia@sportcal
-DTSTAMP:20261211T112020Z
+DTSTAMP:20261213T145109Z
 DTSTART;VALUE=DATE:20261108
 DTEND;VALUE=DATE:20261109
 SUMMARY:OLDHAM | FA Cup | Birinci mərhələ | 🏟️ | Sheffield Wednesda
@@ -75,7 +328,7 @@ DESCRIPTION:Başlanğıc: 18:15 (Europe/Madrid) · FA Cup\nStadion: Boundar
 END:VEVENT
 BEGIN:VEVENT
 UID:facup-20261108-oldham-athletic-sheffield-wednesday@sportcal
-DTSTAMP:20261211T112020Z
+DTSTAMP:20261213T145109Z
 DTSTART:20261108T171500Z
 DTEND:20261108T190000Z
 SUMMARY:Oldham Athletic 2-1 Sheffield Wednesday
@@ -84,7 +337,7 @@ LOCATION:Boundary Park\, Oldham
 END:VEVENT
 BEGIN:VEVENT
 UID:efltrophy-20261111-barnsley-oldham-athletic-dia@sportcal
-DTSTAMP:20261211T112021Z
+DTSTAMP:20261213T145109Z
 DTSTART;VALUE=DATE:20261111
 DTEND;VALUE=DATE:20261112
 SUMMARY:OLDHAM | EFL Trophy | Qrup mərhələsi - Şimal bölməsi | ✈️
@@ -94,7 +347,7 @@ DESCRIPTION:Başlanğıc: 20:00 (Europe/Madrid) · EFL Trophy\nStadion: Oak
 END:VEVENT
 BEGIN:VEVENT
 UID:efltrophy-20261111-barnsley-oldham-athletic@sportcal
-DTSTAMP:20261211T112021Z
+DTSTAMP:20261213T145109Z
 DTSTART:20261111T190000Z
 DTEND:20261111T204500Z
 SUMMARY:Barnsley 5-2 Oldham Athletic
@@ -102,8 +355,80 @@ DESCRIPTION:EFL Trophy
 LOCATION:Oakwell\, Barnsley
 END:VEVENT
 BEGIN:VEVENT
+UID:leaguetwo-20261114-shrewsbury-town-oldham-athletic-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20261114
+DTEND;VALUE=DATE:20261115
+SUMMARY:OLDHAM | League Two | T15 | ✈️ | Shrewsbury Town 🇬🇧
+DESCRIPTION:Başlanğıc: 16:00 (Europe/Madrid) · EFL League Two\nStadion:
+  The Croud Meadow
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20261114-shrewsbury-town-oldham-athletic@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20261114T150000Z
+DTEND:20261114T164500Z
+SUMMARY:Shrewsbury Town 2-1 Oldham Athletic
+DESCRIPTION:EFL League Two
+LOCATION:The Croud Meadow
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20261121-oldham-athletic-exeter-city-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20261121
+DTEND;VALUE=DATE:20261122
+SUMMARY:OLDHAM | League Two | T16 | 🏟️ | Exeter City 🇬🇧
+DESCRIPTION:Başlanğıc: 16:00 (Europe/Madrid) · EFL League Two\nStadion:
+  Boundary Park
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20261121-oldham-athletic-exeter-city@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20261121T150000Z
+DTEND:20261121T164500Z
+SUMMARY:Oldham Athletic 1-1 Exeter City
+DESCRIPTION:EFL League Two
+LOCATION:Boundary Park
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20261128-rotherham-united-oldham-athletic-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:OLDHAM | League Two | T17 | ✈️ | Rotherham United 🇬🇧
+DESCRIPTION:Başlanğıc: 16:00 (Europe/Madrid) · EFL League Two\nStadion:
+  AESSEAL New York Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20261128-rotherham-united-oldham-athletic@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20261128T150000Z
+DTEND:20261128T164500Z
+SUMMARY:Rotherham United 5-0 Oldham Athletic
+DESCRIPTION:EFL League Two
+LOCATION:AESSEAL New York Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20261201-oldham-athletic-bristol-rovers-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:OLDHAM | League Two | T18 | 🏟️ | Bristol Rovers 🇬🇧
+DESCRIPTION:Başlanğıc: 20:45 (Europe/Madrid) · EFL League Two\nStadion:
+  Boundary Park
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20261201-oldham-athletic-bristol-rovers@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20261201T194500Z
+DTEND:20261201T213000Z
+SUMMARY:Oldham Athletic 0-0 Bristol Rovers
+DESCRIPTION:EFL League Two
+LOCATION:Boundary Park
+END:VEVENT
+BEGIN:VEVENT
 UID:facup-20261205-grimsby-town-oldham-athletic-dia@sportcal
-DTSTAMP:20261211T112020Z
+DTSTAMP:20261213T145109Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:OLDHAM | FA Cup | Ikinci mərhələ | ✈️ | Grimsby Town 🇬
@@ -113,7 +438,7 @@ DESCRIPTION:Başlanğıc: 16:00 (Europe/Madrid) · FA Cup\nStadion: Blundel
 END:VEVENT
 BEGIN:VEVENT
 UID:facup-20261205-grimsby-town-oldham-athletic@sportcal
-DTSTAMP:20261211T112020Z
+DTSTAMP:20261213T145109Z
 DTSTART:20261205T150000Z
 DTEND:20261205T164500Z
 SUMMARY:Grimsby Town 3-2 Oldham Athletic
@@ -122,7 +447,7 @@ LOCATION:Blundell Park\, Cleethorpes
 END:VEVENT
 BEGIN:VEVENT
 UID:efltrophy-20261208-chesterfield-oldham-athletic-dia@sportcal
-DTSTAMP:20261211T112021Z
+DTSTAMP:20261213T145109Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:OLDHAM | EFL Trophy | 1/16 final - Şimal bölməsi | ✈️ | Ches
@@ -132,11 +457,515 @@ DESCRIPTION:Başlanğıc: 20:00 (Europe/Madrid) · EFL Trophy\nStadion: SMH
 END:VEVENT
 BEGIN:VEVENT
 UID:efltrophy-20261208-chesterfield-oldham-athletic@sportcal
-DTSTAMP:20261211T112021Z
+DTSTAMP:20261213T145109Z
 DTSTART:20261208T190000Z
 DTEND:20261208T204500Z
 SUMMARY:Chesterfield 0-1 Oldham Athletic
 DESCRIPTION:EFL Trophy
 LOCATION:SMH Group Stadium\, Chesterfield
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20261212-oldham-athletic-gillingham-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:OLDHAM | League Two | T19 | 🏟️ | Gillingham 🇬🇧
+DESCRIPTION:Başlanğıc: 16:00 (Europe/Madrid) · EFL League Two\nStadion:
+  Boundary Park
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20261212-oldham-athletic-gillingham@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20261212T150000Z
+DTEND:20261212T164500Z
+SUMMARY:Oldham Athletic 3-1 Gillingham
+DESCRIPTION:EFL League Two
+LOCATION:Boundary Park
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20261219-newport-county-oldham-athletic-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:OLDHAM | League Two | T20 | ✈️ | Newport County 🇬🇧
+DESCRIPTION:Başlanğıc: 16:00 (Europe/Madrid) · EFL League Two\nStadion:
+  Rodney Parade
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20261219-newport-county-oldham-athletic@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20261219T150000Z
+DTEND:20261219T164500Z
+SUMMARY:Newport County - Oldham Athletic
+DESCRIPTION:EFL League Two
+LOCATION:Rodney Parade
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20261226-oldham-athletic-york-city-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:OLDHAM | League Two | T21 | 🏟️ | York City 🇬🇧
+DESCRIPTION:Başlanğıc: 16:00 (Europe/Madrid) · EFL League Two\nStadion:
+  Boundary Park
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20261226-oldham-athletic-york-city@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20261226T150000Z
+DTEND:20261226T164500Z
+SUMMARY:Oldham Athletic - York City
+DESCRIPTION:EFL League Two
+LOCATION:Boundary Park
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20261229-grimsby-town-oldham-athletic-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+SUMMARY:OLDHAM | League Two | T22 | ✈️ | Grimsby Town 🇬🇧
+DESCRIPTION:Başlanğıc: 20:45 (Europe/Madrid) · EFL League Two\nStadion:
+  Blundell Park
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20261229-grimsby-town-oldham-athletic@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20261229T194500Z
+DTEND:20261229T213000Z
+SUMMARY:Grimsby Town - Oldham Athletic
+DESCRIPTION:EFL League Two
+LOCATION:Blundell Park
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20270101-crewe-alexandra-oldham-athletic-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:OLDHAM | League Two | T23 | ✈️ | Crewe Alexandra 🇬🇧
+DESCRIPTION:Başlanğıc: 16:00 (Europe/Madrid) · EFL League Two\nStadion:
+  Mornflake Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20270101-crewe-alexandra-oldham-athletic@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20270101T150000Z
+DTEND:20270101T164500Z
+SUMMARY:Crewe Alexandra - Oldham Athletic
+DESCRIPTION:EFL League Two
+LOCATION:Mornflake Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20270109-oldham-athletic-newport-county-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:OLDHAM | League Two | T24 | 🏟️ | Newport County 🇬🇧
+DESCRIPTION:Başlanğıc: 16:00 (Europe/Madrid) · EFL League Two\nStadion:
+  Boundary Park
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20270109-oldham-athletic-newport-county@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20270109T150000Z
+DTEND:20270109T164500Z
+SUMMARY:Oldham Athletic - Newport County
+DESCRIPTION:EFL League Two
+LOCATION:Boundary Park
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20270116-cheltenham-town-oldham-athletic-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:OLDHAM | League Two | T25 | ✈️ | Cheltenham Town 🇬🇧
+DESCRIPTION:Başlanğıc: 16:00 (Europe/Madrid) · EFL League Two\nStadion:
+  EV Charger Points Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20270116-cheltenham-town-oldham-athletic@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20270116T150000Z
+DTEND:20270116T164500Z
+SUMMARY:Cheltenham Town - Oldham Athletic
+DESCRIPTION:EFL League Two
+LOCATION:EV Charger Points Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20270119-oldham-athletic-walsall-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+SUMMARY:OLDHAM | League Two | T26 | 🏟️ | Walsall 🇬🇧
+DESCRIPTION:Başlanğıc: 20:45 (Europe/Madrid) · EFL League Two\nStadion:
+  Boundary Park
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20270119-oldham-athletic-walsall@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20270119T194500Z
+DTEND:20270119T213000Z
+SUMMARY:Oldham Athletic - Walsall
+DESCRIPTION:EFL League Two
+LOCATION:Boundary Park
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20270123-oldham-athletic-barnet-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:OLDHAM | League Two | T27 | 🏟️ | Barnet 🇬🇧
+DESCRIPTION:Başlanğıc: 16:00 (Europe/Madrid) · EFL League Two\nStadion:
+  Boundary Park
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20270123-oldham-athletic-barnet@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20270123T150000Z
+DTEND:20270123T164500Z
+SUMMARY:Oldham Athletic - Barnet
+DESCRIPTION:EFL League Two
+LOCATION:Boundary Park
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20270130-crawley-town-oldham-athletic-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:OLDHAM | League Two | T28 | ✈️ | Crawley Town 🇬🇧
+DESCRIPTION:Başlanğıc: 16:00 (Europe/Madrid) · EFL League Two\nStadion:
+  Broadfield Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20270130-crawley-town-oldham-athletic@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20270130T150000Z
+DTEND:20270130T164500Z
+SUMMARY:Crawley Town - Oldham Athletic
+DESCRIPTION:EFL League Two
+LOCATION:Broadfield Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20270206-swindon-town-oldham-athletic-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:OLDHAM | League Two | T29 | ✈️ | Swindon Town 🇬🇧
+DESCRIPTION:Başlanğıc: 16:00 (Europe/Madrid) · EFL League Two\nStadion:
+  The Nigel Eady County Ground
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20270206-swindon-town-oldham-athletic@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20270206T150000Z
+DTEND:20270206T164500Z
+SUMMARY:Swindon Town - Oldham Athletic
+DESCRIPTION:EFL League Two
+LOCATION:The Nigel Eady County Ground
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20270209-oldham-athletic-fleetwood-town-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270210
+SUMMARY:OLDHAM | League Two | T30 | 🏟️ | Fleetwood Town 🇬🇧
+DESCRIPTION:Başlanğıc: 20:45 (Europe/Madrid) · EFL League Two\nStadion:
+  Boundary Park
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20270209-oldham-athletic-fleetwood-town@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20270209T194500Z
+DTEND:20270209T213000Z
+SUMMARY:Oldham Athletic - Fleetwood Town
+DESCRIPTION:EFL League Two
+LOCATION:Boundary Park
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20270213-oldham-athletic-tranmere-rovers-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270214
+SUMMARY:OLDHAM | League Two | T31 | 🏟️ | Tranmere Rovers 🇬🇧
+DESCRIPTION:Başlanğıc: 13:30 (Europe/Madrid) · EFL League Two\nStadion:
+  Boundary Park
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20270213-oldham-athletic-tranmere-rovers@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20270213T123000Z
+DTEND:20270213T141500Z
+SUMMARY:Oldham Athletic - Tranmere Rovers
+DESCRIPTION:EFL League Two
+LOCATION:Boundary Park
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20270220-chesterfield-oldham-athletic-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+SUMMARY:OLDHAM | League Two | T32 | ✈️ | Chesterfield 🇬🇧
+DESCRIPTION:Başlanğıc: 16:00 (Europe/Madrid) · EFL League Two\nStadion:
+  SMH Group Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20270220-chesterfield-oldham-athletic@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20270220T150000Z
+DTEND:20270220T164500Z
+SUMMARY:Chesterfield - Oldham Athletic
+DESCRIPTION:EFL League Two
+LOCATION:SMH Group Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20270227-oldham-athletic-shrewsbury-town-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270228
+SUMMARY:OLDHAM | League Two | T33 | 🏟️ | Shrewsbury Town 🇬🇧
+DESCRIPTION:Başlanğıc: 16:00 (Europe/Madrid) · EFL League Two\nStadion:
+  Boundary Park
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20270227-oldham-athletic-shrewsbury-town@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20270227T150000Z
+DTEND:20270227T164500Z
+SUMMARY:Oldham Athletic - Shrewsbury Town
+DESCRIPTION:EFL League Two
+LOCATION:Boundary Park
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20270306-port-vale-oldham-athletic-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270307
+SUMMARY:OLDHAM | League Two | T34 | ✈️ | Port Vale 🇬🇧
+DESCRIPTION:Başlanğıc: 16:00 (Europe/Madrid) · EFL League Two\nStadion:
+  Vale Park
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20270306-port-vale-oldham-athletic@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20270306T150000Z
+DTEND:20270306T164500Z
+SUMMARY:Port Vale - Oldham Athletic
+DESCRIPTION:EFL League Two
+LOCATION:Vale Park
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20270313-oldham-athletic-colchester-united-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270314
+SUMMARY:OLDHAM | League Two | T35 | 🏟️ | Colchester United 🇬🇧
+DESCRIPTION:Başlanğıc: 16:00 (Europe/Madrid) · EFL League Two\nStadion:
+  Boundary Park
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20270313-oldham-athletic-colchester-united@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20270313T150000Z
+DTEND:20270313T164500Z
+SUMMARY:Oldham Athletic - Colchester United
+DESCRIPTION:EFL League Two
+LOCATION:Boundary Park
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20270320-exeter-city-oldham-athletic-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+SUMMARY:OLDHAM | League Two | T36 | ✈️ | Exeter City 🇬🇧
+DESCRIPTION:Başlanğıc: 16:00 (Europe/Madrid) · EFL League Two\nStadion:
+  St James Park
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20270320-exeter-city-oldham-athletic@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20270320T150000Z
+DTEND:20270320T164500Z
+SUMMARY:Exeter City - Oldham Athletic
+DESCRIPTION:EFL League Two
+LOCATION:St James Park
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20270326-oldham-athletic-crewe-alexandra-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270327
+SUMMARY:OLDHAM | League Two | T37 | 🏟️ | Crewe Alexandra 🇬🇧
+DESCRIPTION:Başlanğıc: 16:00 (Europe/Madrid) · EFL League Two\nStadion:
+  Boundary Park
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20270326-oldham-athletic-crewe-alexandra@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20270326T150000Z
+DTEND:20270326T164500Z
+SUMMARY:Oldham Athletic - Crewe Alexandra
+DESCRIPTION:EFL League Two
+LOCATION:Boundary Park
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20270329-york-city-oldham-athletic-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20270329
+DTEND;VALUE=DATE:20270330
+SUMMARY:OLDHAM | League Two | T38 | ✈️ | York City 🇬🇧
+DESCRIPTION:Başlanğıc: 16:00 (Europe/Madrid) · EFL League Two\nStadion:
+  LNER Community Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20270329-york-city-oldham-athletic@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20270329T140000Z
+DTEND:20270329T154500Z
+SUMMARY:York City - Oldham Athletic
+DESCRIPTION:EFL League Two
+LOCATION:LNER Community Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20270403-oldham-athletic-grimsby-town-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20270403
+DTEND;VALUE=DATE:20270404
+SUMMARY:OLDHAM | League Two | T39 | 🏟️ | Grimsby Town 🇬🇧
+DESCRIPTION:Başlanğıc: 16:00 (Europe/Madrid) · EFL League Two\nStadion:
+  Boundary Park
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20270403-oldham-athletic-grimsby-town@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20270403T140000Z
+DTEND:20270403T154500Z
+SUMMARY:Oldham Athletic - Grimsby Town
+DESCRIPTION:EFL League Two
+LOCATION:Boundary Park
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20270410-gillingham-oldham-athletic-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20270410
+DTEND;VALUE=DATE:20270411
+SUMMARY:OLDHAM | League Two | T40 | ✈️ | Gillingham 🇬🇧
+DESCRIPTION:Başlanğıc: 16:00 (Europe/Madrid) · EFL League Two\nStadion:
+  Priestfield Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20270410-gillingham-oldham-athletic@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20270410T140000Z
+DTEND:20270410T154500Z
+SUMMARY:Gillingham - Oldham Athletic
+DESCRIPTION:EFL League Two
+LOCATION:Priestfield Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20270413-accrington-stanley-oldham-athletic-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20270413
+DTEND;VALUE=DATE:20270414
+SUMMARY:OLDHAM | League Two | T41 | ✈️ | Accrington Stanley 🇬🇧
+DESCRIPTION:Başlanğıc: 20:45 (Europe/Madrid) · EFL League Two\nStadion:
+  Wham Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20270413-accrington-stanley-oldham-athletic@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20270413T184500Z
+DTEND:20270413T203000Z
+SUMMARY:Accrington Stanley - Oldham Athletic
+DESCRIPTION:EFL League Two
+LOCATION:Wham Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20270417-oldham-athletic-rochdale-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20270417
+DTEND;VALUE=DATE:20270418
+SUMMARY:OLDHAM | League Two | T42 | 🏟️ | Rochdale 🇬🇧
+DESCRIPTION:Başlanğıc: 13:30 (Europe/Madrid) · EFL League Two\nStadion:
+  Boundary Park
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20270417-oldham-athletic-rochdale@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20270417T113000Z
+DTEND:20270417T131500Z
+SUMMARY:Oldham Athletic - Rochdale
+DESCRIPTION:EFL League Two
+LOCATION:Boundary Park
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20270424-salford-city-oldham-athletic-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20270424
+DTEND;VALUE=DATE:20270425
+SUMMARY:OLDHAM | League Two | T43 | ✈️ | Salford City 🇬🇧
+DESCRIPTION:Başlanğıc: 16:00 (Europe/Madrid) · EFL League Two\nStadion:
+  AIG Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20270424-salford-city-oldham-athletic@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20270424T140000Z
+DTEND:20270424T154500Z
+SUMMARY:Salford City - Oldham Athletic
+DESCRIPTION:EFL League Two
+LOCATION:AIG Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20270427-oldham-athletic-northampton-town-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20270427
+DTEND;VALUE=DATE:20270428
+SUMMARY:OLDHAM | League Two | T44 | 🏟️ | Northampton Town 🇬🇧
+DESCRIPTION:Başlanğıc: 20:45 (Europe/Madrid) · EFL League Two\nStadion:
+  Boundary Park
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20270427-oldham-athletic-northampton-town@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20270427T184500Z
+DTEND:20270427T203000Z
+SUMMARY:Oldham Athletic - Northampton Town
+DESCRIPTION:EFL League Two
+LOCATION:Boundary Park
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20270501-oldham-athletic-rotherham-united-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:OLDHAM | League Two | T45 | 🏟️ | Rotherham United 🇬🇧
+DESCRIPTION:Başlanğıc: 16:00 (Europe/Madrid) · EFL League Two\nStadion:
+  Boundary Park
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20270501-oldham-athletic-rotherham-united@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20270501T140000Z
+DTEND:20270501T154500Z
+SUMMARY:Oldham Athletic - Rotherham United
+DESCRIPTION:EFL League Two
+LOCATION:Boundary Park
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20270508-bristol-rovers-oldham-athletic-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20270508
+DTEND;VALUE=DATE:20270509
+SUMMARY:OLDHAM | League Two | T46 | ✈️ | Bristol Rovers 🇬🇧
+DESCRIPTION:Başlanğıc: 16:00 (Europe/Madrid) · EFL League Two\nStadion:
+  Memorial Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20270508-bristol-rovers-oldham-athletic@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20270508T140000Z
+DTEND:20270508T154500Z
+SUMMARY:Bristol Rovers - Oldham Athletic
+DESCRIPTION:EFL League Two
+LOCATION:Memorial Stadium
 END:VEVENT
 END:VCALENDAR

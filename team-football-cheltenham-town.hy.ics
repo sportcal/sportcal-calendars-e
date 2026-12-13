@@ -4,11 +4,12 @@ PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Cheltenham Town · Totes les competicions
-X-WR-CALDESC:Totes les competicions: EFL Trophy\, FA Cup\, League Cup.
-X-SPORTCAL-COMBINED:efltrophy,facup,leaguecup
+X-WR-CALDESC:Totes les competicions: EFL Trophy\, FA Cup\, League Cup\, Lea
+ gue Two.
+X-SPORTCAL-COMBINED:efltrophy,facup,leaguecup,leaguetwo
 BEGIN:VEVENT
 UID:leaguecup-20260808-cheltenham-town-charlton-athletic-dia@sportcal
-DTSTAMP:20261211T112020Z
+DTSTAMP:20261213T145109Z
 DTSTART;VALUE=DATE:20260808
 DTEND;VALUE=DATE:20260809
 SUMMARY:CHELTENHAM | Լիգայի գավաթ | Առաջին փուլ - Հա
@@ -18,7 +19,7 @@ DESCRIPTION:Սկիզբ: 18:30 (Europe/Madrid) · Լիգայի գավաթ\n
 END:VEVENT
 BEGIN:VEVENT
 UID:leaguecup-20260808-cheltenham-town-charlton-athletic@sportcal
-DTSTAMP:20261211T112020Z
+DTSTAMP:20261213T145109Z
 DTSTART:20260808T163000Z
 DTEND:20260808T181500Z
 SUMMARY:Cheltenham Town 1-3 Charlton Athletic
@@ -26,8 +27,134 @@ DESCRIPTION:Լիգայի գավաթ
 LOCATION:Whaddon Road\, Cheltenham
 END:VEVENT
 BEGIN:VEVENT
+UID:leaguetwo-20260815-cheltenham-town-rotherham-united-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20260815
+DTEND;VALUE=DATE:20260816
+SUMMARY:CHELTENHAM | League Two | Տ1 | 🏟️ | Rotherham United 🇬🇧
+DESCRIPTION:Սկիզբ: 16:00 (Europe/Madrid) · EFL League Two\nՄարզա
+ դաշտ: EV Charger Points Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20260815-cheltenham-town-rotherham-united@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20260815T140000Z
+DTEND:20260815T154500Z
+SUMMARY:Cheltenham Town 2-1 Rotherham United
+DESCRIPTION:EFL League Two
+LOCATION:EV Charger Points Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20260822-swindon-town-cheltenham-town-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20260822
+DTEND;VALUE=DATE:20260823
+SUMMARY:CHELTENHAM | League Two | Տ2 | ✈️ | Swindon Town 🇬🇧
+DESCRIPTION:Սկիզբ: 16:00 (Europe/Madrid) · EFL League Two\nՄարզա
+ դաշտ: The Nigel Eady County Ground
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20260822-swindon-town-cheltenham-town@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20260822T140000Z
+DTEND:20260822T154500Z
+SUMMARY:Swindon Town 2-1 Cheltenham Town
+DESCRIPTION:EFL League Two
+LOCATION:The Nigel Eady County Ground
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20260829-barnet-cheltenham-town-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20260829
+DTEND;VALUE=DATE:20260830
+SUMMARY:CHELTENHAM | League Two | Տ3 | ✈️ | Barnet 🇬🇧
+DESCRIPTION:Սկիզբ: 13:30 (Europe/Madrid) · EFL League Two\nՄարզա
+ դաշտ: The Hive Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20260829-barnet-cheltenham-town@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20260829T113000Z
+DTEND:20260829T131500Z
+SUMMARY:Barnet 2-2 Cheltenham Town
+DESCRIPTION:EFL League Two
+LOCATION:The Hive Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20260901-cheltenham-town-york-city-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20260901
+DTEND;VALUE=DATE:20260902
+SUMMARY:CHELTENHAM | League Two | Տ4 | 🏟️ | York City 🇬🇧
+DESCRIPTION:Սկիզբ: 20:45 (Europe/Madrid) · EFL League Two\nՄարզա
+ դաշտ: EV Charger Points Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20260901-cheltenham-town-york-city@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20260901T184500Z
+DTEND:20260901T203000Z
+SUMMARY:Cheltenham Town 3-2 York City
+DESCRIPTION:EFL League Two
+LOCATION:EV Charger Points Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20260905-cheltenham-town-grimsby-town-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20260905
+DTEND;VALUE=DATE:20260906
+SUMMARY:CHELTENHAM | League Two | Տ5 | 🏟️ | Grimsby Town 🇬🇧
+DESCRIPTION:Սկիզբ: 16:00 (Europe/Madrid) · EFL League Two\nՄարզա
+ դաշտ: EV Charger Points Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20260905-cheltenham-town-grimsby-town@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20260905T140000Z
+DTEND:20260905T154500Z
+SUMMARY:Cheltenham Town 2-2 Grimsby Town
+DESCRIPTION:EFL League Two
+LOCATION:EV Charger Points Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20260912-crawley-town-cheltenham-town-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20260912
+DTEND;VALUE=DATE:20260913
+SUMMARY:CHELTENHAM | League Two | Տ6 | ✈️ | Crawley Town 🇬🇧
+DESCRIPTION:Սկիզբ: 13:30 (Europe/Madrid) · EFL League Two\nՄարզա
+ դաշտ: Broadfield Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20260912-crawley-town-cheltenham-town@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20260912T113000Z
+DTEND:20260912T131500Z
+SUMMARY:Crawley Town 1-3 Cheltenham Town
+DESCRIPTION:EFL League Two
+LOCATION:Broadfield Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20260919-colchester-united-cheltenham-town-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20260919
+DTEND;VALUE=DATE:20260920
+SUMMARY:CHELTENHAM | League Two | Տ7 | ✈️ | Colchester United 🇬🇧
+DESCRIPTION:Սկիզբ: 16:00 (Europe/Madrid) · EFL League Two\nՄարզա
+ դաշտ: JobServe Community Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20260919-colchester-united-cheltenham-town@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20260919T140000Z
+DTEND:20260919T154500Z
+SUMMARY:Colchester United 1-1 Cheltenham Town
+DESCRIPTION:EFL League Two
+LOCATION:JobServe Community Stadium
+END:VEVENT
+BEGIN:VEVENT
 UID:efltrophy-20260922-cheltenham-town-exeter-city-dia@sportcal
-DTSTAMP:20261211T112021Z
+DTSTAMP:20261213T145109Z
 DTSTART;VALUE=DATE:20260922
 DTEND;VALUE=DATE:20260923
 SUMMARY:CHELTENHAM | EFL գավաթ | Խմբային փուլ - Հարավ
@@ -37,7 +164,7 @@ DESCRIPTION:Սկիզբ: 20:00 (Europe/Madrid) · EFL գավաթ\nՄարզա
 END:VEVENT
 BEGIN:VEVENT
 UID:efltrophy-20260922-cheltenham-town-exeter-city@sportcal
-DTSTAMP:20261211T112021Z
+DTSTAMP:20261213T145109Z
 DTSTART:20260922T180000Z
 DTEND:20260922T194500Z
 SUMMARY:Cheltenham Town 2-2 Exeter City
@@ -45,8 +172,63 @@ DESCRIPTION:EFL գավաթ
 LOCATION:Whaddon Road\, Cheltenham
 END:VEVENT
 BEGIN:VEVENT
+UID:leaguetwo-20260926-cheltenham-town-chesterfield-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20260926
+DTEND;VALUE=DATE:20260927
+SUMMARY:CHELTENHAM | League Two | Տ8 | 🏟️ | Chesterfield 🇬🇧
+DESCRIPTION:Սկիզբ: 16:00 (Europe/Madrid) · EFL League Two\nՄարզա
+ դաշտ: EV Charger Points Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20260926-cheltenham-town-chesterfield@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20260926T140000Z
+DTEND:20260926T154500Z
+SUMMARY:Cheltenham Town 2-1 Chesterfield
+DESCRIPTION:EFL League Two
+LOCATION:EV Charger Points Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20261003-accrington-stanley-cheltenham-town-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20261003
+DTEND;VALUE=DATE:20261004
+SUMMARY:CHELTENHAM | League Two | Տ9 | ✈️ | Accrington Stanley 🇬
+ 🇧
+DESCRIPTION:Սկիզբ: 16:00 (Europe/Madrid) · EFL League Two\nՄարզա
+ դաշտ: Wham Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20261003-accrington-stanley-cheltenham-town@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20261003T140000Z
+DTEND:20261003T154500Z
+SUMMARY:Accrington Stanley 2-0 Cheltenham Town
+DESCRIPTION:EFL League Two
+LOCATION:Wham Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20261010-cheltenham-town-salford-city-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20261010
+DTEND;VALUE=DATE:20261011
+SUMMARY:CHELTENHAM | League Two | Տ10 | 🏟️ | Salford City 🇬🇧
+DESCRIPTION:Սկիզբ: 16:00 (Europe/Madrid) · EFL League Two\nՄարզա
+ դաշտ: EV Charger Points Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20261010-cheltenham-town-salford-city@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20261010T140000Z
+DTEND:20261010T154500Z
+SUMMARY:Cheltenham Town 0-2 Salford City
+DESCRIPTION:EFL League Two
+LOCATION:EV Charger Points Stadium
+END:VEVENT
+BEGIN:VEVENT
 UID:efltrophy-20261013-cheltenham-town-tottenham-hotspur-u21-dia@sportcal
-DTSTAMP:20261211T112021Z
+DTSTAMP:20261213T145109Z
 DTSTART;VALUE=DATE:20261013
 DTEND;VALUE=DATE:20261014
 SUMMARY:CHELTENHAM | EFL գավաթ | Խմբային փուլ - Հարավ
@@ -56,7 +238,7 @@ DESCRIPTION:Սկիզբ: 20:00 (Europe/Madrid) · EFL գավաթ\nՄարզա
 END:VEVENT
 BEGIN:VEVENT
 UID:efltrophy-20261013-cheltenham-town-tottenham-hotspur-u21@sportcal
-DTSTAMP:20261211T112021Z
+DTSTAMP:20261213T145109Z
 DTSTART:20261013T180000Z
 DTEND:20261013T194500Z
 SUMMARY:Cheltenham Town 2-2 Tottenham Hotspur U21
@@ -64,8 +246,80 @@ DESCRIPTION:EFL գավաթ
 LOCATION:Whaddon Road\, Cheltenham
 END:VEVENT
 BEGIN:VEVENT
+UID:leaguetwo-20261017-oldham-athletic-cheltenham-town-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20261017
+DTEND;VALUE=DATE:20261018
+SUMMARY:CHELTENHAM | League Two | Տ11 | ✈️ | Oldham Athletic 🇬🇧
+DESCRIPTION:Սկիզբ: 16:00 (Europe/Madrid) · EFL League Two\nՄարզա
+ դաշտ: Boundary Park
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20261017-oldham-athletic-cheltenham-town@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20261017T140000Z
+DTEND:20261017T154500Z
+SUMMARY:Oldham Athletic 4-1 Cheltenham Town
+DESCRIPTION:EFL League Two
+LOCATION:Boundary Park
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20261020-cheltenham-town-fleetwood-town-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20261020
+DTEND;VALUE=DATE:20261021
+SUMMARY:CHELTENHAM | League Two | Տ12 | 🏟️ | Fleetwood Town 🇬🇧
+DESCRIPTION:Սկիզբ: 20:45 (Europe/Madrid) · EFL League Two\nՄարզա
+ դաշտ: EV Charger Points Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20261020-cheltenham-town-fleetwood-town@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20261020T184500Z
+DTEND:20261020T203000Z
+SUMMARY:Cheltenham Town 4-2 Fleetwood Town
+DESCRIPTION:EFL League Two
+LOCATION:EV Charger Points Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20261024-cheltenham-town-newport-county-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20261024
+DTEND;VALUE=DATE:20261025
+SUMMARY:CHELTENHAM | League Two | Տ13 | 🏟️ | Newport County 🇬🇧
+DESCRIPTION:Սկիզբ: 13:30 (Europe/Madrid) · EFL League Two\nՄարզա
+ դաշտ: EV Charger Points Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20261024-cheltenham-town-newport-county@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20261024T113000Z
+DTEND:20261024T131500Z
+SUMMARY:Cheltenham Town 1-0 Newport County
+DESCRIPTION:EFL League Two
+LOCATION:EV Charger Points Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20261031-tranmere-rovers-cheltenham-town-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20261031
+DTEND;VALUE=DATE:20261101
+SUMMARY:CHELTENHAM | League Two | Տ14 | ✈️ | Tranmere Rovers 🇬🇧
+DESCRIPTION:Սկիզբ: 16:00 (Europe/Madrid) · EFL League Two\nՄարզա
+ դաշտ: Prenton Park
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20261031-tranmere-rovers-cheltenham-town@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20261031T150000Z
+DTEND:20261031T164500Z
+SUMMARY:Tranmere Rovers 3-1 Cheltenham Town
+DESCRIPTION:EFL League Two
+LOCATION:Prenton Park
+END:VEVENT
+BEGIN:VEVENT
 UID:facup-20261107-cheltenham-town-fc-halifax-town-dia@sportcal
-DTSTAMP:20261211T112020Z
+DTSTAMP:20261213T145109Z
 DTSTART;VALUE=DATE:20261107
 DTEND;VALUE=DATE:20261108
 SUMMARY:CHELTENHAM | FA գավաթ | Առաջին փուլ | 🏟️ | FC H
@@ -75,7 +329,7 @@ DESCRIPTION:Սկիզբ: 16:00 (Europe/Madrid) · FA գավաթ\nՄարզա
 END:VEVENT
 BEGIN:VEVENT
 UID:facup-20261107-cheltenham-town-fc-halifax-town@sportcal
-DTSTAMP:20261211T112020Z
+DTSTAMP:20261213T145109Z
 DTSTART:20261107T150000Z
 DTEND:20261107T164500Z
 SUMMARY:Cheltenham Town 2-0 FC Halifax Town
@@ -84,7 +338,7 @@ LOCATION:Whaddon Road\, Cheltenham
 END:VEVENT
 BEGIN:VEVENT
 UID:efltrophy-20261110-oxford-united-cheltenham-town-dia@sportcal
-DTSTAMP:20261211T112021Z
+DTSTAMP:20261213T145109Z
 DTSTART;VALUE=DATE:20261110
 DTEND;VALUE=DATE:20261111
 SUMMARY:CHELTENHAM | EFL գավաթ | Խմբային փուլ - Հարավ
@@ -94,7 +348,7 @@ DESCRIPTION:Սկիզբ: 20:00 (Europe/Madrid) · EFL գավաթ\nՄարզա
 END:VEVENT
 BEGIN:VEVENT
 UID:efltrophy-20261110-oxford-united-cheltenham-town@sportcal
-DTSTAMP:20261211T112021Z
+DTSTAMP:20261213T145109Z
 DTSTART:20261110T190000Z
 DTEND:20261110T204500Z
 SUMMARY:Oxford United 4-0 Cheltenham Town
@@ -102,8 +356,80 @@ DESCRIPTION:EFL գավաթ
 LOCATION:Kassam Stadium\, Oxford
 END:VEVENT
 BEGIN:VEVENT
+UID:leaguetwo-20261114-exeter-city-cheltenham-town-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20261114
+DTEND;VALUE=DATE:20261115
+SUMMARY:CHELTENHAM | League Two | Տ15 | ✈️ | Exeter City 🇬🇧
+DESCRIPTION:Սկիզբ: 13:30 (Europe/Madrid) · EFL League Two\nՄարզա
+ դաշտ: St James Park
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20261114-exeter-city-cheltenham-town@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20261114T123000Z
+DTEND:20261114T141500Z
+SUMMARY:Exeter City 1-0 Cheltenham Town
+DESCRIPTION:EFL League Two
+LOCATION:St James Park
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20261121-cheltenham-town-bristol-rovers-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20261121
+DTEND;VALUE=DATE:20261122
+SUMMARY:CHELTENHAM | League Two | Տ16 | 🏟️ | Bristol Rovers 🇬🇧
+DESCRIPTION:Սկիզբ: 16:00 (Europe/Madrid) · EFL League Two\nՄարզա
+ դաշտ: EV Charger Points Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20261121-cheltenham-town-bristol-rovers@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20261121T150000Z
+DTEND:20261121T164500Z
+SUMMARY:Cheltenham Town 0-3 Bristol Rovers
+DESCRIPTION:EFL League Two
+LOCATION:EV Charger Points Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20261128-shrewsbury-town-cheltenham-town-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:CHELTENHAM | League Two | Տ17 | ✈️ | Shrewsbury Town 🇬🇧
+DESCRIPTION:Սկիզբ: 16:00 (Europe/Madrid) · EFL League Two\nՄարզա
+ դաշտ: The Croud Meadow
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20261128-shrewsbury-town-cheltenham-town@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20261128T150000Z
+DTEND:20261128T164500Z
+SUMMARY:Shrewsbury Town 1-3 Cheltenham Town
+DESCRIPTION:EFL League Two
+LOCATION:The Croud Meadow
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20261201-cheltenham-town-rochdale-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:CHELTENHAM | League Two | Տ18 | 🏟️ | Rochdale 🇬🇧
+DESCRIPTION:Սկիզբ: 20:45 (Europe/Madrid) · EFL League Two\nՄարզա
+ դաշտ: EV Charger Points Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20261201-cheltenham-town-rochdale@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20261201T194500Z
+DTEND:20261201T213000Z
+SUMMARY:Cheltenham Town 1-2 Rochdale
+DESCRIPTION:EFL League Two
+LOCATION:EV Charger Points Stadium
+END:VEVENT
+BEGIN:VEVENT
 UID:facup-20261205-chesterfield-cheltenham-town-dia@sportcal
-DTSTAMP:20261211T112020Z
+DTSTAMP:20261213T145109Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:CHELTENHAM | FA գավաթ | Երկրորդ փուլ | ✈️ | Che
@@ -113,11 +439,518 @@ DESCRIPTION:Սկիզբ: 16:00 (Europe/Madrid) · FA գավաթ\nՄարզա
 END:VEVENT
 BEGIN:VEVENT
 UID:facup-20261205-chesterfield-cheltenham-town@sportcal
-DTSTAMP:20261211T112020Z
+DTSTAMP:20261213T145109Z
 DTSTART:20261205T150000Z
 DTEND:20261205T164500Z
 SUMMARY:Chesterfield 3-1 Cheltenham Town
 DESCRIPTION:FA գավաթ
 LOCATION:SMH Group Stadium\, Chesterfield
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20261212-cheltenham-town-crewe-alexandra-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:CHELTENHAM | League Two | Տ19 | 🏟️ | Crewe Alexandra 🇬🇧
+DESCRIPTION:Սկիզբ: 16:00 (Europe/Madrid) · EFL League Two\nՄարզա
+ դաշտ: EV Charger Points Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20261212-cheltenham-town-crewe-alexandra@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20261212T150000Z
+DTEND:20261212T164500Z
+SUMMARY:Cheltenham Town 4-2 Crewe Alexandra
+DESCRIPTION:EFL League Two
+LOCATION:EV Charger Points Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20261219-gillingham-cheltenham-town-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:CHELTENHAM | League Two | Տ20 | ✈️ | Gillingham 🇬🇧
+DESCRIPTION:Սկիզբ: 16:00 (Europe/Madrid) · EFL League Two\nՄարզա
+ դաշտ: Priestfield Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20261219-gillingham-cheltenham-town@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20261219T150000Z
+DTEND:20261219T164500Z
+SUMMARY:Gillingham - Cheltenham Town
+DESCRIPTION:EFL League Two
+LOCATION:Priestfield Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20261226-cheltenham-town-port-vale-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:CHELTENHAM | League Two | Տ21 | 🏟️ | Port Vale 🇬🇧
+DESCRIPTION:Սկիզբ: 16:00 (Europe/Madrid) · EFL League Two\nՄարզա
+ դաշտ: EV Charger Points Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20261226-cheltenham-town-port-vale@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20261226T150000Z
+DTEND:20261226T164500Z
+SUMMARY:Cheltenham Town - Port Vale
+DESCRIPTION:EFL League Two
+LOCATION:EV Charger Points Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20261229-northampton-town-cheltenham-town-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+SUMMARY:CHELTENHAM | League Two | Տ22 | ✈️ | Northampton Town 🇬🇧
+DESCRIPTION:Սկիզբ: 20:45 (Europe/Madrid) · EFL League Two\nՄարզա
+ դաշտ: Sixfields Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20261229-northampton-town-cheltenham-town@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20261229T194500Z
+DTEND:20261229T213000Z
+SUMMARY:Northampton Town - Cheltenham Town
+DESCRIPTION:EFL League Two
+LOCATION:Sixfields Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20270101-walsall-cheltenham-town-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:CHELTENHAM | League Two | Տ23 | ✈️ | Walsall 🇬🇧
+DESCRIPTION:Սկիզբ: 16:00 (Europe/Madrid) · EFL League Two\nՄարզա
+ դաշտ: Pallet-Track Bescot Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20270101-walsall-cheltenham-town@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20270101T150000Z
+DTEND:20270101T164500Z
+SUMMARY:Walsall - Cheltenham Town
+DESCRIPTION:EFL League Two
+LOCATION:Pallet-Track Bescot Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20270109-cheltenham-town-gillingham-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:CHELTENHAM | League Two | Տ24 | 🏟️ | Gillingham 🇬🇧
+DESCRIPTION:Սկիզբ: 16:00 (Europe/Madrid) · EFL League Two\nՄարզա
+ դաշտ: EV Charger Points Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20270109-cheltenham-town-gillingham@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20270109T150000Z
+DTEND:20270109T164500Z
+SUMMARY:Cheltenham Town - Gillingham
+DESCRIPTION:EFL League Two
+LOCATION:EV Charger Points Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20270116-cheltenham-town-oldham-athletic-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:CHELTENHAM | League Two | Տ25 | 🏟️ | Oldham Athletic 🇬🇧
+DESCRIPTION:Սկիզբ: 16:00 (Europe/Madrid) · EFL League Two\nՄարզա
+ դաշտ: EV Charger Points Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20270116-cheltenham-town-oldham-athletic@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20270116T150000Z
+DTEND:20270116T164500Z
+SUMMARY:Cheltenham Town - Oldham Athletic
+DESCRIPTION:EFL League Two
+LOCATION:EV Charger Points Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20270119-fleetwood-town-cheltenham-town-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+SUMMARY:CHELTENHAM | League Two | Տ26 | ✈️ | Fleetwood Town 🇬🇧
+DESCRIPTION:Սկիզբ: 20:45 (Europe/Madrid) · EFL League Two\nՄարզա
+ դաշտ: Highbury Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20270119-fleetwood-town-cheltenham-town@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20270119T194500Z
+DTEND:20270119T213000Z
+SUMMARY:Fleetwood Town - Cheltenham Town
+DESCRIPTION:EFL League Two
+LOCATION:Highbury Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20270123-newport-county-cheltenham-town-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:CHELTENHAM | League Two | Տ27 | ✈️ | Newport County 🇬🇧
+DESCRIPTION:Սկիզբ: 16:00 (Europe/Madrid) · EFL League Two\nՄարզա
+ դաշտ: Rodney Parade
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20270123-newport-county-cheltenham-town@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20270123T150000Z
+DTEND:20270123T164500Z
+SUMMARY:Newport County - Cheltenham Town
+DESCRIPTION:EFL League Two
+LOCATION:Rodney Parade
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20270130-cheltenham-town-tranmere-rovers-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:CHELTENHAM | League Two | Տ28 | 🏟️ | Tranmere Rovers 🇬🇧
+DESCRIPTION:Սկիզբ: 16:00 (Europe/Madrid) · EFL League Two\nՄարզա
+ դաշտ: EV Charger Points Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20270130-cheltenham-town-tranmere-rovers@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20270130T150000Z
+DTEND:20270130T164500Z
+SUMMARY:Cheltenham Town - Tranmere Rovers
+DESCRIPTION:EFL League Two
+LOCATION:EV Charger Points Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20270206-cheltenham-town-barnet-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:CHELTENHAM | League Two | Տ29 | 🏟️ | Barnet 🇬🇧
+DESCRIPTION:Սկիզբ: 16:00 (Europe/Madrid) · EFL League Two\nՄարզա
+ դաշտ: EV Charger Points Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20270206-cheltenham-town-barnet@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20270206T150000Z
+DTEND:20270206T164500Z
+SUMMARY:Cheltenham Town - Barnet
+DESCRIPTION:EFL League Two
+LOCATION:EV Charger Points Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20270209-york-city-cheltenham-town-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270210
+SUMMARY:CHELTENHAM | League Two | Տ30 | ✈️ | York City 🇬🇧
+DESCRIPTION:Սկիզբ: 20:45 (Europe/Madrid) · EFL League Two\nՄարզա
+ դաշտ: LNER Community Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20270209-york-city-cheltenham-town@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20270209T194500Z
+DTEND:20270209T213000Z
+SUMMARY:York City - Cheltenham Town
+DESCRIPTION:EFL League Two
+LOCATION:LNER Community Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20270213-grimsby-town-cheltenham-town-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270214
+SUMMARY:CHELTENHAM | League Two | Տ31 | ✈️ | Grimsby Town 🇬🇧
+DESCRIPTION:Սկիզբ: 16:00 (Europe/Madrid) · EFL League Two\nՄարզա
+ դաշտ: Blundell Park
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20270213-grimsby-town-cheltenham-town@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20270213T150000Z
+DTEND:20270213T164500Z
+SUMMARY:Grimsby Town - Cheltenham Town
+DESCRIPTION:EFL League Two
+LOCATION:Blundell Park
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20270220-cheltenham-town-crawley-town-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+SUMMARY:CHELTENHAM | League Two | Տ32 | 🏟️ | Crawley Town 🇬🇧
+DESCRIPTION:Սկիզբ: 13:30 (Europe/Madrid) · EFL League Two\nՄարզա
+ դաշտ: EV Charger Points Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20270220-cheltenham-town-crawley-town@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20270220T123000Z
+DTEND:20270220T141500Z
+SUMMARY:Cheltenham Town - Crawley Town
+DESCRIPTION:EFL League Two
+LOCATION:EV Charger Points Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20270227-cheltenham-town-exeter-city-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270228
+SUMMARY:CHELTENHAM | League Two | Տ33 | 🏟️ | Exeter City 🇬🇧
+DESCRIPTION:Սկիզբ: 16:00 (Europe/Madrid) · EFL League Two\nՄարզա
+ դաշտ: EV Charger Points Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20270227-cheltenham-town-exeter-city@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20270227T150000Z
+DTEND:20270227T164500Z
+SUMMARY:Cheltenham Town - Exeter City
+DESCRIPTION:EFL League Two
+LOCATION:EV Charger Points Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20270306-rotherham-united-cheltenham-town-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270307
+SUMMARY:CHELTENHAM | League Two | Տ34 | ✈️ | Rotherham United 🇬🇧
+DESCRIPTION:Սկիզբ: 16:00 (Europe/Madrid) · EFL League Two\nՄարզա
+ դաշտ: AESSEAL New York Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20270306-rotherham-united-cheltenham-town@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20270306T150000Z
+DTEND:20270306T164500Z
+SUMMARY:Rotherham United - Cheltenham Town
+DESCRIPTION:EFL League Two
+LOCATION:AESSEAL New York Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20270313-cheltenham-town-swindon-town-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270314
+SUMMARY:CHELTENHAM | League Two | Տ35 | 🏟️ | Swindon Town 🇬🇧
+DESCRIPTION:Սկիզբ: 16:00 (Europe/Madrid) · EFL League Two\nՄարզա
+ դաշտ: EV Charger Points Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20270313-cheltenham-town-swindon-town@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20270313T150000Z
+DTEND:20270313T164500Z
+SUMMARY:Cheltenham Town - Swindon Town
+DESCRIPTION:EFL League Two
+LOCATION:EV Charger Points Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20270320-bristol-rovers-cheltenham-town-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+SUMMARY:CHELTENHAM | League Two | Տ36 | ✈️ | Bristol Rovers 🇬🇧
+DESCRIPTION:Սկիզբ: 16:00 (Europe/Madrid) · EFL League Two\nՄարզա
+ դաշտ: Memorial Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20270320-bristol-rovers-cheltenham-town@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20270320T150000Z
+DTEND:20270320T164500Z
+SUMMARY:Bristol Rovers - Cheltenham Town
+DESCRIPTION:EFL League Two
+LOCATION:Memorial Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20270326-cheltenham-town-walsall-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270327
+SUMMARY:CHELTENHAM | League Two | Տ37 | 🏟️ | Walsall 🇬🇧
+DESCRIPTION:Սկիզբ: 16:00 (Europe/Madrid) · EFL League Two\nՄարզա
+ դաշտ: EV Charger Points Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20270326-cheltenham-town-walsall@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20270326T150000Z
+DTEND:20270326T164500Z
+SUMMARY:Cheltenham Town - Walsall
+DESCRIPTION:EFL League Two
+LOCATION:EV Charger Points Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20270329-port-vale-cheltenham-town-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20270329
+DTEND;VALUE=DATE:20270330
+SUMMARY:CHELTENHAM | League Two | Տ38 | ✈️ | Port Vale 🇬🇧
+DESCRIPTION:Սկիզբ: 16:00 (Europe/Madrid) · EFL League Two\nՄարզա
+ դաշտ: Vale Park
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20270329-port-vale-cheltenham-town@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20270329T140000Z
+DTEND:20270329T154500Z
+SUMMARY:Port Vale - Cheltenham Town
+DESCRIPTION:EFL League Two
+LOCATION:Vale Park
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20270403-cheltenham-town-northampton-town-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20270403
+DTEND;VALUE=DATE:20270404
+SUMMARY:CHELTENHAM | League Two | Տ39 | 🏟️ | Northampton Town 🇬
+ 🇧
+DESCRIPTION:Սկիզբ: 16:00 (Europe/Madrid) · EFL League Two\nՄարզա
+ դաշտ: EV Charger Points Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20270403-cheltenham-town-northampton-town@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20270403T140000Z
+DTEND:20270403T154500Z
+SUMMARY:Cheltenham Town - Northampton Town
+DESCRIPTION:EFL League Two
+LOCATION:EV Charger Points Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20270410-crewe-alexandra-cheltenham-town-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20270410
+DTEND;VALUE=DATE:20270411
+SUMMARY:CHELTENHAM | League Two | Տ40 | ✈️ | Crewe Alexandra 🇬🇧
+DESCRIPTION:Սկիզբ: 16:00 (Europe/Madrid) · EFL League Two\nՄարզա
+ դաշտ: Mornflake Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20270410-crewe-alexandra-cheltenham-town@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20270410T140000Z
+DTEND:20270410T154500Z
+SUMMARY:Crewe Alexandra - Cheltenham Town
+DESCRIPTION:EFL League Two
+LOCATION:Mornflake Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20270413-salford-city-cheltenham-town-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20270413
+DTEND;VALUE=DATE:20270414
+SUMMARY:CHELTENHAM | League Two | Տ41 | ✈️ | Salford City 🇬🇧
+DESCRIPTION:Սկիզբ: 20:45 (Europe/Madrid) · EFL League Two\nՄարզա
+ դաշտ: AIG Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20270413-salford-city-cheltenham-town@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20270413T184500Z
+DTEND:20270413T203000Z
+SUMMARY:Salford City - Cheltenham Town
+DESCRIPTION:EFL League Two
+LOCATION:AIG Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20270417-cheltenham-town-colchester-united-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20270417
+DTEND;VALUE=DATE:20270418
+SUMMARY:CHELTENHAM | League Two | Տ42 | 🏟️ | Colchester United 🇬
+ 🇧
+DESCRIPTION:Սկիզբ: 16:00 (Europe/Madrid) · EFL League Two\nՄարզա
+ դաշտ: EV Charger Points Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20270417-cheltenham-town-colchester-united@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20270417T140000Z
+DTEND:20270417T154500Z
+SUMMARY:Cheltenham Town - Colchester United
+DESCRIPTION:EFL League Two
+LOCATION:EV Charger Points Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20270424-chesterfield-cheltenham-town-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20270424
+DTEND;VALUE=DATE:20270425
+SUMMARY:CHELTENHAM | League Two | Տ43 | ✈️ | Chesterfield 🇬🇧
+DESCRIPTION:Սկիզբ: 16:00 (Europe/Madrid) · EFL League Two\nՄարզա
+ դաշտ: SMH Group Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20270424-chesterfield-cheltenham-town@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20270424T140000Z
+DTEND:20270424T154500Z
+SUMMARY:Chesterfield - Cheltenham Town
+DESCRIPTION:EFL League Two
+LOCATION:SMH Group Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20270427-cheltenham-town-accrington-stanley-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20270427
+DTEND;VALUE=DATE:20270428
+SUMMARY:CHELTENHAM | League Two | Տ44 | 🏟️ | Accrington Stanley 🇬
+ 🇧
+DESCRIPTION:Սկիզբ: 20:45 (Europe/Madrid) · EFL League Two\nՄարզա
+ դաշտ: EV Charger Points Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20270427-cheltenham-town-accrington-stanley@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20270427T184500Z
+DTEND:20270427T203000Z
+SUMMARY:Cheltenham Town - Accrington Stanley
+DESCRIPTION:EFL League Two
+LOCATION:EV Charger Points Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20270501-cheltenham-town-shrewsbury-town-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:CHELTENHAM | League Two | Տ45 | 🏟️ | Shrewsbury Town 🇬🇧
+DESCRIPTION:Սկիզբ: 16:00 (Europe/Madrid) · EFL League Two\nՄարզա
+ դաշտ: EV Charger Points Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20270501-cheltenham-town-shrewsbury-town@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20270501T140000Z
+DTEND:20270501T154500Z
+SUMMARY:Cheltenham Town - Shrewsbury Town
+DESCRIPTION:EFL League Two
+LOCATION:EV Charger Points Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20270508-rochdale-cheltenham-town-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20270508
+DTEND;VALUE=DATE:20270509
+SUMMARY:CHELTENHAM | League Two | Տ46 | ✈️ | Rochdale 🇬🇧
+DESCRIPTION:Սկիզբ: 16:00 (Europe/Madrid) · EFL League Two\nՄարզա
+ դաշտ: Crown Oil Arena
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20270508-rochdale-cheltenham-town@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20270508T140000Z
+DTEND:20270508T154500Z
+SUMMARY:Rochdale - Cheltenham Town
+DESCRIPTION:EFL League Two
+LOCATION:Crown Oil Arena
 END:VEVENT
 END:VCALENDAR

@@ -4,11 +4,12 @@ PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Tranmere Rovers · Totes les competicions
-X-WR-CALDESC:Totes les competicions: EFL Trophy\, FA Cup\, League Cup.
-X-SPORTCAL-COMBINED:efltrophy,facup,leaguecup
+X-WR-CALDESC:Totes les competicions: EFL Trophy\, FA Cup\, League Cup\, Lea
+ gue Two.
+X-SPORTCAL-COMBINED:efltrophy,facup,leaguecup,leaguetwo
 BEGIN:VEVENT
 UID:leaguecup-20260801-tranmere-rovers-rochdale-dia@sportcal
-DTSTAMP:20261211T112020Z
+DTSTAMP:20261213T145109Z
 DTSTART;VALUE=DATE:20260801
 DTEND;VALUE=DATE:20260802
 SUMMARY:TRANMERE | Лига куп | Прелиминарно коло | 
@@ -18,7 +19,7 @@ DESCRIPTION:Почеток: 16:00 (Europe/Madrid) · Лига куп\nСт
 END:VEVENT
 BEGIN:VEVENT
 UID:leaguecup-20260801-tranmere-rovers-rochdale@sportcal
-DTSTAMP:20261211T112020Z
+DTSTAMP:20261213T145109Z
 DTSTART:20260801T140000Z
 DTEND:20260801T154500Z
 SUMMARY:Tranmere Rovers 2-2 Rochdale
@@ -26,8 +27,134 @@ DESCRIPTION:Лига куп
 LOCATION:Prenton Park\, Birkenhead
 END:VEVENT
 BEGIN:VEVENT
+UID:leaguetwo-20260815-tranmere-rovers-shrewsbury-town-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20260815
+DTEND;VALUE=DATE:20260816
+SUMMARY:TRANMERE | League Two | К1 | 🏟️ | Shrewsbury Town 🇬🇧
+DESCRIPTION:Почеток: 16:00 (Europe/Madrid) · EFL League Two\nСта
+ дион: Prenton Park
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20260815-tranmere-rovers-shrewsbury-town@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20260815T140000Z
+DTEND:20260815T154500Z
+SUMMARY:Tranmere Rovers 2-0 Shrewsbury Town
+DESCRIPTION:EFL League Two
+LOCATION:Prenton Park
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20260822-port-vale-tranmere-rovers-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20260822
+DTEND;VALUE=DATE:20260823
+SUMMARY:TRANMERE | League Two | К2 | ✈️ | Port Vale 🇬🇧
+DESCRIPTION:Почеток: 16:00 (Europe/Madrid) · EFL League Two\nСта
+ дион: Vale Park
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20260822-port-vale-tranmere-rovers@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20260822T140000Z
+DTEND:20260822T154500Z
+SUMMARY:Port Vale 1-1 Tranmere Rovers
+DESCRIPTION:EFL League Two
+LOCATION:Vale Park
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20260829-newport-county-tranmere-rovers-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20260829
+DTEND;VALUE=DATE:20260830
+SUMMARY:TRANMERE | League Two | К3 | ✈️ | Newport County 🇬🇧
+DESCRIPTION:Почеток: 16:00 (Europe/Madrid) · EFL League Two\nСта
+ дион: Rodney Parade
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20260829-newport-county-tranmere-rovers@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20260829T140000Z
+DTEND:20260829T154500Z
+SUMMARY:Newport County 2-2 Tranmere Rovers
+DESCRIPTION:EFL League Two
+LOCATION:Rodney Parade
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20260901-tranmere-rovers-rotherham-united-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20260901
+DTEND;VALUE=DATE:20260902
+SUMMARY:TRANMERE | League Two | К4 | 🏟️ | Rotherham United 🇬🇧
+DESCRIPTION:Почеток: 20:45 (Europe/Madrid) · EFL League Two\nСта
+ дион: Prenton Park
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20260901-tranmere-rovers-rotherham-united@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20260901T184500Z
+DTEND:20260901T203000Z
+SUMMARY:Tranmere Rovers 2-2 Rotherham United
+DESCRIPTION:EFL League Two
+LOCATION:Prenton Park
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20260905-tranmere-rovers-oldham-athletic-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20260905
+DTEND;VALUE=DATE:20260906
+SUMMARY:TRANMERE | League Two | К5 | 🏟️ | Oldham Athletic 🇬🇧
+DESCRIPTION:Почеток: 16:00 (Europe/Madrid) · EFL League Two\nСта
+ дион: Prenton Park
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20260905-tranmere-rovers-oldham-athletic@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20260905T140000Z
+DTEND:20260905T154500Z
+SUMMARY:Tranmere Rovers 2-0 Oldham Athletic
+DESCRIPTION:EFL League Two
+LOCATION:Prenton Park
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20260912-gillingham-tranmere-rovers-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20260912
+DTEND;VALUE=DATE:20260913
+SUMMARY:TRANMERE | League Two | К6 | ✈️ | Gillingham 🇬🇧
+DESCRIPTION:Почеток: 16:00 (Europe/Madrid) · EFL League Two\nСта
+ дион: Priestfield Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20260912-gillingham-tranmere-rovers@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20260912T140000Z
+DTEND:20260912T154500Z
+SUMMARY:Gillingham 2-0 Tranmere Rovers
+DESCRIPTION:EFL League Two
+LOCATION:Priestfield Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20260919-exeter-city-tranmere-rovers-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20260919
+DTEND;VALUE=DATE:20260920
+SUMMARY:TRANMERE | League Two | К7 | ✈️ | Exeter City 🇬🇧
+DESCRIPTION:Почеток: 16:00 (Europe/Madrid) · EFL League Two\nСта
+ дион: St James Park
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20260919-exeter-city-tranmere-rovers@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20260919T140000Z
+DTEND:20260919T154500Z
+SUMMARY:Exeter City 0-0 Tranmere Rovers
+DESCRIPTION:EFL League Two
+LOCATION:St James Park
+END:VEVENT
+BEGIN:VEVENT
 UID:efltrophy-20260922-tranmere-rovers-shrewsbury-town-dia@sportcal
-DTSTAMP:20261211T112021Z
+DTSTAMP:20261213T145109Z
 DTSTART;VALUE=DATE:20260922
 DTEND;VALUE=DATE:20260923
 SUMMARY:TRANMERE | ЕФЛ Трофеј | Групна фаза - Север
@@ -37,7 +164,7 @@ DESCRIPTION:Почеток: 20:00 (Europe/Madrid) · ЕФЛ Трофеј\n
 END:VEVENT
 BEGIN:VEVENT
 UID:efltrophy-20260922-tranmere-rovers-shrewsbury-town@sportcal
-DTSTAMP:20261211T112021Z
+DTSTAMP:20261213T145109Z
 DTSTART:20260922T180000Z
 DTEND:20260922T194500Z
 SUMMARY:Tranmere Rovers 1-0 Shrewsbury Town
@@ -45,8 +172,134 @@ DESCRIPTION:ЕФЛ Трофеј
 LOCATION:Prenton Park\, Birkenhead
 END:VEVENT
 BEGIN:VEVENT
+UID:leaguetwo-20260926-tranmere-rovers-walsall-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20260926
+DTEND;VALUE=DATE:20260927
+SUMMARY:TRANMERE | League Two | К8 | 🏟️ | Walsall 🇬🇧
+DESCRIPTION:Почеток: 16:00 (Europe/Madrid) · EFL League Two\nСта
+ дион: Prenton Park
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20260926-tranmere-rovers-walsall@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20260926T140000Z
+DTEND:20260926T154500Z
+SUMMARY:Tranmere Rovers 1-1 Walsall
+DESCRIPTION:EFL League Two
+LOCATION:Prenton Park
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20261003-chesterfield-tranmere-rovers-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20261003
+DTEND;VALUE=DATE:20261004
+SUMMARY:TRANMERE | League Two | К9 | ✈️ | Chesterfield 🇬🇧
+DESCRIPTION:Почеток: 13:30 (Europe/Madrid) · EFL League Two\nСта
+ дион: SMH Group Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20261003-chesterfield-tranmere-rovers@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20261003T113000Z
+DTEND:20261003T131500Z
+SUMMARY:Chesterfield 4-2 Tranmere Rovers
+DESCRIPTION:EFL League Two
+LOCATION:SMH Group Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20261010-tranmere-rovers-rochdale-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20261010
+DTEND;VALUE=DATE:20261011
+SUMMARY:TRANMERE | League Two | К10 | 🏟️ | Rochdale 🇬🇧
+DESCRIPTION:Почеток: 16:00 (Europe/Madrid) · EFL League Two\nСта
+ дион: Prenton Park
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20261010-tranmere-rovers-rochdale@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20261010T140000Z
+DTEND:20261010T154500Z
+SUMMARY:Tranmere Rovers 1-1 Rochdale
+DESCRIPTION:EFL League Two
+LOCATION:Prenton Park
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20261017-tranmere-rovers-barnet-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20261017
+DTEND;VALUE=DATE:20261018
+SUMMARY:TRANMERE | League Two | К11 | 🏟️ | Barnet 🇬🇧
+DESCRIPTION:Почеток: 16:00 (Europe/Madrid) · EFL League Two\nСта
+ дион: Prenton Park
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20261017-tranmere-rovers-barnet@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20261017T140000Z
+DTEND:20261017T154500Z
+SUMMARY:Tranmere Rovers 1-2 Barnet
+DESCRIPTION:EFL League Two
+LOCATION:Prenton Park
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20261020-northampton-town-tranmere-rovers-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20261020
+DTEND;VALUE=DATE:20261021
+SUMMARY:TRANMERE | League Two | К12 | ✈️ | Northampton Town 🇬🇧
+DESCRIPTION:Почеток: 20:45 (Europe/Madrid) · EFL League Two\nСта
+ дион: Sixfields Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20261020-northampton-town-tranmere-rovers@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20261020T184500Z
+DTEND:20261020T203000Z
+SUMMARY:Northampton Town 0-1 Tranmere Rovers
+DESCRIPTION:EFL League Two
+LOCATION:Sixfields Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20261024-crawley-town-tranmere-rovers-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20261024
+DTEND;VALUE=DATE:20261025
+SUMMARY:TRANMERE | League Two | К13 | ✈️ | Crawley Town 🇬🇧
+DESCRIPTION:Почеток: 16:00 (Europe/Madrid) · EFL League Two\nСта
+ дион: Broadfield Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20261024-crawley-town-tranmere-rovers@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20261024T140000Z
+DTEND:20261024T154500Z
+SUMMARY:Crawley Town 1-1 Tranmere Rovers
+DESCRIPTION:EFL League Two
+LOCATION:Broadfield Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20261031-tranmere-rovers-cheltenham-town-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20261031
+DTEND;VALUE=DATE:20261101
+SUMMARY:TRANMERE | League Two | К14 | 🏟️ | Cheltenham Town 🇬🇧
+DESCRIPTION:Почеток: 16:00 (Europe/Madrid) · EFL League Two\nСта
+ дион: Prenton Park
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20261031-tranmere-rovers-cheltenham-town@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20261031T150000Z
+DTEND:20261031T164500Z
+SUMMARY:Tranmere Rovers 3-1 Cheltenham Town
+DESCRIPTION:EFL League Two
+LOCATION:Prenton Park
+END:VEVENT
+BEGIN:VEVENT
 UID:facup-20261107-barnet-tranmere-rovers-dia@sportcal
-DTSTAMP:20261211T112020Z
+DTSTAMP:20261213T145109Z
 DTSTART;VALUE=DATE:20261107
 DTEND;VALUE=DATE:20261108
 SUMMARY:TRANMERE | ФА Куп | Прво коло | ✈️ | Barnet 🇬
@@ -56,7 +309,7 @@ DESCRIPTION:Почеток: 16:00 (Europe/Madrid) · ФА Куп\nСтад
 END:VEVENT
 BEGIN:VEVENT
 UID:facup-20261107-barnet-tranmere-rovers@sportcal
-DTSTAMP:20261211T112020Z
+DTSTAMP:20261213T145109Z
 DTSTART:20261107T150000Z
 DTEND:20261107T164500Z
 SUMMARY:Barnet 3-0 Tranmere Rovers
@@ -65,7 +318,7 @@ LOCATION:The Hive Stadium\, Edgware
 END:VEVENT
 BEGIN:VEVENT
 UID:efltrophy-20261110-stockport-county-tranmere-rovers-dia@sportcal
-DTSTAMP:20261211T112021Z
+DTSTAMP:20261213T145109Z
 DTSTART;VALUE=DATE:20261110
 DTEND;VALUE=DATE:20261111
 SUMMARY:TRANMERE | ЕФЛ Трофеј | Групна фаза - Север
@@ -75,7 +328,7 @@ DESCRIPTION:Почеток: 20:00 (Europe/Madrid) · ЕФЛ Трофеј\n
 END:VEVENT
 BEGIN:VEVENT
 UID:efltrophy-20261110-stockport-county-tranmere-rovers@sportcal
-DTSTAMP:20261211T112021Z
+DTSTAMP:20261213T145109Z
 DTSTART:20261110T190000Z
 DTEND:20261110T204500Z
 SUMMARY:Stockport County 0-0 Tranmere Rovers
@@ -83,8 +336,44 @@ DESCRIPTION:ЕФЛ Трофеј
 LOCATION:Edgeley Park\, Stockport
 END:VEVENT
 BEGIN:VEVENT
+UID:leaguetwo-20261114-fleetwood-town-tranmere-rovers-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20261114
+DTEND;VALUE=DATE:20261115
+SUMMARY:TRANMERE | League Two | К15 | ✈️ | Fleetwood Town 🇬🇧
+DESCRIPTION:Почеток: 18:30 (Europe/Madrid) · EFL League Two\nСта
+ дион: Highbury Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20261114-fleetwood-town-tranmere-rovers@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20261114T173000Z
+DTEND:20261114T191500Z
+SUMMARY:Fleetwood Town 1-0 Tranmere Rovers
+DESCRIPTION:EFL League Two
+LOCATION:Highbury Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20261121-tranmere-rovers-colchester-united-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20261121
+DTEND;VALUE=DATE:20261122
+SUMMARY:TRANMERE | League Two | К16 | 🏟️ | Colchester United 🇬🇧
+DESCRIPTION:Почеток: 16:00 (Europe/Madrid) · EFL League Two\nСта
+ дион: Prenton Park
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20261121-tranmere-rovers-colchester-united@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20261121T150000Z
+DTEND:20261121T164500Z
+SUMMARY:Tranmere Rovers 2-1 Colchester United
+DESCRIPTION:EFL League Two
+LOCATION:Prenton Park
+END:VEVENT
+BEGIN:VEVENT
 UID:efltrophy-20261124-tranmere-rovers-everton-u21-dia@sportcal
-DTSTAMP:20261211T112021Z
+DTSTAMP:20261213T145109Z
 DTSTART;VALUE=DATE:20261124
 DTEND;VALUE=DATE:20261125
 SUMMARY:TRANMERE | ЕФЛ Трофеј | Групна фаза - Север
@@ -94,7 +383,7 @@ DESCRIPTION:Почеток: 20:00 (Europe/Madrid) · ЕФЛ Трофеј\n
 END:VEVENT
 BEGIN:VEVENT
 UID:efltrophy-20261124-tranmere-rovers-everton-u21@sportcal
-DTSTAMP:20261211T112021Z
+DTSTAMP:20261213T145109Z
 DTSTART:20261124T190000Z
 DTEND:20261124T204500Z
 SUMMARY:Tranmere Rovers 2-1 Everton U21
@@ -102,8 +391,44 @@ DESCRIPTION:ЕФЛ Трофеј
 LOCATION:Prenton Park\, Birkenhead
 END:VEVENT
 BEGIN:VEVENT
+UID:leaguetwo-20261128-bristol-rovers-tranmere-rovers-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:TRANMERE | League Two | К17 | ✈️ | Bristol Rovers 🇬🇧
+DESCRIPTION:Почеток: 13:30 (Europe/Madrid) · EFL League Two\nСта
+ дион: Memorial Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20261128-bristol-rovers-tranmere-rovers@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20261128T123000Z
+DTEND:20261128T141500Z
+SUMMARY:Bristol Rovers 1-3 Tranmere Rovers
+DESCRIPTION:EFL League Two
+LOCATION:Memorial Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20261205-tranmere-rovers-salford-city-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:TRANMERE | League Two | К18 | 🏟️ | Salford City 🇬🇧
+DESCRIPTION:Почеток: 16:00 (Europe/Madrid) · EFL League Two\nСта
+ дион: Prenton Park
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20261205-tranmere-rovers-salford-city@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20261205T150000Z
+DTEND:20261205T164500Z
+SUMMARY:Tranmere Rovers 2-1 Salford City
+DESCRIPTION:EFL League Two
+LOCATION:Prenton Park
+END:VEVENT
+BEGIN:VEVENT
 UID:efltrophy-20261208-accrington-stanley-tranmere-rovers-dia@sportcal
-DTSTAMP:20261211T112021Z
+DTSTAMP:20261213T145109Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:TRANMERE | ЕФЛ Трофеј | 1/16-финале - Северна
@@ -113,11 +438,516 @@ DESCRIPTION:Почеток: 20:00 (Europe/Madrid) · ЕФЛ Трофеј\n
 END:VEVENT
 BEGIN:VEVENT
 UID:efltrophy-20261208-accrington-stanley-tranmere-rovers@sportcal
-DTSTAMP:20261211T112021Z
+DTSTAMP:20261213T145109Z
 DTSTART:20261208T190000Z
 DTEND:20261208T204500Z
 SUMMARY:Accrington Stanley 0-3 Tranmere Rovers
 DESCRIPTION:ЕФЛ Трофеј
 LOCATION:Crown Ground\, Accrington
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20261212-tranmere-rovers-york-city-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:TRANMERE | League Two | К19 | 🏟️ | York City 🇬🇧
+DESCRIPTION:Почеток: 13:30 (Europe/Madrid) · EFL League Two\nСта
+ дион: Prenton Park
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20261212-tranmere-rovers-york-city@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20261212T123000Z
+DTEND:20261212T141500Z
+SUMMARY:Tranmere Rovers 3-1 York City
+DESCRIPTION:EFL League Two
+LOCATION:Prenton Park
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20261219-swindon-town-tranmere-rovers-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:TRANMERE | League Two | К20 | ✈️ | Swindon Town 🇬🇧
+DESCRIPTION:Почеток: 16:00 (Europe/Madrid) · EFL League Two\nСта
+ дион: The Nigel Eady County Ground
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20261219-swindon-town-tranmere-rovers@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20261219T150000Z
+DTEND:20261219T164500Z
+SUMMARY:Swindon Town - Tranmere Rovers
+DESCRIPTION:EFL League Two
+LOCATION:The Nigel Eady County Ground
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20261226-tranmere-rovers-accrington-stanley-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:TRANMERE | League Two | К21 | 🏟️ | Accrington Stanley 🇬
+ 🇧
+DESCRIPTION:Почеток: 16:00 (Europe/Madrid) · EFL League Two\nСта
+ дион: Prenton Park
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20261226-tranmere-rovers-accrington-stanley@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20261226T150000Z
+DTEND:20261226T164500Z
+SUMMARY:Tranmere Rovers - Accrington Stanley
+DESCRIPTION:EFL League Two
+LOCATION:Prenton Park
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20261229-crewe-alexandra-tranmere-rovers-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+SUMMARY:TRANMERE | League Two | К22 | ✈️ | Crewe Alexandra 🇬🇧
+DESCRIPTION:Почеток: 20:45 (Europe/Madrid) · EFL League Two\nСта
+ дион: Mornflake Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20261229-crewe-alexandra-tranmere-rovers@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20261229T194500Z
+DTEND:20261229T213000Z
+SUMMARY:Crewe Alexandra - Tranmere Rovers
+DESCRIPTION:EFL League Two
+LOCATION:Mornflake Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20270101-grimsby-town-tranmere-rovers-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:TRANMERE | League Two | К23 | ✈️ | Grimsby Town 🇬🇧
+DESCRIPTION:Почеток: 16:00 (Europe/Madrid) · EFL League Two\nСта
+ дион: Blundell Park
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20270101-grimsby-town-tranmere-rovers@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20270101T150000Z
+DTEND:20270101T164500Z
+SUMMARY:Grimsby Town - Tranmere Rovers
+DESCRIPTION:EFL League Two
+LOCATION:Blundell Park
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20270109-tranmere-rovers-swindon-town-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:TRANMERE | League Two | К24 | 🏟️ | Swindon Town 🇬🇧
+DESCRIPTION:Почеток: 16:00 (Europe/Madrid) · EFL League Two\nСта
+ дион: Prenton Park
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20270109-tranmere-rovers-swindon-town@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20270109T150000Z
+DTEND:20270109T164500Z
+SUMMARY:Tranmere Rovers - Swindon Town
+DESCRIPTION:EFL League Two
+LOCATION:Prenton Park
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20270116-barnet-tranmere-rovers-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:TRANMERE | League Two | К25 | ✈️ | Barnet 🇬🇧
+DESCRIPTION:Почеток: 16:00 (Europe/Madrid) · EFL League Two\nСта
+ дион: The Hive Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20270116-barnet-tranmere-rovers@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20270116T150000Z
+DTEND:20270116T164500Z
+SUMMARY:Barnet - Tranmere Rovers
+DESCRIPTION:EFL League Two
+LOCATION:The Hive Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20270119-tranmere-rovers-northampton-town-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+SUMMARY:TRANMERE | League Two | К26 | 🏟️ | Northampton Town 🇬🇧
+DESCRIPTION:Почеток: 20:45 (Europe/Madrid) · EFL League Two\nСта
+ дион: Prenton Park
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20270119-tranmere-rovers-northampton-town@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20270119T194500Z
+DTEND:20270119T213000Z
+SUMMARY:Tranmere Rovers - Northampton Town
+DESCRIPTION:EFL League Two
+LOCATION:Prenton Park
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20270123-tranmere-rovers-crawley-town-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:TRANMERE | League Two | К27 | 🏟️ | Crawley Town 🇬🇧
+DESCRIPTION:Почеток: 16:00 (Europe/Madrid) · EFL League Two\nСта
+ дион: Prenton Park
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20270123-tranmere-rovers-crawley-town@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20270123T150000Z
+DTEND:20270123T164500Z
+SUMMARY:Tranmere Rovers - Crawley Town
+DESCRIPTION:EFL League Two
+LOCATION:Prenton Park
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20270130-cheltenham-town-tranmere-rovers-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:TRANMERE | League Two | К28 | ✈️ | Cheltenham Town 🇬🇧
+DESCRIPTION:Почеток: 16:00 (Europe/Madrid) · EFL League Two\nСта
+ дион: EV Charger Points Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20270130-cheltenham-town-tranmere-rovers@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20270130T150000Z
+DTEND:20270130T164500Z
+SUMMARY:Cheltenham Town - Tranmere Rovers
+DESCRIPTION:EFL League Two
+LOCATION:EV Charger Points Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20270206-tranmere-rovers-newport-county-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:TRANMERE | League Two | К29 | 🏟️ | Newport County 🇬🇧
+DESCRIPTION:Почеток: 13:30 (Europe/Madrid) · EFL League Two\nСта
+ дион: Prenton Park
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20270206-tranmere-rovers-newport-county@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20270206T123000Z
+DTEND:20270206T141500Z
+SUMMARY:Tranmere Rovers - Newport County
+DESCRIPTION:EFL League Two
+LOCATION:Prenton Park
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20270209-rotherham-united-tranmere-rovers-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270210
+SUMMARY:TRANMERE | League Two | К30 | ✈️ | Rotherham United 🇬🇧
+DESCRIPTION:Почеток: 20:45 (Europe/Madrid) · EFL League Two\nСта
+ дион: AESSEAL New York Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20270209-rotherham-united-tranmere-rovers@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20270209T194500Z
+DTEND:20270209T213000Z
+SUMMARY:Rotherham United - Tranmere Rovers
+DESCRIPTION:EFL League Two
+LOCATION:AESSEAL New York Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20270213-oldham-athletic-tranmere-rovers-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270214
+SUMMARY:TRANMERE | League Two | К31 | ✈️ | Oldham Athletic 🇬🇧
+DESCRIPTION:Почеток: 13:30 (Europe/Madrid) · EFL League Two\nСта
+ дион: Boundary Park
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20270213-oldham-athletic-tranmere-rovers@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20270213T123000Z
+DTEND:20270213T141500Z
+SUMMARY:Oldham Athletic - Tranmere Rovers
+DESCRIPTION:EFL League Two
+LOCATION:Boundary Park
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20270220-tranmere-rovers-gillingham-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+SUMMARY:TRANMERE | League Two | К32 | 🏟️ | Gillingham 🇬🇧
+DESCRIPTION:Почеток: 16:00 (Europe/Madrid) · EFL League Two\nСта
+ дион: Prenton Park
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20270220-tranmere-rovers-gillingham@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20270220T150000Z
+DTEND:20270220T164500Z
+SUMMARY:Tranmere Rovers - Gillingham
+DESCRIPTION:EFL League Two
+LOCATION:Prenton Park
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20270227-tranmere-rovers-fleetwood-town-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270228
+SUMMARY:TRANMERE | League Two | К33 | 🏟️ | Fleetwood Town 🇬🇧
+DESCRIPTION:Почеток: 16:00 (Europe/Madrid) · EFL League Two\nСта
+ дион: Prenton Park
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20270227-tranmere-rovers-fleetwood-town@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20270227T150000Z
+DTEND:20270227T164500Z
+SUMMARY:Tranmere Rovers - Fleetwood Town
+DESCRIPTION:EFL League Two
+LOCATION:Prenton Park
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20270306-shrewsbury-town-tranmere-rovers-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270307
+SUMMARY:TRANMERE | League Two | К34 | ✈️ | Shrewsbury Town 🇬🇧
+DESCRIPTION:Почеток: 16:00 (Europe/Madrid) · EFL League Two\nСта
+ дион: The Croud Meadow
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20270306-shrewsbury-town-tranmere-rovers@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20270306T150000Z
+DTEND:20270306T164500Z
+SUMMARY:Shrewsbury Town - Tranmere Rovers
+DESCRIPTION:EFL League Two
+LOCATION:The Croud Meadow
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20270313-tranmere-rovers-port-vale-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270314
+SUMMARY:TRANMERE | League Two | К35 | 🏟️ | Port Vale 🇬🇧
+DESCRIPTION:Почеток: 16:00 (Europe/Madrid) · EFL League Two\nСта
+ дион: Prenton Park
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20270313-tranmere-rovers-port-vale@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20270313T150000Z
+DTEND:20270313T164500Z
+SUMMARY:Tranmere Rovers - Port Vale
+DESCRIPTION:EFL League Two
+LOCATION:Prenton Park
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20270320-colchester-united-tranmere-rovers-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+SUMMARY:TRANMERE | League Two | К36 | ✈️ | Colchester United 🇬🇧
+DESCRIPTION:Почеток: 16:00 (Europe/Madrid) · EFL League Two\nСта
+ дион: JobServe Community Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20270320-colchester-united-tranmere-rovers@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20270320T150000Z
+DTEND:20270320T164500Z
+SUMMARY:Colchester United - Tranmere Rovers
+DESCRIPTION:EFL League Two
+LOCATION:JobServe Community Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20270326-tranmere-rovers-grimsby-town-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270327
+SUMMARY:TRANMERE | League Two | К37 | 🏟️ | Grimsby Town 🇬🇧
+DESCRIPTION:Почеток: 16:00 (Europe/Madrid) · EFL League Two\nСта
+ дион: Prenton Park
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20270326-tranmere-rovers-grimsby-town@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20270326T150000Z
+DTEND:20270326T164500Z
+SUMMARY:Tranmere Rovers - Grimsby Town
+DESCRIPTION:EFL League Two
+LOCATION:Prenton Park
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20270329-accrington-stanley-tranmere-rovers-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20270329
+DTEND;VALUE=DATE:20270330
+SUMMARY:TRANMERE | League Two | К38 | ✈️ | Accrington Stanley 🇬🇧
+DESCRIPTION:Почеток: 16:00 (Europe/Madrid) · EFL League Two\nСта
+ дион: Wham Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20270329-accrington-stanley-tranmere-rovers@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20270329T140000Z
+DTEND:20270329T154500Z
+SUMMARY:Accrington Stanley - Tranmere Rovers
+DESCRIPTION:EFL League Two
+LOCATION:Wham Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20270403-tranmere-rovers-crewe-alexandra-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20270403
+DTEND;VALUE=DATE:20270404
+SUMMARY:TRANMERE | League Two | К39 | 🏟️ | Crewe Alexandra 🇬🇧
+DESCRIPTION:Почеток: 16:00 (Europe/Madrid) · EFL League Two\nСта
+ дион: Prenton Park
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20270403-tranmere-rovers-crewe-alexandra@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20270403T140000Z
+DTEND:20270403T154500Z
+SUMMARY:Tranmere Rovers - Crewe Alexandra
+DESCRIPTION:EFL League Two
+LOCATION:Prenton Park
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20270410-york-city-tranmere-rovers-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20270410
+DTEND;VALUE=DATE:20270411
+SUMMARY:TRANMERE | League Two | К40 | ✈️ | York City 🇬🇧
+DESCRIPTION:Почеток: 16:00 (Europe/Madrid) · EFL League Two\nСта
+ дион: LNER Community Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20270410-york-city-tranmere-rovers@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20270410T140000Z
+DTEND:20270410T154500Z
+SUMMARY:York City - Tranmere Rovers
+DESCRIPTION:EFL League Two
+LOCATION:LNER Community Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20270413-rochdale-tranmere-rovers-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20270413
+DTEND;VALUE=DATE:20270414
+SUMMARY:TRANMERE | League Two | К41 | ✈️ | Rochdale 🇬🇧
+DESCRIPTION:Почеток: 20:45 (Europe/Madrid) · EFL League Two\nСта
+ дион: Crown Oil Arena
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20270413-rochdale-tranmere-rovers@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20270413T184500Z
+DTEND:20270413T203000Z
+SUMMARY:Rochdale - Tranmere Rovers
+DESCRIPTION:EFL League Two
+LOCATION:Crown Oil Arena
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20270417-tranmere-rovers-exeter-city-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20270417
+DTEND;VALUE=DATE:20270418
+SUMMARY:TRANMERE | League Two | К42 | 🏟️ | Exeter City 🇬🇧
+DESCRIPTION:Почеток: 16:00 (Europe/Madrid) · EFL League Two\nСта
+ дион: Prenton Park
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20270417-tranmere-rovers-exeter-city@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20270417T140000Z
+DTEND:20270417T154500Z
+SUMMARY:Tranmere Rovers - Exeter City
+DESCRIPTION:EFL League Two
+LOCATION:Prenton Park
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20270424-walsall-tranmere-rovers-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20270424
+DTEND;VALUE=DATE:20270425
+SUMMARY:TRANMERE | League Two | К43 | ✈️ | Walsall 🇬🇧
+DESCRIPTION:Почеток: 16:00 (Europe/Madrid) · EFL League Two\nСта
+ дион: Pallet-Track Bescot Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20270424-walsall-tranmere-rovers@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20270424T140000Z
+DTEND:20270424T154500Z
+SUMMARY:Walsall - Tranmere Rovers
+DESCRIPTION:EFL League Two
+LOCATION:Pallet-Track Bescot Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20270427-tranmere-rovers-chesterfield-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20270427
+DTEND;VALUE=DATE:20270428
+SUMMARY:TRANMERE | League Two | К44 | 🏟️ | Chesterfield 🇬🇧
+DESCRIPTION:Почеток: 20:45 (Europe/Madrid) · EFL League Two\nСта
+ дион: Prenton Park
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20270427-tranmere-rovers-chesterfield@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20270427T184500Z
+DTEND:20270427T203000Z
+SUMMARY:Tranmere Rovers - Chesterfield
+DESCRIPTION:EFL League Two
+LOCATION:Prenton Park
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20270501-tranmere-rovers-bristol-rovers-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:TRANMERE | League Two | К45 | 🏟️ | Bristol Rovers 🇬🇧
+DESCRIPTION:Почеток: 16:00 (Europe/Madrid) · EFL League Two\nСта
+ дион: Prenton Park
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20270501-tranmere-rovers-bristol-rovers@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20270501T140000Z
+DTEND:20270501T154500Z
+SUMMARY:Tranmere Rovers - Bristol Rovers
+DESCRIPTION:EFL League Two
+LOCATION:Prenton Park
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20270508-salford-city-tranmere-rovers-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20270508
+DTEND;VALUE=DATE:20270509
+SUMMARY:TRANMERE | League Two | К46 | ✈️ | Salford City 🇬🇧
+DESCRIPTION:Почеток: 16:00 (Europe/Madrid) · EFL League Two\nСта
+ дион: AIG Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20270508-salford-city-tranmere-rovers@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20270508T140000Z
+DTEND:20270508T154500Z
+SUMMARY:Salford City - Tranmere Rovers
+DESCRIPTION:EFL League Two
+LOCATION:AIG Stadium
 END:VEVENT
 END:VCALENDAR

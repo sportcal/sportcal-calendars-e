@@ -4,11 +4,12 @@ PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Salford City · Totes les competicions
-X-WR-CALDESC:Totes les competicions: EFL Trophy\, FA Cup\, League Cup.
-X-SPORTCAL-COMBINED:efltrophy,facup,leaguecup
+X-WR-CALDESC:Totes les competicions: EFL Trophy\, FA Cup\, League Cup\, Lea
+ gue Two.
+X-SPORTCAL-COMBINED:efltrophy,facup,leaguecup,leaguetwo
 BEGIN:VEVENT
 UID:leaguecup-20260808-salford-city-shrewsbury-town-dia@sportcal
-DTSTAMP:20261211T112020Z
+DTSTAMP:20261213T145109Z
 DTSTART;VALUE=DATE:20260808
 DTEND;VALUE=DATE:20260809
 SUMMARY:SALFORD | Cwpan y Gynghrair | Rownd gyntaf - Adran y gogledd | 🏟
@@ -18,7 +19,7 @@ DESCRIPTION:Cic gyntaf: 16:00 (Europe/Madrid) · Cwpan y Gynghrair\nStadiwm
 END:VEVENT
 BEGIN:VEVENT
 UID:leaguecup-20260808-salford-city-shrewsbury-town@sportcal
-DTSTAMP:20261211T112020Z
+DTSTAMP:20261213T145109Z
 DTSTART:20260808T140000Z
 DTEND:20260808T154500Z
 SUMMARY:Salford City 1-1 Shrewsbury Town
@@ -26,8 +27,134 @@ DESCRIPTION:Cwpan y Gynghrair
 LOCATION:Moor Lane\, Salford
 END:VEVENT
 BEGIN:VEVENT
+UID:leaguetwo-20260815-barnet-salford-city-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20260815
+DTEND;VALUE=DATE:20260816
+SUMMARY:SALFORD | League Two | R1 | ✈️ | Barnet 🇬🇧
+DESCRIPTION:Cic gyntaf: 16:00 (Europe/Madrid) · EFL League Two\nStadiwm: T
+ he Hive Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20260815-barnet-salford-city@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20260815T140000Z
+DTEND:20260815T154500Z
+SUMMARY:Barnet 3-1 Salford City
+DESCRIPTION:EFL League Two
+LOCATION:The Hive Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20260822-salford-city-chesterfield-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20260822
+DTEND;VALUE=DATE:20260823
+SUMMARY:SALFORD | League Two | R2 | 🏟️ | Chesterfield 🇬🇧
+DESCRIPTION:Cic gyntaf: 13:30 (Europe/Madrid) · EFL League Two\nStadiwm: A
+ IG Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20260822-salford-city-chesterfield@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20260822T113000Z
+DTEND:20260822T131500Z
+SUMMARY:Salford City 0-1 Chesterfield
+DESCRIPTION:EFL League Two
+LOCATION:AIG Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20260829-shrewsbury-town-salford-city-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20260829
+DTEND;VALUE=DATE:20260830
+SUMMARY:SALFORD | League Two | R3 | ✈️ | Shrewsbury Town 🇬🇧
+DESCRIPTION:Cic gyntaf: 16:00 (Europe/Madrid) · EFL League Two\nStadiwm: T
+ he Croud Meadow
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20260829-shrewsbury-town-salford-city@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20260829T140000Z
+DTEND:20260829T154500Z
+SUMMARY:Shrewsbury Town 1-0 Salford City
+DESCRIPTION:EFL League Two
+LOCATION:The Croud Meadow
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20260901-salford-city-newport-county-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20260901
+DTEND;VALUE=DATE:20260902
+SUMMARY:SALFORD | League Two | R4 | 🏟️ | Newport County 🇬🇧
+DESCRIPTION:Cic gyntaf: 20:45 (Europe/Madrid) · EFL League Two\nStadiwm: A
+ IG Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20260901-salford-city-newport-county@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20260901T184500Z
+DTEND:20260901T203000Z
+SUMMARY:Salford City 2-1 Newport County
+DESCRIPTION:EFL League Two
+LOCATION:AIG Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20260905-salford-city-port-vale-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20260905
+DTEND;VALUE=DATE:20260906
+SUMMARY:SALFORD | League Two | R5 | 🏟️ | Port Vale 🇬🇧
+DESCRIPTION:Cic gyntaf: 13:30 (Europe/Madrid) · EFL League Two\nStadiwm: A
+ IG Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20260905-salford-city-port-vale@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20260905T113000Z
+DTEND:20260905T131500Z
+SUMMARY:Salford City 1-0 Port Vale
+DESCRIPTION:EFL League Two
+LOCATION:AIG Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20260912-rotherham-united-salford-city-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20260912
+DTEND;VALUE=DATE:20260913
+SUMMARY:SALFORD | League Two | R6 | ✈️ | Rotherham United 🇬🇧
+DESCRIPTION:Cic gyntaf: 16:00 (Europe/Madrid) · EFL League Two\nStadiwm: A
+ ESSEAL New York Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20260912-rotherham-united-salford-city@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20260912T140000Z
+DTEND:20260912T154500Z
+SUMMARY:Rotherham United 3-3 Salford City
+DESCRIPTION:EFL League Two
+LOCATION:AESSEAL New York Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20260919-salford-city-swindon-town-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20260919
+DTEND;VALUE=DATE:20260920
+SUMMARY:SALFORD | League Two | R7 | 🏟️ | Swindon Town 🇬🇧
+DESCRIPTION:Cic gyntaf: 16:00 (Europe/Madrid) · EFL League Two\nStadiwm: A
+ IG Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20260919-salford-city-swindon-town@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20260919T140000Z
+DTEND:20260919T154500Z
+SUMMARY:Salford City 1-0 Swindon Town
+DESCRIPTION:EFL League Two
+LOCATION:AIG Stadium
+END:VEVENT
+BEGIN:VEVENT
 UID:efltrophy-20260922-salford-city-sheffield-wednesday-dia@sportcal
-DTSTAMP:20261211T112021Z
+DTSTAMP:20261213T145109Z
 DTSTART;VALUE=DATE:20260922
 DTEND;VALUE=DATE:20260923
 SUMMARY:SALFORD | EFL Trophy | Cyfnod grwpiau - Adran y gogledd | 🏟️ |
@@ -37,7 +164,7 @@ DESCRIPTION:Cic gyntaf: 20:00 (Europe/Madrid) · EFL Trophy\nStadiwm: Moor
 END:VEVENT
 BEGIN:VEVENT
 UID:efltrophy-20260922-salford-city-sheffield-wednesday@sportcal
-DTSTAMP:20261211T112021Z
+DTSTAMP:20261213T145109Z
 DTSTART:20260922T180000Z
 DTEND:20260922T194500Z
 SUMMARY:Salford City 1-2 Sheffield Wednesday
@@ -45,8 +172,44 @@ DESCRIPTION:EFL Trophy
 LOCATION:Moor Lane\, Salford
 END:VEVENT
 BEGIN:VEVENT
+UID:leaguetwo-20260926-oldham-athletic-salford-city-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20260926
+DTEND;VALUE=DATE:20260927
+SUMMARY:SALFORD | League Two | R8 | ✈️ | Oldham Athletic 🇬🇧
+DESCRIPTION:Cic gyntaf: 18:30 (Europe/Madrid) · EFL League Two\nStadiwm: B
+ oundary Park
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20260926-oldham-athletic-salford-city@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20260926T163000Z
+DTEND:20260926T181500Z
+SUMMARY:Oldham Athletic 1-4 Salford City
+DESCRIPTION:EFL League Two
+LOCATION:Boundary Park
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20261003-salford-city-fleetwood-town-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20261003
+DTEND;VALUE=DATE:20261004
+SUMMARY:SALFORD | League Two | R9 | 🏟️ | Fleetwood Town 🇬🇧
+DESCRIPTION:Cic gyntaf: 16:00 (Europe/Madrid) · EFL League Two\nStadiwm: A
+ IG Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20261003-salford-city-fleetwood-town@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20261003T140000Z
+DTEND:20261003T154500Z
+SUMMARY:Salford City 1-0 Fleetwood Town
+DESCRIPTION:EFL League Two
+LOCATION:AIG Stadium
+END:VEVENT
+BEGIN:VEVENT
 UID:efltrophy-20261006-accrington-stanley-salford-city-dia@sportcal
-DTSTAMP:20261211T112021Z
+DTSTAMP:20261213T145109Z
 DTSTART;VALUE=DATE:20261006
 DTEND;VALUE=DATE:20261007
 SUMMARY:SALFORD | EFL Trophy | Cyfnod grwpiau - Adran y gogledd | ✈️ | 
@@ -56,7 +219,7 @@ DESCRIPTION:Cic gyntaf: 20:00 (Europe/Madrid) · EFL Trophy\nStadiwm: Crown
 END:VEVENT
 BEGIN:VEVENT
 UID:efltrophy-20261006-accrington-stanley-salford-city@sportcal
-DTSTAMP:20261211T112021Z
+DTSTAMP:20261213T145109Z
 DTSTART:20261006T180000Z
 DTEND:20261006T194500Z
 SUMMARY:Accrington Stanley 1-1 Salford City
@@ -64,8 +227,98 @@ DESCRIPTION:EFL Trophy
 LOCATION:Crown Ground\, Accrington
 END:VEVENT
 BEGIN:VEVENT
+UID:leaguetwo-20261010-cheltenham-town-salford-city-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20261010
+DTEND;VALUE=DATE:20261011
+SUMMARY:SALFORD | League Two | R10 | ✈️ | Cheltenham Town 🇬🇧
+DESCRIPTION:Cic gyntaf: 16:00 (Europe/Madrid) · EFL League Two\nStadiwm: E
+ V Charger Points Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20261010-cheltenham-town-salford-city@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20261010T140000Z
+DTEND:20261010T154500Z
+SUMMARY:Cheltenham Town 0-2 Salford City
+DESCRIPTION:EFL League Two
+LOCATION:EV Charger Points Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20261017-salford-city-crawley-town-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20261017
+DTEND;VALUE=DATE:20261018
+SUMMARY:SALFORD | League Two | R11 | 🏟️ | Crawley Town 🇬🇧
+DESCRIPTION:Cic gyntaf: 16:00 (Europe/Madrid) · EFL League Two\nStadiwm: A
+ IG Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20261017-salford-city-crawley-town@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20261017T140000Z
+DTEND:20261017T154500Z
+SUMMARY:Salford City 2-1 Crawley Town
+DESCRIPTION:EFL League Two
+LOCATION:AIG Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20261020-bristol-rovers-salford-city-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20261020
+DTEND;VALUE=DATE:20261021
+SUMMARY:SALFORD | League Two | R12 | ✈️ | Bristol Rovers 🇬🇧
+DESCRIPTION:Cic gyntaf: 20:45 (Europe/Madrid) · EFL League Two\nStadiwm: M
+ emorial Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20261020-bristol-rovers-salford-city@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20261020T184500Z
+DTEND:20261020T203000Z
+SUMMARY:Bristol Rovers 1-2 Salford City
+DESCRIPTION:EFL League Two
+LOCATION:Memorial Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20261026-walsall-salford-city-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20261026
+DTEND;VALUE=DATE:20261027
+SUMMARY:SALFORD | League Two | R13 | ✈️ | Walsall 🇬🇧
+DESCRIPTION:Cic gyntaf: 21:00 (Europe/Madrid) · EFL League Two\nStadiwm: P
+ allet-Track Bescot Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20261026-walsall-salford-city@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20261026T200000Z
+DTEND:20261026T214500Z
+SUMMARY:Walsall 2-4 Salford City
+DESCRIPTION:EFL League Two
+LOCATION:Pallet-Track Bescot Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20261031-salford-city-exeter-city-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20261031
+DTEND;VALUE=DATE:20261101
+SUMMARY:SALFORD | League Two | R14 | 🏟️ | Exeter City 🇬🇧
+DESCRIPTION:Cic gyntaf: 16:00 (Europe/Madrid) · EFL League Two\nStadiwm: A
+ IG Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20261031-salford-city-exeter-city@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20261031T150000Z
+DTEND:20261031T164500Z
+SUMMARY:Salford City 2-1 Exeter City
+DESCRIPTION:EFL League Two
+LOCATION:AIG Stadium
+END:VEVENT
+BEGIN:VEVENT
 UID:facup-20261107-carlisle-united-salford-city-dia@sportcal
-DTSTAMP:20261211T112020Z
+DTSTAMP:20261213T145109Z
 DTSTART;VALUE=DATE:20261107
 DTEND;VALUE=DATE:20261108
 SUMMARY:SALFORD | FA Cup | Rownd gyntaf | ✈️ | Carlisle United 🇬🇧
@@ -74,7 +327,7 @@ DESCRIPTION:Cic gyntaf: 16:00 (Europe/Madrid) · FA Cup\nStadiwm: Brunton P
 END:VEVENT
 BEGIN:VEVENT
 UID:facup-20261107-carlisle-united-salford-city@sportcal
-DTSTAMP:20261211T112020Z
+DTSTAMP:20261213T145109Z
 DTSTART:20261107T150000Z
 DTEND:20261107T164500Z
 SUMMARY:Carlisle United 1-0 Salford City
@@ -82,8 +335,44 @@ DESCRIPTION:FA Cup
 LOCATION:Brunton Park\, Carlisle
 END:VEVENT
 BEGIN:VEVENT
+UID:leaguetwo-20261114-salford-city-northampton-town-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20261114
+DTEND;VALUE=DATE:20261115
+SUMMARY:SALFORD | League Two | R15 | 🏟️ | Northampton Town 🇬🇧
+DESCRIPTION:Cic gyntaf: 16:00 (Europe/Madrid) · EFL League Two\nStadiwm: A
+ IG Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20261114-salford-city-northampton-town@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20261114T150000Z
+DTEND:20261114T164500Z
+SUMMARY:Salford City 1-1 Northampton Town
+DESCRIPTION:EFL League Two
+LOCATION:AIG Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20261121-accrington-stanley-salford-city-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20261121
+DTEND;VALUE=DATE:20261122
+SUMMARY:SALFORD | League Two | R16 | ✈️ | Accrington Stanley 🇬🇧
+DESCRIPTION:Cic gyntaf: 16:00 (Europe/Madrid) · EFL League Two\nStadiwm: W
+ ham Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20261121-accrington-stanley-salford-city@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20261121T150000Z
+DTEND:20261121T164500Z
+SUMMARY:Accrington Stanley 1-1 Salford City
+DESCRIPTION:EFL League Two
+LOCATION:Wham Stadium
+END:VEVENT
+BEGIN:VEVENT
 UID:efltrophy-20261124-salford-city-sunderland-u21-dia@sportcal
-DTSTAMP:20261211T112021Z
+DTSTAMP:20261213T145109Z
 DTSTART;VALUE=DATE:20261124
 DTEND;VALUE=DATE:20261125
 SUMMARY:SALFORD | EFL Trophy | Cyfnod grwpiau - Adran y gogledd | 🏟️ |
@@ -93,11 +382,551 @@ DESCRIPTION:Cic gyntaf: 20:00 (Europe/Madrid) · EFL Trophy\nStadiwm: Moor
 END:VEVENT
 BEGIN:VEVENT
 UID:efltrophy-20261124-salford-city-sunderland-u21@sportcal
-DTSTAMP:20261211T112021Z
+DTSTAMP:20261213T145109Z
 DTSTART:20261124T190000Z
 DTEND:20261124T204500Z
 SUMMARY:Salford City 3-2 Sunderland U21
 DESCRIPTION:EFL Trophy
 LOCATION:Moor Lane\, Salford
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20261128-salford-city-gillingham-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:SALFORD | League Two | R17 | 🏟️ | Gillingham 🇬🇧
+DESCRIPTION:Cic gyntaf: 16:00 (Europe/Madrid) · EFL League Two\nStadiwm: A
+ IG Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20261128-salford-city-gillingham@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20261128T150000Z
+DTEND:20261128T164500Z
+SUMMARY:Salford City 1-2 Gillingham
+DESCRIPTION:EFL League Two
+LOCATION:AIG Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20261205-tranmere-rovers-salford-city-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:SALFORD | League Two | R18 | ✈️ | Tranmere Rovers 🇬🇧
+DESCRIPTION:Cic gyntaf: 16:00 (Europe/Madrid) · EFL League Two\nStadiwm: P
+ renton Park
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20261205-tranmere-rovers-salford-city@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20261205T150000Z
+DTEND:20261205T164500Z
+SUMMARY:Tranmere Rovers 2-1 Salford City
+DESCRIPTION:EFL League Two
+LOCATION:Prenton Park
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20261212-salford-city-colchester-united-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:SALFORD | League Two | R19 | 🏟️ | Colchester United 🇬🇧
+DESCRIPTION:Cic gyntaf: 16:00 (Europe/Madrid) · EFL League Two\nStadiwm: A
+ IG Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20261212-salford-city-colchester-united@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20261212T150000Z
+DTEND:20261212T164500Z
+SUMMARY:Salford City 1-0 Colchester United
+DESCRIPTION:EFL League Two
+LOCATION:AIG Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20261217-crewe-alexandra-salford-city-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:SALFORD | League Two | R20 | ✈️ | Crewe Alexandra 🇬🇧
+DESCRIPTION:Cic gyntaf: 21:00 (Europe/Madrid) · EFL League Two\nStadiwm: M
+ ornflake Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20261217-crewe-alexandra-salford-city@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20261217T200000Z
+DTEND:20261217T214500Z
+SUMMARY:Crewe Alexandra - Salford City
+DESCRIPTION:EFL League Two
+LOCATION:Mornflake Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20261226-salford-city-grimsby-town-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:SALFORD | League Two | R21 | 🏟️ | Grimsby Town 🇬🇧
+DESCRIPTION:Cic gyntaf: 16:00 (Europe/Madrid) · EFL League Two\nStadiwm: A
+ IG Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20261226-salford-city-grimsby-town@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20261226T150000Z
+DTEND:20261226T164500Z
+SUMMARY:Salford City - Grimsby Town
+DESCRIPTION:EFL League Two
+LOCATION:AIG Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20261229-rochdale-salford-city-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+SUMMARY:SALFORD | League Two | R22 | ✈️ | Rochdale 🇬🇧
+DESCRIPTION:Cic gyntaf: 20:45 (Europe/Madrid) · EFL League Two\nStadiwm: C
+ rown Oil Arena
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20261229-rochdale-salford-city@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20261229T194500Z
+DTEND:20261229T213000Z
+SUMMARY:Rochdale - Salford City
+DESCRIPTION:EFL League Two
+LOCATION:Crown Oil Arena
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20270101-york-city-salford-city-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:SALFORD | League Two | R23 | ✈️ | York City 🇬🇧
+DESCRIPTION:Cic gyntaf: 16:00 (Europe/Madrid) · EFL League Two\nStadiwm: L
+ NER Community Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20270101-york-city-salford-city@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20270101T150000Z
+DTEND:20270101T164500Z
+SUMMARY:York City - Salford City
+DESCRIPTION:EFL League Two
+LOCATION:LNER Community Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20270109-salford-city-crewe-alexandra-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:SALFORD | League Two | R24 | 🏟️ | Crewe Alexandra 🇬🇧
+DESCRIPTION:Cic gyntaf: 16:00 (Europe/Madrid) · EFL League Two\nStadiwm: A
+ IG Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20270109-salford-city-crewe-alexandra@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20270109T150000Z
+DTEND:20270109T164500Z
+SUMMARY:Salford City - Crewe Alexandra
+DESCRIPTION:EFL League Two
+LOCATION:AIG Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20270116-crawley-town-salford-city-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:SALFORD | League Two | R25 | ✈️ | Crawley Town 🇬🇧
+DESCRIPTION:Cic gyntaf: 16:00 (Europe/Madrid) · EFL League Two\nStadiwm: B
+ roadfield Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20270116-crawley-town-salford-city@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20270116T150000Z
+DTEND:20270116T164500Z
+SUMMARY:Crawley Town - Salford City
+DESCRIPTION:EFL League Two
+LOCATION:Broadfield Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20270119-salford-city-bristol-rovers-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+SUMMARY:SALFORD | League Two | R26 | 🏟️ | Bristol Rovers 🇬🇧
+DESCRIPTION:Cic gyntaf: 20:45 (Europe/Madrid) · EFL League Two\nStadiwm: A
+ IG Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20270119-salford-city-bristol-rovers@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20270119T194500Z
+DTEND:20270119T213000Z
+SUMMARY:Salford City - Bristol Rovers
+DESCRIPTION:EFL League Two
+LOCATION:AIG Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20270123-salford-city-walsall-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:SALFORD | League Two | R27 | 🏟️ | Walsall 🇬🇧
+DESCRIPTION:Cic gyntaf: 13:30 (Europe/Madrid) · EFL League Two\nStadiwm: A
+ IG Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20270123-salford-city-walsall@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20270123T123000Z
+DTEND:20270123T141500Z
+SUMMARY:Salford City - Walsall
+DESCRIPTION:EFL League Two
+LOCATION:AIG Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20270130-exeter-city-salford-city-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:SALFORD | League Two | R28 | ✈️ | Exeter City 🇬🇧
+DESCRIPTION:Cic gyntaf: 16:00 (Europe/Madrid) · EFL League Two\nStadiwm: S
+ t James Park
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20270130-exeter-city-salford-city@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20270130T150000Z
+DTEND:20270130T164500Z
+SUMMARY:Exeter City - Salford City
+DESCRIPTION:EFL League Two
+LOCATION:St James Park
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20270206-salford-city-shrewsbury-town-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:SALFORD | League Two | R29 | 🏟️ | Shrewsbury Town 🇬🇧
+DESCRIPTION:Cic gyntaf: 16:00 (Europe/Madrid) · EFL League Two\nStadiwm: A
+ IG Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20270206-salford-city-shrewsbury-town@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20270206T150000Z
+DTEND:20270206T164500Z
+SUMMARY:Salford City - Shrewsbury Town
+DESCRIPTION:EFL League Two
+LOCATION:AIG Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20270209-newport-county-salford-city-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270210
+SUMMARY:SALFORD | League Two | R30 | ✈️ | Newport County 🇬🇧
+DESCRIPTION:Cic gyntaf: 20:45 (Europe/Madrid) · EFL League Two\nStadiwm: R
+ odney Parade
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20270209-newport-county-salford-city@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20270209T194500Z
+DTEND:20270209T213000Z
+SUMMARY:Newport County - Salford City
+DESCRIPTION:EFL League Two
+LOCATION:Rodney Parade
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20270213-port-vale-salford-city-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270214
+SUMMARY:SALFORD | League Two | R31 | ✈️ | Port Vale 🇬🇧
+DESCRIPTION:Cic gyntaf: 13:30 (Europe/Madrid) · EFL League Two\nStadiwm: V
+ ale Park
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20270213-port-vale-salford-city@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20270213T123000Z
+DTEND:20270213T141500Z
+SUMMARY:Port Vale - Salford City
+DESCRIPTION:EFL League Two
+LOCATION:Vale Park
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20270220-salford-city-rotherham-united-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+SUMMARY:SALFORD | League Two | R32 | 🏟️ | Rotherham United 🇬🇧
+DESCRIPTION:Cic gyntaf: 16:00 (Europe/Madrid) · EFL League Two\nStadiwm: A
+ IG Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20270220-salford-city-rotherham-united@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20270220T150000Z
+DTEND:20270220T164500Z
+SUMMARY:Salford City - Rotherham United
+DESCRIPTION:EFL League Two
+LOCATION:AIG Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20270227-northampton-town-salford-city-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270228
+SUMMARY:SALFORD | League Two | R33 | ✈️ | Northampton Town 🇬🇧
+DESCRIPTION:Cic gyntaf: 16:00 (Europe/Madrid) · EFL League Two\nStadiwm: S
+ ixfields Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20270227-northampton-town-salford-city@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20270227T150000Z
+DTEND:20270227T164500Z
+SUMMARY:Northampton Town - Salford City
+DESCRIPTION:EFL League Two
+LOCATION:Sixfields Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20270306-salford-city-barnet-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270307
+SUMMARY:SALFORD | League Two | R34 | 🏟️ | Barnet 🇬🇧
+DESCRIPTION:Cic gyntaf: 16:00 (Europe/Madrid) · EFL League Two\nStadiwm: A
+ IG Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20270306-salford-city-barnet@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20270306T150000Z
+DTEND:20270306T164500Z
+SUMMARY:Salford City - Barnet
+DESCRIPTION:EFL League Two
+LOCATION:AIG Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20270313-chesterfield-salford-city-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270314
+SUMMARY:SALFORD | League Two | R35 | ✈️ | Chesterfield 🇬🇧
+DESCRIPTION:Cic gyntaf: 16:00 (Europe/Madrid) · EFL League Two\nStadiwm: S
+ MH Group Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20270313-chesterfield-salford-city@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20270313T150000Z
+DTEND:20270313T164500Z
+SUMMARY:Chesterfield - Salford City
+DESCRIPTION:EFL League Two
+LOCATION:SMH Group Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20270320-salford-city-accrington-stanley-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+SUMMARY:SALFORD | League Two | R36 | 🏟️ | Accrington Stanley 🇬🇧
+DESCRIPTION:Cic gyntaf: 16:00 (Europe/Madrid) · EFL League Two\nStadiwm: A
+ IG Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20270320-salford-city-accrington-stanley@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20270320T150000Z
+DTEND:20270320T164500Z
+SUMMARY:Salford City - Accrington Stanley
+DESCRIPTION:EFL League Two
+LOCATION:AIG Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20270326-salford-city-york-city-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270327
+SUMMARY:SALFORD | League Two | R37 | 🏟️ | York City 🇬🇧
+DESCRIPTION:Cic gyntaf: 16:00 (Europe/Madrid) · EFL League Two\nStadiwm: A
+ IG Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20270326-salford-city-york-city@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20270326T150000Z
+DTEND:20270326T164500Z
+SUMMARY:Salford City - York City
+DESCRIPTION:EFL League Two
+LOCATION:AIG Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20270329-grimsby-town-salford-city-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20270329
+DTEND;VALUE=DATE:20270330
+SUMMARY:SALFORD | League Two | R38 | ✈️ | Grimsby Town 🇬🇧
+DESCRIPTION:Cic gyntaf: 16:00 (Europe/Madrid) · EFL League Two\nStadiwm: B
+ lundell Park
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20270329-grimsby-town-salford-city@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20270329T140000Z
+DTEND:20270329T154500Z
+SUMMARY:Grimsby Town - Salford City
+DESCRIPTION:EFL League Two
+LOCATION:Blundell Park
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20270403-salford-city-rochdale-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20270403
+DTEND;VALUE=DATE:20270404
+SUMMARY:SALFORD | League Two | R39 | 🏟️ | Rochdale 🇬🇧
+DESCRIPTION:Cic gyntaf: 16:00 (Europe/Madrid) · EFL League Two\nStadiwm: A
+ IG Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20270403-salford-city-rochdale@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20270403T140000Z
+DTEND:20270403T154500Z
+SUMMARY:Salford City - Rochdale
+DESCRIPTION:EFL League Two
+LOCATION:AIG Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20270410-colchester-united-salford-city-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20270410
+DTEND;VALUE=DATE:20270411
+SUMMARY:SALFORD | League Two | R40 | ✈️ | Colchester United 🇬🇧
+DESCRIPTION:Cic gyntaf: 16:00 (Europe/Madrid) · EFL League Two\nStadiwm: J
+ obServe Community Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20270410-colchester-united-salford-city@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20270410T140000Z
+DTEND:20270410T154500Z
+SUMMARY:Colchester United - Salford City
+DESCRIPTION:EFL League Two
+LOCATION:JobServe Community Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20270413-salford-city-cheltenham-town-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20270413
+DTEND;VALUE=DATE:20270414
+SUMMARY:SALFORD | League Two | R41 | 🏟️ | Cheltenham Town 🇬🇧
+DESCRIPTION:Cic gyntaf: 20:45 (Europe/Madrid) · EFL League Two\nStadiwm: A
+ IG Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20270413-salford-city-cheltenham-town@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20270413T184500Z
+DTEND:20270413T203000Z
+SUMMARY:Salford City - Cheltenham Town
+DESCRIPTION:EFL League Two
+LOCATION:AIG Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20270417-swindon-town-salford-city-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20270417
+DTEND;VALUE=DATE:20270418
+SUMMARY:SALFORD | League Two | R42 | ✈️ | Swindon Town 🇬🇧
+DESCRIPTION:Cic gyntaf: 16:00 (Europe/Madrid) · EFL League Two\nStadiwm: T
+ he Nigel Eady County Ground
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20270417-swindon-town-salford-city@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20270417T140000Z
+DTEND:20270417T154500Z
+SUMMARY:Swindon Town - Salford City
+DESCRIPTION:EFL League Two
+LOCATION:The Nigel Eady County Ground
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20270424-salford-city-oldham-athletic-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20270424
+DTEND;VALUE=DATE:20270425
+SUMMARY:SALFORD | League Two | R43 | 🏟️ | Oldham Athletic 🇬🇧
+DESCRIPTION:Cic gyntaf: 16:00 (Europe/Madrid) · EFL League Two\nStadiwm: A
+ IG Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20270424-salford-city-oldham-athletic@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20270424T140000Z
+DTEND:20270424T154500Z
+SUMMARY:Salford City - Oldham Athletic
+DESCRIPTION:EFL League Two
+LOCATION:AIG Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20270427-fleetwood-town-salford-city-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20270427
+DTEND;VALUE=DATE:20270428
+SUMMARY:SALFORD | League Two | R44 | ✈️ | Fleetwood Town 🇬🇧
+DESCRIPTION:Cic gyntaf: 20:45 (Europe/Madrid) · EFL League Two\nStadiwm: H
+ ighbury Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20270427-fleetwood-town-salford-city@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20270427T184500Z
+DTEND:20270427T203000Z
+SUMMARY:Fleetwood Town - Salford City
+DESCRIPTION:EFL League Two
+LOCATION:Highbury Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20270501-gillingham-salford-city-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:SALFORD | League Two | R45 | ✈️ | Gillingham 🇬🇧
+DESCRIPTION:Cic gyntaf: 16:00 (Europe/Madrid) · EFL League Two\nStadiwm: P
+ riestfield Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20270501-gillingham-salford-city@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20270501T140000Z
+DTEND:20270501T154500Z
+SUMMARY:Gillingham - Salford City
+DESCRIPTION:EFL League Two
+LOCATION:Priestfield Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20270508-salford-city-tranmere-rovers-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20270508
+DTEND;VALUE=DATE:20270509
+SUMMARY:SALFORD | League Two | R46 | 🏟️ | Tranmere Rovers 🇬🇧
+DESCRIPTION:Cic gyntaf: 16:00 (Europe/Madrid) · EFL League Two\nStadiwm: A
+ IG Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguetwo-20270508-salford-city-tranmere-rovers@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20270508T140000Z
+DTEND:20270508T154500Z
+SUMMARY:Salford City - Tranmere Rovers
+DESCRIPTION:EFL League Two
+LOCATION:AIG Stadium
 END:VEVENT
 END:VCALENDAR

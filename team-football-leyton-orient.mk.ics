@@ -4,11 +4,12 @@ PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Leyton Orient · Totes les competicions
-X-WR-CALDESC:Totes les competicions: EFL Trophy\, FA Cup\, League Cup.
-X-SPORTCAL-COMBINED:efltrophy,facup,leaguecup
+X-WR-CALDESC:Totes les competicions: EFL Trophy\, FA Cup\, League Cup\, Lea
+ gue One.
+X-SPORTCAL-COMBINED:efltrophy,facup,leaguecup,leagueone
 BEGIN:VEVENT
 UID:leaguecup-20260808-leyton-orient-oxford-united-dia@sportcal
-DTSTAMP:20261212T074903Z
+DTSTAMP:20261213T145109Z
 DTSTART;VALUE=DATE:20260808
 DTEND;VALUE=DATE:20260809
 SUMMARY:LEYTON | Лига куп | Прво коло - Јужна секц
@@ -18,7 +19,7 @@ DESCRIPTION:Почеток: 16:00 (Europe/Madrid) · Лига куп\nСт
 END:VEVENT
 BEGIN:VEVENT
 UID:leaguecup-20260808-leyton-orient-oxford-united@sportcal
-DTSTAMP:20261212T074903Z
+DTSTAMP:20261213T145109Z
 DTSTART:20260808T140000Z
 DTEND:20260808T154500Z
 SUMMARY:Leyton Orient 2-0 Oxford United
@@ -26,8 +27,26 @@ DESCRIPTION:Лига куп
 LOCATION:Brisbane Road\, Leyton
 END:VEVENT
 BEGIN:VEVENT
+UID:leagueone-20260815-leyton-orient-sheffield-wednesday-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20260815
+DTEND;VALUE=DATE:20260816
+SUMMARY:LEYTON | League One | К1 | 🏟️ | Sheffield Wednesday 🇬🇧
+DESCRIPTION:Почеток: 16:00 (Europe/Madrid) · EFL League One\nСта
+ дион: BetWright Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20260815-leyton-orient-sheffield-wednesday@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20260815T140000Z
+DTEND:20260815T154500Z
+SUMMARY:Leyton Orient 1-2 Sheffield Wednesday
+DESCRIPTION:EFL League One
+LOCATION:BetWright Stadium
+END:VEVENT
+BEGIN:VEVENT
 UID:efltrophy-20260818-leyton-orient-afc-wimbledon-dia@sportcal
-DTSTAMP:20261212T074903Z
+DTSTAMP:20261213T145109Z
 DTSTART;VALUE=DATE:20260818
 DTEND;VALUE=DATE:20260819
 SUMMARY:LEYTON | ЕФЛ Трофеј | Групна фаза - Јужна 
@@ -37,7 +56,7 @@ DESCRIPTION:Почеток: 20:00 (Europe/Madrid) · ЕФЛ Трофеј\n
 END:VEVENT
 BEGIN:VEVENT
 UID:efltrophy-20260818-leyton-orient-afc-wimbledon@sportcal
-DTSTAMP:20261212T074903Z
+DTSTAMP:20261213T145109Z
 DTSTART:20260818T180000Z
 DTEND:20260818T194500Z
 SUMMARY:Leyton Orient 1-1 AFC Wimbledon
@@ -45,8 +64,26 @@ DESCRIPTION:ЕФЛ Трофеј
 LOCATION:Brisbane Road\, Leyton
 END:VEVENT
 BEGIN:VEVENT
+UID:leagueone-20260822-wigan-athletic-leyton-orient-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20260822
+DTEND;VALUE=DATE:20260823
+SUMMARY:LEYTON | League One | К2 | ✈️ | Wigan Athletic 🇬🇧
+DESCRIPTION:Почеток: 16:00 (Europe/Madrid) · EFL League One\nСта
+ дион: The Brick Community Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20260822-wigan-athletic-leyton-orient@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20260822T140000Z
+DTEND:20260822T154500Z
+SUMMARY:Wigan Athletic 0-2 Leyton Orient
+DESCRIPTION:EFL League One
+LOCATION:The Brick Community Stadium
+END:VEVENT
+BEGIN:VEVENT
 UID:leaguecup-20260825-walsall-leyton-orient-dia@sportcal
-DTSTAMP:20261212T074903Z
+DTSTAMP:20261213T145109Z
 DTSTART;VALUE=DATE:20260825
 DTEND;VALUE=DATE:20260826
 SUMMARY:LEYTON | Лига куп | Второ коло - Јужна сек
@@ -56,7 +93,7 @@ DESCRIPTION:Почеток: 20:45 (Europe/Madrid) · Лига куп\nСт
 END:VEVENT
 BEGIN:VEVENT
 UID:leaguecup-20260825-walsall-leyton-orient@sportcal
-DTSTAMP:20261212T074903Z
+DTSTAMP:20261213T145109Z
 DTSTART:20260825T184500Z
 DTEND:20260825T203000Z
 SUMMARY:Walsall 0-0 Leyton Orient
@@ -64,8 +101,62 @@ DESCRIPTION:Лига куп
 LOCATION:Bescot Stadium\, Walsall
 END:VEVENT
 BEGIN:VEVENT
+UID:leagueone-20260829-leyton-orient-barnsley-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20260829
+DTEND;VALUE=DATE:20260830
+SUMMARY:LEYTON | League One | К3 | 🏟️ | Barnsley 🇬🇧
+DESCRIPTION:Почеток: 16:00 (Europe/Madrid) · EFL League One\nСта
+ дион: BetWright Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20260829-leyton-orient-barnsley@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20260829T140000Z
+DTEND:20260829T154500Z
+SUMMARY:Leyton Orient 1-3 Barnsley
+DESCRIPTION:EFL League One
+LOCATION:BetWright Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20260901-bromley-leyton-orient-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20260901
+DTEND;VALUE=DATE:20260902
+SUMMARY:LEYTON | League One | К4 | ✈️ | Bromley 🇬🇧
+DESCRIPTION:Почеток: 20:45 (Europe/Madrid) · EFL League One\nСта
+ дион: Copperjax Community Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20260901-bromley-leyton-orient@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20260901T184500Z
+DTEND:20260901T203000Z
+SUMMARY:Bromley 0-5 Leyton Orient
+DESCRIPTION:EFL League One
+LOCATION:Copperjax Community Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20260905-luton-town-leyton-orient-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20260905
+DTEND;VALUE=DATE:20260906
+SUMMARY:LEYTON | League One | К5 | ✈️ | Luton Town 🇬🇧
+DESCRIPTION:Почеток: 16:00 (Europe/Madrid) · EFL League One\nСта
+ дион: Kenilworth Road
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20260905-luton-town-leyton-orient@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20260905T140000Z
+DTEND:20260905T154500Z
+SUMMARY:Luton Town 1-1 Leyton Orient
+DESCRIPTION:EFL League One
+LOCATION:Kenilworth Road
+END:VEVENT
+BEGIN:VEVENT
 UID:leaguecup-20260908-leyton-orient-bradford-city-dia@sportcal
-DTSTAMP:20261212T074903Z
+DTSTAMP:20261213T145109Z
 DTSTART;VALUE=DATE:20260908
 DTEND;VALUE=DATE:20260909
 SUMMARY:LEYTON | Лига куп | Трето коло | 🏟️ | Bradford
@@ -75,7 +166,7 @@ DESCRIPTION:Почеток: 20:45 (Europe/Madrid) · Лига куп\nСт
 END:VEVENT
 BEGIN:VEVENT
 UID:leaguecup-20260908-leyton-orient-bradford-city@sportcal
-DTSTAMP:20261212T074903Z
+DTSTAMP:20261213T145109Z
 DTSTART:20260908T184500Z
 DTEND:20260908T203000Z
 SUMMARY:Leyton Orient 1-3 Bradford City
@@ -83,8 +174,26 @@ DESCRIPTION:Лига куп
 LOCATION:Brisbane Road\, Leyton
 END:VEVENT
 BEGIN:VEVENT
+UID:leagueone-20260912-leyton-orient-wycombe-wanderers-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20260912
+DTEND;VALUE=DATE:20260913
+SUMMARY:LEYTON | League One | К6 | 🏟️ | Wycombe Wanderers 🇬🇧
+DESCRIPTION:Почеток: 13:30 (Europe/Madrid) · EFL League One\nСта
+ дион: BetWright Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20260912-leyton-orient-wycombe-wanderers@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20260912T113000Z
+DTEND:20260912T131500Z
+SUMMARY:Leyton Orient 2-3 Wycombe Wanderers
+DESCRIPTION:EFL League One
+LOCATION:BetWright Stadium
+END:VEVENT
+BEGIN:VEVENT
 UID:efltrophy-20260915-leyton-orient-arsenal-u21-dia@sportcal
-DTSTAMP:20261212T074903Z
+DTSTAMP:20261213T145109Z
 DTSTART;VALUE=DATE:20260915
 DTEND;VALUE=DATE:20260916
 SUMMARY:LEYTON | ЕФЛ Трофеј | Групна фаза - Јужна 
@@ -94,7 +203,7 @@ DESCRIPTION:Почеток: 20:00 (Europe/Madrid) · ЕФЛ Трофеј\n
 END:VEVENT
 BEGIN:VEVENT
 UID:efltrophy-20260915-leyton-orient-arsenal-u21@sportcal
-DTSTAMP:20261212T074903Z
+DTSTAMP:20261213T145109Z
 DTSTART:20260915T180000Z
 DTEND:20260915T194500Z
 SUMMARY:Leyton Orient 1-2 Arsenal U21
@@ -102,8 +211,134 @@ DESCRIPTION:ЕФЛ Трофеј
 LOCATION:Brisbane Road\, Leyton
 END:VEVENT
 BEGIN:VEVENT
+UID:leagueone-20260919-leyton-orient-stevenage-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20260919
+DTEND;VALUE=DATE:20260920
+SUMMARY:LEYTON | League One | К7 | 🏟️ | Stevenage 🇬🇧
+DESCRIPTION:Почеток: 16:00 (Europe/Madrid) · EFL League One\nСта
+ дион: BetWright Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20260919-leyton-orient-stevenage@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20260919T140000Z
+DTEND:20260919T154500Z
+SUMMARY:Leyton Orient 1-0 Stevenage
+DESCRIPTION:EFL League One
+LOCATION:BetWright Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20261003-leyton-orient-plymouth-argyle-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20261003
+DTEND;VALUE=DATE:20261004
+SUMMARY:LEYTON | League One | К9 | 🏟️ | Plymouth Argyle 🇬🇧
+DESCRIPTION:Почеток: 16:00 (Europe/Madrid) · EFL League One\nСта
+ дион: BetWright Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20261003-leyton-orient-plymouth-argyle@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20261003T140000Z
+DTEND:20261003T154500Z
+SUMMARY:Leyton Orient 0-2 Plymouth Argyle
+DESCRIPTION:EFL League One
+LOCATION:BetWright Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20261010-bradford-city-leyton-orient-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20261010
+DTEND;VALUE=DATE:20261011
+SUMMARY:LEYTON | League One | К10 | ✈️ | Bradford City 🇬🇧
+DESCRIPTION:Почеток: 16:00 (Europe/Madrid) · EFL League One\nСта
+ дион: Mbanq Valley Parade
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20261010-bradford-city-leyton-orient@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20261010T140000Z
+DTEND:20261010T154500Z
+SUMMARY:Bradford City 0-0 Leyton Orient
+DESCRIPTION:EFL League One
+LOCATION:Mbanq Valley Parade
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20261017-leyton-orient-blackpool-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20261017
+DTEND;VALUE=DATE:20261018
+SUMMARY:LEYTON | League One | К11 | 🏟️ | Blackpool 🇬🇧
+DESCRIPTION:Почеток: 16:00 (Europe/Madrid) · EFL League One\nСта
+ дион: BetWright Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20261017-leyton-orient-blackpool@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20261017T140000Z
+DTEND:20261017T154500Z
+SUMMARY:Leyton Orient 2-0 Blackpool
+DESCRIPTION:EFL League One
+LOCATION:BetWright Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20261021-reading-leyton-orient-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20261021
+DTEND;VALUE=DATE:20261022
+SUMMARY:LEYTON | League One | К12 | ✈️ | Reading 🇬🇧
+DESCRIPTION:Почеток: 21:00 (Europe/Madrid) · EFL League One\nСта
+ дион: Select Car Leasing Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20261021-reading-leyton-orient@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20261021T190000Z
+DTEND:20261021T204500Z
+SUMMARY:Reading 1-0 Leyton Orient
+DESCRIPTION:EFL League One
+LOCATION:Select Car Leasing Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20261024-burton-albion-leyton-orient-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20261024
+DTEND;VALUE=DATE:20261025
+SUMMARY:LEYTON | League One | К13 | ✈️ | Burton Albion 🇬🇧
+DESCRIPTION:Почеток: 16:00 (Europe/Madrid) · EFL League One\nСта
+ дион: Pirelli Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20261024-burton-albion-leyton-orient@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20261024T140000Z
+DTEND:20261024T154500Z
+SUMMARY:Burton Albion 2-1 Leyton Orient
+DESCRIPTION:EFL League One
+LOCATION:Pirelli Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20261031-leyton-orient-cambridge-united-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20261031
+DTEND;VALUE=DATE:20261101
+SUMMARY:LEYTON | League One | К14 | 🏟️ | Cambridge United 🇬🇧
+DESCRIPTION:Почеток: 13:30 (Europe/Madrid) · EFL League One\nСта
+ дион: BetWright Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20261031-leyton-orient-cambridge-united@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20261031T123000Z
+DTEND:20261031T141500Z
+SUMMARY:Leyton Orient 3-0 Cambridge United
+DESCRIPTION:EFL League One
+LOCATION:BetWright Stadium
+END:VEVENT
+BEGIN:VEVENT
 UID:facup-20261107-leyton-orient-harborough-town-dia@sportcal
-DTSTAMP:20261212T074903Z
+DTSTAMP:20261213T145109Z
 DTSTART;VALUE=DATE:20261107
 DTEND;VALUE=DATE:20261108
 SUMMARY:LEYTON | ФА Куп | Прво коло | 🏟️ | Harborough Tow
@@ -113,7 +348,7 @@ DESCRIPTION:Почеток: 16:00 (Europe/Madrid) · ФА Куп\nСтад
 END:VEVENT
 BEGIN:VEVENT
 UID:facup-20261107-leyton-orient-harborough-town@sportcal
-DTSTAMP:20261212T074903Z
+DTSTAMP:20261213T145109Z
 DTSTART:20261107T150000Z
 DTEND:20261107T164500Z
 SUMMARY:Leyton Orient 5-1 Harborough Town
@@ -122,7 +357,7 @@ LOCATION:Brisbane Road\, Leyton
 END:VEVENT
 BEGIN:VEVENT
 UID:efltrophy-20261110-barnet-leyton-orient-dia@sportcal
-DTSTAMP:20261212T074903Z
+DTSTAMP:20261213T145109Z
 DTSTART;VALUE=DATE:20261110
 DTEND;VALUE=DATE:20261111
 SUMMARY:LEYTON | ЕФЛ Трофеј | Групна фаза - Јужна 
@@ -132,7 +367,7 @@ DESCRIPTION:Почеток: 20:00 (Europe/Madrid) · ЕФЛ Трофеј\n
 END:VEVENT
 BEGIN:VEVENT
 UID:efltrophy-20261110-barnet-leyton-orient@sportcal
-DTSTAMP:20261212T074903Z
+DTSTAMP:20261213T145109Z
 DTSTART:20261110T190000Z
 DTEND:20261110T204500Z
 SUMMARY:Barnet 4-2 Leyton Orient
@@ -140,8 +375,62 @@ DESCRIPTION:ЕФЛ Трофеј
 LOCATION:The Hive Stadium\, Edgware
 END:VEVENT
 BEGIN:VEVENT
+UID:leagueone-20261121-leyton-orient-afc-wimbledon-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20261121
+DTEND;VALUE=DATE:20261122
+SUMMARY:LEYTON | League One | К16 | 🏟️ | AFC Wimbledon 🇬🇧
+DESCRIPTION:Почеток: 16:00 (Europe/Madrid) · EFL League One\nСта
+ дион: BetWright Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20261121-leyton-orient-afc-wimbledon@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20261121T150000Z
+DTEND:20261121T164500Z
+SUMMARY:Leyton Orient 4-1 AFC Wimbledon
+DESCRIPTION:EFL League One
+LOCATION:BetWright Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20261128-stockport-county-leyton-orient-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:LEYTON | League One | К17 | ✈️ | Stockport County 🇬🇧
+DESCRIPTION:Почеток: 16:00 (Europe/Madrid) · EFL League One\nСта
+ дион: Edgeley Park
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20261128-stockport-county-leyton-orient@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20261128T150000Z
+DTEND:20261128T164500Z
+SUMMARY:Stockport County 1-2 Leyton Orient
+DESCRIPTION:EFL League One
+LOCATION:Edgeley Park
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20261201-leyton-orient-peterborough-united-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:LEYTON | League One | К18 | 🏟️ | Peterborough United 🇬🇧
+DESCRIPTION:Почеток: 20:00 (Europe/Madrid) · EFL League One\nСта
+ дион: BetWright Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20261201-leyton-orient-peterborough-united@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20261201T190000Z
+DTEND:20261201T204500Z
+SUMMARY:Leyton Orient 2-1 Peterborough United
+DESCRIPTION:EFL League One
+LOCATION:BetWright Stadium
+END:VEVENT
+BEGIN:VEVENT
 UID:facup-20261205-port-vale-leyton-orient-dia@sportcal
-DTSTAMP:20261212T074903Z
+DTSTAMP:20261213T145109Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:LEYTON | ФА Куп | Второ коло | ✈️ | Port Vale 
@@ -151,7 +440,7 @@ DESCRIPTION:Почеток: 16:00 (Europe/Madrid) · ФА Куп\nСтад
 END:VEVENT
 BEGIN:VEVENT
 UID:facup-20261205-port-vale-leyton-orient@sportcal
-DTSTAMP:20261212T074903Z
+DTSTAMP:20261213T145109Z
 DTSTART:20261205T150000Z
 DTEND:20261205T164500Z
 SUMMARY:Port Vale 2-2 Leyton Orient
@@ -159,8 +448,116 @@ DESCRIPTION:ФА Куп
 LOCATION:Vale Park\, Stoke-on-Trent
 END:VEVENT
 BEGIN:VEVENT
+UID:leagueone-20261212-huddersfield-town-leyton-orient-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:LEYTON | League One | К19 | ✈️ | Huddersfield Town 🇬🇧
+DESCRIPTION:Почеток: 16:00 (Europe/Madrid) · EFL League One\nСта
+ дион: Accu Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20261212-huddersfield-town-leyton-orient@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20261212T150000Z
+DTEND:20261212T164500Z
+SUMMARY:Huddersfield Town 1-0 Leyton Orient
+DESCRIPTION:EFL League One
+LOCATION:Accu Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20261219-leyton-orient-notts-county-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:LEYTON | League One | К20 | 🏟️ | Notts County 🇬🇧
+DESCRIPTION:Почеток: 16:00 (Europe/Madrid) · EFL League One\nСта
+ дион: BetWright Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20261219-leyton-orient-notts-county@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20261219T150000Z
+DTEND:20261219T164500Z
+SUMMARY:Leyton Orient - Notts County
+DESCRIPTION:EFL League One
+LOCATION:BetWright Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20261222-mansfield-town-leyton-orient-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:LEYTON | League One | К8 | ✈️ | Mansfield Town 🇬🇧
+DESCRIPTION:Почеток: 20:45 (Europe/Madrid) · EFL League One\nСта
+ дион: One Call Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20261222-mansfield-town-leyton-orient@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20261222T194500Z
+DTEND:20261222T213000Z
+SUMMARY:Mansfield Town - Leyton Orient
+DESCRIPTION:EFL League One
+LOCATION:One Call Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20261226-milton-keynes-dons-leyton-orient-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:LEYTON | League One | К21 | ✈️ | Milton Keynes Dons 🇬🇧
+DESCRIPTION:Почеток: 16:00 (Europe/Madrid) · EFL League One\nСта
+ дион: Stadium MK
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20261226-milton-keynes-dons-leyton-orient@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20261226T150000Z
+DTEND:20261226T164500Z
+SUMMARY:Milton Keynes Dons - Leyton Orient
+DESCRIPTION:EFL League One
+LOCATION:Stadium MK
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20261229-leyton-orient-leicester-city-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+SUMMARY:LEYTON | League One | К22 | 🏟️ | Leicester City 🇬🇧
+DESCRIPTION:Почеток: 20:45 (Europe/Madrid) · EFL League One\nСта
+ дион: BetWright Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20261229-leyton-orient-leicester-city@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20261229T194500Z
+DTEND:20261229T213000Z
+SUMMARY:Leyton Orient - Leicester City
+DESCRIPTION:EFL League One
+LOCATION:BetWright Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20270101-leyton-orient-oxford-united-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:LEYTON | League One | К23 | 🏟️ | Oxford United 🇬🇧
+DESCRIPTION:Почеток: 16:00 (Europe/Madrid) · EFL League One\nСта
+ дион: BetWright Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20270101-leyton-orient-oxford-united@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20270101T150000Z
+DTEND:20270101T164500Z
+SUMMARY:Leyton Orient - Oxford United
+DESCRIPTION:EFL League One
+LOCATION:BetWright Stadium
+END:VEVENT
+BEGIN:VEVENT
 UID:facup-20270109-leyton-orient-chesterfield-dia@sportcal
-DTSTAMP:20261212T074903Z
+DTSTAMP:20261213T145109Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:LEYTON | ФА Куп | Трето коло | 🏟️ | Chesterfield
@@ -169,12 +566,426 @@ DESCRIPTION:Почеток: 16:00 (Europe/Madrid) · ФА Куп\nСтад
  ион: Brisbane Road\, Leyton
 END:VEVENT
 BEGIN:VEVENT
+UID:leagueone-20270109-notts-county-leyton-orient-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:LEYTON | League One | К24 | ✈️ | Notts County 🇬🇧
+DESCRIPTION:Почеток: 16:00 (Europe/Madrid) · EFL League One\nСта
+ дион: Meadow Lane
+END:VEVENT
+BEGIN:VEVENT
 UID:facup-20270109-leyton-orient-chesterfield@sportcal
-DTSTAMP:20261212T074903Z
+DTSTAMP:20261213T145109Z
 DTSTART:20270109T150000Z
 DTEND:20270109T164500Z
 SUMMARY:Leyton Orient - Chesterfield
 DESCRIPTION:ФА Куп
 LOCATION:Brisbane Road\, Leyton
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20270109-notts-county-leyton-orient@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20270109T150000Z
+DTEND:20270109T164500Z
+SUMMARY:Notts County - Leyton Orient
+DESCRIPTION:EFL League One
+LOCATION:Meadow Lane
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20270116-blackpool-leyton-orient-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:LEYTON | League One | К25 | ✈️ | Blackpool 🇬🇧
+DESCRIPTION:Почеток: 16:00 (Europe/Madrid) · EFL League One\nСта
+ дион: Bloomfield Road
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20270116-blackpool-leyton-orient@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20270116T150000Z
+DTEND:20270116T164500Z
+SUMMARY:Blackpool - Leyton Orient
+DESCRIPTION:EFL League One
+LOCATION:Bloomfield Road
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20270119-leyton-orient-reading-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+SUMMARY:LEYTON | League One | К26 | 🏟️ | Reading 🇬🇧
+DESCRIPTION:Почеток: 20:45 (Europe/Madrid) · EFL League One\nСта
+ дион: BetWright Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20270119-leyton-orient-reading@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20270119T194500Z
+DTEND:20270119T213000Z
+SUMMARY:Leyton Orient - Reading
+DESCRIPTION:EFL League One
+LOCATION:BetWright Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20270123-leyton-orient-burton-albion-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:LEYTON | League One | К27 | 🏟️ | Burton Albion 🇬🇧
+DESCRIPTION:Почеток: 16:00 (Europe/Madrid) · EFL League One\nСта
+ дион: BetWright Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20270123-leyton-orient-burton-albion@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20270123T150000Z
+DTEND:20270123T164500Z
+SUMMARY:Leyton Orient - Burton Albion
+DESCRIPTION:EFL League One
+LOCATION:BetWright Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20270130-cambridge-united-leyton-orient-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:LEYTON | League One | К28 | ✈️ | Cambridge United 🇬🇧
+DESCRIPTION:Почеток: 16:00 (Europe/Madrid) · EFL League One\nСта
+ дион: Cledara Abbey Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20270130-cambridge-united-leyton-orient@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20270130T150000Z
+DTEND:20270130T164500Z
+SUMMARY:Cambridge United - Leyton Orient
+DESCRIPTION:EFL League One
+LOCATION:Cledara Abbey Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20270206-barnsley-leyton-orient-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:LEYTON | League One | К29 | ✈️ | Barnsley 🇬🇧
+DESCRIPTION:Почеток: 16:00 (Europe/Madrid) · EFL League One\nСта
+ дион: Oakwell
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20270206-barnsley-leyton-orient@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20270206T150000Z
+DTEND:20270206T164500Z
+SUMMARY:Barnsley - Leyton Orient
+DESCRIPTION:EFL League One
+LOCATION:Oakwell
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20270209-leyton-orient-bromley-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270210
+SUMMARY:LEYTON | League One | К30 | 🏟️ | Bromley 🇬🇧
+DESCRIPTION:Почеток: 20:45 (Europe/Madrid) · EFL League One\nСта
+ дион: BetWright Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20270209-leyton-orient-bromley@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20270209T194500Z
+DTEND:20270209T213000Z
+SUMMARY:Leyton Orient - Bromley
+DESCRIPTION:EFL League One
+LOCATION:BetWright Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20270213-leyton-orient-luton-town-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270214
+SUMMARY:LEYTON | League One | К31 | 🏟️ | Luton Town 🇬🇧
+DESCRIPTION:Почеток: 16:00 (Europe/Madrid) · EFL League One\nСта
+ дион: BetWright Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20270213-leyton-orient-luton-town@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20270213T150000Z
+DTEND:20270213T164500Z
+SUMMARY:Leyton Orient - Luton Town
+DESCRIPTION:EFL League One
+LOCATION:BetWright Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20270220-wycombe-wanderers-leyton-orient-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+SUMMARY:LEYTON | League One | К32 | ✈️ | Wycombe Wanderers 🇬🇧
+DESCRIPTION:Почеток: 16:00 (Europe/Madrid) · EFL League One\nСта
+ дион: Adams Park
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20270220-wycombe-wanderers-leyton-orient@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20270220T150000Z
+DTEND:20270220T164500Z
+SUMMARY:Wycombe Wanderers - Leyton Orient
+DESCRIPTION:EFL League One
+LOCATION:Adams Park
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20270227-leyton-orient-doncaster-rovers-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270228
+SUMMARY:LEYTON | League One | К33 | 🏟️ | Doncaster Rovers 🇬🇧
+DESCRIPTION:Почеток: 16:00 (Europe/Madrid) · EFL League One\nСта
+ дион: BetWright Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20270227-leyton-orient-doncaster-rovers@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20270227T150000Z
+DTEND:20270227T164500Z
+SUMMARY:Leyton Orient - Doncaster Rovers
+DESCRIPTION:EFL League One
+LOCATION:BetWright Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20270306-sheffield-wednesday-leyton-orient-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270307
+SUMMARY:LEYTON | League One | К34 | ✈️ | Sheffield Wednesday 🇬🇧
+DESCRIPTION:Почеток: 16:00 (Europe/Madrid) · EFL League One\nСта
+ дион: Hillsborough
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20270306-sheffield-wednesday-leyton-orient@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20270306T150000Z
+DTEND:20270306T164500Z
+SUMMARY:Sheffield Wednesday - Leyton Orient
+DESCRIPTION:EFL League One
+LOCATION:Hillsborough
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20270313-leyton-orient-wigan-athletic-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270314
+SUMMARY:LEYTON | League One | К35 | 🏟️ | Wigan Athletic 🇬🇧
+DESCRIPTION:Почеток: 16:00 (Europe/Madrid) · EFL League One\nСта
+ дион: BetWright Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20270313-leyton-orient-wigan-athletic@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20270313T150000Z
+DTEND:20270313T164500Z
+SUMMARY:Leyton Orient - Wigan Athletic
+DESCRIPTION:EFL League One
+LOCATION:BetWright Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20270320-afc-wimbledon-leyton-orient-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+SUMMARY:LEYTON | League One | К36 | ✈️ | AFC Wimbledon 🇬🇧
+DESCRIPTION:Почеток: 16:00 (Europe/Madrid) · EFL League One\nСта
+ дион: The Cherry Red Records Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20270320-afc-wimbledon-leyton-orient@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20270320T150000Z
+DTEND:20270320T164500Z
+SUMMARY:AFC Wimbledon - Leyton Orient
+DESCRIPTION:EFL League One
+LOCATION:The Cherry Red Records Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20270326-oxford-united-leyton-orient-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270327
+SUMMARY:LEYTON | League One | К37 | ✈️ | Oxford United 🇬🇧
+DESCRIPTION:Почеток: 16:00 (Europe/Madrid) · EFL League One\nСта
+ дион: The Kassam Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20270326-oxford-united-leyton-orient@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20270326T150000Z
+DTEND:20270326T164500Z
+SUMMARY:Oxford United - Leyton Orient
+DESCRIPTION:EFL League One
+LOCATION:The Kassam Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20270329-leyton-orient-huddersfield-town-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20270329
+DTEND;VALUE=DATE:20270330
+SUMMARY:LEYTON | League One | К38 | 🏟️ | Huddersfield Town 🇬🇧
+DESCRIPTION:Почеток: 16:00 (Europe/Madrid) · EFL League One\nСта
+ дион: BetWright Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20270329-leyton-orient-huddersfield-town@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20270329T140000Z
+DTEND:20270329T154500Z
+SUMMARY:Leyton Orient - Huddersfield Town
+DESCRIPTION:EFL League One
+LOCATION:BetWright Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20270403-leicester-city-leyton-orient-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20270403
+DTEND;VALUE=DATE:20270404
+SUMMARY:LEYTON | League One | К39 | ✈️ | Leicester City 🇬🇧
+DESCRIPTION:Почеток: 16:00 (Europe/Madrid) · EFL League One\nСта
+ дион: King Power Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20270403-leicester-city-leyton-orient@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20270403T140000Z
+DTEND:20270403T154500Z
+SUMMARY:Leicester City - Leyton Orient
+DESCRIPTION:EFL League One
+LOCATION:King Power Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20270410-leyton-orient-milton-keynes-dons-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20270410
+DTEND;VALUE=DATE:20270411
+SUMMARY:LEYTON | League One | К40 | 🏟️ | Milton Keynes Dons 🇬🇧
+DESCRIPTION:Почеток: 16:00 (Europe/Madrid) · EFL League One\nСта
+ дион: BetWright Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20270410-leyton-orient-milton-keynes-dons@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20270410T140000Z
+DTEND:20270410T154500Z
+SUMMARY:Leyton Orient - Milton Keynes Dons
+DESCRIPTION:EFL League One
+LOCATION:BetWright Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20270413-leyton-orient-mansfield-town-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20270413
+DTEND;VALUE=DATE:20270414
+SUMMARY:LEYTON | League One | К41 | 🏟️ | Mansfield Town 🇬🇧
+DESCRIPTION:Почеток: 20:45 (Europe/Madrid) · EFL League One\nСта
+ дион: BetWright Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20270413-leyton-orient-mansfield-town@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20270413T184500Z
+DTEND:20270413T203000Z
+SUMMARY:Leyton Orient - Mansfield Town
+DESCRIPTION:EFL League One
+LOCATION:BetWright Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20270417-stevenage-leyton-orient-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20270417
+DTEND;VALUE=DATE:20270418
+SUMMARY:LEYTON | League One | К42 | ✈️ | Stevenage 🇬🇧
+DESCRIPTION:Почеток: 16:00 (Europe/Madrid) · EFL League One\nСта
+ дион: SPORTA Arena
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20270417-stevenage-leyton-orient@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20270417T140000Z
+DTEND:20270417T154500Z
+SUMMARY:Stevenage - Leyton Orient
+DESCRIPTION:EFL League One
+LOCATION:SPORTA Arena
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20270424-leyton-orient-bradford-city-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20270424
+DTEND;VALUE=DATE:20270425
+SUMMARY:LEYTON | League One | К43 | 🏟️ | Bradford City 🇬🇧
+DESCRIPTION:Почеток: 16:00 (Europe/Madrid) · EFL League One\nСта
+ дион: BetWright Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20270424-leyton-orient-bradford-city@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20270424T140000Z
+DTEND:20270424T154500Z
+SUMMARY:Leyton Orient - Bradford City
+DESCRIPTION:EFL League One
+LOCATION:BetWright Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20270427-plymouth-argyle-leyton-orient-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20270427
+DTEND;VALUE=DATE:20270428
+SUMMARY:LEYTON | League One | К44 | ✈️ | Plymouth Argyle 🇬🇧
+DESCRIPTION:Почеток: 20:45 (Europe/Madrid) · EFL League One\nСта
+ дион: Home Park
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20270427-plymouth-argyle-leyton-orient@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20270427T184500Z
+DTEND:20270427T203000Z
+SUMMARY:Plymouth Argyle - Leyton Orient
+DESCRIPTION:EFL League One
+LOCATION:Home Park
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20270501-leyton-orient-stockport-county-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:LEYTON | League One | К45 | 🏟️ | Stockport County 🇬🇧
+DESCRIPTION:Почеток: 16:00 (Europe/Madrid) · EFL League One\nСта
+ дион: BetWright Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20270501-leyton-orient-stockport-county@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20270501T140000Z
+DTEND:20270501T154500Z
+SUMMARY:Leyton Orient - Stockport County
+DESCRIPTION:EFL League One
+LOCATION:BetWright Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20270508-peterborough-united-leyton-orient-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20270508
+DTEND;VALUE=DATE:20270509
+SUMMARY:LEYTON | League One | К46 | ✈️ | Peterborough United 🇬🇧
+DESCRIPTION:Почеток: 13:30 (Europe/Madrid) · EFL League One\nСта
+ дион: Weston Homes Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20270508-peterborough-united-leyton-orient@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20270508T113000Z
+DTEND:20270508T131500Z
+SUMMARY:Peterborough United - Leyton Orient
+DESCRIPTION:EFL League One
+LOCATION:Weston Homes Stadium
 END:VEVENT
 END:VCALENDAR

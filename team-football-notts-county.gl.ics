@@ -4,11 +4,12 @@ PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Notts County · Totes les competicions
-X-WR-CALDESC:Totes les competicions: EFL Trophy\, FA Cup\, League Cup.
-X-SPORTCAL-COMBINED:efltrophy,facup,leaguecup
+X-WR-CALDESC:Totes les competicions: EFL Trophy\, FA Cup\, League Cup\, Lea
+ gue One.
+X-SPORTCAL-COMBINED:efltrophy,facup,leaguecup,leagueone
 BEGIN:VEVENT
 UID:leaguecup-20260808-burnley-notts-county-dia@sportcal
-DTSTAMP:20261212T074903Z
+DTSTAMP:20261213T145109Z
 DTSTART;VALUE=DATE:20260808
 DTEND;VALUE=DATE:20260809
 SUMMARY:NOTTS | Copa da Liga | Primeira rolda - Sección norte | ✈️ | B
@@ -18,7 +19,7 @@ DESCRIPTION:Inicio: 16:00 (Europe/Madrid) · Copa da Liga\nEstadio: Turf Mo
 END:VEVENT
 BEGIN:VEVENT
 UID:leaguecup-20260808-burnley-notts-county@sportcal
-DTSTAMP:20261212T074903Z
+DTSTAMP:20261213T145109Z
 DTSTART:20260808T140000Z
 DTEND:20260808T154500Z
 SUMMARY:Burnley 1-1 Notts County
@@ -26,8 +27,134 @@ DESCRIPTION:Copa da Liga
 LOCATION:Turf Moor\, Burnley
 END:VEVENT
 BEGIN:VEVENT
+UID:leagueone-20260815-notts-county-leicester-city-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20260815
+DTEND;VALUE=DATE:20260816
+SUMMARY:NOTTS | League One | X1 | 🏟️ | Leicester City 🇬🇧
+DESCRIPTION:Inicio: 13:30 (Europe/Madrid) · EFL League One\nEstadio: Meado
+ w Lane
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20260815-notts-county-leicester-city@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20260815T113000Z
+DTEND:20260815T131500Z
+SUMMARY:Notts County 1-1 Leicester City
+DESCRIPTION:EFL League One
+LOCATION:Meadow Lane
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20260822-luton-town-notts-county-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20260822
+DTEND;VALUE=DATE:20260823
+SUMMARY:NOTTS | League One | X2 | ✈️ | Luton Town 🇬🇧
+DESCRIPTION:Inicio: 13:30 (Europe/Madrid) · EFL League One\nEstadio: Kenil
+ worth Road
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20260822-luton-town-notts-county@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20260822T113000Z
+DTEND:20260822T131500Z
+SUMMARY:Luton Town 2-2 Notts County
+DESCRIPTION:EFL League One
+LOCATION:Kenilworth Road
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20260829-notts-county-burton-albion-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20260829
+DTEND;VALUE=DATE:20260830
+SUMMARY:NOTTS | League One | X3 | 🏟️ | Burton Albion 🇬🇧
+DESCRIPTION:Inicio: 16:00 (Europe/Madrid) · EFL League One\nEstadio: Meado
+ w Lane
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20260829-notts-county-burton-albion@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20260829T140000Z
+DTEND:20260829T154500Z
+SUMMARY:Notts County 2-1 Burton Albion
+DESCRIPTION:EFL League One
+LOCATION:Meadow Lane
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20260901-doncaster-rovers-notts-county-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20260901
+DTEND;VALUE=DATE:20260902
+SUMMARY:NOTTS | League One | X4 | ✈️ | Doncaster Rovers 🇬🇧
+DESCRIPTION:Inicio: 20:45 (Europe/Madrid) · EFL League One\nEstadio: Club 
+ Doncaster Sports Village
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20260901-doncaster-rovers-notts-county@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20260901T184500Z
+DTEND:20260901T203000Z
+SUMMARY:Doncaster Rovers 1-1 Notts County
+DESCRIPTION:EFL League One
+LOCATION:Club Doncaster Sports Village
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20260905-huddersfield-town-notts-county-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20260905
+DTEND;VALUE=DATE:20260906
+SUMMARY:NOTTS | League One | X5 | ✈️ | Huddersfield Town 🇬🇧
+DESCRIPTION:Inicio: 16:00 (Europe/Madrid) · EFL League One\nEstadio: Accu 
+ Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20260905-huddersfield-town-notts-county@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20260905T140000Z
+DTEND:20260905T154500Z
+SUMMARY:Huddersfield Town 1-1 Notts County
+DESCRIPTION:EFL League One
+LOCATION:Accu Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20260912-notts-county-bradford-city-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20260912
+DTEND;VALUE=DATE:20260913
+SUMMARY:NOTTS | League One | X6 | 🏟️ | Bradford City 🇬🇧
+DESCRIPTION:Inicio: 13:30 (Europe/Madrid) · EFL League One\nEstadio: Meado
+ w Lane
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20260912-notts-county-bradford-city@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20260912T113000Z
+DTEND:20260912T131500Z
+SUMMARY:Notts County 0-1 Bradford City
+DESCRIPTION:EFL League One
+LOCATION:Meadow Lane
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20260919-reading-notts-county-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20260919
+DTEND;VALUE=DATE:20260920
+SUMMARY:NOTTS | League One | X7 | ✈️ | Reading 🇬🇧
+DESCRIPTION:Inicio: 16:00 (Europe/Madrid) · EFL League One\nEstadio: Selec
+ t Car Leasing Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20260919-reading-notts-county@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20260919T140000Z
+DTEND:20260919T154500Z
+SUMMARY:Reading 2-0 Notts County
+DESCRIPTION:EFL League One
+LOCATION:Select Car Leasing Stadium
+END:VEVENT
+BEGIN:VEVENT
 UID:efltrophy-20260922-notts-county-grimsby-town-dia@sportcal
-DTSTAMP:20261212T074903Z
+DTSTAMP:20261213T145109Z
 DTSTART;VALUE=DATE:20260922
 DTEND;VALUE=DATE:20260923
 SUMMARY:NOTTS | EFL Trophy | Fase de grupos - Sección norte | 🏟️ | Gr
@@ -37,7 +164,7 @@ DESCRIPTION:Inicio: 20:00 (Europe/Madrid) · EFL Trophy\nEstadio: Meadow La
 END:VEVENT
 BEGIN:VEVENT
 UID:efltrophy-20260922-notts-county-grimsby-town@sportcal
-DTSTAMP:20261212T074903Z
+DTSTAMP:20261213T145109Z
 DTSTART:20260922T180000Z
 DTEND:20260922T194500Z
 SUMMARY:Notts County 2-1 Grimsby Town
@@ -45,8 +172,26 @@ DESCRIPTION:EFL Trophy
 LOCATION:Meadow Lane\, Nottingham
 END:VEVENT
 BEGIN:VEVENT
+UID:leagueone-20261010-notts-county-oxford-united-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20261010
+DTEND;VALUE=DATE:20261011
+SUMMARY:NOTTS | League One | X10 | 🏟️ | Oxford United 🇬🇧
+DESCRIPTION:Inicio: 13:30 (Europe/Madrid) · EFL League One\nEstadio: Meado
+ w Lane
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20261010-notts-county-oxford-united@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20261010T113000Z
+DTEND:20261010T131500Z
+SUMMARY:Notts County 1-2 Oxford United
+DESCRIPTION:EFL League One
+LOCATION:Meadow Lane
+END:VEVENT
+BEGIN:VEVENT
 UID:efltrophy-20261013-notts-county-nottingham-forest-u21-dia@sportcal
-DTSTAMP:20261212T074903Z
+DTSTAMP:20261213T145109Z
 DTSTART;VALUE=DATE:20261013
 DTEND;VALUE=DATE:20261014
 SUMMARY:NOTTS | EFL Trophy | Fase de grupos - Sección norte | 🏟️ | No
@@ -56,7 +201,7 @@ DESCRIPTION:Inicio: 20:00 (Europe/Madrid) · EFL Trophy\nEstadio: Meadow La
 END:VEVENT
 BEGIN:VEVENT
 UID:efltrophy-20261013-notts-county-nottingham-forest-u21@sportcal
-DTSTAMP:20261212T074903Z
+DTSTAMP:20261213T145109Z
 DTSTART:20261013T180000Z
 DTEND:20261013T194500Z
 SUMMARY:Notts County 5-1 Nottingham Forest U21
@@ -64,8 +209,80 @@ DESCRIPTION:EFL Trophy
 LOCATION:Meadow Lane\, Nottingham
 END:VEVENT
 BEGIN:VEVENT
+UID:leagueone-20261017-wycombe-wanderers-notts-county-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20261017
+DTEND;VALUE=DATE:20261018
+SUMMARY:NOTTS | League One | X11 | ✈️ | Wycombe Wanderers 🇬🇧
+DESCRIPTION:Inicio: 16:00 (Europe/Madrid) · EFL League One\nEstadio: Adams
+  Park
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20261017-wycombe-wanderers-notts-county@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20261017T140000Z
+DTEND:20261017T154500Z
+SUMMARY:Wycombe Wanderers 2-0 Notts County
+DESCRIPTION:EFL League One
+LOCATION:Adams Park
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20261020-notts-county-sheffield-wednesday-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20261020
+DTEND;VALUE=DATE:20261021
+SUMMARY:NOTTS | League One | X12 | 🏟️ | Sheffield Wednesday 🇬🇧
+DESCRIPTION:Inicio: 20:45 (Europe/Madrid) · EFL League One\nEstadio: Meado
+ w Lane
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20261020-notts-county-sheffield-wednesday@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20261020T184500Z
+DTEND:20261020T203000Z
+SUMMARY:Notts County 2-0 Sheffield Wednesday
+DESCRIPTION:EFL League One
+LOCATION:Meadow Lane
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20261024-notts-county-stockport-county-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20261024
+DTEND;VALUE=DATE:20261025
+SUMMARY:NOTTS | League One | X13 | 🏟️ | Stockport County 🇬🇧
+DESCRIPTION:Inicio: 16:00 (Europe/Madrid) · EFL League One\nEstadio: Meado
+ w Lane
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20261024-notts-county-stockport-county@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20261024T140000Z
+DTEND:20261024T154500Z
+SUMMARY:Notts County 1-1 Stockport County
+DESCRIPTION:EFL League One
+LOCATION:Meadow Lane
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20261031-mansfield-town-notts-county-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20261031
+DTEND;VALUE=DATE:20261101
+SUMMARY:NOTTS | League One | X14 | ✈️ | Mansfield Town 🇬🇧
+DESCRIPTION:Inicio: 16:00 (Europe/Madrid) · EFL League One\nEstadio: One C
+ all Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20261031-mansfield-town-notts-county@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20261031T150000Z
+DTEND:20261031T164500Z
+SUMMARY:Mansfield Town 0-2 Notts County
+DESCRIPTION:EFL League One
+LOCATION:One Call Stadium
+END:VEVENT
+BEGIN:VEVENT
 UID:facup-20261107-altrincham-notts-county-dia@sportcal
-DTSTAMP:20261212T074903Z
+DTSTAMP:20261213T145109Z
 DTSTART;VALUE=DATE:20261107
 DTEND;VALUE=DATE:20261108
 SUMMARY:NOTTS | FA Cup | Primeira rolda | ✈️ | Altrincham 🇬🇧
@@ -74,7 +291,7 @@ DESCRIPTION:Inicio: 18:30 (Europe/Madrid) · FA Cup\nEstadio: Moss Lane\, A
 END:VEVENT
 BEGIN:VEVENT
 UID:facup-20261107-altrincham-notts-county@sportcal
-DTSTAMP:20261212T074903Z
+DTSTAMP:20261213T145109Z
 DTSTART:20261107T173000Z
 DTEND:20261107T191500Z
 SUMMARY:Altrincham 2-2 Notts County
@@ -83,7 +300,7 @@ LOCATION:Moss Lane\, Altrincham
 END:VEVENT
 BEGIN:VEVENT
 UID:efltrophy-20261110-burton-albion-notts-county-dia@sportcal
-DTSTAMP:20261212T074903Z
+DTSTAMP:20261213T145109Z
 DTSTART;VALUE=DATE:20261110
 DTEND;VALUE=DATE:20261111
 SUMMARY:NOTTS | EFL Trophy | Fase de grupos - Sección norte | ✈️ | Bur
@@ -93,7 +310,7 @@ DESCRIPTION:Inicio: 20:00 (Europe/Madrid) · EFL Trophy\nEstadio: Pirelli S
 END:VEVENT
 BEGIN:VEVENT
 UID:efltrophy-20261110-burton-albion-notts-county@sportcal
-DTSTAMP:20261212T074903Z
+DTSTAMP:20261213T145109Z
 DTSTART:20261110T190000Z
 DTEND:20261110T204500Z
 SUMMARY:Burton Albion 0-3 Notts County
@@ -101,8 +318,62 @@ DESCRIPTION:EFL Trophy
 LOCATION:Pirelli Stadium\, Burton upon Trent
 END:VEVENT
 BEGIN:VEVENT
+UID:leagueone-20261121-notts-county-stevenage-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20261121
+DTEND;VALUE=DATE:20261122
+SUMMARY:NOTTS | League One | X16 | 🏟️ | Stevenage 🇬🇧
+DESCRIPTION:Inicio: 16:00 (Europe/Madrid) · EFL League One\nEstadio: Meado
+ w Lane
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20261121-notts-county-stevenage@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20261121T150000Z
+DTEND:20261121T164500Z
+SUMMARY:Notts County 0-1 Stevenage
+DESCRIPTION:EFL League One
+LOCATION:Meadow Lane
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20261128-milton-keynes-dons-notts-county-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:NOTTS | League One | X17 | ✈️ | Milton Keynes Dons 🇬🇧
+DESCRIPTION:Inicio: 13:30 (Europe/Madrid) · EFL League One\nEstadio: Stadi
+ um MK
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20261128-milton-keynes-dons-notts-county@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20261128T123000Z
+DTEND:20261128T141500Z
+SUMMARY:Milton Keynes Dons 0-0 Notts County
+DESCRIPTION:EFL League One
+LOCATION:Stadium MK
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20261201-notts-county-afc-wimbledon-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:NOTTS | League One | X18 | 🏟️ | AFC Wimbledon 🇬🇧
+DESCRIPTION:Inicio: 20:45 (Europe/Madrid) · EFL League One\nEstadio: Meado
+ w Lane
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20261201-notts-county-afc-wimbledon@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20261201T194500Z
+DTEND:20261201T213000Z
+SUMMARY:Notts County 1-1 AFC Wimbledon
+DESCRIPTION:EFL League One
+LOCATION:Meadow Lane
+END:VEVENT
+BEGIN:VEVENT
 UID:facup-20261207-guiseley-notts-county-dia@sportcal
-DTSTAMP:20261212T074903Z
+DTSTAMP:20261213T145109Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:NOTTS | FA Cup | Segunda rolda | ✈️ | Guiseley 🇬🇧
@@ -111,7 +382,7 @@ DESCRIPTION:Inicio: 20:30 (Europe/Madrid) · FA Cup\nEstadio: Nethermoor Pa
 END:VEVENT
 BEGIN:VEVENT
 UID:facup-20261207-guiseley-notts-county@sportcal
-DTSTAMP:20261212T074903Z
+DTSTAMP:20261213T145109Z
 DTSTART:20261207T193000Z
 DTEND:20261207T211500Z
 SUMMARY:Guiseley 2-4 Notts County
@@ -119,8 +390,62 @@ DESCRIPTION:FA Cup
 LOCATION:Nethermoor Park\, Guiseley
 END:VEVENT
 BEGIN:VEVENT
+UID:leagueone-20261212-notts-county-plymouth-argyle-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:NOTTS | League One | X19 | 🏟️ | Plymouth Argyle 🇬🇧
+DESCRIPTION:Inicio: 16:00 (Europe/Madrid) · EFL League One\nEstadio: Meado
+ w Lane
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20261212-notts-county-plymouth-argyle@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20261212T150000Z
+DTEND:20261212T164500Z
+SUMMARY:Notts County 1-0 Plymouth Argyle
+DESCRIPTION:EFL League One
+LOCATION:Meadow Lane
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20261215-peterborough-united-notts-county-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:NOTTS | League One | X9 | ✈️ | Peterborough United 🇬🇧
+DESCRIPTION:Inicio: 20:45 (Europe/Madrid) · EFL League One\nEstadio: Westo
+ n Homes Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20261215-peterborough-united-notts-county@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20261215T194500Z
+DTEND:20261215T213000Z
+SUMMARY:Peterborough United - Notts County
+DESCRIPTION:EFL League One
+LOCATION:Weston Homes Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20261219-leyton-orient-notts-county-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:NOTTS | League One | X20 | ✈️ | Leyton Orient 🇬🇧
+DESCRIPTION:Inicio: 16:00 (Europe/Madrid) · EFL League One\nEstadio: BetWr
+ ight Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20261219-leyton-orient-notts-county@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20261219T150000Z
+DTEND:20261219T164500Z
+SUMMARY:Leyton Orient - Notts County
+DESCRIPTION:EFL League One
+LOCATION:BetWright Stadium
+END:VEVENT
+BEGIN:VEVENT
 UID:efltrophy-20261222-notts-county-blackpool-dia@sportcal
-DTSTAMP:20261212T074903Z
+DTSTAMP:20261213T145109Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
 SUMMARY:NOTTS | EFL Trophy | Dezaseisavos de final - Sección norte | 🏟
@@ -130,7 +455,7 @@ DESCRIPTION:Inicio: 20:00 (Europe/Madrid) · EFL Trophy\nEstadio: Meadow La
 END:VEVENT
 BEGIN:VEVENT
 UID:efltrophy-20261222-notts-county-blackpool@sportcal
-DTSTAMP:20261212T074903Z
+DTSTAMP:20261213T145109Z
 DTSTART:20261222T190000Z
 DTEND:20261222T204500Z
 SUMMARY:Notts County - Blackpool
@@ -138,8 +463,62 @@ DESCRIPTION:EFL Trophy
 LOCATION:Meadow Lane\, Nottingham
 END:VEVENT
 BEGIN:VEVENT
+UID:leagueone-20261226-notts-county-cambridge-united-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:NOTTS | League One | X21 | 🏟️ | Cambridge United 🇬🇧
+DESCRIPTION:Inicio: 16:00 (Europe/Madrid) · EFL League One\nEstadio: Meado
+ w Lane
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20261226-notts-county-cambridge-united@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20261226T150000Z
+DTEND:20261226T164500Z
+SUMMARY:Notts County - Cambridge United
+DESCRIPTION:EFL League One
+LOCATION:Meadow Lane
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20261229-wigan-athletic-notts-county-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+SUMMARY:NOTTS | League One | X22 | ✈️ | Wigan Athletic 🇬🇧
+DESCRIPTION:Inicio: 20:45 (Europe/Madrid) · EFL League One\nEstadio: The B
+ rick Community Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20261229-wigan-athletic-notts-county@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20261229T194500Z
+DTEND:20261229T213000Z
+SUMMARY:Wigan Athletic - Notts County
+DESCRIPTION:EFL League One
+LOCATION:The Brick Community Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20270101-barnsley-notts-county-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:NOTTS | League One | X23 | ✈️ | Barnsley 🇬🇧
+DESCRIPTION:Inicio: 16:00 (Europe/Madrid) · EFL League One\nEstadio: Oakwe
+ ll
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20270101-barnsley-notts-county@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20270101T150000Z
+DTEND:20270101T164500Z
+SUMMARY:Barnsley - Notts County
+DESCRIPTION:EFL League One
+LOCATION:Oakwell
+END:VEVENT
+BEGIN:VEVENT
 UID:facup-20270109-crewe-alexandra-notts-county-dia@sportcal
-DTSTAMP:20261212T074903Z
+DTSTAMP:20261213T145109Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:NOTTS | FA Cup | Terceira rolda | ✈️ | Crewe Alexandra 🇬🇧
@@ -147,12 +526,444 @@ DESCRIPTION:Inicio: 16:00 (Europe/Madrid) · FA Cup\nEstadio: Gresty Road\,
   Crewe
 END:VEVENT
 BEGIN:VEVENT
+UID:leagueone-20270109-notts-county-leyton-orient-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:NOTTS | League One | X24 | 🏟️ | Leyton Orient 🇬🇧
+DESCRIPTION:Inicio: 16:00 (Europe/Madrid) · EFL League One\nEstadio: Meado
+ w Lane
+END:VEVENT
+BEGIN:VEVENT
 UID:facup-20270109-crewe-alexandra-notts-county@sportcal
-DTSTAMP:20261212T074903Z
+DTSTAMP:20261213T145109Z
 DTSTART:20270109T150000Z
 DTEND:20270109T164500Z
 SUMMARY:Crewe Alexandra - Notts County
 DESCRIPTION:FA Cup
 LOCATION:Gresty Road\, Crewe
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20270109-notts-county-leyton-orient@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20270109T150000Z
+DTEND:20270109T164500Z
+SUMMARY:Notts County - Leyton Orient
+DESCRIPTION:EFL League One
+LOCATION:Meadow Lane
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20270112-notts-county-blackpool-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:NOTTS | League One | X8 | 🏟️ | Blackpool 🇬🇧
+DESCRIPTION:Inicio: 20:45 (Europe/Madrid) · EFL League One\nEstadio: Meado
+ w Lane
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20270112-notts-county-blackpool@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20270112T194500Z
+DTEND:20270112T213000Z
+SUMMARY:Notts County - Blackpool
+DESCRIPTION:EFL League One
+LOCATION:Meadow Lane
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20270116-notts-county-wycombe-wanderers-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:NOTTS | League One | X25 | 🏟️ | Wycombe Wanderers 🇬🇧
+DESCRIPTION:Inicio: 16:00 (Europe/Madrid) · EFL League One\nEstadio: Meado
+ w Lane
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20270116-notts-county-wycombe-wanderers@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20270116T150000Z
+DTEND:20270116T164500Z
+SUMMARY:Notts County - Wycombe Wanderers
+DESCRIPTION:EFL League One
+LOCATION:Meadow Lane
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20270119-sheffield-wednesday-notts-county-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+SUMMARY:NOTTS | League One | X26 | ✈️ | Sheffield Wednesday 🇬🇧
+DESCRIPTION:Inicio: 20:45 (Europe/Madrid) · EFL League One\nEstadio: Hills
+ borough
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20270119-sheffield-wednesday-notts-county@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20270119T194500Z
+DTEND:20270119T213000Z
+SUMMARY:Sheffield Wednesday - Notts County
+DESCRIPTION:EFL League One
+LOCATION:Hillsborough
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20270123-stockport-county-notts-county-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:NOTTS | League One | X27 | ✈️ | Stockport County 🇬🇧
+DESCRIPTION:Inicio: 16:00 (Europe/Madrid) · EFL League One\nEstadio: Edgel
+ ey Park
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20270123-stockport-county-notts-county@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20270123T150000Z
+DTEND:20270123T164500Z
+SUMMARY:Stockport County - Notts County
+DESCRIPTION:EFL League One
+LOCATION:Edgeley Park
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20270130-notts-county-mansfield-town-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:NOTTS | League One | X28 | 🏟️ | Mansfield Town 🇬🇧
+DESCRIPTION:Inicio: 16:00 (Europe/Madrid) · EFL League One\nEstadio: Meado
+ w Lane
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20270130-notts-county-mansfield-town@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20270130T150000Z
+DTEND:20270130T164500Z
+SUMMARY:Notts County - Mansfield Town
+DESCRIPTION:EFL League One
+LOCATION:Meadow Lane
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20270206-burton-albion-notts-county-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:NOTTS | League One | X29 | ✈️ | Burton Albion 🇬🇧
+DESCRIPTION:Inicio: 16:00 (Europe/Madrid) · EFL League One\nEstadio: Pirel
+ li Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20270206-burton-albion-notts-county@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20270206T150000Z
+DTEND:20270206T164500Z
+SUMMARY:Burton Albion - Notts County
+DESCRIPTION:EFL League One
+LOCATION:Pirelli Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20270209-notts-county-doncaster-rovers-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270210
+SUMMARY:NOTTS | League One | X30 | 🏟️ | Doncaster Rovers 🇬🇧
+DESCRIPTION:Inicio: 20:45 (Europe/Madrid) · EFL League One\nEstadio: Meado
+ w Lane
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20270209-notts-county-doncaster-rovers@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20270209T194500Z
+DTEND:20270209T213000Z
+SUMMARY:Notts County - Doncaster Rovers
+DESCRIPTION:EFL League One
+LOCATION:Meadow Lane
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20270213-notts-county-huddersfield-town-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270214
+SUMMARY:NOTTS | League One | X31 | 🏟️ | Huddersfield Town 🇬🇧
+DESCRIPTION:Inicio: 16:00 (Europe/Madrid) · EFL League One\nEstadio: Meado
+ w Lane
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20270213-notts-county-huddersfield-town@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20270213T150000Z
+DTEND:20270213T164500Z
+SUMMARY:Notts County - Huddersfield Town
+DESCRIPTION:EFL League One
+LOCATION:Meadow Lane
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20270220-bradford-city-notts-county-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+SUMMARY:NOTTS | League One | X32 | ✈️ | Bradford City 🇬🇧
+DESCRIPTION:Inicio: 16:00 (Europe/Madrid) · EFL League One\nEstadio: Mbanq
+  Valley Parade
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20270220-bradford-city-notts-county@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20270220T150000Z
+DTEND:20270220T164500Z
+SUMMARY:Bradford City - Notts County
+DESCRIPTION:EFL League One
+LOCATION:Mbanq Valley Parade
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20270227-notts-county-bromley-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270228
+SUMMARY:NOTTS | League One | X33 | 🏟️ | Bromley 🇬🇧
+DESCRIPTION:Inicio: 16:00 (Europe/Madrid) · EFL League One\nEstadio: Meado
+ w Lane
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20270227-notts-county-bromley@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20270227T150000Z
+DTEND:20270227T164500Z
+SUMMARY:Notts County - Bromley
+DESCRIPTION:EFL League One
+LOCATION:Meadow Lane
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20270306-leicester-city-notts-county-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270307
+SUMMARY:NOTTS | League One | X34 | ✈️ | Leicester City 🇬🇧
+DESCRIPTION:Inicio: 16:00 (Europe/Madrid) · EFL League One\nEstadio: King 
+ Power Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20270306-leicester-city-notts-county@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20270306T150000Z
+DTEND:20270306T164500Z
+SUMMARY:Leicester City - Notts County
+DESCRIPTION:EFL League One
+LOCATION:King Power Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20270313-notts-county-luton-town-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270314
+SUMMARY:NOTTS | League One | X35 | 🏟️ | Luton Town 🇬🇧
+DESCRIPTION:Inicio: 16:00 (Europe/Madrid) · EFL League One\nEstadio: Meado
+ w Lane
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20270313-notts-county-luton-town@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20270313T150000Z
+DTEND:20270313T164500Z
+SUMMARY:Notts County - Luton Town
+DESCRIPTION:EFL League One
+LOCATION:Meadow Lane
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20270320-stevenage-notts-county-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+SUMMARY:NOTTS | League One | X36 | ✈️ | Stevenage 🇬🇧
+DESCRIPTION:Inicio: 16:00 (Europe/Madrid) · EFL League One\nEstadio: SPORT
+ A Arena
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20270320-stevenage-notts-county@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20270320T150000Z
+DTEND:20270320T164500Z
+SUMMARY:Stevenage - Notts County
+DESCRIPTION:EFL League One
+LOCATION:SPORTA Arena
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20270326-notts-county-barnsley-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270327
+SUMMARY:NOTTS | League One | X37 | 🏟️ | Barnsley 🇬🇧
+DESCRIPTION:Inicio: 16:00 (Europe/Madrid) · EFL League One\nEstadio: Meado
+ w Lane
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20270326-notts-county-barnsley@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20270326T150000Z
+DTEND:20270326T164500Z
+SUMMARY:Notts County - Barnsley
+DESCRIPTION:EFL League One
+LOCATION:Meadow Lane
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20270329-plymouth-argyle-notts-county-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20270329
+DTEND;VALUE=DATE:20270330
+SUMMARY:NOTTS | League One | X38 | ✈️ | Plymouth Argyle 🇬🇧
+DESCRIPTION:Inicio: 16:00 (Europe/Madrid) · EFL League One\nEstadio: Home 
+ Park
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20270329-plymouth-argyle-notts-county@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20270329T140000Z
+DTEND:20270329T154500Z
+SUMMARY:Plymouth Argyle - Notts County
+DESCRIPTION:EFL League One
+LOCATION:Home Park
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20270403-notts-county-wigan-athletic-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20270403
+DTEND;VALUE=DATE:20270404
+SUMMARY:NOTTS | League One | X39 | 🏟️ | Wigan Athletic 🇬🇧
+DESCRIPTION:Inicio: 16:00 (Europe/Madrid) · EFL League One\nEstadio: Meado
+ w Lane
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20270403-notts-county-wigan-athletic@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20270403T140000Z
+DTEND:20270403T154500Z
+SUMMARY:Notts County - Wigan Athletic
+DESCRIPTION:EFL League One
+LOCATION:Meadow Lane
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20270410-cambridge-united-notts-county-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20270410
+DTEND;VALUE=DATE:20270411
+SUMMARY:NOTTS | League One | X40 | ✈️ | Cambridge United 🇬🇧
+DESCRIPTION:Inicio: 16:00 (Europe/Madrid) · EFL League One\nEstadio: Cleda
+ ra Abbey Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20270410-cambridge-united-notts-county@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20270410T140000Z
+DTEND:20270410T154500Z
+SUMMARY:Cambridge United - Notts County
+DESCRIPTION:EFL League One
+LOCATION:Cledara Abbey Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20270413-blackpool-notts-county-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20270413
+DTEND;VALUE=DATE:20270414
+SUMMARY:NOTTS | League One | X41 | ✈️ | Blackpool 🇬🇧
+DESCRIPTION:Inicio: 20:45 (Europe/Madrid) · EFL League One\nEstadio: Bloom
+ field Road
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20270413-blackpool-notts-county@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20270413T184500Z
+DTEND:20270413T203000Z
+SUMMARY:Blackpool - Notts County
+DESCRIPTION:EFL League One
+LOCATION:Bloomfield Road
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20270417-notts-county-reading-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20270417
+DTEND;VALUE=DATE:20270418
+SUMMARY:NOTTS | League One | X42 | 🏟️ | Reading 🇬🇧
+DESCRIPTION:Inicio: 16:00 (Europe/Madrid) · EFL League One\nEstadio: Meado
+ w Lane
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20270417-notts-county-reading@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20270417T140000Z
+DTEND:20270417T154500Z
+SUMMARY:Notts County - Reading
+DESCRIPTION:EFL League One
+LOCATION:Meadow Lane
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20270424-oxford-united-notts-county-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20270424
+DTEND;VALUE=DATE:20270425
+SUMMARY:NOTTS | League One | X43 | ✈️ | Oxford United 🇬🇧
+DESCRIPTION:Inicio: 16:00 (Europe/Madrid) · EFL League One\nEstadio: The K
+ assam Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20270424-oxford-united-notts-county@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20270424T140000Z
+DTEND:20270424T154500Z
+SUMMARY:Oxford United - Notts County
+DESCRIPTION:EFL League One
+LOCATION:The Kassam Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20270427-notts-county-peterborough-united-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20270427
+DTEND;VALUE=DATE:20270428
+SUMMARY:NOTTS | League One | X44 | 🏟️ | Peterborough United 🇬🇧
+DESCRIPTION:Inicio: 20:45 (Europe/Madrid) · EFL League One\nEstadio: Meado
+ w Lane
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20270427-notts-county-peterborough-united@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20270427T184500Z
+DTEND:20270427T203000Z
+SUMMARY:Notts County - Peterborough United
+DESCRIPTION:EFL League One
+LOCATION:Meadow Lane
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20270501-notts-county-milton-keynes-dons-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:NOTTS | League One | X45 | 🏟️ | Milton Keynes Dons 🇬🇧
+DESCRIPTION:Inicio: 16:00 (Europe/Madrid) · EFL League One\nEstadio: Meado
+ w Lane
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20270501-notts-county-milton-keynes-dons@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20270501T140000Z
+DTEND:20270501T154500Z
+SUMMARY:Notts County - Milton Keynes Dons
+DESCRIPTION:EFL League One
+LOCATION:Meadow Lane
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20270508-afc-wimbledon-notts-county-dia@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART;VALUE=DATE:20270508
+DTEND;VALUE=DATE:20270509
+SUMMARY:NOTTS | League One | X46 | ✈️ | AFC Wimbledon 🇬🇧
+DESCRIPTION:Inicio: 13:30 (Europe/Madrid) · EFL League One\nEstadio: The C
+ herry Red Records Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:leagueone-20270508-afc-wimbledon-notts-county@sportcal
+DTSTAMP:20261213T145109Z
+DTSTART:20270508T113000Z
+DTEND:20270508T131500Z
+SUMMARY:AFC Wimbledon - Notts County
+DESCRIPTION:EFL League One
+LOCATION:The Cherry Red Records Stadium
 END:VEVENT
 END:VCALENDAR
