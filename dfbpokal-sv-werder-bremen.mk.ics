@@ -8,7 +8,7 @@ X-WR-CALDESC:Daten von OpenLigaDB (www.openligadb.de)\, lizenziert unter OD
  bL 1.0
 BEGIN:VEVENT
 UID:dfbpokal-20260822-luneburger-sk-hansa-sv-werder-bremen-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T025830Z
 DTSTART;VALUE=DATE:20260822
 DTEND;VALUE=DATE:20260823
 SUMMARY:WERDER | ДФБ-Покал | Коло 1 | ✈️ | Lüneburger SK H
@@ -18,7 +18,7 @@ DESCRIPTION:Почеток: 15:30 (Europe/Madrid) · ДФБ-Покал\nС
 END:VEVENT
 BEGIN:VEVENT
 UID:dfbpokal-20260822-luneburger-sk-hansa-sv-werder-bremen@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T025830Z
 DTSTART:20260822T133000Z
 DTEND:20260822T151500Z
 SUMMARY:Lüneburger SK Hansa 0-3 Werder Bremen
@@ -27,7 +27,7 @@ LOCATION:Sportanlage VfL Lüneburg
 END:VEVENT
 BEGIN:VEVENT
 UID:dfbpokal-20261027-borussia-dortmund-dfb-sv-werder-bremen-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T025830Z
 DTSTART;VALUE=DATE:20261027
 DTEND;VALUE=DATE:20261028
 SUMMARY:WERDER | ДФБ-Покал | Коло 2 | ✈️ | Borussia Dortmun
@@ -36,10 +36,29 @@ DESCRIPTION:Почеток: 20:45 (Europe/Madrid) · ДФБ-Покал
 END:VEVENT
 BEGIN:VEVENT
 UID:dfbpokal-20261027-borussia-dortmund-dfb-sv-werder-bremen@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T025830Z
 DTSTART:20261027T194500Z
 DTEND:20261027T213000Z
 SUMMARY:Borussia Dortmund [DFB] 3-2 Werder Bremen
 DESCRIPTION:ДФБ-Покал
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20261027-borussia-dortmund-sv-werder-bremen-dia@sportcal
+DTSTAMP:20261215T025830Z
+DTSTART;VALUE=DATE:20261027
+DTEND;VALUE=DATE:20261028
+SUMMARY:WERDER | ДФБ-Покал | Коло 2 | ✈️ | Borussia Dortmun
+ d 🇩🇪
+DESCRIPTION:Почеток: 20:45 (Europe/Madrid) · ДФБ-Покал\nС
+ тадион: Signal Iduna Park
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20261027-borussia-dortmund-sv-werder-bremen@sportcal
+DTSTAMP:20261215T025830Z
+DTSTART:20261027T194500Z
+DTEND:20261027T213000Z
+SUMMARY:Borussia Dortmund 3-2 Werder Bremen
+DESCRIPTION:ДФБ-Покал
+LOCATION:Signal Iduna Park
 END:VEVENT
 END:VCALENDAR
