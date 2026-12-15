@@ -3,24 +3,83 @@ VERSION:2.0
 PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:SC Freiburg [DFB] · DFB-Pokal
+X-WR-CALNAME:SC Freiburg · DFB-Pokal
 X-WR-CALDESC:Daten von OpenLigaDB (www.openligadb.de)\, lizenziert unter OD
  bL 1.0
 BEGIN:VEVENT
+UID:dfbpokal-20260823-fortuna-dusseldorf-sc-freiburg-dfb-dia@sportcal
+DTSTAMP:20261215T041938Z
+DTSTART;VALUE=DATE:20260823
+DTEND;VALUE=DATE:20260824
+SUMMARY:FREIBURG | DFB-Pokal | 1. kanporaketa | ✈️ | Fortuna Düsseldor
+ f 🇩🇪
+DESCRIPTION:Hasiera: 18:00 (Europe/Madrid) · DFB-Pokal\nEstadioa: Merkur S
+ piel-Arena
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20260823-fortuna-dusseldorf-sc-freiburg-dfb@sportcal
+DTSTAMP:20261215T041938Z
+DTSTART:20260823T160000Z
+DTEND:20260823T174500Z
+SUMMARY:Fortuna Düsseldorf 1-5 SC Freiburg
+DESCRIPTION:DFB-Pokal
+LOCATION:Merkur Spiel-Arena
+END:VEVENT
+BEGIN:VEVENT
 UID:dfbpokal-20261028-sc-freiburg-dfb-vfl-wolfsburg-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T041938Z
 DTSTART;VALUE=DATE:20261028
 DTEND;VALUE=DATE:20261029
 SUMMARY:FREIBURG | DFB-Pokal | 2. kanporaketa | 🏟️ | VfL Wolfsburg 
  🇩🇪
-DESCRIPTION:Hasiera: 18:00 (Europe/Madrid) · DFB-Pokal
+DESCRIPTION:Hasiera: 18:00 (Europe/Madrid) · DFB-Pokal\nEstadioa: Europa-P
+ ark Stadion
 END:VEVENT
 BEGIN:VEVENT
 UID:dfbpokal-20261028-sc-freiburg-dfb-vfl-wolfsburg@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T041938Z
 DTSTART:20261028T170000Z
 DTEND:20261028T184500Z
-SUMMARY:SC Freiburg [DFB] 3-2 VfL Wolfsburg
+SUMMARY:SC Freiburg 3-2 VfL Wolfsburg
 DESCRIPTION:DFB-Pokal
+LOCATION:Europa-Park Stadion
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20261202-fc-kaiserslautern-sc-freiburg-dfb-dia@sportcal
+DTSTAMP:20261215T041938Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:FREIBURG | DFB-Pokal | Final-zortzirenak | ✈️ | 1. FC Kaisersla
+ utern 🇩🇪
+DESCRIPTION:Hasiera: 18:00 (Europe/Madrid) · DFB-Pokal\nEstadioa: Fritz Wa
+ lter Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20261202-fc-kaiserslautern-sc-freiburg-dfb@sportcal
+DTSTAMP:20261215T041938Z
+DTSTART:20261202T170000Z
+DTEND:20261202T184500Z
+SUMMARY:1. FC Kaiserslautern 1-2 SC Freiburg
+DESCRIPTION:DFB-Pokal
+LOCATION:Fritz Walter Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20270202-eintracht-frankfurt-sc-freiburg-dfb-dia@sportcal
+DTSTAMP:20261215T041938Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270203
+SUMMARY:FREIBURG | DFB-Pokal | Final-laurdenak | ✈️ | Eintracht Frankfu
+ rt 🇩🇪
+DESCRIPTION:Hasiera: 15:30 (Europe/Madrid) · DFB-Pokal\nEstadioa: Deutsche
+  Bank Park
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20270202-eintracht-frankfurt-sc-freiburg-dfb@sportcal
+DTSTAMP:20261215T041938Z
+DTSTART:20270202T143000Z
+DTEND:20270202T161500Z
+SUMMARY:Eintracht Frankfurt - SC Freiburg
+DESCRIPTION:DFB-Pokal
+LOCATION:Deutsche Bank Park
 END:VEVENT
 END:VCALENDAR

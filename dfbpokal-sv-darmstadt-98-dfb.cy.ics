@@ -3,24 +3,83 @@ VERSION:2.0
 PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:SV Darmstadt 98 [DFB] · DFB-Pokal
+X-WR-CALNAME:SV Darmstadt 98 · DFB-Pokal
 X-WR-CALDESC:Daten von OpenLigaDB (www.openligadb.de)\, lizenziert unter OD
  bL 1.0
 BEGIN:VEVENT
-UID:dfbpokal-20270202-sv-darmstadt-98-dfb-rb-leipzig-dia@sportcal
-DTSTAMP:20261215T012532Z
+UID:dfbpokal-20260823-fc-carl-zeiss-jena-sv-darmstadt-98-dfb-dia@sportcal
+DTSTAMP:20261215T041938Z
+DTSTART;VALUE=DATE:20260823
+DTEND;VALUE=DATE:20260824
+SUMMARY:DARMSTADT | DFB-Pokal | Rownd 1 | ✈️ | FC Carl Zeiss Jena 🇩
+ 🇪
+DESCRIPTION:Cic gyntaf: 15:30 (Europe/Madrid) · DFB-Pokal\nStadiwm: Ernst-
+ Abbe-Sportfeld
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20260823-fc-carl-zeiss-jena-sv-darmstadt-98-dfb@sportcal
+DTSTAMP:20261215T041938Z
+DTSTART:20260823T133000Z
+DTEND:20260823T151500Z
+SUMMARY:FC Carl Zeiss Jena 1-2 SV Darmstadt 98
+DESCRIPTION:DFB-Pokal
+LOCATION:Ernst-Abbe-Sportfeld
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20261027-sv-07-elversberg-sv-darmstadt-98-dfb-dia@sportcal
+DTSTAMP:20261215T041938Z
+DTSTART;VALUE=DATE:20261027
+DTEND;VALUE=DATE:20261028
+SUMMARY:DARMSTADT | DFB-Pokal | Rownd 2 | ✈️ | SV Elversberg 🇩🇪
+DESCRIPTION:Cic gyntaf: 20:45 (Europe/Madrid) · DFB-Pokal\nStadiwm: Waldst
+ adion an der Kaiserlinde
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20261027-sv-07-elversberg-sv-darmstadt-98-dfb@sportcal
+DTSTAMP:20261215T041938Z
+DTSTART:20261027T194500Z
+DTEND:20261027T213000Z
+SUMMARY:SV Elversberg 0-2 SV Darmstadt 98
+DESCRIPTION:DFB-Pokal
+LOCATION:Waldstadion an der Kaiserlinde
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20261201-borussia-monchengladbach-sv-darmstadt-98-dfb-dia@spor
+ tcal
+DTSTAMP:20261215T041938Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:DARMSTADT | DFB-Pokal | Rownd o 16 | ✈️ | Borussia Mönchenglad
+ bach 🇩🇪
+DESCRIPTION:Cic gyntaf: 20:45 (Europe/Madrid) · DFB-Pokal\nStadiwm: Boruss
+ ia-Park
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20261201-borussia-monchengladbach-sv-darmstadt-98-dfb@sportcal
+DTSTAMP:20261215T041938Z
+DTSTART:20261201T194500Z
+DTEND:20261201T213000Z
+SUMMARY:Borussia Mönchengladbach 1-2 SV Darmstadt 98
+DESCRIPTION:DFB-Pokal
+LOCATION:Borussia-Park
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20270202-sv-darmstadt-98-dfb-leipzig-dfb-dia@sportcal
+DTSTAMP:20261215T041938Z
 DTSTART;VALUE=DATE:20270202
 DTEND;VALUE=DATE:20270203
 SUMMARY:DARMSTADT | DFB-Pokal | Rownd yr wyth olaf | 🏟️ | RB Leipzig 
  🇩🇪
-DESCRIPTION:Cic gyntaf: 15:30 (Europe/Madrid) · DFB-Pokal
+DESCRIPTION:Cic gyntaf: 15:30 (Europe/Madrid) · DFB-Pokal\nStadiwm: Stadio
+ n am Böllenfalltor
 END:VEVENT
 BEGIN:VEVENT
-UID:dfbpokal-20270202-sv-darmstadt-98-dfb-rb-leipzig@sportcal
-DTSTAMP:20261215T012532Z
+UID:dfbpokal-20270202-sv-darmstadt-98-dfb-leipzig-dfb@sportcal
+DTSTAMP:20261215T041938Z
 DTSTART:20270202T143000Z
 DTEND:20270202T161500Z
-SUMMARY:SV Darmstadt 98 [DFB] - RB Leipzig
+SUMMARY:SV Darmstadt 98 - RB Leipzig
 DESCRIPTION:DFB-Pokal
+LOCATION:Stadion am Böllenfalltor
 END:VEVENT
 END:VCALENDAR

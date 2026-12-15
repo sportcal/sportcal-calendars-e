@@ -3,24 +3,65 @@ VERSION:2.0
 PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:SG Dynamo Dresden [DFB] · ДФБ-Покаль
+X-WR-CALNAME:SG Dynamo Dresden · ДФБ-Покаль
 X-WR-CALDESC:Daten von OpenLigaDB (www.openligadb.de)\, lizenziert unter OD
  bL 1.0
 BEGIN:VEVENT
+UID:dfbpokal-20260823-sv-westfalia-rhynern-sg-dynamo-dresden-dfb-dia@sportc
+ al
+DTSTAMP:20261215T041938Z
+DTSTART;VALUE=DATE:20260823
+DTEND;VALUE=DATE:20260824
+SUMMARY:DRESDEN | ДФБ-Покаль | 1-кезең | ✈️ | SV Westfali
+ a Rhynern 🇩🇪
+DESCRIPTION:Басталуы: 15:30 (Europe/Madrid) · ДФБ-Покаль\
+ nСтадион: Kümpel + Hellmeister Arenaim Westfalia-Sportpark
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20260823-sv-westfalia-rhynern-sg-dynamo-dresden-dfb@sportcal
+DTSTAMP:20261215T041938Z
+DTSTART:20260823T133000Z
+DTEND:20260823T151500Z
+SUMMARY:SV Westfalia Rhynern 0-6 SG Dynamo Dresden
+DESCRIPTION:ДФБ-Покаль
+LOCATION:Kümpel + Hellmeister Arenaim Westfalia-Sportpark
+END:VEVENT
+BEGIN:VEVENT
 UID:dfbpokal-20261028-sg-dynamo-dresden-dfb-fc-schalke-04-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T041938Z
 DTSTART;VALUE=DATE:20261028
 DTEND;VALUE=DATE:20261029
 SUMMARY:DRESDEN | ДФБ-Покаль | 2-кезең | 🏟️ | FC Schalke
   04 🇩🇪
-DESCRIPTION:Басталуы: 18:00 (Europe/Madrid) · ДФБ-Покаль
+DESCRIPTION:Басталуы: 18:00 (Europe/Madrid) · ДФБ-Покаль\
+ nСтадион: Rudolf-Harbig-Stadion
 END:VEVENT
 BEGIN:VEVENT
 UID:dfbpokal-20261028-sg-dynamo-dresden-dfb-fc-schalke-04@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T041938Z
 DTSTART:20261028T170000Z
 DTEND:20261028T184500Z
-SUMMARY:SG Dynamo Dresden [DFB] 2-0 FC Schalke 04
+SUMMARY:SG Dynamo Dresden 2-0 FC Schalke 04
 DESCRIPTION:ДФБ-Покаль
+LOCATION:Rudolf-Harbig-Stadion
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20261201-vfb-stuttgart-sg-dynamo-dresden-dfb-dia@sportcal
+DTSTAMP:20261215T041938Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:DRESDEN | ДФБ-Покаль | 1/8 финал | ✈️ | VfB Stutt
+ gart 🇩🇪
+DESCRIPTION:Басталуы: 18:00 (Europe/Madrid) · ДФБ-Покаль\
+ nСтадион: MHPArena
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20261201-vfb-stuttgart-sg-dynamo-dresden-dfb@sportcal
+DTSTAMP:20261215T041938Z
+DTSTART:20261201T170000Z
+DTEND:20261201T184500Z
+SUMMARY:VfB Stuttgart 2-1 SG Dynamo Dresden
+DESCRIPTION:ДФБ-Покаль
+LOCATION:MHPArena
 END:VEVENT
 END:VCALENDAR
