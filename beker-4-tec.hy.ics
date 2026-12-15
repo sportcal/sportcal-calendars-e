@@ -3,12 +3,31 @@ VERSION:2.0
 PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:(4) TEC · KNVB Բեքեր
+X-WR-CALNAME:TEC · KNVB Բեքեր
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
-UID:beker-20260923-jos-watergraafsmeer-4-tec-dia@sportcal
-DTSTAMP:20261211T112021Z
+UID:beker-20260901-4-tec-5-almkerk-dia@sportcal
+DTSTAMP:20261215T012532Z
+DTSTART;VALUE=DATE:20260901
+DTEND;VALUE=DATE:20260902
+SUMMARY:TEC | KNVB Բեքեր | Առաջին նախնական փուլ | 
+ 🏟️ | Almkerk 🇳🇱
+DESCRIPTION:Սկիզբ: 20:00 (Europe/Madrid) · KNVB Բեքեր\nՄարզ
+ ադաշտ: Tiel
+END:VEVENT
+BEGIN:VEVENT
+UID:beker-20260901-4-tec-5-almkerk@sportcal
+DTSTAMP:20261215T012532Z
+DTSTART:20260901T180000Z
+DTEND:20260901T194500Z
+SUMMARY:TEC 4-2 Almkerk
+DESCRIPTION:KNVB Բեքեր
+LOCATION:Tiel
+END:VEVENT
+BEGIN:VEVENT
+UID:beker-20260923-5-jos-watergraafsmeer-4-tec-dia@sportcal
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260923
 DTEND;VALUE=DATE:20260924
 SUMMARY:TEC | KNVB Բեքեր | Երկրորդ նախնական փուլ | 
@@ -17,11 +36,11 @@ DESCRIPTION:Սկիզբ: 20:00 (Europe/Madrid) · KNVB Բեքեր\nՄարզ
  ադաշտ: Amsterdam
 END:VEVENT
 BEGIN:VEVENT
-UID:beker-20260923-jos-watergraafsmeer-4-tec@sportcal
-DTSTAMP:20261211T112021Z
+UID:beker-20260923-5-jos-watergraafsmeer-4-tec@sportcal
+DTSTAMP:20261215T012532Z
 DTSTART:20260923T180000Z
 DTEND:20260923T194500Z
-SUMMARY:JOS Watergraafsmeer 4-4 (4) TEC
+SUMMARY:JOS Watergraafsmeer 4-4 TEC
 DESCRIPTION:KNVB Բեքեր
 LOCATION:Amsterdam
 END:VEVENT

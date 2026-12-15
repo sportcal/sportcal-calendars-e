@@ -3,12 +3,12 @@ VERSION:2.0
 PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:(4) Eemdijk · КНВБ Бекер
+X-WR-CALNAME:Eemdijk · КНВБ Бекер
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
 UID:beker-20260901-elinkwijk-4-eemdijk-dia@sportcal
-DTSTAMP:20261211T112021Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260901
 DTEND;VALUE=DATE:20260902
 SUMMARY:EEMDIJK | КНВБ Бекер | Бірінші алдын ала к
@@ -18,16 +18,35 @@ DESCRIPTION:Басталуы: 20:00 (Europe/Madrid) · КНВБ Бекер\
 END:VEVENT
 BEGIN:VEVENT
 UID:beker-20260901-elinkwijk-4-eemdijk@sportcal
-DTSTAMP:20261211T112021Z
+DTSTAMP:20261215T012532Z
 DTSTART:20260901T180000Z
 DTEND:20260901T194500Z
-SUMMARY:Elinkwijk 0-3 (4) Eemdijk
+SUMMARY:Elinkwijk 0-3 Eemdijk
 DESCRIPTION:КНВБ Бекер
 LOCATION:Utrecht
 END:VEVENT
 BEGIN:VEVENT
-UID:beker-20261028-quick-boys-4-eemdijk-dia@sportcal
-DTSTAMP:20261211T112021Z
+UID:beker-20260922-4-eemdijk-4-rbc-dia@sportcal
+DTSTAMP:20261215T012532Z
+DTSTART;VALUE=DATE:20260922
+DTEND;VALUE=DATE:20260923
+SUMMARY:EEMDIJK | КНВБ Бекер | Екінші алдын ала ке
+ зең | 🏟️ | RBC 🇳🇱
+DESCRIPTION:Басталуы: 20:00 (Europe/Madrid) · КНВБ Бекер\
+ nСтадион: Bunschoten
+END:VEVENT
+BEGIN:VEVENT
+UID:beker-20260922-4-eemdijk-4-rbc@sportcal
+DTSTAMP:20261215T012532Z
+DTSTART:20260922T180000Z
+DTEND:20260922T194500Z
+SUMMARY:Eemdijk 2-1 RBC
+DESCRIPTION:КНВБ Бекер
+LOCATION:Bunschoten
+END:VEVENT
+BEGIN:VEVENT
+UID:beker-20261028-3-quick-boys-4-eemdijk-dia@sportcal
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261028
 DTEND;VALUE=DATE:20261029
 SUMMARY:EEMDIJK | КНВБ Бекер | Бірінші кезең | ✈️ 
@@ -36,11 +55,11 @@ DESCRIPTION:Басталуы: 20:00 (Europe/Madrid) · КНВБ Бекер\
  nСтадион: Sportpark Nieuw Zuid\, Katwijk aan Zee
 END:VEVENT
 BEGIN:VEVENT
-UID:beker-20261028-quick-boys-4-eemdijk@sportcal
-DTSTAMP:20261211T112021Z
+UID:beker-20261028-3-quick-boys-4-eemdijk@sportcal
+DTSTAMP:20261215T012532Z
 DTSTART:20261028T190000Z
 DTEND:20261028T204500Z
-SUMMARY:Quick Boys 4-0 (4) Eemdijk
+SUMMARY:Quick Boys 4-0 Eemdijk
 DESCRIPTION:КНВБ Бекер
 LOCATION:Sportpark Nieuw Zuid\, Katwijk aan Zee
 END:VEVENT

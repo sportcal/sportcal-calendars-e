@@ -3,12 +3,12 @@ VERSION:2.0
 PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:(1) Willem II · კნვბ ბეკერი
+X-WR-CALNAME:Willem II · კნვბ ბეკერი
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
 UID:beker-20261027-helmond-sport-1-willem-ii-dia@sportcal
-DTSTAMP:20261211T112021Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261027
 DTEND;VALUE=DATE:20261028
 SUMMARY:WILLEM II | კნვბ ბეკერი | Პირველი
@@ -19,16 +19,36 @@ DESCRIPTION:დაწყება: 20:00 (Europe/Madrid) · კნვბ
 END:VEVENT
 BEGIN:VEVENT
 UID:beker-20261027-helmond-sport-1-willem-ii@sportcal
-DTSTAMP:20261211T112021Z
+DTSTAMP:20261215T012532Z
 DTSTART:20261027T190000Z
 DTEND:20261027T204500Z
-SUMMARY:Helmond Sport 3-4 (1) Willem II
+SUMMARY:Helmond Sport 3-4 Willem II
 DESCRIPTION:კნვბ ბეკერი
 LOCATION:GS Staalwerken Stadion\, Helmond
 END:VEVENT
 BEGIN:VEVENT
-UID:beker-20270114-almere-city-1-willem-ii-dia@sportcal
-DTSTAMP:20261211T112021Z
+UID:beker-20261201-1-willem-ii-1-excelsior-dia@sportcal
+DTSTAMP:20261215T012532Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:WILLEM II | კნვბ ბეკერი | Მეორე რ
+ აუნდი | 🏟️ | Excelsior 🇳🇱
+DESCRIPTION:დაწყება: 20:00 (Europe/Madrid) · კნვბ 
+ ბეკერი\nსტადიონი: Koning Willem II Stadion\, T
+ ilburg
+END:VEVENT
+BEGIN:VEVENT
+UID:beker-20261201-1-willem-ii-1-excelsior@sportcal
+DTSTAMP:20261215T012532Z
+DTSTART:20261201T190000Z
+DTEND:20261201T204500Z
+SUMMARY:Willem II 1-1 Excelsior
+DESCRIPTION:კნვბ ბეკერი
+LOCATION:Koning Willem II Stadion\, Tilburg
+END:VEVENT
+BEGIN:VEVENT
+UID:beker-20270114-2-almere-city-1-willem-ii-dia@sportcal
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
 SUMMARY:WILLEM II | კნვბ ბეკერი | 1/8 ფინალ
@@ -37,13 +57,14 @@ DESCRIPTION:დრო დადასტურების მოლოდ
  ინშია · კნვბ ბეკერი
 END:VEVENT
 BEGIN:VEVENT
-UID:beker-20270114-almere-city-1-willem-ii@sportcal
-DTSTAMP:20261211T112021Z
+UID:beker-20270114-2-almere-city-1-willem-ii@sportcal
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
-SUMMARY:Almere City - (1) Willem II · TBD
+SUMMARY:Almere City - Willem II · TBD
 DESCRIPTION:დადასტურების მოლოდინშ
  ი: დაწყების დრო ჯერ ოფიციალუ
  რი არ არის. · კნვბ ბეკერი
+LOCATION:Yanmar Stadion
 END:VEVENT
 END:VCALENDAR

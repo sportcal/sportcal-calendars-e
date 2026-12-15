@@ -3,12 +3,12 @@ VERSION:2.0
 PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:(1) Cambuur · KNVB Beker
+X-WR-CALNAME:SC Cambuur · KNVB Beker
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
-UID:beker-20261027-kloetinge-1-cambuur-dia@sportcal
-DTSTAMP:20261211T112021Z
+UID:beker-20261027-3-kloetinge-1-cambuur-dia@sportcal
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261027
 DTEND;VALUE=DATE:20261028
 SUMMARY:CAMBUUR | KNVB Beker | Primeira rolda | ✈️ | Kloetinge 🇳🇱
@@ -16,17 +16,17 @@ DESCRIPTION:Inicio: 20:00 (Europe/Madrid) · KNVB Beker\nEstadio: Sportpark
   Wesselopark\, Kloetinge
 END:VEVENT
 BEGIN:VEVENT
-UID:beker-20261027-kloetinge-1-cambuur@sportcal
-DTSTAMP:20261211T112021Z
+UID:beker-20261027-3-kloetinge-1-cambuur@sportcal
+DTSTAMP:20261215T012532Z
 DTSTART:20261027T190000Z
 DTEND:20261027T204500Z
-SUMMARY:Kloetinge 0-2 (1) Cambuur
+SUMMARY:Kloetinge 0-2 SC Cambuur
 DESCRIPTION:KNVB Beker
 LOCATION:Sportpark Wesselopark\, Kloetinge
 END:VEVENT
 BEGIN:VEVENT
-UID:beker-20261201-rkc-waalwijk-1-cambuur-dia@sportcal
-DTSTAMP:20261211T112021Z
+UID:beker-20261201-2-rkc-waalwijk-1-cambuur-dia@sportcal
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
 SUMMARY:CAMBUUR | KNVB Beker | Segunda rolda | ✈️ | RKC Waalwijk 🇳
@@ -35,12 +35,31 @@ DESCRIPTION:Inicio: 18:45 (Europe/Madrid) · KNVB Beker\nEstadio: Mandemake
  rs Stadion\, Waalwijk
 END:VEVENT
 BEGIN:VEVENT
-UID:beker-20261201-rkc-waalwijk-1-cambuur@sportcal
-DTSTAMP:20261211T112021Z
+UID:beker-20261201-2-rkc-waalwijk-1-cambuur@sportcal
+DTSTAMP:20261215T012532Z
 DTSTART:20261201T174500Z
 DTEND:20261201T193000Z
-SUMMARY:RKC Waalwijk 1-2 (1) Cambuur
+SUMMARY:RKC Waalwijk 1-2 SC Cambuur
 DESCRIPTION:KNVB Beker
 LOCATION:Mandemakers Stadion\, Waalwijk
+END:VEVENT
+BEGIN:VEVENT
+UID:beker-20270114-1-cambuur-4-purmersteijn-dia@sportcal
+DTSTAMP:20261215T012532Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:CAMBUUR | KNVB Beker | Oitavos de final | 🏟️ | Purmersteijn 
+ 🇳🇱
+DESCRIPTION:Hora pendente de confirmación · KNVB Beker
+END:VEVENT
+BEGIN:VEVENT
+UID:beker-20270114-1-cambuur-4-purmersteijn@sportcal
+DTSTAMP:20261215T012532Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:SC Cambuur - Purmersteijn · TBD
+DESCRIPTION:Pendente de confirmación: a hora de inicio aínda non é ofici
+ al. · KNVB Beker
+LOCATION:Cambuur Stadion
 END:VEVENT
 END:VCALENDAR

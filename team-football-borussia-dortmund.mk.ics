@@ -5,12 +5,12 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Borussia Dortmund · Totes les competicions
 X-WR-CALDESC:Totes les competicions: Bundesliga\, Champions\, Club World Cu
- p\, DFL-Supercup\, Emirates Cup.
-X-SPORTCAL-COMBINED:bundesliga,champions,clubworldcup,dfbsupercup,emiratesc
- up
+ p\, DFB-Pokal\, DFL-Supercup\, Emirates Cup.
+X-SPORTCAL-COMBINED:bundesliga,champions,clubworldcup,dfbpokal,dfbsupercup,
+ emiratescup
 BEGIN:VEVENT
 UID:clubworldcup-20250617-fluminense-borussia-dortmund-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20250617
 DTEND;VALUE=DATE:20250618
 SUMMARY:DORTMUND | Светско клупско првенство | Гр
@@ -21,7 +21,7 @@ DESCRIPTION:Почеток: 18:00 (Europe/Madrid) · Светско клу
 END:VEVENT
 BEGIN:VEVENT
 UID:clubworldcup-20250617-fluminense-borussia-dortmund@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART:20250617T160000Z
 DTEND:20250617T174500Z
 SUMMARY:Fluminense 0-0 Borussia Dortmund
@@ -30,7 +30,7 @@ LOCATION:MetLife Stadium\, East Rutherford
 END:VEVENT
 BEGIN:VEVENT
 UID:clubworldcup-20250621-mamelodi-sundowns-borussia-dortmund-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20250621
 DTEND;VALUE=DATE:20250622
 SUMMARY:DORTMUND | Светско клупско првенство | Гр
@@ -41,7 +41,7 @@ DESCRIPTION:Почеток: 18:00 (Europe/Madrid) · Светско клу
 END:VEVENT
 BEGIN:VEVENT
 UID:clubworldcup-20250621-mamelodi-sundowns-borussia-dortmund@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART:20250621T160000Z
 DTEND:20250621T174500Z
 SUMMARY:Mamelodi Sundowns 3-4 Borussia Dortmund
@@ -50,7 +50,7 @@ LOCATION:TQL Stadium\, Cincinnati
 END:VEVENT
 BEGIN:VEVENT
 UID:clubworldcup-20250625-borussia-dortmund-ulsan-hd-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20250625
 DTEND;VALUE=DATE:20250626
 SUMMARY:DORTMUND | Светско клупско првенство | Гр
@@ -61,7 +61,7 @@ DESCRIPTION:Почеток: 21:00 (Europe/Madrid) · Светско клу
 END:VEVENT
 BEGIN:VEVENT
 UID:clubworldcup-20250625-borussia-dortmund-ulsan-hd@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART:20250625T190000Z
 DTEND:20250625T204500Z
 SUMMARY:Borussia Dortmund 1-0 Ulsan HD
@@ -70,7 +70,7 @@ LOCATION:TQL Stadium\, Cincinnati
 END:VEVENT
 BEGIN:VEVENT
 UID:clubworldcup-20250702-borussia-dortmund-monterrey-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20250702
 DTEND;VALUE=DATE:20250703
 SUMMARY:DORTMUND | Светско клупско првенство | Ос
@@ -81,7 +81,7 @@ DESCRIPTION:Почеток: 03:00 (Europe/Madrid) · Светско клу
 END:VEVENT
 BEGIN:VEVENT
 UID:clubworldcup-20250702-borussia-dortmund-monterrey@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART:20250702T010000Z
 DTEND:20250702T024500Z
 SUMMARY:Borussia Dortmund 2-1 Monterrey
@@ -90,7 +90,7 @@ LOCATION:Mercedes-Benz Stadium\, Atlanta
 END:VEVENT
 BEGIN:VEVENT
 UID:clubworldcup-20250705-real-madrid-borussia-dortmund-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20250705
 DTEND;VALUE=DATE:20250706
 SUMMARY:DORTMUND | Светско клупско првенство | Че
@@ -101,7 +101,7 @@ DESCRIPTION:Почеток: 22:00 (Europe/Madrid) · Светско клу
 END:VEVENT
 BEGIN:VEVENT
 UID:clubworldcup-20250705-real-madrid-borussia-dortmund@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART:20250705T200000Z
 DTEND:20250705T214500Z
 SUMMARY:Real Madrid 3-2 Borussia Dortmund
@@ -110,7 +110,7 @@ LOCATION:MetLife Stadium\, East Rutherford
 END:VEVENT
 BEGIN:VEVENT
 UID:emiratescup-20260809-arsenal-borussia-dortmund-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260809
 DTEND;VALUE=DATE:20260810
 SUMMARY:DORTMUND | Емиратес Куп | Финале | ✈️ | Arsena
@@ -120,7 +120,7 @@ DESCRIPTION:Почеток: 15:00 (Europe/Madrid) · Емиратес Ку
 END:VEVENT
 BEGIN:VEVENT
 UID:emiratescup-20260809-arsenal-borussia-dortmund@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART:20260809T130000Z
 DTEND:20260809T144500Z
 SUMMARY:Arsenal 2-3 Borussia Dortmund
@@ -130,7 +130,7 @@ LOCATION:Emirates Stadium\, Holloway
 END:VEVENT
 BEGIN:VEVENT
 UID:dfbsupercup-20260822-borussia-dortmund-bayern-munchen-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260822
 DTEND;VALUE=DATE:20260823
 SUMMARY:DORTMUND | ДФЛ-Суперкуп | Финале | 🏟️ | Bayer
@@ -140,7 +140,7 @@ DESCRIPTION:Почеток: 20:30 (Europe/Madrid) · ДФЛ-Суперку
 END:VEVENT
 BEGIN:VEVENT
 UID:dfbsupercup-20260822-borussia-dortmund-bayern-munchen@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART:20260822T183000Z
 DTEND:20260822T201500Z
 SUMMARY:Borussia Dortmund 1-2 Bayern München
@@ -149,7 +149,7 @@ LOCATION:Signal Iduna Park\, Dortmund
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20260829-borussia-dortmund-hamburger-sv-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260829
 DTEND;VALUE=DATE:20260830
 SUMMARY:DORTMUND | Бундеслига | К1 | 🏟️ | Hamburger SV 🇩
@@ -159,7 +159,7 @@ DESCRIPTION:Почеток: 18:30 (Europe/Madrid) · Бундеслига\n
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20260829-borussia-dortmund-hamburger-sv@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART:20260829T163000Z
 DTEND:20260829T181500Z
 SUMMARY:Borussia Dortmund 2-0 Hamburger SV
@@ -167,8 +167,28 @@ DESCRIPTION:Бундеслига
 LOCATION:Signal Iduna Park
 END:VEVENT
 BEGIN:VEVENT
+UID:dfbpokal-20260901-hamburg-eimsbutteler-bc-borussia-dortmund-dia@sportca
+ l
+DTSTAMP:20261215T012532Z
+DTSTART;VALUE=DATE:20260901
+DTEND;VALUE=DATE:20260902
+SUMMARY:DORTMUND | ДФБ-Покал | Коло 1 | ✈️ | Hamburg Eimsb
+ ütteler BC 🇩🇪
+DESCRIPTION:Почеток: 20:45 (Europe/Madrid) · ДФБ-Покал\nС
+ тадион: Professor-Reinmüller-Platz
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20260901-hamburg-eimsbutteler-bc-borussia-dortmund@sportcal
+DTSTAMP:20261215T012532Z
+DTSTART:20260901T184500Z
+DTEND:20260901T203000Z
+SUMMARY:Hamburg Eimsbütteler BC 0-5 Borussia Dortmund
+DESCRIPTION:ДФБ-Покал
+LOCATION:Professor-Reinmüller-Platz
+END:VEVENT
+BEGIN:VEVENT
 UID:bundesliga-20260905-1899-hoffenheim-borussia-dortmund-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260905
 DTEND;VALUE=DATE:20260906
 SUMMARY:DORTMUND | Бундеслига | К2 | ✈️ | 1899 Hoffenheim 
@@ -178,7 +198,7 @@ DESCRIPTION:Почеток: 15:30 (Europe/Madrid) · Бундеслига\n
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20260905-1899-hoffenheim-borussia-dortmund@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART:20260905T133000Z
 DTEND:20260905T151500Z
 SUMMARY:1899 Hoffenheim 2-3 Borussia Dortmund
@@ -187,25 +207,26 @@ LOCATION:PreZero Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20260908-borussia-dortmund-villarreal-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260908
 DTEND;VALUE=DATE:20260909
 SUMMARY:DORTMUND | Лига на шампиони | К1 | 🏟️ | Villarr
  eal 🇪🇸
 DESCRIPTION:Почеток: 21:00 (Europe/Madrid) · Лига на шамп
- иони на УЕФА
+ иони на УЕФА\nСтадион: Signal Iduna Park
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20260908-borussia-dortmund-villarreal@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART:20260908T190000Z
 DTEND:20260908T204500Z
 SUMMARY:Borussia Dortmund 3-2 Villarreal
 DESCRIPTION:Лига на шампиони на УЕФА
+LOCATION:Signal Iduna Park
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20260912-borussia-dortmund-sc-paderborn-07-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260912
 DTEND;VALUE=DATE:20260913
 SUMMARY:DORTMUND | Бундеслига | К3 | 🏟️ | SC Paderborn 07 
@@ -215,7 +236,7 @@ DESCRIPTION:Почеток: 15:30 (Europe/Madrid) · Бундеслига\n
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20260912-borussia-dortmund-sc-paderborn-07@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART:20260912T133000Z
 DTEND:20260912T151500Z
 SUMMARY:Borussia Dortmund 3-0 SC Paderborn 07
@@ -224,7 +245,7 @@ LOCATION:Signal Iduna Park
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20260919-vfb-stuttgart-borussia-dortmund-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260919
 DTEND;VALUE=DATE:20260920
 SUMMARY:DORTMUND | Бундеслига | К4 | ✈️ | VfB Stuttgart 🇩
@@ -234,7 +255,7 @@ DESCRIPTION:Почеток: 18:30 (Europe/Madrid) · Бундеслига\n
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20260919-vfb-stuttgart-borussia-dortmund@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART:20260919T163000Z
 DTEND:20260919T181500Z
 SUMMARY:VfB Stuttgart 0-1 Borussia Dortmund
@@ -243,7 +264,7 @@ LOCATION:MHPArena
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20261009-borussia-dortmund-werder-bremen-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261009
 DTEND;VALUE=DATE:20261010
 SUMMARY:DORTMUND | Бундеслига | К5 | 🏟️ | Werder Bremen 
@@ -253,7 +274,7 @@ DESCRIPTION:Почеток: 20:30 (Europe/Madrid) · Бундеслига\n
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20261009-borussia-dortmund-werder-bremen@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART:20261009T183000Z
 DTEND:20261009T201500Z
 SUMMARY:Borussia Dortmund 2-2 Werder Bremen
@@ -262,25 +283,26 @@ LOCATION:Signal Iduna Park
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20261014-bod-glimt-borussia-dortmund-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261014
 DTEND;VALUE=DATE:20261015
 SUMMARY:DORTMUND | Лига на шампиони | К2 | ✈️ | Bodø/Gl
  imt 🇳🇴
 DESCRIPTION:Почеток: 21:00 (Europe/Madrid) · Лига на шамп
- иони на УЕФА
+ иони на УЕФА\nСтадион: Aspmyra Stadion
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20261014-bod-glimt-borussia-dortmund@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART:20261014T190000Z
 DTEND:20261014T204500Z
 SUMMARY:Bodø/Glimt 1-0 Borussia Dortmund
 DESCRIPTION:Лига на шампиони на УЕФА
+LOCATION:Aspmyra Stadion
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20261017-1-fc-union-berlin-borussia-dortmund-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261017
 DTEND;VALUE=DATE:20261018
 SUMMARY:DORTMUND | Бундеслига | К6 | ✈️ | 1. FC Union Berlin
@@ -290,7 +312,7 @@ DESCRIPTION:Почеток: 15:30 (Europe/Madrid) · Бундеслига\n
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20261017-1-fc-union-berlin-borussia-dortmund@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART:20261017T133000Z
 DTEND:20261017T151500Z
 SUMMARY:1. FC Union Berlin 0-0 Borussia Dortmund
@@ -299,25 +321,26 @@ LOCATION:Stadion An der Alten Försterei
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20261020-sabah-borussia-dortmund-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261020
 DTEND;VALUE=DATE:20261021
 SUMMARY:DORTMUND | Лига на шампиони | К3 | ✈️ | Sabah 
  🇦🇿
 DESCRIPTION:Почеток: 18:45 (Europe/Madrid) · Лига на шамп
- иони на УЕФА
+ иони на УЕФА\nСтадион: Bank Respublika Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20261020-sabah-borussia-dortmund@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART:20261020T164500Z
 DTEND:20261020T183000Z
 SUMMARY:Sabah 1-2 Borussia Dortmund
 DESCRIPTION:Лига на шампиони на УЕФА
+LOCATION:Bank Respublika Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20261024-borussia-dortmund-eintracht-frankfurt-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261024
 DTEND;VALUE=DATE:20261025
 SUMMARY:DORTMUND | Бундеслига | К7 | 🏟️ | Eintracht Frankfu
@@ -327,7 +350,7 @@ DESCRIPTION:Почеток: 18:30 (Europe/Madrid) · Бундеслига\n
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20261024-borussia-dortmund-eintracht-frankfurt@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART:20261024T163000Z
 DTEND:20261024T181500Z
 SUMMARY:Borussia Dortmund 1-0 Eintracht Frankfurt
@@ -336,7 +359,7 @@ LOCATION:Signal Iduna Park
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20261031-bayern-munchen-borussia-dortmund-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261031
 DTEND;VALUE=DATE:20261101
 SUMMARY:DORTMUND | Бундеслига | К8 | ✈️ | Bayern München 
@@ -346,7 +369,7 @@ DESCRIPTION:Почеток: 18:30 (Europe/Madrid) · Бундеслига\n
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20261031-bayern-munchen-borussia-dortmund@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART:20261031T173000Z
 DTEND:20261031T191500Z
 SUMMARY:Bayern München 2-2 Borussia Dortmund
@@ -355,25 +378,26 @@ LOCATION:Allianz Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20261104-borussia-dortmund-real-betis-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261104
 DTEND;VALUE=DATE:20261105
 SUMMARY:DORTMUND | Лига на шампиони | К4 | 🏟️ | Real Be
  tis 🇪🇸
 DESCRIPTION:Почеток: 21:00 (Europe/Madrid) · Лига на шамп
- иони на УЕФА
+ иони на УЕФА\nСтадион: Signal Iduna Park
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20261104-borussia-dortmund-real-betis@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART:20261104T200000Z
 DTEND:20261104T214500Z
 SUMMARY:Borussia Dortmund 2-1 Real Betis
 DESCRIPTION:Лига на шампиони на УЕФА
+LOCATION:Signal Iduna Park
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20261107-borussia-dortmund-sv-elversberg-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261107
 DTEND;VALUE=DATE:20261108
 SUMMARY:DORTMUND | Бундеслига | К9 | 🏟️ | SV Elversberg 
@@ -383,7 +407,7 @@ DESCRIPTION:Почеток: 15:30 (Europe/Madrid) · Бундеслига\n
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20261107-borussia-dortmund-sv-elversberg@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART:20261107T143000Z
 DTEND:20261107T161500Z
 SUMMARY:Borussia Dortmund 2-1 SV Elversberg
@@ -393,7 +417,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20261121-borussia-monchengladbach-borussia-dortmund-dia@spor
  tcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261121
 DTEND;VALUE=DATE:20261122
 SUMMARY:DORTMUND | Бундеслига | К10 | ✈️ | Borussia Mönchen
@@ -403,7 +427,7 @@ DESCRIPTION:Почеток: 15:30 (Europe/Madrid) · Бундеслига\n
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20261121-borussia-monchengladbach-borussia-dortmund@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART:20261121T143000Z
 DTEND:20261121T161500Z
 SUMMARY:Borussia Mönchengladbach 0-1 Borussia Dortmund
@@ -412,25 +436,26 @@ LOCATION:Borussia-Park
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20261124-arsenal-borussia-dortmund-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261124
 DTEND;VALUE=DATE:20261125
 SUMMARY:DORTMUND | Лига на шампиони | К5 | ✈️ | Arsenal 
  🇬🇧
 DESCRIPTION:Почеток: 21:00 (Europe/Madrid) · Лига на шамп
- иони на УЕФА
+ иони на УЕФА\nСтадион: Millennium Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20261124-arsenal-borussia-dortmund@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART:20261124T200000Z
 DTEND:20261124T214500Z
 SUMMARY:Arsenal 1-1 Borussia Dortmund
 DESCRIPTION:Лига на шампиони на УЕФА
+LOCATION:Millennium Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20261129-borussia-dortmund-bayer-leverkusen-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261129
 DTEND;VALUE=DATE:20261130
 SUMMARY:DORTMUND | Бундеслига | К11 | 🏟️ | Bayer Leverkusen
@@ -440,7 +465,7 @@ DESCRIPTION:Почеток: 19:30 (Europe/Madrid) · Бундеслига\n
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20261129-borussia-dortmund-bayer-leverkusen@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART:20261129T183000Z
 DTEND:20261129T201500Z
 SUMMARY:Borussia Dortmund 1-2 Bayer Leverkusen
@@ -448,8 +473,27 @@ DESCRIPTION:Бундеслига
 LOCATION:Signal Iduna Park
 END:VEVENT
 BEGIN:VEVENT
+UID:dfbpokal-20261202-eintracht-frankfurt-borussia-dortmund-dia@sportcal
+DTSTAMP:20261215T012532Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:DORTMUND | ДФБ-Покал | Осминафинале | ✈️ | 
+ Eintracht Frankfurt 🇩🇪
+DESCRIPTION:Почеток: 20:45 (Europe/Madrid) · ДФБ-Покал\nС
+ тадион: Deutsche Bank Park
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20261202-eintracht-frankfurt-borussia-dortmund@sportcal
+DTSTAMP:20261215T012532Z
+DTSTART:20261202T194500Z
+DTEND:20261202T213000Z
+SUMMARY:Eintracht Frankfurt 5-2 Borussia Dortmund
+DESCRIPTION:ДФБ-Покал
+LOCATION:Deutsche Bank Park
+END:VEVENT
+BEGIN:VEVENT
 UID:bundesliga-20261205-fc-schalke-04-borussia-dortmund-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:DORTMUND | Бундеслига | К12 | ✈️ | FC Schalke 04 
@@ -459,7 +503,7 @@ DESCRIPTION:Почеток: 15:30 (Europe/Madrid) · Бундеслига\n
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20261205-fc-schalke-04-borussia-dortmund@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART:20261206T143000Z
 DTEND:20261206T161500Z
 SUMMARY:FC Schalke 04 0-1 Borussia Dortmund
@@ -468,25 +512,26 @@ LOCATION:Veltins-Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20261209-borussia-dortmund-inter-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
 SUMMARY:DORTMUND | Лига на шампиони | К6 | 🏟️ | Inter 
  🇮🇹
 DESCRIPTION:Почеток: 21:00 (Europe/Madrid) · Лига на шамп
- иони на УЕФА
+ иони на УЕФА\nСтадион: Signal Iduna Park
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20261209-borussia-dortmund-inter@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART:20261209T200000Z
 DTEND:20261209T214500Z
 SUMMARY:Borussia Dortmund 2-1 Inter
 DESCRIPTION:Лига на шампиони на УЕФА
+LOCATION:Signal Iduna Park
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20261212-borussia-dortmund-fc-augsburg-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:DORTMUND | Бундеслига | К13 | 🏟️ | FC Augsburg 🇩
@@ -496,7 +541,7 @@ DESCRIPTION:Почеток: 15:30 (Europe/Madrid) · Бундеслига\n
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20261212-borussia-dortmund-fc-augsburg@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART:20261212T143000Z
 DTEND:20261212T161500Z
 SUMMARY:Borussia Dortmund 4-2 FC Augsburg
@@ -505,7 +550,7 @@ LOCATION:Signal Iduna Park
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20261219-rb-leipzig-borussia-dortmund-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:DORTMUND | Бундеслига | К14 | ✈️ | RB Leipzig 🇩
@@ -515,7 +560,7 @@ DESCRIPTION:Почеток: 18:30 (Europe/Madrid) · Бундеслига\n
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20261219-rb-leipzig-borussia-dortmund@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART:20261219T173000Z
 DTEND:20261219T191500Z
 SUMMARY:RB Leipzig - Borussia Dortmund
@@ -524,7 +569,7 @@ LOCATION:Red Bull Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270109-borussia-dortmund-fsv-mainz-05-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:DORTMUND | Бундеслига | К15 | 🏟️ | FSV Mainz 05 
@@ -534,7 +579,7 @@ DESCRIPTION:Почеток: 20:30 (Europe/Madrid) · Бундеслига\n
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270109-borussia-dortmund-fsv-mainz-05@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART:20270108T193000Z
 DTEND:20270108T211500Z
 SUMMARY:Borussia Dortmund - FSV Mainz 05
@@ -543,7 +588,7 @@ LOCATION:Signal Iduna Park
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270113-1-fc-koln-borussia-dortmund-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:DORTMUND | Бундеслига | К16 | ✈️ | 1.FC Köln 🇩
@@ -553,7 +598,7 @@ DESCRIPTION:Почеток: 20:30 (Europe/Madrid) · Бундеслига\n
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270113-1-fc-koln-borussia-dortmund@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART:20270112T193000Z
 DTEND:20270112T211500Z
 SUMMARY:1.FC Köln - Borussia Dortmund
@@ -562,7 +607,7 @@ LOCATION:RheinEnergieStadion
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270116-borussia-dortmund-sc-freiburg-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:DORTMUND | Бундеслига | К17 | 🏟️ | SC Freiburg 🇩
@@ -572,7 +617,7 @@ DESCRIPTION:Почеток: 15:30 (Europe/Madrid) · Бундеслига\n
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270116-borussia-dortmund-sc-freiburg@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART:20270116T143000Z
 DTEND:20270116T161500Z
 SUMMARY:Borussia Dortmund - SC Freiburg
@@ -581,25 +626,26 @@ LOCATION:Signal Iduna Park
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20270119-aston-villa-borussia-dortmund-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
 SUMMARY:DORTMUND | Лига на шампиони | К7 | ✈️ | Aston Vi
  lla 🇬🇧
 DESCRIPTION:Почеток: 21:00 (Europe/Madrid) · Лига на шамп
- иони на УЕФА
+ иони на УЕФА\nСтадион: Villa Park
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20270119-aston-villa-borussia-dortmund@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART:20270119T200000Z
 DTEND:20270119T214500Z
 SUMMARY:Aston Villa - Borussia Dortmund
 DESCRIPTION:Лига на шампиони на УЕФА
+LOCATION:Villa Park
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270123-hamburger-sv-borussia-dortmund-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
 SUMMARY:DORTMUND | Бундеслига | К18 | ✈️ | Hamburger SV 🇩
@@ -609,7 +655,7 @@ DESCRIPTION:Почеток: 18:30 (Europe/Madrid) · Бундеслига\n
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270123-hamburger-sv-borussia-dortmund@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART:20270123T173000Z
 DTEND:20270123T191500Z
 SUMMARY:Hamburger SV - Borussia Dortmund
@@ -618,25 +664,26 @@ LOCATION:Volksparkstadion
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20270127-borussia-dortmund-aek-athene-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270128
 SUMMARY:DORTMUND | Лига на шампиони | К8 | 🏟️ | AEK Ath
  ene 🇬🇷
 DESCRIPTION:Почеток: 21:00 (Europe/Madrid) · Лига на шамп
- иони на УЕФА
+ иони на УЕФА\nСтадион: Signal Iduna Park
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20270127-borussia-dortmund-aek-athene@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART:20270127T200000Z
 DTEND:20270127T214500Z
 SUMMARY:Borussia Dortmund - AEK Athene
 DESCRIPTION:Лига на шампиони на УЕФА
+LOCATION:Signal Iduna Park
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270130-borussia-dortmund-1899-hoffenheim-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:DORTMUND | Бундеслига | К19 | 🏟️ | 1899 Hoffenheim 
@@ -646,7 +693,7 @@ DESCRIPTION:Време што чека потврда · Бундеслиг
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270130-borussia-dortmund-1899-hoffenheim@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:Borussia Dortmund - 1899 Hoffenheim · TBD
@@ -656,7 +703,7 @@ LOCATION:Signal Iduna Park
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270206-sc-paderborn-07-borussia-dortmund-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:DORTMUND | Бундеслига | К20 | ✈️ | SC Paderborn 07 
@@ -666,7 +713,7 @@ DESCRIPTION:Време што чека потврда · Бундеслиг
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270206-sc-paderborn-07-borussia-dortmund@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:SC Paderborn 07 - Borussia Dortmund · TBD
@@ -676,7 +723,7 @@ LOCATION:Home Deluxe Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270213-borussia-dortmund-vfb-stuttgart-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 SUMMARY:DORTMUND | Бундеслига | К21 | 🏟️ | VfB Stuttgart 
@@ -686,7 +733,7 @@ DESCRIPTION:Време што чека потврда · Бундеслиг
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270213-borussia-dortmund-vfb-stuttgart@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 SUMMARY:Borussia Dortmund - VfB Stuttgart · TBD
@@ -696,7 +743,7 @@ LOCATION:Signal Iduna Park
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270220-werder-bremen-borussia-dortmund-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:DORTMUND | Бундеслига | К22 | ✈️ | Werder Bremen 
@@ -706,7 +753,7 @@ DESCRIPTION:Време што чека потврда · Бундеслиг
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270220-werder-bremen-borussia-dortmund@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:Werder Bremen - Borussia Dortmund · TBD
@@ -716,7 +763,7 @@ LOCATION:Weserstadion
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270227-borussia-dortmund-1-fc-union-berlin-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:DORTMUND | Бундеслига | К23 | 🏟️ | 1. FC Union Berl
@@ -726,7 +773,7 @@ DESCRIPTION:Време што чека потврда · Бундеслиг
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270227-borussia-dortmund-1-fc-union-berlin@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:Borussia Dortmund - 1. FC Union Berlin · TBD
@@ -736,7 +783,7 @@ LOCATION:Signal Iduna Park
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270303-eintracht-frankfurt-borussia-dortmund-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270303
 DTEND;VALUE=DATE:20270304
 SUMMARY:DORTMUND | Бундеслига | К24 | ✈️ | Eintracht Frankfu
@@ -746,7 +793,7 @@ DESCRIPTION:Време што чека потврда · Бундеслиг
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270303-eintracht-frankfurt-borussia-dortmund@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270303
 DTEND;VALUE=DATE:20270304
 SUMMARY:Eintracht Frankfurt - Borussia Dortmund · TBD
@@ -756,7 +803,7 @@ LOCATION:Deutsche Bank Park
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270306-borussia-dortmund-bayern-munchen-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20270307
 SUMMARY:DORTMUND | Бундеслига | К25 | 🏟️ | Bayern München 
@@ -766,7 +813,7 @@ DESCRIPTION:Време што чека потврда · Бундеслиг
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270306-borussia-dortmund-bayern-munchen@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20270307
 SUMMARY:Borussia Dortmund - Bayern München · TBD
@@ -776,7 +823,7 @@ LOCATION:Signal Iduna Park
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270313-sv-elversberg-borussia-dortmund-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
 SUMMARY:DORTMUND | Бундеслига | К26 | ✈️ | SV Elversberg 
@@ -786,7 +833,7 @@ DESCRIPTION:Време што чека потврда · Бундеслиг
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270313-sv-elversberg-borussia-dortmund@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
 SUMMARY:SV Elversberg - Borussia Dortmund · TBD
@@ -797,7 +844,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270320-borussia-dortmund-borussia-monchengladbach-dia@spor
  tcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 SUMMARY:DORTMUND | Бундеслига | К27 | 🏟️ | Borussia Mönche
@@ -807,7 +854,7 @@ DESCRIPTION:Време што чека потврда · Бундеслиг
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270320-borussia-dortmund-borussia-monchengladbach@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 SUMMARY:Borussia Dortmund - Borussia Mönchengladbach · TBD
@@ -817,7 +864,7 @@ LOCATION:Signal Iduna Park
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270403-bayer-leverkusen-borussia-dortmund-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270403
 DTEND;VALUE=DATE:20270404
 SUMMARY:DORTMUND | Бундеслига | К28 | ✈️ | Bayer Leverkusen 
@@ -827,7 +874,7 @@ DESCRIPTION:Време што чека потврда · Бундеслиг
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270403-bayer-leverkusen-borussia-dortmund@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270403
 DTEND;VALUE=DATE:20270404
 SUMMARY:Bayer Leverkusen - Borussia Dortmund · TBD
@@ -837,7 +884,7 @@ LOCATION:BayArena
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270410-borussia-dortmund-fc-schalke-04-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
 SUMMARY:DORTMUND | Бундеслига | К29 | 🏟️ | FC Schalke 04 
@@ -847,7 +894,7 @@ DESCRIPTION:Време што чека потврда · Бундеслиг
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270410-borussia-dortmund-fc-schalke-04@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
 SUMMARY:Borussia Dortmund - FC Schalke 04 · TBD
@@ -857,7 +904,7 @@ LOCATION:Signal Iduna Park
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270417-fc-augsburg-borussia-dortmund-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270418
 SUMMARY:DORTMUND | Бундеслига | К30 | ✈️ | FC Augsburg 🇩
@@ -867,7 +914,7 @@ DESCRIPTION:Време што чека потврда · Бундеслиг
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270417-fc-augsburg-borussia-dortmund@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270418
 SUMMARY:FC Augsburg - Borussia Dortmund · TBD
@@ -877,7 +924,7 @@ LOCATION:WWK Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270424-borussia-dortmund-rb-leipzig-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270425
 SUMMARY:DORTMUND | Бундеслига | К31 | 🏟️ | RB Leipzig 🇩
@@ -887,7 +934,7 @@ DESCRIPTION:Време што чека потврда · Бундеслиг
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270424-borussia-dortmund-rb-leipzig@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270425
 SUMMARY:Borussia Dortmund - RB Leipzig · TBD
@@ -897,7 +944,7 @@ LOCATION:Signal Iduna Park
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270508-fsv-mainz-05-borussia-dortmund-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270508
 DTEND;VALUE=DATE:20270509
 SUMMARY:DORTMUND | Бундеслига | К32 | ✈️ | FSV Mainz 05 🇩
@@ -907,7 +954,7 @@ DESCRIPTION:Време што чека потврда · Бундеслиг
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270508-fsv-mainz-05-borussia-dortmund@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270508
 DTEND;VALUE=DATE:20270509
 SUMMARY:FSV Mainz 05 - Borussia Dortmund · TBD
@@ -917,7 +964,7 @@ LOCATION:MEWA Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270515-borussia-dortmund-1-fc-koln-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270515
 DTEND;VALUE=DATE:20270516
 SUMMARY:DORTMUND | Бундеслига | К33 | 🏟️ | 1.FC Köln 🇩
@@ -927,7 +974,7 @@ DESCRIPTION:Време што чека потврда · Бундеслиг
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270515-borussia-dortmund-1-fc-koln@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270515
 DTEND;VALUE=DATE:20270516
 SUMMARY:Borussia Dortmund - 1.FC Köln · TBD
@@ -937,7 +984,7 @@ LOCATION:Signal Iduna Park
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270522-sc-freiburg-borussia-dortmund-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270522
 DTEND;VALUE=DATE:20270523
 SUMMARY:DORTMUND | Бундеслига | К34 | ✈️ | SC Freiburg 🇩
@@ -947,7 +994,7 @@ DESCRIPTION:Почеток: 15:30 (Europe/Madrid) · Бундеслига\n
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270522-sc-freiburg-borussia-dortmund@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART:20270522T133000Z
 DTEND:20270522T151500Z
 SUMMARY:SC Freiburg - Borussia Dortmund

@@ -3,12 +3,12 @@ VERSION:2.0
 PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:(4) Excelsior '31 · КНВБ Бекер
+X-WR-CALNAME:Excelsior '31 · КНВБ Бекер
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
 UID:beker-20260901-harkemase-boys-4-excelsior-31-dia@sportcal
-DTSTAMP:20261211T112021Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260901
 DTEND;VALUE=DATE:20260902
 SUMMARY:EXCELSIOR '31 | КНВБ Бекер | Першы папярэдні
@@ -18,11 +18,68 @@ DESCRIPTION:Пачатак: 20:00 (Europe/Madrid) · КНВБ Бекер\n
 END:VEVENT
 BEGIN:VEVENT
 UID:beker-20260901-harkemase-boys-4-excelsior-31@sportcal
-DTSTAMP:20261211T112021Z
+DTSTAMP:20261215T012532Z
 DTSTART:20260901T180000Z
 DTEND:20260901T194500Z
-SUMMARY:Harkemase Boys 0-1 (4) Excelsior '31
+SUMMARY:Harkemase Boys 0-1 Excelsior '31
 DESCRIPTION:КНВБ Бекер
 LOCATION:Harkema
+END:VEVENT
+BEGIN:VEVENT
+UID:beker-20260922-4-excelsior-31-5-afc-34-dia@sportcal
+DTSTAMP:20261215T012532Z
+DTSTART;VALUE=DATE:20260922
+DTEND;VALUE=DATE:20260923
+SUMMARY:EXCELSIOR '31 | КНВБ Бекер | Другі папярэдні
+  раўнд | 🏟️ | AFC '34 🇳🇱
+DESCRIPTION:Пачатак: 20:00 (Europe/Madrid) · КНВБ Бекер\n
+ Стадыён: Rijssen
+END:VEVENT
+BEGIN:VEVENT
+UID:beker-20260922-4-excelsior-31-5-afc-34@sportcal
+DTSTAMP:20261215T012532Z
+DTSTART:20260922T180000Z
+DTEND:20260922T194500Z
+SUMMARY:Excelsior '31 4-3 AFC '34
+DESCRIPTION:КНВБ Бекер
+LOCATION:Rijssen
+END:VEVENT
+BEGIN:VEVENT
+UID:beker-20261027-4-excelsior-31-1-ado-den-haag-dia@sportcal
+DTSTAMP:20261215T012532Z
+DTSTART;VALUE=DATE:20261027
+DTEND;VALUE=DATE:20261028
+SUMMARY:EXCELSIOR '31 | КНВБ Бекер | Першы раўнд | 🏟
+ ️ | ADO Den Haag 🇳🇱
+DESCRIPTION:Пачатак: 18:45 (Europe/Madrid) · КНВБ Бекер\n
+ Стадыён: Sportpark De Koerbelt\, Rijssen
+END:VEVENT
+BEGIN:VEVENT
+UID:beker-20261027-4-excelsior-31-1-ado-den-haag@sportcal
+DTSTAMP:20261215T012532Z
+DTSTART:20261027T174500Z
+DTEND:20261027T193000Z
+SUMMARY:Excelsior '31 1-1 ADO Den Haag
+DESCRIPTION:КНВБ Бекер
+LOCATION:Sportpark De Koerbelt\, Rijssen
+END:VEVENT
+BEGIN:VEVENT
+UID:beker-20261217-4-excelsior-31-1-nec-dia@sportcal
+DTSTAMP:20261215T012532Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:EXCELSIOR '31 | КНВБ Бекер | Другі раўнд | 🏟
+ ️ | N.E.C. 🇳🇱
+DESCRIPTION:Пачатак: 18:45 (Europe/Madrid) · КНВБ Бекер\n
+ Стадыён: Sportpark De Koerbelt\, Rijssen
+END:VEVENT
+BEGIN:VEVENT
+UID:beker-20261217-4-excelsior-31-1-nec@sportcal
+DTSTAMP:20261215T012532Z
+DTSTART:20261217T174500Z
+DTEND:20261217T193000Z
+SUMMARY:Excelsior '31 - N.E.C.
+DESCRIPTION:КНВБ Бекер
+LOCATION:Sportpark De Koerbelt\, Rijssen
 END:VEVENT
 END:VCALENDAR

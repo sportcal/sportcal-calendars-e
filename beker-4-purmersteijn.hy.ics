@@ -3,12 +3,31 @@ VERSION:2.0
 PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:(4) Purmersteijn · KNVB Բեքեր
+X-WR-CALNAME:Purmersteijn · KNVB Բեքեր
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
-UID:beker-20260923-zwaluwen-4-purmersteijn-dia@sportcal
-DTSTAMP:20261211T112021Z
+UID:beker-20260902-4-purmersteijn-6-rkvv-zwaluw-vfc-dia@sportcal
+DTSTAMP:20261215T012532Z
+DTSTART;VALUE=DATE:20260902
+DTEND;VALUE=DATE:20260903
+SUMMARY:PURMERSTEIJN | KNVB Բեքեր | Առաջին նախնական փո
+ ւլ | 🏟️ | RKVV Zwaluw VFC 🇳🇱
+DESCRIPTION:Սկիզբ: 20:00 (Europe/Madrid) · KNVB Բեքեր\nՄարզ
+ ադաշտ: Purmerend
+END:VEVENT
+BEGIN:VEVENT
+UID:beker-20260902-4-purmersteijn-6-rkvv-zwaluw-vfc@sportcal
+DTSTAMP:20261215T012532Z
+DTSTART:20260902T180000Z
+DTEND:20260902T194500Z
+SUMMARY:Purmersteijn 4-3 RKVV Zwaluw VFC
+DESCRIPTION:KNVB Բեքեր
+LOCATION:Purmerend
+END:VEVENT
+BEGIN:VEVENT
+UID:beker-20260923-4-zwaluwen-4-purmersteijn-dia@sportcal
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260923
 DTEND;VALUE=DATE:20260924
 SUMMARY:PURMERSTEIJN | KNVB Բեքեր | Երկրորդ նախնական փ
@@ -17,17 +36,36 @@ DESCRIPTION:Սկիզբ: 20:00 (Europe/Madrid) · KNVB Բեքեր\nՄարզ
  ադաշտ: Vlaardingen
 END:VEVENT
 BEGIN:VEVENT
-UID:beker-20260923-zwaluwen-4-purmersteijn@sportcal
-DTSTAMP:20261211T112021Z
+UID:beker-20260923-4-zwaluwen-4-purmersteijn@sportcal
+DTSTAMP:20261215T012532Z
 DTSTART:20260923T180000Z
 DTEND:20260923T194500Z
-SUMMARY:Zwaluwen 0-1 (4) Purmersteijn
+SUMMARY:Zwaluwen 0-1 Purmersteijn
 DESCRIPTION:KNVB Բեքեր
 LOCATION:Vlaardingen
 END:VEVENT
 BEGIN:VEVENT
-UID:beker-20261201-afc-4-purmersteijn-dia@sportcal
-DTSTAMP:20261211T112021Z
+UID:beker-20261029-4-purmersteijn-4-gemert-dia@sportcal
+DTSTAMP:20261215T012532Z
+DTSTART;VALUE=DATE:20261029
+DTEND;VALUE=DATE:20261030
+SUMMARY:PURMERSTEIJN | KNVB Բեքեր | Առաջին փուլ | 🏟️ | 
+ Gemert 🇳🇱
+DESCRIPTION:Սկիզբ: 20:00 (Europe/Madrid) · KNVB Բեքեր\nՄարզ
+ ադաշտ: Sportpark Purmersteijn\, Purmerend
+END:VEVENT
+BEGIN:VEVENT
+UID:beker-20261029-4-purmersteijn-4-gemert@sportcal
+DTSTAMP:20261215T012532Z
+DTSTART:20261029T190000Z
+DTEND:20261029T204500Z
+SUMMARY:Purmersteijn 2-0 Gemert
+DESCRIPTION:KNVB Բեքեր
+LOCATION:Sportpark Purmersteijn\, Purmerend
+END:VEVENT
+BEGIN:VEVENT
+UID:beker-20261201-3-afc-4-purmersteijn-dia@sportcal
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
 SUMMARY:PURMERSTEIJN | KNVB Բեքեր | Երկրորդ փուլ | ✈️ |
@@ -36,31 +74,32 @@ DESCRIPTION:Սկիզբ: 20:00 (Europe/Madrid) · KNVB Բեքեր\nՄարզ
  ադաշտ: Sportpark Goed Genoeg\, Amsterdam
 END:VEVENT
 BEGIN:VEVENT
-UID:beker-20261201-afc-4-purmersteijn@sportcal
-DTSTAMP:20261211T112021Z
+UID:beker-20261201-3-afc-4-purmersteijn@sportcal
+DTSTAMP:20261215T012532Z
 DTSTART:20261201T190000Z
 DTEND:20261201T204500Z
-SUMMARY:AFC 2-2 (4) Purmersteijn
+SUMMARY:AFC 2-2 Purmersteijn
 DESCRIPTION:KNVB Բեքեր
 LOCATION:Sportpark Goed Genoeg\, Amsterdam
 END:VEVENT
 BEGIN:VEVENT
-UID:beker-20270114-cambuur-4-purmersteijn-dia@sportcal
-DTSTAMP:20261211T112021Z
+UID:beker-20270114-1-cambuur-4-purmersteijn-dia@sportcal
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
 SUMMARY:PURMERSTEIJN | KNVB Բեքեր | 1/8 եզրափակիչ | ✈️ | 
- Cambuur 🇳🇱
+ SC Cambuur 🇳🇱
 DESCRIPTION:Ժամը սպասում է հաստատման · KNVB Բեքե
  ր
 END:VEVENT
 BEGIN:VEVENT
-UID:beker-20270114-cambuur-4-purmersteijn@sportcal
-DTSTAMP:20261211T112021Z
+UID:beker-20270114-1-cambuur-4-purmersteijn@sportcal
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
-SUMMARY:Cambuur - (4) Purmersteijn · TBD
+SUMMARY:SC Cambuur - Purmersteijn · TBD
 DESCRIPTION:Սպասում է հաստատման. սկզբի ժամը դե
  ռ պաշտոնական չէ։ · KNVB Բեքեր
+LOCATION:Cambuur Stadion
 END:VEVENT
 END:VCALENDAR

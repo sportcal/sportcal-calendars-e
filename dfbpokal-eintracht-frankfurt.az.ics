@@ -8,54 +8,77 @@ X-WR-CALDESC:Daten von OpenLigaDB (www.openligadb.de)\, lizenziert unter OD
  bL 1.0
 BEGIN:VEVENT
 UID:dfbpokal-20260821-sc-st-tonis-eintracht-frankfurt-dia@sportcal
-DTSTAMP:20261211T175856Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260821
 DTEND;VALUE=DATE:20260822
 SUMMARY:FRANKFURT | DFB-Pokal | Mərhələ 1 | ✈️ | SC St. Tönis 🇩
  🇪
-DESCRIPTION:Başlanğıc: 18:00 (Europe/Madrid) · DFB-Pokal
+DESCRIPTION:Başlanğıc: 18:00 (Europe/Madrid) · DFB-Pokal\nStadion: YAYL
+ A-Sportpark
 END:VEVENT
 BEGIN:VEVENT
 UID:dfbpokal-20260821-sc-st-tonis-eintracht-frankfurt@sportcal
-DTSTAMP:20261211T175856Z
+DTSTAMP:20261215T012532Z
 DTSTART:20260821T160000Z
 DTEND:20260821T174500Z
 SUMMARY:SC St. Tönis 0-11 Eintracht Frankfurt
 DESCRIPTION:DFB-Pokal
+LOCATION:YAYLA-Sportpark
 END:VEVENT
 BEGIN:VEVENT
 UID:dfbpokal-20261027-hamburger-sv-eintracht-frankfurt-dia@sportcal
-DTSTAMP:20261211T175856Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261027
 DTEND;VALUE=DATE:20261028
 SUMMARY:FRANKFURT | DFB-Pokal | Mərhələ 2 | ✈️ | Hamburger SV 🇩
  🇪
-DESCRIPTION:Başlanğıc: 18:00 (Europe/Madrid) · DFB-Pokal
+DESCRIPTION:Başlanğıc: 18:00 (Europe/Madrid) · DFB-Pokal\nStadion: Volk
+ sparkstadion
 END:VEVENT
 BEGIN:VEVENT
 UID:dfbpokal-20261027-hamburger-sv-eintracht-frankfurt@sportcal
-DTSTAMP:20261211T175856Z
+DTSTAMP:20261215T012532Z
 DTSTART:20261027T170000Z
 DTEND:20261027T184500Z
 SUMMARY:Hamburger SV 1-3 Eintracht Frankfurt
 DESCRIPTION:DFB-Pokal
+LOCATION:Volksparkstadion
 END:VEVENT
 BEGIN:VEVENT
-UID:dfbpokal-20261202-eintracht-frankfurt-borussia-dortmund-dfb-dia@sportca
- l
-DTSTAMP:20261211T175856Z
+UID:dfbpokal-20261202-eintracht-frankfurt-borussia-dortmund-dia@sportcal
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261203
-SUMMARY:FRANKFURT | DFB-Pokal | 1/8 final | 🏟️ | Borussia Dortmund [DF
- B] 🇩🇪
-DESCRIPTION:Başlanğıc: 20:45 (Europe/Madrid) · DFB-Pokal
+SUMMARY:FRANKFURT | DFB-Pokal | 1/8 final | 🏟️ | Borussia Dortmund 
+ 🇩🇪
+DESCRIPTION:Başlanğıc: 20:45 (Europe/Madrid) · DFB-Pokal\nStadion: Deut
+ sche Bank Park
 END:VEVENT
 BEGIN:VEVENT
-UID:dfbpokal-20261202-eintracht-frankfurt-borussia-dortmund-dfb@sportcal
-DTSTAMP:20261211T175856Z
+UID:dfbpokal-20261202-eintracht-frankfurt-borussia-dortmund@sportcal
+DTSTAMP:20261215T012532Z
 DTSTART:20261202T194500Z
 DTEND:20261202T213000Z
-SUMMARY:Eintracht Frankfurt 5-2 Borussia Dortmund [DFB]
+SUMMARY:Eintracht Frankfurt 5-2 Borussia Dortmund
 DESCRIPTION:DFB-Pokal
+LOCATION:Deutsche Bank Park
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20270202-eintracht-frankfurt-sc-freiburg-dia@sportcal
+DTSTAMP:20261215T012532Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270203
+SUMMARY:FRANKFURT | DFB-Pokal | 1/4 final | 🏟️ | SC Freiburg 🇩🇪
+DESCRIPTION:Başlanğıc: 15:30 (Europe/Madrid) · DFB-Pokal\nStadion: Deut
+ sche Bank Park
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20270202-eintracht-frankfurt-sc-freiburg@sportcal
+DTSTAMP:20261215T012532Z
+DTSTART:20270202T143000Z
+DTEND:20270202T161500Z
+SUMMARY:Eintracht Frankfurt - SC Freiburg
+DESCRIPTION:DFB-Pokal
+LOCATION:Deutsche Bank Park
 END:VEVENT
 END:VCALENDAR

@@ -3,12 +3,12 @@ VERSION:2.0
 PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:(2) NAC Breda · KNVB Beker
+X-WR-CALNAME:NAC Breda · KNVB Beker
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
-UID:beker-20261028-jos-watergraafsmeer-2-nac-breda-dia@sportcal
-DTSTAMP:20261211T112021Z
+UID:beker-20261028-5-jos-watergraafsmeer-2-nac-breda-dia@sportcal
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261028
 DTEND;VALUE=DATE:20261029
 SUMMARY:NAC BREDA | KNVB Beker | Raundi i parë | ✈️ | JOS Watergraafsm
@@ -17,17 +17,36 @@ DESCRIPTION:Fillimi: 20:00 (Europe/Madrid) · KNVB Beker\nStadiumi: Sportpa
  rk Goed Genoeg\, Amsterdam
 END:VEVENT
 BEGIN:VEVENT
-UID:beker-20261028-jos-watergraafsmeer-2-nac-breda@sportcal
-DTSTAMP:20261211T112021Z
+UID:beker-20261028-5-jos-watergraafsmeer-2-nac-breda@sportcal
+DTSTAMP:20261215T012532Z
 DTSTART:20261028T190000Z
 DTEND:20261028T204500Z
-SUMMARY:JOS Watergraafsmeer 1-3 (2) NAC Breda
+SUMMARY:JOS Watergraafsmeer 1-3 NAC Breda
 DESCRIPTION:KNVB Beker
 LOCATION:Sportpark Goed Genoeg\, Amsterdam
 END:VEVENT
 BEGIN:VEVENT
-UID:beker-20270114-go-ahead-eagles-2-nac-breda-dia@sportcal
-DTSTAMP:20261211T112021Z
+UID:beker-20261201-2-nac-breda-4-genemuiden-dia@sportcal
+DTSTAMP:20261215T012532Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:NAC BREDA | KNVB Beker | Raundi i dytë | 🏟️ | Genemuiden 🇳
+ 🇱
+DESCRIPTION:Fillimi: 20:00 (Europe/Madrid) · KNVB Beker\nStadiumi: Rat Ver
+ legh Stadion\, Breda
+END:VEVENT
+BEGIN:VEVENT
+UID:beker-20261201-2-nac-breda-4-genemuiden@sportcal
+DTSTAMP:20261215T012532Z
+DTSTART:20261201T190000Z
+DTEND:20261201T204500Z
+SUMMARY:NAC Breda 5-1 Genemuiden
+DESCRIPTION:KNVB Beker
+LOCATION:Rat Verlegh Stadion\, Breda
+END:VEVENT
+BEGIN:VEVENT
+UID:beker-20270114-1-go-ahead-eagles-2-nac-breda-dia@sportcal
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
 SUMMARY:NAC BREDA | KNVB Beker | 1/8 e finales | ✈️ | Go Ahead Eagles 
@@ -35,12 +54,13 @@ SUMMARY:NAC BREDA | KNVB Beker | 1/8 e finales | ✈️ | Go Ahead Eagles
 DESCRIPTION:Ora në pritje të konfirmimit · KNVB Beker
 END:VEVENT
 BEGIN:VEVENT
-UID:beker-20270114-go-ahead-eagles-2-nac-breda@sportcal
-DTSTAMP:20261211T112021Z
+UID:beker-20270114-1-go-ahead-eagles-2-nac-breda@sportcal
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
-SUMMARY:Go Ahead Eagles - (2) NAC Breda · TBD
+SUMMARY:Go Ahead Eagles - NAC Breda · TBD
 DESCRIPTION:Në pritje të konfirmimit: ora e fillimit ende nuk është zyr
  tare. · KNVB Beker
+LOCATION:De Adelaarshorst
 END:VEVENT
 END:VCALENDAR

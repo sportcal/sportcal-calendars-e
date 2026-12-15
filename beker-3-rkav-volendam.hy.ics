@@ -3,12 +3,50 @@ VERSION:2.0
 PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:(3) RKAV Volendam · KNVB Բեքեր
+X-WR-CALNAME:RKAV Volendam · KNVB Բեքեր
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:beker-20260922-3-rkav-volendam-3-spakenburg-dia@sportcal
+DTSTAMP:20261215T012532Z
+DTSTART;VALUE=DATE:20260922
+DTEND;VALUE=DATE:20260923
+SUMMARY:RKAV VOLENDAM | KNVB Բեքեր | Երկրորդ նախնական 
+ փուլ | 🏟️ | Spakenburg 🇳🇱
+DESCRIPTION:Սկիզբ: 20:00 (Europe/Madrid) · KNVB Բեքեր\nՄարզ
+ ադաշտ: Volendam
+END:VEVENT
+BEGIN:VEVENT
+UID:beker-20260922-3-rkav-volendam-3-spakenburg@sportcal
+DTSTAMP:20261215T012532Z
+DTSTART:20260922T180000Z
+DTEND:20260922T194500Z
+SUMMARY:RKAV Volendam 2-2 Spakenburg
+DESCRIPTION:KNVB Բեքեր
+LOCATION:Volendam
+END:VEVENT
+BEGIN:VEVENT
+UID:beker-20261029-3-rkav-volendam-3-rohda-raalte-dia@sportcal
+DTSTAMP:20261215T012532Z
+DTSTART;VALUE=DATE:20261029
+DTEND;VALUE=DATE:20261030
+SUMMARY:RKAV VOLENDAM | KNVB Բեքեր | Առաջին փուլ | 🏟️ |
+  ROHDA Raalte 🇳🇱
+DESCRIPTION:Սկիզբ: 20:00 (Europe/Madrid) · KNVB Բեքեր\nՄարզ
+ ադաշտ: Hein Koning Stadion\, Volendam
+END:VEVENT
+BEGIN:VEVENT
+UID:beker-20261029-3-rkav-volendam-3-rohda-raalte@sportcal
+DTSTAMP:20261215T012532Z
+DTSTART:20261029T190000Z
+DTEND:20261029T204500Z
+SUMMARY:RKAV Volendam 3-0 ROHDA Raalte
+DESCRIPTION:KNVB Բեքեր
+LOCATION:Hein Koning Stadion\, Volendam
+END:VEVENT
+BEGIN:VEVENT
 UID:beker-20261203-roda-jc-3-rkav-volendam-dia@sportcal
-DTSTAMP:20261211T112021Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261203
 DTEND;VALUE=DATE:20261204
 SUMMARY:RKAV VOLENDAM | KNVB Բեքեր | Երկրորդ փուլ | ✈️ 
@@ -18,11 +56,31 @@ DESCRIPTION:Սկիզբ: 20:00 (Europe/Madrid) · KNVB Բեքեր\nՄարզ
 END:VEVENT
 BEGIN:VEVENT
 UID:beker-20261203-roda-jc-3-rkav-volendam@sportcal
-DTSTAMP:20261211T112021Z
+DTSTAMP:20261215T012532Z
 DTSTART:20261203T190000Z
 DTEND:20261203T204500Z
-SUMMARY:Roda JC 2-2 (3) RKAV Volendam
+SUMMARY:Roda JC 2-2 RKAV Volendam
 DESCRIPTION:KNVB Բեքեր
 LOCATION:Parkstad Limburg Stadion\, Kerkrade
+END:VEVENT
+BEGIN:VEVENT
+UID:beker-20270114-3-rkav-volendam-1-fortuna-sittard-dia@sportcal
+DTSTAMP:20261215T012532Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:RKAV VOLENDAM | KNVB Բեքեր | 1/8 եզրափակիչ | 🏟️ 
+ | Fortuna Sittard 🇳🇱
+DESCRIPTION:Ժամը սպասում է հաստատման · KNVB Բեքե
+ ր
+END:VEVENT
+BEGIN:VEVENT
+UID:beker-20270114-3-rkav-volendam-1-fortuna-sittard@sportcal
+DTSTAMP:20261215T012532Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:RKAV Volendam - Fortuna Sittard · TBD
+DESCRIPTION:Սպասում է հաստատման. սկզբի ժամը դե
+ ռ պաշտոնական չէ։ · KNVB Բեքեր
+LOCATION:Hein Koning Stadion
 END:VEVENT
 END:VCALENDAR

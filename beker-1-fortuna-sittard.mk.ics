@@ -3,12 +3,12 @@ VERSION:2.0
 PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:(1) Fortuna Sittard · КНВБ Бекер
+X-WR-CALNAME:Fortuna Sittard · КНВБ Бекер
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
 UID:beker-20261028-sparta-rotterdam-1-fortuna-sittard-dia@sportcal
-DTSTAMP:20261211T112021Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261028
 DTEND;VALUE=DATE:20261029
 SUMMARY:SITTARD | КНВБ Бекер | Прво коло | ✈️ | Sparta
@@ -18,16 +18,35 @@ DESCRIPTION:Почеток: 18:45 (Europe/Madrid) · КНВБ Бекер\n
 END:VEVENT
 BEGIN:VEVENT
 UID:beker-20261028-sparta-rotterdam-1-fortuna-sittard@sportcal
-DTSTAMP:20261211T112021Z
+DTSTAMP:20261215T012532Z
 DTSTART:20261028T174500Z
 DTEND:20261028T193000Z
-SUMMARY:Sparta Rotterdam 2-2 (1) Fortuna Sittard
+SUMMARY:Sparta Rotterdam 2-2 Fortuna Sittard
 DESCRIPTION:КНВБ Бекер
 LOCATION:Het Kasteel\, Rotterdam
 END:VEVENT
 BEGIN:VEVENT
-UID:beker-20270114-rkav-volendam-1-fortuna-sittard-dia@sportcal
-DTSTAMP:20261211T112021Z
+UID:beker-20261202-1-fortuna-sittard-1-twente-dia@sportcal
+DTSTAMP:20261215T012532Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:SITTARD | КНВБ Бекер | Второ коло | 🏟️ | FC 
+ Twente 🇳🇱
+DESCRIPTION:Почеток: 21:00 (Europe/Madrid) · КНВБ Бекер\n
+ Стадион: Fortuna Sittard Stadion\, Sittard
+END:VEVENT
+BEGIN:VEVENT
+UID:beker-20261202-1-fortuna-sittard-1-twente@sportcal
+DTSTAMP:20261215T012532Z
+DTSTART:20261202T200000Z
+DTEND:20261202T214500Z
+SUMMARY:Fortuna Sittard 1-0 FC Twente
+DESCRIPTION:КНВБ Бекер
+LOCATION:Fortuna Sittard Stadion\, Sittard
+END:VEVENT
+BEGIN:VEVENT
+UID:beker-20270114-3-rkav-volendam-1-fortuna-sittard-dia@sportcal
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
 SUMMARY:SITTARD | КНВБ Бекер | Осминафинале | ✈️ |
@@ -36,12 +55,13 @@ DESCRIPTION:Време што чека потврда · КНВБ Беке
  р
 END:VEVENT
 BEGIN:VEVENT
-UID:beker-20270114-rkav-volendam-1-fortuna-sittard@sportcal
-DTSTAMP:20261211T112021Z
+UID:beker-20270114-3-rkav-volendam-1-fortuna-sittard@sportcal
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
-SUMMARY:RKAV Volendam - (1) Fortuna Sittard · TBD
+SUMMARY:RKAV Volendam - Fortuna Sittard · TBD
 DESCRIPTION:Чека потврда: времето на почеток с
  è уште не е официјално. · КНВБ Бекер
+LOCATION:Hein Koning Stadion
 END:VEVENT
 END:VCALENDAR

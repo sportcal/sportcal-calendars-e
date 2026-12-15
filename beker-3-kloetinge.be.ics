@@ -3,12 +3,12 @@ VERSION:2.0
 PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:(3) Kloetinge · КНВБ Бекер
+X-WR-CALNAME:Kloetinge · КНВБ Бекер
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
 UID:beker-20260901-nsvv-3-kloetinge-dia@sportcal
-DTSTAMP:20261211T112021Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260901
 DTEND;VALUE=DATE:20260902
 SUMMARY:KLOETINGE | КНВБ Бекер | Першы папярэдні р
@@ -18,11 +18,49 @@ DESCRIPTION:Пачатак: 20:00 (Europe/Madrid) · КНВБ Бекер\n
 END:VEVENT
 BEGIN:VEVENT
 UID:beker-20260901-nsvv-3-kloetinge@sportcal
-DTSTAMP:20261211T112021Z
+DTSTAMP:20261215T012532Z
 DTSTART:20260901T180000Z
 DTEND:20260901T194500Z
-SUMMARY:NSVV 2-4 (3) Kloetinge
+SUMMARY:NSVV 2-4 Kloetinge
 DESCRIPTION:КНВБ Бекер
 LOCATION:Numansdorp
+END:VEVENT
+BEGIN:VEVENT
+UID:beker-20260922-3-kloetinge-4-achilles-veen-dia@sportcal
+DTSTAMP:20261215T012532Z
+DTSTART;VALUE=DATE:20260922
+DTEND;VALUE=DATE:20260923
+SUMMARY:KLOETINGE | КНВБ Бекер | Другі папярэдні р
+ аўнд | 🏟️ | Achilles Veen 🇳🇱
+DESCRIPTION:Пачатак: 20:00 (Europe/Madrid) · КНВБ Бекер\n
+ Стадыён: Kloetinge
+END:VEVENT
+BEGIN:VEVENT
+UID:beker-20260922-3-kloetinge-4-achilles-veen@sportcal
+DTSTAMP:20261215T012532Z
+DTSTART:20260922T180000Z
+DTEND:20260922T194500Z
+SUMMARY:Kloetinge 8-0 Achilles Veen
+DESCRIPTION:КНВБ Бекер
+LOCATION:Kloetinge
+END:VEVENT
+BEGIN:VEVENT
+UID:beker-20261027-3-kloetinge-1-cambuur-dia@sportcal
+DTSTAMP:20261215T012532Z
+DTSTART;VALUE=DATE:20261027
+DTEND;VALUE=DATE:20261028
+SUMMARY:KLOETINGE | КНВБ Бекер | Першы раўнд | 🏟️ |
+  SC Cambuur 🇳🇱
+DESCRIPTION:Пачатак: 20:00 (Europe/Madrid) · КНВБ Бекер\n
+ Стадыён: Sportpark Wesselopark\, Kloetinge
+END:VEVENT
+BEGIN:VEVENT
+UID:beker-20261027-3-kloetinge-1-cambuur@sportcal
+DTSTAMP:20261215T012532Z
+DTSTART:20261027T190000Z
+DTEND:20261027T204500Z
+SUMMARY:Kloetinge 0-2 SC Cambuur
+DESCRIPTION:КНВБ Бекер
+LOCATION:Sportpark Wesselopark\, Kloetinge
 END:VEVENT
 END:VCALENDAR

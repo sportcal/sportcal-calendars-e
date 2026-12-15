@@ -3,25 +3,44 @@ VERSION:2.0
 PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:(3) De Treffers · KNVB Beker
+X-WR-CALNAME:De Treffers · KNVB Beker
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
-UID:beker-20261202-heerenveen-3-de-treffers-dia@sportcal
-DTSTAMP:20261211T112021Z
+UID:beker-20261029-3-de-treffers-2-heracles-almelo-dia@sportcal
+DTSTAMP:20261215T012532Z
+DTSTART;VALUE=DATE:20261029
+DTEND;VALUE=DATE:20261030
+SUMMARY:DE TREFFERS | KNVB Beker | L-ewwel rawnd | 🏟️ | Heracles Almel
+ o 🇳🇱
+DESCRIPTION:Bidu tal-logħba: 20:00 (Europe/Madrid) · KNVB Beker\nStadjum:
+  Sportpark Zuid\, Groesbeek
+END:VEVENT
+BEGIN:VEVENT
+UID:beker-20261029-3-de-treffers-2-heracles-almelo@sportcal
+DTSTAMP:20261215T012532Z
+DTSTART:20261029T190000Z
+DTEND:20261029T204500Z
+SUMMARY:De Treffers 1-0 Heracles Almelo
+DESCRIPTION:KNVB Beker
+LOCATION:Sportpark Zuid\, Groesbeek
+END:VEVENT
+BEGIN:VEVENT
+UID:beker-20261202-1-heerenveen-3-de-treffers-dia@sportcal
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261203
-SUMMARY:DE TREFFERS | KNVB Beker | It-tieni rawnd | ✈️ | Heerenveen 
+SUMMARY:DE TREFFERS | KNVB Beker | It-tieni rawnd | ✈️ | sc Heerenveen 
  🇳🇱
 DESCRIPTION:Bidu tal-logħba: 18:45 (Europe/Madrid) · KNVB Beker\nStadjum:
   Abe Lenstra Stadion\, Heerenveen
 END:VEVENT
 BEGIN:VEVENT
-UID:beker-20261202-heerenveen-3-de-treffers@sportcal
-DTSTAMP:20261211T112021Z
+UID:beker-20261202-1-heerenveen-3-de-treffers@sportcal
+DTSTAMP:20261215T012532Z
 DTSTART:20261202T174500Z
 DTEND:20261202T193000Z
-SUMMARY:Heerenveen 3-0 (3) De Treffers
+SUMMARY:sc Heerenveen 3-0 De Treffers
 DESCRIPTION:KNVB Beker
 LOCATION:Abe Lenstra Stadion\, Heerenveen
 END:VEVENT

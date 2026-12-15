@@ -3,40 +3,42 @@ VERSION:2.0
 PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:SV 07 Elversberg · DFB-Pokal
+X-WR-CALNAME:SV Elversberg · DFB-Pokal
 X-WR-CALDESC:Daten von OpenLigaDB (www.openligadb.de)\, lizenziert unter OD
  bL 1.0
 BEGIN:VEVENT
 UID:dfbpokal-20260822-msv-duisburg-sv-07-elversberg-dia@sportcal
-DTSTAMP:20261211T175856Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260822
 DTEND;VALUE=DATE:20260823
 SUMMARY:ELVERSBERG | DFB-Pokal | Rolda 1 | ✈️ | MSV Duisburg 🇩🇪
-DESCRIPTION:Inicio: 15:30 (Europe/Madrid) · DFB-Pokal
+DESCRIPTION:Inicio: 15:30 (Europe/Madrid) · DFB-Pokal\nEstadio: Schauinsla
+ nd-Reisen-Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:dfbpokal-20260822-msv-duisburg-sv-07-elversberg@sportcal
-DTSTAMP:20261211T175856Z
+DTSTAMP:20261215T012532Z
 DTSTART:20260822T133000Z
 DTEND:20260822T151500Z
-SUMMARY:MSV Duisburg 1-3 SV 07 Elversberg
+SUMMARY:MSV Duisburg 1-3 SV Elversberg
 DESCRIPTION:DFB-Pokal
+LOCATION:Schauinsland-Reisen-Arena
 END:VEVENT
 BEGIN:VEVENT
-UID:dfbpokal-20261027-sv-07-elversberg-sv-darmstadt-98-dfb-dia@sportcal
-DTSTAMP:20261211T175856Z
+UID:dfbpokal-20261027-sv-07-elversberg-sv-darmstadt-98-dia@sportcal
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261027
 DTEND;VALUE=DATE:20261028
-SUMMARY:ELVERSBERG | DFB-Pokal | Rolda 2 | 🏟️ | SV Darmstadt 98 [DFB] 
- 🇩🇪
+SUMMARY:ELVERSBERG | DFB-Pokal | Rolda 2 | 🏟️ | SV Darmstadt 98 🇩
+ 🇪
 DESCRIPTION:Inicio: 20:45 (Europe/Madrid) · DFB-Pokal
 END:VEVENT
 BEGIN:VEVENT
-UID:dfbpokal-20261027-sv-07-elversberg-sv-darmstadt-98-dfb@sportcal
-DTSTAMP:20261211T175856Z
+UID:dfbpokal-20261027-sv-07-elversberg-sv-darmstadt-98@sportcal
+DTSTAMP:20261215T012532Z
 DTSTART:20261027T194500Z
 DTEND:20261027T213000Z
-SUMMARY:SV 07 Elversberg 0-2 SV Darmstadt 98 [DFB]
+SUMMARY:SV Elversberg 0-2 SV Darmstadt 98
 DESCRIPTION:DFB-Pokal
 END:VEVENT
 END:VCALENDAR

@@ -8,56 +8,77 @@ X-WR-CALDESC:Daten von OpenLigaDB (www.openligadb.de)\, lizenziert unter OD
  bL 1.0
 BEGIN:VEVENT
 UID:dfbpokal-20260902-vfl-osnabruck-bayern-munchen-dia@sportcal
-DTSTAMP:20261211T175856Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260902
 DTEND;VALUE=DATE:20260903
 SUMMARY:BAYERN | დფბ-პოკალი | რაუნდი 1 | ✈
  ️ | VfL Osnabrück 🇩🇪
 DESCRIPTION:დაწყება: 20:45 (Europe/Madrid) · დფბ-პ
- ოკალი
+ ოკალი\nსტადიონი: Stadion an der Bremer Brücke
 END:VEVENT
 BEGIN:VEVENT
 UID:dfbpokal-20260902-vfl-osnabruck-bayern-munchen@sportcal
-DTSTAMP:20261211T175856Z
+DTSTAMP:20261215T012532Z
 DTSTART:20260902T184500Z
 DTEND:20260902T203000Z
 SUMMARY:VfL Osnabrück 1-4 Bayern München
 DESCRIPTION:დფბ-პოკალი
+LOCATION:Stadion an der Bremer Brücke
 END:VEVENT
 BEGIN:VEVENT
 UID:dfbpokal-20261028-bayern-munchen-1-fc-magdeburg-dia@sportcal
-DTSTAMP:20261211T175856Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261028
 DTEND;VALUE=DATE:20261029
 SUMMARY:BAYERN | დფბ-პოკალი | რაუნდი 2 | 🏟
- ️ | 1. FC Magdeburg 🇩🇪
+ ️ | 1.FC Magdeburg 🇩🇪
 DESCRIPTION:დაწყება: 20:45 (Europe/Madrid) · დფბ-პ
- ოკალი
+ ოკალი\nსტადიონი: Allianz Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:dfbpokal-20261028-bayern-munchen-1-fc-magdeburg@sportcal
-DTSTAMP:20261211T175856Z
+DTSTAMP:20261215T012532Z
 DTSTART:20261028T194500Z
 DTEND:20261028T213000Z
-SUMMARY:Bayern München 6-1 1. FC Magdeburg
+SUMMARY:Bayern München 6-1 1.FC Magdeburg
 DESCRIPTION:დფბ-პოკალი
+LOCATION:Allianz Arena
 END:VEVENT
 BEGIN:VEVENT
-UID:dfbpokal-20261201-bayern-munchen-hertha-bsc-dfb-dia@sportcal
-DTSTAMP:20261211T175856Z
+UID:dfbpokal-20261201-bayern-munchen-hertha-bsc-dia@sportcal
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
 SUMMARY:BAYERN | დფბ-პოკალი | 1/8 ფინალი | 
- 🏟️ | Hertha BSC [DFB] 🇩🇪
+ 🏟️ | Hertha BSC 🇩🇪
 DESCRIPTION:დაწყება: 20:45 (Europe/Madrid) · დფბ-პ
+ ოკალი\nსტადიონი: Allianz Arena
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20261201-bayern-munchen-hertha-bsc@sportcal
+DTSTAMP:20261215T012532Z
+DTSTART:20261201T194500Z
+DTEND:20261201T213000Z
+SUMMARY:Bayern München 6-1 Hertha BSC
+DESCRIPTION:დფბ-პოკალი
+LOCATION:Allianz Arena
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20270202-fc-augsburg-dfb-bayern-munchen-dia@sportcal
+DTSTAMP:20261215T012532Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270203
+SUMMARY:BAYERN | დფბ-პოკალი | მეოთხედფი
+ ნალები | ✈️ | FC Augsburg [DFB] 🇩🇪
+DESCRIPTION:დაწყება: 15:30 (Europe/Madrid) · დფბ-პ
  ოკალი
 END:VEVENT
 BEGIN:VEVENT
-UID:dfbpokal-20261201-bayern-munchen-hertha-bsc-dfb@sportcal
-DTSTAMP:20261211T175856Z
-DTSTART:20261201T194500Z
-DTEND:20261201T213000Z
-SUMMARY:Bayern München 6-1 Hertha BSC [DFB]
+UID:dfbpokal-20270202-fc-augsburg-dfb-bayern-munchen@sportcal
+DTSTAMP:20261215T012532Z
+DTSTART:20270202T143000Z
+DTEND:20270202T161500Z
+SUMMARY:FC Augsburg [DFB] - Bayern München
 DESCRIPTION:დფბ-პოკალი
 END:VEVENT
 END:VCALENDAR

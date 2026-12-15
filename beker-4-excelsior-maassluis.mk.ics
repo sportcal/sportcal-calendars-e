@@ -3,12 +3,12 @@ VERSION:2.0
 PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:(4) Excelsior Maassluis · КНВБ Бекер
+X-WR-CALNAME:Excelsior Maassluis · КНВБ Бекер
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
 UID:beker-20260901-ado-20-4-excelsior-maassluis-dia@sportcal
-DTSTAMP:20261211T112021Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260901
 DTEND;VALUE=DATE:20260902
 SUMMARY:EXCELSIOR MAASSLUIS | КНВБ Бекер | Прво прелими
@@ -18,16 +18,16 @@ DESCRIPTION:Почеток: 20:00 (Europe/Madrid) · КНВБ Бекер\n
 END:VEVENT
 BEGIN:VEVENT
 UID:beker-20260901-ado-20-4-excelsior-maassluis@sportcal
-DTSTAMP:20261211T112021Z
+DTSTAMP:20261215T012532Z
 DTSTART:20260901T180000Z
 DTEND:20260901T194500Z
-SUMMARY:ADO '20 1-1 (4) Excelsior Maassluis
+SUMMARY:ADO '20 1-1 Excelsior Maassluis
 DESCRIPTION:КНВБ Бекер
 LOCATION:Heemskerk
 END:VEVENT
 BEGIN:VEVENT
 UID:beker-20260922-sportlust-46-4-excelsior-maassluis-dia@sportcal
-DTSTAMP:20261211T112021Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260922
 DTEND;VALUE=DATE:20260923
 SUMMARY:EXCELSIOR MAASSLUIS | КНВБ Бекер | Второ прелим
@@ -37,11 +37,30 @@ DESCRIPTION:Почеток: 20:00 (Europe/Madrid) · КНВБ Бекер\n
 END:VEVENT
 BEGIN:VEVENT
 UID:beker-20260922-sportlust-46-4-excelsior-maassluis@sportcal
-DTSTAMP:20261211T112021Z
+DTSTAMP:20261215T012532Z
 DTSTART:20260922T180000Z
 DTEND:20260922T194500Z
-SUMMARY:Sportlust '46 0-2 (4) Excelsior Maassluis
+SUMMARY:Sportlust '46 0-2 Excelsior Maassluis
 DESCRIPTION:КНВБ Бекер
 LOCATION:Woerden
+END:VEVENT
+BEGIN:VEVENT
+UID:beker-20261028-4-excelsior-maassluis-1-heerenveen-dia@sportcal
+DTSTAMP:20261215T012532Z
+DTSTART;VALUE=DATE:20261028
+DTEND;VALUE=DATE:20261029
+SUMMARY:EXCELSIOR MAASSLUIS | КНВБ Бекер | Прво коло | 
+ 🏟️ | sc Heerenveen 🇳🇱
+DESCRIPTION:Почеток: 21:00 (Europe/Madrid) · КНВБ Бекер\n
+ Стадион: Sportpark Dijkpolder\, Maassluis
+END:VEVENT
+BEGIN:VEVENT
+UID:beker-20261028-4-excelsior-maassluis-1-heerenveen@sportcal
+DTSTAMP:20261215T012532Z
+DTSTART:20261028T200000Z
+DTEND:20261028T214500Z
+SUMMARY:Excelsior Maassluis 0-2 sc Heerenveen
+DESCRIPTION:КНВБ Бекер
+LOCATION:Sportpark Dijkpolder\, Maassluis
 END:VEVENT
 END:VCALENDAR

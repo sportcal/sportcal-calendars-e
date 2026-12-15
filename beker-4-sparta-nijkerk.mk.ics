@@ -3,12 +3,50 @@ VERSION:2.0
 PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:(4) Sparta Nijkerk · КНВБ Бекер
+X-WR-CALNAME:Sparta Nijkerk · КНВБ Бекер
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:beker-20260902-4-sparta-nijkerk-5-venray-dia@sportcal
+DTSTAMP:20261215T012532Z
+DTSTART;VALUE=DATE:20260902
+DTEND;VALUE=DATE:20260903
+SUMMARY:SPARTA NIJKERK | КНВБ Бекер | Прво прелимина
+ рно коло | 🏟️ | Venray 🇳🇱
+DESCRIPTION:Почеток: 20:00 (Europe/Madrid) · КНВБ Бекер\n
+ Стадион: Nijkerk
+END:VEVENT
+BEGIN:VEVENT
+UID:beker-20260902-4-sparta-nijkerk-5-venray@sportcal
+DTSTAMP:20261215T012532Z
+DTSTART:20260902T180000Z
+DTEND:20260902T194500Z
+SUMMARY:Sparta Nijkerk 2-0 Venray
+DESCRIPTION:КНВБ Бекер
+LOCATION:Nijkerk
+END:VEVENT
+BEGIN:VEVENT
+UID:beker-20260923-4-sparta-nijkerk-4-udi-19-dia@sportcal
+DTSTAMP:20261215T012532Z
+DTSTART;VALUE=DATE:20260923
+DTEND;VALUE=DATE:20260924
+SUMMARY:SPARTA NIJKERK | КНВБ Бекер | Второ прелимин
+ арно коло | 🏟️ | UDI '19 🇳🇱
+DESCRIPTION:Почеток: 20:00 (Europe/Madrid) · КНВБ Бекер\n
+ Стадион: Groesbeek
+END:VEVENT
+BEGIN:VEVENT
+UID:beker-20260923-4-sparta-nijkerk-4-udi-19@sportcal
+DTSTAMP:20261215T012532Z
+DTSTART:20260923T180000Z
+DTEND:20260923T194500Z
+SUMMARY:Sparta Nijkerk 3-1 UDI '19
+DESCRIPTION:КНВБ Бекер
+LOCATION:Groesbeek
+END:VEVENT
+BEGIN:VEVENT
 UID:beker-20261029-hoek-4-sparta-nijkerk-dia@sportcal
-DTSTAMP:20261211T112021Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261029
 DTEND;VALUE=DATE:20261030
 SUMMARY:SPARTA NIJKERK | КНВБ Бекер | Прво коло | ✈️ |
@@ -18,10 +56,10 @@ DESCRIPTION:Почеток: 20:00 (Europe/Madrid) · КНВБ Бекер\n
 END:VEVENT
 BEGIN:VEVENT
 UID:beker-20261029-hoek-4-sparta-nijkerk@sportcal
-DTSTAMP:20261211T112021Z
+DTSTAMP:20261215T012532Z
 DTSTART:20261029T190000Z
 DTEND:20261029T204500Z
-SUMMARY:Hoek 4-2 (4) Sparta Nijkerk
+SUMMARY:Hoek 4-2 Sparta Nijkerk
 DESCRIPTION:КНВБ Бекер
 LOCATION:Sportpark Denoek\, Hoek
 END:VEVENT

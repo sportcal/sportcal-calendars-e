@@ -3,12 +3,12 @@ VERSION:2.0
 PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:(2) NAC Breda · KNVB Beker
+X-WR-CALNAME:NAC Breda · KNVB Beker
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
-UID:beker-20261028-jos-watergraafsmeer-2-nac-breda-dia@sportcal
-DTSTAMP:20261211T112021Z
+UID:beker-20261028-5-jos-watergraafsmeer-2-nac-breda-dia@sportcal
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261028
 DTEND;VALUE=DATE:20261029
 SUMMARY:NAC BREDA | KNVB Beker | Rownd gyntaf | ✈️ | JOS Watergraafsmee
@@ -17,17 +17,35 @@ DESCRIPTION:Cic gyntaf: 20:00 (Europe/Madrid) · KNVB Beker\nStadiwm: Sport
  park Goed Genoeg\, Amsterdam
 END:VEVENT
 BEGIN:VEVENT
-UID:beker-20261028-jos-watergraafsmeer-2-nac-breda@sportcal
-DTSTAMP:20261211T112021Z
+UID:beker-20261028-5-jos-watergraafsmeer-2-nac-breda@sportcal
+DTSTAMP:20261215T012532Z
 DTSTART:20261028T190000Z
 DTEND:20261028T204500Z
-SUMMARY:JOS Watergraafsmeer 1-3 (2) NAC Breda
+SUMMARY:JOS Watergraafsmeer 1-3 NAC Breda
 DESCRIPTION:KNVB Beker
 LOCATION:Sportpark Goed Genoeg\, Amsterdam
 END:VEVENT
 BEGIN:VEVENT
-UID:beker-20270114-go-ahead-eagles-2-nac-breda-dia@sportcal
-DTSTAMP:20261211T112021Z
+UID:beker-20261201-2-nac-breda-4-genemuiden-dia@sportcal
+DTSTAMP:20261215T012532Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:NAC BREDA | KNVB Beker | Rownd ail | 🏟️ | Genemuiden 🇳🇱
+DESCRIPTION:Cic gyntaf: 20:00 (Europe/Madrid) · KNVB Beker\nStadiwm: Rat V
+ erlegh Stadion\, Breda
+END:VEVENT
+BEGIN:VEVENT
+UID:beker-20261201-2-nac-breda-4-genemuiden@sportcal
+DTSTAMP:20261215T012532Z
+DTSTART:20261201T190000Z
+DTEND:20261201T204500Z
+SUMMARY:NAC Breda 5-1 Genemuiden
+DESCRIPTION:KNVB Beker
+LOCATION:Rat Verlegh Stadion\, Breda
+END:VEVENT
+BEGIN:VEVENT
+UID:beker-20270114-1-go-ahead-eagles-2-nac-breda-dia@sportcal
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
 SUMMARY:NAC BREDA | KNVB Beker | Rownd o 16 | ✈️ | Go Ahead Eagles 🇳
@@ -35,12 +53,13 @@ SUMMARY:NAC BREDA | KNVB Beker | Rownd o 16 | ✈️ | Go Ahead Eagles 🇳
 DESCRIPTION:Amser i'w gadarnhau · KNVB Beker
 END:VEVENT
 BEGIN:VEVENT
-UID:beker-20270114-go-ahead-eagles-2-nac-breda@sportcal
-DTSTAMP:20261211T112021Z
+UID:beker-20270114-1-go-ahead-eagles-2-nac-breda@sportcal
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
-SUMMARY:Go Ahead Eagles - (2) NAC Breda · TBD
+SUMMARY:Go Ahead Eagles - NAC Breda · TBD
 DESCRIPTION:Yn aros am gadarnhad: nid yw'r amser dechrau'n swyddogol eto. 
  · KNVB Beker
+LOCATION:De Adelaarshorst
 END:VEVENT
 END:VCALENDAR

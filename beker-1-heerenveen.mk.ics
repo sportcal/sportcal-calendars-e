@@ -3,12 +3,12 @@ VERSION:2.0
 PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:(1) Heerenveen · КНВБ Бекер
+X-WR-CALNAME:sc Heerenveen · КНВБ Бекер
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
-UID:beker-20261028-excelsior-maassluis-1-heerenveen-dia@sportcal
-DTSTAMP:20261211T112021Z
+UID:beker-20261028-4-excelsior-maassluis-1-heerenveen-dia@sportcal
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261028
 DTEND;VALUE=DATE:20261029
 SUMMARY:HEERENVEEN | КНВБ Бекер | Прво коло | ✈️ | Exc
@@ -17,12 +17,51 @@ DESCRIPTION:Почеток: 21:00 (Europe/Madrid) · КНВБ Бекер\n
  Стадион: Sportpark Dijkpolder\, Maassluis
 END:VEVENT
 BEGIN:VEVENT
-UID:beker-20261028-excelsior-maassluis-1-heerenveen@sportcal
-DTSTAMP:20261211T112021Z
+UID:beker-20261028-4-excelsior-maassluis-1-heerenveen@sportcal
+DTSTAMP:20261215T012532Z
 DTSTART:20261028T200000Z
 DTEND:20261028T214500Z
-SUMMARY:Excelsior Maassluis 0-2 (1) Heerenveen
+SUMMARY:Excelsior Maassluis 0-2 sc Heerenveen
 DESCRIPTION:КНВБ Бекер
 LOCATION:Sportpark Dijkpolder\, Maassluis
+END:VEVENT
+BEGIN:VEVENT
+UID:beker-20261202-1-heerenveen-3-de-treffers-dia@sportcal
+DTSTAMP:20261215T012532Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:HEERENVEEN | КНВБ Бекер | Второ коло | 🏟️ | 
+ De Treffers 🇳🇱
+DESCRIPTION:Почеток: 18:45 (Europe/Madrid) · КНВБ Бекер\n
+ Стадион: Abe Lenstra Stadion\, Heerenveen
+END:VEVENT
+BEGIN:VEVENT
+UID:beker-20261202-1-heerenveen-3-de-treffers@sportcal
+DTSTAMP:20261215T012532Z
+DTSTART:20261202T174500Z
+DTEND:20261202T193000Z
+SUMMARY:sc Heerenveen 3-0 De Treffers
+DESCRIPTION:КНВБ Бекер
+LOCATION:Abe Lenstra Stadion\, Heerenveen
+END:VEVENT
+BEGIN:VEVENT
+UID:beker-20270114-1-heerenveen-excelsior-31-1-nec-dia@sportcal
+DTSTAMP:20261215T012532Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:HEERENVEEN | КНВБ Бекер | Осминафинале | 🏟
+ ️ | Excelsior '31 / (1) NEC 🇳🇱
+DESCRIPTION:Време што чека потврда · КНВБ Беке
+ р
+END:VEVENT
+BEGIN:VEVENT
+UID:beker-20270114-1-heerenveen-excelsior-31-1-nec@sportcal
+DTSTAMP:20261215T012532Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:sc Heerenveen - Excelsior '31 / (1) NEC · TBD
+DESCRIPTION:Чека потврда: времето на почеток с
+ è уште не е официјално. · КНВБ Бекер
+LOCATION:Abe Lenstra Stadion
 END:VEVENT
 END:VCALENDAR

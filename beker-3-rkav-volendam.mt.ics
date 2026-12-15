@@ -3,12 +3,50 @@ VERSION:2.0
 PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:(3) RKAV Volendam · KNVB Beker
+X-WR-CALNAME:RKAV Volendam · KNVB Beker
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:beker-20260922-3-rkav-volendam-3-spakenburg-dia@sportcal
+DTSTAMP:20261215T012532Z
+DTSTART;VALUE=DATE:20260922
+DTEND;VALUE=DATE:20260923
+SUMMARY:RKAV VOLENDAM | KNVB Beker | It-tieni rawnd preliminari | 🏟️ |
+  Spakenburg 🇳🇱
+DESCRIPTION:Bidu tal-logħba: 20:00 (Europe/Madrid) · KNVB Beker\nStadjum:
+  Volendam
+END:VEVENT
+BEGIN:VEVENT
+UID:beker-20260922-3-rkav-volendam-3-spakenburg@sportcal
+DTSTAMP:20261215T012532Z
+DTSTART:20260922T180000Z
+DTEND:20260922T194500Z
+SUMMARY:RKAV Volendam 2-2 Spakenburg
+DESCRIPTION:KNVB Beker
+LOCATION:Volendam
+END:VEVENT
+BEGIN:VEVENT
+UID:beker-20261029-3-rkav-volendam-3-rohda-raalte-dia@sportcal
+DTSTAMP:20261215T012532Z
+DTSTART;VALUE=DATE:20261029
+DTEND;VALUE=DATE:20261030
+SUMMARY:RKAV VOLENDAM | KNVB Beker | L-ewwel rawnd | 🏟️ | ROHDA Raalte
+  🇳🇱
+DESCRIPTION:Bidu tal-logħba: 20:00 (Europe/Madrid) · KNVB Beker\nStadjum:
+  Hein Koning Stadion\, Volendam
+END:VEVENT
+BEGIN:VEVENT
+UID:beker-20261029-3-rkav-volendam-3-rohda-raalte@sportcal
+DTSTAMP:20261215T012532Z
+DTSTART:20261029T190000Z
+DTEND:20261029T204500Z
+SUMMARY:RKAV Volendam 3-0 ROHDA Raalte
+DESCRIPTION:KNVB Beker
+LOCATION:Hein Koning Stadion\, Volendam
+END:VEVENT
+BEGIN:VEVENT
 UID:beker-20261203-roda-jc-3-rkav-volendam-dia@sportcal
-DTSTAMP:20261211T112021Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261203
 DTEND;VALUE=DATE:20261204
 SUMMARY:RKAV VOLENDAM | KNVB Beker | It-tieni rawnd | ✈️ | Roda JC 🇳
@@ -18,11 +56,30 @@ DESCRIPTION:Bidu tal-logħba: 20:00 (Europe/Madrid) · KNVB Beker\nStadjum:
 END:VEVENT
 BEGIN:VEVENT
 UID:beker-20261203-roda-jc-3-rkav-volendam@sportcal
-DTSTAMP:20261211T112021Z
+DTSTAMP:20261215T012532Z
 DTSTART:20261203T190000Z
 DTEND:20261203T204500Z
-SUMMARY:Roda JC 2-2 (3) RKAV Volendam
+SUMMARY:Roda JC 2-2 RKAV Volendam
 DESCRIPTION:KNVB Beker
 LOCATION:Parkstad Limburg Stadion\, Kerkrade
+END:VEVENT
+BEGIN:VEVENT
+UID:beker-20270114-3-rkav-volendam-1-fortuna-sittard-dia@sportcal
+DTSTAMP:20261215T012532Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:RKAV VOLENDAM | KNVB Beker | Ottavi tal-finali | 🏟️ | Fortuna 
+ Sittard 🇳🇱
+DESCRIPTION:Ħin għad irid jiġi kkonfermat · KNVB Beker
+END:VEVENT
+BEGIN:VEVENT
+UID:beker-20270114-3-rkav-volendam-1-fortuna-sittard@sportcal
+DTSTAMP:20261215T012532Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:RKAV Volendam - Fortuna Sittard · TBD
+DESCRIPTION:Qed jistenna konferma: il-ħin tal-bidu għadu mhux uffiċjali.
+  · KNVB Beker
+LOCATION:Hein Koning Stadion
 END:VEVENT
 END:VCALENDAR

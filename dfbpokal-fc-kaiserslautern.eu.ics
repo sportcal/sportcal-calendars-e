@@ -3,58 +3,62 @@ VERSION:2.0
 PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:FC Kaiserslautern · DFB-Pokal
+X-WR-CALNAME:1. FC Kaiserslautern · DFB-Pokal
 X-WR-CALDESC:Daten von OpenLigaDB (www.openligadb.de)\, lizenziert unter OD
  bL 1.0
 BEGIN:VEVENT
 UID:dfbpokal-20260821-sv-waldhof-mannheim-fc-kaiserslautern-dia@sportcal
-DTSTAMP:20261211T175856Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260821
 DTEND;VALUE=DATE:20260822
-SUMMARY:KAISERSLAUTERN | DFB-Pokal | 1. kanporaketa | ✈️ | SV Waldhof M
- annheim 🇩🇪
-DESCRIPTION:Hasiera: 18:00 (Europe/Madrid) · DFB-Pokal
+SUMMARY:1. FC KAISERSLAUTERN | DFB-Pokal | 1. kanporaketa | ✈️ | SV Wal
+ dhof Mannheim 🇩🇪
+DESCRIPTION:Hasiera: 18:00 (Europe/Madrid) · DFB-Pokal\nEstadioa: Carl-Ben
+ z-Stadion
 END:VEVENT
 BEGIN:VEVENT
 UID:dfbpokal-20260821-sv-waldhof-mannheim-fc-kaiserslautern@sportcal
-DTSTAMP:20261211T175856Z
+DTSTAMP:20261215T012532Z
 DTSTART:20260821T160000Z
 DTEND:20260821T174500Z
-SUMMARY:SV Waldhof Mannheim 0-1 FC Kaiserslautern
+SUMMARY:SV Waldhof Mannheim 0-1 1. FC Kaiserslautern
 DESCRIPTION:DFB-Pokal
+LOCATION:Carl-Benz-Stadion
 END:VEVENT
 BEGIN:VEVENT
 UID:dfbpokal-20261028-hannover-96-fc-kaiserslautern-dia@sportcal
-DTSTAMP:20261211T175856Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261028
 DTEND;VALUE=DATE:20261029
-SUMMARY:KAISERSLAUTERN | DFB-Pokal | 2. kanporaketa | ✈️ | Hannover 96 
- 🇩🇪
-DESCRIPTION:Hasiera: 20:45 (Europe/Madrid) · DFB-Pokal
+SUMMARY:1. FC KAISERSLAUTERN | DFB-Pokal | 2. kanporaketa | ✈️ | Hannov
+ er 96 🇩🇪
+DESCRIPTION:Hasiera: 20:45 (Europe/Madrid) · DFB-Pokal\nEstadioa: Heinz-vo
+ n-Heiden-Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:dfbpokal-20261028-hannover-96-fc-kaiserslautern@sportcal
-DTSTAMP:20261211T175856Z
+DTSTAMP:20261215T012532Z
 DTSTART:20261028T194500Z
 DTEND:20261028T213000Z
-SUMMARY:Hannover 96 0-2 FC Kaiserslautern
+SUMMARY:Hannover 96 0-2 1. FC Kaiserslautern
 DESCRIPTION:DFB-Pokal
+LOCATION:Heinz-von-Heiden-Arena
 END:VEVENT
 BEGIN:VEVENT
-UID:dfbpokal-20261202-fc-kaiserslautern-sc-freiburg-dfb-dia@sportcal
-DTSTAMP:20261211T175856Z
+UID:dfbpokal-20261202-fc-kaiserslautern-sc-freiburg-dia@sportcal
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261203
-SUMMARY:KAISERSLAUTERN | DFB-Pokal | Final-zortzirenak | 🏟️ | SC Freib
- urg [DFB] 🇩🇪
+SUMMARY:1. FC KAISERSLAUTERN | DFB-Pokal | Final-zortzirenak | 🏟️ | SC
+  Freiburg 🇩🇪
 DESCRIPTION:Hasiera: 18:00 (Europe/Madrid) · DFB-Pokal
 END:VEVENT
 BEGIN:VEVENT
-UID:dfbpokal-20261202-fc-kaiserslautern-sc-freiburg-dfb@sportcal
-DTSTAMP:20261211T175856Z
+UID:dfbpokal-20261202-fc-kaiserslautern-sc-freiburg@sportcal
+DTSTAMP:20261215T012532Z
 DTSTART:20261202T170000Z
 DTEND:20261202T184500Z
-SUMMARY:FC Kaiserslautern 1-2 SC Freiburg [DFB]
+SUMMARY:1. FC Kaiserslautern 1-2 SC Freiburg
 DESCRIPTION:DFB-Pokal
 END:VEVENT
 END:VCALENDAR

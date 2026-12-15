@@ -3,12 +3,12 @@ VERSION:2.0
 PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:(1) Heerenveen · KNVB Beker
+X-WR-CALNAME:sc Heerenveen · KNVB Beker
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
-UID:beker-20261028-excelsior-maassluis-1-heerenveen-dia@sportcal
-DTSTAMP:20261211T112021Z
+UID:beker-20261028-4-excelsior-maassluis-1-heerenveen-dia@sportcal
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261028
 DTEND;VALUE=DATE:20261029
 SUMMARY:HEERENVEEN | KNVB Beker | L-ewwel rawnd | ✈️ | Excelsior Maassl
@@ -17,12 +17,50 @@ DESCRIPTION:Bidu tal-logħba: 21:00 (Europe/Madrid) · KNVB Beker\nStadjum:
   Sportpark Dijkpolder\, Maassluis
 END:VEVENT
 BEGIN:VEVENT
-UID:beker-20261028-excelsior-maassluis-1-heerenveen@sportcal
-DTSTAMP:20261211T112021Z
+UID:beker-20261028-4-excelsior-maassluis-1-heerenveen@sportcal
+DTSTAMP:20261215T012532Z
 DTSTART:20261028T200000Z
 DTEND:20261028T214500Z
-SUMMARY:Excelsior Maassluis 0-2 (1) Heerenveen
+SUMMARY:Excelsior Maassluis 0-2 sc Heerenveen
 DESCRIPTION:KNVB Beker
 LOCATION:Sportpark Dijkpolder\, Maassluis
+END:VEVENT
+BEGIN:VEVENT
+UID:beker-20261202-1-heerenveen-3-de-treffers-dia@sportcal
+DTSTAMP:20261215T012532Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:HEERENVEEN | KNVB Beker | It-tieni rawnd | 🏟️ | De Treffers 
+ 🇳🇱
+DESCRIPTION:Bidu tal-logħba: 18:45 (Europe/Madrid) · KNVB Beker\nStadjum:
+  Abe Lenstra Stadion\, Heerenveen
+END:VEVENT
+BEGIN:VEVENT
+UID:beker-20261202-1-heerenveen-3-de-treffers@sportcal
+DTSTAMP:20261215T012532Z
+DTSTART:20261202T174500Z
+DTEND:20261202T193000Z
+SUMMARY:sc Heerenveen 3-0 De Treffers
+DESCRIPTION:KNVB Beker
+LOCATION:Abe Lenstra Stadion\, Heerenveen
+END:VEVENT
+BEGIN:VEVENT
+UID:beker-20270114-1-heerenveen-excelsior-31-1-nec-dia@sportcal
+DTSTAMP:20261215T012532Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:HEERENVEEN | KNVB Beker | Ottavi tal-finali | 🏟️ | Excelsior '
+ 31 / (1) NEC 🇳🇱
+DESCRIPTION:Ħin għad irid jiġi kkonfermat · KNVB Beker
+END:VEVENT
+BEGIN:VEVENT
+UID:beker-20270114-1-heerenveen-excelsior-31-1-nec@sportcal
+DTSTAMP:20261215T012532Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:sc Heerenveen - Excelsior '31 / (1) NEC · TBD
+DESCRIPTION:Qed jistenna konferma: il-ħin tal-bidu għadu mhux uffiċjali.
+  · KNVB Beker
+LOCATION:Abe Lenstra Stadion
 END:VEVENT
 END:VCALENDAR

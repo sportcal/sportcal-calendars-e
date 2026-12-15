@@ -3,12 +3,32 @@ VERSION:2.0
 PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:(4) Genemuiden · კნვბ ბეკერი
+X-WR-CALNAME:Genemuiden · კნვბ ბეკერი
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:beker-20260901-4-genemuiden-4-lisse-dia@sportcal
+DTSTAMP:20261215T012532Z
+DTSTART;VALUE=DATE:20260901
+DTEND;VALUE=DATE:20260902
+SUMMARY:GENEMUIDEN | კნვბ ბეკერი | Პირველ
+ ი წინასწარი რაუნდი | 🏟️ | Lisse 🇳
+ 🇱
+DESCRIPTION:დაწყება: 20:00 (Europe/Madrid) · კნვბ 
+ ბეკერი\nსტადიონი: Genemuiden
+END:VEVENT
+BEGIN:VEVENT
+UID:beker-20260901-4-genemuiden-4-lisse@sportcal
+DTSTAMP:20261215T012532Z
+DTSTART:20260901T180000Z
+DTEND:20260901T194500Z
+SUMMARY:Genemuiden 2-1 Lisse
+DESCRIPTION:კნვბ ბეკერი
+LOCATION:Genemuiden
+END:VEVENT
+BEGIN:VEVENT
 UID:beker-20260922-staphorst-4-genemuiden-dia@sportcal
-DTSTAMP:20261211T112021Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260922
 DTEND;VALUE=DATE:20260923
 SUMMARY:GENEMUIDEN | კნვბ ბეკერი | Მეორე წ
@@ -18,16 +38,36 @@ DESCRIPTION:დაწყება: 20:00 (Europe/Madrid) · კნვბ
 END:VEVENT
 BEGIN:VEVENT
 UID:beker-20260922-staphorst-4-genemuiden@sportcal
-DTSTAMP:20261211T112021Z
+DTSTAMP:20261215T012532Z
 DTSTART:20260922T180000Z
 DTEND:20260922T194500Z
-SUMMARY:Staphorst 2-3 (4) Genemuiden
+SUMMARY:Staphorst 2-3 Genemuiden
 DESCRIPTION:კნვბ ბეკერი
 LOCATION:Staphorst
 END:VEVENT
 BEGIN:VEVENT
-UID:beker-20261201-nac-breda-4-genemuiden-dia@sportcal
-DTSTAMP:20261211T112021Z
+UID:beker-20261028-4-genemuiden-2-dordrecht-dia@sportcal
+DTSTAMP:20261215T012532Z
+DTSTART;VALUE=DATE:20261028
+DTEND;VALUE=DATE:20261029
+SUMMARY:GENEMUIDEN | კნვბ ბეკერი | Პირველ
+ ი რაუნდი | 🏟️ | Dordrecht 🇳🇱
+DESCRIPTION:დაწყება: 20:00 (Europe/Madrid) · კნვბ 
+ ბეკერი\nსტადიონი: Sportpark de Wetering\, Gene
+ muiden
+END:VEVENT
+BEGIN:VEVENT
+UID:beker-20261028-4-genemuiden-2-dordrecht@sportcal
+DTSTAMP:20261215T012532Z
+DTSTART:20261028T190000Z
+DTEND:20261028T204500Z
+SUMMARY:Genemuiden 3-2 Dordrecht
+DESCRIPTION:კნვბ ბეკერი
+LOCATION:Sportpark de Wetering\, Genemuiden
+END:VEVENT
+BEGIN:VEVENT
+UID:beker-20261201-2-nac-breda-4-genemuiden-dia@sportcal
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
 SUMMARY:GENEMUIDEN | კნვბ ბეკერი | Მეორე რ
@@ -36,11 +76,11 @@ DESCRIPTION:დაწყება: 20:00 (Europe/Madrid) · კნვბ
  ბეკერი\nსტადიონი: Rat Verlegh Stadion\, Breda
 END:VEVENT
 BEGIN:VEVENT
-UID:beker-20261201-nac-breda-4-genemuiden@sportcal
-DTSTAMP:20261211T112021Z
+UID:beker-20261201-2-nac-breda-4-genemuiden@sportcal
+DTSTAMP:20261215T012532Z
 DTSTART:20261201T190000Z
 DTEND:20261201T204500Z
-SUMMARY:NAC Breda 5-1 (4) Genemuiden
+SUMMARY:NAC Breda 5-1 Genemuiden
 DESCRIPTION:კნვბ ბეკერი
 LOCATION:Rat Verlegh Stadion\, Breda
 END:VEVENT

@@ -3,12 +3,12 @@ VERSION:2.0
 PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:(5) JOS Watergraafsmeer · КНВБ Бекер
+X-WR-CALNAME:JOS Watergraafsmeer · КНВБ Бекер
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
 UID:beker-20260902-dongen-5-jos-watergraafsmeer-dia@sportcal
-DTSTAMP:20261211T112021Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260902
 DTEND;VALUE=DATE:20260903
 SUMMARY:JOS | КНВБ Бекер | Бірінші алдын ала кез
@@ -18,11 +18,49 @@ DESCRIPTION:Басталуы: 20:00 (Europe/Madrid) · КНВБ Бекер\
 END:VEVENT
 BEGIN:VEVENT
 UID:beker-20260902-dongen-5-jos-watergraafsmeer@sportcal
-DTSTAMP:20261211T112021Z
+DTSTAMP:20261215T012532Z
 DTSTART:20260902T180000Z
 DTEND:20260902T194500Z
-SUMMARY:Dongen 2-4 (5) JOS Watergraafsmeer
+SUMMARY:Dongen 2-4 JOS Watergraafsmeer
 DESCRIPTION:КНВБ Бекер
 LOCATION:Dongen
+END:VEVENT
+BEGIN:VEVENT
+UID:beker-20260923-5-jos-watergraafsmeer-4-tec-dia@sportcal
+DTSTAMP:20261215T012532Z
+DTSTART;VALUE=DATE:20260923
+DTEND;VALUE=DATE:20260924
+SUMMARY:JOS | КНВБ Бекер | Екінші алдын ала кезе
+ ң | 🏟️ | TEC 🇳🇱
+DESCRIPTION:Басталуы: 20:00 (Europe/Madrid) · КНВБ Бекер\
+ nСтадион: Amsterdam
+END:VEVENT
+BEGIN:VEVENT
+UID:beker-20260923-5-jos-watergraafsmeer-4-tec@sportcal
+DTSTAMP:20261215T012532Z
+DTSTART:20260923T180000Z
+DTEND:20260923T194500Z
+SUMMARY:JOS Watergraafsmeer 4-4 TEC
+DESCRIPTION:КНВБ Бекер
+LOCATION:Amsterdam
+END:VEVENT
+BEGIN:VEVENT
+UID:beker-20261028-5-jos-watergraafsmeer-2-nac-breda-dia@sportcal
+DTSTAMP:20261215T012532Z
+DTSTART;VALUE=DATE:20261028
+DTEND;VALUE=DATE:20261029
+SUMMARY:JOS | КНВБ Бекер | Бірінші кезең | 🏟️ | N
+ AC Breda 🇳🇱
+DESCRIPTION:Басталуы: 20:00 (Europe/Madrid) · КНВБ Бекер\
+ nСтадион: Sportpark Goed Genoeg\, Amsterdam
+END:VEVENT
+BEGIN:VEVENT
+UID:beker-20261028-5-jos-watergraafsmeer-2-nac-breda@sportcal
+DTSTAMP:20261215T012532Z
+DTSTART:20261028T190000Z
+DTEND:20261028T204500Z
+SUMMARY:JOS Watergraafsmeer 1-3 NAC Breda
+DESCRIPTION:КНВБ Бекер
+LOCATION:Sportpark Goed Genoeg\, Amsterdam
 END:VEVENT
 END:VCALENDAR

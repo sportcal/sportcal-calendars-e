@@ -3,25 +3,43 @@ VERSION:2.0
 PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:(2) Emmen · KNVB Beker
+X-WR-CALNAME:Emmen · KNVB Beker
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
-UID:beker-20261029-groningen-2-emmen-dia@sportcal
-DTSTAMP:20261211T112021Z
+UID:beker-20261029-fc-groningen-2-emmen-dia@sportcal
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261029
 DTEND;VALUE=DATE:20261030
-SUMMARY:EMMEN | KNVB Beker | Rownd gyntaf | ✈️ | Groningen 🇳🇱
+SUMMARY:EMMEN | KNVB Beker | Rownd gyntaf | ✈️ | FC Groningen 🇳🇱
 DESCRIPTION:Cic gyntaf: 21:00 (Europe/Madrid) · KNVB Beker\nStadiwm: Eurob
  org\, Groningen
 END:VEVENT
 BEGIN:VEVENT
-UID:beker-20261029-groningen-2-emmen@sportcal
-DTSTAMP:20261211T112021Z
+UID:beker-20261029-fc-groningen-2-emmen@sportcal
+DTSTAMP:20261215T012532Z
 DTSTART:20261029T200000Z
 DTEND:20261029T214500Z
-SUMMARY:Groningen 0-2 (2) Emmen
+SUMMARY:FC Groningen 0-2 Emmen
 DESCRIPTION:KNVB Beker
 LOCATION:Euroborg\, Groningen
+END:VEVENT
+BEGIN:VEVENT
+UID:beker-20261203-2-emmen-1-utrecht-dia@sportcal
+DTSTAMP:20261215T012532Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:EMMEN | KNVB Beker | Rownd ail | 🏟️ | FC Utrecht 🇳🇱
+DESCRIPTION:Cic gyntaf: 18:45 (Europe/Madrid) · KNVB Beker\nStadiwm: De Ou
+ de Meerdijk\, Emmen
+END:VEVENT
+BEGIN:VEVENT
+UID:beker-20261203-2-emmen-1-utrecht@sportcal
+DTSTAMP:20261215T012532Z
+DTSTART:20261203T174500Z
+DTEND:20261203T193000Z
+SUMMARY:Emmen 2-5 FC Utrecht
+DESCRIPTION:KNVB Beker
+LOCATION:De Oude Meerdijk\, Emmen
 END:VEVENT
 END:VCALENDAR

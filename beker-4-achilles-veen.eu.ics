@@ -3,12 +3,30 @@ VERSION:2.0
 PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:(4) Achilles Veen · KNVB Beker
+X-WR-CALNAME:Achilles Veen · KNVB Beker
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
-UID:beker-20260922-kloetinge-4-achilles-veen-dia@sportcal
-DTSTAMP:20261211T112021Z
+UID:beker-20260901-4-achilles-veen-4-poortugaal-dia@sportcal
+DTSTAMP:20261215T012532Z
+DTSTART;VALUE=DATE:20260901
+DTEND;VALUE=DATE:20260902
+SUMMARY:ACHILLES VEEN | KNVB Beker | Lehen aurre-kanporaketa | 🏟️ | Po
+ ortugaal 🇳🇱
+DESCRIPTION:Hasiera: 20:00 (Europe/Madrid) · KNVB Beker\nEstadioa: Veen
+END:VEVENT
+BEGIN:VEVENT
+UID:beker-20260901-4-achilles-veen-4-poortugaal@sportcal
+DTSTAMP:20261215T012532Z
+DTSTART:20260901T180000Z
+DTEND:20260901T194500Z
+SUMMARY:Achilles Veen 4-2 Poortugaal
+DESCRIPTION:KNVB Beker
+LOCATION:Veen
+END:VEVENT
+BEGIN:VEVENT
+UID:beker-20260922-3-kloetinge-4-achilles-veen-dia@sportcal
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260922
 DTEND;VALUE=DATE:20260923
 SUMMARY:ACHILLES VEEN | KNVB Beker | Bigarren aurre-kanporaketa | ✈️ | 
@@ -17,11 +35,11 @@ DESCRIPTION:Hasiera: 20:00 (Europe/Madrid) · KNVB Beker\nEstadioa: Kloetin
  ge
 END:VEVENT
 BEGIN:VEVENT
-UID:beker-20260922-kloetinge-4-achilles-veen@sportcal
-DTSTAMP:20261211T112021Z
+UID:beker-20260922-3-kloetinge-4-achilles-veen@sportcal
+DTSTAMP:20261215T012532Z
 DTSTART:20260922T180000Z
 DTEND:20260922T194500Z
-SUMMARY:Kloetinge 8-0 (4) Achilles Veen
+SUMMARY:Kloetinge 8-0 Achilles Veen
 DESCRIPTION:KNVB Beker
 LOCATION:Kloetinge
 END:VEVENT
