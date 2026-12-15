@@ -4,11 +4,127 @@ PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Ħamrun Spartans · Totes les competicions
-X-WR-CALDESC:Totes les competicions: FA Trophy\, Malta Premier.
-X-SPORTCAL-COMBINED:maltesecup,maltesepremier
+X-WR-CALDESC:Totes les competicions: Conference League\, FA Trophy\, Malta 
+ Premier.
+X-SPORTCAL-COMBINED:conference,maltesecup,maltesepremier
+BEGIN:VEVENT
+UID:conference-20251002-jagiellonia-bia-ystok-amrun-spartans-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20251002
+DTEND;VALUE=DATE:20251003
+SUMMARY:ĦAMRUN | Конференциска лига | К1 | ✈️ | Jagi
+ ellonia Białystok 🇵🇱
+DESCRIPTION:Почеток: 18:45 (Europe/Madrid) · Конференцис
+ ка лига на УЕФА\nСтадион: Stadion Miejski\, Białystok
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20251002-jagiellonia-bia-ystok-amrun-spartans@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20251002T164500Z
+DTEND:20251002T183000Z
+SUMMARY:Jagiellonia Białystok 1-0 Ħamrun Spartans
+DESCRIPTION:Конференциска лига на УЕФА
+LOCATION:Stadion Miejski\, Białystok
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20251023-amrun-spartans-lausanne-sport-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20251023
+DTEND;VALUE=DATE:20251024
+SUMMARY:ĦAMRUN | Конференциска лига | К2 | 🏟️ | Lau
+ sanne-Sport
+DESCRIPTION:Почеток: 21:00 (Europe/Madrid) · Конференцис
+ ка лига на УЕФА\nСтадион: National Stadium\, Ta' Qali
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20251023-amrun-spartans-lausanne-sport@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20251023T190000Z
+DTEND:20251023T204500Z
+SUMMARY:Ħamrun Spartans 0-1 Lausanne-Sport
+DESCRIPTION:Конференциска лига на УЕФА
+LOCATION:National Stadium\, Ta' Qali
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20251106-samsunspor-amrun-spartans-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20251106
+DTEND;VALUE=DATE:20251107
+SUMMARY:ĦAMRUN | Конференциска лига | К3 | ✈️ | Sams
+ unspor
+DESCRIPTION:Почеток: 16:45 (Europe/Madrid) · Конференцис
+ ка лига на УЕФА\nСтадион: Samsun 19 Mayıs Stadium\, Sa
+ msun
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20251106-samsunspor-amrun-spartans@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20251106T154500Z
+DTEND:20251106T173000Z
+SUMMARY:Samsunspor 3-0 Ħamrun Spartans
+DESCRIPTION:Конференциска лига на УЕФА
+LOCATION:Samsun 19 Mayıs Stadium\, Samsun
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20251127-amrun-spartans-lincoln-red-imps-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20251127
+DTEND;VALUE=DATE:20251128
+SUMMARY:ĦAMRUN | Конференциска лига | К4 | 🏟️ | Lin
+ coln Red Imps 🇬🇮
+DESCRIPTION:Почеток: 18:45 (Europe/Madrid) · Конференцис
+ ка лига на УЕФА\nСтадион: National Stadium\, Ta' Qali
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20251127-amrun-spartans-lincoln-red-imps@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20251127T174500Z
+DTEND:20251127T193000Z
+SUMMARY:Ħamrun Spartans 3-1 Lincoln Red Imps
+DESCRIPTION:Конференциска лига на УЕФА
+LOCATION:National Stadium\, Ta' Qali
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20251211-amrun-spartans-shakhtar-donetsk-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20251211
+DTEND;VALUE=DATE:20251212
+SUMMARY:ĦAMRUN | Конференциска лига | К5 | 🏟️ | Sha
+ khtar Donetsk 🇺🇦
+DESCRIPTION:Почеток: 21:00 (Europe/Madrid) · Конференцис
+ ка лига на УЕФА\nСтадион: National Stadium\, Ta' Qali
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20251211-amrun-spartans-shakhtar-donetsk@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20251211T200000Z
+DTEND:20251211T214500Z
+SUMMARY:Ħamrun Spartans 0-2 Shakhtar Donetsk
+DESCRIPTION:Конференциска лига на УЕФА
+LOCATION:National Stadium\, Ta' Qali
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20251218-shamrock-rovers-amrun-spartans-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20251218
+DTEND;VALUE=DATE:20251219
+SUMMARY:ĦAMRUN | Конференциска лига | К6 | ✈️ | Sham
+ rock Rovers
+DESCRIPTION:Почеток: 22:00 (Europe/Madrid) · Конференцис
+ ка лига на УЕФА\nСтадион: Tallaght Stadium\, Dublin
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20251218-shamrock-rovers-amrun-spartans@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20251218T210000Z
+DTEND:20251218T224500Z
+SUMMARY:Shamrock Rovers 3-1 Ħamrun Spartans
+DESCRIPTION:Конференциска лига на УЕФА
+LOCATION:Tallaght Stadium\, Dublin
+END:VEVENT
 BEGIN:VEVENT
 UID:maltesepremier-20260817-amrun-spartans-mosta-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260817
 DTEND;VALUE=DATE:20260818
 SUMMARY:ĦAMRUN | Премиер лига Малта | К1 | 🏟️ | Most
@@ -18,7 +134,7 @@ DESCRIPTION:Почеток: 20:30 (Europe/Madrid) · Премиер лиг
 END:VEVENT
 BEGIN:VEVENT
 UID:maltesepremier-20260817-amrun-spartans-mosta@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART:20260817T183000Z
 DTEND:20260817T201500Z
 SUMMARY:Ħamrun Spartans 0-2 Mosta
@@ -27,7 +143,7 @@ LOCATION:Victor Tedesco Stadium\, Hamrun
 END:VEVENT
 BEGIN:VEVENT
 UID:maltesepremier-20260822-birkirkara-amrun-spartans-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260822
 DTEND;VALUE=DATE:20260823
 SUMMARY:ĦAMRUN | Премиер лига Малта | К2 | ✈️ | Birki
@@ -37,7 +153,7 @@ DESCRIPTION:Почеток: 18:30 (Europe/Madrid) · Премиер лиг
 END:VEVENT
 BEGIN:VEVENT
 UID:maltesepremier-20260822-birkirkara-amrun-spartans@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART:20260822T163000Z
 DTEND:20260822T181500Z
 SUMMARY:Birkirkara 1-0 Ħamrun Spartans
@@ -46,7 +162,7 @@ LOCATION:Ta' Qali National Stadium\, Ta' Qali
 END:VEVENT
 BEGIN:VEVENT
 UID:maltesepremier-20260829-amrun-spartans-floriana-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260829
 DTEND;VALUE=DATE:20260830
 SUMMARY:ĦAMRUN | Премиер лига Малта | К3 | 🏟️ | Flor
@@ -56,7 +172,7 @@ DESCRIPTION:Почеток: 18:30 (Europe/Madrid) · Премиер лиг
 END:VEVENT
 BEGIN:VEVENT
 UID:maltesepremier-20260829-amrun-spartans-floriana@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART:20260829T163000Z
 DTEND:20260829T181500Z
 SUMMARY:Ħamrun Spartans 1-1 Floriana
@@ -65,7 +181,7 @@ LOCATION:Victor Tedesco Stadium\, Hamrun
 END:VEVENT
 BEGIN:VEVENT
 UID:maltesepremier-20260906-zabbar-st-patrick-amrun-spartans-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260906
 DTEND;VALUE=DATE:20260907
 SUMMARY:ĦAMRUN | Премиер лига Малта | К4 | ✈️ | Żabb
@@ -75,7 +191,7 @@ DESCRIPTION:Почеток: 20:30 (Europe/Madrid) · Премиер лиг
 END:VEVENT
 BEGIN:VEVENT
 UID:maltesepremier-20260906-zabbar-st-patrick-amrun-spartans@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART:20260906T183000Z
 DTEND:20260906T201500Z
 SUMMARY:Żabbar St. Patrick 1-2 Ħamrun Spartans
@@ -85,7 +201,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:maltesepremier-20260911-birzebbuga-st-peter-s-amrun-spartans-dia@sportc
  al
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260911
 DTEND;VALUE=DATE:20260912
 SUMMARY:ĦAMRUN | Премиер лига Малта | К5 | ✈️ | Birż
@@ -95,7 +211,7 @@ DESCRIPTION:Почеток: 20:30 (Europe/Madrid) · Премиер лиг
 END:VEVENT
 BEGIN:VEVENT
 UID:maltesepremier-20260911-birzebbuga-st-peter-s-amrun-spartans@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART:20260911T183000Z
 DTEND:20260911T201500Z
 SUMMARY:Birżebbuġa St. Peter's 0-2 Ħamrun Spartans
@@ -104,7 +220,7 @@ LOCATION:Centenary Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:maltesepremier-20260918-amrun-spartans-marsaxlokk-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260918
 DTEND;VALUE=DATE:20260919
 SUMMARY:ĦAMRUN | Премиер лига Малта | К6 | 🏟️ | Mars
@@ -114,7 +230,7 @@ DESCRIPTION:Почеток: 20:30 (Europe/Madrid) · Премиер лиг
 END:VEVENT
 BEGIN:VEVENT
 UID:maltesepremier-20260918-amrun-spartans-marsaxlokk@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART:20260918T183000Z
 DTEND:20260918T201500Z
 SUMMARY:Ħamrun Spartans 4-1 Marsaxlokk
@@ -123,7 +239,7 @@ LOCATION:Victor Tedesco Stadium\, Hamrun
 END:VEVENT
 BEGIN:VEVENT
 UID:maltesepremier-20261011-amrun-spartans-hibernians-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261011
 DTEND;VALUE=DATE:20261012
 SUMMARY:ĦAMRUN | Премиер лига Малта | К7 | 🏟️ | Hibe
@@ -133,7 +249,7 @@ DESCRIPTION:Почеток: 15:30 (Europe/Madrid) · Премиер лиг
 END:VEVENT
 BEGIN:VEVENT
 UID:maltesepremier-20261011-amrun-spartans-hibernians@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART:20261011T133000Z
 DTEND:20261011T151500Z
 SUMMARY:Ħamrun Spartans 2-2 Hibernians
@@ -142,7 +258,7 @@ LOCATION:Victor Tedesco Stadium\, Hamrun
 END:VEVENT
 BEGIN:VEVENT
 UID:maltesepremier-20261018-gzira-united-amrun-spartans-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261018
 DTEND;VALUE=DATE:20261019
 SUMMARY:ĦAMRUN | Премиер лига Малта | К8 | ✈️ | Gżir
@@ -152,7 +268,7 @@ DESCRIPTION:Почеток: 11:00 (Europe/Madrid) · Премиер лиг
 END:VEVENT
 BEGIN:VEVENT
 UID:maltesepremier-20261018-gzira-united-amrun-spartans@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART:20261018T090000Z
 DTEND:20261018T104500Z
 SUMMARY:Gżira United 2-2 Ħamrun Spartans
@@ -161,7 +277,7 @@ LOCATION:Centenary Stadium\, Ta' Qali
 END:VEVENT
 BEGIN:VEVENT
 UID:maltesepremier-20261021-amrun-spartans-balzan-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261021
 DTEND;VALUE=DATE:20261022
 SUMMARY:ĦAMRUN | Премиер лига Малта | К9 | 🏟️ | Balz
@@ -171,7 +287,7 @@ DESCRIPTION:Почеток: 18:00 (Europe/Madrid) · Премиер лиг
 END:VEVENT
 BEGIN:VEVENT
 UID:maltesepremier-20261021-amrun-spartans-balzan@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART:20261021T160000Z
 DTEND:20261021T174500Z
 SUMMARY:Ħamrun Spartans 1-1 Balzan
@@ -180,7 +296,7 @@ LOCATION:Victor Tedesco Stadium\, Hamrun
 END:VEVENT
 BEGIN:VEVENT
 UID:maltesepremier-20261025-valletta-amrun-spartans-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261025
 DTEND;VALUE=DATE:20261026
 SUMMARY:ĦAMRUN | Премиер лига Малта | К10 | ✈️ | Vall
@@ -190,7 +306,7 @@ DESCRIPTION:Почеток: 15:30 (Europe/Madrid) · Премиер лиг
 END:VEVENT
 BEGIN:VEVENT
 UID:maltesepremier-20261025-valletta-amrun-spartans@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART:20261025T143000Z
 DTEND:20261025T161500Z
 SUMMARY:Valletta 1-2 Ħamrun Spartans
@@ -199,7 +315,7 @@ LOCATION:National Stadium\, Ta' Qali
 END:VEVENT
 BEGIN:VEVENT
 UID:maltesepremier-20261031-sliema-wanderers-amrun-spartans-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261031
 DTEND;VALUE=DATE:20261101
 SUMMARY:ĦAMRUN | Премиер лига Малта | К11 | ✈️ | Slie
@@ -209,7 +325,7 @@ DESCRIPTION:Почеток: 19:00 (Europe/Madrid) · Премиер лиг
 END:VEVENT
 BEGIN:VEVENT
 UID:maltesepremier-20261031-sliema-wanderers-amrun-spartans@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART:20261031T180000Z
 DTEND:20261031T194500Z
 SUMMARY:Sliema Wanderers 1-1 Ħamrun Spartans
@@ -218,7 +334,7 @@ LOCATION:Centenary Stadium\, Ta' Qali
 END:VEVENT
 BEGIN:VEVENT
 UID:maltesepremier-20261108-marsaxlokk-amrun-spartans-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261108
 DTEND;VALUE=DATE:20261109
 SUMMARY:ĦAMRUN | Премиер лига Малта | К12 | ✈️ | Mars
@@ -228,7 +344,7 @@ DESCRIPTION:Почеток: 19:45 (Europe/Madrid) · Премиер лиг
 END:VEVENT
 BEGIN:VEVENT
 UID:maltesepremier-20261108-marsaxlokk-amrun-spartans@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART:20261108T184500Z
 DTEND:20261108T203000Z
 SUMMARY:Marsaxlokk 2-2 Ħamrun Spartans
@@ -237,7 +353,7 @@ LOCATION:Victor Tedesco Stadium\, Hamrun
 END:VEVENT
 BEGIN:VEVENT
 UID:maltesepremier-20261122-amrun-spartans-sliema-wanderers-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261122
 DTEND;VALUE=DATE:20261123
 SUMMARY:ĦAMRUN | Премиер лига Малта | К13 | 🏟️ | Sli
@@ -247,7 +363,7 @@ DESCRIPTION:Почеток: 15:00 (Europe/Madrid) · Премиер лиг
 END:VEVENT
 BEGIN:VEVENT
 UID:maltesepremier-20261122-amrun-spartans-sliema-wanderers@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART:20261122T140000Z
 DTEND:20261122T154500Z
 SUMMARY:Ħamrun Spartans 0-0 Sliema Wanderers
@@ -256,7 +372,7 @@ LOCATION:Victor Tedesco Stadium\, Hamrun
 END:VEVENT
 BEGIN:VEVENT
 UID:maltesepremier-20261128-floriana-amrun-spartans-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
 SUMMARY:ĦAMRUN | Премиер лига Малта | К14 | ✈️ | Flor
@@ -266,7 +382,7 @@ DESCRIPTION:Почеток: 15:00 (Europe/Madrid) · Премиер лиг
 END:VEVENT
 BEGIN:VEVENT
 UID:maltesepremier-20261128-floriana-amrun-spartans@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART:20261128T140000Z
 DTEND:20261128T154500Z
 SUMMARY:Floriana 2-3 Ħamrun Spartans
@@ -275,7 +391,7 @@ LOCATION:Centenary Stadium\, Ta' Qali
 END:VEVENT
 BEGIN:VEVENT
 UID:maltesepremier-20261205-hibernians-amrun-spartans-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:ĦAMRUN | Премиер лига Малта | К15 | ✈️ | Hibe
@@ -285,7 +401,7 @@ DESCRIPTION:Почеток: 15:00 (Europe/Madrid) · Премиер лиг
 END:VEVENT
 BEGIN:VEVENT
 UID:maltesepremier-20261205-hibernians-amrun-spartans@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART:20261205T140000Z
 DTEND:20261205T154500Z
 SUMMARY:Hibernians 1-1 Ħamrun Spartans
@@ -294,7 +410,7 @@ LOCATION:National Stadium\, Ta' Qali
 END:VEVENT
 BEGIN:VEVENT
 UID:maltesecup-20261220-amrun-spartans-sannat-lions-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:ĦAMRUN | Куп Малта | 1/16-финале | 🏟️ | Sannat 
@@ -304,7 +420,7 @@ DESCRIPTION:Почеток: 14:00 (Europe/Madrid) · Куп Малта\nС
 END:VEVENT
 BEGIN:VEVENT
 UID:maltesecup-20261220-amrun-spartans-sannat-lions@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART:20261220T130000Z
 DTEND:20261220T144500Z
 SUMMARY:Ħamrun Spartans - Sannat Lions

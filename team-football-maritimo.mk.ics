@@ -4,12 +4,373 @@ PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Maritimo · Totes les competicions
-X-WR-CALDESC:Totes les competicions: Primeira Liga\, Taça da Liga\, Taça 
- de Portugal.
-X-SPORTCAL-COMBINED:primeira,tacadaliga,tacadeportugal
+X-WR-CALDESC:Totes les competicions: Europa League\, Primeira Liga\, Taça 
+ da Liga\, Taça de Portugal.
+X-SPORTCAL-COMBINED:europa,primeira,tacadaliga,tacadeportugal
+BEGIN:VEVENT
+UID:europa-20120920-maritimo-newcastle-united-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20120920
+DTEND;VALUE=DATE:20120921
+SUMMARY:MARÍTIMO | Лига Европа | К1 | 🏟️ | Newcastle Unite
+ d
+DESCRIPTION:Почеток: 19:00 (Europe/Madrid) · Лига Европа 
+ на УЕФА\nСтадион: Estádio dos Barreiros\, Funchal
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20120920-maritimo-newcastle-united@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20120920T170000Z
+DTEND:20120920T184500Z
+SUMMARY:Marítimo 0-0 Newcastle United
+DESCRIPTION:Лига Европа на УЕФА
+LOCATION:Estádio dos Barreiros\, Funchal
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20121004-club-brugge-kv-maritimo-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20121004
+DTEND;VALUE=DATE:20121005
+SUMMARY:MARÍTIMO | Лига Европа | К2 | ✈️ | Club Brugge KV 
+ 🇧🇪
+DESCRIPTION:Почеток: 21:05 (Europe/Madrid) · Лига Европа 
+ на УЕФА\nСтадион: Jan Breydel Stadium\, Bruges
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20121004-club-brugge-kv-maritimo@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20121004T190500Z
+DTEND:20121004T205000Z
+SUMMARY:Club Brugge KV 2-0 Marítimo
+DESCRIPTION:Лига Европа на УЕФА
+LOCATION:Jan Breydel Stadium\, Bruges
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20121021-maritimo-oliveirense-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20121021
+DTEND;VALUE=DATE:20121022
+SUMMARY:MARÍTIMO | Таса де Португал | Трето коло | 
+ 🏟️ | Oliveirense 🇵🇹
+DESCRIPTION:Почеток: 17:00 (Europe/Madrid) · Таса де Порт
+ угал\nСтадион: Estádio dos Barreiros\, Funchal\, Madeira
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20121021-maritimo-oliveirense@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20121021T150000Z
+DTEND:20121021T164500Z
+SUMMARY:Maritimo 2-1 Oliveirense
+DESCRIPTION:Таса де Португал
+LOCATION:Estádio dos Barreiros\, Funchal\, Madeira
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20121025-maritimo-bordeaux-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20121025
+DTEND;VALUE=DATE:20121026
+SUMMARY:MARÍTIMO | Лига Европа | К3 | 🏟️ | Bordeaux
+DESCRIPTION:Почеток: 21:05 (Europe/Madrid) · Лига Европа 
+ на УЕФА\nСтадион: Estádio dos Barreiros\, Funchal
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20121025-maritimo-bordeaux@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20121025T190500Z
+DTEND:20121025T205000Z
+SUMMARY:Marítimo 1-1 Bordeaux
+DESCRIPTION:Лига Европа на УЕФА
+LOCATION:Estádio dos Barreiros\, Funchal
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20121108-bordeaux-maritimo-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20121108
+DTEND;VALUE=DATE:20121109
+SUMMARY:MARÍTIMO | Лига Европа | К4 | ✈️ | Bordeaux
+DESCRIPTION:Почеток: 19:00 (Europe/Madrid) · Лига Европа 
+ на УЕФА\nСтадион: Stade Chaban-Delmas\, Bordeaux
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20121108-bordeaux-maritimo@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20121108T180000Z
+DTEND:20121108T194500Z
+SUMMARY:Bordeaux 1-0 Marítimo
+DESCRIPTION:Лига Европа на УЕФА
+LOCATION:Stade Chaban-Delmas\, Bordeaux
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20121117-aguiar-da-beira-maritimo-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20121117
+DTEND;VALUE=DATE:20121118
+SUMMARY:MARÍTIMO | Таса де Португал | Четврто кол
+ о | ✈️ | Aguiar da Beira 🇵🇹
+DESCRIPTION:Почеток: 16:00 (Europe/Madrid) · Таса де Порт
+ угал\nСтадион: Estádio Municipal de Aguiar da Beira\, Aguiar d
+ a Beira
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20121117-aguiar-da-beira-maritimo@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20121117T150000Z
+DTEND:20121117T164500Z
+SUMMARY:Aguiar da Beira 0-3 Maritimo
+DESCRIPTION:Таса де Португал
+LOCATION:Estádio Municipal de Aguiar da Beira\, Aguiar da Beira
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20121122-newcastle-united-maritimo-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20121122
+DTEND;VALUE=DATE:20121123
+SUMMARY:MARÍTIMO | Лига Европа | К5 | ✈️ | Newcastle United
+DESCRIPTION:Почеток: 21:05 (Europe/Madrid) · Лига Европа 
+ на УЕФА\nСтадион: St James' Park\, Newcastle upon Tyne
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20121122-newcastle-united-maritimo@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20121122T200500Z
+DTEND:20121122T215000Z
+SUMMARY:Newcastle United 1-1 Marítimo
+DESCRIPTION:Лига Европа на УЕФА
+LOCATION:St James' Park\, Newcastle upon Tyne
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20121202-maritimo-vitoria-guimaraes-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20121202
+DTEND;VALUE=DATE:20121203
+SUMMARY:MARÍTIMO | Таса де Португал | Петто коло | 
+ 🏟️ | Vitoria Guimaraes 🇵🇹
+DESCRIPTION:Почеток: 20:15 (Europe/Madrid) · Таса де Порт
+ угал\nСтадион: Estádio dos Barreiros\, Funchal\, Madeira
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20121202-maritimo-vitoria-guimaraes@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20121202T191500Z
+DTEND:20121202T210000Z
+SUMMARY:Maritimo 1-1 Vitoria Guimaraes
+DESCRIPTION:Таса де Португал\nVitoria Guimaraes won 5–4 on 
+ penalties.
+LOCATION:Estádio dos Barreiros\, Funchal\, Madeira
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20121206-maritimo-club-brugge-kv-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20121206
+DTEND;VALUE=DATE:20121207
+SUMMARY:MARÍTIMO | Лига Европа | К6 | 🏟️ | Club Brugge KV 
+ 🇧🇪
+DESCRIPTION:Почеток: 19:00 (Europe/Madrid) · Лига Европа 
+ на УЕФА\nСтадион: Estádio dos Barreiros\, Funchal
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20121206-maritimo-club-brugge-kv@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20121206T180000Z
+DTEND:20121206T194500Z
+SUMMARY:Marítimo 2-1 Club Brugge KV
+DESCRIPTION:Лига Европа на УЕФА
+LOCATION:Estádio dos Barreiros\, Funchal
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20181021-moura-maritimo-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20181021
+DTEND;VALUE=DATE:20181022
+SUMMARY:MARÍTIMO | Таса де Португал | Трето коло | 
+ ✈️ | Moura 🇵🇹
+DESCRIPTION:Почеток: 16:00 (Europe/Madrid) · Таса де Порт
+ угал\nСтадион: Estádio do Moura Atlético Clube\, Moura
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20181021-moura-maritimo@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20181021T140000Z
+DTEND:20181021T154500Z
+SUMMARY:Moura 0-0 Maritimo
+DESCRIPTION:Таса де Португал\nMaritimo won 4–3 on penalties
+ .
+LOCATION:Estádio do Moura Atlético Clube\, Moura
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20181125-maritimo-feirense-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20181125
+DTEND;VALUE=DATE:20181126
+SUMMARY:MARÍTIMO | Таса де Португал | Четврто кол
+ о | 🏟️ | Feirense 🇵🇹
+DESCRIPTION:Почеток: 17:00 (Europe/Madrid) · Таса де Порт
+ угал\nСтадион: Estádio do Marítimo\, Funchal
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20181125-maritimo-feirense@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20181125T160000Z
+DTEND:20181125T174500Z
+SUMMARY:Maritimo 0-3 Feirense
+DESCRIPTION:Таса де Португал
+LOCATION:Estádio do Marítimo\, Funchal
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20191020-beira-mar-maritimo-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20191020
+DTEND;VALUE=DATE:20191021
+SUMMARY:MARÍTIMO | Таса де Португал | Трето коло | 
+ ✈️ | Beira-Mar 🇵🇹
+DESCRIPTION:Почеток: 18:00 (Europe/Madrid) · Таса де Порт
+ угал\nСтадион: Estádio Municipal de Aveiro\, Aveiro
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20191020-beira-mar-maritimo@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20191020T160000Z
+DTEND:20191020T174500Z
+SUMMARY:Beira-Mar 2-2 Maritimo
+DESCRIPTION:Таса де Португал\nBeira-Mar won 5–4 on penaltie
+ s.
+LOCATION:Estádio Municipal de Aveiro\, Aveiro
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20201123-penafiel-maritimo-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20201123
+DTEND;VALUE=DATE:20201124
+SUMMARY:MARÍTIMO | Таса де Португал | Трето коло | 
+ ✈️ | Penafiel 🇵🇹
+DESCRIPTION:Почеток: 15:00 (Europe/Madrid) · Таса де Порт
+ угал\nСтадион: Estádio Municipal 25 de Abril\, Penafiel
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20201123-penafiel-maritimo@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20201123T140000Z
+DTEND:20201123T154500Z
+SUMMARY:Penafiel 2-3 Maritimo
+DESCRIPTION:Таса де Португал
+LOCATION:Estádio Municipal 25 de Abril\, Penafiel
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20201223-maritimo-salgueiros-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20201223
+DTEND;VALUE=DATE:20201224
+SUMMARY:MARÍTIMO | Таса де Португал | Четврто кол
+ о | 🏟️ | Salgueiros 🇵🇹
+DESCRIPTION:Почеток: 12:00 (Europe/Madrid) · Таса де Порт
+ угал\nСтадион: Estádio do Marítimo\, Funchal
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20201223-maritimo-salgueiros@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20201223T110000Z
+DTEND:20201223T124500Z
+SUMMARY:Maritimo 2-1 Salgueiros
+DESCRIPTION:Таса де Португал
+LOCATION:Estádio do Marítimo\, Funchal
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20210111-maritimo-sporting-portugal-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20210111
+DTEND;VALUE=DATE:20210112
+SUMMARY:MARÍTIMO | Таса де Португал | Петто коло | 
+ 🏟️ | Sporting Portugal 🇵🇹
+DESCRIPTION:Почеток: 22:15 (Europe/Madrid) · Таса де Порт
+ угал\nСтадион: Estádio do Marítimo\, Funchal
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20210111-maritimo-sporting-portugal@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20210111T211500Z
+DTEND:20210111T230000Z
+SUMMARY:Maritimo 2-0 Sporting Portugal
+DESCRIPTION:Таса де Португал
+LOCATION:Estádio do Marítimo\, Funchal
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20210127-maritimo-estoril-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20210127
+DTEND;VALUE=DATE:20210128
+SUMMARY:MARÍTIMO | Таса де Португал | Четвртфинал
+ иња | 🏟️ | Estoril 🇵🇹
+DESCRIPTION:Почеток: 21:15 (Europe/Madrid) · Таса де Порт
+ угал\nСтадион: Estádio do Marítimo\, Funchal
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20210127-maritimo-estoril@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20210127T201500Z
+DTEND:20210127T220000Z
+SUMMARY:Maritimo 1-3 Estoril
+DESCRIPTION:Таса де Португал
+LOCATION:Estádio do Marítimo\, Funchal
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20211017-varzim-maritimo-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20211017
+DTEND;VALUE=DATE:20211018
+SUMMARY:MARÍTIMO | Таса де Португал | Трето коло | 
+ ✈️ | Varzim 🇵🇹
+DESCRIPTION:Почеток: 12:00 (Europe/Madrid) · Таса де Порт
+ угал\nСтадион: Estádio do Varzim Sport Club\, Póvoa de Varzim
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20211017-varzim-maritimo@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20211017T100000Z
+DTEND:20211017T114500Z
+SUMMARY:Varzim 2-2 Maritimo
+DESCRIPTION:Таса де Португал\nVarzim won 3–2 on penalties.
+LOCATION:Estádio do Varzim Sport Club\, Póvoa de Varzim
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20221015-mafra-maritimo-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20221015
+DTEND;VALUE=DATE:20221016
+SUMMARY:MARÍTIMO | Таса де Португал | Трето коло | 
+ ✈️ | Mafra 🇵🇹
+DESCRIPTION:Почеток: 16:00 (Europe/Madrid) · Таса де Порт
+ угал\nСтадион: Estádio Municipal de Mafra\, Mafra
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20221015-mafra-maritimo@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20221015T140000Z
+DTEND:20221015T154500Z
+SUMMARY:Mafra 4-2 Maritimo
+DESCRIPTION:Таса де Португал
+LOCATION:Estádio Municipal de Mafra\, Mafra
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20240921-pevidem-maritimo-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20240921
+DTEND;VALUE=DATE:20240922
+SUMMARY:MARÍTIMO | Таса де Португал | Второ коло | 
+ ✈️ | Pevidém 🇵🇹
+DESCRIPTION:Таса де Португал
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20240921-pevidem-maritimo@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20240921
+DTEND;VALUE=DATE:20240922
+SUMMARY:Pevidém 2-1 Maritimo
+DESCRIPTION:Таса де Португал\nПо продолженијат
+ а.
+END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20260808-maritimo-casa-pia-dia@sportcal
-DTSTAMP:20261215T142614Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260808
 DTEND;VALUE=DATE:20260809
 SUMMARY:MARÍTIMO | Примеира лига | К1 | 🏟️ | Casa Pia 
@@ -19,7 +380,7 @@ DESCRIPTION:Почеток: 16:30 (Europe/Madrid) · Примеира ли
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20260808-maritimo-casa-pia@sportcal
-DTSTAMP:20261215T142614Z
+DTSTAMP:20261215T182745Z
 DTSTART:20260808T143000Z
 DTEND:20260808T161500Z
 SUMMARY:Maritimo 1-0 Casa Pia
@@ -28,7 +389,7 @@ LOCATION:Estádio do Marítimo\, Funchal
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20260816-fc-famalicao-maritimo-dia@sportcal
-DTSTAMP:20261215T142614Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260816
 DTEND;VALUE=DATE:20260817
 SUMMARY:MARÍTIMO | Примеира лига | К2 | ✈️ | FC Famalicã
@@ -39,7 +400,7 @@ DESCRIPTION:Почеток: 21:30 (Europe/Madrid) · Примеира ли
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20260816-fc-famalicao-maritimo@sportcal
-DTSTAMP:20261215T142614Z
+DTSTAMP:20261215T182745Z
 DTSTART:20260816T193000Z
 DTEND:20260816T211500Z
 SUMMARY:FC Famalicão 1-2 Maritimo
@@ -48,7 +409,7 @@ LOCATION:Estádio Municipal de Famalicão\, Vila Nova de Famalicão
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20260822-maritimo-academico-viseu-dia@sportcal
-DTSTAMP:20261215T142614Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260822
 DTEND;VALUE=DATE:20260823
 SUMMARY:MARÍTIMO | Примеира лига | К3 | 🏟️ | Academico V
@@ -58,7 +419,7 @@ DESCRIPTION:Почеток: 16:30 (Europe/Madrid) · Примеира ли
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20260822-maritimo-academico-viseu@sportcal
-DTSTAMP:20261215T142614Z
+DTSTAMP:20261215T182745Z
 DTSTART:20260822T143000Z
 DTEND:20260822T161500Z
 SUMMARY:Maritimo 2-2 Academico Viseu
@@ -67,7 +428,7 @@ LOCATION:Estádio do Marítimo\, Funchal
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20260829-fc-arouca-maritimo-dia@sportcal
-DTSTAMP:20261215T142614Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260829
 DTEND;VALUE=DATE:20260830
 SUMMARY:MARÍTIMO | Примеира лига | К4 | ✈️ | FC Arouca 
@@ -77,7 +438,7 @@ DESCRIPTION:Почеток: 16:30 (Europe/Madrid) · Примеира ли
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20260829-fc-arouca-maritimo@sportcal
-DTSTAMP:20261215T142614Z
+DTSTAMP:20261215T182745Z
 DTSTART:20260829T143000Z
 DTEND:20260829T161500Z
 SUMMARY:FC Arouca 2-1 Maritimo
@@ -86,7 +447,7 @@ LOCATION:Estádio Municipal de Arouca\, Arouca
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20260905-maritimo-benfica-dia@sportcal
-DTSTAMP:20261215T142614Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260905
 DTEND;VALUE=DATE:20260906
 SUMMARY:MARÍTIMO | Примеира лига | К5 | 🏟️ | Benfica 
@@ -96,7 +457,7 @@ DESCRIPTION:Почеток: 19:00 (Europe/Madrid) · Примеира ли
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20260905-maritimo-benfica@sportcal
-DTSTAMP:20261215T142614Z
+DTSTAMP:20261215T182745Z
 DTSTART:20260905T170000Z
 DTEND:20260905T184500Z
 SUMMARY:Maritimo 0-3 Benfica
@@ -105,7 +466,7 @@ LOCATION:Estádio do Marítimo\, Funchal
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20260914-moreirense-maritimo-dia@sportcal
-DTSTAMP:20261215T142614Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260914
 DTEND;VALUE=DATE:20260915
 SUMMARY:MARÍTIMO | Примеира лига | К6 | ✈️ | Moreirense 
@@ -116,7 +477,7 @@ DESCRIPTION:Почеток: 21:15 (Europe/Madrid) · Примеира ли
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20260914-moreirense-maritimo@sportcal
-DTSTAMP:20261215T142614Z
+DTSTAMP:20261215T182745Z
 DTSTART:20260914T191500Z
 DTEND:20260914T210000Z
 SUMMARY:Moreirense 3-1 Maritimo
@@ -126,7 +487,7 @@ LOCATION:Estádio Comendador Joaquim de Almeida Freitas\, Moreira de Cóneg
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20260919-gil-vicente-maritimo-dia@sportcal
-DTSTAMP:20261215T142614Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260919
 DTEND;VALUE=DATE:20260920
 SUMMARY:MARÍTIMO | Примеира лига | К7 | ✈️ | Gil Vicente 
@@ -136,7 +497,7 @@ DESCRIPTION:Почеток: 16:30 (Europe/Madrid) · Примеира ли
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20260919-gil-vicente-maritimo@sportcal
-DTSTAMP:20261215T142614Z
+DTSTAMP:20261215T182745Z
 DTSTART:20260919T143000Z
 DTEND:20260919T161500Z
 SUMMARY:Gil Vicente 1-1 Maritimo
@@ -145,7 +506,7 @@ LOCATION:Estádio Cidade de Barcelos\, Barcelos
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20261010-maritimo-fc-porto-dia@sportcal
-DTSTAMP:20261215T142614Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261010
 DTEND;VALUE=DATE:20261011
 SUMMARY:MARÍTIMO | Примеира лига | К8 | 🏟️ | FC Porto 
@@ -155,7 +516,7 @@ DESCRIPTION:Почеток: 19:00 (Europe/Madrid) · Примеира ли
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20261010-maritimo-fc-porto@sportcal
-DTSTAMP:20261215T142614Z
+DTSTAMP:20261215T182745Z
 DTSTART:20261010T170000Z
 DTEND:20261010T184500Z
 SUMMARY:Maritimo 1-2 FC Porto
@@ -164,7 +525,7 @@ LOCATION:Estádio do Marítimo\, Funchal
 END:VEVENT
 BEGIN:VEVENT
 UID:tacadeportugal-20261018-alcochetense-maritimo-dia@sportcal
-DTSTAMP:20261215T142614Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261018
 DTEND;VALUE=DATE:20261019
 SUMMARY:MARÍTIMO | Таса де Португал | Трето коло | 
@@ -174,7 +535,7 @@ DESCRIPTION:Таса де Португал\nСтадион: Estádio Antón
 END:VEVENT
 BEGIN:VEVENT
 UID:tacadeportugal-20261018-alcochetense-maritimo@sportcal
-DTSTAMP:20261215T142614Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261018
 DTEND;VALUE=DATE:20261019
 SUMMARY:Alcochetense 1-2 Maritimo
@@ -183,7 +544,7 @@ LOCATION:Estádio António Almeida Correia Alcochete
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20261023-vitoria-guimaraes-maritimo-dia@sportcal
-DTSTAMP:20261215T142614Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261023
 DTEND;VALUE=DATE:20261024
 SUMMARY:MARÍTIMO | Примеира лига | К9 | ✈️ | Vitoria Guim
@@ -193,7 +554,7 @@ DESCRIPTION:Почеток: 21:45 (Europe/Madrid) · Примеира ли
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20261023-vitoria-guimaraes-maritimo@sportcal
-DTSTAMP:20261215T142614Z
+DTSTAMP:20261215T182745Z
 DTSTART:20261023T194500Z
 DTEND:20261023T213000Z
 SUMMARY:Vitoria Guimaraes 5-0 Maritimo
@@ -202,7 +563,7 @@ LOCATION:Estádio D. Afonso Henriques\, Guimarães
 END:VEVENT
 BEGIN:VEVENT
 UID:tacadaliga-20261027-sporting-cp-maritimo-dia@sportcal
-DTSTAMP:20261215T142614Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261027
 DTEND;VALUE=DATE:20261028
 SUMMARY:MARÍTIMO | Таса да Лига | Четвртфиналиња |
@@ -212,7 +573,7 @@ DESCRIPTION:Почеток: 21:15 (Europe/Madrid) · Таса да Лига
 END:VEVENT
 BEGIN:VEVENT
 UID:tacadaliga-20261027-sporting-cp-maritimo@sportcal
-DTSTAMP:20261215T142614Z
+DTSTAMP:20261215T182745Z
 DTSTART:20261027T201500Z
 DTEND:20261027T220000Z
 SUMMARY:Sporting CP 2-1 Marítimo
@@ -221,7 +582,7 @@ LOCATION:Estádio de Alvalade\, Lisbon
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20261101-maritimo-santa-clara-dia@sportcal
-DTSTAMP:20261215T142614Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261101
 DTEND;VALUE=DATE:20261102
 SUMMARY:MARÍTIMO | Примеира лига | К10 | 🏟️ | Santa Clar
@@ -231,7 +592,7 @@ DESCRIPTION:Почеток: 19:00 (Europe/Madrid) · Примеира ли
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20261101-maritimo-santa-clara@sportcal
-DTSTAMP:20261215T142614Z
+DTSTAMP:20261215T182745Z
 DTSTART:20261101T180000Z
 DTEND:20261101T194500Z
 SUMMARY:Maritimo 0-2 Santa Clara
@@ -240,7 +601,7 @@ LOCATION:Estádio do Marítimo\, Funchal
 END:VEVENT
 BEGIN:VEVENT
 UID:tacadeportugal-20261121-maritimo-chaves-dia@sportcal
-DTSTAMP:20261215T142614Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261121
 DTEND;VALUE=DATE:20261122
 SUMMARY:MARÍTIMO | Таса де Португал | Четврто кол
@@ -250,7 +611,7 @@ DESCRIPTION:Таса де Португал\nСтадион: Estádio do Mar
 END:VEVENT
 BEGIN:VEVENT
 UID:tacadeportugal-20261121-maritimo-chaves@sportcal
-DTSTAMP:20261215T142614Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261121
 DTEND;VALUE=DATE:20261122
 SUMMARY:Maritimo 0-0 Chaves
@@ -260,7 +621,7 @@ LOCATION:Estádio do Marítimo
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20261127-maritimo-cd-nacional-dia@sportcal
-DTSTAMP:20261215T142614Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261127
 DTEND;VALUE=DATE:20261128
 SUMMARY:MARÍTIMO | Примеира лига | К12 | 🏟️ | CD Naciona
@@ -270,7 +631,7 @@ DESCRIPTION:Почеток: 21:15 (Europe/Madrid) · Примеира ли
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20261127-maritimo-cd-nacional@sportcal
-DTSTAMP:20261215T142614Z
+DTSTAMP:20261215T182745Z
 DTSTART:20261127T201500Z
 DTEND:20261127T220000Z
 SUMMARY:Maritimo 1-2 CD Nacional
@@ -279,7 +640,7 @@ LOCATION:Estádio do Marítimo\, Funchal
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20261206-sporting-portugal-maritimo-dia@sportcal
-DTSTAMP:20261215T142614Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:MARÍTIMO | Примеира лига | К13 | ✈️ | Sporting Po
@@ -289,7 +650,7 @@ DESCRIPTION:Почеток: 21:15 (Europe/Madrid) · Примеира ли
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20261206-sporting-portugal-maritimo@sportcal
-DTSTAMP:20261215T142614Z
+DTSTAMP:20261215T182745Z
 DTSTART:20261204T201500Z
 DTEND:20261204T220000Z
 SUMMARY:Sporting Portugal 3-2 Maritimo
@@ -298,7 +659,7 @@ LOCATION:Estádio José Alvalade\, Lisbon
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20261213-maritimo-rio-ave-dia@sportcal
-DTSTAMP:20261215T142614Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:MARÍTIMO | Примеира лига | К14 | 🏟️ | Rio Ave 
@@ -308,7 +669,7 @@ DESCRIPTION:Почеток: 19:00 (Europe/Madrid) · Примеира ли
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20261213-maritimo-rio-ave@sportcal
-DTSTAMP:20261215T142614Z
+DTSTAMP:20261215T182745Z
 DTSTART:20261212T180000Z
 DTEND:20261212T194500Z
 SUMMARY:Maritimo 1-2 Rio Ave
@@ -317,7 +678,7 @@ LOCATION:Estádio do Marítimo\, Funchal
 END:VEVENT
 BEGIN:VEVENT
 UID:tacadeportugal-20261216-maritimo-lusitania-de-lourosa-dia@sportcal
-DTSTAMP:20261215T142614Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:MARÍTIMO | Таса де Португал | Петто коло | 
@@ -327,7 +688,7 @@ DESCRIPTION:Време што чека потврда · Таса де По
 END:VEVENT
 BEGIN:VEVENT
 UID:tacadeportugal-20261216-maritimo-lusitania-de-lourosa@sportcal
-DTSTAMP:20261215T142614Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:Maritimo - Lusitânia de Lourosa · TBD
@@ -338,7 +699,7 @@ LOCATION:Estádio do Marítimo
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20261220-estrela-maritimo-dia@sportcal
-DTSTAMP:20261215T142614Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:MARÍTIMO | Примеира лига | К15 | ✈️ | Estrela 
@@ -348,7 +709,7 @@ DESCRIPTION:Почеток: 19:00 (Europe/Madrid) · Примеира ли
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20261220-estrela-maritimo@sportcal
-DTSTAMP:20261215T142614Z
+DTSTAMP:20261215T182745Z
 DTSTART:20261220T180000Z
 DTEND:20261220T194500Z
 SUMMARY:Estrela - Maritimo
@@ -357,7 +718,7 @@ LOCATION:Estádio José Gomes\, Amadora
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20261227-maritimo-sporting-braga-dia@sportcal
-DTSTAMP:20261215T142614Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:MARÍTIMO | Примеира лига | К16 | 🏟️ | Sporting B
@@ -367,7 +728,7 @@ DESCRIPTION:Почеток: 19:00 (Europe/Madrid) · Примеира ли
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20261227-maritimo-sporting-braga@sportcal
-DTSTAMP:20261215T142614Z
+DTSTAMP:20261215T182745Z
 DTSTART:20261228T180000Z
 DTEND:20261228T194500Z
 SUMMARY:Maritimo - Sporting Braga
@@ -376,7 +737,7 @@ LOCATION:Estádio do Marítimo\, Funchal
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20270110-alverca-maritimo-dia@sportcal
-DTSTAMP:20261215T142614Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:MARÍTIMO | Примеира лига | К17 | ✈️ | Alverca 
@@ -386,7 +747,7 @@ DESCRIPTION:Време што чека потврда · Примеира
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20270110-alverca-maritimo@sportcal
-DTSTAMP:20261215T142614Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:Alverca - Maritimo · TBD
@@ -396,7 +757,7 @@ LOCATION:Complexo Desportivo FC Alverca\, Alverca do Ribatejo
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20270117-casa-pia-maritimo-dia@sportcal
-DTSTAMP:20261215T142614Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 SUMMARY:MARÍTIMO | Примеира лига | К18 | ✈️ | Casa Pia 
@@ -406,7 +767,7 @@ DESCRIPTION:Време што чека потврда · Примеира
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20270117-casa-pia-maritimo@sportcal
-DTSTAMP:20261215T142614Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 SUMMARY:Casa Pia - Maritimo · TBD
@@ -416,7 +777,7 @@ LOCATION:Estádio Municipal de Rio Maior\, Lisbon
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20270124-maritimo-fc-famalicao-dia@sportcal
-DTSTAMP:20261215T142614Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
 SUMMARY:MARÍTIMO | Примеира лига | К19 | 🏟️ | FC Famalic
@@ -426,7 +787,7 @@ DESCRIPTION:Време што чека потврда · Примеира
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20270124-maritimo-fc-famalicao@sportcal
-DTSTAMP:20261215T142614Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
 SUMMARY:Maritimo - FC Famalicão · TBD
@@ -436,7 +797,7 @@ LOCATION:Estádio do Marítimo\, Funchal
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20270131-academico-viseu-maritimo-dia@sportcal
-DTSTAMP:20261215T142614Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:MARÍTIMO | Примеира лига | К20 | ✈️ | Academico V
@@ -446,7 +807,7 @@ DESCRIPTION:Време што чека потврда · Примеира
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20270131-academico-viseu-maritimo@sportcal
-DTSTAMP:20261215T142614Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:Academico Viseu - Maritimo · TBD
@@ -456,7 +817,7 @@ LOCATION:Estádio Municipal do Fontelo\, Viseu
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20270207-maritimo-fc-arouca-dia@sportcal
-DTSTAMP:20261215T142614Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
 SUMMARY:MARÍTIMO | Примеира лига | К21 | 🏟️ | FC Arouca 
@@ -466,7 +827,7 @@ DESCRIPTION:Време што чека потврда · Примеира
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20270207-maritimo-fc-arouca@sportcal
-DTSTAMP:20261215T142614Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
 SUMMARY:Maritimo - FC Arouca · TBD
@@ -476,7 +837,7 @@ LOCATION:Estádio do Marítimo\, Funchal
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20270214-benfica-maritimo-dia@sportcal
-DTSTAMP:20261215T142614Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
 SUMMARY:MARÍTIMO | Примеира лига | К22 | ✈️ | Benfica 
@@ -486,7 +847,7 @@ DESCRIPTION:Време што чека потврда · Примеира
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20270214-benfica-maritimo@sportcal
-DTSTAMP:20261215T142614Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
 SUMMARY:Benfica - Maritimo · TBD
@@ -496,7 +857,7 @@ LOCATION:Estádio da Luz\, Lisbon
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20270221-maritimo-moreirense-dia@sportcal
-DTSTAMP:20261215T142614Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270221
 DTEND;VALUE=DATE:20270222
 SUMMARY:MARÍTIMO | Примеира лига | К23 | 🏟️ | Moreirense
@@ -506,7 +867,7 @@ DESCRIPTION:Време што чека потврда · Примеира
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20270221-maritimo-moreirense@sportcal
-DTSTAMP:20261215T142614Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270221
 DTEND;VALUE=DATE:20270222
 SUMMARY:Maritimo - Moreirense · TBD
@@ -516,7 +877,7 @@ LOCATION:Estádio do Marítimo\, Funchal
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20270228-maritimo-gil-vicente-dia@sportcal
-DTSTAMP:20261215T142614Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:MARÍTIMO | Примеира лига | К24 | 🏟️ | Gil Vicent
@@ -526,7 +887,7 @@ DESCRIPTION:Време што чека потврда · Примеира
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20270228-maritimo-gil-vicente@sportcal
-DTSTAMP:20261215T142614Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:Maritimo - Gil Vicente · TBD
@@ -536,7 +897,7 @@ LOCATION:Estádio do Marítimo\, Funchal
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20270307-fc-porto-maritimo-dia@sportcal
-DTSTAMP:20261215T142614Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270308
 SUMMARY:MARÍTIMO | Примеира лига | К25 | ✈️ | FC Porto 
@@ -546,7 +907,7 @@ DESCRIPTION:Време што чека потврда · Примеира
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20270307-fc-porto-maritimo@sportcal
-DTSTAMP:20261215T142614Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270308
 SUMMARY:FC Porto - Maritimo · TBD
@@ -556,7 +917,7 @@ LOCATION:Estádio do Dragão\, Porto
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20270314-maritimo-vitoria-guimaraes-dia@sportcal
-DTSTAMP:20261215T142614Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
 SUMMARY:MARÍTIMO | Примеира лига | К26 | 🏟️ | Vitoria Gu
@@ -566,7 +927,7 @@ DESCRIPTION:Време што чека потврда · Примеира
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20270314-maritimo-vitoria-guimaraes@sportcal
-DTSTAMP:20261215T142614Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
 SUMMARY:Maritimo - Vitoria Guimaraes · TBD
@@ -576,7 +937,7 @@ LOCATION:Estádio do Marítimo\, Funchal
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20270321-santa-clara-maritimo-dia@sportcal
-DTSTAMP:20261215T142614Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270321
 DTEND;VALUE=DATE:20270322
 SUMMARY:MARÍTIMO | Примеира лига | К27 | ✈️ | Santa Clara
@@ -586,7 +947,7 @@ DESCRIPTION:Време што чека потврда · Примеира
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20270321-santa-clara-maritimo@sportcal
-DTSTAMP:20261215T142614Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270321
 DTEND;VALUE=DATE:20270322
 SUMMARY:Santa Clara - Maritimo · TBD
@@ -596,7 +957,7 @@ LOCATION:Estádio de São Miguel\, Ponta Delgada
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20270404-maritimo-estoril-dia@sportcal
-DTSTAMP:20261215T142614Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270404
 DTEND;VALUE=DATE:20270405
 SUMMARY:MARÍTIMO | Примеира лига | К28 | 🏟️ | Estoril 
@@ -606,7 +967,7 @@ DESCRIPTION:Време што чека потврда · Примеира
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20270404-maritimo-estoril@sportcal
-DTSTAMP:20261215T142614Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270404
 DTEND;VALUE=DATE:20270405
 SUMMARY:Maritimo - Estoril · TBD
@@ -616,7 +977,7 @@ LOCATION:Estádio do Marítimo\, Funchal
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20270411-cd-nacional-maritimo-dia@sportcal
-DTSTAMP:20261215T142614Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270411
 DTEND;VALUE=DATE:20270412
 SUMMARY:MARÍTIMO | Примеира лига | К29 | ✈️ | CD Nacional
@@ -626,7 +987,7 @@ DESCRIPTION:Време што чека потврда · Примеира
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20270411-cd-nacional-maritimo@sportcal
-DTSTAMP:20261215T142614Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270411
 DTEND;VALUE=DATE:20270412
 SUMMARY:CD Nacional - Maritimo · TBD
@@ -636,7 +997,7 @@ LOCATION:Estádio da Madeira\, Funchal
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20270418-maritimo-sporting-portugal-dia@sportcal
-DTSTAMP:20261215T142614Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270418
 DTEND;VALUE=DATE:20270419
 SUMMARY:MARÍTIMO | Примеира лига | К30 | 🏟️ | Sporting P
@@ -646,7 +1007,7 @@ DESCRIPTION:Време што чека потврда · Примеира
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20270418-maritimo-sporting-portugal@sportcal
-DTSTAMP:20261215T142614Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270418
 DTEND;VALUE=DATE:20270419
 SUMMARY:Maritimo - Sporting Portugal · TBD
@@ -656,7 +1017,7 @@ LOCATION:Estádio do Marítimo\, Funchal
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20270425-rio-ave-maritimo-dia@sportcal
-DTSTAMP:20261215T142614Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270425
 DTEND;VALUE=DATE:20270426
 SUMMARY:MARÍTIMO | Примеира лига | К31 | ✈️ | Rio Ave 
@@ -666,7 +1027,7 @@ DESCRIPTION:Време што чека потврда · Примеира
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20270425-rio-ave-maritimo@sportcal
-DTSTAMP:20261215T142614Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270425
 DTEND;VALUE=DATE:20270426
 SUMMARY:Rio Ave - Maritimo · TBD
@@ -676,7 +1037,7 @@ LOCATION:Estádio dos Arcos\, Vila do Conde
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20270502-maritimo-estrela-dia@sportcal
-DTSTAMP:20261215T142614Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270502
 DTEND;VALUE=DATE:20270503
 SUMMARY:MARÍTIMO | Примеира лига | К32 | 🏟️ | Estrela 
@@ -686,7 +1047,7 @@ DESCRIPTION:Време што чека потврда · Примеира
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20270502-maritimo-estrela@sportcal
-DTSTAMP:20261215T142614Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270502
 DTEND;VALUE=DATE:20270503
 SUMMARY:Maritimo - Estrela · TBD
@@ -696,7 +1057,7 @@ LOCATION:Estádio do Marítimo\, Funchal
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20270509-sporting-braga-maritimo-dia@sportcal
-DTSTAMP:20261215T142614Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270509
 DTEND;VALUE=DATE:20270510
 SUMMARY:MARÍTIMO | Примеира лига | К33 | ✈️ | Sporting Br
@@ -706,7 +1067,7 @@ DESCRIPTION:Време што чека потврда · Примеира
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20270509-sporting-braga-maritimo@sportcal
-DTSTAMP:20261215T142614Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270509
 DTEND;VALUE=DATE:20270510
 SUMMARY:Sporting Braga - Maritimo · TBD
@@ -716,7 +1077,7 @@ LOCATION:Estádio Municipal de Braga\, Braga
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20270516-maritimo-alverca-dia@sportcal
-DTSTAMP:20261215T142614Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270516
 DTEND;VALUE=DATE:20270517
 SUMMARY:MARÍTIMO | Примеира лига | К34 | 🏟️ | Alverca 
@@ -726,7 +1087,7 @@ DESCRIPTION:Време што чека потврда · Примеира
 END:VEVENT
 BEGIN:VEVENT
 UID:primeira-20270516-maritimo-alverca@sportcal
-DTSTAMP:20261215T142614Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270516
 DTEND;VALUE=DATE:20270517
 SUMMARY:Maritimo - Alverca · TBD

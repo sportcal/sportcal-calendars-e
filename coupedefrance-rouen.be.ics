@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Rouen · Куп дэ Франс
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:coupedefrance-20241220-rouen-lille-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20241220
+DTEND;VALUE=DATE:20241221
+SUMMARY:ROUEN | Куп дэ Франс | 1/32 фіналу - Група B |
+  🏟️ | Lille 🇫🇷
+DESCRIPTION:Пачатак: 21:00 (Europe/Madrid) · Куп дэ Франс
+ \nСтадыён: Stade Robert Diochon\, Le Petit-Quevilly
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20241220-rouen-lille@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20241220T200000Z
+DTEND:20241220T214500Z
+SUMMARY:Rouen 0-1 Lille
+DESCRIPTION:Куп дэ Франс
+LOCATION:Stade Robert Diochon\, Le Petit-Quevilly
+END:VEVENT
+END:VCALENDAR

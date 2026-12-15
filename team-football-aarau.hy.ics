@@ -3,193 +3,666 @@ VERSION:2.0
 PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Aarau · Totes les competicions
-X-WR-CALDESC:Totes les competicions: Challenge League\, Swiss Cup.
-X-SPORTCAL-COMBINED:challengech,swisscup
+X-WR-CALNAME:FC Aarau · Totes les competicions
+X-WR-CALDESC:Totes les competicions: Swiss Cup\, Swiss Super League.
+X-SPORTCAL-COMBINED:swisscup,swisssl
 BEGIN:VEVENT
-UID:challengech-20260724-etoile-carouge-aarau-dia@sportcal
-DTSTAMP:20261213T133913Z
-DTSTART;VALUE=DATE:20260724
-DTEND;VALUE=DATE:20260725
-SUMMARY:AARAU | Challenge League | Տ1 | ✈️ | Étoile Carouge 🇨🇭
-DESCRIPTION:Սկիզբ: 20:15 (Europe/Madrid) · Swiss Challenge League\nՄ
- արզադաշտ: Stade de la Fontenette
+UID:swisssl-20140719-fc-aarau-fc-basel-1893-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20140719
+DTEND;VALUE=DATE:20140720
+SUMMARY:FC AARAU | Շվեյցարիայի Սուպեր լիգա | Տ1 | 
+ 🏟️ | FC Basel 1893 🇨🇭
+DESCRIPTION:Սկիզբ: 17:45 (Europe/Madrid) · Շվեյցարիայի Ս
+ ուպեր լիգա
 END:VEVENT
 BEGIN:VEVENT
-UID:challengech-20260724-etoile-carouge-aarau@sportcal
-DTSTAMP:20261213T133913Z
-DTSTART:20260724T181500Z
-DTEND:20260724T200000Z
-SUMMARY:Étoile Carouge 3-0 Aarau
-DESCRIPTION:Swiss Challenge League
-LOCATION:Stade de la Fontenette
+UID:swisssl-20140719-fc-aarau-fc-basel-1893@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20140719T154500Z
+DTEND:20140719T173000Z
+SUMMARY:FC Aarau 1-2 FC Basel 1893
+DESCRIPTION:Շվեյցարիայի Սուպեր լիգա
 END:VEVENT
 BEGIN:VEVENT
-UID:challengech-20260801-aarau-stade-lausanne-ouchy-dia@sportcal
-DTSTAMP:20261213T133913Z
-DTSTART;VALUE=DATE:20260801
-DTEND;VALUE=DATE:20260802
-SUMMARY:AARAU | Challenge League | Տ2 | 🏟️ | Stade-Lausanne-Ouchy 
- 🇨🇭
-DESCRIPTION:Սկիզբ: 18:00 (Europe/Madrid) · Swiss Challenge League\nՄ
- արզադաշտ: Stadion Brügglifeld
+UID:swisssl-20140723-fc-aarau-sion-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20140723
+DTEND;VALUE=DATE:20140724
+SUMMARY:FC AARAU | Շվեյցարիայի Սուպեր լիգա | Տ5 | 
+ 🏟️ | Sion 🇨🇭
+DESCRIPTION:Սկիզբ: 19:45 (Europe/Madrid) · Շվեյցարիայի Ս
+ ուպեր լիգա
 END:VEVENT
 BEGIN:VEVENT
-UID:challengech-20260801-aarau-stade-lausanne-ouchy@sportcal
-DTSTAMP:20261213T133913Z
-DTSTART:20260801T160000Z
-DTEND:20260801T174500Z
-SUMMARY:Aarau 1-1 Stade-Lausanne-Ouchy
-DESCRIPTION:Swiss Challenge League
-LOCATION:Stadion Brügglifeld
+UID:swisssl-20140723-fc-aarau-sion@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20140723T174500Z
+DTEND:20140723T193000Z
+SUMMARY:FC Aarau 1-0 Sion
+DESCRIPTION:Շվեյցարիայի Սուպեր լիգա
 END:VEVENT
 BEGIN:VEVENT
-UID:challengech-20260807-aarau-stade-nyonnais-dia@sportcal
-DTSTAMP:20261213T133913Z
-DTSTART;VALUE=DATE:20260807
-DTEND;VALUE=DATE:20260808
-SUMMARY:AARAU | Challenge League | Տ3 | 🏟️ | Stade Nyonnais 🇨🇭
-DESCRIPTION:Սկիզբ: 20:15 (Europe/Madrid) · Swiss Challenge League\nՄ
- արզադաշտ: Stadion Brügglifeld
+UID:swisssl-20140727-bsc-young-boys-fc-aarau-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20140727
+DTEND;VALUE=DATE:20140728
+SUMMARY:FC AARAU | Շվեյցարիայի Սուպեր լիգա | Տ2 | ✈
+ ️ | BSC Young Boys 🇨🇭
+DESCRIPTION:Սկիզբ: 13:45 (Europe/Madrid) · Շվեյցարիայի Ս
+ ուպեր լիգա
 END:VEVENT
 BEGIN:VEVENT
-UID:challengech-20260807-aarau-stade-nyonnais@sportcal
-DTSTAMP:20261213T133913Z
-DTSTART:20260807T181500Z
-DTEND:20260807T200000Z
-SUMMARY:Aarau 2-1 Stade Nyonnais
-DESCRIPTION:Swiss Challenge League
-LOCATION:Stadion Brügglifeld
+UID:swisssl-20140727-bsc-young-boys-fc-aarau@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20140727T114500Z
+DTEND:20140727T133000Z
+SUMMARY:BSC Young Boys 1-1 FC Aarau
+DESCRIPTION:Շվեյցարիայի Սուպեր լիգա
 END:VEVENT
 BEGIN:VEVENT
-UID:challengech-20260823-yverdon-sport-aarau-dia@sportcal
-DTSTAMP:20261213T133913Z
-DTSTART;VALUE=DATE:20260823
-DTEND;VALUE=DATE:20260824
-SUMMARY:AARAU | Challenge League | Տ4 | ✈️ | Yverdon Sport 🇨🇭
-DESCRIPTION:Սկիզբ: 14:00 (Europe/Madrid) · Swiss Challenge League\nՄ
- արզադաշտ: Stade municipal
+UID:swisssl-20140806-fc-aarau-vaduz-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20140806
+DTEND;VALUE=DATE:20140807
+SUMMARY:FC AARAU | Շվեյցարիայի Սուպեր լիգա | Տ3 | 
+ 🏟️ | Vaduz 🇱🇮
+DESCRIPTION:Սկիզբ: 19:45 (Europe/Madrid) · Շվեյցարիայի Ս
+ ուպեր լիգա
 END:VEVENT
 BEGIN:VEVENT
-UID:challengech-20260823-yverdon-sport-aarau@sportcal
-DTSTAMP:20261213T133913Z
-DTSTART:20260823T120000Z
-DTEND:20260823T134500Z
-SUMMARY:Yverdon Sport 2-1 Aarau
-DESCRIPTION:Swiss Challenge League
-LOCATION:Stade municipal
+UID:swisssl-20140806-fc-aarau-vaduz@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20140806T174500Z
+DTEND:20140806T193000Z
+SUMMARY:FC Aarau 1-1 Vaduz
+DESCRIPTION:Շվեյցարիայի Սուպեր լիգա
 END:VEVENT
 BEGIN:VEVENT
-UID:challengech-20260828-aarau-neuchatel-xamax-dia@sportcal
-DTSTAMP:20261213T133913Z
-DTSTART;VALUE=DATE:20260828
-DTEND;VALUE=DATE:20260829
-SUMMARY:AARAU | Challenge League | Տ5 | 🏟️ | Neuchatel Xamax 🇨🇭
-DESCRIPTION:Սկիզբ: 20:15 (Europe/Madrid) · Swiss Challenge League\nՄ
- արզադաշտ: Stadion Brügglifeld
+UID:swisssl-20140809-st-gallen-fc-aarau-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20140809
+DTEND;VALUE=DATE:20140810
+SUMMARY:FC AARAU | Շվեյցարիայի Սուպեր լիգա | Տ4 | ✈
+ ️ | St. Gallen 🇨🇭
+DESCRIPTION:Սկիզբ: 17:45 (Europe/Madrid) · Շվեյցարիայի Ս
+ ուպեր լիգա\nՄարզադաշտ: Kybunpark
 END:VEVENT
 BEGIN:VEVENT
-UID:challengech-20260828-aarau-neuchatel-xamax@sportcal
-DTSTAMP:20261213T133913Z
-DTSTART:20260828T181500Z
-DTEND:20260828T200000Z
-SUMMARY:Aarau 2-1 Neuchatel Xamax
-DESCRIPTION:Swiss Challenge League
-LOCATION:Stadion Brügglifeld
+UID:swisssl-20140809-st-gallen-fc-aarau@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20140809T154500Z
+DTEND:20140809T173000Z
+SUMMARY:St. Gallen 2-2 FC Aarau
+DESCRIPTION:Շվեյցարիայի Սուպեր լիգա
+LOCATION:Kybunpark
 END:VEVENT
 BEGIN:VEVENT
-UID:challengech-20260831-wil-aarau-dia@sportcal
-DTSTAMP:20261213T133913Z
-DTSTART;VALUE=DATE:20260831
-DTEND;VALUE=DATE:20260901
-SUMMARY:AARAU | Challenge League | Տ6 | ✈️ | Wil 🇨🇭
-DESCRIPTION:Սկիզբ: 20:15 (Europe/Madrid) · Swiss Challenge League\nՄ
- արզադաշտ: Lidl Arena
+UID:swisssl-20140816-fc-aarau-grasshopper-club-zurich-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20140816
+DTEND;VALUE=DATE:20140817
+SUMMARY:FC AARAU | Շվեյցարիայի Սուպեր լիգա | Տ6 | 
+ 🏟️ | Grasshopper Club Zürich 🇨🇭
+DESCRIPTION:Սկիզբ: 17:45 (Europe/Madrid) · Շվեյցարիայի Ս
+ ուպեր լիգա
 END:VEVENT
 BEGIN:VEVENT
-UID:challengech-20260831-wil-aarau@sportcal
-DTSTAMP:20261213T133913Z
-DTSTART:20260831T181500Z
-DTEND:20260831T200000Z
-SUMMARY:Wil 2-2 Aarau
-DESCRIPTION:Swiss Challenge League
-LOCATION:Lidl Arena
+UID:swisssl-20140816-fc-aarau-grasshopper-club-zurich@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20140816T154500Z
+DTEND:20140816T173000Z
+SUMMARY:FC Aarau 1-2 Grasshopper Club Zürich
+DESCRIPTION:Շվեյցարիայի Սուպեր լիգա
 END:VEVENT
 BEGIN:VEVENT
-UID:challengech-20260904-aarau-rapperswil-jona-dia@sportcal
-DTSTAMP:20261213T133913Z
-DTSTART;VALUE=DATE:20260904
-DTEND;VALUE=DATE:20260905
-SUMMARY:AARAU | Challenge League | Տ7 | 🏟️ | Rapperswil-Jona 🇨🇭
-DESCRIPTION:Սկիզբ: 19:30 (Europe/Madrid) · Swiss Challenge League\nՄ
- արզադաշտ: Stadion Brügglifeld
+UID:swisssl-20140830-luzern-fc-aarau-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20140830
+DTEND;VALUE=DATE:20140831
+SUMMARY:FC AARAU | Շվեյցարիայի Սուպեր լիգա | Տ7 | ✈
+ ️ | Luzern 🇨🇭
+DESCRIPTION:Սկիզբ: 20:00 (Europe/Madrid) · Շվեյցարիայի Ս
+ ուպեր լիգա
 END:VEVENT
 BEGIN:VEVENT
-UID:challengech-20260904-aarau-rapperswil-jona@sportcal
-DTSTAMP:20261213T133913Z
-DTSTART:20260904T173000Z
-DTEND:20260904T191500Z
-SUMMARY:Aarau 3-2 Rapperswil-Jona
-DESCRIPTION:Swiss Challenge League
-LOCATION:Stadion Brügglifeld
+UID:swisssl-20140830-luzern-fc-aarau@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20140830T180000Z
+DTEND:20140830T194500Z
+SUMMARY:Luzern 1-1 FC Aarau
+DESCRIPTION:Շվեյցարիայի Սուպեր լիգա
 END:VEVENT
 BEGIN:VEVENT
-UID:challengech-20260912-aarau-kriens-dia@sportcal
-DTSTAMP:20261213T133913Z
-DTSTART;VALUE=DATE:20260912
-DTEND;VALUE=DATE:20260913
-SUMMARY:AARAU | Challenge League | Տ8 | 🏟️ | Kriens 🇨🇭
-DESCRIPTION:Սկիզբ: 18:00 (Europe/Madrid) · Swiss Challenge League\nՄ
- արզադաշտ: Stadion Brügglifeld
+UID:swisssl-20140913-fc-aarau-thun-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20140913
+DTEND;VALUE=DATE:20140914
+SUMMARY:FC AARAU | Շվեյցարիայի Սուպեր լիգա | Տ8 | 
+ 🏟️ | Thun 🇨🇭
+DESCRIPTION:Սկիզբ: 20:00 (Europe/Madrid) · Շվեյցարիայի Ս
+ ուպեր լիգա
 END:VEVENT
 BEGIN:VEVENT
-UID:challengech-20260912-aarau-kriens@sportcal
-DTSTAMP:20261213T133913Z
-DTSTART:20260912T160000Z
-DTEND:20260912T174500Z
-SUMMARY:Aarau 2-2 Kriens
-DESCRIPTION:Swiss Challenge League
-LOCATION:Stadion Brügglifeld
+UID:swisssl-20140913-fc-aarau-thun@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20140913T180000Z
+DTEND:20140913T194500Z
+SUMMARY:FC Aarau 2-1 Thun
+DESCRIPTION:Շվեյցարիայի Սուպեր լիգա
 END:VEVENT
 BEGIN:VEVENT
-UID:challengech-20260918-fc-winterthur-aarau-dia@sportcal
-DTSTAMP:20261213T133913Z
-DTSTART;VALUE=DATE:20260918
-DTEND;VALUE=DATE:20260919
-SUMMARY:AARAU | Challenge League | Տ9 | ✈️ | FC Winterthur 🇨🇭
-DESCRIPTION:Սկիզբ: 20:15 (Europe/Madrid) · Swiss Challenge League\nՄ
- արզադաշտ: Stadion Schützenwiese
+UID:swisssl-20140924-zurich-fc-aarau-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20140924
+DTEND;VALUE=DATE:20140925
+SUMMARY:FC AARAU | Շվեյցարիայի Սուպեր լիգա | Տ9 | ✈
+ ️ | Zürich 🇨🇭
+DESCRIPTION:Սկիզբ: 19:45 (Europe/Madrid) · Շվեյցարիայի Ս
+ ուպեր լիգա
 END:VEVENT
 BEGIN:VEVENT
-UID:challengech-20260918-fc-winterthur-aarau@sportcal
-DTSTAMP:20261213T133913Z
-DTSTART:20260918T181500Z
-DTEND:20260918T200000Z
-SUMMARY:FC Winterthur 2-1 Aarau
-DESCRIPTION:Swiss Challenge League
-LOCATION:Stadion Schützenwiese
+UID:swisssl-20140924-zurich-fc-aarau@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20140924T174500Z
+DTEND:20140924T193000Z
+SUMMARY:Zürich 0-0 FC Aarau
+DESCRIPTION:Շվեյցարիայի Սուպեր լիգա
 END:VEVENT
 BEGIN:VEVENT
-UID:challengech-20261009-stade-nyonnais-aarau-dia@sportcal
-DTSTAMP:20261213T133913Z
-DTSTART;VALUE=DATE:20261009
-DTEND;VALUE=DATE:20261010
-SUMMARY:AARAU | Challenge League | Տ10 | ✈️ | Stade Nyonnais 🇨🇭
-DESCRIPTION:Սկիզբ: 20:15 (Europe/Madrid) · Swiss Challenge League\nՄ
- արզադաշտ: Centre sportif de Colovray
+UID:swisssl-20140927-grasshopper-club-zurich-fc-aarau-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20140927
+DTEND;VALUE=DATE:20140928
+SUMMARY:FC AARAU | Շվեյցարիայի Սուպեր լիգա | Տ10 | 
+ ✈️ | Grasshopper Club Zürich 🇨🇭
+DESCRIPTION:Սկիզբ: 17:45 (Europe/Madrid) · Շվեյցարիայի Ս
+ ուպեր լիգա
 END:VEVENT
 BEGIN:VEVENT
-UID:challengech-20261009-stade-nyonnais-aarau@sportcal
-DTSTAMP:20261213T133913Z
-DTSTART:20261009T181500Z
-DTEND:20261009T200000Z
-SUMMARY:Stade Nyonnais 2-1 Aarau
-DESCRIPTION:Swiss Challenge League
-LOCATION:Centre sportif de Colovray
+UID:swisssl-20140927-grasshopper-club-zurich-fc-aarau@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20140927T154500Z
+DTEND:20140927T173000Z
+SUMMARY:Grasshopper Club Zürich 2-1 FC Aarau
+DESCRIPTION:Շվեյցարիայի Սուպեր լիգա
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20141005-fc-aarau-bsc-young-boys-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20141005
+DTEND;VALUE=DATE:20141006
+SUMMARY:FC AARAU | Շվեյցարիայի Սուպեր լիգա | Տ11 | 
+ 🏟️ | BSC Young Boys 🇨🇭
+DESCRIPTION:Սկիզբ: 16:00 (Europe/Madrid) · Շվեյցարիայի Ս
+ ուպեր լիգա
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20141005-fc-aarau-bsc-young-boys@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20141005T140000Z
+DTEND:20141005T154500Z
+SUMMARY:FC Aarau 3-2 BSC Young Boys
+DESCRIPTION:Շվեյցարիայի Սուպեր լիգա
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20141018-fc-aarau-st-gallen-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20141018
+DTEND;VALUE=DATE:20141019
+SUMMARY:FC AARAU | Շվեյցարիայի Սուպեր լիգա | Տ12 | 
+ 🏟️ | St. Gallen 🇨🇭
+DESCRIPTION:Սկիզբ: 17:45 (Europe/Madrid) · Շվեյցարիայի Ս
+ ուպեր լիգա
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20141018-fc-aarau-st-gallen@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20141018T154500Z
+DTEND:20141018T173000Z
+SUMMARY:FC Aarau 0-3 St. Gallen
+DESCRIPTION:Շվեյցարիայի Սուպեր լիգա
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20141025-thun-fc-aarau-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20141025
+DTEND;VALUE=DATE:20141026
+SUMMARY:FC AARAU | Շվեյցարիայի Սուպեր լիգա | Տ13 | 
+ ✈️ | Thun 🇨🇭
+DESCRIPTION:Սկիզբ: 17:45 (Europe/Madrid) · Շվեյցարիայի Ս
+ ուպեր լիգա
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20141025-thun-fc-aarau@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20141025T154500Z
+DTEND:20141025T173000Z
+SUMMARY:Thun 0-0 FC Aarau
+DESCRIPTION:Շվեյցարիայի Սուպեր լիգա
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20141102-sion-fc-aarau-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20141102
+DTEND;VALUE=DATE:20141103
+SUMMARY:FC AARAU | Շվեյցարիայի Սուպեր լիգա | Տ14 | 
+ ✈️ | Sion 🇨🇭
+DESCRIPTION:Սկիզբ: 13:45 (Europe/Madrid) · Շվեյցարիայի Ս
+ ուպեր լիգա\nՄարզադաշտ: Stade de Tourbillon
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20141102-sion-fc-aarau@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20141102T124500Z
+DTEND:20141102T143000Z
+SUMMARY:Sion 2-2 FC Aarau
+DESCRIPTION:Շվեյցարիայի Սուպեր լիգա
+LOCATION:Stade de Tourbillon
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20141109-fc-aarau-zurich-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20141109
+DTEND;VALUE=DATE:20141110
+SUMMARY:FC AARAU | Շվեյցարիայի Սուպեր լիգա | Տ15 | 
+ 🏟️ | Zürich 🇨🇭
+DESCRIPTION:Սկիզբ: 13:45 (Europe/Madrid) · Շվեյցարիայի Ս
+ ուպեր լիգա
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20141109-fc-aarau-zurich@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20141109T124500Z
+DTEND:20141109T143000Z
+SUMMARY:FC Aarau 0-1 Zürich
+DESCRIPTION:Շվեյցարիայի Սուպեր լիգա
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20141123-fc-basel-1893-fc-aarau-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20141123
+DTEND;VALUE=DATE:20141124
+SUMMARY:FC AARAU | Շվեյցարիայի Սուպեր լիգա | Տ16 | 
+ ✈️ | FC Basel 1893 🇨🇭
+DESCRIPTION:Սկիզբ: 13:45 (Europe/Madrid) · Շվեյցարիայի Ս
+ ուպեր լիգա
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20141123-fc-basel-1893-fc-aarau@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20141123T124500Z
+DTEND:20141123T143000Z
+SUMMARY:FC Basel 1893 3-0 FC Aarau
+DESCRIPTION:Շվեյցարիայի Սուպեր լիգա
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20141129-fc-aarau-luzern-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20141129
+DTEND;VALUE=DATE:20141130
+SUMMARY:FC AARAU | Շվեյցարիայի Սուպեր լիգա | Տ17 | 
+ 🏟️ | Luzern 🇨🇭
+DESCRIPTION:Սկիզբ: 17:45 (Europe/Madrid) · Շվեյցարիայի Ս
+ ուպեր լիգա
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20141129-fc-aarau-luzern@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20141129T164500Z
+DTEND:20141129T183000Z
+SUMMARY:FC Aarau 0-3 Luzern
+DESCRIPTION:Շվեյցարիայի Սուպեր լիգա
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20141207-vaduz-fc-aarau-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20141207
+DTEND;VALUE=DATE:20141208
+SUMMARY:FC AARAU | Շվեյցարիայի Սուպեր լիգա | Տ18 | 
+ ✈️ | Vaduz 🇱🇮
+DESCRIPTION:Սկիզբ: 13:45 (Europe/Madrid) · Շվեյցարիայի Ս
+ ուպեր լիգա\nՄարզադաշտ: Rheinpark Stadion
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20141207-vaduz-fc-aarau@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20141207T124500Z
+DTEND:20141207T143000Z
+SUMMARY:Vaduz 1-0 FC Aarau
+DESCRIPTION:Շվեյցարիայի Սուպեր լիգա
+LOCATION:Rheinpark Stadion
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20150208-thun-fc-aarau-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20150208
+DTEND;VALUE=DATE:20150209
+SUMMARY:FC AARAU | Շվեյցարիայի Սուպեր լիգա | Տ19 | 
+ ✈️ | Thun 🇨🇭
+DESCRIPTION:Սկիզբ: 13:45 (Europe/Madrid) · Շվեյցարիայի Ս
+ ուպեր լիգա
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20150208-thun-fc-aarau@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20150208T124500Z
+DTEND:20150208T143000Z
+SUMMARY:Thun 1-1 FC Aarau
+DESCRIPTION:Շվեյցարիայի Սուպեր լիգա
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20150215-fc-aarau-vaduz-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20150215
+DTEND;VALUE=DATE:20150216
+SUMMARY:FC AARAU | Շվեյցարիայի Սուպեր լիգա | Տ20 | 
+ 🏟️ | Vaduz 🇱🇮
+DESCRIPTION:Սկիզբ: 13:45 (Europe/Madrid) · Շվեյցարիայի Ս
+ ուպեր լիգա
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20150215-fc-aarau-vaduz@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20150215T124500Z
+DTEND:20150215T143000Z
+SUMMARY:FC Aarau 0-1 Vaduz
+DESCRIPTION:Շվեյցարիայի Սուպեր լիգա
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20150222-luzern-fc-aarau-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20150222
+DTEND;VALUE=DATE:20150223
+SUMMARY:FC AARAU | Շվեյցարիայի Սուպեր լիգա | Տ21 | 
+ ✈️ | Luzern 🇨🇭
+DESCRIPTION:Սկիզբ: 13:45 (Europe/Madrid) · Շվեյցարիայի Ս
+ ուպեր լիգա
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20150222-luzern-fc-aarau@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20150222T124500Z
+DTEND:20150222T143000Z
+SUMMARY:Luzern 4-0 FC Aarau
+DESCRIPTION:Շվեյցարիայի Սուպեր լիգա
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20150228-zurich-fc-aarau-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20150228
+DTEND;VALUE=DATE:20150301
+SUMMARY:FC AARAU | Շվեյցարիայի Սուպեր լիգա | Տ22 | 
+ ✈️ | Zürich 🇨🇭
+DESCRIPTION:Սկիզբ: 17:45 (Europe/Madrid) · Շվեյցարիայի Ս
+ ուպեր լիգա
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20150228-zurich-fc-aarau@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20150228T164500Z
+DTEND:20150228T183000Z
+SUMMARY:Zürich 0-0 FC Aarau
+DESCRIPTION:Շվեյցարիայի Սուպեր լիգա
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20150308-fc-aarau-st-gallen-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20150308
+DTEND;VALUE=DATE:20150309
+SUMMARY:FC AARAU | Շվեյցարիայի Սուպեր լիգա | Տ23 | 
+ 🏟️ | St. Gallen 🇨🇭
+DESCRIPTION:Սկիզբ: 16:00 (Europe/Madrid) · Շվեյցարիայի Ս
+ ուպեր լիգա
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20150308-fc-aarau-st-gallen@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20150308T150000Z
+DTEND:20150308T164500Z
+SUMMARY:FC Aarau 0-2 St. Gallen
+DESCRIPTION:Շվեյցարիայի Սուպեր լիգա
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20150315-fc-aarau-bsc-young-boys-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20150315
+DTEND;VALUE=DATE:20150316
+SUMMARY:FC AARAU | Շվեյցարիայի Սուպեր լիգա | Տ24 | 
+ 🏟️ | BSC Young Boys 🇨🇭
+DESCRIPTION:Սկիզբ: 13:45 (Europe/Madrid) · Շվեյցարիայի Ս
+ ուպեր լիգա
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20150315-fc-aarau-bsc-young-boys@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20150315T124500Z
+DTEND:20150315T143000Z
+SUMMARY:FC Aarau 1-1 BSC Young Boys
+DESCRIPTION:Շվեյցարիայի Սուպեր լիգա
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20150321-grasshopper-club-zurich-fc-aarau-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20150321
+DTEND;VALUE=DATE:20150322
+SUMMARY:FC AARAU | Շվեյցարիայի Սուպեր լիգա | Տ25 | 
+ ✈️ | Grasshopper Club Zürich 🇨🇭
+DESCRIPTION:Սկիզբ: 20:00 (Europe/Madrid) · Շվեյցարիայի Ս
+ ուպեր լիգա
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20150321-grasshopper-club-zurich-fc-aarau@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20150321T190000Z
+DTEND:20150321T204500Z
+SUMMARY:Grasshopper Club Zürich 3-1 FC Aarau
+DESCRIPTION:Շվեյցարիայի Սուպեր լիգա
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20150404-fc-basel-1893-fc-aarau-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20150404
+DTEND;VALUE=DATE:20150405
+SUMMARY:FC AARAU | Շվեյցարիայի Սուպեր լիգա | Տ26 | 
+ ✈️ | FC Basel 1893 🇨🇭
+DESCRIPTION:Սկիզբ: 20:00 (Europe/Madrid) · Շվեյցարիայի Ս
+ ուպեր լիգա
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20150404-fc-basel-1893-fc-aarau@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20150404T180000Z
+DTEND:20150404T194500Z
+SUMMARY:FC Basel 1893 6-0 FC Aarau
+DESCRIPTION:Շվեյցարիայի Սուպեր լիգա
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20150412-fc-aarau-sion-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20150412
+DTEND;VALUE=DATE:20150413
+SUMMARY:FC AARAU | Շվեյցարիայի Սուպեր լիգա | Տ27 | 
+ 🏟️ | Sion 🇨🇭
+DESCRIPTION:Սկիզբ: 13:45 (Europe/Madrid) · Շվեյցարիայի Ս
+ ուպեր լիգա
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20150412-fc-aarau-sion@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20150412T114500Z
+DTEND:20150412T133000Z
+SUMMARY:FC Aarau 0-1 Sion
+DESCRIPTION:Շվեյցարիայի Սուպեր լիգա
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20150419-vaduz-fc-aarau-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20150419
+DTEND;VALUE=DATE:20150420
+SUMMARY:FC AARAU | Շվեյցարիայի Սուպեր լիգա | Տ28 | 
+ ✈️ | Vaduz 🇱🇮
+DESCRIPTION:Սկիզբ: 13:45 (Europe/Madrid) · Շվեյցարիայի Ս
+ ուպեր լիգա\nՄարզադաշտ: Rheinpark Stadion
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20150419-vaduz-fc-aarau@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20150419T114500Z
+DTEND:20150419T133000Z
+SUMMARY:Vaduz 0-2 FC Aarau
+DESCRIPTION:Շվեյցարիայի Սուպեր լիգա
+LOCATION:Rheinpark Stadion
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20150425-fc-aarau-zurich-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20150425
+DTEND;VALUE=DATE:20150426
+SUMMARY:FC AARAU | Շվեյցարիայի Սուպեր լիգա | Տ29 | 
+ 🏟️ | Zürich 🇨🇭
+DESCRIPTION:Սկիզբ: 17:45 (Europe/Madrid) · Շվեյցարիայի Ս
+ ուպեր լիգա
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20150425-fc-aarau-zurich@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20150425T154500Z
+DTEND:20150425T173000Z
+SUMMARY:FC Aarau 0-0 Zürich
+DESCRIPTION:Շվեյցարիայի Սուպեր լիգա
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20150429-bsc-young-boys-fc-aarau-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20150429
+DTEND;VALUE=DATE:20150430
+SUMMARY:FC AARAU | Շվեյցարիայի Սուպեր լիգա | Տ30 | 
+ ✈️ | BSC Young Boys 🇨🇭
+DESCRIPTION:Սկիզբ: 20:30 (Europe/Madrid) · Շվեյցարիայի Ս
+ ուպեր լիգա
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20150429-bsc-young-boys-fc-aarau@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20150429T183000Z
+DTEND:20150429T201500Z
+SUMMARY:BSC Young Boys 2-2 FC Aarau
+DESCRIPTION:Շվեյցարիայի Սուպեր լիգա
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20150503-fc-aarau-luzern-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20150503
+DTEND;VALUE=DATE:20150504
+SUMMARY:FC AARAU | Շվեյցարիայի Սուպեր լիգա | Տ31 | 
+ 🏟️ | Luzern 🇨🇭
+DESCRIPTION:Սկիզբ: 13:45 (Europe/Madrid) · Շվեյցարիայի Ս
+ ուպեր լիգա
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20150503-fc-aarau-luzern@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20150503T114500Z
+DTEND:20150503T133000Z
+SUMMARY:FC Aarau 2-6 Luzern
+DESCRIPTION:Շվեյցարիայի Սուպեր լիգա
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20150509-fc-aarau-grasshopper-club-zurich-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20150509
+DTEND;VALUE=DATE:20150510
+SUMMARY:FC AARAU | Շվեյցարիայի Սուպեր լիգա | Տ32 | 
+ 🏟️ | Grasshopper Club Zürich 🇨🇭
+DESCRIPTION:Սկիզբ: 17:45 (Europe/Madrid) · Շվեյցարիայի Ս
+ ուպեր լիգա
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20150509-fc-aarau-grasshopper-club-zurich@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20150509T154500Z
+DTEND:20150509T173000Z
+SUMMARY:FC Aarau 0-1 Grasshopper Club Zürich
+DESCRIPTION:Շվեյցարիայի Սուպեր լիգա
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20150516-sion-fc-aarau-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20150516
+DTEND;VALUE=DATE:20150517
+SUMMARY:FC AARAU | Շվեյցարիայի Սուպեր լիգա | Տ33 | 
+ ✈️ | Sion 🇨🇭
+DESCRIPTION:Սկիզբ: 20:00 (Europe/Madrid) · Շվեյցարիայի Ս
+ ուպեր լիգա\nՄարզադաշտ: Stade de Tourbillon
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20150516-sion-fc-aarau@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20150516T180000Z
+DTEND:20150516T194500Z
+SUMMARY:Sion 1-0 FC Aarau
+DESCRIPTION:Շվեյցարիայի Սուպեր լիգա
+LOCATION:Stade de Tourbillon
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20150520-fc-aarau-fc-basel-1893-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20150520
+DTEND;VALUE=DATE:20150521
+SUMMARY:FC AARAU | Շվեյցարիայի Սուպեր լիգա | Տ34 | 
+ 🏟️ | FC Basel 1893 🇨🇭
+DESCRIPTION:Սկիզբ: 20:30 (Europe/Madrid) · Շվեյցարիայի Ս
+ ուպեր լիգա
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20150520-fc-aarau-fc-basel-1893@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20150520T183000Z
+DTEND:20150520T201500Z
+SUMMARY:FC Aarau 2-1 FC Basel 1893
+DESCRIPTION:Շվեյցարիայի Սուպեր լիգա
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20150525-st-gallen-fc-aarau-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20150525
+DTEND;VALUE=DATE:20150526
+SUMMARY:FC AARAU | Շվեյցարիայի Սուպեր լիգա | Տ35 | 
+ ✈️ | St. Gallen 🇨🇭
+DESCRIPTION:Սկիզբ: 16:00 (Europe/Madrid) · Շվեյցարիայի Ս
+ ուպեր լիգա\nՄարզադաշտ: Kybunpark
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20150525-st-gallen-fc-aarau@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20150525T140000Z
+DTEND:20150525T154500Z
+SUMMARY:St. Gallen 5-1 FC Aarau
+DESCRIPTION:Շվեյցարիայի Սուպեր լիգա
+LOCATION:Kybunpark
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20150529-fc-aarau-thun-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20150529
+DTEND;VALUE=DATE:20150530
+SUMMARY:FC AARAU | Շվեյցարիայի Սուպեր լիգա | Տ36 | 
+ 🏟️ | Thun 🇨🇭
+DESCRIPTION:Սկիզբ: 20:30 (Europe/Madrid) · Շվեյցարիայի Ս
+ ուպեր լիգա
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20150529-fc-aarau-thun@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20150529T183000Z
+DTEND:20150529T201500Z
+SUMMARY:FC Aarau 3-2 Thun
+DESCRIPTION:Շվեյցարիայի Սուպեր լիգա
 END:VEVENT
 BEGIN:VEVENT
 UID:swisscup-20261018-aarau-zurich-dia@sportcal
-DTSTAMP:20261213T133913Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261018
 DTEND;VALUE=DATE:20261019
 SUMMARY:AARAU | Շվեյցարիայի գավաթ | Երկրորդ փուլ
@@ -199,7 +672,7 @@ DESCRIPTION:Սկիզբ: 14:00 (Europe/Madrid) · Շվեյցարիայի գ
 END:VEVENT
 BEGIN:VEVENT
 UID:swisscup-20261018-aarau-zurich@sportcal
-DTSTAMP:20261213T133913Z
+DTSTAMP:20261215T182745Z
 DTSTART:20261018T120000Z
 DTEND:20261018T134500Z
 SUMMARY:Aarau 2-0 Zürich
@@ -207,99 +680,8 @@ DESCRIPTION:Շվեյցարիայի գավաթ
 LOCATION:Brügglifeld\, Aarau
 END:VEVENT
 BEGIN:VEVENT
-UID:challengech-20261024-aarau-etoile-carouge-dia@sportcal
-DTSTAMP:20261213T133913Z
-DTSTART;VALUE=DATE:20261024
-DTEND;VALUE=DATE:20261025
-SUMMARY:AARAU | Challenge League | Տ11 | 🏟️ | Étoile Carouge 🇨
- 🇭
-DESCRIPTION:Սկիզբ: 18:00 (Europe/Madrid) · Swiss Challenge League\nՄ
- արզադաշտ: Stadion Brügglifeld
-END:VEVENT
-BEGIN:VEVENT
-UID:challengech-20261024-aarau-etoile-carouge@sportcal
-DTSTAMP:20261213T133913Z
-DTSTART:20261024T160000Z
-DTEND:20261024T174500Z
-SUMMARY:Aarau 1-2 Étoile Carouge
-DESCRIPTION:Swiss Challenge League
-LOCATION:Stadion Brügglifeld
-END:VEVENT
-BEGIN:VEVENT
-UID:challengech-20261030-neuchatel-xamax-aarau-dia@sportcal
-DTSTAMP:20261213T133913Z
-DTSTART;VALUE=DATE:20261030
-DTEND;VALUE=DATE:20261031
-SUMMARY:AARAU | Challenge League | Տ12 | ✈️ | Neuchatel Xamax 🇨🇭
-DESCRIPTION:Սկիզբ: 20:15 (Europe/Madrid) · Swiss Challenge League\nՄ
- արզադաշտ: Stade de la Maladière
-END:VEVENT
-BEGIN:VEVENT
-UID:challengech-20261030-neuchatel-xamax-aarau@sportcal
-DTSTAMP:20261213T133913Z
-DTSTART:20261030T191500Z
-DTEND:20261030T210000Z
-SUMMARY:Neuchatel Xamax 1-3 Aarau
-DESCRIPTION:Swiss Challenge League
-LOCATION:Stade de la Maladière
-END:VEVENT
-BEGIN:VEVENT
-UID:challengech-20261106-aarau-wil-dia@sportcal
-DTSTAMP:20261213T133913Z
-DTSTART;VALUE=DATE:20261106
-DTEND;VALUE=DATE:20261107
-SUMMARY:AARAU | Challenge League | Տ13 | 🏟️ | Wil 🇨🇭
-DESCRIPTION:Սկիզբ: 20:15 (Europe/Madrid) · Swiss Challenge League\nՄ
- արզադաշտ: Stadion Brügglifeld
-END:VEVENT
-BEGIN:VEVENT
-UID:challengech-20261106-aarau-wil@sportcal
-DTSTAMP:20261213T133913Z
-DTSTART:20261106T191500Z
-DTEND:20261106T210000Z
-SUMMARY:Aarau 0-3 Wil
-DESCRIPTION:Swiss Challenge League
-LOCATION:Stadion Brügglifeld
-END:VEVENT
-BEGIN:VEVENT
-UID:challengech-20261120-rapperswil-jona-aarau-dia@sportcal
-DTSTAMP:20261213T133913Z
-DTSTART;VALUE=DATE:20261120
-DTEND;VALUE=DATE:20261121
-SUMMARY:AARAU | Challenge League | Տ14 | ✈️ | Rapperswil-Jona 🇨🇭
-DESCRIPTION:Սկիզբ: 19:30 (Europe/Madrid) · Swiss Challenge League\nՄ
- արզադաշտ: Sportstadion Grünfeld
-END:VEVENT
-BEGIN:VEVENT
-UID:challengech-20261120-rapperswil-jona-aarau@sportcal
-DTSTAMP:20261213T133913Z
-DTSTART:20261120T183000Z
-DTEND:20261120T201500Z
-SUMMARY:Rapperswil-Jona 2-1 Aarau
-DESCRIPTION:Swiss Challenge League
-LOCATION:Sportstadion Grünfeld
-END:VEVENT
-BEGIN:VEVENT
-UID:challengech-20261127-kriens-aarau-dia@sportcal
-DTSTAMP:20261213T133913Z
-DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20261128
-SUMMARY:AARAU | Challenge League | Տ15 | ✈️ | Kriens 🇨🇭
-DESCRIPTION:Սկիզբ: 19:30 (Europe/Madrid) · Swiss Challenge League\nՄ
- արզադաշտ: Stadion Kleinfeld
-END:VEVENT
-BEGIN:VEVENT
-UID:challengech-20261127-kriens-aarau@sportcal
-DTSTAMP:20261213T133913Z
-DTSTART:20261127T183000Z
-DTEND:20261127T201500Z
-SUMMARY:Kriens 0-2 Aarau
-DESCRIPTION:Swiss Challenge League
-LOCATION:Stadion Kleinfeld
-END:VEVENT
-BEGIN:VEVENT
 UID:swisscup-20261201-bruhl-pl-aarau-dia@sportcal
-DTSTAMP:20261213T133913Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
 SUMMARY:AARAU | Շվեյցարիայի գավաթ | Երրորդ փուլ |
@@ -309,66 +691,11 @@ DESCRIPTION:Սկիզբ: 19:00 (Europe/Madrid) · Շվեյցարիայի գ
 END:VEVENT
 BEGIN:VEVENT
 UID:swisscup-20261201-bruhl-pl-aarau@sportcal
-DTSTAMP:20261213T133913Z
+DTSTAMP:20261215T182745Z
 DTSTART:20261201T180000Z
 DTEND:20261201T194500Z
 SUMMARY:Brühl (PL) 1-0 Aarau
 DESCRIPTION:Շվեյցարիայի գավաթ
 LOCATION:Paul-Grüninger-Stadion\, St. Gallen
-END:VEVENT
-BEGIN:VEVENT
-UID:challengech-20261205-aarau-yverdon-sport-dia@sportcal
-DTSTAMP:20261213T133913Z
-DTSTART;VALUE=DATE:20261205
-DTEND;VALUE=DATE:20261206
-SUMMARY:AARAU | Challenge League | Տ16 | 🏟️ | Yverdon Sport 🇨🇭
-DESCRIPTION:Սկիզբ: 18:00 (Europe/Madrid) · Swiss Challenge League\nՄ
- արզադաշտ: Stadion Brügglifeld
-END:VEVENT
-BEGIN:VEVENT
-UID:challengech-20261205-aarau-yverdon-sport@sportcal
-DTSTAMP:20261213T133913Z
-DTSTART:20261205T170000Z
-DTEND:20261205T184500Z
-SUMMARY:Aarau 0-1 Yverdon Sport
-DESCRIPTION:Swiss Challenge League
-LOCATION:Stadion Brügglifeld
-END:VEVENT
-BEGIN:VEVENT
-UID:challengech-20261211-stade-lausanne-ouchy-aarau-dia@sportcal
-DTSTAMP:20261213T133913Z
-DTSTART;VALUE=DATE:20261211
-DTEND;VALUE=DATE:20261212
-SUMMARY:AARAU | Challenge League | Տ17 | ✈️ | Stade-Lausanne-Ouchy 
- 🇨🇭
-DESCRIPTION:Սկիզբ: 20:15 (Europe/Madrid) · Swiss Challenge League\nՄ
- արզադաշտ: Stade Olympique de la Pontaise
-END:VEVENT
-BEGIN:VEVENT
-UID:challengech-20261211-stade-lausanne-ouchy-aarau@sportcal
-DTSTAMP:20261213T133913Z
-DTSTART:20261211T191500Z
-DTEND:20261211T210000Z
-SUMMARY:Stade-Lausanne-Ouchy 3-0 Aarau
-DESCRIPTION:Swiss Challenge League
-LOCATION:Stade Olympique de la Pontaise
-END:VEVENT
-BEGIN:VEVENT
-UID:challengech-20261218-aarau-fc-winterthur-dia@sportcal
-DTSTAMP:20261213T133913Z
-DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261219
-SUMMARY:AARAU | Challenge League | Տ18 | 🏟️ | FC Winterthur 🇨🇭
-DESCRIPTION:Սկիզբ: 20:15 (Europe/Madrid) · Swiss Challenge League\nՄ
- արզադաշտ: Stadion Brügglifeld
-END:VEVENT
-BEGIN:VEVENT
-UID:challengech-20261218-aarau-fc-winterthur@sportcal
-DTSTAMP:20261213T133913Z
-DTSTART:20261218T191500Z
-DTEND:20261218T210000Z
-SUMMARY:Aarau - FC Winterthur
-DESCRIPTION:Swiss Challenge League
-LOCATION:Stadion Brügglifeld
 END:VEVENT
 END:VCALENDAR

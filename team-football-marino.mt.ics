@@ -1,0 +1,46 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Marino · Totes les competicions
+X-WR-CALDESC:Totes les competicions: Copa del Rey\, Coppa Italia.
+X-SPORTCAL-COMBINED:copadelrey,coppa
+BEGIN:VEVENT
+UID:coppa-20120805-carpi-marino-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20120805
+DTEND;VALUE=DATE:20120806
+SUMMARY:MARINO | Coppa Italia | L-ewwel rawnd | ✈️ | Carpi 🇮🇹
+DESCRIPTION:Bidu tal-logħba: 18:00 (Europe/Madrid) · Coppa Italia\nStadju
+ m: Stadio Sandro Cabassi\, Carpi
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20120805-carpi-marino@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20120805T160000Z
+DTEND:20120805T174500Z
+SUMMARY:Carpi 5-0 Marino
+DESCRIPTION:Coppa Italia
+LOCATION:Stadio Sandro Cabassi\, Carpi
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20201217-marino-cornella@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20201216T233000Z
+DTEND:20201217T011500Z
+SUMMARY:Marino 0-1 Cornellà
+DESCRIPTION:Copa del Rey
+LOCATION:Antonio Domínguez Alfonso\, Arona
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20201217-marino-cornella-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20201217
+DTEND;VALUE=DATE:20201218
+SUMMARY:MARINO | Copa del Rey | L-ewwel rawnd | 🏟️ | Cornellà 🇪
+ 🇸
+DESCRIPTION:Bidu tal-logħba: 00:30 (Europe/Madrid) · Copa del Rey\nStadju
+ m: Antonio Domínguez Alfonso\, Arona
+END:VEVENT
+END:VCALENDAR

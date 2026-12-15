@@ -4,191 +4,705 @@ PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Stade Lausanne-Ouchy · Totes les competicions
-X-WR-CALDESC:Totes les competicions: Challenge League\, Swiss Cup.
-X-SPORTCAL-COMBINED:challengech,swisscup
+X-WR-CALDESC:Totes les competicions: Swiss Cup\, Swiss Super League.
+X-SPORTCAL-COMBINED:swisscup,swisssl
 BEGIN:VEVENT
-UID:challengech-20260724-stade-lausanne-ouchy-stade-nyonnais-dia@sportcal
-DTSTAMP:20261213T133913Z
-DTSTART;VALUE=DATE:20260724
-DTEND;VALUE=DATE:20260725
-SUMMARY:OUCHY | Challenge League | Т1 | 🏟️ | Stade Nyonnais 🇨🇭
-DESCRIPTION:Басталуы: 19:30 (Europe/Madrid) · Swiss Challenge Leag
- ue\nСтадион: Stade Olympique de la Pontaise
+UID:swisssl-20230726-stade-lausanne-ouchy-lugano-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20230726
+DTEND;VALUE=DATE:20230727
+SUMMARY:LAUSANNE-OUCHY | Швейцария Суперлигасы | Т1 | 
+ 🏟️ | Lugano 🇨🇭
+DESCRIPTION:Басталуы: 20:30 (Europe/Madrid) · Швейцария 
+ Суперлигасы
 END:VEVENT
 BEGIN:VEVENT
-UID:challengech-20260724-stade-lausanne-ouchy-stade-nyonnais@sportcal
-DTSTAMP:20261213T133913Z
-DTSTART:20260724T173000Z
-DTEND:20260724T191500Z
-SUMMARY:Stade-Lausanne-Ouchy 2-0 Stade Nyonnais
-DESCRIPTION:Swiss Challenge League
-LOCATION:Stade Olympique de la Pontaise
+UID:swisssl-20230726-stade-lausanne-ouchy-lugano@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20230726T183000Z
+DTEND:20230726T201500Z
+SUMMARY:Stade Lausanne-Ouchy 0-3 Lugano
+DESCRIPTION:Швейцария Суперлигасы
 END:VEVENT
 BEGIN:VEVENT
-UID:challengech-20260801-aarau-stade-lausanne-ouchy-dia@sportcal
-DTSTAMP:20261213T133913Z
-DTSTART;VALUE=DATE:20260801
-DTEND;VALUE=DATE:20260802
-SUMMARY:OUCHY | Challenge League | Т2 | ✈️ | Aarau 🇨🇭
-DESCRIPTION:Басталуы: 18:00 (Europe/Madrid) · Swiss Challenge Leag
- ue\nСтадион: Stadion Brügglifeld
+UID:swisssl-20230730-luzern-stade-lausanne-ouchy-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20230730
+DTEND;VALUE=DATE:20230731
+SUMMARY:LAUSANNE-OUCHY | Швейцария Суперлигасы | Т2 | 
+ ✈️ | Luzern 🇨🇭
+DESCRIPTION:Басталуы: 14:15 (Europe/Madrid) · Швейцария 
+ Суперлигасы
 END:VEVENT
 BEGIN:VEVENT
-UID:challengech-20260801-aarau-stade-lausanne-ouchy@sportcal
-DTSTAMP:20261213T133913Z
-DTSTART:20260801T160000Z
-DTEND:20260801T174500Z
-SUMMARY:Aarau 1-1 Stade-Lausanne-Ouchy
-DESCRIPTION:Swiss Challenge League
-LOCATION:Stadion Brügglifeld
+UID:swisssl-20230730-luzern-stade-lausanne-ouchy@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20230730T121500Z
+DTEND:20230730T140000Z
+SUMMARY:Luzern 2-1 Stade Lausanne-Ouchy
+DESCRIPTION:Швейцария Суперлигасы
 END:VEVENT
 BEGIN:VEVENT
-UID:challengech-20260807-stade-lausanne-ouchy-rapperswil-jona-dia@sportcal
-DTSTAMP:20261213T133913Z
-DTSTART;VALUE=DATE:20260807
-DTEND;VALUE=DATE:20260808
-SUMMARY:OUCHY | Challenge League | Т3 | 🏟️ | Rapperswil-Jona 🇨🇭
-DESCRIPTION:Басталуы: 19:30 (Europe/Madrid) · Swiss Challenge Leag
- ue\nСтадион: Stade Olympique de la Pontaise
+UID:swisssl-20230805-stade-lausanne-ouchy-servette-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20230805
+DTEND;VALUE=DATE:20230806
+SUMMARY:LAUSANNE-OUCHY | Швейцария Суперлигасы | Т3 | 
+ 🏟️ | Servette 🇨🇭
+DESCRIPTION:Басталуы: 18:00 (Europe/Madrid) · Швейцария 
+ Суперлигасы
 END:VEVENT
 BEGIN:VEVENT
-UID:challengech-20260807-stade-lausanne-ouchy-rapperswil-jona@sportcal
-DTSTAMP:20261213T133913Z
-DTSTART:20260807T173000Z
-DTEND:20260807T191500Z
-SUMMARY:Stade-Lausanne-Ouchy 2-0 Rapperswil-Jona
-DESCRIPTION:Swiss Challenge League
-LOCATION:Stade Olympique de la Pontaise
+UID:swisssl-20230805-stade-lausanne-ouchy-servette@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20230805T160000Z
+DTEND:20230805T174500Z
+SUMMARY:Stade Lausanne-Ouchy 1-1 Servette
+DESCRIPTION:Швейцария Суперлигасы
 END:VEVENT
 BEGIN:VEVENT
-UID:challengech-20260821-neuchatel-xamax-stade-lausanne-ouchy-dia@sportcal
-DTSTAMP:20261213T133913Z
-DTSTART;VALUE=DATE:20260821
-DTEND;VALUE=DATE:20260822
-SUMMARY:OUCHY | Challenge League | Т4 | ✈️ | Neuchatel Xamax 🇨🇭
-DESCRIPTION:Басталуы: 19:30 (Europe/Madrid) · Swiss Challenge Leag
- ue\nСтадион: Stade de la Maladière
+UID:swisssl-20230812-stade-lausanne-ouchy-zurich-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20230812
+DTEND;VALUE=DATE:20230813
+SUMMARY:LAUSANNE-OUCHY | Швейцария Суперлигасы | Т4 | 
+ 🏟️ | Zürich 🇨🇭
+DESCRIPTION:Басталуы: 18:00 (Europe/Madrid) · Швейцария 
+ Суперлигасы
 END:VEVENT
 BEGIN:VEVENT
-UID:challengech-20260821-neuchatel-xamax-stade-lausanne-ouchy@sportcal
-DTSTAMP:20261213T133913Z
-DTSTART:20260821T173000Z
-DTEND:20260821T191500Z
-SUMMARY:Neuchatel Xamax 1-2 Stade-Lausanne-Ouchy
-DESCRIPTION:Swiss Challenge League
-LOCATION:Stade de la Maladière
+UID:swisssl-20230812-stade-lausanne-ouchy-zurich@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20230812T160000Z
+DTEND:20230812T174500Z
+SUMMARY:Stade Lausanne-Ouchy 0-3 Zürich
+DESCRIPTION:Швейцария Суперлигасы
 END:VEVENT
 BEGIN:VEVENT
-UID:challengech-20260828-fc-winterthur-stade-lausanne-ouchy-dia@sportcal
-DTSTAMP:20261213T133913Z
-DTSTART;VALUE=DATE:20260828
-DTEND;VALUE=DATE:20260829
-SUMMARY:OUCHY | Challenge League | Т5 | ✈️ | FC Winterthur 🇨🇭
-DESCRIPTION:Басталуы: 19:30 (Europe/Madrid) · Swiss Challenge Leag
- ue\nСтадион: Stadion Schützenwiese
+UID:swisssl-20230902-stade-lausanne-ouchy-grasshopper-club-zurich-dia@sport
+ cal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20230902
+DTEND;VALUE=DATE:20230903
+SUMMARY:LAUSANNE-OUCHY | Швейцария Суперлигасы | Т6 | 
+ 🏟️ | Grasshopper Club Zürich 🇨🇭
+DESCRIPTION:Басталуы: 18:00 (Europe/Madrid) · Швейцария 
+ Суперлигасы
 END:VEVENT
 BEGIN:VEVENT
-UID:challengech-20260828-fc-winterthur-stade-lausanne-ouchy@sportcal
-DTSTAMP:20261213T133913Z
-DTSTART:20260828T173000Z
-DTEND:20260828T191500Z
-SUMMARY:FC Winterthur 1-1 Stade-Lausanne-Ouchy
-DESCRIPTION:Swiss Challenge League
-LOCATION:Stadion Schützenwiese
+UID:swisssl-20230902-stade-lausanne-ouchy-grasshopper-club-zurich@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20230902T160000Z
+DTEND:20230902T174500Z
+SUMMARY:Stade Lausanne-Ouchy 2-1 Grasshopper Club Zürich
+DESCRIPTION:Швейцария Суперлигасы
 END:VEVENT
 BEGIN:VEVENT
-UID:challengech-20260901-stade-lausanne-ouchy-etoile-carouge-dia@sportcal
-DTSTAMP:20261213T133913Z
-DTSTART;VALUE=DATE:20260901
-DTEND;VALUE=DATE:20260902
-SUMMARY:OUCHY | Challenge League | Т6 | 🏟️ | Étoile Carouge 🇨🇭
-DESCRIPTION:Басталуы: 19:30 (Europe/Madrid) · Swiss Challenge Leag
- ue\nСтадион: Stade Olympique de la Pontaise
+UID:swisssl-20230923-fc-winterthur-stade-lausanne-ouchy-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20230923
+DTEND;VALUE=DATE:20230924
+SUMMARY:LAUSANNE-OUCHY | Швейцария Суперлигасы | Т7 | 
+ ✈️ | FC Winterthur 🇨🇭
+DESCRIPTION:Басталуы: 18:00 (Europe/Madrid) · Швейцария 
+ Суперлигасы
 END:VEVENT
 BEGIN:VEVENT
-UID:challengech-20260901-stade-lausanne-ouchy-etoile-carouge@sportcal
-DTSTAMP:20261213T133913Z
-DTSTART:20260901T173000Z
-DTEND:20260901T191500Z
-SUMMARY:Stade-Lausanne-Ouchy 3-0 Étoile Carouge
-DESCRIPTION:Swiss Challenge League
-LOCATION:Stade Olympique de la Pontaise
+UID:swisssl-20230923-fc-winterthur-stade-lausanne-ouchy@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20230923T160000Z
+DTEND:20230923T174500Z
+SUMMARY:FC Winterthur 2-1 Stade Lausanne-Ouchy
+DESCRIPTION:Швейцария Суперлигасы
 END:VEVENT
 BEGIN:VEVENT
-UID:challengech-20260904-kriens-stade-lausanne-ouchy-dia@sportcal
-DTSTAMP:20261213T133913Z
-DTSTART;VALUE=DATE:20260904
-DTEND;VALUE=DATE:20260905
-SUMMARY:OUCHY | Challenge League | Т7 | ✈️ | Kriens 🇨🇭
-DESCRIPTION:Басталуы: 19:30 (Europe/Madrid) · Swiss Challenge Leag
- ue\nСтадион: Stadion Kleinfeld
+UID:swisssl-20230928-stade-lausanne-ouchy-yverdon-sport-fc-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20230928
+DTEND;VALUE=DATE:20230929
+SUMMARY:LAUSANNE-OUCHY | Швейцария Суперлигасы | Т8 | 
+ 🏟️ | Yverdon Sport FC 🇨🇭
+DESCRIPTION:Басталуы: 20:30 (Europe/Madrid) · Швейцария 
+ Суперлигасы
 END:VEVENT
 BEGIN:VEVENT
-UID:challengech-20260904-kriens-stade-lausanne-ouchy@sportcal
-DTSTAMP:20261213T133913Z
-DTSTART:20260904T173000Z
-DTEND:20260904T191500Z
-SUMMARY:Kriens 0-2 Stade-Lausanne-Ouchy
-DESCRIPTION:Swiss Challenge League
-LOCATION:Stadion Kleinfeld
+UID:swisssl-20230928-stade-lausanne-ouchy-yverdon-sport-fc@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20230928T183000Z
+DTEND:20230928T201500Z
+SUMMARY:Stade Lausanne-Ouchy 1-1 Yverdon Sport FC
+DESCRIPTION:Швейцария Суперлигасы
 END:VEVENT
 BEGIN:VEVENT
-UID:challengech-20260911-stade-lausanne-ouchy-wil-dia@sportcal
-DTSTAMP:20261213T133913Z
-DTSTART;VALUE=DATE:20260911
-DTEND;VALUE=DATE:20260912
-SUMMARY:OUCHY | Challenge League | Т8 | 🏟️ | Wil 🇨🇭
-DESCRIPTION:Басталуы: 19:30 (Europe/Madrid) · Swiss Challenge Leag
- ue\nСтадион: Stade Olympique de la Pontaise
+UID:swisssl-20231001-fc-basel-1893-stade-lausanne-ouchy-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20231001
+DTEND;VALUE=DATE:20231002
+SUMMARY:LAUSANNE-OUCHY | Швейцария Суперлигасы | Т9 | 
+ ✈️ | FC Basel 1893 🇨🇭
+DESCRIPTION:Басталуы: 16:30 (Europe/Madrid) · Швейцария 
+ Суперлигасы
 END:VEVENT
 BEGIN:VEVENT
-UID:challengech-20260911-stade-lausanne-ouchy-wil@sportcal
-DTSTAMP:20261213T133913Z
-DTSTART:20260911T173000Z
-DTEND:20260911T191500Z
-SUMMARY:Stade-Lausanne-Ouchy 4-0 Wil
-DESCRIPTION:Swiss Challenge League
-LOCATION:Stade Olympique de la Pontaise
+UID:swisssl-20231001-fc-basel-1893-stade-lausanne-ouchy@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20231001T143000Z
+DTEND:20231001T161500Z
+SUMMARY:FC Basel 1893 0-3 Stade Lausanne-Ouchy
+DESCRIPTION:Швейцария Суперлигасы
 END:VEVENT
 BEGIN:VEVENT
-UID:challengech-20260920-yverdon-sport-stade-lausanne-ouchy-dia@sportcal
-DTSTAMP:20261213T133913Z
-DTSTART;VALUE=DATE:20260920
-DTEND;VALUE=DATE:20260921
-SUMMARY:OUCHY | Challenge League | Т9 | ✈️ | Yverdon Sport 🇨🇭
-DESCRIPTION:Басталуы: 14:00 (Europe/Madrid) · Swiss Challenge Leag
- ue\nСтадион: Stade municipal
+UID:swisssl-20231007-st-gallen-stade-lausanne-ouchy-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20231007
+DTEND;VALUE=DATE:20231008
+SUMMARY:LAUSANNE-OUCHY | Швейцария Суперлигасы | Т10 |
+  ✈️ | St. Gallen 🇨🇭
+DESCRIPTION:Басталуы: 20:30 (Europe/Madrid) · Швейцария 
+ Суперлигасы\nСтадион: Kybunpark
 END:VEVENT
 BEGIN:VEVENT
-UID:challengech-20260920-yverdon-sport-stade-lausanne-ouchy@sportcal
-DTSTAMP:20261213T133913Z
-DTSTART:20260920T120000Z
-DTEND:20260920T134500Z
-SUMMARY:Yverdon Sport 0-0 Stade-Lausanne-Ouchy
-DESCRIPTION:Swiss Challenge League
-LOCATION:Stade municipal
+UID:swisssl-20231007-st-gallen-stade-lausanne-ouchy@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20231007T183000Z
+DTEND:20231007T201500Z
+SUMMARY:St. Gallen 4-0 Stade Lausanne-Ouchy
+DESCRIPTION:Швейцария Суперлигасы
+LOCATION:Kybunpark
 END:VEVENT
 BEGIN:VEVENT
-UID:challengech-20261009-rapperswil-jona-stade-lausanne-ouchy-dia@sportcal
-DTSTAMP:20261213T133913Z
-DTSTART;VALUE=DATE:20261009
-DTEND;VALUE=DATE:20261010
-SUMMARY:OUCHY | Challenge League | Т10 | ✈️ | Rapperswil-Jona 🇨🇭
-DESCRIPTION:Басталуы: 19:30 (Europe/Madrid) · Swiss Challenge Leag
- ue\nСтадион: Sportstadion Grünfeld
+UID:swisssl-20231021-stade-lausanne-ouchy-lausanne-sport-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20231021
+DTEND;VALUE=DATE:20231022
+SUMMARY:LAUSANNE-OUCHY | Швейцария Суперлигасы | Т11 |
+  🏟️ | Lausanne-Sport 🇨🇭
+DESCRIPTION:Басталуы: 18:00 (Europe/Madrid) · Швейцария 
+ Суперлигасы
 END:VEVENT
 BEGIN:VEVENT
-UID:challengech-20261009-rapperswil-jona-stade-lausanne-ouchy@sportcal
-DTSTAMP:20261213T133913Z
-DTSTART:20261009T173000Z
-DTEND:20261009T191500Z
-SUMMARY:Rapperswil-Jona 0-3 Stade-Lausanne-Ouchy
-DESCRIPTION:Swiss Challenge League
-LOCATION:Sportstadion Grünfeld
+UID:swisssl-20231021-stade-lausanne-ouchy-lausanne-sport@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20231021T160000Z
+DTEND:20231021T174500Z
+SUMMARY:Stade Lausanne-Ouchy 2-2 Lausanne-Sport
+DESCRIPTION:Швейцария Суперлигасы
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20231028-zurich-stade-lausanne-ouchy-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20231028
+DTEND;VALUE=DATE:20231029
+SUMMARY:LAUSANNE-OUCHY | Швейцария Суперлигасы | Т12 |
+  ✈️ | Zürich 🇨🇭
+DESCRIPTION:Басталуы: 20:30 (Europe/Madrid) · Швейцария 
+ Суперлигасы
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20231028-zurich-stade-lausanne-ouchy@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20231028T183000Z
+DTEND:20231028T201500Z
+SUMMARY:Zürich 1-1 Stade Lausanne-Ouchy
+DESCRIPTION:Швейцария Суперлигасы
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20231105-stade-lausanne-ouchy-st-gallen-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20231105
+DTEND;VALUE=DATE:20231106
+SUMMARY:LAUSANNE-OUCHY | Швейцария Суперлигасы | Т13 |
+  🏟️ | St. Gallen 🇨🇭
+DESCRIPTION:Басталуы: 16:30 (Europe/Madrid) · Швейцария 
+ Суперлигасы
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20231105-stade-lausanne-ouchy-st-gallen@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20231105T153000Z
+DTEND:20231105T171500Z
+SUMMARY:Stade Lausanne-Ouchy 2-5 St. Gallen
+DESCRIPTION:Швейцария Суперлигасы
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20231112-grasshopper-club-zurich-stade-lausanne-ouchy-dia@sport
+ cal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20231112
+DTEND;VALUE=DATE:20231113
+SUMMARY:LAUSANNE-OUCHY | Швейцария Суперлигасы | Т14 |
+  ✈️ | Grasshopper Club Zürich 🇨🇭
+DESCRIPTION:Басталуы: 14:15 (Europe/Madrid) · Швейцария 
+ Суперлигасы
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20231112-grasshopper-club-zurich-stade-lausanne-ouchy@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20231112T131500Z
+DTEND:20231112T150000Z
+SUMMARY:Grasshopper Club Zürich 5-2 Stade Lausanne-Ouchy
+DESCRIPTION:Швейцария Суперлигасы
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20231126-lausanne-sport-stade-lausanne-ouchy-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20231126
+DTEND;VALUE=DATE:20231127
+SUMMARY:LAUSANNE-OUCHY | Швейцария Суперлигасы | Т15 |
+  ✈️ | Lausanne-Sport 🇨🇭
+DESCRIPTION:Басталуы: 14:15 (Europe/Madrid) · Швейцария 
+ Суперлигасы\nСтадион: Stade de la Tuilière
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20231126-lausanne-sport-stade-lausanne-ouchy@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20231126T131500Z
+DTEND:20231126T150000Z
+SUMMARY:Lausanne-Sport 1-0 Stade Lausanne-Ouchy
+DESCRIPTION:Швейцария Суперлигасы
+LOCATION:Stade de la Tuilière
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20231202-stade-lausanne-ouchy-fc-basel-1893-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20231202
+DTEND;VALUE=DATE:20231203
+SUMMARY:LAUSANNE-OUCHY | Швейцария Суперлигасы | Т16 |
+  🏟️ | FC Basel 1893 🇨🇭
+DESCRIPTION:Басталуы: 18:00 (Europe/Madrid) · Швейцария 
+ Суперлигасы
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20231202-stade-lausanne-ouchy-fc-basel-1893@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20231202T170000Z
+DTEND:20231202T184500Z
+SUMMARY:Stade Lausanne-Ouchy 1-1 FC Basel 1893
+DESCRIPTION:Швейцария Суперлигасы
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20231206-bsc-young-boys-stade-lausanne-ouchy-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20231206
+DTEND;VALUE=DATE:20231207
+SUMMARY:LAUSANNE-OUCHY | Швейцария Суперлигасы | Т5 | 
+ ✈️ | BSC Young Boys 🇨🇭
+DESCRIPTION:Басталуы: 20:30 (Europe/Madrid) · Швейцария 
+ Суперлигасы
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20231206-bsc-young-boys-stade-lausanne-ouchy@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20231206T193000Z
+DTEND:20231206T211500Z
+SUMMARY:BSC Young Boys 1-0 Stade Lausanne-Ouchy
+DESCRIPTION:Швейцария Суперлигасы
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20231210-yverdon-sport-fc-stade-lausanne-ouchy-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20231210
+DTEND;VALUE=DATE:20231211
+SUMMARY:LAUSANNE-OUCHY | Швейцария Суперлигасы | Т17 |
+  ✈️ | Yverdon Sport FC 🇨🇭
+DESCRIPTION:Басталуы: 16:30 (Europe/Madrid) · Швейцария 
+ Суперлигасы
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20231210-yverdon-sport-fc-stade-lausanne-ouchy@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20231210T153000Z
+DTEND:20231210T171500Z
+SUMMARY:Yverdon Sport FC 2-1 Stade Lausanne-Ouchy
+DESCRIPTION:Швейцария Суперлигасы
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20231216-stade-lausanne-ouchy-bsc-young-boys-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20231216
+DTEND;VALUE=DATE:20231217
+SUMMARY:LAUSANNE-OUCHY | Швейцария Суперлигасы | Т18 |
+  🏟️ | BSC Young Boys 🇨🇭
+DESCRIPTION:Басталуы: 18:00 (Europe/Madrid) · Швейцария 
+ Суперлигасы
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20231216-stade-lausanne-ouchy-bsc-young-boys@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20231216T170000Z
+DTEND:20231216T184500Z
+SUMMARY:Stade Lausanne-Ouchy 1-3 BSC Young Boys
+DESCRIPTION:Швейцария Суперлигасы
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20240121-lugano-stade-lausanne-ouchy-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20240121
+DTEND;VALUE=DATE:20240122
+SUMMARY:LAUSANNE-OUCHY | Швейцария Суперлигасы | Т19 |
+  ✈️ | Lugano 🇨🇭
+DESCRIPTION:Басталуы: 16:30 (Europe/Madrid) · Швейцария 
+ Суперлигасы\nСтадион: Cornaredo Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20240121-lugano-stade-lausanne-ouchy@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20240121T153000Z
+DTEND:20240121T171500Z
+SUMMARY:Lugano 2-3 Stade Lausanne-Ouchy
+DESCRIPTION:Швейцария Суперлигасы
+LOCATION:Cornaredo Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20240127-stade-lausanne-ouchy-fc-winterthur-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20240127
+DTEND;VALUE=DATE:20240128
+SUMMARY:LAUSANNE-OUCHY | Швейцария Суперлигасы | Т20 |
+  🏟️ | FC Winterthur 🇨🇭
+DESCRIPTION:Басталуы: 18:00 (Europe/Madrid) · Швейцария 
+ Суперлигасы
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20240127-stade-lausanne-ouchy-fc-winterthur@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20240127T170000Z
+DTEND:20240127T184500Z
+SUMMARY:Stade Lausanne-Ouchy 1-3 FC Winterthur
+DESCRIPTION:Швейцария Суперлигасы
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20240201-stade-lausanne-ouchy-luzern-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20240201
+DTEND;VALUE=DATE:20240202
+SUMMARY:LAUSANNE-OUCHY | Швейцария Суперлигасы | Т21 |
+  🏟️ | Luzern 🇨🇭
+DESCRIPTION:Басталуы: 20:30 (Europe/Madrid) · Швейцария 
+ Суперлигасы
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20240201-stade-lausanne-ouchy-luzern@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20240201T193000Z
+DTEND:20240201T211500Z
+SUMMARY:Stade Lausanne-Ouchy 0-3 Luzern
+DESCRIPTION:Швейцария Суперлигасы
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20240204-servette-stade-lausanne-ouchy-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20240204
+DTEND;VALUE=DATE:20240205
+SUMMARY:LAUSANNE-OUCHY | Швейцария Суперлигасы | Т22 |
+  ✈️ | Servette 🇨🇭
+DESCRIPTION:Басталуы: 16:30 (Europe/Madrid) · Швейцария 
+ Суперлигасы\nСтадион: Stade de Genève
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20240204-servette-stade-lausanne-ouchy@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20240204T153000Z
+DTEND:20240204T171500Z
+SUMMARY:Servette 3-1 Stade Lausanne-Ouchy
+DESCRIPTION:Швейцария Суперлигасы
+LOCATION:Stade de Genève
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20240210-stade-lausanne-ouchy-lausanne-sport-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20240210
+DTEND;VALUE=DATE:20240211
+SUMMARY:LAUSANNE-OUCHY | Швейцария Суперлигасы | Т23 |
+  🏟️ | Lausanne-Sport 🇨🇭
+DESCRIPTION:Басталуы: 18:00 (Europe/Madrid) · Швейцария 
+ Суперлигасы
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20240210-stade-lausanne-ouchy-lausanne-sport@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20240210T170000Z
+DTEND:20240210T184500Z
+SUMMARY:Stade Lausanne-Ouchy 1-1 Lausanne-Sport
+DESCRIPTION:Швейцария Суперлигасы
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20240218-bsc-young-boys-stade-lausanne-ouchy-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20240218
+DTEND;VALUE=DATE:20240219
+SUMMARY:LAUSANNE-OUCHY | Швейцария Суперлигасы | Т24 |
+  ✈️ | BSC Young Boys 🇨🇭
+DESCRIPTION:Басталуы: 14:15 (Europe/Madrid) · Швейцария 
+ Суперлигасы
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20240218-bsc-young-boys-stade-lausanne-ouchy@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20240218T131500Z
+DTEND:20240218T150000Z
+SUMMARY:BSC Young Boys 1-0 Stade Lausanne-Ouchy
+DESCRIPTION:Швейцария Суперлигасы
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20240224-st-gallen-stade-lausanne-ouchy-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20240224
+DTEND;VALUE=DATE:20240225
+SUMMARY:LAUSANNE-OUCHY | Швейцария Суперлигасы | Т25 |
+  ✈️ | St. Gallen 🇨🇭
+DESCRIPTION:Басталуы: 18:00 (Europe/Madrid) · Швейцария 
+ Суперлигасы\nСтадион: Kybunpark
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20240224-st-gallen-stade-lausanne-ouchy@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20240224T170000Z
+DTEND:20240224T184500Z
+SUMMARY:St. Gallen 1-0 Stade Lausanne-Ouchy
+DESCRIPTION:Швейцария Суперлигасы
+LOCATION:Kybunpark
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20240302-stade-lausanne-ouchy-grasshopper-club-zurich-dia@sport
+ cal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20240302
+DTEND;VALUE=DATE:20240303
+SUMMARY:LAUSANNE-OUCHY | Швейцария Суперлигасы | Т26 |
+  🏟️ | Grasshopper Club Zürich 🇨🇭
+DESCRIPTION:Басталуы: 18:00 (Europe/Madrid) · Швейцария 
+ Суперлигасы
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20240302-stade-lausanne-ouchy-grasshopper-club-zurich@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20240302T170000Z
+DTEND:20240302T184500Z
+SUMMARY:Stade Lausanne-Ouchy 1-1 Grasshopper Club Zürich
+DESCRIPTION:Швейцария Суперлигасы
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20240310-stade-lausanne-ouchy-luzern-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20240310
+DTEND;VALUE=DATE:20240311
+SUMMARY:LAUSANNE-OUCHY | Швейцария Суперлигасы | Т27 |
+  🏟️ | Luzern 🇨🇭
+DESCRIPTION:Басталуы: 16:30 (Europe/Madrid) · Швейцария 
+ Суперлигасы
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20240310-stade-lausanne-ouchy-luzern@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20240310T153000Z
+DTEND:20240310T171500Z
+SUMMARY:Stade Lausanne-Ouchy 2-1 Luzern
+DESCRIPTION:Швейцария Суперлигасы
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20240317-zurich-stade-lausanne-ouchy-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20240317
+DTEND;VALUE=DATE:20240318
+SUMMARY:LAUSANNE-OUCHY | Швейцария Суперлигасы | Т28 |
+  ✈️ | Zürich 🇨🇭
+DESCRIPTION:Басталуы: 14:15 (Europe/Madrid) · Швейцария 
+ Суперлигасы
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20240317-zurich-stade-lausanne-ouchy@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20240317T131500Z
+DTEND:20240317T150000Z
+SUMMARY:Zürich 2-2 Stade Lausanne-Ouchy
+DESCRIPTION:Швейцария Суперлигасы
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20240330-stade-lausanne-ouchy-lugano-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20240330
+DTEND;VALUE=DATE:20240331
+SUMMARY:LAUSANNE-OUCHY | Швейцария Суперлигасы | Т29 |
+  🏟️ | Lugano 🇨🇭
+DESCRIPTION:Басталуы: 18:00 (Europe/Madrid) · Швейцария 
+ Суперлигасы
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20240330-stade-lausanne-ouchy-lugano@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20240330T170000Z
+DTEND:20240330T184500Z
+SUMMARY:Stade Lausanne-Ouchy 1-3 Lugano
+DESCRIPTION:Швейцария Суперлигасы
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20240403-servette-stade-lausanne-ouchy-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20240403
+DTEND;VALUE=DATE:20240404
+SUMMARY:LAUSANNE-OUCHY | Швейцария Суперлигасы | Т30 |
+  ✈️ | Servette 🇨🇭
+DESCRIPTION:Басталуы: 20:30 (Europe/Madrid) · Швейцария 
+ Суперлигасы\nСтадион: Stade de Genève
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20240403-servette-stade-lausanne-ouchy@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20240403T183000Z
+DTEND:20240403T201500Z
+SUMMARY:Servette 1-2 Stade Lausanne-Ouchy
+DESCRIPTION:Швейцария Суперлигасы
+LOCATION:Stade de Genève
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20240406-stade-lausanne-ouchy-fc-basel-1893-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20240406
+DTEND;VALUE=DATE:20240407
+SUMMARY:LAUSANNE-OUCHY | Швейцария Суперлигасы | Т31 |
+  🏟️ | FC Basel 1893 🇨🇭
+DESCRIPTION:Басталуы: 18:00 (Europe/Madrid) · Швейцария 
+ Суперлигасы
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20240406-stade-lausanne-ouchy-fc-basel-1893@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20240406T160000Z
+DTEND:20240406T174500Z
+SUMMARY:Stade Lausanne-Ouchy 0-2 FC Basel 1893
+DESCRIPTION:Швейцария Суперлигасы
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20240414-stade-lausanne-ouchy-fc-winterthur-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20240414
+DTEND;VALUE=DATE:20240415
+SUMMARY:LAUSANNE-OUCHY | Швейцария Суперлигасы | Т32 |
+  🏟️ | FC Winterthur 🇨🇭
+DESCRIPTION:Басталуы: 16:30 (Europe/Madrid) · Швейцария 
+ Суперлигасы
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20240414-stade-lausanne-ouchy-fc-winterthur@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20240414T143000Z
+DTEND:20240414T161500Z
+SUMMARY:Stade Lausanne-Ouchy 0-1 FC Winterthur
+DESCRIPTION:Швейцария Суперлигасы
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20240420-yverdon-sport-fc-stade-lausanne-ouchy-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20240420
+DTEND;VALUE=DATE:20240421
+SUMMARY:LAUSANNE-OUCHY | Швейцария Суперлигасы | Т33 |
+  ✈️ | Yverdon Sport FC 🇨🇭
+DESCRIPTION:Басталуы: 18:00 (Europe/Madrid) · Швейцария 
+ Суперлигасы
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20240420-yverdon-sport-fc-stade-lausanne-ouchy@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20240420T160000Z
+DTEND:20240420T174500Z
+SUMMARY:Yverdon Sport FC 3-0 Stade Lausanne-Ouchy
+DESCRIPTION:Швейцария Суперлигасы
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20240504-grasshopper-club-zurich-stade-lausanne-ouchy-dia@sport
+ cal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20240504
+DTEND;VALUE=DATE:20240505
+SUMMARY:LAUSANNE-OUCHY | Швейцария Суперлигасы | Т34 |
+  ✈️ | Grasshopper Club Zürich 🇨🇭
+DESCRIPTION:Басталуы: 18:00 (Europe/Madrid) · Швейцария 
+ Суперлигасы
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20240504-grasshopper-club-zurich-stade-lausanne-ouchy@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20240504T160000Z
+DTEND:20240504T174500Z
+SUMMARY:Grasshopper Club Zürich 3-2 Stade Lausanne-Ouchy
+DESCRIPTION:Швейцария Суперлигасы
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20240511-stade-lausanne-ouchy-yverdon-sport-fc-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20240511
+DTEND;VALUE=DATE:20240512
+SUMMARY:LAUSANNE-OUCHY | Швейцария Суперлигасы | Т35 |
+  🏟️ | Yverdon Sport FC 🇨🇭
+DESCRIPTION:Басталуы: 20:30 (Europe/Madrid) · Швейцария 
+ Суперлигасы
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20240511-stade-lausanne-ouchy-yverdon-sport-fc@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20240511T183000Z
+DTEND:20240511T201500Z
+SUMMARY:Stade Lausanne-Ouchy 3-1 Yverdon Sport FC
+DESCRIPTION:Швейцария Суперлигасы
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20240514-fc-basel-1893-stade-lausanne-ouchy-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20240514
+DTEND;VALUE=DATE:20240515
+SUMMARY:LAUSANNE-OUCHY | Швейцария Суперлигасы | Т36 |
+  ✈️ | FC Basel 1893 🇨🇭
+DESCRIPTION:Басталуы: 20:30 (Europe/Madrid) · Швейцария 
+ Суперлигасы
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20240514-fc-basel-1893-stade-lausanne-ouchy@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20240514T183000Z
+DTEND:20240514T201500Z
+SUMMARY:FC Basel 1893 2-0 Stade Lausanne-Ouchy
+DESCRIPTION:Швейцария Суперлигасы
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20240518-stade-lausanne-ouchy-lausanne-sport-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20240518
+DTEND;VALUE=DATE:20240519
+SUMMARY:LAUSANNE-OUCHY | Швейцария Суперлигасы | Т37 |
+  🏟️ | Lausanne-Sport 🇨🇭
+DESCRIPTION:Басталуы: 18:00 (Europe/Madrid) · Швейцария 
+ Суперлигасы
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20240518-stade-lausanne-ouchy-lausanne-sport@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20240518T160000Z
+DTEND:20240518T174500Z
+SUMMARY:Stade Lausanne-Ouchy 0-4 Lausanne-Sport
+DESCRIPTION:Швейцария Суперлигасы
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20240521-luzern-stade-lausanne-ouchy-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20240521
+DTEND;VALUE=DATE:20240522
+SUMMARY:LAUSANNE-OUCHY | Швейцария Суперлигасы | Т38 |
+  ✈️ | Luzern 🇨🇭
+DESCRIPTION:Басталуы: 20:30 (Europe/Madrid) · Швейцария 
+ Суперлигасы
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20240521-luzern-stade-lausanne-ouchy@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20240521T183000Z
+DTEND:20240521T201500Z
+SUMMARY:Luzern 1-2 Stade Lausanne-Ouchy
+DESCRIPTION:Швейцария Суперлигасы
 END:VEVENT
 BEGIN:VEVENT
 UID:swisscup-20261016-stade-lausanne-ouchy-etoile-carouge-dia@sportcal
-DTSTAMP:20261213T133913Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261016
 DTEND;VALUE=DATE:20261017
 SUMMARY:LAUSANNE-OUCHY | Швейцария кубогы | Екінші к
@@ -198,7 +712,7 @@ DESCRIPTION:Басталуы: 19:00 (Europe/Madrid) · Швейцария
 END:VEVENT
 BEGIN:VEVENT
 UID:swisscup-20261016-stade-lausanne-ouchy-etoile-carouge@sportcal
-DTSTAMP:20261213T133913Z
+DTSTAMP:20261215T182745Z
 DTSTART:20261016T170000Z
 DTEND:20261016T184500Z
 SUMMARY:Stade Lausanne-Ouchy 3-0 Étoile Carouge
@@ -206,99 +720,8 @@ DESCRIPTION:Швейцария кубогы
 LOCATION:Pontaise\, Lausanne
 END:VEVENT
 BEGIN:VEVENT
-UID:challengech-20261023-stade-lausanne-ouchy-neuchatel-xamax-dia@sportcal
-DTSTAMP:20261213T133913Z
-DTSTART;VALUE=DATE:20261023
-DTEND;VALUE=DATE:20261024
-SUMMARY:OUCHY | Challenge League | Т11 | 🏟️ | Neuchatel Xamax 🇨
- 🇭
-DESCRIPTION:Басталуы: 19:30 (Europe/Madrid) · Swiss Challenge Leag
- ue\nСтадион: Stade Olympique de la Pontaise
-END:VEVENT
-BEGIN:VEVENT
-UID:challengech-20261023-stade-lausanne-ouchy-neuchatel-xamax@sportcal
-DTSTAMP:20261213T133913Z
-DTSTART:20261023T173000Z
-DTEND:20261023T191500Z
-SUMMARY:Stade-Lausanne-Ouchy 0-0 Neuchatel Xamax
-DESCRIPTION:Swiss Challenge League
-LOCATION:Stade Olympique de la Pontaise
-END:VEVENT
-BEGIN:VEVENT
-UID:challengech-20261030-stade-lausanne-ouchy-yverdon-sport-dia@sportcal
-DTSTAMP:20261213T133913Z
-DTSTART;VALUE=DATE:20261030
-DTEND;VALUE=DATE:20261031
-SUMMARY:OUCHY | Challenge League | Т12 | 🏟️ | Yverdon Sport 🇨🇭
-DESCRIPTION:Басталуы: 19:30 (Europe/Madrid) · Swiss Challenge Leag
- ue\nСтадион: Stade Olympique de la Pontaise
-END:VEVENT
-BEGIN:VEVENT
-UID:challengech-20261030-stade-lausanne-ouchy-yverdon-sport@sportcal
-DTSTAMP:20261213T133913Z
-DTSTART:20261030T183000Z
-DTEND:20261030T201500Z
-SUMMARY:Stade-Lausanne-Ouchy 3-2 Yverdon Sport
-DESCRIPTION:Swiss Challenge League
-LOCATION:Stade Olympique de la Pontaise
-END:VEVENT
-BEGIN:VEVENT
-UID:challengech-20261106-stade-nyonnais-stade-lausanne-ouchy-dia@sportcal
-DTSTAMP:20261213T133913Z
-DTSTART;VALUE=DATE:20261106
-DTEND;VALUE=DATE:20261107
-SUMMARY:OUCHY | Challenge League | Т13 | ✈️ | Stade Nyonnais 🇨🇭
-DESCRIPTION:Басталуы: 19:30 (Europe/Madrid) · Swiss Challenge Leag
- ue\nСтадион: Centre sportif de Colovray
-END:VEVENT
-BEGIN:VEVENT
-UID:challengech-20261106-stade-nyonnais-stade-lausanne-ouchy@sportcal
-DTSTAMP:20261213T133913Z
-DTSTART:20261106T183000Z
-DTEND:20261106T201500Z
-SUMMARY:Stade Nyonnais 1-5 Stade-Lausanne-Ouchy
-DESCRIPTION:Swiss Challenge League
-LOCATION:Centre sportif de Colovray
-END:VEVENT
-BEGIN:VEVENT
-UID:challengech-20261120-stade-lausanne-ouchy-kriens-dia@sportcal
-DTSTAMP:20261213T133913Z
-DTSTART;VALUE=DATE:20261120
-DTEND;VALUE=DATE:20261121
-SUMMARY:OUCHY | Challenge League | Т14 | 🏟️ | Kriens 🇨🇭
-DESCRIPTION:Басталуы: 19:30 (Europe/Madrid) · Swiss Challenge Leag
- ue\nСтадион: Stade Olympique de la Pontaise
-END:VEVENT
-BEGIN:VEVENT
-UID:challengech-20261120-stade-lausanne-ouchy-kriens@sportcal
-DTSTAMP:20261213T133913Z
-DTSTART:20261120T183000Z
-DTEND:20261120T201500Z
-SUMMARY:Stade-Lausanne-Ouchy 3-1 Kriens
-DESCRIPTION:Swiss Challenge League
-LOCATION:Stade Olympique de la Pontaise
-END:VEVENT
-BEGIN:VEVENT
-UID:challengech-20261127-etoile-carouge-stade-lausanne-ouchy-dia@sportcal
-DTSTAMP:20261213T133913Z
-DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20261128
-SUMMARY:OUCHY | Challenge League | Т15 | ✈️ | Étoile Carouge 🇨🇭
-DESCRIPTION:Басталуы: 20:15 (Europe/Madrid) · Swiss Challenge Leag
- ue\nСтадион: Stade de la Fontenette
-END:VEVENT
-BEGIN:VEVENT
-UID:challengech-20261127-etoile-carouge-stade-lausanne-ouchy@sportcal
-DTSTAMP:20261213T133913Z
-DTSTART:20261127T191500Z
-DTEND:20261127T210000Z
-SUMMARY:Étoile Carouge 0-2 Stade-Lausanne-Ouchy
-DESCRIPTION:Swiss Challenge League
-LOCATION:Stade de la Fontenette
-END:VEVENT
-BEGIN:VEVENT
 UID:swisscup-20261202-stade-lausanne-ouchy-sion-dia@sportcal
-DTSTAMP:20261213T133913Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261203
 SUMMARY:LAUSANNE-OUCHY | Швейцария кубогы | Үшінші к
@@ -308,65 +731,11 @@ DESCRIPTION:Басталуы: 19:00 (Europe/Madrid) · Швейцария
 END:VEVENT
 BEGIN:VEVENT
 UID:swisscup-20261202-stade-lausanne-ouchy-sion@sportcal
-DTSTAMP:20261213T133913Z
+DTSTAMP:20261215T182745Z
 DTSTART:20261202T180000Z
 DTEND:20261202T194500Z
 SUMMARY:Stade Lausanne-Ouchy 3-2 Sion
 DESCRIPTION:Швейцария кубогы
 LOCATION:Stade Olympique de la Pontaise\, Lausanne
-END:VEVENT
-BEGIN:VEVENT
-UID:challengech-20261205-stade-lausanne-ouchy-fc-winterthur-dia@sportcal
-DTSTAMP:20261213T133913Z
-DTSTART;VALUE=DATE:20261205
-DTEND;VALUE=DATE:20261206
-SUMMARY:OUCHY | Challenge League | Т16 | 🏟️ | FC Winterthur 🇨🇭
-DESCRIPTION:Басталуы: 18:00 (Europe/Madrid) · Swiss Challenge Leag
- ue\nСтадион: Stade Olympique de la Pontaise
-END:VEVENT
-BEGIN:VEVENT
-UID:challengech-20261205-stade-lausanne-ouchy-fc-winterthur@sportcal
-DTSTAMP:20261213T133913Z
-DTSTART:20261205T170000Z
-DTEND:20261205T184500Z
-SUMMARY:Stade-Lausanne-Ouchy 0-2 FC Winterthur
-DESCRIPTION:Swiss Challenge League
-LOCATION:Stade Olympique de la Pontaise
-END:VEVENT
-BEGIN:VEVENT
-UID:challengech-20261211-stade-lausanne-ouchy-aarau-dia@sportcal
-DTSTAMP:20261213T133913Z
-DTSTART;VALUE=DATE:20261211
-DTEND;VALUE=DATE:20261212
-SUMMARY:OUCHY | Challenge League | Т17 | 🏟️ | Aarau 🇨🇭
-DESCRIPTION:Басталуы: 20:15 (Europe/Madrid) · Swiss Challenge Leag
- ue\nСтадион: Stade Olympique de la Pontaise
-END:VEVENT
-BEGIN:VEVENT
-UID:challengech-20261211-stade-lausanne-ouchy-aarau@sportcal
-DTSTAMP:20261213T133913Z
-DTSTART:20261211T191500Z
-DTEND:20261211T210000Z
-SUMMARY:Stade-Lausanne-Ouchy 3-0 Aarau
-DESCRIPTION:Swiss Challenge League
-LOCATION:Stade Olympique de la Pontaise
-END:VEVENT
-BEGIN:VEVENT
-UID:challengech-20261218-wil-stade-lausanne-ouchy-dia@sportcal
-DTSTAMP:20261213T133913Z
-DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261219
-SUMMARY:OUCHY | Challenge League | Т18 | ✈️ | Wil 🇨🇭
-DESCRIPTION:Басталуы: 19:30 (Europe/Madrid) · Swiss Challenge Leag
- ue\nСтадион: Lidl Arena
-END:VEVENT
-BEGIN:VEVENT
-UID:challengech-20261218-wil-stade-lausanne-ouchy@sportcal
-DTSTAMP:20261213T133913Z
-DTSTART:20261218T183000Z
-DTEND:20261218T201500Z
-SUMMARY:Wil - Stade-Lausanne-Ouchy
-DESCRIPTION:Swiss Challenge League
-LOCATION:Lidl Arena
 END:VEVENT
 END:VCALENDAR

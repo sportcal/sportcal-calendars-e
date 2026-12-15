@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Weymouth · ФА Куп
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:facup-20221105-weymouth-afc-wimbledon-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20221105
+DTEND;VALUE=DATE:20221106
+SUMMARY:WEYMOUTH | ФА Куп | Прво коло | 🏟️ | AFC Wimbledo
+ n 🇬🇧
+DESCRIPTION:Почеток: 16:00 (Europe/Madrid) · ФА Куп\nСтад
+ ион: Bob Lucas Stadium\, Weymouth
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20221105-weymouth-afc-wimbledon@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20221105T150000Z
+DTEND:20221105T164500Z
+SUMMARY:Weymouth 1-1 AFC Wimbledon
+DESCRIPTION:ФА Куп
+LOCATION:Bob Lucas Stadium\, Weymouth
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20221115-afc-wimbledon-weymouth-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20221115
+DTEND;VALUE=DATE:20221116
+SUMMARY:WEYMOUTH | ФА Куп | Прво коло | ✈️ | AFC Wimbledon
+  🇬🇧
+DESCRIPTION:Почеток: 20:45 (Europe/Madrid) · ФА Куп\nСтад
+ ион: Plough Lane\, Merton
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20221115-afc-wimbledon-weymouth@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20221115T194500Z
+DTEND:20221115T213000Z
+SUMMARY:AFC Wimbledon 3-1 Weymouth
+DESCRIPTION:ФА Куп
+LOCATION:Plough Lane\, Merton
+END:VEVENT
+END:VCALENDAR

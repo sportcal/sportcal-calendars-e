@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Nord · Totes les competicions
+X-WR-CALDESC:Totes les competicions: Coupe de France\, Norwegian Cup.
+X-SPORTCAL-COMBINED:coupedefrance,norwegiancup
+BEGIN:VEVENT
+UID:coupedefrance-20151114-nord-volvic-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20151114
+DTEND;VALUE=DATE:20151115
+SUMMARY:NORD | Куп дэ Франс | Раўнд 7 | 🏟️ | Volvic 
+ 🇫🇷
+DESCRIPTION:Пачатак: 19:00 (Europe/Madrid) · Куп дэ Франс
+ \nСтадыён: Stade Municipal\, Marans
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20151114-nord-volvic@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20151114T180000Z
+DTEND:20151114T194500Z
+SUMMARY:Nord 0-1 Volvic
+DESCRIPTION:Куп дэ Франс
+LOCATION:Stade Municipal\, Marans
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20260822-nord-djerv-1919-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20260822
+DTEND;VALUE=DATE:20260823
+SUMMARY:NORD | Кубак Нарвегіі | Першы раўнд | 🏟
+ ️ | Djerv 1919 🇳🇴
+DESCRIPTION:Пачатак: 16:00 (Europe/Madrid) · Кубак Нарве
+ гіі\nСтадыён: Nord Stadion\, Haugesund
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20260822-nord-djerv-1919@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20260822T140000Z
+DTEND:20260822T154500Z
+SUMMARY:Nord 0-4 Djerv 1919
+DESCRIPTION:Кубак Нарвегіі
+LOCATION:Nord Stadion\, Haugesund
+END:VEVENT
+END:VCALENDAR

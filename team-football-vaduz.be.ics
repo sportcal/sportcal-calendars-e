@@ -4,12 +4,1464 @@ PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:FC Vaduz · Totes les competicions
-X-WR-CALDESC:Totes les competicions: Liechtenstein Cup\, Swiss Super League
- .
-X-SPORTCAL-COMBINED:liechtensteincup,swisssl
+X-WR-CALDESC:Totes les competicions: Conference League\, Liechtenstein Cup\
+ , Swiss Super League.
+X-SPORTCAL-COMBINED:conference,liechtensteincup,swisssl
+BEGIN:VEVENT
+UID:swisssl-20140720-thun-vaduz-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20140720
+DTEND;VALUE=DATE:20140721
+SUMMARY:VADUZ | Швейцарская Суперліга | Т1 | ✈️ | 
+ Thun 🇨🇭
+DESCRIPTION:Пачатак: 13:45 (Europe/Madrid) · Швейцарская
+  Суперліга
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20140720-thun-vaduz@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20140720T114500Z
+DTEND:20140720T133000Z
+SUMMARY:Thun 1-0 Vaduz
+DESCRIPTION:Швейцарская Суперліга
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20140727-vaduz-zurich-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20140727
+DTEND;VALUE=DATE:20140728
+SUMMARY:VADUZ | Швейцарская Суперліга | Т2 | 🏟️ |
+  Zürich 🇨🇭
+DESCRIPTION:Пачатак: 13:45 (Europe/Madrid) · Швейцарская
+  Суперліга\nСтадыён: Rheinpark Stadion
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20140727-vaduz-zurich@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20140727T114500Z
+DTEND:20140727T133000Z
+SUMMARY:Vaduz 1-4 Zürich
+DESCRIPTION:Швейцарская Суперліга
+LOCATION:Rheinpark Stadion
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20140806-fc-aarau-vaduz-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20140806
+DTEND;VALUE=DATE:20140807
+SUMMARY:VADUZ | Швейцарская Суперліга | Т3 | ✈️ | 
+ FC Aarau 🇨🇭
+DESCRIPTION:Пачатак: 19:45 (Europe/Madrid) · Швейцарская
+  Суперліга
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20140806-fc-aarau-vaduz@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20140806T174500Z
+DTEND:20140806T193000Z
+SUMMARY:FC Aarau 1-1 Vaduz
+DESCRIPTION:Швейцарская Суперліга
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20140810-sion-vaduz-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20140810
+DTEND;VALUE=DATE:20140811
+SUMMARY:VADUZ | Швейцарская Суперліга | Т4 | ✈️ | 
+ Sion 🇨🇭
+DESCRIPTION:Пачатак: 13:45 (Europe/Madrid) · Швейцарская
+  Суперліга\nСтадыён: Stade de Tourbillon
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20140810-sion-vaduz@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20140810T114500Z
+DTEND:20140810T133000Z
+SUMMARY:Sion 1-0 Vaduz
+DESCRIPTION:Швейцарская Суперліга
+LOCATION:Stade de Tourbillon
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20140813-vaduz-luzern-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20140813
+DTEND;VALUE=DATE:20140814
+SUMMARY:VADUZ | Швейцарская Суперліга | Т5 | 🏟️ |
+  Luzern 🇨🇭
+DESCRIPTION:Пачатак: 19:45 (Europe/Madrid) · Швейцарская
+  Суперліга\nСтадыён: Rheinpark Stadion
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20140813-vaduz-luzern@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20140813T174500Z
+DTEND:20140813T193000Z
+SUMMARY:Vaduz 1-1 Luzern
+DESCRIPTION:Швейцарская Суперліга
+LOCATION:Rheinpark Stadion
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20140817-vaduz-bsc-young-boys-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20140817
+DTEND;VALUE=DATE:20140818
+SUMMARY:VADUZ | Швейцарская Суперліга | Т6 | 🏟️ |
+  BSC Young Boys 🇨🇭
+DESCRIPTION:Пачатак: 16:00 (Europe/Madrid) · Швейцарская
+  Суперліга\nСтадыён: Rheinpark Stadion
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20140817-vaduz-bsc-young-boys@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20140817T140000Z
+DTEND:20140817T154500Z
+SUMMARY:Vaduz 0-2 BSC Young Boys
+DESCRIPTION:Швейцарская Суперліга
+LOCATION:Rheinpark Stadion
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20140831-grasshopper-club-zurich-vaduz-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20140831
+DTEND;VALUE=DATE:20140901
+SUMMARY:VADUZ | Швейцарская Суперліга | Т7 | ✈️ | 
+ Grasshopper Club Zürich 🇨🇭
+DESCRIPTION:Пачатак: 13:45 (Europe/Madrid) · Швейцарская
+  Суперліга
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20140831-grasshopper-club-zurich-vaduz@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20140831T114500Z
+DTEND:20140831T133000Z
+SUMMARY:Grasshopper Club Zürich 0-1 Vaduz
+DESCRIPTION:Швейцарская Суперліга
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20140914-vaduz-st-gallen-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20140914
+DTEND;VALUE=DATE:20140915
+SUMMARY:VADUZ | Швейцарская Суперліга | Т8 | 🏟️ |
+  St. Gallen 🇨🇭
+DESCRIPTION:Пачатак: 13:45 (Europe/Madrid) · Швейцарская
+  Суперліга\nСтадыён: Rheinpark Stadion
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20140914-vaduz-st-gallen@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20140914T114500Z
+DTEND:20140914T133000Z
+SUMMARY:Vaduz 2-2 St. Gallen
+DESCRIPTION:Швейцарская Суперліга
+LOCATION:Rheinpark Stadion
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20140923-fc-basel-1893-vaduz-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20140923
+DTEND;VALUE=DATE:20140924
+SUMMARY:VADUZ | Швейцарская Суперліга | Т9 | ✈️ | 
+ FC Basel 1893 🇨🇭
+DESCRIPTION:Пачатак: 19:45 (Europe/Madrid) · Швейцарская
+  Суперліга
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20140923-fc-basel-1893-vaduz@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20140923T174500Z
+DTEND:20140923T193000Z
+SUMMARY:FC Basel 1893 3-1 Vaduz
+DESCRIPTION:Швейцарская Суперліга
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20140928-vaduz-sion-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20140928
+DTEND;VALUE=DATE:20140929
+SUMMARY:VADUZ | Швейцарская Суперліга | Т10 | 🏟️ 
+ | Sion 🇨🇭
+DESCRIPTION:Пачатак: 13:45 (Europe/Madrid) · Швейцарская
+  Суперліга\nСтадыён: Rheinpark Stadion
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20140928-vaduz-sion@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20140928T114500Z
+DTEND:20140928T133000Z
+SUMMARY:Vaduz 1-0 Sion
+DESCRIPTION:Швейцарская Суперліга
+LOCATION:Rheinpark Stadion
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20141005-zurich-vaduz-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20141005
+DTEND;VALUE=DATE:20141006
+SUMMARY:VADUZ | Швейцарская Суперліга | Т11 | ✈️ |
+  Zürich 🇨🇭
+DESCRIPTION:Пачатак: 13:45 (Europe/Madrid) · Швейцарская
+  Суперліга
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20141005-zurich-vaduz@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20141005T114500Z
+DTEND:20141005T133000Z
+SUMMARY:Zürich 3-0 Vaduz
+DESCRIPTION:Швейцарская Суперліга
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20141019-luzern-vaduz-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20141019
+DTEND;VALUE=DATE:20141020
+SUMMARY:VADUZ | Швейцарская Суперліга | Т12 | ✈️ |
+  Luzern 🇨🇭
+DESCRIPTION:Пачатак: 13:45 (Europe/Madrid) · Швейцарская
+  Суперліга
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20141019-luzern-vaduz@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20141019T114500Z
+DTEND:20141019T133000Z
+SUMMARY:Luzern 0-0 Vaduz
+DESCRIPTION:Швейцарская Суперліга
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20141026-vaduz-grasshopper-club-zurich-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20141026
+DTEND;VALUE=DATE:20141027
+SUMMARY:VADUZ | Швейцарская Суперліга | Т13 | 🏟️ 
+ | Grasshopper Club Zürich 🇨🇭
+DESCRIPTION:Пачатак: 16:00 (Europe/Madrid) · Швейцарская
+  Суперліга\nСтадыён: Rheinpark Stadion
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20141026-vaduz-grasshopper-club-zurich@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20141026T150000Z
+DTEND:20141026T164500Z
+SUMMARY:Vaduz 1-1 Grasshopper Club Zürich
+DESCRIPTION:Швейцарская Суперліга
+LOCATION:Rheinpark Stadion
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20141102-bsc-young-boys-vaduz-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20141102
+DTEND;VALUE=DATE:20141103
+SUMMARY:VADUZ | Швейцарская Суперліга | Т14 | ✈️ |
+  BSC Young Boys 🇨🇭
+DESCRIPTION:Пачатак: 13:45 (Europe/Madrid) · Швейцарская
+  Суперліга
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20141102-bsc-young-boys-vaduz@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20141102T124500Z
+DTEND:20141102T143000Z
+SUMMARY:BSC Young Boys 0-1 Vaduz
+DESCRIPTION:Швейцарская Суперліга
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20141109-vaduz-fc-basel-1893-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20141109
+DTEND;VALUE=DATE:20141110
+SUMMARY:VADUZ | Швейцарская Суперліга | Т15 | 🏟️ 
+ | FC Basel 1893 🇨🇭
+DESCRIPTION:Пачатак: 13:45 (Europe/Madrid) · Швейцарская
+  Суперліга\nСтадыён: Rheinpark Stadion
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20141109-vaduz-fc-basel-1893@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20141109T124500Z
+DTEND:20141109T143000Z
+SUMMARY:Vaduz 0-4 FC Basel 1893
+DESCRIPTION:Швейцарская Суперліга
+LOCATION:Rheinpark Stadion
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20141123-st-gallen-vaduz-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20141123
+DTEND;VALUE=DATE:20141124
+SUMMARY:VADUZ | Швейцарская Суперліга | Т16 | ✈️ |
+  St. Gallen 🇨🇭
+DESCRIPTION:Пачатак: 13:45 (Europe/Madrid) · Швейцарская
+  Суперліга\nСтадыён: Kybunpark
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20141123-st-gallen-vaduz@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20141123T124500Z
+DTEND:20141123T143000Z
+SUMMARY:St. Gallen 3-3 Vaduz
+DESCRIPTION:Швейцарская Суперліга
+LOCATION:Kybunpark
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20141130-vaduz-thun-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20141130
+DTEND;VALUE=DATE:20141201
+SUMMARY:VADUZ | Швейцарская Суперліга | Т17 | 🏟️ 
+ | Thun 🇨🇭
+DESCRIPTION:Пачатак: 13:45 (Europe/Madrid) · Швейцарская
+  Суперліга\nСтадыён: Rheinpark Stadion
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20141130-vaduz-thun@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20141130T124500Z
+DTEND:20141130T143000Z
+SUMMARY:Vaduz 0-1 Thun
+DESCRIPTION:Швейцарская Суперліга
+LOCATION:Rheinpark Stadion
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20141207-vaduz-fc-aarau-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20141207
+DTEND;VALUE=DATE:20141208
+SUMMARY:VADUZ | Швейцарская Суперліга | Т18 | 🏟️ 
+ | FC Aarau 🇨🇭
+DESCRIPTION:Пачатак: 13:45 (Europe/Madrid) · Швейцарская
+  Суперліга\nСтадыён: Rheinpark Stadion
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20141207-vaduz-fc-aarau@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20141207T124500Z
+DTEND:20141207T143000Z
+SUMMARY:Vaduz 1-0 FC Aarau
+DESCRIPTION:Швейцарская Суперліга
+LOCATION:Rheinpark Stadion
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20150215-fc-aarau-vaduz-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20150215
+DTEND;VALUE=DATE:20150216
+SUMMARY:VADUZ | Швейцарская Суперліга | Т20 | ✈️ |
+  FC Aarau 🇨🇭
+DESCRIPTION:Пачатак: 13:45 (Europe/Madrid) · Швейцарская
+  Суперліга
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20150215-fc-aarau-vaduz@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20150215T124500Z
+DTEND:20150215T143000Z
+SUMMARY:FC Aarau 0-1 Vaduz
+DESCRIPTION:Швейцарская Суперліга
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20150222-vaduz-thun-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20150222
+DTEND;VALUE=DATE:20150223
+SUMMARY:VADUZ | Швейцарская Суперліга | Т21 | 🏟️ 
+ | Thun 🇨🇭
+DESCRIPTION:Пачатак: 13:45 (Europe/Madrid) · Швейцарская
+  Суперліга\nСтадыён: Rheinpark Stadion
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20150222-vaduz-thun@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20150222T124500Z
+DTEND:20150222T143000Z
+SUMMARY:Vaduz 1-1 Thun
+DESCRIPTION:Швейцарская Суперліга
+LOCATION:Rheinpark Stadion
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20150225-vaduz-sion-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20150225
+DTEND;VALUE=DATE:20150226
+SUMMARY:VADUZ | Швейцарская Суперліга | Т19 | 🏟️ 
+ | Sion 🇨🇭
+DESCRIPTION:Пачатак: 18:30 (Europe/Madrid) · Швейцарская
+  Суперліга\nСтадыён: Rheinpark Stadion
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20150225-vaduz-sion@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20150225T173000Z
+DTEND:20150225T191500Z
+SUMMARY:Vaduz 0-2 Sion
+DESCRIPTION:Швейцарская Суперліга
+LOCATION:Rheinpark Stadion
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20150228-fc-basel-1893-vaduz-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20150228
+DTEND;VALUE=DATE:20150301
+SUMMARY:VADUZ | Швейцарская Суперліга | Т22 | ✈️ |
+  FC Basel 1893 🇨🇭
+DESCRIPTION:Пачатак: 20:00 (Europe/Madrid) · Швейцарская
+  Суперліга
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20150228-fc-basel-1893-vaduz@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20150228T190000Z
+DTEND:20150228T204500Z
+SUMMARY:FC Basel 1893 1-0 Vaduz
+DESCRIPTION:Швейцарская Суперліга
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20150308-vaduz-zurich-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20150308
+DTEND;VALUE=DATE:20150309
+SUMMARY:VADUZ | Швейцарская Суперліга | Т23 | 🏟️ 
+ | Zürich 🇨🇭
+DESCRIPTION:Пачатак: 13:45 (Europe/Madrid) · Швейцарская
+  Суперліга\nСтадыён: Rheinpark Stadion
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20150308-vaduz-zurich@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20150308T124500Z
+DTEND:20150308T143000Z
+SUMMARY:Vaduz 2-2 Zürich
+DESCRIPTION:Швейцарская Суперліга
+LOCATION:Rheinpark Stadion
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20150314-luzern-vaduz-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20150314
+DTEND;VALUE=DATE:20150315
+SUMMARY:VADUZ | Швейцарская Суперліга | Т24 | ✈️ |
+  Luzern 🇨🇭
+DESCRIPTION:Пачатак: 17:45 (Europe/Madrid) · Швейцарская
+  Суперліга
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20150314-luzern-vaduz@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20150314T164500Z
+DTEND:20150314T183000Z
+SUMMARY:Luzern 2-0 Vaduz
+DESCRIPTION:Швейцарская Суперліга
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20150322-vaduz-st-gallen-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20150322
+DTEND;VALUE=DATE:20150323
+SUMMARY:VADUZ | Швейцарская Суперліга | Т25 | 🏟️ 
+ | St. Gallen 🇨🇭
+DESCRIPTION:Пачатак: 13:45 (Europe/Madrid) · Швейцарская
+  Суперліга\nСтадыён: Rheinpark Stadion
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20150322-vaduz-st-gallen@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20150322T124500Z
+DTEND:20150322T143000Z
+SUMMARY:Vaduz 3-1 St. Gallen
+DESCRIPTION:Швейцарская Суперліга
+LOCATION:Rheinpark Stadion
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20150403-vaduz-bsc-young-boys-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20150403
+DTEND;VALUE=DATE:20150404
+SUMMARY:VADUZ | Швейцарская Суперліга | Т26 | 🏟️ 
+ | BSC Young Boys 🇨🇭
+DESCRIPTION:Пачатак: 18:15 (Europe/Madrid) · Швейцарская
+  Суперліга\nСтадыён: Rheinpark Stadion
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20150403-vaduz-bsc-young-boys@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20150403T161500Z
+DTEND:20150403T180000Z
+SUMMARY:Vaduz 0-1 BSC Young Boys
+DESCRIPTION:Швейцарская Суперліга
+LOCATION:Rheinpark Stadion
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20150412-grasshopper-club-zurich-vaduz-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20150412
+DTEND;VALUE=DATE:20150413
+SUMMARY:VADUZ | Швейцарская Суперліга | Т27 | ✈️ |
+  Grasshopper Club Zürich 🇨🇭
+DESCRIPTION:Пачатак: 13:45 (Europe/Madrid) · Швейцарская
+  Суперліга
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20150412-grasshopper-club-zurich-vaduz@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20150412T114500Z
+DTEND:20150412T133000Z
+SUMMARY:Grasshopper Club Zürich 1-1 Vaduz
+DESCRIPTION:Швейцарская Суперліга
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20150419-vaduz-fc-aarau-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20150419
+DTEND;VALUE=DATE:20150420
+SUMMARY:VADUZ | Швейцарская Суперліга | Т28 | 🏟️ 
+ | FC Aarau 🇨🇭
+DESCRIPTION:Пачатак: 13:45 (Europe/Madrid) · Швейцарская
+  Суперліга\nСтадыён: Rheinpark Stadion
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20150419-vaduz-fc-aarau@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20150419T114500Z
+DTEND:20150419T133000Z
+SUMMARY:Vaduz 0-2 FC Aarau
+DESCRIPTION:Швейцарская Суперліга
+LOCATION:Rheinpark Stadion
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20150426-st-gallen-vaduz-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20150426
+DTEND;VALUE=DATE:20150427
+SUMMARY:VADUZ | Швейцарская Суперліга | Т29 | ✈️ |
+  St. Gallen 🇨🇭
+DESCRIPTION:Пачатак: 13:45 (Europe/Madrid) · Швейцарская
+  Суперліга\nСтадыён: Kybunpark
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20150426-st-gallen-vaduz@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20150426T114500Z
+DTEND:20150426T133000Z
+SUMMARY:St. Gallen 1-2 Vaduz
+DESCRIPTION:Швейцарская Суперліга
+LOCATION:Kybunpark
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20150429-vaduz-fc-basel-1893-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20150429
+DTEND;VALUE=DATE:20150430
+SUMMARY:VADUZ | Швейцарская Суперліга | Т30 | 🏟️ 
+ | FC Basel 1893 🇨🇭
+DESCRIPTION:Пачатак: 19:45 (Europe/Madrid) · Швейцарская
+  Суперліга\nСтадыён: Rheinpark Stadion
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20150429-vaduz-fc-basel-1893@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20150429T174500Z
+DTEND:20150429T193000Z
+SUMMARY:Vaduz 1-3 FC Basel 1893
+DESCRIPTION:Швейцарская Суперліга
+LOCATION:Rheinpark Stadion
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20150502-thun-vaduz-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20150502
+DTEND;VALUE=DATE:20150503
+SUMMARY:VADUZ | Швейцарская Суперліга | Т31 | ✈️ |
+  Thun 🇨🇭
+DESCRIPTION:Пачатак: 17:45 (Europe/Madrid) · Швейцарская
+  Суперліга
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20150502-thun-vaduz@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20150502T154500Z
+DTEND:20150502T173000Z
+SUMMARY:Thun 4-0 Vaduz
+DESCRIPTION:Швейцарская Суперліга
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20150509-sion-vaduz-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20150509
+DTEND;VALUE=DATE:20150510
+SUMMARY:VADUZ | Швейцарская Суперліга | Т32 | ✈️ |
+  Sion 🇨🇭
+DESCRIPTION:Пачатак: 20:00 (Europe/Madrid) · Швейцарская
+  Суперліга\nСтадыён: Stade de Tourbillon
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20150509-sion-vaduz@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20150509T180000Z
+DTEND:20150509T194500Z
+SUMMARY:Sion 4-0 Vaduz
+DESCRIPTION:Швейцарская Суперліга
+LOCATION:Stade de Tourbillon
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20150516-vaduz-luzern-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20150516
+DTEND;VALUE=DATE:20150517
+SUMMARY:VADUZ | Швейцарская Суперліга | Т33 | 🏟️ 
+ | Luzern 🇨🇭
+DESCRIPTION:Пачатак: 17:45 (Europe/Madrid) · Швейцарская
+  Суперліга\nСтадыён: Rheinpark Stadion
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20150516-vaduz-luzern@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20150516T154500Z
+DTEND:20150516T173000Z
+SUMMARY:Vaduz 0-2 Luzern
+DESCRIPTION:Швейцарская Суперліга
+LOCATION:Rheinpark Stadion
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20150521-zurich-vaduz-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20150521
+DTEND;VALUE=DATE:20150522
+SUMMARY:VADUZ | Швейцарская Суперліга | Т34 | ✈️ |
+  Zürich 🇨🇭
+DESCRIPTION:Пачатак: 19:45 (Europe/Madrid) · Швейцарская
+  Суперліга
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20150521-zurich-vaduz@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20150521T174500Z
+DTEND:20150521T193000Z
+SUMMARY:Zürich 2-2 Vaduz
+DESCRIPTION:Швейцарская Суперліга
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20150525-vaduz-grasshopper-club-zurich-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20150525
+DTEND;VALUE=DATE:20150526
+SUMMARY:VADUZ | Швейцарская Суперліга | Т35 | 🏟️ 
+ | Grasshopper Club Zürich 🇨🇭
+DESCRIPTION:Пачатак: 16:00 (Europe/Madrid) · Швейцарская
+  Суперліга\nСтадыён: Rheinpark Stadion
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20150525-vaduz-grasshopper-club-zurich@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20150525T140000Z
+DTEND:20150525T154500Z
+SUMMARY:Vaduz 0-1 Grasshopper Club Zürich
+DESCRIPTION:Швейцарская Суперліга
+LOCATION:Rheinpark Stadion
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20150529-bsc-young-boys-vaduz-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20150529
+DTEND;VALUE=DATE:20150530
+SUMMARY:VADUZ | Швейцарская Суперліга | Т36 | ✈️ |
+  BSC Young Boys 🇨🇭
+DESCRIPTION:Пачатак: 20:30 (Europe/Madrid) · Швейцарская
+  Суперліга
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20150529-bsc-young-boys-vaduz@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20150529T183000Z
+DTEND:20150529T201500Z
+SUMMARY:BSC Young Boys 2-1 Vaduz
+DESCRIPTION:Швейцарская Суперліга
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20200920-fc-basel-1893-vaduz-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20200920
+DTEND;VALUE=DATE:20200921
+SUMMARY:VADUZ | Швейцарская Суперліга | Т1 | ✈️ | 
+ FC Basel 1893 🇨🇭
+DESCRIPTION:Пачатак: 16:00 (Europe/Madrid) · Швейцарская
+  Суперліга
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20200920-fc-basel-1893-vaduz@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20200920T140000Z
+DTEND:20200920T154500Z
+SUMMARY:FC Basel 1893 2-2 Vaduz
+DESCRIPTION:Швейцарская Суперліга
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20200927-vaduz-st-gallen-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20200927
+DTEND;VALUE=DATE:20200928
+SUMMARY:VADUZ | Швейцарская Суперліга | Т2 | 🏟️ |
+  St. Gallen 🇨🇭
+DESCRIPTION:Пачатак: 16:00 (Europe/Madrid) · Швейцарская
+  Суперліга\nСтадыён: Rheinpark Stadion
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20200927-vaduz-st-gallen@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20200927T140000Z
+DTEND:20200927T154500Z
+SUMMARY:Vaduz 0-1 St. Gallen
+DESCRIPTION:Швейцарская Суперліга
+LOCATION:Rheinpark Stadion
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20201004-bsc-young-boys-vaduz-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20201004
+DTEND;VALUE=DATE:20201005
+SUMMARY:VADUZ | Швейцарская Суперліга | Т3 | ✈️ | 
+ BSC Young Boys 🇨🇭
+DESCRIPTION:Пачатак: 16:00 (Europe/Madrid) · Швейцарская
+  Суперліга
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20201004-bsc-young-boys-vaduz@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20201004T140000Z
+DTEND:20201004T154500Z
+SUMMARY:BSC Young Boys 1-0 Vaduz
+DESCRIPTION:Швейцарская Суперліга
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20201017-vaduz-lugano-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20201017
+DTEND;VALUE=DATE:20201018
+SUMMARY:VADUZ | Швейцарская Суперліга | Т4 | 🏟️ |
+  Lugano 🇨🇭
+DESCRIPTION:Пачатак: 19:00 (Europe/Madrid) · Швейцарская
+  Суперліга\nСтадыён: Rheinpark Stadion
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20201017-vaduz-lugano@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20201017T170000Z
+DTEND:20201017T184500Z
+SUMMARY:Vaduz 1-1 Lugano
+DESCRIPTION:Швейцарская Суперліга
+LOCATION:Rheinpark Stadion
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20201024-vaduz-zurich-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20201024
+DTEND;VALUE=DATE:20201025
+SUMMARY:VADUZ | Швейцарская Суперліга | Т5 | 🏟️ |
+  Zürich 🇨🇭
+DESCRIPTION:Пачатак: 19:00 (Europe/Madrid) · Швейцарская
+  Суперліга\nСтадыён: Rheinpark Stadion
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20201024-vaduz-zurich@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20201024T170000Z
+DTEND:20201024T184500Z
+SUMMARY:Vaduz 1-4 Zürich
+DESCRIPTION:Швейцарская Суперліга
+LOCATION:Rheinpark Stadion
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20201121-luzern-vaduz-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20201121
+DTEND;VALUE=DATE:20201122
+SUMMARY:VADUZ | Швейцарская Суперліга | Т8 | ✈️ | 
+ Luzern 🇨🇭
+DESCRIPTION:Пачатак: 18:15 (Europe/Madrid) · Швейцарская
+  Суперліга
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20201121-luzern-vaduz@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20201121T171500Z
+DTEND:20201121T190000Z
+SUMMARY:Luzern 1-1 Vaduz
+DESCRIPTION:Швейцарская Суперліга
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20201128-vaduz-sion-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20201128
+DTEND;VALUE=DATE:20201129
+SUMMARY:VADUZ | Швейцарская Суперліга | Т9 | 🏟️ |
+  Sion 🇨🇭
+DESCRIPTION:Пачатак: 18:15 (Europe/Madrid) · Швейцарская
+  Суперліга\nСтадыён: Rheinpark Stadion
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20201128-vaduz-sion@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20201128T171500Z
+DTEND:20201128T190000Z
+SUMMARY:Vaduz 4-1 Sion
+DESCRIPTION:Швейцарская Суперліга
+LOCATION:Rheinpark Stadion
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20201202-lausanne-sport-vaduz-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20201202
+DTEND;VALUE=DATE:20201203
+SUMMARY:VADUZ | Швейцарская Суперліга | Т6 | ✈️ | 
+ Lausanne-Sport 🇨🇭
+DESCRIPTION:Пачатак: 18:15 (Europe/Madrid) · Швейцарская
+  Суперліга\nСтадыён: Stade de la Tuilière
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20201202-lausanne-sport-vaduz@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20201202T171500Z
+DTEND:20201202T190000Z
+SUMMARY:Lausanne-Sport 3-0 Vaduz
+DESCRIPTION:Швейцарская Суперліга
+LOCATION:Stade de la Tuilière
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20201209-vaduz-servette-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20201209
+DTEND;VALUE=DATE:20201210
+SUMMARY:VADUZ | Швейцарская Суперліга | Т7 | 🏟️ |
+  Servette 🇨🇭
+DESCRIPTION:Пачатак: 18:15 (Europe/Madrid) · Швейцарская
+  Суперліга\nСтадыён: Rheinpark Stadion
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20201209-vaduz-servette@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20201209T171500Z
+DTEND:20201209T190000Z
+SUMMARY:Vaduz 0-2 Servette
+DESCRIPTION:Швейцарская Суперліга
+LOCATION:Rheinpark Stadion
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20201212-vaduz-fc-basel-1893-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20201212
+DTEND;VALUE=DATE:20201213
+SUMMARY:VADUZ | Швейцарская Суперліга | Т11 | 🏟️ 
+ | FC Basel 1893 🇨🇭
+DESCRIPTION:Пачатак: 20:30 (Europe/Madrid) · Швейцарская
+  Суперліга\nСтадыён: Rheinpark Stadion
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20201212-vaduz-fc-basel-1893@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20201212T193000Z
+DTEND:20201212T211500Z
+SUMMARY:Vaduz 0-2 FC Basel 1893
+DESCRIPTION:Швейцарская Суперліга
+LOCATION:Rheinpark Stadion
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20201217-vaduz-lausanne-sport-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20201217
+DTEND;VALUE=DATE:20201218
+SUMMARY:VADUZ | Швейцарская Суперліга | Т12 | 🏟️ 
+ | Lausanne-Sport 🇨🇭
+DESCRIPTION:Пачатак: 18:15 (Europe/Madrid) · Швейцарская
+  Суперліга\nСтадыён: Rheinpark Stadion
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20201217-vaduz-lausanne-sport@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20201217T171500Z
+DTEND:20201217T190000Z
+SUMMARY:Vaduz 0-2 Lausanne-Sport
+DESCRIPTION:Швейцарская Суперліга
+LOCATION:Rheinpark Stadion
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20201220-sion-vaduz-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20201220
+DTEND;VALUE=DATE:20201221
+SUMMARY:VADUZ | Швейцарская Суперліга | Т13 | ✈️ |
+  Sion 🇨🇭
+DESCRIPTION:Пачатак: 16:00 (Europe/Madrid) · Швейцарская
+  Суперліга\nСтадыён: Stade de Tourbillon
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20201220-sion-vaduz@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20201220T150000Z
+DTEND:20201220T164500Z
+SUMMARY:Sion 2-1 Vaduz
+DESCRIPTION:Швейцарская Суперліга
+LOCATION:Stade de Tourbillon
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20201223-servette-vaduz-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20201223
+DTEND;VALUE=DATE:20201224
+SUMMARY:VADUZ | Швейцарская Суперліга | Т14 | ✈️ |
+  Servette 🇨🇭
+DESCRIPTION:Пачатак: 18:15 (Europe/Madrid) · Швейцарская
+  Суперліга\nСтадыён: Stade de Genève
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20201223-servette-vaduz@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20201223T171500Z
+DTEND:20201223T190000Z
+SUMMARY:Servette 1-1 Vaduz
+DESCRIPTION:Швейцарская Суперліга
+LOCATION:Stade de Genève
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20210120-st-gallen-vaduz-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20210120
+DTEND;VALUE=DATE:20210121
+SUMMARY:VADUZ | Швейцарская Суперліга | Т10 | ✈️ |
+  St. Gallen 🇨🇭
+DESCRIPTION:Пачатак: 18:00 (Europe/Madrid) · Швейцарская
+  Суперліга\nСтадыён: Kybunpark
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20210120-st-gallen-vaduz@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20210120T170000Z
+DTEND:20210120T184500Z
+SUMMARY:St. Gallen 2-0 Vaduz
+DESCRIPTION:Швейцарская Суперліга
+LOCATION:Kybunpark
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20210124-vaduz-bsc-young-boys-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20210124
+DTEND;VALUE=DATE:20210125
+SUMMARY:VADUZ | Швейцарская Суперліга | Т15 | 🏟️ 
+ | BSC Young Boys 🇨🇭
+DESCRIPTION:Пачатак: 16:00 (Europe/Madrid) · Швейцарская
+  Суперліга\nСтадыён: Rheinpark Stadion
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20210124-vaduz-bsc-young-boys@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20210124T150000Z
+DTEND:20210124T164500Z
+SUMMARY:Vaduz 0-0 BSC Young Boys
+DESCRIPTION:Швейцарская Суперліга
+LOCATION:Rheinpark Stadion
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20210127-zurich-vaduz-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20210127
+DTEND;VALUE=DATE:20210128
+SUMMARY:VADUZ | Швейцарская Суперліга | Т16 | ✈️ |
+  Zürich 🇨🇭
+DESCRIPTION:Пачатак: 18:15 (Europe/Madrid) · Швейцарская
+  Суперліга
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20210127-zurich-vaduz@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20210127T171500Z
+DTEND:20210127T190000Z
+SUMMARY:Zürich 0-1 Vaduz
+DESCRIPTION:Швейцарская Суперліга
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20210203-lugano-vaduz-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20210203
+DTEND;VALUE=DATE:20210204
+SUMMARY:VADUZ | Швейцарская Суперліга | Т18 | ✈️ |
+  Lugano 🇨🇭
+DESCRIPTION:Пачатак: 20:30 (Europe/Madrid) · Швейцарская
+  Суперліга\nСтадыён: Cornaredo Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20210203-lugano-vaduz@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20210203T193000Z
+DTEND:20210203T211500Z
+SUMMARY:Lugano 1-1 Vaduz
+DESCRIPTION:Швейцарская Суперліга
+LOCATION:Cornaredo Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20210206-vaduz-zurich-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20210206
+DTEND;VALUE=DATE:20210207
+SUMMARY:VADUZ | Швейцарская Суперліга | Т19 | 🏟️ 
+ | Zürich 🇨🇭
+DESCRIPTION:Пачатак: 20:30 (Europe/Madrid) · Швейцарская
+  Суперліга\nСтадыён: Rheinpark Stadion
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20210206-vaduz-zurich@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20210206T193000Z
+DTEND:20210206T211500Z
+SUMMARY:Vaduz 3-2 Zürich
+DESCRIPTION:Швейцарская Суперліга
+LOCATION:Rheinpark Stadion
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20210214-luzern-vaduz-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20210214
+DTEND;VALUE=DATE:20210215
+SUMMARY:VADUZ | Швейцарская Суперліга | Т20 | ✈️ |
+  Luzern 🇨🇭
+DESCRIPTION:Пачатак: 16:00 (Europe/Madrid) · Швейцарская
+  Суперліга
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20210214-luzern-vaduz@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20210214T150000Z
+DTEND:20210214T164500Z
+SUMMARY:Luzern 4-0 Vaduz
+DESCRIPTION:Швейцарская Суперліга
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20210220-vaduz-st-gallen-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20210220
+DTEND;VALUE=DATE:20210221
+SUMMARY:VADUZ | Швейцарская Суперліга | Т21 | 🏟️ 
+ | St. Gallen 🇨🇭
+DESCRIPTION:Пачатак: 18:15 (Europe/Madrid) · Швейцарская
+  Суперліга\nСтадыён: Rheinpark Stadion
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20210220-vaduz-st-gallen@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20210220T171500Z
+DTEND:20210220T190000Z
+SUMMARY:Vaduz 2-1 St. Gallen
+DESCRIPTION:Швейцарская Суперліга
+LOCATION:Rheinpark Stadion
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20210224-vaduz-luzern-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20210224
+DTEND;VALUE=DATE:20210225
+SUMMARY:VADUZ | Швейцарская Суперліга | Т17 | 🏟️ 
+ | Luzern 🇨🇭
+DESCRIPTION:Пачатак: 18:15 (Europe/Madrid) · Швейцарская
+  Суперліга\nСтадыён: Rheinpark Stadion
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20210224-vaduz-luzern@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20210224T171500Z
+DTEND:20210224T190000Z
+SUMMARY:Vaduz 1-1 Luzern
+DESCRIPTION:Швейцарская Суперліга
+LOCATION:Rheinpark Stadion
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20210228-sion-vaduz-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20210228
+DTEND;VALUE=DATE:20210301
+SUMMARY:VADUZ | Швейцарская Суперліга | Т22 | ✈️ |
+  Sion 🇨🇭
+DESCRIPTION:Пачатак: 16:00 (Europe/Madrid) · Швейцарская
+  Суперліга\nСтадыён: Stade de Tourbillon
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20210228-sion-vaduz@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20210228T150000Z
+DTEND:20210228T164500Z
+SUMMARY:Sion 0-2 Vaduz
+DESCRIPTION:Швейцарская Суперліга
+LOCATION:Stade de Tourbillon
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20210303-vaduz-lausanne-sport-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20210303
+DTEND;VALUE=DATE:20210304
+SUMMARY:VADUZ | Швейцарская Суперліга | Т23 | 🏟️ 
+ | Lausanne-Sport 🇨🇭
+DESCRIPTION:Пачатак: 20:30 (Europe/Madrid) · Швейцарская
+  Суперліга\nСтадыён: Rheinpark Stadion
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20210303-vaduz-lausanne-sport@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20210303T193000Z
+DTEND:20210303T211500Z
+SUMMARY:Vaduz 0-3 Lausanne-Sport
+DESCRIPTION:Швейцарская Суперліга
+LOCATION:Rheinpark Stadion
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20210306-bsc-young-boys-vaduz-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20210306
+DTEND;VALUE=DATE:20210307
+SUMMARY:VADUZ | Швейцарская Суперліга | Т24 | ✈️ |
+  BSC Young Boys 🇨🇭
+DESCRIPTION:Пачатак: 18:15 (Europe/Madrid) · Швейцарская
+  Суперліга
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20210306-bsc-young-boys-vaduz@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20210306T171500Z
+DTEND:20210306T190000Z
+SUMMARY:BSC Young Boys 1-1 Vaduz
+DESCRIPTION:Швейцарская Суперліга
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20210314-vaduz-lugano-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20210314
+DTEND;VALUE=DATE:20210315
+SUMMARY:VADUZ | Швейцарская Суперліга | Т25 | 🏟️ 
+ | Lugano 🇨🇭
+DESCRIPTION:Пачатак: 16:00 (Europe/Madrid) · Швейцарская
+  Суперліга\nСтадыён: Rheinpark Stadion
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20210314-vaduz-lugano@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20210314T150000Z
+DTEND:20210314T164500Z
+SUMMARY:Vaduz 0-3 Lugano
+DESCRIPTION:Швейцарская Суперліга
+LOCATION:Rheinpark Stadion
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20210321-servette-vaduz-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20210321
+DTEND;VALUE=DATE:20210322
+SUMMARY:VADUZ | Швейцарская Суперліга | Т26 | ✈️ |
+  Servette 🇨🇭
+DESCRIPTION:Пачатак: 16:00 (Europe/Madrid) · Швейцарская
+  Суперліга\nСтадыён: Stade de Genève
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20210321-servette-vaduz@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20210321T150000Z
+DTEND:20210321T164500Z
+SUMMARY:Servette 1-2 Vaduz
+DESCRIPTION:Швейцарская Суперліга
+LOCATION:Stade de Genève
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20210405-fc-basel-1893-vaduz-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20210405
+DTEND;VALUE=DATE:20210406
+SUMMARY:VADUZ | Швейцарская Суперліга | Т27 | ✈️ |
+  FC Basel 1893 🇨🇭
+DESCRIPTION:Пачатак: 16:00 (Europe/Madrid) · Швейцарская
+  Суперліга
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20210405-fc-basel-1893-vaduz@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20210405T140000Z
+DTEND:20210405T154500Z
+SUMMARY:FC Basel 1893 1-2 Vaduz
+DESCRIPTION:Швейцарская Суперліга
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20210411-vaduz-sion-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20210411
+DTEND;VALUE=DATE:20210412
+SUMMARY:VADUZ | Швейцарская Суперліга | Т28 | 🏟️ 
+ | Sion 🇨🇭
+DESCRIPTION:Пачатак: 16:00 (Europe/Madrid) · Швейцарская
+  Суперліга\nСтадыён: Rheinpark Stadion
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20210411-vaduz-sion@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20210411T140000Z
+DTEND:20210411T154500Z
+SUMMARY:Vaduz 3-0 Sion
+DESCRIPTION:Швейцарская Суперліга
+LOCATION:Rheinpark Stadion
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20210418-lausanne-sport-vaduz-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20210418
+DTEND;VALUE=DATE:20210419
+SUMMARY:VADUZ | Швейцарская Суперліга | Т29 | ✈️ |
+  Lausanne-Sport 🇨🇭
+DESCRIPTION:Пачатак: 16:00 (Europe/Madrid) · Швейцарская
+  Суперліга\nСтадыён: Stade de la Tuilière
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20210418-lausanne-sport-vaduz@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20210418T140000Z
+DTEND:20210418T154500Z
+SUMMARY:Lausanne-Sport 2-1 Vaduz
+DESCRIPTION:Швейцарская Суперліга
+LOCATION:Stade de la Tuilière
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20210421-vaduz-fc-basel-1893-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20210421
+DTEND;VALUE=DATE:20210422
+SUMMARY:VADUZ | Швейцарская Суперліга | Т30 | 🏟️ 
+ | FC Basel 1893 🇨🇭
+DESCRIPTION:Пачатак: 20:30 (Europe/Madrid) · Швейцарская
+  Суперліга\nСтадыён: Rheinpark Stadion
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20210421-vaduz-fc-basel-1893@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20210421T183000Z
+DTEND:20210421T201500Z
+SUMMARY:Vaduz 1-1 FC Basel 1893
+DESCRIPTION:Швейцарская Суперліга
+LOCATION:Rheinpark Stadion
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20210424-st-gallen-vaduz-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20210424
+DTEND;VALUE=DATE:20210425
+SUMMARY:VADUZ | Швейцарская Суперліга | Т31 | ✈️ |
+  St. Gallen 🇨🇭
+DESCRIPTION:Пачатак: 18:15 (Europe/Madrid) · Швейцарская
+  Суперліга\nСтадыён: Kybunpark
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20210424-st-gallen-vaduz@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20210424T161500Z
+DTEND:20210424T180000Z
+SUMMARY:St. Gallen 1-0 Vaduz
+DESCRIPTION:Швейцарская Суперліга
+LOCATION:Kybunpark
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20210501-vaduz-luzern-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20210501
+DTEND;VALUE=DATE:20210502
+SUMMARY:VADUZ | Швейцарская Суперліга | Т32 | 🏟️ 
+ | Luzern 🇨🇭
+DESCRIPTION:Пачатак: 18:15 (Europe/Madrid) · Швейцарская
+  Суперліга\nСтадыён: Rheinpark Stadion
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20210501-vaduz-luzern@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20210501T161500Z
+DTEND:20210501T180000Z
+SUMMARY:Vaduz 1-2 Luzern
+DESCRIPTION:Швейцарская Суперліга
+LOCATION:Rheinpark Stadion
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20210508-lugano-vaduz-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20210508
+DTEND;VALUE=DATE:20210509
+SUMMARY:VADUZ | Швейцарская Суперліга | Т33 | ✈️ |
+  Lugano 🇨🇭
+DESCRIPTION:Пачатак: 18:15 (Europe/Madrid) · Швейцарская
+  Суперліга\nСтадыён: Cornaredo Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20210508-lugano-vaduz@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20210508T161500Z
+DTEND:20210508T180000Z
+SUMMARY:Lugano 0-2 Vaduz
+DESCRIPTION:Швейцарская Суперліга
+LOCATION:Cornaredo Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20210511-vaduz-bsc-young-boys-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20210511
+DTEND;VALUE=DATE:20210512
+SUMMARY:VADUZ | Швейцарская Суперліга | Т34 | 🏟️ 
+ | BSC Young Boys 🇨🇭
+DESCRIPTION:Пачатак: 18:15 (Europe/Madrid) · Швейцарская
+  Суперліга\nСтадыён: Rheinpark Stadion
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20210511-vaduz-bsc-young-boys@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20210511T161500Z
+DTEND:20210511T180000Z
+SUMMARY:Vaduz 0-2 BSC Young Boys
+DESCRIPTION:Швейцарская Суперліга
+LOCATION:Rheinpark Stadion
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20210515-vaduz-servette-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20210515
+DTEND;VALUE=DATE:20210516
+SUMMARY:VADUZ | Швейцарская Суперліга | Т35 | 🏟️ 
+ | Servette 🇨🇭
+DESCRIPTION:Пачатак: 20:30 (Europe/Madrid) · Швейцарская
+  Суперліга\nСтадыён: Rheinpark Stadion
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20210515-vaduz-servette@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20210515T183000Z
+DTEND:20210515T201500Z
+SUMMARY:Vaduz 1-3 Servette
+DESCRIPTION:Швейцарская Суперліга
+LOCATION:Rheinpark Stadion
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20210521-zurich-vaduz-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20210521
+DTEND;VALUE=DATE:20210522
+SUMMARY:VADUZ | Швейцарская Суперліга | Т36 | ✈️ |
+  Zürich 🇨🇭
+DESCRIPTION:Пачатак: 20:30 (Europe/Madrid) · Швейцарская
+  Суперліга
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20210521-zurich-vaduz@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20210521T183000Z
+DTEND:20210521T201500Z
+SUMMARY:Zürich 4-1 Vaduz
+DESCRIPTION:Швейцарская Суперліга
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20220908-vaduz-apollon-limassol-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20220908
+DTEND;VALUE=DATE:20220909
+SUMMARY:VADUZ | Ліга канферэнцый | Т1 | 🏟️ | Apollon L
+ imassol
+DESCRIPTION:Пачатак: 21:00 (Europe/Madrid) · Ліга канфер
+ энцый УЕФА
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20220908-vaduz-apollon-limassol@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20220908T190000Z
+DTEND:20220908T204500Z
+SUMMARY:Vaduz 0-0 Apollon Limassol
+DESCRIPTION:Ліга канферэнцый УЕФА
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20220915-az-vaduz-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20220915
+DTEND;VALUE=DATE:20220916
+SUMMARY:VADUZ | Ліга канферэнцый | Т2 | ✈️ | AZ 🇳
+ 🇱
+DESCRIPTION:Пачатак: 18:45 (Europe/Madrid) · Ліга канфер
+ энцый УЕФА
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20220915-az-vaduz@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20220915T164500Z
+DTEND:20220915T183000Z
+SUMMARY:AZ 4-1 Vaduz
+DESCRIPTION:Ліга канферэнцый УЕФА
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20221006-dnipro-1-vaduz-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20221006
+DTEND;VALUE=DATE:20221007
+SUMMARY:VADUZ | Ліга канферэнцый | Т3 | ✈️ | Dnipro-1
+DESCRIPTION:Пачатак: 18:45 (Europe/Madrid) · Ліга канфер
+ энцый УЕФА
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20221006-dnipro-1-vaduz@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20221006T164500Z
+DTEND:20221006T183000Z
+SUMMARY:Dnipro-1 2-2 Vaduz
+DESCRIPTION:Ліга канферэнцый УЕФА
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20221013-vaduz-dnipro-1-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20221013
+DTEND;VALUE=DATE:20221014
+SUMMARY:VADUZ | Ліга канферэнцый | Т4 | 🏟️ | Dnipro-1
+DESCRIPTION:Пачатак: 21:00 (Europe/Madrid) · Ліга канфер
+ энцый УЕФА
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20221013-vaduz-dnipro-1@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20221013T190000Z
+DTEND:20221013T204500Z
+SUMMARY:Vaduz 1-2 Dnipro-1
+DESCRIPTION:Ліга канферэнцый УЕФА
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20221027-vaduz-az-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20221027
+DTEND;VALUE=DATE:20221028
+SUMMARY:VADUZ | Ліга канферэнцый | Т5 | 🏟️ | AZ 🇳
+ 🇱
+DESCRIPTION:Пачатак: 18:45 (Europe/Madrid) · Ліга канфер
+ энцый УЕФА
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20221027-vaduz-az@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20221027T164500Z
+DTEND:20221027T183000Z
+SUMMARY:Vaduz 1-2 AZ
+DESCRIPTION:Ліга канферэнцый УЕФА
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20221103-apollon-limassol-vaduz-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20221103
+DTEND;VALUE=DATE:20221104
+SUMMARY:VADUZ | Ліга канферэнцый | Т6 | ✈️ | Apollon Li
+ massol
+DESCRIPTION:Пачатак: 18:45 (Europe/Madrid) · Ліга канфер
+ энцый УЕФА
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20221103-apollon-limassol-vaduz@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20221103T174500Z
+DTEND:20221103T193000Z
+SUMMARY:Apollon Limassol 1-0 Vaduz
+DESCRIPTION:Ліга канферэнцый УЕФА
+END:VEVENT
 BEGIN:VEVENT
 UID:swisssl-20260726-lugano-vaduz-dia@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260726
 DTEND;VALUE=DATE:20260727
 SUMMARY:VADUZ | Швейцарская Суперліга | Т1 | ✈️ | 
@@ -19,7 +1471,7 @@ DESCRIPTION:Пачатак: 16:30 (Europe/Madrid) · Швейцарская
 END:VEVENT
 BEGIN:VEVENT
 UID:swisssl-20260726-lugano-vaduz@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261215T182745Z
 DTSTART:20260726T143000Z
 DTEND:20260726T161500Z
 SUMMARY:Lugano 2-1 Vaduz
@@ -28,7 +1480,7 @@ LOCATION:Cornaredo Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:swisssl-20260802-vaduz-st-gallen-dia@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260802
 DTEND;VALUE=DATE:20260803
 SUMMARY:VADUZ | Швейцарская Суперліга | Т2 | 🏟️ |
@@ -38,7 +1490,7 @@ DESCRIPTION:Пачатак: 14:00 (Europe/Madrid) · Швейцарская
 END:VEVENT
 BEGIN:VEVENT
 UID:swisssl-20260802-vaduz-st-gallen@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261215T182745Z
 DTSTART:20260802T120000Z
 DTEND:20260802T134500Z
 SUMMARY:Vaduz 2-3 St. Gallen
@@ -47,7 +1499,7 @@ LOCATION:Rheinpark Stadion
 END:VEVENT
 BEGIN:VEVENT
 UID:swisssl-20260809-sion-vaduz-dia@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260809
 DTEND;VALUE=DATE:20260810
 SUMMARY:VADUZ | Швейцарская Суперліга | Т3 | ✈️ | 
@@ -57,7 +1509,7 @@ DESCRIPTION:Пачатак: 16:30 (Europe/Madrid) · Швейцарская
 END:VEVENT
 BEGIN:VEVENT
 UID:swisssl-20260809-sion-vaduz@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261215T182745Z
 DTSTART:20260809T143000Z
 DTEND:20260809T161500Z
 SUMMARY:Sion 3-2 Vaduz
@@ -66,7 +1518,7 @@ LOCATION:Stade de Tourbillon
 END:VEVENT
 BEGIN:VEVENT
 UID:swisssl-20260823-young-boys-vaduz-dia@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260823
 DTEND;VALUE=DATE:20260824
 SUMMARY:VADUZ | Швейцарская Суперліга | Т4 | ✈️ | 
@@ -76,7 +1528,7 @@ DESCRIPTION:Пачатак: 14:00 (Europe/Madrid) · Швейцарская
 END:VEVENT
 BEGIN:VEVENT
 UID:swisssl-20260823-young-boys-vaduz@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261215T182745Z
 DTSTART:20260823T120000Z
 DTEND:20260823T134500Z
 SUMMARY:Young Boys 4-2 Vaduz
@@ -85,7 +1537,7 @@ LOCATION:Stadion Wankdorf
 END:VEVENT
 BEGIN:VEVENT
 UID:swisssl-20260830-vaduz-grasshoppers-dia@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260830
 DTEND;VALUE=DATE:20260831
 SUMMARY:VADUZ | Швейцарская Суперліга | Т5 | 🏟️ |
@@ -95,7 +1547,7 @@ DESCRIPTION:Пачатак: 16:30 (Europe/Madrid) · Швейцарская
 END:VEVENT
 BEGIN:VEVENT
 UID:swisssl-20260830-vaduz-grasshoppers@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261215T182745Z
 DTSTART:20260830T143000Z
 DTEND:20260830T161500Z
 SUMMARY:Vaduz 5-2 Grasshoppers
@@ -104,7 +1556,7 @@ LOCATION:Rheinpark Stadion
 END:VEVENT
 BEGIN:VEVENT
 UID:swisssl-20260902-luzern-vaduz-dia@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260902
 DTEND;VALUE=DATE:20260903
 SUMMARY:VADUZ | Швейцарская Суперліга | Т6 | ✈️ | 
@@ -114,7 +1566,7 @@ DESCRIPTION:Пачатак: 20:30 (Europe/Madrid) · Швейцарская
 END:VEVENT
 BEGIN:VEVENT
 UID:swisssl-20260902-luzern-vaduz@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261215T182745Z
 DTSTART:20260902T183000Z
 DTEND:20260902T201500Z
 SUMMARY:Luzern 2-1 Vaduz
@@ -122,7 +1574,7 @@ DESCRIPTION:Швейцарская Суперліга
 END:VEVENT
 BEGIN:VEVENT
 UID:swisssl-20260905-vaduz-lausanne-sport-dia@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260905
 DTEND;VALUE=DATE:20260906
 SUMMARY:VADUZ | Швейцарская Суперліга | Т7 | 🏟️ |
@@ -132,7 +1584,7 @@ DESCRIPTION:Пачатак: 18:00 (Europe/Madrid) · Швейцарская
 END:VEVENT
 BEGIN:VEVENT
 UID:swisssl-20260905-vaduz-lausanne-sport@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261215T182745Z
 DTSTART:20260905T160000Z
 DTEND:20260905T174500Z
 SUMMARY:Vaduz 3-1 Lausanne-Sport
@@ -141,7 +1593,7 @@ LOCATION:Rheinpark Stadion
 END:VEVENT
 BEGIN:VEVENT
 UID:swisssl-20260913-zurich-vaduz-dia@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260913
 DTEND;VALUE=DATE:20260914
 SUMMARY:VADUZ | Швейцарская Суперліга | Т8 | ✈️ | 
@@ -151,7 +1603,7 @@ DESCRIPTION:Пачатак: 14:00 (Europe/Madrid) · Швейцарская
 END:VEVENT
 BEGIN:VEVENT
 UID:swisssl-20260913-zurich-vaduz@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261215T182745Z
 DTSTART:20260913T120000Z
 DTEND:20260913T134500Z
 SUMMARY:Zürich 2-1 Vaduz
@@ -159,7 +1611,7 @@ DESCRIPTION:Швейцарская Суперліга
 END:VEVENT
 BEGIN:VEVENT
 UID:swisssl-20260920-vaduz-thun-dia@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20260921
 SUMMARY:VADUZ | Швейцарская Суперліга | Т9 | 🏟️ |
@@ -169,7 +1621,7 @@ DESCRIPTION:Пачатак: 14:00 (Europe/Madrid) · Швейцарская
 END:VEVENT
 BEGIN:VEVENT
 UID:swisssl-20260920-vaduz-thun@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261215T182745Z
 DTSTART:20260920T120000Z
 DTEND:20260920T134500Z
 SUMMARY:Vaduz 1-2 Thun
@@ -178,7 +1630,7 @@ LOCATION:Rheinpark Stadion
 END:VEVENT
 BEGIN:VEVENT
 UID:swisssl-20261011-vaduz-basel-dia@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261011
 DTEND;VALUE=DATE:20261012
 SUMMARY:VADUZ | Швейцарская Суперліга | Т10 | 🏟️ 
@@ -188,7 +1640,7 @@ DESCRIPTION:Пачатак: 16:30 (Europe/Madrid) · Швейцарская
 END:VEVENT
 BEGIN:VEVENT
 UID:swisssl-20261011-vaduz-basel@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261215T182745Z
 DTSTART:20261011T143000Z
 DTEND:20261011T161500Z
 SUMMARY:Vaduz 3-0 Basel
@@ -197,7 +1649,7 @@ LOCATION:Rheinpark Stadion
 END:VEVENT
 BEGIN:VEVENT
 UID:swisssl-20261024-servette-vaduz-dia@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261024
 DTEND;VALUE=DATE:20261025
 SUMMARY:VADUZ | Швейцарская Суперліга | Т11 | ✈️ |
@@ -207,7 +1659,7 @@ DESCRIPTION:Пачатак: 18:00 (Europe/Madrid) · Швейцарская
 END:VEVENT
 BEGIN:VEVENT
 UID:swisssl-20261024-servette-vaduz@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261215T182745Z
 DTSTART:20261024T160000Z
 DTEND:20261024T174500Z
 SUMMARY:Servette 2-1 Vaduz
@@ -216,7 +1668,7 @@ LOCATION:Stade de Genève
 END:VEVENT
 BEGIN:VEVENT
 UID:swisssl-20261031-grasshoppers-vaduz-dia@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261031
 DTEND;VALUE=DATE:20261101
 SUMMARY:VADUZ | Швейцарская Суперліга | Т12 | ✈️ |
@@ -226,7 +1678,7 @@ DESCRIPTION:Пачатак: 18:00 (Europe/Madrid) · Швейцарская
 END:VEVENT
 BEGIN:VEVENT
 UID:swisssl-20261031-grasshoppers-vaduz@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261215T182745Z
 DTSTART:20261031T170000Z
 DTEND:20261031T184500Z
 SUMMARY:Grasshoppers 2-2 Vaduz
@@ -235,7 +1687,7 @@ LOCATION:Letzigrund
 END:VEVENT
 BEGIN:VEVENT
 UID:liechtensteincup-20261103-fc-schaan-ii-fc-vaduz-dia@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261103
 DTEND;VALUE=DATE:20261104
 SUMMARY:VADUZ | Кубак Ліхтэнштэйн | Чвэрцьфінал
@@ -245,7 +1697,7 @@ DESCRIPTION:Кубак Ліхтэнштэйн\nСтадыён: Sportplatz R
 END:VEVENT
 BEGIN:VEVENT
 UID:liechtensteincup-20261103-fc-schaan-ii-fc-vaduz@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261103
 DTEND;VALUE=DATE:20261104
 SUMMARY:FC Schaan II 0-20 FC Vaduz
@@ -254,7 +1706,7 @@ LOCATION:Sportplatz Rheinwiese
 END:VEVENT
 BEGIN:VEVENT
 UID:swisssl-20261107-vaduz-sion-dia@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261107
 DTEND;VALUE=DATE:20261108
 SUMMARY:VADUZ | Швейцарская Суперліга | Т13 | 🏟️ 
@@ -264,7 +1716,7 @@ DESCRIPTION:Пачатак: 18:00 (Europe/Madrid) · Швейцарская
 END:VEVENT
 BEGIN:VEVENT
 UID:swisssl-20261107-vaduz-sion@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261215T182745Z
 DTSTART:20261107T170000Z
 DTEND:20261107T184500Z
 SUMMARY:Vaduz 0-4 Sion
@@ -273,7 +1725,7 @@ LOCATION:Rheinpark Stadion
 END:VEVENT
 BEGIN:VEVENT
 UID:swisssl-20261122-lausanne-sport-vaduz-dia@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261122
 DTEND;VALUE=DATE:20261123
 SUMMARY:VADUZ | Швейцарская Суперліга | Т14 | ✈️ |
@@ -283,7 +1735,7 @@ DESCRIPTION:Пачатак: 16:30 (Europe/Madrid) · Швейцарская
 END:VEVENT
 BEGIN:VEVENT
 UID:swisssl-20261122-lausanne-sport-vaduz@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261215T182745Z
 DTSTART:20261122T153000Z
 DTEND:20261122T171500Z
 SUMMARY:Lausanne-Sport 2-2 Vaduz
@@ -292,7 +1744,7 @@ LOCATION:Stade de la Tuilière
 END:VEVENT
 BEGIN:VEVENT
 UID:swisssl-20261128-vaduz-zurich-dia@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
 SUMMARY:VADUZ | Швейцарская Суперліга | Т15 | 🏟️ 
@@ -302,7 +1754,7 @@ DESCRIPTION:Пачатак: 18:00 (Europe/Madrid) · Швейцарская
 END:VEVENT
 BEGIN:VEVENT
 UID:swisssl-20261128-vaduz-zurich@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261215T182745Z
 DTSTART:20261128T170000Z
 DTEND:20261128T184500Z
 SUMMARY:Vaduz 2-2 Zürich
@@ -311,7 +1763,7 @@ LOCATION:Rheinpark Stadion
 END:VEVENT
 BEGIN:VEVENT
 UID:swisssl-20261205-vaduz-young-boys-dia@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:VADUZ | Швейцарская Суперліга | Т16 | 🏟️ 
@@ -321,7 +1773,7 @@ DESCRIPTION:Пачатак: 18:00 (Europe/Madrid) · Швейцарская
 END:VEVENT
 BEGIN:VEVENT
 UID:swisssl-20261205-vaduz-young-boys@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261215T182745Z
 DTSTART:20261205T170000Z
 DTEND:20261205T184500Z
 SUMMARY:Vaduz 0-1 Young Boys
@@ -330,7 +1782,7 @@ LOCATION:Rheinpark Stadion
 END:VEVENT
 BEGIN:VEVENT
 UID:swisssl-20261212-st-gallen-vaduz-dia@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:VADUZ | Швейцарская Суперліга | Т17 | ✈️ |
@@ -340,7 +1792,7 @@ DESCRIPTION:Пачатак: 18:00 (Europe/Madrid) · Швейцарская
 END:VEVENT
 BEGIN:VEVENT
 UID:swisssl-20261212-st-gallen-vaduz@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261215T182745Z
 DTSTART:20261212T170000Z
 DTEND:20261212T184500Z
 SUMMARY:St. Gallen 1-2 Vaduz
@@ -349,7 +1801,7 @@ LOCATION:Kybunpark
 END:VEVENT
 BEGIN:VEVENT
 UID:swisssl-20261220-vaduz-lugano-dia@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:VADUZ | Швейцарская Суперліга | Т18 | 🏟️ 
@@ -359,7 +1811,7 @@ DESCRIPTION:Пачатак: 16:30 (Europe/Madrid) · Швейцарская
 END:VEVENT
 BEGIN:VEVENT
 UID:swisssl-20261220-vaduz-lugano@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261215T182745Z
 DTSTART:20261220T153000Z
 DTEND:20261220T171500Z
 SUMMARY:Vaduz - Lugano
@@ -368,7 +1820,7 @@ LOCATION:Rheinpark Stadion
 END:VEVENT
 BEGIN:VEVENT
 UID:swisssl-20270116-basel-vaduz-dia@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:VADUZ | Швейцарская Суперліга | Т19 | ✈️ |
@@ -378,7 +1830,7 @@ DESCRIPTION:Пачатак: 18:00 (Europe/Madrid) · Швейцарская
 END:VEVENT
 BEGIN:VEVENT
 UID:swisssl-20270116-basel-vaduz@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261215T182745Z
 DTSTART:20270116T170000Z
 DTEND:20270116T184500Z
 SUMMARY:Basel - Vaduz
@@ -387,7 +1839,7 @@ LOCATION:St. Jakob-Park
 END:VEVENT
 BEGIN:VEVENT
 UID:swisssl-20270123-vaduz-luzern-dia@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
 SUMMARY:VADUZ | Швейцарская Суперліга | Т20 | 🏟️ 
@@ -397,7 +1849,7 @@ DESCRIPTION:Пачатак: 18:00 (Europe/Madrid) · Швейцарская
 END:VEVENT
 BEGIN:VEVENT
 UID:swisssl-20270123-vaduz-luzern@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261215T182745Z
 DTSTART:20270123T170000Z
 DTEND:20270123T184500Z
 SUMMARY:Vaduz - Luzern
@@ -406,7 +1858,7 @@ LOCATION:Rheinpark Stadion
 END:VEVENT
 BEGIN:VEVENT
 UID:swisssl-20270131-vaduz-servette-dia@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:VADUZ | Швейцарская Суперліга | Т21 | 🏟️ 
@@ -416,7 +1868,7 @@ DESCRIPTION:Пачатак: 16:30 (Europe/Madrid) · Швейцарская
 END:VEVENT
 BEGIN:VEVENT
 UID:swisssl-20270131-vaduz-servette@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261215T182745Z
 DTSTART:20270131T153000Z
 DTEND:20270131T171500Z
 SUMMARY:Vaduz - Servette
@@ -425,7 +1877,7 @@ LOCATION:Rheinpark Stadion
 END:VEVENT
 BEGIN:VEVENT
 UID:swisssl-20270206-thun-vaduz-dia@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:VADUZ | Швейцарская Суперліга | Т22 | ✈️ |
@@ -435,7 +1887,7 @@ DESCRIPTION:Пачатак: 18:00 (Europe/Madrid) · Швейцарская
 END:VEVENT
 BEGIN:VEVENT
 UID:swisssl-20270206-thun-vaduz@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261215T182745Z
 DTSTART:20270206T170000Z
 DTEND:20270206T184500Z
 SUMMARY:Thun - Vaduz
@@ -443,7 +1895,7 @@ DESCRIPTION:Швейцарская Суперліга
 END:VEVENT
 BEGIN:VEVENT
 UID:liechtensteincup-20270406-fc-ruggell-fc-vaduz-dia@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270406
 DTEND;VALUE=DATE:20270407
 SUMMARY:VADUZ | Кубак Ліхтэнштэйн | Паўфіналы | 
@@ -453,7 +1905,7 @@ DESCRIPTION:Час чакае пацверджання · Кубак Ліх
 END:VEVENT
 BEGIN:VEVENT
 UID:liechtensteincup-20270406-fc-ruggell-fc-vaduz@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270406
 DTEND;VALUE=DATE:20270407
 SUMMARY:FC Ruggell - FC Vaduz · TBD

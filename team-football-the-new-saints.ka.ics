@@ -4,11 +4,120 @@ PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:The New Saints · Totes les competicions
-X-WR-CALDESC:Totes les competicions: Cymru Premier\, Welsh Cup.
-X-SPORTCAL-COMBINED:cymrupremier,welshcup
+X-WR-CALDESC:Totes les competicions: Conference League\, Cymru Premier\, We
+ lsh Cup.
+X-SPORTCAL-COMBINED:conference,cymrupremier,welshcup
+BEGIN:VEVENT
+UID:conference-20241003-acf-fiorentina-the-new-saints-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20241003
+DTEND;VALUE=DATE:20241004
+SUMMARY:TNS | კონფერენს ლიგა | ტ1 | ✈️ | AC
+ F Fiorentina
+DESCRIPTION:დაწყება: 21:00 (Europe/Madrid) · უეფას
+  კონფერენს ლიგა
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20241003-acf-fiorentina-the-new-saints@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20241003T190000Z
+DTEND:20241003T204500Z
+SUMMARY:ACF Fiorentina 2-0 The New Saints
+DESCRIPTION:უეფას კონფერენს ლიგა
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20241024-the-new-saints-astana-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20241024
+DTEND;VALUE=DATE:20241025
+SUMMARY:TNS | კონფერენს ლიგა | ტ2 | 🏟️ | A
+ stana
+DESCRIPTION:დაწყება: 21:00 (Europe/Madrid) · უეფას
+  კონფერენს ლიგა
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20241024-the-new-saints-astana@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20241024T190000Z
+DTEND:20241024T204500Z
+SUMMARY:The New Saints 2-0 Astana
+DESCRIPTION:უეფას კონფერენს ლიგა
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20241107-shamrock-rovers-the-new-saints-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20241107
+DTEND;VALUE=DATE:20241108
+SUMMARY:TNS | კონფერენს ლიგა | ტ3 | ✈️ | Sh
+ amrock Rovers
+DESCRIPTION:დაწყება: 18:45 (Europe/Madrid) · უეფას
+  კონფერენს ლიგა
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20241107-shamrock-rovers-the-new-saints@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20241107T174500Z
+DTEND:20241107T193000Z
+SUMMARY:Shamrock Rovers 2-1 The New Saints
+DESCRIPTION:უეფას კონფერენს ლიგა
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20241128-the-new-saints-djurgarden-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20241128
+DTEND;VALUE=DATE:20241129
+SUMMARY:TNS | კონფერენს ლიგა | ტ4 | 🏟️ | D
+ jurgården
+DESCRIPTION:დაწყება: 18:45 (Europe/Madrid) · უეფას
+  კონფერენს ლიგა
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20241128-the-new-saints-djurgarden@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20241128T174500Z
+DTEND:20241128T193000Z
+SUMMARY:The New Saints 0-1 Djurgården
+DESCRIPTION:უეფას კონფერენს ლიგა
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20241212-the-new-saints-panathinaikos-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20241212
+DTEND;VALUE=DATE:20241213
+SUMMARY:TNS | კონფერენს ლიგა | ტ5 | 🏟️ | P
+ anathinaikos 🇬🇷
+DESCRIPTION:დაწყება: 21:00 (Europe/Madrid) · უეფას
+  კონფერენს ლიგა
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20241212-the-new-saints-panathinaikos@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20241212T200000Z
+DTEND:20241212T214500Z
+SUMMARY:The New Saints 0-2 Panathinaikos
+DESCRIPTION:უეფას კონფერენს ლიგა
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20241219-celje-the-new-saints-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20241219
+DTEND;VALUE=DATE:20241220
+SUMMARY:TNS | კონფერენს ლიგა | ტ6 | ✈️ | Ce
+ lje 🇸🇮
+DESCRIPTION:დაწყება: 21:00 (Europe/Madrid) · უეფას
+  კონფერენს ლიგა
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20241219-celje-the-new-saints@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20241219T200000Z
+DTEND:20241219T214500Z
+SUMMARY:Celje 3-2 The New Saints
+DESCRIPTION:უეფას კონფერენს ლიგა
+END:VEVENT
 BEGIN:VEVENT
 UID:cymrupremier-20260802-penybont-the-new-saints-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260802
 DTEND;VALUE=DATE:20260803
 SUMMARY:TNS | Cymru Premier | ტ1 | ✈️ | Penybont 🇬🇧
@@ -17,7 +126,7 @@ DESCRIPTION:დაწყება: 15:30 (Europe/Madrid) · Cymru Premier\n
 END:VEVENT
 BEGIN:VEVENT
 UID:cymrupremier-20260802-penybont-the-new-saints@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART:20260802T133000Z
 DTEND:20260802T151500Z
 SUMMARY:Penybont 0-0 The New Saints
@@ -26,7 +135,7 @@ LOCATION:DragonBet Stadium\, Bridgend
 END:VEVENT
 BEGIN:VEVENT
 UID:cymrupremier-20260807-the-new-saints-haverfordwest-county-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260807
 DTEND;VALUE=DATE:20260808
 SUMMARY:TNS | Cymru Premier | ტ2 | 🏟️ | Haverfordwest County 🇬
@@ -36,7 +145,7 @@ DESCRIPTION:დაწყება: 20:45 (Europe/Madrid) · Cymru Premier\n
 END:VEVENT
 BEGIN:VEVENT
 UID:cymrupremier-20260807-the-new-saints-haverfordwest-county@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART:20260807T184500Z
 DTEND:20260807T203000Z
 SUMMARY:The New Saints 2-0 Haverfordwest County
@@ -46,7 +155,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:cymrupremier-20260814-the-new-saints-briton-ferry-llansawel-dia@sportca
  l
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260814
 DTEND;VALUE=DATE:20260815
 SUMMARY:TNS | Cymru Premier | ტ3 | 🏟️ | Briton Ferry Llansawel 🇬
@@ -56,7 +165,7 @@ DESCRIPTION:დაწყება: 20:45 (Europe/Madrid) · Cymru Premier\n
 END:VEVENT
 BEGIN:VEVENT
 UID:cymrupremier-20260814-the-new-saints-briton-ferry-llansawel@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART:20260814T184500Z
 DTEND:20260814T203000Z
 SUMMARY:The New Saints 1-0 Briton Ferry Llansawel
@@ -65,7 +174,7 @@ LOCATION:Park Hall\, Oswestry
 END:VEVENT
 BEGIN:VEVENT
 UID:cymrupremier-20260821-cardiff-met-the-new-saints-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260821
 DTEND;VALUE=DATE:20260822
 SUMMARY:TNS | Cymru Premier | ტ4 | ✈️ | Cardiff Met 🇬🇧
@@ -74,7 +183,7 @@ DESCRIPTION:დაწყება: 20:45 (Europe/Madrid) · Cymru Premier\n
 END:VEVENT
 BEGIN:VEVENT
 UID:cymrupremier-20260821-cardiff-met-the-new-saints@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART:20260821T184500Z
 DTEND:20260821T203000Z
 SUMMARY:Cardiff Met 0-5 The New Saints
@@ -83,7 +192,7 @@ LOCATION:Cyncoed Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:cymrupremier-20260828-the-new-saints-colwyn-bay-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260828
 DTEND;VALUE=DATE:20260829
 SUMMARY:TNS | Cymru Premier | ტ5 | 🏟️ | Colwyn Bay 🇬🇧
@@ -92,7 +201,7 @@ DESCRIPTION:დაწყება: 20:45 (Europe/Madrid) · Cymru Premier\n
 END:VEVENT
 BEGIN:VEVENT
 UID:cymrupremier-20260828-the-new-saints-colwyn-bay@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART:20260828T184500Z
 DTEND:20260828T203000Z
 SUMMARY:The New Saints 5-1 Colwyn Bay
@@ -101,7 +210,7 @@ LOCATION:Park Hall\, Oswestry
 END:VEVENT
 BEGIN:VEVENT
 UID:cymrupremier-20260831-caernarfon-town-the-new-saints-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260831
 DTEND;VALUE=DATE:20260901
 SUMMARY:TNS | Cymru Premier | ტ6 | ✈️ | Caernarfon Town 🇬🇧
@@ -110,7 +219,7 @@ DESCRIPTION:დაწყება: 16:00 (Europe/Madrid) · Cymru Premier\n
 END:VEVENT
 BEGIN:VEVENT
 UID:cymrupremier-20260831-caernarfon-town-the-new-saints@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART:20260831T140000Z
 DTEND:20260831T154500Z
 SUMMARY:Caernarfon Town 2-3 The New Saints
@@ -119,7 +228,7 @@ LOCATION:The Oval\, Caernarfon
 END:VEVENT
 BEGIN:VEVENT
 UID:cymrupremier-20260905-the-new-saints-barry-town-united-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260905
 DTEND;VALUE=DATE:20260906
 SUMMARY:TNS | Cymru Premier | ტ7 | 🏟️ | Barry Town United 🇬🇧
@@ -128,7 +237,7 @@ DESCRIPTION:დაწყება: 18:15 (Europe/Madrid) · Cymru Premier\n
 END:VEVENT
 BEGIN:VEVENT
 UID:cymrupremier-20260905-the-new-saints-barry-town-united@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART:20260905T161500Z
 DTEND:20260905T180000Z
 SUMMARY:The New Saints 1-0 Barry Town United
@@ -137,7 +246,7 @@ LOCATION:Park Hall\, Oswestry
 END:VEVENT
 BEGIN:VEVENT
 UID:cymrupremier-20260911-airbus-uk-broughton-the-new-saints-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260911
 DTEND;VALUE=DATE:20260912
 SUMMARY:TNS | Cymru Premier | ტ8 | ✈️ | Airbus UK Broughton 🇬🇧
@@ -146,7 +255,7 @@ DESCRIPTION:დაწყება: 20:45 (Europe/Madrid) · Cymru Premier\n
 END:VEVENT
 BEGIN:VEVENT
 UID:cymrupremier-20260911-airbus-uk-broughton-the-new-saints@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART:20260911T184500Z
 DTEND:20260911T203000Z
 SUMMARY:Airbus UK Broughton 0-2 The New Saints
@@ -155,7 +264,7 @@ LOCATION:The Airfield\, Broughton
 END:VEVENT
 BEGIN:VEVENT
 UID:cymrupremier-20260915-the-new-saints-flint-town-united-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260915
 DTEND;VALUE=DATE:20260916
 SUMMARY:TNS | Cymru Premier | ტ9 | 🏟️ | Flint Town United 🇬🇧
@@ -164,7 +273,7 @@ DESCRIPTION:დაწყება: 20:45 (Europe/Madrid) · Cymru Premier\n
 END:VEVENT
 BEGIN:VEVENT
 UID:cymrupremier-20260915-the-new-saints-flint-town-united@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART:20260915T184500Z
 DTEND:20260915T203000Z
 SUMMARY:The New Saints 5-0 Flint Town United
@@ -173,7 +282,7 @@ LOCATION:Park Hall\, Oswestry
 END:VEVENT
 BEGIN:VEVENT
 UID:cymrupremier-20260919-the-new-saints-llandudno-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260919
 DTEND;VALUE=DATE:20260920
 SUMMARY:TNS | Cymru Premier | ტ10 | 🏟️ | Llandudno 🇬🇧
@@ -182,7 +291,7 @@ DESCRIPTION:დაწყება: 18:30 (Europe/Madrid) · Cymru Premier\n
 END:VEVENT
 BEGIN:VEVENT
 UID:cymrupremier-20260919-the-new-saints-llandudno@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART:20260919T163000Z
 DTEND:20260919T181500Z
 SUMMARY:The New Saints 2-1 Llandudno
@@ -191,7 +300,7 @@ LOCATION:Park Hall\, Oswestry
 END:VEVENT
 BEGIN:VEVENT
 UID:cymrupremier-20260926-trefelin-bgc-the-new-saints-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260926
 DTEND;VALUE=DATE:20260927
 SUMMARY:TNS | Cymru Premier | ტ11 | ✈️ | Trefelin BGC 🇬🇧
@@ -200,7 +309,7 @@ DESCRIPTION:დაწყება: 15:30 (Europe/Madrid) · Cymru Premier\n
 END:VEVENT
 BEGIN:VEVENT
 UID:cymrupremier-20260926-trefelin-bgc-the-new-saints@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART:20260926T133000Z
 DTEND:20260926T151500Z
 SUMMARY:Trefelin BGC 1-3 The New Saints
@@ -209,7 +318,7 @@ LOCATION:Ynys Park\, Port Talbot
 END:VEVENT
 BEGIN:VEVENT
 UID:cymrupremier-20261003-the-new-saints-cambrian-united-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261003
 DTEND;VALUE=DATE:20261004
 SUMMARY:TNS | Cymru Premier | ტ12 | 🏟️ | Cambrian United 🇬🇧
@@ -218,7 +327,7 @@ DESCRIPTION:დაწყება: 15:30 (Europe/Madrid) · Cymru Premier\n
 END:VEVENT
 BEGIN:VEVENT
 UID:cymrupremier-20261003-the-new-saints-cambrian-united@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART:20261003T133000Z
 DTEND:20261003T151500Z
 SUMMARY:The New Saints 9-0 Cambrian United
@@ -227,7 +336,7 @@ LOCATION:Park Hall\, Oswestry
 END:VEVENT
 BEGIN:VEVENT
 UID:cymrupremier-20261009-holywell-town-the-new-saints-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261009
 DTEND;VALUE=DATE:20261010
 SUMMARY:TNS | Cymru Premier | ტ13 | ✈️ | Holywell Town 🇬🇧
@@ -237,7 +346,7 @@ DESCRIPTION:დაწყება: 20:45 (Europe/Madrid) · Cymru Premier\n
 END:VEVENT
 BEGIN:VEVENT
 UID:cymrupremier-20261009-holywell-town-the-new-saints@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART:20261009T184500Z
 DTEND:20261009T203000Z
 SUMMARY:Holywell Town 1-6 The New Saints
@@ -246,7 +355,7 @@ LOCATION:Bartons North Wales Stadium [[Holywell\, Flintshire|Holywell]]
 END:VEVENT
 BEGIN:VEVENT
 UID:welshcup-20261016-airbus-uk-broughton-the-new-saints-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261016
 DTEND;VALUE=DATE:20261017
 SUMMARY:TNS | Wales თასი | Მეორე რაუნდი | ✈
@@ -256,7 +365,7 @@ DESCRIPTION:Wales თასი\nსტადიონი: The Airfield\, Br
 END:VEVENT
 BEGIN:VEVENT
 UID:welshcup-20261016-airbus-uk-broughton-the-new-saints@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261016
 DTEND;VALUE=DATE:20261017
 SUMMARY:Airbus UK Broughton 1-2 The New Saints
@@ -265,7 +374,7 @@ LOCATION:The Airfield\, Broughton
 END:VEVENT
 BEGIN:VEVENT
 UID:cymrupremier-20261023-the-new-saints-ammanford-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261023
 DTEND;VALUE=DATE:20261024
 SUMMARY:TNS | Cymru Premier | ტ14 | 🏟️ | Ammanford 🇬🇧
@@ -274,7 +383,7 @@ DESCRIPTION:დაწყება: 20:45 (Europe/Madrid) · Cymru Premier\n
 END:VEVENT
 BEGIN:VEVENT
 UID:cymrupremier-20261023-the-new-saints-ammanford@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART:20261023T184500Z
 DTEND:20261023T203000Z
 SUMMARY:The New Saints 9-0 Ammanford
@@ -283,7 +392,7 @@ LOCATION:Park Hall\, Oswestry
 END:VEVENT
 BEGIN:VEVENT
 UID:cymrupremier-20261031-the-new-saints-connah-s-quay-nomads-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261031
 DTEND;VALUE=DATE:20261101
 SUMMARY:TNS | Cymru Premier | ტ15 | 🏟️ | Connah's Quay Nomads 🇬
@@ -293,7 +402,7 @@ DESCRIPTION:დაწყება: 18:15 (Europe/Madrid) · Cymru Premier\n
 END:VEVENT
 BEGIN:VEVENT
 UID:cymrupremier-20261031-the-new-saints-connah-s-quay-nomads@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART:20261031T171500Z
 DTEND:20261031T190000Z
 SUMMARY:The New Saints 0-0 Connah's Quay Nomads
@@ -302,7 +411,7 @@ LOCATION:Park Hall\, Oswestry
 END:VEVENT
 BEGIN:VEVENT
 UID:cymrupremier-20261106-llandudno-the-new-saints-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261106
 DTEND;VALUE=DATE:20261107
 SUMMARY:TNS | Cymru Premier | ტ16 | ✈️ | Llandudno 🇬🇧
@@ -311,7 +420,7 @@ DESCRIPTION:დაწყება: 20:45 (Europe/Madrid) · Cymru Premier\n
 END:VEVENT
 BEGIN:VEVENT
 UID:cymrupremier-20261106-llandudno-the-new-saints@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART:20261106T194500Z
 DTEND:20261106T213000Z
 SUMMARY:Llandudno 0-1 The New Saints
@@ -320,7 +429,7 @@ LOCATION:Maesdu Park[[Llandudno\, Wales|Llandudno]]
 END:VEVENT
 BEGIN:VEVENT
 UID:welshcup-20261113-the-new-saints-briton-ferry-llansawel-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261113
 DTEND;VALUE=DATE:20261114
 SUMMARY:TNS | Wales თასი | Მესამე რაუნდი | 
@@ -330,7 +439,7 @@ DESCRIPTION:Wales თასი\nსტადიონი: Park Hall\, Oswes
 END:VEVENT
 BEGIN:VEVENT
 UID:welshcup-20261113-the-new-saints-briton-ferry-llansawel@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261113
 DTEND;VALUE=DATE:20261114
 SUMMARY:The New Saints 5-0 Briton Ferry Llansawel
@@ -339,7 +448,7 @@ LOCATION:Park Hall\, Oswestry
 END:VEVENT
 BEGIN:VEVENT
 UID:cymrupremier-20261120-the-new-saints-trefelin-bgc-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261120
 DTEND;VALUE=DATE:20261121
 SUMMARY:TNS | Cymru Premier | ტ17 | 🏟️ | Trefelin BGC 🇬🇧
@@ -348,7 +457,7 @@ DESCRIPTION:დაწყება: 20:45 (Europe/Madrid) · Cymru Premier\n
 END:VEVENT
 BEGIN:VEVENT
 UID:cymrupremier-20261120-the-new-saints-trefelin-bgc@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART:20261120T194500Z
 DTEND:20261120T213000Z
 SUMMARY:The New Saints 3-0 Trefelin BGC
@@ -357,7 +466,7 @@ LOCATION:Park Hall\, Oswestry
 END:VEVENT
 BEGIN:VEVENT
 UID:cymrupremier-20261127-flint-town-united-the-new-saints-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261127
 DTEND;VALUE=DATE:20261128
 SUMMARY:TNS | Cymru Premier | ტ18 | ✈️ | Flint Town United 🇬🇧
@@ -366,7 +475,7 @@ DESCRIPTION:დაწყება: 20:45 (Europe/Madrid) · Cymru Premier\n
 END:VEVENT
 BEGIN:VEVENT
 UID:cymrupremier-20261127-flint-town-united-the-new-saints@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART:20261127T194500Z
 DTEND:20261127T213000Z
 SUMMARY:Flint Town United 0-4 The New Saints
@@ -375,7 +484,7 @@ LOCATION:Essity Stadium\, [[Flint
 END:VEVENT
 BEGIN:VEVENT
 UID:cymrupremier-20261205-the-new-saints-penybont-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:TNS | Cymru Premier | ტ19 | 🏟️ | Penybont 🇬🇧
@@ -384,7 +493,7 @@ DESCRIPTION:დაწყება: 18:15 (Europe/Madrid) · Cymru Premier\n
 END:VEVENT
 BEGIN:VEVENT
 UID:cymrupremier-20261205-the-new-saints-penybont@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART:20261205T171500Z
 DTEND:20261205T190000Z
 SUMMARY:The New Saints 4-2 Penybont
@@ -393,7 +502,7 @@ LOCATION:Park Hall\, Oswestry
 END:VEVENT
 BEGIN:VEVENT
 UID:welshcup-20261212-haverfordwest-county-the-new-saints-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:TNS | Wales თასი | Მეოთხე რაუნდი | 
@@ -403,7 +512,7 @@ DESCRIPTION:Wales თასი\nსტადიონი: Bridge Meadow Sta
 END:VEVENT
 BEGIN:VEVENT
 UID:welshcup-20261212-haverfordwest-county-the-new-saints@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:Haverfordwest County 0-2 The New Saints
@@ -412,7 +521,7 @@ LOCATION:Bridge Meadow Stadium\, Haverfordwest
 END:VEVENT
 BEGIN:VEVENT
 UID:cymrupremier-20261218-colwyn-bay-the-new-saints-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:TNS | Cymru Premier | ტ20 | ✈️ | Colwyn Bay 🇬🇧
@@ -421,7 +530,7 @@ DESCRIPTION:დაწყება: 20:45 (Europe/Madrid) · Cymru Premier\n
 END:VEVENT
 BEGIN:VEVENT
 UID:cymrupremier-20261218-colwyn-bay-the-new-saints@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART:20261218T194500Z
 DTEND:20261218T213000Z
 SUMMARY:Colwyn Bay - The New Saints
@@ -430,7 +539,7 @@ LOCATION:Llanelian Road\, Old Colwyn
 END:VEVENT
 BEGIN:VEVENT
 UID:cymrupremier-20261226-connah-s-quay-nomads-the-new-saints-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:TNS | Cymru Premier | ტ21 | ✈️ | Connah's Quay Nomads 🇬
@@ -440,7 +549,7 @@ DESCRIPTION:დაწყება: 15:30 (Europe/Madrid) · Cymru Premier\n
 END:VEVENT
 BEGIN:VEVENT
 UID:cymrupremier-20261226-connah-s-quay-nomads-the-new-saints@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART:20261226T143000Z
 DTEND:20261226T161500Z
 SUMMARY:Connah's Quay Nomads - The New Saints
@@ -449,7 +558,7 @@ LOCATION:Deeside Stadium\, Connah's Quay
 END:VEVENT
 BEGIN:VEVENT
 UID:cymrupremier-20261231-the-new-saints-holywell-town-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:TNS | Cymru Premier | ტ22 | 🏟️ | Holywell Town 🇬🇧
@@ -458,7 +567,7 @@ DESCRIPTION:დაწყება: 13:30 (Europe/Madrid) · Cymru Premier\n
 END:VEVENT
 BEGIN:VEVENT
 UID:cymrupremier-20261231-the-new-saints-holywell-town@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART:20261231T123000Z
 DTEND:20261231T141500Z
 SUMMARY:The New Saints - Holywell Town
@@ -467,7 +576,7 @@ LOCATION:Park Hall\, Oswestry
 END:VEVENT
 BEGIN:VEVENT
 UID:cymrupremier-20270122-haverfordwest-county-the-new-saints-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
 SUMMARY:TNS | Cymru Premier | ტ23 | ✈️ | Haverfordwest County 🇬
@@ -477,7 +586,7 @@ DESCRIPTION:დაწყება: 20:45 (Europe/Madrid) · Cymru Premier\n
 END:VEVENT
 BEGIN:VEVENT
 UID:cymrupremier-20270122-haverfordwest-county-the-new-saints@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART:20270122T194500Z
 DTEND:20270122T213000Z
 SUMMARY:Haverfordwest County - The New Saints
@@ -486,7 +595,7 @@ LOCATION:Bridge Meadow Stadium\, Haverfordwest
 END:VEVENT
 BEGIN:VEVENT
 UID:welshcup-20270130-the-new-saints-cardiff-met-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:TNS | Wales თასი | მეოთხედფინალე
@@ -496,7 +605,7 @@ DESCRIPTION:დრო დადასტურების მოლოდ
 END:VEVENT
 BEGIN:VEVENT
 UID:welshcup-20270130-the-new-saints-cardiff-met@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:The New Saints - Cardiff Met · TBD
@@ -507,7 +616,7 @@ LOCATION:Park Hall\, Oswestry
 END:VEVENT
 BEGIN:VEVENT
 UID:cymrupremier-20270205-the-new-saints-cardiff-met-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:TNS | Cymru Premier | ტ24 | 🏟️ | Cardiff Met 🇬🇧
@@ -516,7 +625,7 @@ DESCRIPTION:დაწყება: 20:45 (Europe/Madrid) · Cymru Premier\n
 END:VEVENT
 BEGIN:VEVENT
 UID:cymrupremier-20270205-the-new-saints-cardiff-met@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART:20270205T194500Z
 DTEND:20270205T213000Z
 SUMMARY:The New Saints - Cardiff Met
@@ -525,7 +634,7 @@ LOCATION:Park Hall\, Oswestry
 END:VEVENT
 BEGIN:VEVENT
 UID:cymrupremier-20270212-ammanford-the-new-saints-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:TNS | Cymru Premier | ტ25 | ✈️ | Ammanford 🇬🇧
@@ -534,7 +643,7 @@ DESCRIPTION:დაწყება: 20:45 (Europe/Madrid) · Cymru Premier\n
 END:VEVENT
 BEGIN:VEVENT
 UID:cymrupremier-20270212-ammanford-the-new-saints@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART:20270212T194500Z
 DTEND:20270212T213000Z
 SUMMARY:Ammanford - The New Saints
@@ -543,7 +652,7 @@ LOCATION:The Rec\, Ammanford
 END:VEVENT
 BEGIN:VEVENT
 UID:cymrupremier-20270219-the-new-saints-airbus-uk-broughton-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270219
 DTEND;VALUE=DATE:20270220
 SUMMARY:TNS | Cymru Premier | ტ26 | 🏟️ | Airbus UK Broughton 🇬
@@ -553,7 +662,7 @@ DESCRIPTION:დაწყება: 20:45 (Europe/Madrid) · Cymru Premier\n
 END:VEVENT
 BEGIN:VEVENT
 UID:cymrupremier-20270219-the-new-saints-airbus-uk-broughton@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART:20270219T194500Z
 DTEND:20270219T213000Z
 SUMMARY:The New Saints - Airbus UK Broughton
@@ -562,7 +671,7 @@ LOCATION:Park Hall\, Oswestry
 END:VEVENT
 BEGIN:VEVENT
 UID:cymrupremier-20270226-cambrian-united-the-new-saints-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270226
 DTEND;VALUE=DATE:20270227
 SUMMARY:TNS | Cymru Premier | ტ27 | ✈️ | Cambrian United 🇬🇧
@@ -571,7 +680,7 @@ DESCRIPTION:დაწყება: 20:45 (Europe/Madrid) · Cymru Premier\n
 END:VEVENT
 BEGIN:VEVENT
 UID:cymrupremier-20270226-cambrian-united-the-new-saints@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART:20270226T194500Z
 DTEND:20270226T213000Z
 SUMMARY:Cambrian United - The New Saints
@@ -581,7 +690,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:cymrupremier-20270312-briton-ferry-llansawel-the-new-saints-dia@sportca
  l
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270312
 DTEND;VALUE=DATE:20270313
 SUMMARY:TNS | Cymru Premier | ტ28 | ✈️ | Briton Ferry Llansawel 🇬
@@ -591,7 +700,7 @@ DESCRIPTION:დაწყება: 20:45 (Europe/Madrid) · Cymru Premier\n
 END:VEVENT
 BEGIN:VEVENT
 UID:cymrupremier-20270312-briton-ferry-llansawel-the-new-saints@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART:20270312T194500Z
 DTEND:20270312T213000Z
 SUMMARY:Briton Ferry Llansawel - The New Saints
@@ -600,7 +709,7 @@ LOCATION:Old Road\, Briton Ferry
 END:VEVENT
 BEGIN:VEVENT
 UID:cymrupremier-20270319-barry-town-united-the-new-saints-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270319
 DTEND;VALUE=DATE:20270320
 SUMMARY:TNS | Cymru Premier | ტ29 | ✈️ | Barry Town United 🇬🇧
@@ -609,7 +718,7 @@ DESCRIPTION:დაწყება: 20:45 (Europe/Madrid) · Cymru Premier\n
 END:VEVENT
 BEGIN:VEVENT
 UID:cymrupremier-20270319-barry-town-united-the-new-saints@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART:20270319T194500Z
 DTEND:20270319T213000Z
 SUMMARY:Barry Town United - The New Saints
@@ -618,7 +727,7 @@ LOCATION:Jenner Park Stadium\, Barry
 END:VEVENT
 BEGIN:VEVENT
 UID:cymrupremier-20270326-the-new-saints-caernarfon-town-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270326
 DTEND;VALUE=DATE:20270327
 SUMMARY:TNS | Cymru Premier | ტ30 | 🏟️ | Caernarfon Town 🇬🇧
@@ -627,7 +736,7 @@ DESCRIPTION:დაწყება: 20:45 (Europe/Madrid) · Cymru Premier\n
 END:VEVENT
 BEGIN:VEVENT
 UID:cymrupremier-20270326-the-new-saints-caernarfon-town@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART:20270326T194500Z
 DTEND:20270326T213000Z
 SUMMARY:The New Saints - Caernarfon Town

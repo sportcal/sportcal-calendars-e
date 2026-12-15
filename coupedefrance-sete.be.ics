@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Sète · Куп дэ Франс
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:coupedefrance-20151115-sete-beziers-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20151115
+DTEND;VALUE=DATE:20151116
+SUMMARY:SÈTE | Куп дэ Франс | Раўнд 7 | 🏟️ | Béziers 
+ 🇫🇷
+DESCRIPTION:Пачатак: 17:00 (Europe/Madrid) · Куп дэ Франс
+ \nСтадыён: Stade Louis Michel\, Sète
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20151115-sete-beziers@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20151115T160000Z
+DTEND:20151115T174500Z
+SUMMARY:Sète 0-1 Béziers
+DESCRIPTION:Куп дэ Франс
+LOCATION:Stade Louis Michel\, Sète
+END:VEVENT
+END:VCALENDAR

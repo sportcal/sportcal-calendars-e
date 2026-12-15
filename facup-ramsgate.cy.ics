@@ -1,0 +1,45 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Ramsgate · FA Cup
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:facup-20231104-ramsgate-woking-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20231104
+DTEND;VALUE=DATE:20231105
+SUMMARY:RAMSGATE | FA Cup | Rownd gyntaf | 🏟️ | Woking 🇬🇧
+DESCRIPTION:Cic gyntaf: 16:00 (Europe/Madrid) · FA Cup\nStadiwm: Southwood
+  Stadium\, Ramsgate
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20231104-ramsgate-woking@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20231104T150000Z
+DTEND:20231104T164500Z
+SUMMARY:Ramsgate 2-1 Woking
+DESCRIPTION:FA Cup
+LOCATION:Southwood Stadium\, Ramsgate
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20231204-afc-wimbledon-ramsgate-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20231204
+DTEND;VALUE=DATE:20231205
+SUMMARY:RAMSGATE | FA Cup | Rownd ail | ✈️ | AFC Wimbledon 🇬🇧
+DESCRIPTION:Cic gyntaf: 20:45 (Europe/Madrid) · FA Cup\nStadiwm: Plough La
+ ne\, Wimbledon
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20231204-afc-wimbledon-ramsgate@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20231204T194500Z
+DTEND:20231204T213000Z
+SUMMARY:AFC Wimbledon 5-0 Ramsgate
+DESCRIPTION:FA Cup
+LOCATION:Plough Lane\, Wimbledon
+END:VEVENT
+END:VCALENDAR

@@ -3,62 +3,700 @@ VERSION:2.0
 PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:VFL Bochum · DFB-Pokal
+X-WR-CALNAME:VfL Bochum · DFB-Pokal
 X-WR-CALDESC:Daten von OpenLigaDB (www.openligadb.de)\, lizenziert unter OD
  bL 1.0
 BEGIN:VEVENT
-UID:dfbpokal-20260823-spvgg-greuther-furth-vfl-bochum-dia@sportcal
-DTSTAMP:20261215T041938Z
-DTSTART;VALUE=DATE:20260823
-DTEND;VALUE=DATE:20260824
-SUMMARY:BOCHUM | DFB-Pokal | Mərhələ 1 | ✈️ | SpVgg Greuther Fürth 
+UID:dfbpokal-20100815-kickers-offenbach-vfl-bochum-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20100815
+DTEND;VALUE=DATE:20100816
+SUMMARY:BOCHUM | DFB-Pokal | Birinci mərhələ | ✈️ | Kickers Offenbac
+ h 🇩🇪
+DESCRIPTION:Başlanğıc: 17:30 (Europe/Madrid) · DFB-Pokal\nStadion: Stad
+ ion am Bieberer Berg\, Offenbach
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20100815-kickers-offenbach-vfl-bochum@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20100815T153000Z
+DTEND:20100815T171500Z
+SUMMARY:Kickers Offenbach 3-0 VfL Bochum
+DESCRIPTION:DFB-Pokal
+LOCATION:Stadion am Bieberer Berg\, Offenbach
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20110730-hansa-rostock-vfl-bochum-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20110730
+DTEND;VALUE=DATE:20110731
+SUMMARY:BOCHUM | DFB-Pokal | Birinci mərhələ | ✈️ | Hansa Rostock 
  🇩🇪
-DESCRIPTION:Başlanğıc: 13:00 (Europe/Madrid) · DFB-Pokal\nStadion: Trol
- li Arena
+DESCRIPTION:Başlanğıc: 19:30 (Europe/Madrid) · DFB-Pokal\nStadion: DKB-
+ Arena\, Rostock
 END:VEVENT
 BEGIN:VEVENT
-UID:dfbpokal-20260823-spvgg-greuther-furth-vfl-bochum@sportcal
-DTSTAMP:20261215T041938Z
-DTSTART:20260823T110000Z
-DTEND:20260823T124500Z
-SUMMARY:SpVgg Greuther Fürth 1-2 VFL Bochum
+UID:dfbpokal-20110730-hansa-rostock-vfl-bochum@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20110730T173000Z
+DTEND:20110730T191500Z
+SUMMARY:Hansa Rostock 2-2 VfL Bochum
+DESCRIPTION:DFB-Pokal\nVfL Bochum won 5–3 on penalties.
+LOCATION:DKB-Arena\, Rostock
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20111025-spvgg-unterhaching-vfl-bochum-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20111025
+DTEND;VALUE=DATE:20111026
+SUMMARY:BOCHUM | DFB-Pokal | Ikinci mərhələ | ✈️ | SpVgg Unterhachin
+ g 🇩🇪
+DESCRIPTION:Başlanğıc: 19:00 (Europe/Madrid) · DFB-Pokal\nStadion: Gene
+ rali Sportpark\, Unterhaching
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20111025-spvgg-unterhaching-vfl-bochum@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20111025T170000Z
+DTEND:20111025T184500Z
+SUMMARY:SpVgg Unterhaching 1-4 VfL Bochum
 DESCRIPTION:DFB-Pokal
-LOCATION:Trolli Arena
+LOCATION:Generali Sportpark\, Unterhaching
 END:VEVENT
 BEGIN:VEVENT
-UID:dfbpokal-20261027-vfl-bochum-1-fsv-mainz-05-dia@sportcal
-DTSTAMP:20261215T041938Z
-DTSTART;VALUE=DATE:20261027
-DTEND;VALUE=DATE:20261028
-SUMMARY:BOCHUM | DFB-Pokal | Mərhələ 2 | 🏟️ | FSV Mainz 05 🇩🇪
-DESCRIPTION:Başlanğıc: 18:00 (Europe/Madrid) · DFB-Pokal\nStadion: Ruhr
- stadion
+UID:dfbpokal-20111220-vfl-bochum-bayern-munich-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20111220
+DTEND;VALUE=DATE:20111221
+SUMMARY:BOCHUM | DFB-Pokal | 1/8 final | 🏟️ | Bayern Munich 🇩🇪
+DESCRIPTION:Başlanğıc: 19:00 (Europe/Madrid) · DFB-Pokal\nStadion: Rewi
+ rpower-Stadion\, Bochum
 END:VEVENT
 BEGIN:VEVENT
-UID:dfbpokal-20261027-vfl-bochum-1-fsv-mainz-05@sportcal
-DTSTAMP:20261215T041938Z
-DTSTART:20261027T170000Z
-DTEND:20261027T184500Z
-SUMMARY:VFL Bochum 2-0 FSV Mainz 05
+UID:dfbpokal-20111220-vfl-bochum-bayern-munich@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20111220T180000Z
+DTEND:20111220T194500Z
+SUMMARY:VfL Bochum 1-2 Bayern Munich
 DESCRIPTION:DFB-Pokal
-LOCATION:Ruhrstadion
+LOCATION:Rewirpower-Stadion\, Bochum
 END:VEVENT
 BEGIN:VEVENT
-UID:dfbpokal-20261202-vfl-bochum-fc-augsburg-dfb-dia@sportcal
-DTSTAMP:20261215T041938Z
-DTSTART;VALUE=DATE:20261202
-DTEND;VALUE=DATE:20261203
-SUMMARY:BOCHUM | DFB-Pokal | 1/8 final | 🏟️ | FC Augsburg 🇩🇪
-DESCRIPTION:Başlanğıc: 20:45 (Europe/Madrid) · DFB-Pokal\nStadion: Ruhr
- stadion
+UID:dfbpokal-20120818-1-fc-heidenheim-1846-vfl-bochum-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20120818
+DTEND;VALUE=DATE:20120819
+SUMMARY:BOCHUM | DFB-Pokal | Birinci mərhələ | ✈️ | 1. FC Heidenheim
+  1846 🇩🇪
+DESCRIPTION:Başlanğıc: 18:00 (Europe/Madrid) · DFB-Pokal\nStadion: Voit
+ h-Arena\, Heidenheim an der Brenz
 END:VEVENT
 BEGIN:VEVENT
-UID:dfbpokal-20261202-vfl-bochum-fc-augsburg-dfb@sportcal
-DTSTAMP:20261215T041938Z
-DTSTART:20261202T194500Z
-DTEND:20261202T213000Z
-SUMMARY:VFL Bochum 1-2 FC Augsburg
+UID:dfbpokal-20120818-1-fc-heidenheim-1846-vfl-bochum@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20120818T160000Z
+DTEND:20120818T174500Z
+SUMMARY:1. FC Heidenheim 1846 0-2 VfL Bochum
 DESCRIPTION:DFB-Pokal
-LOCATION:Ruhrstadion
+LOCATION:Voith-Arena\, Heidenheim an der Brenz
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20121030-tsv-havelse-vfl-bochum-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20121030
+DTEND;VALUE=DATE:20121031
+SUMMARY:BOCHUM | DFB-Pokal | Ikinci mərhələ | ✈️ | TSV Havelse 🇩
+ 🇪
+DESCRIPTION:Başlanğıc: 20:30 (Europe/Madrid) · DFB-Pokal\nStadion: Wilh
+ elm-Langrehr-Stadion\, Garbsen
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20121030-tsv-havelse-vfl-bochum@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20121030T193000Z
+DTEND:20121030T211500Z
+SUMMARY:TSV Havelse 1-3 VfL Bochum
+DESCRIPTION:DFB-Pokal
+LOCATION:Wilhelm-Langrehr-Stadion\, Garbsen
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20121219-vfl-bochum-1860-munich-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20121219
+DTEND;VALUE=DATE:20121220
+SUMMARY:BOCHUM | DFB-Pokal | 1/8 final | 🏟️ | 1860 Munich 🇩🇪
+DESCRIPTION:Başlanğıc: 19:00 (Europe/Madrid) · DFB-Pokal\nStadion: rewi
+ rpowerSTADION\, Bochum
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20121219-vfl-bochum-1860-munich@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20121219T180000Z
+DTEND:20121219T194500Z
+SUMMARY:VfL Bochum 3-0 1860 Munich
+DESCRIPTION:DFB-Pokal
+LOCATION:rewirpowerSTADION\, Bochum
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20130227-vfb-stuttgart-vfl-bochum-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20130227
+DTEND;VALUE=DATE:20130228
+SUMMARY:BOCHUM | DFB-Pokal | 1/4 final | ✈️ | VfB Stuttgart 🇩🇪
+DESCRIPTION:Başlanğıc: 19:00 (Europe/Madrid) · DFB-Pokal\nStadion: Merc
+ edes-Benz Arena\, Stuttgart
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20130227-vfb-stuttgart-vfl-bochum@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20130227T180000Z
+DTEND:20130227T194500Z
+SUMMARY:VfB Stuttgart 2-0 VfL Bochum
+DESCRIPTION:DFB-Pokal
+LOCATION:Mercedes-Benz Arena\, Stuttgart
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20130803-bahlinger-sc-vfl-bochum-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20130803
+DTEND;VALUE=DATE:20130804
+SUMMARY:BOCHUM | DFB-Pokal | Birinci mərhələ | ✈️ | Bahlinger SC 
+ 🇩🇪
+DESCRIPTION:Başlanğıc: 15:30 (Europe/Madrid) · DFB-Pokal\nStadion: Kais
+ erstuhlstadion\, Bahlingen
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20130803-bahlinger-sc-vfl-bochum@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20130803T133000Z
+DTEND:20130803T151500Z
+SUMMARY:Bahlinger SC 1-3 VfL Bochum
+DESCRIPTION:DFB-Pokal
+LOCATION:Kaiserstuhlstadion\, Bahlingen
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20130925-eintracht-frankfurt-vfl-bochum-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20130925
+DTEND;VALUE=DATE:20130926
+SUMMARY:BOCHUM | DFB-Pokal | Ikinci mərhələ | ✈️ | Eintracht Frankfu
+ rt 🇩🇪
+DESCRIPTION:Başlanğıc: 19:00 (Europe/Madrid) · DFB-Pokal\nStadion: Comm
+ erzbank-Arena\, Frankfurt
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20130925-eintracht-frankfurt-vfl-bochum@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20130925T170000Z
+DTEND:20130925T184500Z
+SUMMARY:Eintracht Frankfurt 2-0 VfL Bochum
+DESCRIPTION:DFB-Pokal
+LOCATION:Commerzbank-Arena\, Frankfurt
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20140816-vfl-bochum-vfb-stuttgart-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20140816
+DTEND;VALUE=DATE:20140817
+SUMMARY:BOCHUM | DFB-Pokal | Birinci mərhələ | 🏟️ | VfB Stuttgart 
+ 🇩🇪
+DESCRIPTION:Başlanğıc: 15:30 (Europe/Madrid) · DFB-Pokal\nStadion: Ruhr
+ stadion\, Bochum
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20140816-vfl-bochum-vfb-stuttgart@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20140816T133000Z
+DTEND:20140816T151500Z
+SUMMARY:VfL Bochum 2-0 VfB Stuttgart
+DESCRIPTION:DFB-Pokal
+LOCATION:Ruhrstadion\, Bochum
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20141028-dynamo-dresden-vfl-bochum-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20141028
+DTEND;VALUE=DATE:20141029
+SUMMARY:BOCHUM | DFB-Pokal | Ikinci mərhələ | ✈️ | Dynamo Dresden 
+ 🇩🇪
+DESCRIPTION:Başlanğıc: 20:30 (Europe/Madrid) · DFB-Pokal\nStadion: Glü
+ cksgas Stadion\, Dresden
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20141028-dynamo-dresden-vfl-bochum@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20141028T193000Z
+DTEND:20141028T211500Z
+SUMMARY:Dynamo Dresden 2-1 VfL Bochum
+DESCRIPTION:DFB-Pokal
+LOCATION:Glücksgas Stadion\, Dresden
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20150809-fsv-salmrohr-vfl-bochum-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20150809
+DTEND;VALUE=DATE:20150810
+SUMMARY:BOCHUM | DFB-Pokal | Birinci mərhələ | ✈️ | FSV Salmrohr 
+ 🇩🇪
+DESCRIPTION:Başlanğıc: 14:30 (Europe/Madrid) · DFB-Pokal\nStadion: Salm
+ talstadion\, Salmtal
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20150809-fsv-salmrohr-vfl-bochum@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20150809T123000Z
+DTEND:20150809T141500Z
+SUMMARY:FSV Salmrohr 0-5 VfL Bochum
+DESCRIPTION:DFB-Pokal
+LOCATION:Salmtalstadion\, Salmtal
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20151027-vfl-bochum-fc-kaiserslautern-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20151027
+DTEND;VALUE=DATE:20151028
+SUMMARY:BOCHUM | DFB-Pokal | Ikinci mərhələ | 🏟️ | 1. FC Kaiserslau
+ tern 🇩🇪
+DESCRIPTION:Başlanğıc: 20:30 (Europe/Madrid) · DFB-Pokal\nStadion: rewi
+ rpowerSTADION\, Bochum
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20151027-vfl-bochum-fc-kaiserslautern@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20151027T193000Z
+DTEND:20151027T211500Z
+SUMMARY:VfL Bochum 1-0 1. FC Kaiserslautern
+DESCRIPTION:DFB-Pokal
+LOCATION:rewirpowerSTADION\, Bochum
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20151216-1860-munich-vfl-bochum-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20151216
+DTEND;VALUE=DATE:20151217
+SUMMARY:BOCHUM | DFB-Pokal | 1/8 final | ✈️ | 1860 Munich 🇩🇪
+DESCRIPTION:Başlanğıc: 20:30 (Europe/Madrid) · DFB-Pokal\nStadion: Alli
+ anz Arena\, Munich
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20151216-1860-munich-vfl-bochum@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20151216T193000Z
+DTEND:20151216T211500Z
+SUMMARY:1860 Munich 0-2 VfL Bochum
+DESCRIPTION:DFB-Pokal
+LOCATION:Allianz Arena\, Munich
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20160210-vfl-bochum-bayern-munich-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20160210
+DTEND;VALUE=DATE:20160211
+SUMMARY:BOCHUM | DFB-Pokal | 1/4 final | 🏟️ | Bayern Munich 🇩🇪
+DESCRIPTION:Başlanğıc: 20:30 (Europe/Madrid) · DFB-Pokal\nStadion: rewi
+ rpowerSTADION\, Bochum
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20160210-vfl-bochum-bayern-munich@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20160210T193000Z
+DTEND:20160210T211500Z
+SUMMARY:VfL Bochum 0-3 Bayern Munich
+DESCRIPTION:DFB-Pokal
+LOCATION:rewirpowerSTADION\, Bochum
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20160821-astoria-walldorf-vfl-bochum-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20160821
+DTEND;VALUE=DATE:20160822
+SUMMARY:BOCHUM | DFB-Pokal | Birinci mərhələ | ✈️ | Astoria Walldorf
+  🇩🇪
+DESCRIPTION:Başlanğıc: 15:30 (Europe/Madrid) · DFB-Pokal\nStadion: FC-A
+ storia Stadion\, Walldorf
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20160821-astoria-walldorf-vfl-bochum@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20160821T133000Z
+DTEND:20160821T151500Z
+SUMMARY:Astoria Walldorf 4-3 VfL Bochum
+DESCRIPTION:DFB-Pokal
+LOCATION:FC-Astoria Stadion\, Walldorf
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20170813-fc-nottingen-vfl-bochum-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20170813
+DTEND;VALUE=DATE:20170814
+SUMMARY:BOCHUM | DFB-Pokal | Birinci mərhələ | ✈️ | FC Nöttingen 
+ 🇩🇪
+DESCRIPTION:Başlanğıc: 15:30 (Europe/Madrid) · DFB-Pokal\nStadion: Wild
+ parkstadion\, Karlsruhe
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20170813-fc-nottingen-vfl-bochum@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20170813T133000Z
+DTEND:20170813T151500Z
+SUMMARY:FC Nöttingen 2-5 VfL Bochum
+DESCRIPTION:DFB-Pokal
+LOCATION:Wildparkstadion\, Karlsruhe
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20171024-sc-paderborn-vfl-bochum-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20171024
+DTEND;VALUE=DATE:20171025
+SUMMARY:BOCHUM | DFB-Pokal | Ikinci mərhələ | ✈️ | SC Paderborn 🇩
+ 🇪
+DESCRIPTION:Başlanğıc: 18:30 (Europe/Madrid) · DFB-Pokal\nStadion: Bent
+ eler-Arena\, Paderborn
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20171024-sc-paderborn-vfl-bochum@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20171024T163000Z
+DTEND:20171024T181500Z
+SUMMARY:SC Paderborn 2-0 VfL Bochum
+DESCRIPTION:DFB-Pokal
+LOCATION:Benteler-Arena\, Paderborn
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20180819-weiche-flensburg-vfl-bochum-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20180819
+DTEND;VALUE=DATE:20180820
+SUMMARY:BOCHUM | DFB-Pokal | Birinci mərhələ | ✈️ | Weiche Flensburg
+  🇩🇪
+DESCRIPTION:Başlanğıc: 15:30 (Europe/Madrid) · DFB-Pokal\nStadion: Manf
+ red-Werner-Stadion\, Flensburg
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20180819-weiche-flensburg-vfl-bochum@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20180819T133000Z
+DTEND:20180819T151500Z
+SUMMARY:Weiche Flensburg 1-0 VfL Bochum
+DESCRIPTION:DFB-Pokal
+LOCATION:Manfred-Werner-Stadion\, Flensburg
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20190810-ksv-baunatal-vfl-bochum-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20190810
+DTEND;VALUE=DATE:20190811
+SUMMARY:BOCHUM | DFB-Pokal | Birinci mərhələ | ✈️ | KSV Baunatal 
+ 🇩🇪
+DESCRIPTION:Başlanğıc: 18:30 (Europe/Madrid) · DFB-Pokal\nStadion: Park
+ stadion Baunatal\, Baunatal
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20190810-ksv-baunatal-vfl-bochum@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20190810T163000Z
+DTEND:20190810T181500Z
+SUMMARY:KSV Baunatal 2-3 VfL Bochum
+DESCRIPTION:DFB-Pokal
+LOCATION:Parkstadion Baunatal\, Baunatal
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20191029-vfl-bochum-bayern-munich-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20191029
+DTEND;VALUE=DATE:20191030
+SUMMARY:BOCHUM | DFB-Pokal | Ikinci mərhələ | 🏟️ | Bayern Munich 
+ 🇩🇪
+DESCRIPTION:Başlanğıc: 20:00 (Europe/Madrid) · DFB-Pokal\nStadion: Vono
+ via Ruhrstadion\, Bochum
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20191029-vfl-bochum-bayern-munich@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20191029T190000Z
+DTEND:20191029T204500Z
+SUMMARY:VfL Bochum 1-2 Bayern Munich
+DESCRIPTION:DFB-Pokal
+LOCATION:Vonovia Ruhrstadion\, Bochum
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20200912-fv-engers-vfl-bochum-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20200912
+DTEND;VALUE=DATE:20200913
+SUMMARY:BOCHUM | DFB-Pokal | Birinci mərhələ | ✈️ | FV Engers 🇩
+ 🇪
+DESCRIPTION:Başlanğıc: 15:30 (Europe/Madrid) · DFB-Pokal\nStadion: Vono
+ via Ruhrstadion\, Bochum
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20200912-fv-engers-vfl-bochum@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20200912T133000Z
+DTEND:20200912T151500Z
+SUMMARY:FV Engers 0-3 VfL Bochum
+DESCRIPTION:DFB-Pokal
+LOCATION:Vonovia Ruhrstadion\, Bochum
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20201223-mainz-05-vfl-bochum-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20201223
+DTEND;VALUE=DATE:20201224
+SUMMARY:BOCHUM | DFB-Pokal | Ikinci mərhələ | ✈️ | Mainz 05 🇩🇪
+DESCRIPTION:Başlanğıc: 20:45 (Europe/Madrid) · DFB-Pokal\nStadion: Opel
+  Arena\, Mainz
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20201223-mainz-05-vfl-bochum@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20201223T194500Z
+DTEND:20201223T213000Z
+SUMMARY:Mainz 05 2-2 VfL Bochum
+DESCRIPTION:DFB-Pokal\nVfL Bochum won 3–0 on penalties.
+LOCATION:Opel Arena\, Mainz
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20210203-leipzig-dfb-vfl-bochum-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20210203
+DTEND;VALUE=DATE:20210204
+SUMMARY:BOCHUM | DFB-Pokal | 1/8 final | ✈️ | RB Leipzig 🇩🇪
+DESCRIPTION:Başlanğıc: 18:30 (Europe/Madrid) · DFB-Pokal\nStadion: Red 
+ Bull Arena\, Leipzig
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20210203-leipzig-dfb-vfl-bochum@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20210203T173000Z
+DTEND:20210203T191500Z
+SUMMARY:RB Leipzig 4-0 VfL Bochum
+DESCRIPTION:DFB-Pokal
+LOCATION:Red Bull Arena\, Leipzig
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20210807-wuppertaler-sv-vfl-bochum-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20210807
+DTEND;VALUE=DATE:20210808
+SUMMARY:BOCHUM | DFB-Pokal | Birinci mərhələ | ✈️ | Wuppertaler SV 
+ 🇩🇪
+DESCRIPTION:Başlanğıc: 15:30 (Europe/Madrid) · DFB-Pokal\nStadion: Stad
+ ion am Zoo\, Wuppertal
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20210807-wuppertaler-sv-vfl-bochum@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20210807T133000Z
+DTEND:20210807T151500Z
+SUMMARY:Wuppertaler SV 1-2 VfL Bochum
+DESCRIPTION:DFB-Pokal
+LOCATION:Stadion am Zoo\, Wuppertal
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20211027-vfl-bochum-fc-augsburg-dfb-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20211027
+DTEND;VALUE=DATE:20211028
+SUMMARY:BOCHUM | DFB-Pokal | Ikinci mərhələ | 🏟️ | FC Augsburg 🇩
+ 🇪
+DESCRIPTION:Başlanğıc: 18:30 (Europe/Madrid) · DFB-Pokal\nStadion: Vono
+ via Ruhrstadion\, Bochum
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20211027-vfl-bochum-fc-augsburg-dfb@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20211027T163000Z
+DTEND:20211027T181500Z
+SUMMARY:VfL Bochum 2-2 FC Augsburg
+DESCRIPTION:DFB-Pokal\nVfL Bochum won 5–4 on penalties.
+LOCATION:Vonovia Ruhrstadion\, Bochum
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20220118-vfl-bochum-mainz-05-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20220118
+DTEND;VALUE=DATE:20220119
+SUMMARY:BOCHUM | DFB-Pokal | 1/8 final | 🏟️ | Mainz 05 🇩🇪
+DESCRIPTION:Başlanğıc: 20:45 (Europe/Madrid) · DFB-Pokal\nStadion: Vono
+ via Ruhrstadion\, Bochum
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20220118-vfl-bochum-mainz-05@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20220118T194500Z
+DTEND:20220118T213000Z
+SUMMARY:VfL Bochum 3-1 Mainz 05
+DESCRIPTION:DFB-Pokal
+LOCATION:Vonovia Ruhrstadion\, Bochum
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20220302-vfl-bochum-sc-freiburg-dfb-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20220302
+DTEND;VALUE=DATE:20220303
+SUMMARY:BOCHUM | DFB-Pokal | 1/4 final | 🏟️ | SC Freiburg 🇩🇪
+DESCRIPTION:Başlanğıc: 20:45 (Europe/Madrid) · DFB-Pokal\nStadion: Vono
+ via Ruhrstadion\, Bochum
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20220302-vfl-bochum-sc-freiburg-dfb@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20220302T194500Z
+DTEND:20220302T213000Z
+SUMMARY:VfL Bochum 1-2 SC Freiburg
+DESCRIPTION:DFB-Pokal
+LOCATION:Vonovia Ruhrstadion\, Bochum
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20220730-viktoria-berlin-vfl-bochum-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20220730
+DTEND;VALUE=DATE:20220731
+SUMMARY:BOCHUM | DFB-Pokal | Birinci mərhələ | ✈️ | Viktoria Berlin 
+ 🇩🇪
+DESCRIPTION:Başlanğıc: 13:01 (Europe/Madrid) · DFB-Pokal\nStadion: Frie
+ drich-Ludwig-Jahn-Sportpark\, Berlin
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20220730-viktoria-berlin-vfl-bochum@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20220730T110100Z
+DTEND:20220730T124600Z
+SUMMARY:Viktoria Berlin 0-3 VfL Bochum
+DESCRIPTION:DFB-Pokal
+LOCATION:Friedrich-Ludwig-Jahn-Sportpark\, Berlin
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20221018-sv-07-elversberg-vfl-bochum-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20221018
+DTEND;VALUE=DATE:20221019
+SUMMARY:BOCHUM | DFB-Pokal | Ikinci mərhələ | ✈️ | SV Elversberg 
+ 🇩🇪
+DESCRIPTION:Başlanğıc: 20:45 (Europe/Madrid) · DFB-Pokal\nStadion: Wald
+ stadion an der Kaiserlinde\, Spiesen-Elversberg
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20221018-sv-07-elversberg-vfl-bochum@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20221018T184500Z
+DTEND:20221018T203000Z
+SUMMARY:SV Elversberg 0-1 VfL Bochum
+DESCRIPTION:DFB-Pokal
+LOCATION:Waldstadion an der Kaiserlinde\, Spiesen-Elversberg
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20230208-vfl-bochum-borussia-dortmund-dfb-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20230208
+DTEND;VALUE=DATE:20230209
+SUMMARY:BOCHUM | DFB-Pokal | 1/8 final | 🏟️ | Borussia Dortmund 🇩
+ 🇪
+DESCRIPTION:Başlanğıc: 20:45 (Europe/Madrid) · DFB-Pokal\nStadion: Vono
+ via Ruhrstadion\, Bochum
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20230208-vfl-bochum-borussia-dortmund-dfb@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20230208T194500Z
+DTEND:20230208T213000Z
+SUMMARY:VfL Bochum 1-2 Borussia Dortmund
+DESCRIPTION:DFB-Pokal
+LOCATION:Vonovia Ruhrstadion\, Bochum
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20230812-arminia-bielefeld-vfl-bochum-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20230812
+DTEND;VALUE=DATE:20230813
+SUMMARY:BOCHUM | DFB-Pokal | Birinci mərhələ | ✈️ | Arminia Bielefel
+ d 🇩🇪
+DESCRIPTION:Başlanğıc: 18:00 (Europe/Madrid) · DFB-Pokal\nStadion: Sch
+ üco-Arena\, Bielefeld
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20230812-arminia-bielefeld-vfl-bochum@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20230812T160000Z
+DTEND:20230812T174500Z
+SUMMARY:Arminia Bielefeld 2-2 VfL Bochum
+DESCRIPTION:DFB-Pokal\nArminia Bielefeld won 4–1 on penalties.
+LOCATION:Schüco-Arena\, Bielefeld
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20240818-jahn-regensburg-vfl-bochum-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20240818
+DTEND;VALUE=DATE:20240819
+SUMMARY:BOCHUM | DFB-Pokal | Birinci mərhələ | ✈️ | Jahn Regensburg 
+ 🇩🇪
+DESCRIPTION:Başlanğıc: 15:30 (Europe/Madrid) · DFB-Pokal\nStadion: Jahn
+ stadion Regensburg\, Regensburg
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20240818-jahn-regensburg-vfl-bochum@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20240818T133000Z
+DTEND:20240818T151500Z
+SUMMARY:Jahn Regensburg 1-0 VfL Bochum
+DESCRIPTION:DFB-Pokal
+LOCATION:Jahnstadion Regensburg\, Regensburg
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20250816-bfc-dynamo-vfl-bochum-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20250816
+DTEND;VALUE=DATE:20250817
+SUMMARY:BOCHUM | DFB-Pokal | Birinci mərhələ | ✈️ | BFC Dynamo 🇩
+ 🇪
+DESCRIPTION:Başlanğıc: 13:00 (Europe/Madrid) · DFB-Pokal\nStadion: Stad
+ ion im Sportforum\, Berlin
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20250816-bfc-dynamo-vfl-bochum@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20250816T110000Z
+DTEND:20250816T124500Z
+SUMMARY:BFC Dynamo 1-3 VfL Bochum
+DESCRIPTION:DFB-Pokal
+LOCATION:Stadion im Sportforum\, Berlin
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20251028-fc-augsburg-dfb-vfl-bochum-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20251028
+DTEND;VALUE=DATE:20251029
+SUMMARY:BOCHUM | DFB-Pokal | Ikinci mərhələ | ✈️ | FC Augsburg 🇩
+ 🇪
+DESCRIPTION:Başlanğıc: 20:45 (Europe/Madrid) · DFB-Pokal\nStadion: WWK 
+ Arena\, Augsburg
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20251028-fc-augsburg-dfb-vfl-bochum@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20251028T194500Z
+DTEND:20251028T213000Z
+SUMMARY:FC Augsburg 0-1 VfL Bochum
+DESCRIPTION:DFB-Pokal
+LOCATION:WWK Arena\, Augsburg
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20251203-vfl-bochum-vfb-stuttgart-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20251203
+DTEND;VALUE=DATE:20251204
+SUMMARY:BOCHUM | DFB-Pokal | 1/8 final | 🏟️ | VfB Stuttgart 🇩🇪
+DESCRIPTION:Başlanğıc: 18:00 (Europe/Madrid) · DFB-Pokal\nStadion: Vono
+ via Ruhrstadion\, Bochum
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20251203-vfl-bochum-vfb-stuttgart@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20251203T170000Z
+DTEND:20251203T184500Z
+SUMMARY:VfL Bochum 0-2 VfB Stuttgart
+DESCRIPTION:DFB-Pokal
+LOCATION:Vonovia Ruhrstadion\, Bochum
 END:VEVENT
 END:VCALENDAR

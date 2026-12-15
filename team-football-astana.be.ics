@@ -4,11 +4,818 @@ PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Astana · Totes les competicions
-X-WR-CALDESC:Totes les competicions: Kazakhstan Cup\, Premier League.
-X-SPORTCAL-COMBINED:kazcup,premierleaguekz
+X-WR-CALDESC:Totes les competicions: Champions\, Conference League\, Europa
+  League\, Kazakhstan Cup\, Premier League.
+X-SPORTCAL-COMBINED:champions,conference,europa,kazcup,premierleaguekz
+BEGIN:VEVENT
+UID:champions-20150915-benfica-astana-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20150915
+DTEND;VALUE=DATE:20150916
+SUMMARY:ASTANA | Ліга чэмпіёнаў | Т1 | ✈️ | Benfica 🇵
+ 🇹
+DESCRIPTION:Пачатак: 20:45 (Europe/Madrid) · Ліга чэмпіё
+ наў УЕФА
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20150915-benfica-astana@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20150915T184500Z
+DTEND:20150915T203000Z
+SUMMARY:Benfica 2-0 Astana
+DESCRIPTION:Ліга чэмпіёнаў УЕФА
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20150930-astana-galatasaray-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20150930
+DTEND;VALUE=DATE:20151001
+SUMMARY:ASTANA | Ліга чэмпіёнаў | Т2 | 🏟️ | Galatasaray 
+ 🇹🇷
+DESCRIPTION:Пачатак: 18:00 (Europe/Madrid) · Ліга чэмпіё
+ наў УЕФА
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20150930-astana-galatasaray@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20150930T160000Z
+DTEND:20150930T174500Z
+SUMMARY:Astana 2-2 Galatasaray
+DESCRIPTION:Ліга чэмпіёнаў УЕФА
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20151021-atletico-madrid-astana-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20151021
+DTEND;VALUE=DATE:20151022
+SUMMARY:ASTANA | Ліга чэмпіёнаў | Т3 | ✈️ | Atlético de 
+ Madrid 🇪🇸
+DESCRIPTION:Пачатак: 20:45 (Europe/Madrid) · Ліга чэмпіё
+ наў УЕФА\nСтадыён: Riyadh Air Metropolitano\, Madrid
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20151021-atletico-madrid-astana@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20151021T184500Z
+DTEND:20151021T203000Z
+SUMMARY:Atlético de Madrid 4-0 Astana
+DESCRIPTION:Ліга чэмпіёнаў УЕФА
+LOCATION:Riyadh Air Metropolitano\, Madrid
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20151103-astana-atletico-madrid-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20151103
+DTEND;VALUE=DATE:20151104
+SUMMARY:ASTANA | Ліга чэмпіёнаў | Т4 | 🏟️ | Atlético de
+  Madrid 🇪🇸
+DESCRIPTION:Пачатак: 16:00 (Europe/Madrid) · Ліга чэмпіё
+ наў УЕФА
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20151103-astana-atletico-madrid@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20151103T150000Z
+DTEND:20151103T164500Z
+SUMMARY:Astana 0-0 Atlético de Madrid
+DESCRIPTION:Ліга чэмпіёнаў УЕФА
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20151125-astana-benfica-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20151125
+DTEND;VALUE=DATE:20151126
+SUMMARY:ASTANA | Ліга чэмпіёнаў | Т5 | 🏟️ | Benfica 🇵
+ 🇹
+DESCRIPTION:Пачатак: 16:00 (Europe/Madrid) · Ліга чэмпіё
+ наў УЕФА
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20151125-astana-benfica@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20151125T150000Z
+DTEND:20151125T164500Z
+SUMMARY:Astana 2-2 Benfica
+DESCRIPTION:Ліга чэмпіёнаў УЕФА
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20151208-galatasaray-astana-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20151208
+DTEND;VALUE=DATE:20151209
+SUMMARY:ASTANA | Ліга чэмпіёнаў | Т6 | ✈️ | Galatasaray 
+ 🇹🇷
+DESCRIPTION:Пачатак: 20:45 (Europe/Madrid) · Ліга чэмпіё
+ наў УЕФА\nСтадыён: Rams Park\, İstanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20151208-galatasaray-astana@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20151208T194500Z
+DTEND:20151208T213000Z
+SUMMARY:Galatasaray 1-1 Astana
+DESCRIPTION:Ліга чэмпіёнаў УЕФА
+LOCATION:Rams Park\, İstanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20160915-apoel-astana-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20160915
+DTEND;VALUE=DATE:20160916
+SUMMARY:ASTANA | Ліга Еўропы | Т1 | ✈️ | APOEL
+DESCRIPTION:Пачатак: 19:00 (Europe/Madrid) · Ліга Еўропы 
+ УЕФА\nСтадыён: GSP Stadium\, Nicosia
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20160915-apoel-astana@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20160915T170000Z
+DTEND:20160915T184500Z
+SUMMARY:APOEL 2-1 Astana
+DESCRIPTION:Ліга Еўропы УЕФА
+LOCATION:GSP Stadium\, Nicosia
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20160929-astana-young-boys-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20160929
+DTEND;VALUE=DATE:20160930
+SUMMARY:ASTANA | Ліга Еўропы | Т2 | 🏟️ | Young Boys
+DESCRIPTION:Пачатак: 17:00 (Europe/Madrid) · Ліга Еўропы 
+ УЕФА\nСтадыён: Astana Arena\, Astana
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20160929-astana-young-boys@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20160929T150000Z
+DTEND:20160929T164500Z
+SUMMARY:Astana 0-0 Young Boys
+DESCRIPTION:Ліга Еўропы УЕФА
+LOCATION:Astana Arena\, Astana
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20161020-olympiakos-piraeus-astana-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20161020
+DTEND;VALUE=DATE:20161021
+SUMMARY:ASTANA | Ліга Еўропы | Т3 | ✈️ | Olympiakos Piraeus 
+ 🇬🇷
+DESCRIPTION:Пачатак: 21:05 (Europe/Madrid) · Ліга Еўропы 
+ УЕФА\nСтадыён: Karaiskakis Stadium\, Piraeus
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20161020-olympiakos-piraeus-astana@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20161020T190500Z
+DTEND:20161020T205000Z
+SUMMARY:Olympiakos Piraeus 4-1 Astana
+DESCRIPTION:Ліга Еўропы УЕФА
+LOCATION:Karaiskakis Stadium\, Piraeus
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20161103-astana-olympiakos-piraeus-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20161103
+DTEND;VALUE=DATE:20161104
+SUMMARY:ASTANA | Ліга Еўропы | Т4 | 🏟️ | Olympiakos Piraeus
+  🇬🇷
+DESCRIPTION:Пачатак: 17:00 (Europe/Madrid) · Ліга Еўропы 
+ УЕФА\nСтадыён: Astana Arena\, Astana
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20161103-astana-olympiakos-piraeus@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20161103T160000Z
+DTEND:20161103T174500Z
+SUMMARY:Astana 1-1 Olympiakos Piraeus
+DESCRIPTION:Ліга Еўропы УЕФА
+LOCATION:Astana Arena\, Astana
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20161124-astana-apoel-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20161124
+DTEND;VALUE=DATE:20161125
+SUMMARY:ASTANA | Ліга Еўропы | Т5 | 🏟️ | APOEL
+DESCRIPTION:Пачатак: 17:00 (Europe/Madrid) · Ліга Еўропы 
+ УЕФА\nСтадыён: Astana Arena\, Astana
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20161124-astana-apoel@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20161124T160000Z
+DTEND:20161124T174500Z
+SUMMARY:Astana 2-1 APOEL
+DESCRIPTION:Ліга Еўропы УЕФА
+LOCATION:Astana Arena\, Astana
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20161208-young-boys-astana-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20161208
+DTEND;VALUE=DATE:20161209
+SUMMARY:ASTANA | Ліга Еўропы | Т6 | ✈️ | Young Boys
+DESCRIPTION:Пачатак: 19:00 (Europe/Madrid) · Ліга Еўропы 
+ УЕФА\nСтадыён: Stade de Suisse\, Bern
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20161208-young-boys-astana@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20161208T180000Z
+DTEND:20161208T194500Z
+SUMMARY:Young Boys 3-0 Astana
+DESCRIPTION:Ліга Еўропы УЕФА
+LOCATION:Stade de Suisse\, Bern
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20170914-villarreal-astana-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20170914
+DTEND;VALUE=DATE:20170915
+SUMMARY:ASTANA | Ліга Еўропы | Т1 | ✈️ | Villarreal 🇪🇸
+DESCRIPTION:Пачатак: 19:00 (Europe/Madrid) · Ліга Еўропы 
+ УЕФА\nСтадыён: Estadio de la Cerámica\, Villarreal
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20170914-villarreal-astana@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20170914T170000Z
+DTEND:20170914T184500Z
+SUMMARY:Villarreal 3-1 Astana
+DESCRIPTION:Ліга Еўропы УЕФА
+LOCATION:Estadio de la Cerámica\, Villarreal
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20170928-astana-sk-slavia-praha-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20170928
+DTEND;VALUE=DATE:20170929
+SUMMARY:ASTANA | Ліга Еўропы | Т2 | 🏟️ | SK Slavia Praha 
+ 🇨🇿
+DESCRIPTION:Пачатак: 17:00 (Europe/Madrid) · Ліга Еўропы 
+ УЕФА\nСтадыён: Astana Arena\, Astana
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20170928-astana-sk-slavia-praha@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20170928T150000Z
+DTEND:20170928T164500Z
+SUMMARY:Astana 1-1 SK Slavia Praha
+DESCRIPTION:Ліга Еўропы УЕФА
+LOCATION:Astana Arena\, Astana
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20171019-astana-maccabi-tel-aviv-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20171019
+DTEND;VALUE=DATE:20171020
+SUMMARY:ASTANA | Ліга Еўропы | Т3 | 🏟️ | Maccabi Tel Aviv 
+ 🇮🇱
+DESCRIPTION:Пачатак: 17:00 (Europe/Madrid) · Ліга Еўропы 
+ УЕФА\nСтадыён: Astana Arena\, Astana
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20171019-astana-maccabi-tel-aviv@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20171019T150000Z
+DTEND:20171019T164500Z
+SUMMARY:Astana 4-0 Maccabi Tel Aviv
+DESCRIPTION:Ліга Еўропы УЕФА
+LOCATION:Astana Arena\, Astana
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20171102-maccabi-tel-aviv-astana-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20171102
+DTEND;VALUE=DATE:20171103
+SUMMARY:ASTANA | Ліга Еўропы | Т4 | ✈️ | Maccabi Tel Aviv 
+ 🇮🇱
+DESCRIPTION:Пачатак: 19:00 (Europe/Madrid) · Ліга Еўропы 
+ УЕФА\nСтадыён: Netanya Stadium\, Netanya
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20171102-maccabi-tel-aviv-astana@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20171102T180000Z
+DTEND:20171102T194500Z
+SUMMARY:Maccabi Tel Aviv 0-1 Astana
+DESCRIPTION:Ліга Еўропы УЕФА
+LOCATION:Netanya Stadium\, Netanya
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20171123-astana-villarreal-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20171123
+DTEND;VALUE=DATE:20171124
+SUMMARY:ASTANA | Ліга Еўропы | Т5 | 🏟️ | Villarreal 🇪
+ 🇸
+DESCRIPTION:Пачатак: 17:00 (Europe/Madrid) · Ліга Еўропы 
+ УЕФА\nСтадыён: Astana Arena\, Astana
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20171123-astana-villarreal@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20171123T160000Z
+DTEND:20171123T174500Z
+SUMMARY:Astana 2-3 Villarreal
+DESCRIPTION:Ліга Еўропы УЕФА
+LOCATION:Astana Arena\, Astana
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20171207-sk-slavia-praha-astana-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20171207
+DTEND;VALUE=DATE:20171208
+SUMMARY:ASTANA | Ліга Еўропы | Т6 | ✈️ | SK Slavia Praha 
+ 🇨🇿
+DESCRIPTION:Пачатак: 19:00 (Europe/Madrid) · Ліга Еўропы 
+ УЕФА\nСтадыён: Eden Arena\, Prague
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20171207-sk-slavia-praha-astana@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20171207T180000Z
+DTEND:20171207T194500Z
+SUMMARY:SK Slavia Praha 0-1 Astana
+DESCRIPTION:Ліга Еўропы УЕФА
+LOCATION:Eden Arena\, Prague
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20180215-astana-sporting-portugal-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20180215
+DTEND;VALUE=DATE:20180216
+SUMMARY:ASTANA | Ліга Еўропы | 1/16 фіналу | 🏟️ | Spor
+ ting Portugal 🇵🇹
+DESCRIPTION:Пачатак: 17:00 (Europe/Madrid) · Ліга Еўропы 
+ УЕФА\nСтадыён: Astana Arena\, Astana
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20180215-astana-sporting-portugal@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20180215T160000Z
+DTEND:20180215T174500Z
+SUMMARY:Astana 1-3 Sporting Portugal
+DESCRIPTION:Ліга Еўропы УЕФА
+LOCATION:Astana Arena\, Astana
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20180222-sporting-portugal-astana-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20180222
+DTEND;VALUE=DATE:20180223
+SUMMARY:ASTANA | Ліга Еўропы | 1/16 фіналу | ✈️ | Sport
+ ing Portugal 🇵🇹
+DESCRIPTION:Пачатак: 19:00 (Europe/Madrid) · Ліга Еўропы 
+ УЕФА\nСтадыён: Estádio José Alvalade\, Lisbon
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20180222-sporting-portugal-astana@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20180222T180000Z
+DTEND:20180222T194500Z
+SUMMARY:Sporting Portugal 3-3 Astana
+DESCRIPTION:Ліга Еўропы УЕФА
+LOCATION:Estádio José Alvalade\, Lisbon
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20180920-dynamo-kyiv-astana-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20180920
+DTEND;VALUE=DATE:20180921
+SUMMARY:ASTANA | Ліга Еўропы | Т1 | ✈️ | Dynamo Kyiv
+DESCRIPTION:Пачатак: 17:55 (Europe/Madrid) · Ліга Еўропы 
+ УЕФА\nСтадыён: NSC Olimpiyskiy\, Kyiv
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20180920-dynamo-kyiv-astana@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20180920T155500Z
+DTEND:20180920T174000Z
+SUMMARY:Dynamo Kyiv 2-2 Astana
+DESCRIPTION:Ліга Еўропы УЕФА
+LOCATION:NSC Olimpiyskiy\, Kyiv
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20181004-astana-stade-rennais-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20181004
+DTEND;VALUE=DATE:20181005
+SUMMARY:ASTANA | Ліга Еўропы | Т2 | 🏟️ | Stade Rennais 🇫
+ 🇷
+DESCRIPTION:Пачатак: 12:50 (Europe/Madrid) · Ліга Еўропы 
+ УЕФА\nСтадыён: Astana Arena\, Astana
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20181004-astana-stade-rennais@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20181004T105000Z
+DTEND:20181004T123500Z
+SUMMARY:Astana 2-0 Stade Rennais
+DESCRIPTION:Ліга Еўропы УЕФА
+LOCATION:Astana Arena\, Astana
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20181025-fk-jablonec-97-astana-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20181025
+DTEND;VALUE=DATE:20181026
+SUMMARY:ASTANA | Ліга Еўропы | Т3 | ✈️ | FK Jablonec 97 🇨
+ 🇿
+DESCRIPTION:Пачатак: 21:00 (Europe/Madrid) · Ліга Еўропы 
+ УЕФА\nСтадыён: Stadion Střelnice\, Jablonec nad Nisou
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20181025-fk-jablonec-97-astana@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20181025T190000Z
+DTEND:20181025T204500Z
+SUMMARY:FK Jablonec 97 1-1 Astana
+DESCRIPTION:Ліга Еўропы УЕФА
+LOCATION:Stadion Střelnice\, Jablonec nad Nisou
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20181108-astana-fk-jablonec-97-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20181108
+DTEND;VALUE=DATE:20181109
+SUMMARY:ASTANA | Ліга Еўропы | Т4 | 🏟️ | FK Jablonec 97 
+ 🇨🇿
+DESCRIPTION:Пачатак: 11:50 (Europe/Madrid) · Ліга Еўропы 
+ УЕФА\nСтадыён: Astana Arena\, Astana
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20181108-astana-fk-jablonec-97@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20181108T105000Z
+DTEND:20181108T123500Z
+SUMMARY:Astana 2-1 FK Jablonec 97
+DESCRIPTION:Ліга Еўропы УЕФА
+LOCATION:Astana Arena\, Astana
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20181129-astana-dynamo-kyiv-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20181129
+DTEND;VALUE=DATE:20181130
+SUMMARY:ASTANA | Ліга Еўропы | Т5 | 🏟️ | Dynamo Kyiv
+DESCRIPTION:Пачатак: 11:50 (Europe/Madrid) · Ліга Еўропы 
+ УЕФА\nСтадыён: Astana Arena\, Astana
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20181129-astana-dynamo-kyiv@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20181129T105000Z
+DTEND:20181129T123500Z
+SUMMARY:Astana 0-1 Dynamo Kyiv
+DESCRIPTION:Ліга Еўропы УЕФА
+LOCATION:Astana Arena\, Astana
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20181213-stade-rennais-astana-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20181213
+DTEND;VALUE=DATE:20181214
+SUMMARY:ASTANA | Ліга Еўропы | Т6 | ✈️ | Stade Rennais 🇫
+ 🇷
+DESCRIPTION:Пачатак: 18:55 (Europe/Madrid) · Ліга Еўропы 
+ УЕФА\nСтадыён: Roazhon Park\, Rennes
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20181213-stade-rennais-astana@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20181213T175500Z
+DTEND:20181213T194000Z
+SUMMARY:Stade Rennais 2-0 Astana
+DESCRIPTION:Ліга Еўропы УЕФА
+LOCATION:Roazhon Park\, Rennes
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20190919-manchester-united-astana-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20190919
+DTEND;VALUE=DATE:20190920
+SUMMARY:ASTANA | Ліга Еўропы | Т1 | ✈️ | Manchester United 
+ 🇬🇧
+DESCRIPTION:Пачатак: 22:00 (Europe/Madrid) · Ліга Еўропы 
+ УЕФА\nСтадыён: Old Trafford\, Manchester
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20190919-manchester-united-astana@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20190919T200000Z
+DTEND:20190919T214500Z
+SUMMARY:Manchester United 1-0 Astana
+DESCRIPTION:Ліга Еўропы УЕФА
+LOCATION:Old Trafford\, Manchester
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20191003-astana-partizan-belgrade-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20191003
+DTEND;VALUE=DATE:20191004
+SUMMARY:ASTANA | Ліга Еўропы | Т2 | 🏟️ | Partizan Belgrade
+DESCRIPTION:Пачатак: 12:50 (Europe/Madrid) · Ліга Еўропы 
+ УЕФА\nСтадыён: Astana Arena\, Nur-Sultan
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20191003-astana-partizan-belgrade@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20191003T105000Z
+DTEND:20191003T123500Z
+SUMMARY:Astana 1-2 Partizan Belgrade
+DESCRIPTION:Ліга Еўропы УЕФА
+LOCATION:Astana Arena\, Nur-Sultan
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20191024-az-astana-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20191024
+DTEND;VALUE=DATE:20191025
+SUMMARY:ASTANA | Ліга Еўропы | Т3 | ✈️ | AZ 🇳🇱
+DESCRIPTION:Пачатак: 18:55 (Europe/Madrid) · Ліга Еўропы 
+ УЕФА\nСтадыён: Cars Jeans Stadion\, The Hague
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20191024-az-astana@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20191024T165500Z
+DTEND:20191024T184000Z
+SUMMARY:AZ 6-0 Astana
+DESCRIPTION:Ліга Еўропы УЕФА
+LOCATION:Cars Jeans Stadion\, The Hague
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20191107-astana-az-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20191107
+DTEND;VALUE=DATE:20191108
+SUMMARY:ASTANA | Ліга Еўропы | Т4 | 🏟️ | AZ 🇳🇱
+DESCRIPTION:Пачатак: 11:50 (Europe/Madrid) · Ліга Еўропы 
+ УЕФА\nСтадыён: Astana Arena\, Nur-Sultan
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20191107-astana-az@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20191107T105000Z
+DTEND:20191107T123500Z
+SUMMARY:Astana 0-5 AZ
+DESCRIPTION:Ліга Еўропы УЕФА
+LOCATION:Astana Arena\, Nur-Sultan
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20191128-astana-manchester-united-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20191128
+DTEND;VALUE=DATE:20191129
+SUMMARY:ASTANA | Ліга Еўропы | Т5 | 🏟️ | Manchester United 
+ 🇬🇧
+DESCRIPTION:Пачатак: 11:50 (Europe/Madrid) · Ліга Еўропы 
+ УЕФА\nСтадыён: Astana Arena\, Nur-Sultan
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20191128-astana-manchester-united@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20191128T105000Z
+DTEND:20191128T123500Z
+SUMMARY:Astana 2-1 Manchester United
+DESCRIPTION:Ліга Еўропы УЕФА
+LOCATION:Astana Arena\, Nur-Sultan
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20191212-partizan-belgrade-astana-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20191212
+DTEND;VALUE=DATE:20191213
+SUMMARY:ASTANA | Ліга Еўропы | Т6 | ✈️ | Partizan Belgrade
+DESCRIPTION:Пачатак: 21:00 (Europe/Madrid) · Ліга Еўропы 
+ УЕФА\nСтадыён: Partizan Stadium\, Belgrade
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20191212-partizan-belgrade-astana@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20191212T200000Z
+DTEND:20191212T214500Z
+SUMMARY:Partizan Belgrade 4-1 Astana
+DESCRIPTION:Ліга Еўропы УЕФА
+LOCATION:Partizan Stadium\, Belgrade
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20230921-dinamo-zagreb-astana-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20230921
+DTEND;VALUE=DATE:20230922
+SUMMARY:ASTANA | Ліга канферэнцый | Т1 | ✈️ | Dinamo Za
+ greb 🇭🇷
+DESCRIPTION:Пачатак: 21:00 (Europe/Madrid) · Ліга канфер
+ энцый УЕФА
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20230921-dinamo-zagreb-astana@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20230921T190000Z
+DTEND:20230921T204500Z
+SUMMARY:Dinamo Zagreb 5-1 Astana
+DESCRIPTION:Ліга канферэнцый УЕФА
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20231005-astana-fc-viktoria-plzen-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20231005
+DTEND;VALUE=DATE:20231006
+SUMMARY:ASTANA | Ліга канферэнцый | Т2 | 🏟️ | FC Vikto
+ ria Plzen 🇨🇿
+DESCRIPTION:Пачатак: 16:30 (Europe/Madrid) · Ліга канфер
+ энцый УЕФА
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20231005-astana-fc-viktoria-plzen@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20231005T143000Z
+DTEND:20231005T161500Z
+SUMMARY:Astana 1-2 FC Viktoria Plzen
+DESCRIPTION:Ліга канферэнцый УЕФА
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20231026-ballkani-astana-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20231026
+DTEND;VALUE=DATE:20231027
+SUMMARY:ASTANA | Ліга канферэнцый | Т3 | ✈️ | Ballkani
+DESCRIPTION:Пачатак: 18:45 (Europe/Madrid) · Ліга канфер
+ энцый УЕФА
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20231026-ballkani-astana@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20231026T164500Z
+DTEND:20231026T183000Z
+SUMMARY:Ballkani 1-2 Astana
+DESCRIPTION:Ліга канферэнцый УЕФА
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20231109-astana-ballkani-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20231109
+DTEND;VALUE=DATE:20231110
+SUMMARY:ASTANA | Ліга канферэнцый | Т4 | 🏟️ | Ballkani
+DESCRIPTION:Пачатак: 16:30 (Europe/Madrid) · Ліга канфер
+ энцый УЕФА
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20231109-astana-ballkani@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20231109T153000Z
+DTEND:20231109T171500Z
+SUMMARY:Astana 0-0 Ballkani
+DESCRIPTION:Ліга канферэнцый УЕФА
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20231130-astana-dinamo-zagreb-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20231130
+DTEND;VALUE=DATE:20231201
+SUMMARY:ASTANA | Ліга канферэнцый | Т5 | 🏟️ | Dinamo Z
+ agreb 🇭🇷
+DESCRIPTION:Пачатак: 16:30 (Europe/Madrid) · Ліга канфер
+ энцый УЕФА
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20231130-astana-dinamo-zagreb@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20231130T153000Z
+DTEND:20231130T171500Z
+SUMMARY:Astana 0-2 Dinamo Zagreb
+DESCRIPTION:Ліга канферэнцый УЕФА
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20231214-fc-viktoria-plzen-astana-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20231214
+DTEND;VALUE=DATE:20231215
+SUMMARY:ASTANA | Ліга канферэнцый | Т6 | ✈️ | FC Viktor
+ ia Plzen 🇨🇿
+DESCRIPTION:Пачатак: 21:00 (Europe/Madrid) · Ліга канфер
+ энцый УЕФА
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20231214-fc-viktoria-plzen-astana@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20231214T200000Z
+DTEND:20231214T214500Z
+SUMMARY:FC Viktoria Plzen 3-0 Astana
+DESCRIPTION:Ліга канферэнцый УЕФА
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20241003-astana-tsc-backa-topola-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20241003
+DTEND;VALUE=DATE:20241004
+SUMMARY:ASTANA | Ліга канферэнцый | Т1 | 🏟️ | TSC Bač
+ ka Topola
+DESCRIPTION:Пачатак: 18:45 (Europe/Madrid) · Ліга канфер
+ энцый УЕФА
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20241003-astana-tsc-backa-topola@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20241003T164500Z
+DTEND:20241003T183000Z
+SUMMARY:Astana 1-0 TSC Bačka Topola
+DESCRIPTION:Ліга канферэнцый УЕФА
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20241024-the-new-saints-astana-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20241024
+DTEND;VALUE=DATE:20241025
+SUMMARY:ASTANA | Ліга канферэнцый | Т2 | ✈️ | The New S
+ aints
+DESCRIPTION:Пачатак: 21:00 (Europe/Madrid) · Ліга канфер
+ энцый УЕФА
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20241024-the-new-saints-astana@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20241024T190000Z
+DTEND:20241024T204500Z
+SUMMARY:The New Saints 2-0 Astana
+DESCRIPTION:Ліга канферэнцый УЕФА
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20241107-pafos-astana-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20241107
+DTEND;VALUE=DATE:20241108
+SUMMARY:ASTANA | Ліга канферэнцый | Т3 | ✈️ | Pafos 
+ 🇨🇾
+DESCRIPTION:Пачатак: 18:45 (Europe/Madrid) · Ліга канфер
+ энцый УЕФА\nСтадыён: Stelios Kyriakides Stadium\, Paphos
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20241107-pafos-astana@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20241107T174500Z
+DTEND:20241107T193000Z
+SUMMARY:Pafos 1-0 Astana
+DESCRIPTION:Ліга канферэнцый УЕФА
+LOCATION:Stelios Kyriakides Stadium\, Paphos
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20241128-astana-vitoria-guimaraes-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20241128
+DTEND;VALUE=DATE:20241129
+SUMMARY:ASTANA | Ліга канферэнцый | Т4 | 🏟️ | Vitória
+  Guimarães
+DESCRIPTION:Пачатак: 16:30 (Europe/Madrid) · Ліга канфер
+ энцый УЕФА
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20241128-astana-vitoria-guimaraes@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20241128T153000Z
+DTEND:20241128T171500Z
+SUMMARY:Astana 1-1 Vitória Guimarães
+DESCRIPTION:Ліга канферэнцый УЕФА
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20241212-astana-chelsea-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20241212
+DTEND;VALUE=DATE:20241213
+SUMMARY:ASTANA | Ліга канферэнцый | Т5 | 🏟️ | Chelsea
+DESCRIPTION:Пачатак: 16:30 (Europe/Madrid) · Ліга канфер
+ энцый УЕФА
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20241212-astana-chelsea@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20241212T153000Z
+DTEND:20241212T171500Z
+SUMMARY:Astana 1-3 Chelsea
+DESCRIPTION:Ліга канферэнцый УЕФА
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20241219-apoel-astana-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20241219
+DTEND;VALUE=DATE:20241220
+SUMMARY:ASTANA | Ліга канферэнцый | Т6 | ✈️ | APOEL
+DESCRIPTION:Пачатак: 21:00 (Europe/Madrid) · Ліга канфер
+ энцый УЕФА
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20241219-apoel-astana@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20241219T200000Z
+DTEND:20241219T214500Z
+SUMMARY:APOEL 1-1 Astana
+DESCRIPTION:Ліга канферэнцый УЕФА
+END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260308-astana-zhetysu-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260308
 DTEND;VALUE=DATE:20260309
 SUMMARY:ASTANA | Прэм'ер-ліга | Т1 | 🏟️ | Zhetysu 🇰🇿
@@ -17,7 +824,7 @@ DESCRIPTION:Прэм'ер-ліга Казахстан\nСтадыён: Asta
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260308-astana-zhetysu@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260308
 DTEND;VALUE=DATE:20260309
 SUMMARY:Astana 4-1 Zhetysu
@@ -26,7 +833,7 @@ LOCATION:Astana Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260316-kaisar-astana-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260316
 DTEND;VALUE=DATE:20260317
 SUMMARY:ASTANA | Прэм'ер-ліга | Т2 | ✈️ | Kaisar 🇰🇿
@@ -35,7 +842,7 @@ DESCRIPTION:Прэм'ер-ліга Казахстан\nСтадыён: Gani
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260316-kaisar-astana@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260316
 DTEND;VALUE=DATE:20260317
 SUMMARY:Kaisar 0-0 Astana
@@ -44,7 +851,7 @@ LOCATION:Gani Muratbayev Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260320-astana-tobol-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260320
 DTEND;VALUE=DATE:20260321
 SUMMARY:ASTANA | Прэм'ер-ліга | Т3 | 🏟️ | Tobol 🇰🇿
@@ -53,7 +860,7 @@ DESCRIPTION:Прэм'ер-ліга Казахстан\nСтадыён: Asta
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260320-astana-tobol@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260320
 DTEND;VALUE=DATE:20260321
 SUMMARY:Astana 2-0 Tobol
@@ -62,7 +869,7 @@ LOCATION:Astana Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260405-kairat-almaty-astana-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260405
 DTEND;VALUE=DATE:20260406
 SUMMARY:ASTANA | Прэм'ер-ліга | Т4 | ✈️ | Kairat Almaty 🇰
@@ -72,7 +879,7 @@ DESCRIPTION:Прэм'ер-ліга Казахстан\nСтадыён: Alma
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260405-kairat-almaty-astana@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260405
 DTEND;VALUE=DATE:20260406
 SUMMARY:Kairat Almaty 4-0 Astana
@@ -81,7 +888,7 @@ LOCATION:Almaty Central Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:kazcup-20260408-bks-almaty-astana-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260408
 DTEND;VALUE=DATE:20260409
 SUMMARY:ASTANA | Кубак Казахстан | Першы раўнд | 
@@ -91,7 +898,7 @@ DESCRIPTION:Пачатак: 12:00 (Europe/Madrid) · Кубак Казах
 END:VEVENT
 BEGIN:VEVENT
 UID:kazcup-20260408-bks-almaty-astana@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T182745Z
 DTSTART:20260408T100000Z
 DTEND:20260408T114500Z
 SUMMARY:BKS Almaty 1-2 Astana
@@ -100,7 +907,7 @@ LOCATION:Khan Tengri Stadium\, Almaty
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260411-astana-ordabasy-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260411
 DTEND;VALUE=DATE:20260412
 SUMMARY:ASTANA | Прэм'ер-ліга | Т5 | 🏟️ | Ordabasy 🇰🇿
@@ -109,7 +916,7 @@ DESCRIPTION:Прэм'ер-ліга Казахстан\nСтадыён: Asta
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260411-astana-ordabasy@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260411
 DTEND;VALUE=DATE:20260412
 SUMMARY:Astana 1-1 Ordabasy
@@ -118,7 +925,7 @@ LOCATION:Astana Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260418-yelimay-astana-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260418
 DTEND;VALUE=DATE:20260419
 SUMMARY:ASTANA | Прэм'ер-ліга | Т6 | ✈️ | Yelimay 🇰🇿
@@ -126,7 +933,7 @@ DESCRIPTION:Прэм'ер-ліга Казахстан
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260418-yelimay-astana@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260418
 DTEND;VALUE=DATE:20260419
 SUMMARY:Yelimay 2-2 Astana
@@ -134,7 +941,7 @@ DESCRIPTION:Прэм'ер-ліга Казахстан
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260426-astana-atyrau-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260426
 DTEND;VALUE=DATE:20260427
 SUMMARY:ASTANA | Прэм'ер-ліга | Т7 | 🏟️ | Atyrau 🇰🇿
@@ -143,7 +950,7 @@ DESCRIPTION:Прэм'ер-ліга Казахстан\nСтадыён: Asta
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260426-astana-atyrau@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260426
 DTEND;VALUE=DATE:20260427
 SUMMARY:Astana 2-1 Atyrau
@@ -152,7 +959,7 @@ LOCATION:Astana Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:kazcup-20260429-astana-tobol-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260429
 DTEND;VALUE=DATE:20260430
 SUMMARY:ASTANA | Кубак Казахстан | Другі раўнд | 
@@ -162,7 +969,7 @@ DESCRIPTION:Пачатак: 15:00 (Europe/Madrid) · Кубак Казах
 END:VEVENT
 BEGIN:VEVENT
 UID:kazcup-20260429-astana-tobol@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T182745Z
 DTSTART:20260429T130000Z
 DTEND:20260429T144500Z
 SUMMARY:Astana 1-2 Tobol
@@ -171,7 +978,7 @@ LOCATION:Astana Arena\, Astana
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260503-kaspiy-astana-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260503
 DTEND;VALUE=DATE:20260504
 SUMMARY:ASTANA | Прэм'ер-ліга | Т8 | ✈️ | Kaspiy 🇰🇿
@@ -179,7 +986,7 @@ DESCRIPTION:Прэм'ер-ліга Казахстан
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260503-kaspiy-astana@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260503
 DTEND;VALUE=DATE:20260504
 SUMMARY:Kaspiy 1-0 Astana
@@ -187,7 +994,7 @@ DESCRIPTION:Прэм'ер-ліга Казахстан
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260509-astana-kyzylzhar-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260509
 DTEND;VALUE=DATE:20260510
 SUMMARY:ASTANA | Прэм'ер-ліга | Т9 | 🏟️ | Kyzylzhar 🇰
@@ -197,7 +1004,7 @@ DESCRIPTION:Прэм'ер-ліга Казахстан\nСтадыён: Asta
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260509-astana-kyzylzhar@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260509
 DTEND;VALUE=DATE:20260510
 SUMMARY:Astana 2-1 Kyzylzhar
@@ -206,7 +1013,7 @@ LOCATION:Astana Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260516-okzhetpes-astana-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260516
 DTEND;VALUE=DATE:20260517
 SUMMARY:ASTANA | Прэм'ер-ліга | Т10 | ✈️ | Okzhetpes 🇰
@@ -216,7 +1023,7 @@ DESCRIPTION:Прэм'ер-ліга Казахстан\nСтадыён: Okzh
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260516-okzhetpes-astana@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260516
 DTEND;VALUE=DATE:20260517
 SUMMARY:Okzhetpes 1-0 Astana
@@ -225,7 +1032,7 @@ LOCATION:Okzhetpes Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260522-astana-ulytau-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260522
 DTEND;VALUE=DATE:20260523
 SUMMARY:ASTANA | Прэм'ер-ліга | Т11 | 🏟️ | Ulytau 🇰🇿
@@ -234,7 +1041,7 @@ DESCRIPTION:Прэм'ер-ліга Казахстан\nСтадыён: Asta
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260522-astana-ulytau@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260522
 DTEND;VALUE=DATE:20260523
 SUMMARY:Astana 3-0 Ulytau
@@ -243,7 +1050,7 @@ LOCATION:Astana Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260527-altai-astana-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260527
 DTEND;VALUE=DATE:20260528
 SUMMARY:ASTANA | Прэм'ер-ліга | Т12 | ✈️ | Altai 🇰🇿
@@ -252,7 +1059,7 @@ DESCRIPTION:Прэм'ер-ліга Казахстан\nСтадыён: Khan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260527-altai-astana@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260527
 DTEND;VALUE=DATE:20260528
 SUMMARY:Altai 1-1 Astana
@@ -261,7 +1068,7 @@ LOCATION:Khan Tengri Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260614-astana-irtysh-pavlodar-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260614
 DTEND;VALUE=DATE:20260615
 SUMMARY:ASTANA | Прэм'ер-ліга | Т13 | 🏟️ | Irtysh Pavlodar 
@@ -271,7 +1078,7 @@ DESCRIPTION:Прэм'ер-ліга Казахстан\nСтадыён: Asta
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260614-astana-irtysh-pavlodar@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260614
 DTEND;VALUE=DATE:20260615
 SUMMARY:Astana 2-0 Irtysh Pavlodar
@@ -280,7 +1087,7 @@ LOCATION:Astana Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260621-aktobe-astana-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260621
 DTEND;VALUE=DATE:20260622
 SUMMARY:ASTANA | Прэм'ер-ліга | Т14 | ✈️ | Aktobe 🇰🇿
@@ -289,7 +1096,7 @@ DESCRIPTION:Прэм'ер-ліга Казахстан\nСтадыён: Cent
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260621-aktobe-astana@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260621
 DTEND;VALUE=DATE:20260622
 SUMMARY:Aktobe 2-0 Astana
@@ -298,7 +1105,7 @@ LOCATION:Central Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260628-zhenis-astana-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260628
 DTEND;VALUE=DATE:20260629
 SUMMARY:ASTANA | Прэм'ер-ліга | Т15 | ✈️ | Zhenis 🇰🇿
@@ -307,7 +1114,7 @@ DESCRIPTION:Прэм'ер-ліга Казахстан\nСтадыён: Asta
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260628-zhenis-astana@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260628
 DTEND;VALUE=DATE:20260629
 SUMMARY:Zhenis 2-2 Astana
@@ -316,7 +1123,7 @@ LOCATION:Astana Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260703-astana-zhenis-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260703
 DTEND;VALUE=DATE:20260704
 SUMMARY:ASTANA | Прэм'ер-ліга | Т16 | 🏟️ | Zhenis 🇰🇿
@@ -325,7 +1132,7 @@ DESCRIPTION:Прэм'ер-ліга Казахстан\nСтадыён: Asta
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260703-astana-zhenis@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260703
 DTEND;VALUE=DATE:20260704
 SUMMARY:Astana 1-0 Zhenis
@@ -334,7 +1141,7 @@ LOCATION:Astana Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260712-astana-aktobe-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260712
 DTEND;VALUE=DATE:20260713
 SUMMARY:ASTANA | Прэм'ер-ліга | Т17 | 🏟️ | Aktobe 🇰🇿
@@ -343,7 +1150,7 @@ DESCRIPTION:Прэм'ер-ліга Казахстан\nСтадыён: Asta
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260712-astana-aktobe@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260712
 DTEND;VALUE=DATE:20260713
 SUMMARY:Astana 3-2 Aktobe
@@ -352,7 +1159,7 @@ LOCATION:Astana Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260726-astana-altai-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260726
 DTEND;VALUE=DATE:20260727
 SUMMARY:ASTANA | Прэм'ер-ліга | Т19 | 🏟️ | Altai 🇰🇿
@@ -361,7 +1168,7 @@ DESCRIPTION:Прэм'ер-ліга Казахстан\nСтадыён: Asta
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260726-astana-altai@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260726
 DTEND;VALUE=DATE:20260727
 SUMMARY:Astana 4-1 Altai
@@ -370,7 +1177,7 @@ LOCATION:Astana Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260802-ulytau-astana-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260802
 DTEND;VALUE=DATE:20260803
 SUMMARY:ASTANA | Прэм'ер-ліга | Т20 | ✈️ | Ulytau 🇰🇿
@@ -378,7 +1185,7 @@ DESCRIPTION:Прэм'ер-ліга Казахстан
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260802-ulytau-astana@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260802
 DTEND;VALUE=DATE:20260803
 SUMMARY:Ulytau 0-2 Astana
@@ -386,7 +1193,7 @@ DESCRIPTION:Прэм'ер-ліга Казахстан
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260809-astana-okzhetpes-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260809
 DTEND;VALUE=DATE:20260810
 SUMMARY:ASTANA | Прэм'ер-ліга | Т21 | 🏟️ | Okzhetpes 🇰
@@ -396,7 +1203,7 @@ DESCRIPTION:Прэм'ер-ліга Казахстан\nСтадыён: Asta
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260809-astana-okzhetpes@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260809
 DTEND;VALUE=DATE:20260810
 SUMMARY:Astana 2-1 Okzhetpes
@@ -405,7 +1212,7 @@ LOCATION:Astana Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260816-kyzylzhar-astana-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260816
 DTEND;VALUE=DATE:20260817
 SUMMARY:ASTANA | Прэм'ер-ліга | Т22 | ✈️ | Kyzylzhar 🇰
@@ -414,7 +1221,7 @@ DESCRIPTION:Прэм'ер-ліга Казахстан
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260816-kyzylzhar-astana@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260816
 DTEND;VALUE=DATE:20260817
 SUMMARY:Kyzylzhar 1-1 Astana
@@ -422,7 +1229,7 @@ DESCRIPTION:Прэм'ер-ліга Казахстан
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260830-atyrau-astana-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260830
 DTEND;VALUE=DATE:20260831
 SUMMARY:ASTANA | Прэм'ер-ліга | Т24 | ✈️ | Atyrau 🇰🇿
@@ -431,7 +1238,7 @@ DESCRIPTION:Прэм'ер-ліга Казахстан\nСтадыён: Muna
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260830-atyrau-astana@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260830
 DTEND;VALUE=DATE:20260831
 SUMMARY:Atyrau 2-3 Astana
@@ -440,7 +1247,7 @@ LOCATION:Munaishy Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260906-astana-yelimay-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260906
 DTEND;VALUE=DATE:20260907
 SUMMARY:ASTANA | Прэм'ер-ліга | Т25 | 🏟️ | Yelimay 🇰🇿
@@ -449,7 +1256,7 @@ DESCRIPTION:Прэм'ер-ліга Казахстан\nСтадыён: Asta
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260906-astana-yelimay@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260906
 DTEND;VALUE=DATE:20260907
 SUMMARY:Astana 4-0 Yelimay
@@ -458,7 +1265,7 @@ LOCATION:Astana Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260912-ordabasy-astana-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260912
 DTEND;VALUE=DATE:20260913
 SUMMARY:ASTANA | Прэм'ер-ліга | Т26 | ✈️ | Ordabasy 🇰🇿
@@ -467,7 +1274,7 @@ DESCRIPTION:Прэм'ер-ліга Казахстан\nСтадыён: Kazh
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260912-ordabasy-astana@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260912
 DTEND;VALUE=DATE:20260913
 SUMMARY:Ordabasy 1-0 Astana
@@ -476,7 +1283,7 @@ LOCATION:Kazhymukan Munaitpasov Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260917-astana-kairat-almaty-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260917
 DTEND;VALUE=DATE:20260918
 SUMMARY:ASTANA | Прэм'ер-ліга | Т27 | 🏟️ | Kairat Almaty 
@@ -486,7 +1293,7 @@ DESCRIPTION:Прэм'ер-ліга Казахстан\nСтадыён: Asta
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260917-astana-kairat-almaty@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260917
 DTEND;VALUE=DATE:20260918
 SUMMARY:Astana 1-0 Kairat Almaty
@@ -495,7 +1302,7 @@ LOCATION:Astana Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20261010-tobol-astana-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261010
 DTEND;VALUE=DATE:20261011
 SUMMARY:ASTANA | Прэм'ер-ліга | Т28 | ✈️ | Tobol 🇰🇿
@@ -503,7 +1310,7 @@ DESCRIPTION:Прэм'ер-ліга Казахстан
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20261010-tobol-astana@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261010
 DTEND;VALUE=DATE:20261011
 SUMMARY:Tobol 2-1 Astana
@@ -511,7 +1318,7 @@ DESCRIPTION:Прэм'ер-ліга Казахстан
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20261014-irtysh-pavlodar-astana-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261014
 DTEND;VALUE=DATE:20261015
 SUMMARY:ASTANA | Прэм'ер-ліга | Т18 | ✈️ | Irtysh Pavlodar 
@@ -521,7 +1328,7 @@ DESCRIPTION:Прэм'ер-ліга Казахстан\nСтадыён: Cent
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20261014-irtysh-pavlodar-astana@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261014
 DTEND;VALUE=DATE:20261015
 SUMMARY:Irtysh Pavlodar 0-1 Astana
@@ -530,7 +1337,7 @@ LOCATION:Central Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20261018-astana-kaspiy-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261018
 DTEND;VALUE=DATE:20261019
 SUMMARY:ASTANA | Прэм'ер-ліга | Т23 | 🏟️ | Kaspiy 🇰🇿
@@ -539,7 +1346,7 @@ DESCRIPTION:Прэм'ер-ліга Казахстан\nСтадыён: Asta
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20261018-astana-kaspiy@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261018
 DTEND;VALUE=DATE:20261019
 SUMMARY:Astana 2-2 Kaspiy
@@ -548,7 +1355,7 @@ LOCATION:Astana Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20261025-astana-kaisar-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261025
 DTEND;VALUE=DATE:20261026
 SUMMARY:ASTANA | Прэм'ер-ліга | Т29 | 🏟️ | Kaisar 🇰🇿
@@ -557,7 +1364,7 @@ DESCRIPTION:Прэм'ер-ліга Казахстан\nСтадыён: Asta
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20261025-astana-kaisar@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261025
 DTEND;VALUE=DATE:20261026
 SUMMARY:Astana 0-0 Kaisar
@@ -566,7 +1373,7 @@ LOCATION:Astana Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20261031-zhetysu-astana-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261031
 DTEND;VALUE=DATE:20261101
 SUMMARY:ASTANA | Прэм'ер-ліга | Т30 | ✈️ | Zhetysu 🇰🇿
@@ -574,7 +1381,7 @@ DESCRIPTION:Прэм'ер-ліга Казахстан
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20261031-zhetysu-astana@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261031
 DTEND;VALUE=DATE:20261101
 SUMMARY:Zhetysu 2-2 Astana

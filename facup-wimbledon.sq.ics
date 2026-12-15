@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Wimbledon · FA Cup
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:facup-20131101-wimbledon-coventry-city-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20131101
+DTEND;VALUE=DATE:20131102
+SUMMARY:WIMBLEDON | FA Cup | Raundi i parë | 🏟️ | Coventry City 🇬
+ 🇧
+DESCRIPTION:Fillimi: 21:00 (Europe/Madrid) · FA Cup\nStadiumi: Cherry Red 
+ Records Stadium\, Norbiton
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20131101-wimbledon-coventry-city@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20131101T200000Z
+DTEND:20131101T214500Z
+SUMMARY:Wimbledon 1-3 Coventry City
+DESCRIPTION:FA Cup
+LOCATION:Cherry Red Records Stadium\, Norbiton
+END:VEVENT
+END:VCALENDAR

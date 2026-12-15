@@ -1,0 +1,66 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Laguna · Totes les competicions
+X-WR-CALDESC:Totes les competicions: Copa del Rey\, Copa do Brasil.
+X-SPORTCAL-COMBINED:copadelrey,copadobrasil
+BEGIN:VEVENT
+UID:copadelrey-20211117-laguna-jaraiz-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20211117
+DTEND;VALUE=DATE:20211118
+SUMMARY:LAGUNA | Copa del Rey | Raundi paraprak | 🏟️ | Jaraíz 🇪
+ 🇸
+DESCRIPTION:Fillimi: 20:30 (Europe/Madrid) · Copa del Rey\nStadiumi: Los L
+ aureles\, Tegueste
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20211117-laguna-jaraiz@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20211117T193000Z
+DTEND:20211117T211500Z
+SUMMARY:Laguna 4-1 Jaraíz
+DESCRIPTION:Copa del Rey
+LOCATION:Los Laureles\, Tegueste
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20211130-laguna-granada-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20211130
+DTEND;VALUE=DATE:20211201
+SUMMARY:LAGUNA | Copa del Rey | Raundi i parë | 🏟️ | Granada CF 🇪
+ 🇸
+DESCRIPTION:Fillimi: 19:00 (Europe/Madrid) · Copa del Rey\nStadiumi: Helio
+ doro Rodríguez López\, Santa Cruz de Tenerife
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20211130-laguna-granada@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20211130T180000Z
+DTEND:20211130T194500Z
+SUMMARY:Laguna 0-7 Granada CF
+DESCRIPTION:Copa del Rey
+LOCATION:Heliodoro Rodríguez López\, Santa Cruz de Tenerife
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20260218-maguary-laguna-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20260218
+DTEND;VALUE=DATE:20260219
+SUMMARY:LAGUNA | Copa do Brasil | Raundi i parë | ✈️ | Maguary 🇧
+ 🇷
+DESCRIPTION:Fillimi: 20:30 (Europe/Madrid) · Copa do Brasil\nStadiumi: Art
+ husão\, Bonito
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20260218-maguary-laguna@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20260218T193000Z
+DTEND:20260218T211500Z
+SUMMARY:Maguary 1-0 Laguna
+DESCRIPTION:Copa do Brasil
+LOCATION:Arthusão\, Bonito
+END:VEVENT
+END:VCALENDAR

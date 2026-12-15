@@ -4,198 +4,1396 @@ PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:FC Winterthur · Totes les competicions
-X-WR-CALDESC:Totes les competicions: Challenge League\, Swiss Cup.
-X-SPORTCAL-COMBINED:challengech,swisscup
+X-WR-CALDESC:Totes les competicions: Swiss Cup\, Swiss Super League.
+X-SPORTCAL-COMBINED:swisscup,swisssl
 BEGIN:VEVENT
-UID:challengech-20260724-fc-winterthur-yverdon-sport-dia@sportcal
-DTSTAMP:20261213T133913Z
-DTSTART;VALUE=DATE:20260724
-DTEND;VALUE=DATE:20260725
-SUMMARY:FC WINTERTHUR | Challenge League | Ġ1 | 🏟️ | Yverdon Sport 
+UID:swisssl-20230722-fc-winterthur-luzern-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20230722
+DTEND;VALUE=DATE:20230723
+SUMMARY:FC WINTERTHUR | Super League tal-Isvizzera | Ġ1 | 🏟️ | Luzern
+  🇨🇭
+DESCRIPTION:Bidu tal-logħba: 20:30 (Europe/Madrid) · Super League tal-Isv
+ izzera
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20230722-fc-winterthur-luzern@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20230722T183000Z
+DTEND:20230722T201500Z
+SUMMARY:FC Winterthur 0-0 Luzern
+DESCRIPTION:Super League tal-Isvizzera
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20230730-fc-basel-1893-fc-winterthur-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20230730
+DTEND;VALUE=DATE:20230731
+SUMMARY:FC WINTERTHUR | Super League tal-Isvizzera | Ġ2 | ✈️ | FC Base
+ l 1893 🇨🇭
+DESCRIPTION:Bidu tal-logħba: 16:30 (Europe/Madrid) · Super League tal-Isv
+ izzera
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20230730-fc-basel-1893-fc-winterthur@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20230730T143000Z
+DTEND:20230730T161500Z
+SUMMARY:FC Basel 1893 5-2 FC Winterthur
+DESCRIPTION:Super League tal-Isvizzera
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20230805-bsc-young-boys-fc-winterthur-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20230805
+DTEND;VALUE=DATE:20230806
+SUMMARY:FC WINTERTHUR | Super League tal-Isvizzera | Ġ3 | ✈️ | BSC You
+ ng Boys 🇨🇭
+DESCRIPTION:Bidu tal-logħba: 18:00 (Europe/Madrid) · Super League tal-Isv
+ izzera
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20230805-bsc-young-boys-fc-winterthur@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20230805T160000Z
+DTEND:20230805T174500Z
+SUMMARY:BSC Young Boys 5-2 FC Winterthur
+DESCRIPTION:Super League tal-Isvizzera
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20230812-fc-winterthur-grasshopper-club-zurich-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20230812
+DTEND;VALUE=DATE:20230813
+SUMMARY:FC WINTERTHUR | Super League tal-Isvizzera | Ġ4 | 🏟️ | Grassh
+ opper Club Zürich 🇨🇭
+DESCRIPTION:Bidu tal-logħba: 18:00 (Europe/Madrid) · Super League tal-Isv
+ izzera
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20230812-fc-winterthur-grasshopper-club-zurich@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20230812T160000Z
+DTEND:20230812T174500Z
+SUMMARY:FC Winterthur 3-1 Grasshopper Club Zürich
+DESCRIPTION:Super League tal-Isvizzera
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20230827-lausanne-sport-fc-winterthur-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20230827
+DTEND;VALUE=DATE:20230828
+SUMMARY:FC WINTERTHUR | Super League tal-Isvizzera | Ġ5 | ✈️ | Lausann
+ e-Sport 🇨🇭
+DESCRIPTION:Bidu tal-logħba: 16:30 (Europe/Madrid) · Super League tal-Isv
+ izzera\nStadjum: Stade de la Tuilière
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20230827-lausanne-sport-fc-winterthur@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20230827T143000Z
+DTEND:20230827T161500Z
+SUMMARY:Lausanne-Sport 2-5 FC Winterthur
+DESCRIPTION:Super League tal-Isvizzera
+LOCATION:Stade de la Tuilière
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20230902-fc-winterthur-yverdon-sport-fc-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20230902
+DTEND;VALUE=DATE:20230903
+SUMMARY:FC WINTERTHUR | Super League tal-Isvizzera | Ġ6 | 🏟️ | Yverdo
+ n Sport FC 🇨🇭
+DESCRIPTION:Bidu tal-logħba: 20:30 (Europe/Madrid) · Super League tal-Isv
+ izzera
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20230902-fc-winterthur-yverdon-sport-fc@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20230902T183000Z
+DTEND:20230902T201500Z
+SUMMARY:FC Winterthur 1-1 Yverdon Sport FC
+DESCRIPTION:Super League tal-Isvizzera
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20230923-fc-winterthur-stade-lausanne-ouchy-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20230923
+DTEND;VALUE=DATE:20230924
+SUMMARY:FC WINTERTHUR | Super League tal-Isvizzera | Ġ7 | 🏟️ | Stade 
+ Lausanne-Ouchy 🇨🇭
+DESCRIPTION:Bidu tal-logħba: 18:00 (Europe/Madrid) · Super League tal-Isv
+ izzera
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20230923-fc-winterthur-stade-lausanne-ouchy@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20230923T160000Z
+DTEND:20230923T174500Z
+SUMMARY:FC Winterthur 2-1 Stade Lausanne-Ouchy
+DESCRIPTION:Super League tal-Isvizzera
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20230927-servette-fc-winterthur-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20230927
+DTEND;VALUE=DATE:20230928
+SUMMARY:FC WINTERTHUR | Super League tal-Isvizzera | Ġ8 | ✈️ | Servett
+ e 🇨🇭
+DESCRIPTION:Bidu tal-logħba: 20:30 (Europe/Madrid) · Super League tal-Isv
+ izzera\nStadjum: Stade de Genève
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20230927-servette-fc-winterthur@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20230927T183000Z
+DTEND:20230927T201500Z
+SUMMARY:Servette 2-2 FC Winterthur
+DESCRIPTION:Super League tal-Isvizzera
+LOCATION:Stade de Genève
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20230930-fc-winterthur-lugano-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20230930
+DTEND;VALUE=DATE:20231001
+SUMMARY:FC WINTERTHUR | Super League tal-Isvizzera | Ġ9 | 🏟️ | Lugano
+  🇨🇭
+DESCRIPTION:Bidu tal-logħba: 18:00 (Europe/Madrid) · Super League tal-Isv
+ izzera
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20230930-fc-winterthur-lugano@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20230930T160000Z
+DTEND:20230930T174500Z
+SUMMARY:FC Winterthur 2-3 Lugano
+DESCRIPTION:Super League tal-Isvizzera
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20231007-zurich-fc-winterthur-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20231007
+DTEND;VALUE=DATE:20231008
+SUMMARY:FC WINTERTHUR | Super League tal-Isvizzera | Ġ10 | ✈️ | Züric
+ h 🇨🇭
+DESCRIPTION:Bidu tal-logħba: 18:00 (Europe/Madrid) · Super League tal-Isv
+ izzera
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20231007-zurich-fc-winterthur@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20231007T160000Z
+DTEND:20231007T174500Z
+SUMMARY:Zürich 3-2 FC Winterthur
+DESCRIPTION:Super League tal-Isvizzera
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20231022-fc-winterthur-st-gallen-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20231022
+DTEND;VALUE=DATE:20231023
+SUMMARY:FC WINTERTHUR | Super League tal-Isvizzera | Ġ11 | 🏟️ | St. G
+ allen 🇨🇭
+DESCRIPTION:Bidu tal-logħba: 14:15 (Europe/Madrid) · Super League tal-Isv
+ izzera
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20231022-fc-winterthur-st-gallen@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20231022T121500Z
+DTEND:20231022T140000Z
+SUMMARY:FC Winterthur 2-1 St. Gallen
+DESCRIPTION:Super League tal-Isvizzera
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20231028-yverdon-sport-fc-fc-winterthur-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20231028
+DTEND;VALUE=DATE:20231029
+SUMMARY:FC WINTERTHUR | Super League tal-Isvizzera | Ġ12 | ✈️ | Yverdo
+ n Sport FC 🇨🇭
+DESCRIPTION:Bidu tal-logħba: 18:00 (Europe/Madrid) · Super League tal-Isv
+ izzera
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20231028-yverdon-sport-fc-fc-winterthur@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20231028T160000Z
+DTEND:20231028T174500Z
+SUMMARY:Yverdon Sport FC 1-1 FC Winterthur
+DESCRIPTION:Super League tal-Isvizzera
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20231104-fc-winterthur-bsc-young-boys-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20231104
+DTEND;VALUE=DATE:20231105
+SUMMARY:FC WINTERTHUR | Super League tal-Isvizzera | Ġ13 | 🏟️ | BSC Y
+ oung Boys 🇨🇭
+DESCRIPTION:Bidu tal-logħba: 18:00 (Europe/Madrid) · Super League tal-Isv
+ izzera
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20231104-fc-winterthur-bsc-young-boys@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20231104T170000Z
+DTEND:20231104T184500Z
+SUMMARY:FC Winterthur 1-4 BSC Young Boys
+DESCRIPTION:Super League tal-Isvizzera
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20231111-st-gallen-fc-winterthur-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20231111
+DTEND;VALUE=DATE:20231112
+SUMMARY:FC WINTERTHUR | Super League tal-Isvizzera | Ġ14 | ✈️ | St. Ga
+ llen 🇨🇭
+DESCRIPTION:Bidu tal-logħba: 18:00 (Europe/Madrid) · Super League tal-Isv
+ izzera\nStadjum: Kybunpark
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20231111-st-gallen-fc-winterthur@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20231111T170000Z
+DTEND:20231111T184500Z
+SUMMARY:St. Gallen 4-2 FC Winterthur
+DESCRIPTION:Super League tal-Isvizzera
+LOCATION:Kybunpark
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20231125-luzern-fc-winterthur-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20231125
+DTEND;VALUE=DATE:20231126
+SUMMARY:FC WINTERTHUR | Super League tal-Isvizzera | Ġ15 | ✈️ | Luzern
+  🇨🇭
+DESCRIPTION:Bidu tal-logħba: 18:00 (Europe/Madrid) · Super League tal-Isv
+ izzera
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20231125-luzern-fc-winterthur@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20231125T170000Z
+DTEND:20231125T184500Z
+SUMMARY:Luzern 3-1 FC Winterthur
+DESCRIPTION:Super League tal-Isvizzera
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20231210-lugano-fc-winterthur-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20231210
+DTEND;VALUE=DATE:20231211
+SUMMARY:FC WINTERTHUR | Super League tal-Isvizzera | Ġ17 | ✈️ | Lugano
+  🇨🇭
+DESCRIPTION:Bidu tal-logħba: 14:15 (Europe/Madrid) · Super League tal-Isv
+ izzera\nStadjum: Cornaredo Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20231210-lugano-fc-winterthur@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20231210T131500Z
+DTEND:20231210T150000Z
+SUMMARY:Lugano 2-1 FC Winterthur
+DESCRIPTION:Super League tal-Isvizzera
+LOCATION:Cornaredo Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20231213-fc-winterthur-zurich-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20231213
+DTEND;VALUE=DATE:20231214
+SUMMARY:FC WINTERTHUR | Super League tal-Isvizzera | Ġ16 | 🏟️ | Züri
+ ch 🇨🇭
+DESCRIPTION:Bidu tal-logħba: 20:30 (Europe/Madrid) · Super League tal-Isv
+ izzera
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20231213-fc-winterthur-zurich@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20231213T193000Z
+DTEND:20231213T211500Z
+SUMMARY:FC Winterthur 2-1 Zürich
+DESCRIPTION:Super League tal-Isvizzera
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20231217-fc-winterthur-lausanne-sport-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20231217
+DTEND;VALUE=DATE:20231218
+SUMMARY:FC WINTERTHUR | Super League tal-Isvizzera | Ġ18 | 🏟️ | Lausa
+ nne-Sport 🇨🇭
+DESCRIPTION:Bidu tal-logħba: 14:15 (Europe/Madrid) · Super League tal-Isv
+ izzera
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20231217-fc-winterthur-lausanne-sport@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20231217T131500Z
+DTEND:20231217T150000Z
+SUMMARY:FC Winterthur 1-0 Lausanne-Sport
+DESCRIPTION:Super League tal-Isvizzera
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20240123-fc-winterthur-servette-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20240123
+DTEND;VALUE=DATE:20240124
+SUMMARY:FC WINTERTHUR | Super League tal-Isvizzera | Ġ19 | 🏟️ | Serve
+ tte 🇨🇭
+DESCRIPTION:Bidu tal-logħba: 19:00 (Europe/Madrid) · Super League tal-Isv
+ izzera
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20240123-fc-winterthur-servette@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20240123T180000Z
+DTEND:20240123T194500Z
+SUMMARY:FC Winterthur 3-3 Servette
+DESCRIPTION:Super League tal-Isvizzera
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20240127-stade-lausanne-ouchy-fc-winterthur-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20240127
+DTEND;VALUE=DATE:20240128
+SUMMARY:FC WINTERTHUR | Super League tal-Isvizzera | Ġ20 | ✈️ | Stade 
+ Lausanne-Ouchy 🇨🇭
+DESCRIPTION:Bidu tal-logħba: 18:00 (Europe/Madrid) · Super League tal-Isv
+ izzera
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20240127-stade-lausanne-ouchy-fc-winterthur@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20240127T170000Z
+DTEND:20240127T184500Z
+SUMMARY:Stade Lausanne-Ouchy 1-3 FC Winterthur
+DESCRIPTION:Super League tal-Isvizzera
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20240130-fc-winterthur-fc-basel-1893-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20240130
+DTEND;VALUE=DATE:20240131
+SUMMARY:FC WINTERTHUR | Super League tal-Isvizzera | Ġ21 | 🏟️ | FC Ba
+ sel 1893 🇨🇭
+DESCRIPTION:Bidu tal-logħba: 20:30 (Europe/Madrid) · Super League tal-Isv
+ izzera
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20240130-fc-winterthur-fc-basel-1893@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20240130T193000Z
+DTEND:20240130T211500Z
+SUMMARY:FC Winterthur 1-3 FC Basel 1893
+DESCRIPTION:Super League tal-Isvizzera
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20240203-grasshopper-club-zurich-fc-winterthur-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20240203
+DTEND;VALUE=DATE:20240204
+SUMMARY:FC WINTERTHUR | Super League tal-Isvizzera | Ġ22 | ✈️ | Grassh
+ opper Club Zürich 🇨🇭
+DESCRIPTION:Bidu tal-logħba: 18:00 (Europe/Madrid) · Super League tal-Isv
+ izzera
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20240203-grasshopper-club-zurich-fc-winterthur@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20240203T170000Z
+DTEND:20240203T184500Z
+SUMMARY:Grasshopper Club Zürich 0-1 FC Winterthur
+DESCRIPTION:Super League tal-Isvizzera
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20240211-fc-winterthur-luzern-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20240211
+DTEND;VALUE=DATE:20240212
+SUMMARY:FC WINTERTHUR | Super League tal-Isvizzera | Ġ23 | 🏟️ | Luzer
+ n 🇨🇭
+DESCRIPTION:Bidu tal-logħba: 14:15 (Europe/Madrid) · Super League tal-Isv
+ izzera
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20240211-fc-winterthur-luzern@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20240211T131500Z
+DTEND:20240211T150000Z
+SUMMARY:FC Winterthur 2-1 Luzern
+DESCRIPTION:Super League tal-Isvizzera
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20240217-st-gallen-fc-winterthur-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20240217
+DTEND;VALUE=DATE:20240218
+SUMMARY:FC WINTERTHUR | Super League tal-Isvizzera | Ġ24 | ✈️ | St. Ga
+ llen 🇨🇭
+DESCRIPTION:Bidu tal-logħba: 18:00 (Europe/Madrid) · Super League tal-Isv
+ izzera\nStadjum: Kybunpark
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20240217-st-gallen-fc-winterthur@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20240217T170000Z
+DTEND:20240217T184500Z
+SUMMARY:St. Gallen 2-2 FC Winterthur
+DESCRIPTION:Super League tal-Isvizzera
+LOCATION:Kybunpark
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20240225-lausanne-sport-fc-winterthur-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20240225
+DTEND;VALUE=DATE:20240226
+SUMMARY:FC WINTERTHUR | Super League tal-Isvizzera | Ġ25 | ✈️ | Lausan
+ ne-Sport 🇨🇭
+DESCRIPTION:Bidu tal-logħba: 16:30 (Europe/Madrid) · Super League tal-Isv
+ izzera\nStadjum: Stade de la Tuilière
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20240225-lausanne-sport-fc-winterthur@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20240225T153000Z
+DTEND:20240225T171500Z
+SUMMARY:Lausanne-Sport 1-1 FC Winterthur
+DESCRIPTION:Super League tal-Isvizzera
+LOCATION:Stade de la Tuilière
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20240303-fc-winterthur-yverdon-sport-fc-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20240303
+DTEND;VALUE=DATE:20240304
+SUMMARY:FC WINTERTHUR | Super League tal-Isvizzera | Ġ26 | 🏟️ | Yverd
+ on Sport FC 🇨🇭
+DESCRIPTION:Bidu tal-logħba: 16:30 (Europe/Madrid) · Super League tal-Isv
+ izzera
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20240303-fc-winterthur-yverdon-sport-fc@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20240303T153000Z
+DTEND:20240303T171500Z
+SUMMARY:FC Winterthur 2-1 Yverdon Sport FC
+DESCRIPTION:Super League tal-Isvizzera
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20240309-fc-winterthur-grasshopper-club-zurich-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20240309
+DTEND;VALUE=DATE:20240310
+SUMMARY:FC WINTERTHUR | Super League tal-Isvizzera | Ġ27 | 🏟️ | Grass
+ hopper Club Zürich 🇨🇭
+DESCRIPTION:Bidu tal-logħba: 18:00 (Europe/Madrid) · Super League tal-Isv
+ izzera
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20240309-fc-winterthur-grasshopper-club-zurich@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20240309T170000Z
+DTEND:20240309T184500Z
+SUMMARY:FC Winterthur 2-0 Grasshopper Club Zürich
+DESCRIPTION:Super League tal-Isvizzera
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20240316-fc-basel-1893-fc-winterthur-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20240316
+DTEND;VALUE=DATE:20240317
+SUMMARY:FC WINTERTHUR | Super League tal-Isvizzera | Ġ28 | ✈️ | FC Bas
+ el 1893 🇨🇭
+DESCRIPTION:Bidu tal-logħba: 18:00 (Europe/Madrid) · Super League tal-Isv
+ izzera
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20240316-fc-basel-1893-fc-winterthur@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20240316T170000Z
+DTEND:20240316T184500Z
+SUMMARY:FC Basel 1893 1-1 FC Winterthur
+DESCRIPTION:Super League tal-Isvizzera
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20240330-fc-winterthur-servette-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20240330
+DTEND;VALUE=DATE:20240331
+SUMMARY:FC WINTERTHUR | Super League tal-Isvizzera | Ġ29 | 🏟️ | Serve
+ tte 🇨🇭
+DESCRIPTION:Bidu tal-logħba: 18:00 (Europe/Madrid) · Super League tal-Isv
+ izzera
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20240330-fc-winterthur-servette@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20240330T170000Z
+DTEND:20240330T184500Z
+SUMMARY:FC Winterthur 1-0 Servette
+DESCRIPTION:Super League tal-Isvizzera
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20240403-zurich-fc-winterthur-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20240403
+DTEND;VALUE=DATE:20240404
+SUMMARY:FC WINTERTHUR | Super League tal-Isvizzera | Ġ30 | ✈️ | Züric
+ h 🇨🇭
+DESCRIPTION:Bidu tal-logħba: 20:30 (Europe/Madrid) · Super League tal-Isv
+ izzera
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20240403-zurich-fc-winterthur@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20240403T183000Z
+DTEND:20240403T201500Z
+SUMMARY:Zürich 0-0 FC Winterthur
+DESCRIPTION:Super League tal-Isvizzera
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20240406-fc-winterthur-lugano-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20240406
+DTEND;VALUE=DATE:20240407
+SUMMARY:FC WINTERTHUR | Super League tal-Isvizzera | Ġ31 | 🏟️ | Lugan
+ o 🇨🇭
+DESCRIPTION:Bidu tal-logħba: 18:00 (Europe/Madrid) · Super League tal-Isv
+ izzera
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20240406-fc-winterthur-lugano@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20240406T160000Z
+DTEND:20240406T174500Z
+SUMMARY:FC Winterthur 2-2 Lugano
+DESCRIPTION:Super League tal-Isvizzera
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20240414-stade-lausanne-ouchy-fc-winterthur-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20240414
+DTEND;VALUE=DATE:20240415
+SUMMARY:FC WINTERTHUR | Super League tal-Isvizzera | Ġ32 | ✈️ | Stade 
+ Lausanne-Ouchy 🇨🇭
+DESCRIPTION:Bidu tal-logħba: 16:30 (Europe/Madrid) · Super League tal-Isv
+ izzera
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20240414-stade-lausanne-ouchy-fc-winterthur@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20240414T143000Z
+DTEND:20240414T161500Z
+SUMMARY:Stade Lausanne-Ouchy 0-1 FC Winterthur
+DESCRIPTION:Super League tal-Isvizzera
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20240421-fc-winterthur-bsc-young-boys-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20240421
+DTEND;VALUE=DATE:20240422
+SUMMARY:FC WINTERTHUR | Super League tal-Isvizzera | Ġ33 | 🏟️ | BSC Y
+ oung Boys 🇨🇭
+DESCRIPTION:Bidu tal-logħba: 16:30 (Europe/Madrid) · Super League tal-Isv
+ izzera
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20240421-fc-winterthur-bsc-young-boys@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20240421T143000Z
+DTEND:20240421T161500Z
+SUMMARY:FC Winterthur 1-2 BSC Young Boys
+DESCRIPTION:Super League tal-Isvizzera
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20240504-servette-fc-winterthur-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20240504
+DTEND;VALUE=DATE:20240505
+SUMMARY:FC WINTERTHUR | Super League tal-Isvizzera | Ġ34 | ✈️ | Servet
+ te 🇨🇭
+DESCRIPTION:Bidu tal-logħba: 18:00 (Europe/Madrid) · Super League tal-Isv
+ izzera\nStadjum: Stade de Genève
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20240504-servette-fc-winterthur@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20240504T160000Z
+DTEND:20240504T174500Z
+SUMMARY:Servette 2-1 FC Winterthur
+DESCRIPTION:Super League tal-Isvizzera
+LOCATION:Stade de Genève
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20240512-fc-winterthur-zurich-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20240512
+DTEND;VALUE=DATE:20240513
+SUMMARY:FC WINTERTHUR | Super League tal-Isvizzera | Ġ35 | 🏟️ | Züri
+ ch 🇨🇭
+DESCRIPTION:Bidu tal-logħba: 14:15 (Europe/Madrid) · Super League tal-Isv
+ izzera
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20240512-fc-winterthur-zurich@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20240512T121500Z
+DTEND:20240512T140000Z
+SUMMARY:FC Winterthur 1-3 Zürich
+DESCRIPTION:Super League tal-Isvizzera
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20240516-lugano-fc-winterthur-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20240516
+DTEND;VALUE=DATE:20240517
+SUMMARY:FC WINTERTHUR | Super League tal-Isvizzera | Ġ36 | ✈️ | Lugano
+  🇨🇭
+DESCRIPTION:Bidu tal-logħba: 20:30 (Europe/Madrid) · Super League tal-Isv
+ izzera\nStadjum: Cornaredo Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20240516-lugano-fc-winterthur@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20240516T183000Z
+DTEND:20240516T201500Z
+SUMMARY:Lugano 4-2 FC Winterthur
+DESCRIPTION:Super League tal-Isvizzera
+LOCATION:Cornaredo Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20240520-fc-winterthur-st-gallen-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20240520
+DTEND;VALUE=DATE:20240521
+SUMMARY:FC WINTERTHUR | Super League tal-Isvizzera | Ġ37 | 🏟️ | St. G
+ allen 🇨🇭
+DESCRIPTION:Bidu tal-logħba: 18:00 (Europe/Madrid) · Super League tal-Isv
+ izzera
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20240520-fc-winterthur-st-gallen@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20240520T160000Z
+DTEND:20240520T174500Z
+SUMMARY:FC Winterthur 1-3 St. Gallen
+DESCRIPTION:Super League tal-Isvizzera
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20240525-bsc-young-boys-fc-winterthur-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20240525
+DTEND;VALUE=DATE:20240526
+SUMMARY:FC WINTERTHUR | Super League tal-Isvizzera | Ġ38 | ✈️ | BSC Yo
+ ung Boys 🇨🇭
+DESCRIPTION:Bidu tal-logħba: 20:30 (Europe/Madrid) · Super League tal-Isv
+ izzera
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20240525-bsc-young-boys-fc-winterthur@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20240525T183000Z
+DTEND:20240525T201500Z
+SUMMARY:BSC Young Boys 3-0 FC Winterthur
+DESCRIPTION:Super League tal-Isvizzera
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20240720-fc-winterthur-st-gallen-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20240720
+DTEND;VALUE=DATE:20240721
+SUMMARY:FC WINTERTHUR | Super League tal-Isvizzera | Ġ1 | 🏟️ | St. Ga
+ llen 🇨🇭
+DESCRIPTION:Bidu tal-logħba: 20:30 (Europe/Madrid) · Super League tal-Isv
+ izzera
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20240720-fc-winterthur-st-gallen@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20240720T183000Z
+DTEND:20240720T201500Z
+SUMMARY:FC Winterthur 1-0 St. Gallen
+DESCRIPTION:Super League tal-Isvizzera
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20240728-zurich-fc-winterthur-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20240728
+DTEND;VALUE=DATE:20240729
+SUMMARY:FC WINTERTHUR | Super League tal-Isvizzera | Ġ2 | ✈️ | Zürich
+  🇨🇭
+DESCRIPTION:Bidu tal-logħba: 16:30 (Europe/Madrid) · Super League tal-Isv
+ izzera
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20240728-zurich-fc-winterthur@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20240728T143000Z
+DTEND:20240728T161500Z
+SUMMARY:Zürich 4-2 FC Winterthur
+DESCRIPTION:Super League tal-Isvizzera
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20240804-fc-winterthur-yverdon-sport-fc-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20240804
+DTEND;VALUE=DATE:20240805
+SUMMARY:FC WINTERTHUR | Super League tal-Isvizzera | Ġ3 | 🏟️ | Yverdo
+ n Sport FC 🇨🇭
+DESCRIPTION:Bidu tal-logħba: 16:30 (Europe/Madrid) · Super League tal-Isv
+ izzera
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20240804-fc-winterthur-yverdon-sport-fc@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20240804T143000Z
+DTEND:20240804T161500Z
+SUMMARY:FC Winterthur 0-0 Yverdon Sport FC
+DESCRIPTION:Super League tal-Isvizzera
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20240810-sion-fc-winterthur-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20240810
+DTEND;VALUE=DATE:20240811
+SUMMARY:FC WINTERTHUR | Super League tal-Isvizzera | Ġ4 | ✈️ | Sion 
  🇨🇭
-DESCRIPTION:Bidu tal-logħba: 20:15 (Europe/Madrid) · Swiss Challenge Leag
- ue\nStadjum: Stadion Schützenwiese
+DESCRIPTION:Bidu tal-logħba: 18:00 (Europe/Madrid) · Super League tal-Isv
+ izzera\nStadjum: Stade de Tourbillon
 END:VEVENT
 BEGIN:VEVENT
-UID:challengech-20260724-fc-winterthur-yverdon-sport@sportcal
-DTSTAMP:20261213T133913Z
-DTSTART:20260724T181500Z
-DTEND:20260724T200000Z
-SUMMARY:FC Winterthur 2-2 Yverdon Sport
-DESCRIPTION:Swiss Challenge League
-LOCATION:Stadion Schützenwiese
+UID:swisssl-20240810-sion-fc-winterthur@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20240810T160000Z
+DTEND:20240810T174500Z
+SUMMARY:Sion 2-0 FC Winterthur
+DESCRIPTION:Super League tal-Isvizzera
+LOCATION:Stade de Tourbillon
 END:VEVENT
 BEGIN:VEVENT
-UID:challengech-20260731-kriens-fc-winterthur-dia@sportcal
-DTSTAMP:20261213T133913Z
-DTSTART;VALUE=DATE:20260731
-DTEND;VALUE=DATE:20260801
-SUMMARY:FC WINTERTHUR | Challenge League | Ġ2 | ✈️ | Kriens 🇨🇭
-DESCRIPTION:Bidu tal-logħba: 20:15 (Europe/Madrid) · Swiss Challenge Leag
- ue\nStadjum: Stadion Kleinfeld
-END:VEVENT
-BEGIN:VEVENT
-UID:challengech-20260731-kriens-fc-winterthur@sportcal
-DTSTAMP:20261213T133913Z
-DTSTART:20260731T181500Z
-DTEND:20260731T200000Z
-SUMMARY:Kriens 2-0 FC Winterthur
-DESCRIPTION:Swiss Challenge League
-LOCATION:Stadion Kleinfeld
-END:VEVENT
-BEGIN:VEVENT
-UID:challengech-20260807-fc-winterthur-wil-dia@sportcal
-DTSTAMP:20261213T133913Z
-DTSTART;VALUE=DATE:20260807
-DTEND;VALUE=DATE:20260808
-SUMMARY:FC WINTERTHUR | Challenge League | Ġ3 | 🏟️ | Wil 🇨🇭
-DESCRIPTION:Bidu tal-logħba: 19:30 (Europe/Madrid) · Swiss Challenge Leag
- ue\nStadjum: Stadion Schützenwiese
-END:VEVENT
-BEGIN:VEVENT
-UID:challengech-20260807-fc-winterthur-wil@sportcal
-DTSTAMP:20261213T133913Z
-DTSTART:20260807T173000Z
-DTEND:20260807T191500Z
-SUMMARY:FC Winterthur 5-0 Wil
-DESCRIPTION:Swiss Challenge League
-LOCATION:Stadion Schützenwiese
-END:VEVENT
-BEGIN:VEVENT
-UID:challengech-20260821-rapperswil-jona-fc-winterthur-dia@sportcal
-DTSTAMP:20261213T133913Z
-DTSTART;VALUE=DATE:20260821
-DTEND;VALUE=DATE:20260822
-SUMMARY:FC WINTERTHUR | Challenge League | Ġ4 | ✈️ | Rapperswil-Jona 
+UID:swisssl-20240824-luzern-fc-winterthur-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20240824
+DTEND;VALUE=DATE:20240825
+SUMMARY:FC WINTERTHUR | Super League tal-Isvizzera | Ġ5 | ✈️ | Luzern 
  🇨🇭
-DESCRIPTION:Bidu tal-logħba: 20:15 (Europe/Madrid) · Swiss Challenge Leag
- ue\nStadjum: Sportstadion Grünfeld
+DESCRIPTION:Bidu tal-logħba: 18:00 (Europe/Madrid) · Super League tal-Isv
+ izzera
 END:VEVENT
 BEGIN:VEVENT
-UID:challengech-20260821-rapperswil-jona-fc-winterthur@sportcal
-DTSTAMP:20261213T133913Z
-DTSTART:20260821T181500Z
-DTEND:20260821T200000Z
-SUMMARY:Rapperswil-Jona 0-2 FC Winterthur
-DESCRIPTION:Swiss Challenge League
-LOCATION:Sportstadion Grünfeld
+UID:swisssl-20240824-luzern-fc-winterthur@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20240824T160000Z
+DTEND:20240824T174500Z
+SUMMARY:Luzern 3-0 FC Winterthur
+DESCRIPTION:Super League tal-Isvizzera
 END:VEVENT
 BEGIN:VEVENT
-UID:challengech-20260828-fc-winterthur-stade-lausanne-ouchy-dia@sportcal
-DTSTAMP:20261213T133913Z
-DTSTART;VALUE=DATE:20260828
-DTEND;VALUE=DATE:20260829
-SUMMARY:FC WINTERTHUR | Challenge League | Ġ5 | 🏟️ | Stade-Lausanne-O
- uchy 🇨🇭
-DESCRIPTION:Bidu tal-logħba: 19:30 (Europe/Madrid) · Swiss Challenge Leag
- ue\nStadjum: Stadion Schützenwiese
+UID:swisssl-20240901-fc-winterthur-servette-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20240901
+DTEND;VALUE=DATE:20240902
+SUMMARY:FC WINTERTHUR | Super League tal-Isvizzera | Ġ6 | 🏟️ | Servet
+ te 🇨🇭
+DESCRIPTION:Bidu tal-logħba: 14:15 (Europe/Madrid) · Super League tal-Isv
+ izzera
 END:VEVENT
 BEGIN:VEVENT
-UID:challengech-20260828-fc-winterthur-stade-lausanne-ouchy@sportcal
-DTSTAMP:20261213T133913Z
-DTSTART:20260828T173000Z
-DTEND:20260828T191500Z
-SUMMARY:FC Winterthur 1-1 Stade-Lausanne-Ouchy
-DESCRIPTION:Swiss Challenge League
-LOCATION:Stadion Schützenwiese
+UID:swisssl-20240901-fc-winterthur-servette@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20240901T121500Z
+DTEND:20240901T140000Z
+SUMMARY:FC Winterthur 0-1 Servette
+DESCRIPTION:Super League tal-Isvizzera
 END:VEVENT
 BEGIN:VEVENT
-UID:challengech-20260901-stade-nyonnais-fc-winterthur-dia@sportcal
-DTSTAMP:20261213T133913Z
-DTSTART;VALUE=DATE:20260901
-DTEND;VALUE=DATE:20260902
-SUMMARY:FC WINTERTHUR | Challenge League | Ġ6 | ✈️ | Stade Nyonnais 
+UID:swisssl-20240922-fc-winterthur-bsc-young-boys-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20240922
+DTEND;VALUE=DATE:20240923
+SUMMARY:FC WINTERTHUR | Super League tal-Isvizzera | Ġ7 | 🏟️ | BSC Yo
+ ung Boys 🇨🇭
+DESCRIPTION:Bidu tal-logħba: 16:30 (Europe/Madrid) · Super League tal-Isv
+ izzera
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20240922-fc-winterthur-bsc-young-boys@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20240922T143000Z
+DTEND:20240922T161500Z
+SUMMARY:FC Winterthur 1-4 BSC Young Boys
+DESCRIPTION:Super League tal-Isvizzera
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20240929-lugano-fc-winterthur-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20240929
+DTEND;VALUE=DATE:20240930
+SUMMARY:FC WINTERTHUR | Super League tal-Isvizzera | Ġ8 | ✈️ | Lugano 
  🇨🇭
-DESCRIPTION:Bidu tal-logħba: 19:30 (Europe/Madrid) · Swiss Challenge Leag
- ue\nStadjum: Centre sportif de Colovray
+DESCRIPTION:Bidu tal-logħba: 16:30 (Europe/Madrid) · Super League tal-Isv
+ izzera\nStadjum: Cornaredo Stadium
 END:VEVENT
 BEGIN:VEVENT
-UID:challengech-20260901-stade-nyonnais-fc-winterthur@sportcal
-DTSTAMP:20261213T133913Z
-DTSTART:20260901T173000Z
-DTEND:20260901T191500Z
-SUMMARY:Stade Nyonnais 2-2 FC Winterthur
-DESCRIPTION:Swiss Challenge League
-LOCATION:Centre sportif de Colovray
+UID:swisssl-20240929-lugano-fc-winterthur@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20240929T143000Z
+DTEND:20240929T161500Z
+SUMMARY:Lugano 2-1 FC Winterthur
+DESCRIPTION:Super League tal-Isvizzera
+LOCATION:Cornaredo Stadium
 END:VEVENT
 BEGIN:VEVENT
-UID:challengech-20260904-fc-winterthur-neuchatel-xamax-dia@sportcal
-DTSTAMP:20261213T133913Z
-DTSTART;VALUE=DATE:20260904
-DTEND;VALUE=DATE:20260905
-SUMMARY:FC WINTERTHUR | Challenge League | Ġ7 | 🏟️ | Neuchatel Xamax 
+UID:swisssl-20241005-fc-winterthur-grasshopper-club-zurich-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20241005
+DTEND;VALUE=DATE:20241006
+SUMMARY:FC WINTERTHUR | Super League tal-Isvizzera | Ġ9 | 🏟️ | Grassh
+ opper Club Zürich 🇨🇭
+DESCRIPTION:Bidu tal-logħba: 20:30 (Europe/Madrid) · Super League tal-Isv
+ izzera
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20241005-fc-winterthur-grasshopper-club-zurich@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20241005T183000Z
+DTEND:20241005T201500Z
+SUMMARY:FC Winterthur 1-0 Grasshopper Club Zürich
+DESCRIPTION:Super League tal-Isvizzera
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20241020-lausanne-sport-fc-winterthur-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20241020
+DTEND;VALUE=DATE:20241021
+SUMMARY:FC WINTERTHUR | Super League tal-Isvizzera | Ġ10 | ✈️ | Lausan
+ ne-Sport 🇨🇭
+DESCRIPTION:Bidu tal-logħba: 16:30 (Europe/Madrid) · Super League tal-Isv
+ izzera\nStadjum: Stade de la Tuilière
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20241020-lausanne-sport-fc-winterthur@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20241020T143000Z
+DTEND:20241020T161500Z
+SUMMARY:Lausanne-Sport 2-0 FC Winterthur
+DESCRIPTION:Super League tal-Isvizzera
+LOCATION:Stade de la Tuilière
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20241026-fc-winterthur-fc-basel-1893-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20241026
+DTEND;VALUE=DATE:20241027
+SUMMARY:FC WINTERTHUR | Super League tal-Isvizzera | Ġ11 | 🏟️ | FC Ba
+ sel 1893 🇨🇭
+DESCRIPTION:Bidu tal-logħba: 18:00 (Europe/Madrid) · Super League tal-Isv
+ izzera
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20241026-fc-winterthur-fc-basel-1893@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20241026T160000Z
+DTEND:20241026T174500Z
+SUMMARY:FC Winterthur 1-6 FC Basel 1893
+DESCRIPTION:Super League tal-Isvizzera
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20241030-st-gallen-fc-winterthur-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20241030
+DTEND;VALUE=DATE:20241031
+SUMMARY:FC WINTERTHUR | Super League tal-Isvizzera | Ġ12 | ✈️ | St. Ga
+ llen 🇨🇭
+DESCRIPTION:Bidu tal-logħba: 20:30 (Europe/Madrid) · Super League tal-Isv
+ izzera\nStadjum: Kybunpark
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20241030-st-gallen-fc-winterthur@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20241030T193000Z
+DTEND:20241030T211500Z
+SUMMARY:St. Gallen 2-2 FC Winterthur
+DESCRIPTION:Super League tal-Isvizzera
+LOCATION:Kybunpark
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20241102-fc-basel-1893-fc-winterthur-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20241102
+DTEND;VALUE=DATE:20241103
+SUMMARY:FC WINTERTHUR | Super League tal-Isvizzera | Ġ13 | ✈️ | FC Bas
+ el 1893 🇨🇭
+DESCRIPTION:Bidu tal-logħba: 18:00 (Europe/Madrid) · Super League tal-Isv
+ izzera
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20241102-fc-basel-1893-fc-winterthur@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20241102T170000Z
+DTEND:20241102T184500Z
+SUMMARY:FC Basel 1893 5-0 FC Winterthur
+DESCRIPTION:Super League tal-Isvizzera
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20241109-fc-winterthur-lausanne-sport-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20241109
+DTEND;VALUE=DATE:20241110
+SUMMARY:FC WINTERTHUR | Super League tal-Isvizzera | Ġ14 | 🏟️ | Lausa
+ nne-Sport 🇨🇭
+DESCRIPTION:Bidu tal-logħba: 18:00 (Europe/Madrid) · Super League tal-Isv
+ izzera
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20241109-fc-winterthur-lausanne-sport@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20241109T170000Z
+DTEND:20241109T184500Z
+SUMMARY:FC Winterthur 1-0 Lausanne-Sport
+DESCRIPTION:Super League tal-Isvizzera
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20241123-grasshopper-club-zurich-fc-winterthur-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20241123
+DTEND;VALUE=DATE:20241124
+SUMMARY:FC WINTERTHUR | Super League tal-Isvizzera | Ġ15 | ✈️ | Grassh
+ opper Club Zürich 🇨🇭
+DESCRIPTION:Bidu tal-logħba: 18:00 (Europe/Madrid) · Super League tal-Isv
+ izzera
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20241123-grasshopper-club-zurich-fc-winterthur@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20241123T170000Z
+DTEND:20241123T184500Z
+SUMMARY:Grasshopper Club Zürich 1-1 FC Winterthur
+DESCRIPTION:Super League tal-Isvizzera
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20241201-fc-winterthur-sion-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20241201
+DTEND;VALUE=DATE:20241202
+SUMMARY:FC WINTERTHUR | Super League tal-Isvizzera | Ġ16 | 🏟️ | Sion 
  🇨🇭
-DESCRIPTION:Bidu tal-logħba: 20:15 (Europe/Madrid) · Swiss Challenge Leag
- ue\nStadjum: Stadion Schützenwiese
+DESCRIPTION:Bidu tal-logħba: 14:15 (Europe/Madrid) · Super League tal-Isv
+ izzera
 END:VEVENT
 BEGIN:VEVENT
-UID:challengech-20260904-fc-winterthur-neuchatel-xamax@sportcal
-DTSTAMP:20261213T133913Z
-DTSTART:20260904T181500Z
-DTEND:20260904T200000Z
-SUMMARY:FC Winterthur 4-0 Neuchatel Xamax
-DESCRIPTION:Swiss Challenge League
-LOCATION:Stadion Schützenwiese
+UID:swisssl-20241201-fc-winterthur-sion@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20241201T131500Z
+DTEND:20241201T150000Z
+SUMMARY:FC Winterthur 1-3 Sion
+DESCRIPTION:Super League tal-Isvizzera
 END:VEVENT
 BEGIN:VEVENT
-UID:challengech-20260911-etoile-carouge-fc-winterthur-dia@sportcal
-DTSTAMP:20261213T133913Z
-DTSTART;VALUE=DATE:20260911
-DTEND;VALUE=DATE:20260912
-SUMMARY:FC WINTERTHUR | Challenge League | Ġ8 | ✈️ | Étoile Carouge 
+UID:swisssl-20241208-servette-fc-winterthur-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20241208
+DTEND;VALUE=DATE:20241209
+SUMMARY:FC WINTERTHUR | Super League tal-Isvizzera | Ġ17 | ✈️ | Servet
+ te 🇨🇭
+DESCRIPTION:Bidu tal-logħba: 16:30 (Europe/Madrid) · Super League tal-Isv
+ izzera\nStadjum: Stade de Genève
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20241208-servette-fc-winterthur@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20241208T153000Z
+DTEND:20241208T171500Z
+SUMMARY:Servette 1-1 FC Winterthur
+DESCRIPTION:Super League tal-Isvizzera
+LOCATION:Stade de Genève
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20241214-fc-winterthur-luzern-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20241214
+DTEND;VALUE=DATE:20241215
+SUMMARY:FC WINTERTHUR | Super League tal-Isvizzera | Ġ18 | 🏟️ | Luzer
+ n 🇨🇭
+DESCRIPTION:Bidu tal-logħba: 18:00 (Europe/Madrid) · Super League tal-Isv
+ izzera
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20241214-fc-winterthur-luzern@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20241214T170000Z
+DTEND:20241214T184500Z
+SUMMARY:FC Winterthur 3-4 Luzern
+DESCRIPTION:Super League tal-Isvizzera
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20250118-bsc-young-boys-fc-winterthur-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20250118
+DTEND;VALUE=DATE:20250119
+SUMMARY:FC WINTERTHUR | Super League tal-Isvizzera | Ġ19 | ✈️ | BSC Yo
+ ung Boys 🇨🇭
+DESCRIPTION:Bidu tal-logħba: 18:00 (Europe/Madrid) · Super League tal-Isv
+ izzera
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20250118-bsc-young-boys-fc-winterthur@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20250118T170000Z
+DTEND:20250118T184500Z
+SUMMARY:BSC Young Boys 0-0 FC Winterthur
+DESCRIPTION:Super League tal-Isvizzera
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20250125-fc-winterthur-lugano-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20250125
+DTEND;VALUE=DATE:20250126
+SUMMARY:FC WINTERTHUR | Super League tal-Isvizzera | Ġ20 | 🏟️ | Lugan
+ o 🇨🇭
+DESCRIPTION:Bidu tal-logħba: 20:30 (Europe/Madrid) · Super League tal-Isv
+ izzera
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20250125-fc-winterthur-lugano@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20250125T193000Z
+DTEND:20250125T211500Z
+SUMMARY:FC Winterthur 2-3 Lugano
+DESCRIPTION:Super League tal-Isvizzera
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20250202-yverdon-sport-fc-fc-winterthur-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20250202
+DTEND;VALUE=DATE:20250203
+SUMMARY:FC WINTERTHUR | Super League tal-Isvizzera | Ġ21 | ✈️ | Yverdo
+ n Sport FC 🇨🇭
+DESCRIPTION:Bidu tal-logħba: 16:30 (Europe/Madrid) · Super League tal-Isv
+ izzera
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20250202-yverdon-sport-fc-fc-winterthur@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20250202T153000Z
+DTEND:20250202T171500Z
+SUMMARY:Yverdon Sport FC 3-0 FC Winterthur
+DESCRIPTION:Super League tal-Isvizzera
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20250206-fc-winterthur-zurich-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20250206
+DTEND;VALUE=DATE:20250207
+SUMMARY:FC WINTERTHUR | Super League tal-Isvizzera | Ġ22 | 🏟️ | Züri
+ ch 🇨🇭
+DESCRIPTION:Bidu tal-logħba: 20:30 (Europe/Madrid) · Super League tal-Isv
+ izzera
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20250206-fc-winterthur-zurich@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20250206T193000Z
+DTEND:20250206T211500Z
+SUMMARY:FC Winterthur 0-2 Zürich
+DESCRIPTION:Super League tal-Isvizzera
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20250209-luzern-fc-winterthur-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20250209
+DTEND;VALUE=DATE:20250210
+SUMMARY:FC WINTERTHUR | Super League tal-Isvizzera | Ġ23 | ✈️ | Luzern
+  🇨🇭
+DESCRIPTION:Bidu tal-logħba: 16:30 (Europe/Madrid) · Super League tal-Isv
+ izzera
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20250209-luzern-fc-winterthur@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20250209T153000Z
+DTEND:20250209T171500Z
+SUMMARY:Luzern 3-2 FC Winterthur
+DESCRIPTION:Super League tal-Isvizzera
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20250215-fc-winterthur-bsc-young-boys-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20250215
+DTEND;VALUE=DATE:20250216
+SUMMARY:FC WINTERTHUR | Super League tal-Isvizzera | Ġ24 | 🏟️ | BSC Y
+ oung Boys 🇨🇭
+DESCRIPTION:Bidu tal-logħba: 20:30 (Europe/Madrid) · Super League tal-Isv
+ izzera
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20250215-fc-winterthur-bsc-young-boys@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20250215T193000Z
+DTEND:20250215T211500Z
+SUMMARY:FC Winterthur 1-0 BSC Young Boys
+DESCRIPTION:Super League tal-Isvizzera
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20250223-servette-fc-winterthur-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20250223
+DTEND;VALUE=DATE:20250224
+SUMMARY:FC WINTERTHUR | Super League tal-Isvizzera | Ġ25 | ✈️ | Servet
+ te 🇨🇭
+DESCRIPTION:Bidu tal-logħba: 16:30 (Europe/Madrid) · Super League tal-Isv
+ izzera\nStadjum: Stade de Genève
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20250223-servette-fc-winterthur@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20250223T153000Z
+DTEND:20250223T171500Z
+SUMMARY:Servette 3-1 FC Winterthur
+DESCRIPTION:Super League tal-Isvizzera
+LOCATION:Stade de Genève
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20250301-fc-winterthur-st-gallen-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20250301
+DTEND;VALUE=DATE:20250302
+SUMMARY:FC WINTERTHUR | Super League tal-Isvizzera | Ġ26 | 🏟️ | St. G
+ allen 🇨🇭
+DESCRIPTION:Bidu tal-logħba: 18:00 (Europe/Madrid) · Super League tal-Isv
+ izzera
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20250301-fc-winterthur-st-gallen@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20250301T170000Z
+DTEND:20250301T184500Z
+SUMMARY:FC Winterthur 4-0 St. Gallen
+DESCRIPTION:Super League tal-Isvizzera
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20250308-yverdon-sport-fc-fc-winterthur-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20250308
+DTEND;VALUE=DATE:20250309
+SUMMARY:FC WINTERTHUR | Super League tal-Isvizzera | Ġ27 | ✈️ | Yverdo
+ n Sport FC 🇨🇭
+DESCRIPTION:Bidu tal-logħba: 18:00 (Europe/Madrid) · Super League tal-Isv
+ izzera
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20250308-yverdon-sport-fc-fc-winterthur@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20250308T170000Z
+DTEND:20250308T184500Z
+SUMMARY:Yverdon Sport FC 2-1 FC Winterthur
+DESCRIPTION:Super League tal-Isvizzera
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20250316-lugano-fc-winterthur-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20250316
+DTEND;VALUE=DATE:20250317
+SUMMARY:FC WINTERTHUR | Super League tal-Isvizzera | Ġ28 | ✈️ | Lugano
+  🇨🇭
+DESCRIPTION:Bidu tal-logħba: 16:30 (Europe/Madrid) · Super League tal-Isv
+ izzera\nStadjum: Cornaredo Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20250316-lugano-fc-winterthur@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20250316T153000Z
+DTEND:20250316T171500Z
+SUMMARY:Lugano 2-1 FC Winterthur
+DESCRIPTION:Super League tal-Isvizzera
+LOCATION:Cornaredo Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20250330-fc-winterthur-fc-basel-1893-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20250330
+DTEND;VALUE=DATE:20250331
+SUMMARY:FC WINTERTHUR | Super League tal-Isvizzera | Ġ29 | 🏟️ | FC Ba
+ sel 1893 🇨🇭
+DESCRIPTION:Bidu tal-logħba: 14:15 (Europe/Madrid) · Super League tal-Isv
+ izzera
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20250330-fc-winterthur-fc-basel-1893@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20250330T121500Z
+DTEND:20250330T140000Z
+SUMMARY:FC Winterthur 0-2 FC Basel 1893
+DESCRIPTION:Super League tal-Isvizzera
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20250402-sion-fc-winterthur-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20250402
+DTEND;VALUE=DATE:20250403
+SUMMARY:FC WINTERTHUR | Super League tal-Isvizzera | Ġ30 | ✈️ | Sion 
  🇨🇭
-DESCRIPTION:Bidu tal-logħba: 20:15 (Europe/Madrid) · Swiss Challenge Leag
- ue\nStadjum: Stade de la Fontenette
+DESCRIPTION:Bidu tal-logħba: 20:30 (Europe/Madrid) · Super League tal-Isv
+ izzera\nStadjum: Stade de Tourbillon
 END:VEVENT
 BEGIN:VEVENT
-UID:challengech-20260911-etoile-carouge-fc-winterthur@sportcal
-DTSTAMP:20261213T133913Z
-DTSTART:20260911T181500Z
-DTEND:20260911T200000Z
-SUMMARY:Étoile Carouge 0-1 FC Winterthur
-DESCRIPTION:Swiss Challenge League
-LOCATION:Stade de la Fontenette
+UID:swisssl-20250402-sion-fc-winterthur@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20250402T183000Z
+DTEND:20250402T201500Z
+SUMMARY:Sion 1-2 FC Winterthur
+DESCRIPTION:Super League tal-Isvizzera
+LOCATION:Stade de Tourbillon
 END:VEVENT
 BEGIN:VEVENT
-UID:challengech-20260918-fc-winterthur-aarau-dia@sportcal
-DTSTAMP:20261213T133913Z
-DTSTART;VALUE=DATE:20260918
-DTEND;VALUE=DATE:20260919
-SUMMARY:FC WINTERTHUR | Challenge League | Ġ9 | 🏟️ | Aarau 🇨🇭
-DESCRIPTION:Bidu tal-logħba: 20:15 (Europe/Madrid) · Swiss Challenge Leag
- ue\nStadjum: Stadion Schützenwiese
+UID:swisssl-20250405-fc-winterthur-zurich-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20250405
+DTEND;VALUE=DATE:20250406
+SUMMARY:FC WINTERTHUR | Super League tal-Isvizzera | Ġ31 | 🏟️ | Züri
+ ch 🇨🇭
+DESCRIPTION:Bidu tal-logħba: 18:00 (Europe/Madrid) · Super League tal-Isv
+ izzera
 END:VEVENT
 BEGIN:VEVENT
-UID:challengech-20260918-fc-winterthur-aarau@sportcal
-DTSTAMP:20261213T133913Z
-DTSTART:20260918T181500Z
-DTEND:20260918T200000Z
-SUMMARY:FC Winterthur 2-1 Aarau
-DESCRIPTION:Swiss Challenge League
-LOCATION:Stadion Schützenwiese
+UID:swisssl-20250405-fc-winterthur-zurich@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20250405T160000Z
+DTEND:20250405T174500Z
+SUMMARY:FC Winterthur 0-0 Zürich
+DESCRIPTION:Super League tal-Isvizzera
 END:VEVENT
 BEGIN:VEVENT
-UID:challengech-20261009-neuchatel-xamax-fc-winterthur-dia@sportcal
-DTSTAMP:20261213T133913Z
-DTSTART;VALUE=DATE:20261009
-DTEND;VALUE=DATE:20261010
-SUMMARY:FC WINTERTHUR | Challenge League | Ġ10 | ✈️ | Neuchatel Xamax 
+UID:swisssl-20250412-fc-winterthur-lausanne-sport-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20250412
+DTEND;VALUE=DATE:20250413
+SUMMARY:FC WINTERTHUR | Super League tal-Isvizzera | Ġ32 | 🏟️ | Lausa
+ nne-Sport 🇨🇭
+DESCRIPTION:Bidu tal-logħba: 18:00 (Europe/Madrid) · Super League tal-Isv
+ izzera
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20250412-fc-winterthur-lausanne-sport@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20250412T160000Z
+DTEND:20250412T174500Z
+SUMMARY:FC Winterthur 1-0 Lausanne-Sport
+DESCRIPTION:Super League tal-Isvizzera
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20250419-grasshopper-club-zurich-fc-winterthur-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20250419
+DTEND;VALUE=DATE:20250420
+SUMMARY:FC WINTERTHUR | Super League tal-Isvizzera | Ġ33 | ✈️ | Grassh
+ opper Club Zürich 🇨🇭
+DESCRIPTION:Bidu tal-logħba: 18:00 (Europe/Madrid) · Super League tal-Isv
+ izzera
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20250419-grasshopper-club-zurich-fc-winterthur@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20250419T160000Z
+DTEND:20250419T174500Z
+SUMMARY:Grasshopper Club Zürich 0-1 FC Winterthur
+DESCRIPTION:Super League tal-Isvizzera
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20250503-fc-winterthur-grasshopper-club-zurich-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20250503
+DTEND;VALUE=DATE:20250504
+SUMMARY:FC WINTERTHUR | Super League tal-Isvizzera | Ġ34 | 🏟️ | Grass
+ hopper Club Zürich 🇨🇭
+DESCRIPTION:Bidu tal-logħba: 18:00 (Europe/Madrid) · Super League tal-Isv
+ izzera
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20250503-fc-winterthur-grasshopper-club-zurich@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20250503T160000Z
+DTEND:20250503T174500Z
+SUMMARY:FC Winterthur 2-0 Grasshopper Club Zürich
+DESCRIPTION:Super League tal-Isvizzera
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20250510-st-gallen-fc-winterthur-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20250510
+DTEND;VALUE=DATE:20250511
+SUMMARY:FC WINTERTHUR | Super League tal-Isvizzera | Ġ35 | ✈️ | St. Ga
+ llen 🇨🇭
+DESCRIPTION:Bidu tal-logħba: 18:00 (Europe/Madrid) · Super League tal-Isv
+ izzera\nStadjum: Kybunpark
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20250510-st-gallen-fc-winterthur@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20250510T160000Z
+DTEND:20250510T174500Z
+SUMMARY:St. Gallen 1-4 FC Winterthur
+DESCRIPTION:Super League tal-Isvizzera
+LOCATION:Kybunpark
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20250513-zurich-fc-winterthur-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20250513
+DTEND;VALUE=DATE:20250514
+SUMMARY:FC WINTERTHUR | Super League tal-Isvizzera | Ġ36 | ✈️ | Züric
+ h 🇨🇭
+DESCRIPTION:Bidu tal-logħba: 20:30 (Europe/Madrid) · Super League tal-Isv
+ izzera
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20250513-zurich-fc-winterthur@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20250513T183000Z
+DTEND:20250513T201500Z
+SUMMARY:Zürich 4-1 FC Winterthur
+DESCRIPTION:Super League tal-Isvizzera
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20250517-fc-winterthur-yverdon-sport-fc-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20250517
+DTEND;VALUE=DATE:20250518
+SUMMARY:FC WINTERTHUR | Super League tal-Isvizzera | Ġ37 | 🏟️ | Yverd
+ on Sport FC 🇨🇭
+DESCRIPTION:Bidu tal-logħba: 18:00 (Europe/Madrid) · Super League tal-Isv
+ izzera
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20250517-fc-winterthur-yverdon-sport-fc@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20250517T160000Z
+DTEND:20250517T174500Z
+SUMMARY:FC Winterthur 2-2 Yverdon Sport FC
+DESCRIPTION:Super League tal-Isvizzera
+END:VEVENT
+BEGIN:VEVENT
+UID:swisssl-20250522-fc-winterthur-sion-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20250522
+DTEND;VALUE=DATE:20250523
+SUMMARY:FC WINTERTHUR | Super League tal-Isvizzera | Ġ38 | 🏟️ | Sion 
  🇨🇭
-DESCRIPTION:Bidu tal-logħba: 19:30 (Europe/Madrid) · Swiss Challenge Leag
- ue\nStadjum: Stade de la Maladière
+DESCRIPTION:Bidu tal-logħba: 20:30 (Europe/Madrid) · Super League tal-Isv
+ izzera
 END:VEVENT
 BEGIN:VEVENT
-UID:challengech-20261009-neuchatel-xamax-fc-winterthur@sportcal
-DTSTAMP:20261213T133913Z
-DTSTART:20261009T173000Z
-DTEND:20261009T191500Z
-SUMMARY:Neuchatel Xamax 3-0 FC Winterthur
-DESCRIPTION:Swiss Challenge League
-LOCATION:Stade de la Maladière
+UID:swisssl-20250522-fc-winterthur-sion@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20250522T183000Z
+DTEND:20250522T201500Z
+SUMMARY:FC Winterthur 2-0 Sion
+DESCRIPTION:Super League tal-Isvizzera
 END:VEVENT
 BEGIN:VEVENT
 UID:swisscup-20261017-winterthur-luzern-dia@sportcal
-DTSTAMP:20261213T133913Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261017
 DTEND;VALUE=DATE:20261018
 SUMMARY:WINTERTHUR | Tazza tal-Isvizzera | It-tieni rawnd | 🏟️ | Luzer
@@ -205,160 +1403,11 @@ DESCRIPTION:Bidu tal-logħba: 18:00 (Europe/Madrid) · Tazza tal-Isvizzera\
 END:VEVENT
 BEGIN:VEVENT
 UID:swisscup-20261017-winterthur-luzern@sportcal
-DTSTAMP:20261213T133913Z
+DTSTAMP:20261215T182745Z
 DTSTART:20261017T160000Z
 DTEND:20261017T174500Z
 SUMMARY:Winterthur 0-1 Luzern
 DESCRIPTION:Tazza tal-Isvizzera
 LOCATION:Schützenwiese\, Winterthur
-END:VEVENT
-BEGIN:VEVENT
-UID:challengech-20261023-fc-winterthur-stade-nyonnais-dia@sportcal
-DTSTAMP:20261213T133913Z
-DTSTART;VALUE=DATE:20261023
-DTEND;VALUE=DATE:20261024
-SUMMARY:FC WINTERTHUR | Challenge League | Ġ11 | 🏟️ | Stade Nyonnais 
- 🇨🇭
-DESCRIPTION:Bidu tal-logħba: 20:15 (Europe/Madrid) · Swiss Challenge Leag
- ue\nStadjum: Stadion Schützenwiese
-END:VEVENT
-BEGIN:VEVENT
-UID:challengech-20261023-fc-winterthur-stade-nyonnais@sportcal
-DTSTAMP:20261213T133913Z
-DTSTART:20261023T181500Z
-DTEND:20261023T200000Z
-SUMMARY:FC Winterthur 4-0 Stade Nyonnais
-DESCRIPTION:Swiss Challenge League
-LOCATION:Stadion Schützenwiese
-END:VEVENT
-BEGIN:VEVENT
-UID:challengech-20261101-wil-fc-winterthur-dia@sportcal
-DTSTAMP:20261213T133913Z
-DTSTART;VALUE=DATE:20261101
-DTEND;VALUE=DATE:20261102
-SUMMARY:FC WINTERTHUR | Challenge League | Ġ12 | ✈️ | Wil 🇨🇭
-DESCRIPTION:Bidu tal-logħba: 14:00 (Europe/Madrid) · Swiss Challenge Leag
- ue\nStadjum: Lidl Arena
-END:VEVENT
-BEGIN:VEVENT
-UID:challengech-20261101-wil-fc-winterthur@sportcal
-DTSTAMP:20261213T133913Z
-DTSTART:20261101T130000Z
-DTEND:20261101T144500Z
-SUMMARY:Wil 0-3 FC Winterthur
-DESCRIPTION:Swiss Challenge League
-LOCATION:Lidl Arena
-END:VEVENT
-BEGIN:VEVENT
-UID:challengech-20261107-fc-winterthur-etoile-carouge-dia@sportcal
-DTSTAMP:20261213T133913Z
-DTSTART;VALUE=DATE:20261107
-DTEND;VALUE=DATE:20261108
-SUMMARY:FC WINTERTHUR | Challenge League | Ġ13 | 🏟️ | Étoile Carouge
-  🇨🇭
-DESCRIPTION:Bidu tal-logħba: 18:00 (Europe/Madrid) · Swiss Challenge Leag
- ue\nStadjum: Stadion Schützenwiese
-END:VEVENT
-BEGIN:VEVENT
-UID:challengech-20261107-fc-winterthur-etoile-carouge@sportcal
-DTSTAMP:20261213T133913Z
-DTSTART:20261107T170000Z
-DTEND:20261107T184500Z
-SUMMARY:FC Winterthur 2-2 Étoile Carouge
-DESCRIPTION:Swiss Challenge League
-LOCATION:Stadion Schützenwiese
-END:VEVENT
-BEGIN:VEVENT
-UID:challengech-20261120-yverdon-sport-fc-winterthur-dia@sportcal
-DTSTAMP:20261213T133913Z
-DTSTART;VALUE=DATE:20261120
-DTEND;VALUE=DATE:20261121
-SUMMARY:FC WINTERTHUR | Challenge League | Ġ14 | ✈️ | Yverdon Sport 
- 🇨🇭
-DESCRIPTION:Bidu tal-logħba: 20:15 (Europe/Madrid) · Swiss Challenge Leag
- ue\nStadjum: Stade municipal
-END:VEVENT
-BEGIN:VEVENT
-UID:challengech-20261120-yverdon-sport-fc-winterthur@sportcal
-DTSTAMP:20261213T133913Z
-DTSTART:20261120T191500Z
-DTEND:20261120T210000Z
-SUMMARY:Yverdon Sport 2-0 FC Winterthur
-DESCRIPTION:Swiss Challenge League
-LOCATION:Stade municipal
-END:VEVENT
-BEGIN:VEVENT
-UID:challengech-20261127-fc-winterthur-rapperswil-jona-dia@sportcal
-DTSTAMP:20261213T133913Z
-DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20261128
-SUMMARY:FC WINTERTHUR | Challenge League | Ġ15 | 🏟️ | Rapperswil-Jona
-  🇨🇭
-DESCRIPTION:Bidu tal-logħba: 20:15 (Europe/Madrid) · Swiss Challenge Leag
- ue\nStadjum: Stadion Schützenwiese
-END:VEVENT
-BEGIN:VEVENT
-UID:challengech-20261127-fc-winterthur-rapperswil-jona@sportcal
-DTSTAMP:20261213T133913Z
-DTSTART:20261127T191500Z
-DTEND:20261127T210000Z
-SUMMARY:FC Winterthur 6-1 Rapperswil-Jona
-DESCRIPTION:Swiss Challenge League
-LOCATION:Stadion Schützenwiese
-END:VEVENT
-BEGIN:VEVENT
-UID:challengech-20261205-stade-lausanne-ouchy-fc-winterthur-dia@sportcal
-DTSTAMP:20261213T133913Z
-DTSTART;VALUE=DATE:20261205
-DTEND;VALUE=DATE:20261206
-SUMMARY:FC WINTERTHUR | Challenge League | Ġ16 | ✈️ | Stade-Lausanne-O
- uchy 🇨🇭
-DESCRIPTION:Bidu tal-logħba: 18:00 (Europe/Madrid) · Swiss Challenge Leag
- ue\nStadjum: Stade Olympique de la Pontaise
-END:VEVENT
-BEGIN:VEVENT
-UID:challengech-20261205-stade-lausanne-ouchy-fc-winterthur@sportcal
-DTSTAMP:20261213T133913Z
-DTSTART:20261205T170000Z
-DTEND:20261205T184500Z
-SUMMARY:Stade-Lausanne-Ouchy 0-2 FC Winterthur
-DESCRIPTION:Swiss Challenge League
-LOCATION:Stade Olympique de la Pontaise
-END:VEVENT
-BEGIN:VEVENT
-UID:challengech-20261212-fc-winterthur-kriens-dia@sportcal
-DTSTAMP:20261213T133913Z
-DTSTART;VALUE=DATE:20261212
-DTEND;VALUE=DATE:20261213
-SUMMARY:FC WINTERTHUR | Challenge League | Ġ17 | 🏟️ | Kriens 🇨🇭
-DESCRIPTION:Bidu tal-logħba: 18:00 (Europe/Madrid) · Swiss Challenge Leag
- ue\nStadjum: Stadion Schützenwiese
-END:VEVENT
-BEGIN:VEVENT
-UID:challengech-20261212-fc-winterthur-kriens@sportcal
-DTSTAMP:20261213T133913Z
-DTSTART:20261212T170000Z
-DTEND:20261212T184500Z
-SUMMARY:FC Winterthur 4-0 Kriens
-DESCRIPTION:Swiss Challenge League
-LOCATION:Stadion Schützenwiese
-END:VEVENT
-BEGIN:VEVENT
-UID:challengech-20261218-aarau-fc-winterthur-dia@sportcal
-DTSTAMP:20261213T133913Z
-DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261219
-SUMMARY:FC WINTERTHUR | Challenge League | Ġ18 | ✈️ | Aarau 🇨🇭
-DESCRIPTION:Bidu tal-logħba: 20:15 (Europe/Madrid) · Swiss Challenge Leag
- ue\nStadjum: Stadion Brügglifeld
-END:VEVENT
-BEGIN:VEVENT
-UID:challengech-20261218-aarau-fc-winterthur@sportcal
-DTSTAMP:20261213T133913Z
-DTSTART:20261218T191500Z
-DTEND:20261218T210000Z
-SUMMARY:Aarau - FC Winterthur
-DESCRIPTION:Swiss Challenge League
-LOCATION:Stadion Brügglifeld
 END:VEVENT
 END:VCALENDAR

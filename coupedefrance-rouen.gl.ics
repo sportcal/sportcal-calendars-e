@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Rouen · Coupe de France
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:coupedefrance-20241220-rouen-lille-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20241220
+DTEND;VALUE=DATE:20241221
+SUMMARY:ROUEN | Coupe de France | Trinta e dousavos de final - Grupo B | 
+ 🏟️ | Lille 🇫🇷
+DESCRIPTION:Inicio: 21:00 (Europe/Madrid) · Coupe de France\nEstadio: Stad
+ e Robert Diochon\, Le Petit-Quevilly
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20241220-rouen-lille@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20241220T200000Z
+DTEND:20241220T214500Z
+SUMMARY:Rouen 0-1 Lille
+DESCRIPTION:Coupe de France
+LOCATION:Stade Robert Diochon\, Le Petit-Quevilly
+END:VEVENT
+END:VCALENDAR

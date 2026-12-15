@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:AS Tournefeuille · Куп де Франс
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:coupedefrance-20171111-as-tournefeuille-niort-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20171111
+DTEND;VALUE=DATE:20171112
+SUMMARY:AS TOURNEFEUILLE | Куп де Франс | Коло 7 - Group 7E |
+  🏟️ | Niort 🇫🇷
+DESCRIPTION:Почеток: 15:00 (Europe/Madrid) · Куп де Франс
+ \nСтадион: Stade Municipal\, Tournefeuille
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20171111-as-tournefeuille-niort@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20171111T140000Z
+DTEND:20171111T154500Z
+SUMMARY:AS Tournefeuille 1-5 Niort
+DESCRIPTION:Куп де Франс
+LOCATION:Stade Municipal\, Tournefeuille
+END:VEVENT
+END:VCALENDAR
