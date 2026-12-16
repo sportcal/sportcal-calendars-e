@@ -3,45 +3,64 @@ VERSION:2.0
 PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:St Mochta's · Irlanda Kopa
+X-WR-CALNAME:St. Mochta's · Irlanda Kopa
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
-UID:faicup-20260515-wayside-celtic-st-mochta-s-dia@sportcal
-DTSTAMP:20261212T025212Z
-DTSTART;VALUE=DATE:20260515
-DTEND;VALUE=DATE:20260516
-SUMMARY:ST MOCHTA'S | Irlanda Kopa | Lehen kanporaketa | ✈️ | Wayside C
- eltic 🇮🇪
-DESCRIPTION:Hasiera: 20:45 (Europe/Madrid) · Irlanda Kopa\nEstadioa: Jacks
- on Park\, Kilternan\, Dublin 18
+UID:faicup-20150606-cork-city-st-mochta-s-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150606
+DTEND;VALUE=DATE:20150607
+SUMMARY:ST. MOCHTA'S | Irlanda Kopa | Bigarren kanporaketa | ✈️ | Cork 
+ City 🇮🇪
+DESCRIPTION:Hasiera: 20:45 (Europe/Madrid) · Irlanda Kopa\nEstadioa: Turne
+ r's Cross
 END:VEVENT
 BEGIN:VEVENT
-UID:faicup-20260515-wayside-celtic-st-mochta-s@sportcal
-DTSTAMP:20261212T025212Z
-DTSTART:20260515T184500Z
-DTEND:20260515T203000Z
-SUMMARY:Wayside Celtic 3-4 St Mochta's
+UID:faicup-20150606-cork-city-st-mochta-s@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150606T184500Z
+DTEND:20150606T203000Z
+SUMMARY:Cork City 6-0 St. Mochta's
 DESCRIPTION:Irlanda Kopa
-LOCATION:Jackson Park\, Kilternan\, Dublin 18
+LOCATION:Turner's Cross
 END:VEVENT
 BEGIN:VEVENT
-UID:faicup-20260717-st-mochta-s-dundalk-dia@sportcal
-DTSTAMP:20261212T025212Z
-DTSTART;VALUE=DATE:20260717
-DTEND;VALUE=DATE:20260718
-SUMMARY:ST MOCHTA'S | Irlanda Kopa | Bigarren kanporaketa | 🏟️ | Dunda
- lk 🇮🇪
-DESCRIPTION:Hasiera: 20:45 (Europe/Madrid) · Irlanda Kopa\nEstadioa: Oriel
-  Park\, Dundalk\, County Louth
+UID:faicup-20190419-st-mochta-s-collinstown-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190419
+DTEND;VALUE=DATE:20190420
+SUMMARY:ST. MOCHTA'S | Irlanda Kopa | Sailkapen kanporaketa | 🏟️ | Col
+ linstown 🇮🇪
+DESCRIPTION:Hasiera: 20:45 (Europe/Madrid) · Irlanda Kopa\nEstadioa: Porte
+ rstown Road\, Clonsilla
 END:VEVENT
 BEGIN:VEVENT
-UID:faicup-20260717-st-mochta-s-dundalk@sportcal
-DTSTAMP:20261212T025212Z
-DTSTART:20260717T184500Z
-DTEND:20260717T203000Z
-SUMMARY:St Mochta's 1-3 Dundalk
+UID:faicup-20190419-st-mochta-s-collinstown@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190419T184500Z
+DTEND:20190419T203000Z
+SUMMARY:St. Mochta's 0-1 Collinstown
 DESCRIPTION:Irlanda Kopa
-LOCATION:Oriel Park\, Dundalk\, County Louth
+LOCATION:Porterstown Road\, Clonsilla
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20230408-cockhill-celtic-st-mochta-s-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230408
+DTEND;VALUE=DATE:20230409
+SUMMARY:ST. MOCHTA'S | Irlanda Kopa | Aurre-kanporaketa | ✈️ | Cockhill
+  Celtic 🇮🇪
+DESCRIPTION:Hasiera: 14:00 (Europe/Madrid) · Irlanda Kopa\nEstadioa: Charl
+ ie O'Donnell Sports Grounds\, Buncrana
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20230408-cockhill-celtic-st-mochta-s@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230408T120000Z
+DTEND:20230408T134500Z
+SUMMARY:Cockhill Celtic 5-4 St. Mochta's
+DESCRIPTION:Irlanda Kopa
+LOCATION:Charlie O'Donnell Sports Grounds\, Buncrana
 END:VEVENT
 END:VCALENDAR

@@ -4,12 +4,164 @@ PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Standard Liège · Totes les competicions
-X-WR-CALDESC:Totes les competicions: Belgian Cup\, Europa League\, Belgian 
- Pro League.
-X-SPORTCAL-COMBINED:bekervanbelgie,europa,proleaguebe
+X-WR-CALDESC:Totes les competicions: Belgian Cup\, Belgian Super Cup\, Euro
+ pa League\, Belgian Pro League.
+X-SPORTCAL-COMBINED:bekervanbelgie,belgiansupercup,europa,proleaguebe
+BEGIN:VEVENT
+UID:bekervanbelgie-20101027-standard-liege-royal-antwerp-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20101027
+DTEND;VALUE=DATE:20101028
+SUMMARY:STANDARD | Բելգիայի գավաթ | Փուլ 6 | 🏟️ | Roy
+ al Antwerp 🇧🇪
+DESCRIPTION:Սկիզբ: 21:30 (Europe/Madrid) · Բելգիայի գավա
+ թ\nՄարզադաշտ: Stade Maurice Dufrasne\, Liège
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20101027-standard-liege-royal-antwerp@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20101027T193000Z
+DTEND:20101027T211500Z
+SUMMARY:Standard Liège 2-1 Royal Antwerp
+DESCRIPTION:Բելգիայի գավաթ
+LOCATION:Stade Maurice Dufrasne\, Liège
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20101109-standard-liege-genk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20101109
+DTEND;VALUE=DATE:20101110
+SUMMARY:STANDARD | Բելգիայի գավաթ | Փուլ 7 | 🏟️ | Gen
+ k 🇧🇪
+DESCRIPTION:Սկիզբ: 20:45 (Europe/Madrid) · Բելգիայի գավա
+ թ\nՄարզադաշտ: Stade Maurice Dufrasne\, Liège
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20101109-standard-liege-genk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20101109T194500Z
+DTEND:20101109T213000Z
+SUMMARY:Standard Liège 2-1 Genk
+DESCRIPTION:Բելգիայի գավաթ
+LOCATION:Stade Maurice Dufrasne\, Liège
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20110126-standard-liege-mechelen-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110126
+DTEND;VALUE=DATE:20110127
+SUMMARY:STANDARD | Բելգիայի գավաթ | First legs | 🏟️ | Mec
+ helen 🇧🇪
+DESCRIPTION:Սկիզբ: 20:35 (Europe/Madrid) · Բելգիայի գավա
+ թ\nՄարզադաշտ: Stade Maurice Dufrasne\, Liège
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20110126-standard-liege-mechelen@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20110126T193500Z
+DTEND:20110126T212000Z
+SUMMARY:Standard Liège 2-0 Mechelen
+DESCRIPTION:Բելգիայի գավաթ
+LOCATION:Stade Maurice Dufrasne\, Liège
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20110302-mechelen-standard-liege-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110302
+DTEND;VALUE=DATE:20110303
+SUMMARY:STANDARD | Բելգիայի գավաթ | Second legs | ✈️ | Mec
+ helen 🇧🇪
+DESCRIPTION:Սկիզբ: 20:30 (Europe/Madrid) · Բելգիայի գավա
+ թ\nՄարզադաշտ: Argosstadion Achter de Kazerne\, Mechelen
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20110302-mechelen-standard-liege@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20110302T193000Z
+DTEND:20110302T211500Z
+SUMMARY:Mechelen 1-4 Standard Liège
+DESCRIPTION:Բելգիայի գավաթ
+LOCATION:Argosstadion Achter de Kazerne\, Mechelen
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20110316-gent-standard-liege-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110316
+DTEND;VALUE=DATE:20110317
+SUMMARY:STANDARD | Բելգիայի գավաթ | First legs | ✈️ | Gent
+  🇧🇪
+DESCRIPTION:Բելգիայի գավաթ\nՄարզադաշտ: Jules Ottensta
+ dion\, Ghent
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20110316-gent-standard-liege@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110316
+DTEND;VALUE=DATE:20110317
+SUMMARY:Gent 1-0 Standard Liège
+DESCRIPTION:Բելգիայի գավաթ
+LOCATION:Jules Ottenstadion\, Ghent
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20110406-standard-liege-gent-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110406
+DTEND;VALUE=DATE:20110407
+SUMMARY:STANDARD | Բելգիայի գավաթ | Second legs | 🏟️ | Ge
+ nt 🇧🇪
+DESCRIPTION:Բելգիայի գավաթ\nՄարզադաշտ: Stade Maurice 
+ Dufrasne\, Liège
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20110406-standard-liege-gent@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110406
+DTEND;VALUE=DATE:20110407
+SUMMARY:Standard Liège 4-2 Gent
+DESCRIPTION:Բելգիայի գավաթ
+LOCATION:Stade Maurice Dufrasne\, Liège
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20110521-westerlo-standard-liege-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110521
+DTEND;VALUE=DATE:20110522
+SUMMARY:STANDARD | Բելգիայի գավաթ | Եզրափակիչ | ✈
+ ️ | Westerlo 🇧🇪
+DESCRIPTION:Սկիզբ: 21:30 (Europe/Madrid) · Բելգիայի գավա
+ թ\nՄարզադաշտ: King Baudouin Stadium\, Brussels
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20110521-westerlo-standard-liege@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20110521T193000Z
+DTEND:20110521T211500Z
+SUMMARY:Westerlo 0-2 Standard Liège
+DESCRIPTION:Բելգիայի գավաթ
+LOCATION:King Baudouin Stadium\, Brussels
+END:VEVENT
+BEGIN:VEVENT
+UID:belgiansupercup-20110721-genk-standard-liege-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110721
+DTEND;VALUE=DATE:20110722
+SUMMARY:STANDARD | Բելգիայի սուպերգավաթ | Եզրափակ
+ իչ | ✈️ | Genk 🇧🇪
+DESCRIPTION:Սկիզբ: 19:00 (Europe/Madrid) · Բելգիայի սուպ
+ երգավաթ\nՄարզադաշտ: Cristal Arena\, Genk
+END:VEVENT
+BEGIN:VEVENT
+UID:belgiansupercup-20110721-genk-standard-liege@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20110721T170000Z
+DTEND:20110721T184500Z
+SUMMARY:Genk 1-0 Standard Liège
+DESCRIPTION:Բելգիայի սուպերգավաթ
+LOCATION:Cristal Arena\, Genk
+END:VEVENT
 BEGIN:VEVENT
 UID:europa-20110915-hannover-96-standard-liege-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20110915
 DTEND;VALUE=DATE:20110916
 SUMMARY:STANDARD | Եվրոպա լիգա | Տ1 | ✈️ | Hannover 96
@@ -18,7 +170,7 @@ DESCRIPTION:Սկիզբ: 19:00 (Europe/Madrid) · ՈւԵՖԱ-ի Եվրոպա
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20110915-hannover-96-standard-liege@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20110915T170000Z
 DTEND:20110915T184500Z
 SUMMARY:Hannover 96 0-0 Standard Liège
@@ -26,8 +178,27 @@ DESCRIPTION:ՈւԵՖԱ-ի Եվրոպա լիգա
 LOCATION:AWD-Arena\, Hanover
 END:VEVENT
 BEGIN:VEVENT
+UID:bekervanbelgie-20110921-hoogstraten-standard-liege-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110921
+DTEND;VALUE=DATE:20110922
+SUMMARY:STANDARD | Բելգիայի գավաթ | Փուլ 6 | ✈️ | Hoog
+ straten 🇧🇪
+DESCRIPTION:Սկիզբ: 20:00 (Europe/Madrid) · Բելգիայի գավա
+ թ\nՄարզադաշտ: Stade Maurice Dufrasne\, Liège 1
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20110921-hoogstraten-standard-liege@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20110921T180000Z
+DTEND:20110921T194500Z
+SUMMARY:Hoogstraten 2-8 Standard Liège
+DESCRIPTION:Բելգիայի գավաթ
+LOCATION:Stade Maurice Dufrasne\, Liège 1
+END:VEVENT
+BEGIN:VEVENT
 UID:europa-20110929-standard-liege-fc-kopenhagen-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20110929
 DTEND;VALUE=DATE:20110930
 SUMMARY:STANDARD | Եվրոպա լիգա | Տ2 | 🏟️ | FC Kopenhagen 
@@ -37,7 +208,7 @@ DESCRIPTION:Սկիզբ: 21:05 (Europe/Madrid) · ՈւԵՖԱ-ի Եվրոպա
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20110929-standard-liege-fc-kopenhagen@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20110929T190500Z
 DTEND:20110929T205000Z
 SUMMARY:Standard Liège 3-0 FC Kopenhagen
@@ -46,7 +217,7 @@ LOCATION:Stade Maurice Dufrasne\, Liège
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20111020-standard-liege-vorskla-poltava-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20111020
 DTEND;VALUE=DATE:20111021
 SUMMARY:STANDARD | Եվրոպա լիգա | Տ3 | 🏟️ | Vorskla Poltava
@@ -55,7 +226,7 @@ DESCRIPTION:Սկիզբ: 21:05 (Europe/Madrid) · ՈւԵՖԱ-ի Եվրոպա
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20111020-standard-liege-vorskla-poltava@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20111020T190500Z
 DTEND:20111020T205000Z
 SUMMARY:Standard Liège 0-0 Vorskla Poltava
@@ -63,8 +234,27 @@ DESCRIPTION:ՈւԵՖԱ-ի Եվրոպա լիգա
 LOCATION:Stade Maurice Dufrasne\, Liège
 END:VEVENT
 BEGIN:VEVENT
+UID:bekervanbelgie-20111026-zulte-waregem-standard-liege-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20111026
+DTEND;VALUE=DATE:20111027
+SUMMARY:STANDARD | Բելգիայի գավաթ | Փուլ 7 | ✈️ | Zult
+ e Waregem 🇧🇪
+DESCRIPTION:Սկիզբ: 20:00 (Europe/Madrid) · Բելգիայի գավա
+ թ\nՄարզադաշտ: Regenboogstadion\, Waregem
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20111026-zulte-waregem-standard-liege@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20111026T180000Z
+DTEND:20111026T194500Z
+SUMMARY:Zulte Waregem 1-2 Standard Liège
+DESCRIPTION:Բելգիայի գավաթ
+LOCATION:Regenboogstadion\, Waregem
+END:VEVENT
+BEGIN:VEVENT
 UID:europa-20111103-vorskla-poltava-standard-liege-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20111103
 DTEND;VALUE=DATE:20111104
 SUMMARY:STANDARD | Եվրոպա լիգա | Տ4 | ✈️ | Vorskla Poltava
@@ -73,7 +263,7 @@ DESCRIPTION:Սկիզբ: 19:00 (Europe/Madrid) · ՈւԵՖԱ-ի Եվրոպա
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20111103-vorskla-poltava-standard-liege@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20111103T180000Z
 DTEND:20111103T194500Z
 SUMMARY:Vorskla Poltava 1-3 Standard Liège
@@ -82,7 +272,7 @@ LOCATION:Butovsky Vorskla Stadium\, Poltava
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20111130-standard-liege-hannover-96-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20111130
 DTEND;VALUE=DATE:20111201
 SUMMARY:STANDARD | Եվրոպա լիգա | Տ5 | 🏟️ | Hannover 96
@@ -91,7 +281,7 @@ DESCRIPTION:Սկիզբ: 21:05 (Europe/Madrid) · ՈւԵՖԱ-ի Եվրոպա
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20111130-standard-liege-hannover-96@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20111130T200500Z
 DTEND:20111130T215000Z
 SUMMARY:Standard Liège 2-0 Hannover 96
@@ -100,7 +290,7 @@ LOCATION:Stade Maurice Dufrasne\, Liège
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20111215-fc-kopenhagen-standard-liege-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20111215
 DTEND;VALUE=DATE:20111216
 SUMMARY:STANDARD | Եվրոպա լիգա | Տ6 | ✈️ | FC Kopenhagen 
@@ -110,7 +300,7 @@ DESCRIPTION:Սկիզբ: 19:00 (Europe/Madrid) · ՈւԵՖԱ-ի Եվրոպա
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20111215-fc-kopenhagen-standard-liege@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20111215T180000Z
 DTEND:20111215T194500Z
 SUMMARY:FC Kopenhagen 0-1 Standard Liège
@@ -118,8 +308,46 @@ DESCRIPTION:ՈւԵՖԱ-ի Եվրոպա լիգա
 LOCATION:Parken Stadium\, Copenhagen
 END:VEVENT
 BEGIN:VEVENT
+UID:bekervanbelgie-20111221-lierse-standard-liege-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20111221
+DTEND;VALUE=DATE:20111222
+SUMMARY:STANDARD | Բելգիայի գավաթ | First legs | ✈️ | Lier
+ se 🇧🇪
+DESCRIPTION:Սկիզբ: 20:30 (Europe/Madrid) · Բելգիայի գավա
+ թ\nՄարզադաշտ: Herman Vanderpoortenstadion\, Lier
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20111221-lierse-standard-liege@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20111221T193000Z
+DTEND:20111221T211500Z
+SUMMARY:Lierse 1-2 Standard Liège
+DESCRIPTION:Բելգիայի գավաթ
+LOCATION:Herman Vanderpoortenstadion\, Lier
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20120118-standard-liege-lierse-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120118
+DTEND;VALUE=DATE:20120119
+SUMMARY:STANDARD | Բելգիայի գավաթ | Second legs | 🏟️ | Li
+ erse 🇧🇪
+DESCRIPTION:Սկիզբ: 20:30 (Europe/Madrid) · Բելգիայի գավա
+ թ\nՄարզադաշտ: Stade Maurice Dufrasne\, Liège
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20120118-standard-liege-lierse@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20120118T193000Z
+DTEND:20120118T211500Z
+SUMMARY:Standard Liège 2-4 Lierse
+DESCRIPTION:Բելգիայի գավաթ
+LOCATION:Stade Maurice Dufrasne\, Liège
+END:VEVENT
+BEGIN:VEVENT
 UID:europa-20120216-wis-a-krakow-standard-liege-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20120216
 DTEND;VALUE=DATE:20120217
 SUMMARY:STANDARD | Եվրոպա լիգա | 1/16 եզրափակիչ | ✈️
@@ -130,7 +358,7 @@ DESCRIPTION:Սկիզբ: 21:05 (Europe/Madrid) · ՈւԵՖԱ-ի Եվրոպա
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20120216-wis-a-krakow-standard-liege@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20120216T200500Z
 DTEND:20120216T215000Z
 SUMMARY:Wisła Kraków 1-1 Standard Liège
@@ -139,7 +367,7 @@ LOCATION:Stadion Miejski im. Henryka Reymana\, Kraków
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20120223-standard-liege-wis-a-krakow-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20120223
 DTEND;VALUE=DATE:20120224
 SUMMARY:STANDARD | Եվրոպա լիգա | 1/16 եզրափակիչ | 🏟
@@ -149,7 +377,7 @@ DESCRIPTION:Սկիզբ: 19:00 (Europe/Madrid) · ՈւԵՖԱ-ի Եվրոպա
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20120223-standard-liege-wis-a-krakow@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20120223T180000Z
 DTEND:20120223T194500Z
 SUMMARY:Standard Liège 0-0 Wisła Kraków
@@ -158,7 +386,7 @@ LOCATION:Stade Maurice Dufrasne\, Liège
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20120308-standard-liege-hannover-96-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20120308
 DTEND;VALUE=DATE:20120309
 SUMMARY:STANDARD | Եվրոպա լիգա | 1/8 եզրափակիչ | 🏟️
@@ -168,7 +396,7 @@ DESCRIPTION:Սկիզբ: 21:05 (Europe/Madrid) · ՈւԵՖԱ-ի Եվրոպա
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20120308-standard-liege-hannover-96@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20120308T200500Z
 DTEND:20120308T215000Z
 SUMMARY:Standard Liège 2-2 Hannover 96
@@ -177,7 +405,7 @@ LOCATION:Stade Maurice Dufrasne\, Liège
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20120315-hannover-96-standard-liege-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20120315
 DTEND;VALUE=DATE:20120316
 SUMMARY:STANDARD | Եվրոպա լիգա | 1/8 եզրափակիչ | ✈️ 
@@ -187,7 +415,7 @@ DESCRIPTION:Սկիզբ: 19:00 (Europe/Madrid) · ՈւԵՖԱ-ի Եվրոպա
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20120315-hannover-96-standard-liege@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20120315T180000Z
 DTEND:20120315T194500Z
 SUMMARY:Hannover 96 4-0 Standard Liège
@@ -195,8 +423,46 @@ DESCRIPTION:ՈւԵՖԱ-ի Եվրոպա լիգա
 LOCATION:Niedersachsenstadion\, Hanover
 END:VEVENT
 BEGIN:VEVENT
+UID:bekervanbelgie-20120925-mouscron-peruwelz-standard-liege-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120925
+DTEND;VALUE=DATE:20120926
+SUMMARY:STANDARD | Բելգիայի գավաթ | Փուլ 6 | ✈️ | Mous
+ cron-Peruwelz 🇧🇪
+DESCRIPTION:Սկիզբ: 20:15 (Europe/Madrid) · Բելգիայի գավա
+ թ\nՄարզադաշտ: Stade Le Canonnier\, Mouscron
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20120925-mouscron-peruwelz-standard-liege@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20120925T181500Z
+DTEND:20120925T200000Z
+SUMMARY:Mouscron-Peruwelz 2-3 Standard Liège
+DESCRIPTION:Բելգիայի գավաթ
+LOCATION:Stade Le Canonnier\, Mouscron
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20121129-genk-standard-liege-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20121129
+DTEND;VALUE=DATE:20121130
+SUMMARY:STANDARD | Բելգիայի գավաթ | Փուլ 7 | ✈️ | Genk
+  🇧🇪
+DESCRIPTION:Սկիզբ: 20:45 (Europe/Madrid) · Բելգիայի գավա
+ թ\nՄարզադաշտ: Cristal Arena\, Genk
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20121129-genk-standard-liege@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20121129T194500Z
+DTEND:20121129T213000Z
+SUMMARY:Genk 1-0 Standard Liège
+DESCRIPTION:Բելգիայի գավաթ
+LOCATION:Cristal Arena\, Genk
+END:VEVENT
+BEGIN:VEVENT
 UID:europa-20130919-standard-liege-esbjerg-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20130919
 DTEND;VALUE=DATE:20130920
 SUMMARY:STANDARD | Եվրոպա լիգա | Տ1 | 🏟️ | Esbjerg
@@ -205,7 +471,7 @@ DESCRIPTION:Սկիզբ: 19:00 (Europe/Madrid) · ՈւԵՖԱ-ի Եվրոպա
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20130919-standard-liege-esbjerg@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20130919T170000Z
 DTEND:20130919T184500Z
 SUMMARY:Standard Liège 1-2 Esbjerg
@@ -213,8 +479,27 @@ DESCRIPTION:ՈւԵՖԱ-ի Եվրոպա լիգա
 LOCATION:Stade Maurice Dufrasne\, Liège
 END:VEVENT
 BEGIN:VEVENT
+UID:bekervanbelgie-20130925-ws-brussels-standard-liege-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130925
+DTEND;VALUE=DATE:20130926
+SUMMARY:STANDARD | Բելգիայի գավաթ | Փուլ 6 | ✈️ | WS B
+ russels 🇧🇪
+DESCRIPTION:Սկիզբ: 20:30 (Europe/Madrid) · Բելգիայի գավա
+ թ\nՄարզադաշտ: Stade Fallon\, Woluwe-Saint-Lambert
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20130925-ws-brussels-standard-liege@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130925T183000Z
+DTEND:20130925T201500Z
+SUMMARY:WS Brussels 0-4 Standard Liège
+DESCRIPTION:Բելգիայի գավաթ
+LOCATION:Stade Fallon\, Woluwe-Saint-Lambert
+END:VEVENT
+BEGIN:VEVENT
 UID:europa-20131003-elfsborg-standard-liege-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20131003
 DTEND;VALUE=DATE:20131004
 SUMMARY:STANDARD | Եվրոպա լիգա | Տ2 | ✈️ | Elfsborg
@@ -223,7 +508,7 @@ DESCRIPTION:Սկիզբ: 21:05 (Europe/Madrid) · ՈւԵՖԱ-ի Եվրոպա
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20131003-elfsborg-standard-liege@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20131003T190500Z
 DTEND:20131003T205000Z
 SUMMARY:Elfsborg 1-1 Standard Liège
@@ -232,7 +517,7 @@ LOCATION:Borås Arena\, Borås
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20131024-rb-salzburg-standard-liege-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20131024
 DTEND;VALUE=DATE:20131025
 SUMMARY:STANDARD | Եվրոպա լիգա | Տ3 | ✈️ | RB Salzburg 🇦
@@ -242,7 +527,7 @@ DESCRIPTION:Սկիզբ: 21:05 (Europe/Madrid) · ՈւԵՖԱ-ի Եվրոպա
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20131024-rb-salzburg-standard-liege@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20131024T190500Z
 DTEND:20131024T205000Z
 SUMMARY:RB Salzburg 2-1 Standard Liège
@@ -251,7 +536,7 @@ LOCATION:Red Bull Arena\, Wals-Siezenheim
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20131107-standard-liege-rb-salzburg-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20131107
 DTEND;VALUE=DATE:20131108
 SUMMARY:STANDARD | Եվրոպա լիգա | Տ4 | 🏟️ | RB Salzburg 🇦
@@ -261,7 +546,7 @@ DESCRIPTION:Սկիզբ: 19:00 (Europe/Madrid) · ՈւԵՖԱ-ի Եվրոպա
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20131107-standard-liege-rb-salzburg@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20131107T180000Z
 DTEND:20131107T194500Z
 SUMMARY:Standard Liège 1-3 RB Salzburg
@@ -270,7 +555,7 @@ LOCATION:Stade Maurice Dufrasne\, Liège
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20131128-esbjerg-standard-liege-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20131128
 DTEND;VALUE=DATE:20131129
 SUMMARY:STANDARD | Եվրոպա լիգա | Տ5 | ✈️ | Esbjerg
@@ -279,7 +564,7 @@ DESCRIPTION:Սկիզբ: 21:05 (Europe/Madrid) · ՈւԵՖԱ-ի Եվրոպա
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20131128-esbjerg-standard-liege@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20131128T200500Z
 DTEND:20131128T215000Z
 SUMMARY:Esbjerg 2-1 Standard Liège
@@ -287,8 +572,27 @@ DESCRIPTION:ՈւԵՖԱ-ի Եվրոպա լիգա
 LOCATION:Blue Water Arena\, Esbjerg
 END:VEVENT
 BEGIN:VEVENT
+UID:bekervanbelgie-20131204-cercle-brugge-standard-liege-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131204
+DTEND;VALUE=DATE:20131205
+SUMMARY:STANDARD | Բելգիայի գավաթ | Փուլ 7 | ✈️ | Cerc
+ le Brugge 🇧🇪
+DESCRIPTION:Սկիզբ: 20:00 (Europe/Madrid) · Բելգիայի գավա
+ թ\nՄարզադաշտ: Jan Breydel Stadium\, Bruges
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20131204-cercle-brugge-standard-liege@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20131204T190000Z
+DTEND:20131204T204500Z
+SUMMARY:Cercle Brugge 1-0 Standard Liège
+DESCRIPTION:Բելգիայի գավաթ
+LOCATION:Jan Breydel Stadium\, Bruges
+END:VEVENT
+BEGIN:VEVENT
 UID:europa-20131212-standard-liege-elfsborg-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20131212
 DTEND;VALUE=DATE:20131213
 SUMMARY:STANDARD | Եվրոպա լիգա | Տ6 | 🏟️ | Elfsborg
@@ -297,7 +601,7 @@ DESCRIPTION:Սկիզբ: 19:00 (Europe/Madrid) · ՈւԵՖԱ-ի Եվրոպա
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20131212-standard-liege-elfsborg@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20131212T180000Z
 DTEND:20131212T194500Z
 SUMMARY:Standard Liège 1-3 Elfsborg
@@ -306,7 +610,7 @@ LOCATION:Stade Maurice Dufrasne\, Liège
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20140918-standard-liege-rijeka-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20140918
 DTEND;VALUE=DATE:20140919
 SUMMARY:STANDARD | Եվրոպա լիգա | Տ1 | 🏟️ | Rijeka
@@ -315,7 +619,7 @@ DESCRIPTION:Սկիզբ: 21:05 (Europe/Madrid) · ՈւԵՖԱ-ի Եվրոպա
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20140918-standard-liege-rijeka@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20140918T190500Z
 DTEND:20140918T205000Z
 SUMMARY:Standard Liège 2-0 Rijeka
@@ -324,7 +628,7 @@ LOCATION:Stade Maurice Dufrasne\, Liège
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20141002-feyenoord-standard-liege-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20141002
 DTEND;VALUE=DATE:20141003
 SUMMARY:STANDARD | Եվրոպա լիգա | Տ2 | ✈️ | Feyenoord 🇳
@@ -334,7 +638,7 @@ DESCRIPTION:Սկիզբ: 19:00 (Europe/Madrid) · ՈւԵՖԱ-ի Եվրոպա
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20141002-feyenoord-standard-liege@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20141002T170000Z
 DTEND:20141002T184500Z
 SUMMARY:Feyenoord 2-1 Standard Liège
@@ -343,7 +647,7 @@ LOCATION:De Kuip\, Rotterdam
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20141023-standard-liege-sevilla-fc-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20141023
 DTEND;VALUE=DATE:20141024
 SUMMARY:STANDARD | Եվրոպա լիգա | Տ3 | 🏟️ | Sevilla FC
@@ -352,7 +656,7 @@ DESCRIPTION:Սկիզբ: 19:00 (Europe/Madrid) · ՈւԵՖԱ-ի Եվրոպա
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20141023-standard-liege-sevilla-fc@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20141023T170000Z
 DTEND:20141023T184500Z
 SUMMARY:Standard Liège 0-0 Sevilla FC
@@ -361,7 +665,7 @@ LOCATION:Stade Maurice Dufrasne\, Liège
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20141106-sevilla-fc-standard-liege-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20141106
 DTEND;VALUE=DATE:20141107
 SUMMARY:STANDARD | Եվրոպա լիգա | Տ4 | ✈️ | Sevilla FC
@@ -370,7 +674,7 @@ DESCRIPTION:Սկիզբ: 21:05 (Europe/Madrid) · ՈւԵՖԱ-ի Եվրոպա
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20141106-sevilla-fc-standard-liege@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20141106T200500Z
 DTEND:20141106T215000Z
 SUMMARY:Sevilla FC 3-1 Standard Liège
@@ -379,7 +683,7 @@ LOCATION:Ramón Sánchez-Pizjuán\, Seville
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20141127-rijeka-standard-liege-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20141127
 DTEND;VALUE=DATE:20141128
 SUMMARY:STANDARD | Եվրոպա լիգա | Տ5 | ✈️ | Rijeka
@@ -388,7 +692,7 @@ DESCRIPTION:Սկիզբ: 19:00 (Europe/Madrid) · ՈւԵՖԱ-ի Եվրոպա
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20141127-rijeka-standard-liege@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20141127T180000Z
 DTEND:20141127T194500Z
 SUMMARY:Rijeka 2-0 Standard Liège
@@ -396,8 +700,27 @@ DESCRIPTION:ՈւԵՖԱ-ի Եվրոպա լիգա
 LOCATION:Stadion Kantrida\, Rijeka
 END:VEVENT
 BEGIN:VEVENT
+UID:bekervanbelgie-20141203-standard-liege-lokeren-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20141203
+DTEND;VALUE=DATE:20141204
+SUMMARY:STANDARD | Բելգիայի գավաթ | Յոթերորդ փուլ 
+ | 🏟️ | Lokeren 🇧🇪
+DESCRIPTION:Սկիզբ: 20:30 (Europe/Madrid) · Բելգիայի գավա
+ թ\nՄարզադաշտ: Stade Maurice Dufrasne\, Liège
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20141203-standard-liege-lokeren@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20141203T193000Z
+DTEND:20141203T211500Z
+SUMMARY:Standard Liège 1-4 Lokeren
+DESCRIPTION:Բելգիայի գավաթ
+LOCATION:Stade Maurice Dufrasne\, Liège
+END:VEVENT
+BEGIN:VEVENT
 UID:europa-20141211-standard-liege-feyenoord-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20141211
 DTEND;VALUE=DATE:20141212
 SUMMARY:STANDARD | Եվրոպա լիգա | Տ6 | 🏟️ | Feyenoord 🇳
@@ -407,7 +730,7 @@ DESCRIPTION:Սկիզբ: 21:05 (Europe/Madrid) · ՈւԵՖԱ-ի Եվրոպա
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20141211-standard-liege-feyenoord@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20141211T200500Z
 DTEND:20141211T215000Z
 SUMMARY:Standard Liège 0-3 Feyenoord
@@ -415,8 +738,141 @@ DESCRIPTION:ՈւԵՖԱ-ի Եվրոպա լիգա
 LOCATION:Stade Maurice Dufrasne\, Liège
 END:VEVENT
 BEGIN:VEVENT
+UID:bekervanbelgie-20150923-coxyde-standard-liege-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150923
+DTEND;VALUE=DATE:20150924
+SUMMARY:STANDARD | Բելգիայի գավաթ | 6th Round | ✈️ | Coxyd
+ e 🇧🇪
+DESCRIPTION:Սկիզբ: 20:30 (Europe/Madrid) · Բելգիայի գավա
+ թ\nՄարզադաշտ: Henri Houtsaegerstadion\, Koksijde
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20150923-coxyde-standard-liege@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150923T183000Z
+DTEND:20150923T201500Z
+SUMMARY:Coxyde 2-3 Standard Liège
+DESCRIPTION:Բելգիայի գավաթ
+LOCATION:Henri Houtsaegerstadion\, Koksijde
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20151202-standard-liege-sint-truiden-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20151202
+DTEND;VALUE=DATE:20151203
+SUMMARY:STANDARD | Բելգիայի գավաթ | 7th Round | 🏟️ | Sint
+ -Truiden 🇧🇪
+DESCRIPTION:Սկիզբ: 20:30 (Europe/Madrid) · Բելգիայի գավա
+ թ\nՄարզադաշտ: Stade Maurice Dufrasne\, Liège
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20151202-standard-liege-sint-truiden@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20151202T193000Z
+DTEND:20151202T211500Z
+SUMMARY:Standard Liège 2-0 Sint-Truiden
+DESCRIPTION:Բելգիայի գավաթ
+LOCATION:Stade Maurice Dufrasne\, Liège
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20151217-standard-liege-kortrijk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20151217
+DTEND;VALUE=DATE:20151218
+SUMMARY:STANDARD | Բելգիայի գավաթ | Քառորդ եզրափա
+ կիչներ | 🏟️ | Kortrijk 🇧🇪
+DESCRIPTION:Սկիզբ: 20:30 (Europe/Madrid) · Բելգիայի գավա
+ թ\nՄարզադաշտ: Stade Maurice Dufrasne\, Liège
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20151217-standard-liege-kortrijk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20151217T193000Z
+DTEND:20151217T211500Z
+SUMMARY:Standard Liège 2-0 Kortrijk
+DESCRIPTION:Բելգիայի գավաթ
+LOCATION:Stade Maurice Dufrasne\, Liège
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20160120-standard-liege-genk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160120
+DTEND;VALUE=DATE:20160121
+SUMMARY:STANDARD | Բելգիայի գավաթ | First legs | 🏟️ | Gen
+ k 🇧🇪
+DESCRIPTION:Սկիզբ: 20:45 (Europe/Madrid) · Բելգիայի գավա
+ թ\nՄարզադաշտ: Stade Maurice Dufrasne\, Liège
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20160120-standard-liege-genk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160120T194500Z
+DTEND:20160120T213000Z
+SUMMARY:Standard Liège 2-0 Genk
+DESCRIPTION:Բելգիայի գավաթ
+LOCATION:Stade Maurice Dufrasne\, Liège
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20160202-genk-standard-liege-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160202
+DTEND;VALUE=DATE:20160203
+SUMMARY:STANDARD | Բելգիայի գավաթ | Second legs | ✈️ | Gen
+ k 🇧🇪
+DESCRIPTION:Սկիզբ: 20:45 (Europe/Madrid) · Բելգիայի գավա
+ թ\nՄարզադաշտ: Cristal Arena\, Genk
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20160202-genk-standard-liege@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160202T194500Z
+DTEND:20160202T213000Z
+SUMMARY:Genk 1-1 Standard Liège
+DESCRIPTION:Բելգիայի գավաթ
+LOCATION:Cristal Arena\, Genk
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20160320-club-brugge-standard-liege-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160320
+DTEND;VALUE=DATE:20160321
+SUMMARY:STANDARD | Բելգիայի գավաթ | Եզրափակիչ | ✈
+ ️ | Club Brugge 🇧🇪
+DESCRIPTION:Սկիզբ: 16:00 (Europe/Madrid) · Բելգիայի գավա
+ թ\nՄարզադաշտ: King Baudouin Stadium\, Brussels
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20160320-club-brugge-standard-liege@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160320T150000Z
+DTEND:20160320T164500Z
+SUMMARY:Club Brugge 1-2 Standard Liège
+DESCRIPTION:Բելգիայի գավաթ
+LOCATION:King Baudouin Stadium\, Brussels
+END:VEVENT
+BEGIN:VEVENT
+UID:belgiansupercup-20160723-club-brugge-standard-liege-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160723
+DTEND;VALUE=DATE:20160724
+SUMMARY:STANDARD | Բելգիայի սուպերգավաթ | Եզրափակ
+ իչ | ✈️ | Club Brugge 🇧🇪
+DESCRIPTION:Սկիզբ: 20:00 (Europe/Madrid) · Բելգիայի սուպ
+ երգավաթ\nՄարզադաշտ: Jan Breydelstadion\, Bruges
+END:VEVENT
+BEGIN:VEVENT
+UID:belgiansupercup-20160723-club-brugge-standard-liege@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160723T180000Z
+DTEND:20160723T194500Z
+SUMMARY:Club Brugge 2-1 Standard Liège
+DESCRIPTION:Բելգիայի սուպերգավաթ
+LOCATION:Jan Breydelstadion\, Bruges
+END:VEVENT
+BEGIN:VEVENT
 UID:europa-20160915-standard-liege-celta-de-vigo-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20160915
 DTEND;VALUE=DATE:20160916
 SUMMARY:STANDARD | Եվրոպա լիգա | Տ1 | 🏟️ | Celta de Vigo 
@@ -426,7 +882,7 @@ DESCRIPTION:Սկիզբ: 21:05 (Europe/Madrid) · ՈւԵՖԱ-ի Եվրոպա
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20160915-standard-liege-celta-de-vigo@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20160915T190500Z
 DTEND:20160915T205000Z
 SUMMARY:Standard Liège 1-1 Celta de Vigo
@@ -434,8 +890,27 @@ DESCRIPTION:ՈւԵՖԱ-ի Եվրոպա լիգա
 LOCATION:Stade Maurice Dufrasne\, Liège
 END:VEVENT
 BEGIN:VEVENT
+UID:bekervanbelgie-20160921-asv-geel-standard-liege-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160921
+DTEND;VALUE=DATE:20160922
+SUMMARY:STANDARD | Բելգիայի գավաթ | Վեցերորդ փուլ 
+ | ✈️ | ASV Geel 🇧🇪
+DESCRIPTION:Սկիզբ: 20:30 (Europe/Madrid) · Բելգիայի գավա
+ թ\nՄարզադաշտ: De Leunen\, Geel
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20160921-asv-geel-standard-liege@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160921T183000Z
+DTEND:20160921T201500Z
+SUMMARY:ASV Geel 2-1 Standard Liège
+DESCRIPTION:Բելգիայի գավաթ
+LOCATION:De Leunen\, Geel
+END:VEVENT
+BEGIN:VEVENT
 UID:europa-20160929-ajax-standard-liege-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20160929
 DTEND;VALUE=DATE:20160930
 SUMMARY:STANDARD | Եվրոպա լիգա | Տ2 | ✈️ | Ajax 🇳🇱
@@ -444,7 +919,7 @@ DESCRIPTION:Սկիզբ: 19:00 (Europe/Madrid) · ՈւԵՖԱ-ի Եվրոպա
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20160929-ajax-standard-liege@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20160929T170000Z
 DTEND:20160929T184500Z
 SUMMARY:Ajax 1-0 Standard Liège
@@ -453,7 +928,7 @@ LOCATION:Amsterdam Arena\, Amsterdam
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20161020-standard-liege-panathinaikos-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20161020
 DTEND;VALUE=DATE:20161021
 SUMMARY:STANDARD | Եվրոպա լիգա | Տ3 | 🏟️ | Panathinaikos 
@@ -463,7 +938,7 @@ DESCRIPTION:Սկիզբ: 19:00 (Europe/Madrid) · ՈւԵՖԱ-ի Եվրոպա
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20161020-standard-liege-panathinaikos@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20161020T170000Z
 DTEND:20161020T184500Z
 SUMMARY:Standard Liège 2-2 Panathinaikos
@@ -472,7 +947,7 @@ LOCATION:Stade Maurice Dufrasne\, Liège
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20161103-panathinaikos-standard-liege-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20161103
 DTEND;VALUE=DATE:20161104
 SUMMARY:STANDARD | Եվրոպա լիգա | Տ4 | ✈️ | Panathinaikos 
@@ -482,7 +957,7 @@ DESCRIPTION:Սկիզբ: 21:05 (Europe/Madrid) · ՈւԵՖԱ-ի Եվրոպա
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20161103-panathinaikos-standard-liege@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20161103T200500Z
 DTEND:20161103T215000Z
 SUMMARY:Panathinaikos 0-3 Standard Liège
@@ -491,7 +966,7 @@ LOCATION:Leoforos Alexandras Stadium\, Athens
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20161124-celta-de-vigo-standard-liege-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20161124
 DTEND;VALUE=DATE:20161125
 SUMMARY:STANDARD | Եվրոպա լիգա | Տ5 | ✈️ | Celta de Vigo 
@@ -501,7 +976,7 @@ DESCRIPTION:Սկիզբ: 19:00 (Europe/Madrid) · ՈւԵՖԱ-ի Եվրոպա
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20161124-celta-de-vigo-standard-liege@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20161124T180000Z
 DTEND:20161124T194500Z
 SUMMARY:Celta de Vigo 1-1 Standard Liège
@@ -510,7 +985,7 @@ LOCATION:Balaídos\, Vigo
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20161208-standard-liege-ajax-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20161208
 DTEND;VALUE=DATE:20161209
 SUMMARY:STANDARD | Եվրոպա լիգա | Տ6 | 🏟️ | Ajax 🇳🇱
@@ -519,7 +994,7 @@ DESCRIPTION:Սկիզբ: 21:05 (Europe/Madrid) · ՈւԵՖԱ-ի Եվրոպա
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20161208-standard-liege-ajax@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20161208T200500Z
 DTEND:20161208T215000Z
 SUMMARY:Standard Liège 1-1 Ajax
@@ -527,8 +1002,141 @@ DESCRIPTION:ՈւԵՖԱ-ի Եվրոպա լիգա
 LOCATION:Stade Maurice Dufrasne\, Liège
 END:VEVENT
 BEGIN:VEVENT
+UID:bekervanbelgie-20170920-standard-liege-heist-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170920
+DTEND;VALUE=DATE:20170921
+SUMMARY:STANDARD | Բելգիայի գավաթ | Վեցերորդ փուլ 
+ | 🏟️ | Heist 🇧🇪
+DESCRIPTION:Սկիզբ: 20:45 (Europe/Madrid) · Բելգիայի գավա
+ թ\nՄարզադաշտ: Stade Maurice Dufrasne\, Liège
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20170920-standard-liege-heist@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170920T184500Z
+DTEND:20170920T203000Z
+SUMMARY:Standard Liège 4-0 Heist
+DESCRIPTION:Բելգիայի գավաթ
+LOCATION:Stade Maurice Dufrasne\, Liège
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20171129-anderlecht-standard-liege-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20171129
+DTEND;VALUE=DATE:20171130
+SUMMARY:STANDARD | Բելգիայի գավաթ | Յոթերորդ փուլ 
+ | ✈️ | Anderlecht 🇧🇪
+DESCRIPTION:Սկիզբ: 20:45 (Europe/Madrid) · Բելգիայի գավա
+ թ\nՄարզադաշտ: Constant Vanden Stock Stadium\, Brussels
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20171129-anderlecht-standard-liege@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20171129T194500Z
+DTEND:20171129T213000Z
+SUMMARY:Anderlecht 0-1 Standard Liège
+DESCRIPTION:Բելգիայի գավաթ
+LOCATION:Constant Vanden Stock Stadium\, Brussels
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20171212-oostende-standard-liege-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20171212
+DTEND;VALUE=DATE:20171213
+SUMMARY:STANDARD | Բելգիայի գավաթ | Քառորդ եզրափա
+ կիչներ | ✈️ | Oostende 🇧🇪
+DESCRIPTION:Սկիզբ: 20:45 (Europe/Madrid) · Բելգիայի գավա
+ թ\nՄարզադաշտ: Versluys Arena\, Ostend
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20171212-oostende-standard-liege@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20171212T194500Z
+DTEND:20171212T213000Z
+SUMMARY:Oostende 2-3 Standard Liège
+DESCRIPTION:Բելգիայի գավաթ
+LOCATION:Versluys Arena\, Ostend
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20180131-standard-liege-club-brugge-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180131
+DTEND;VALUE=DATE:20180201
+SUMMARY:STANDARD | Բելգիայի գավաթ | First Legs | 🏟️ | Clu
+ b Brugge 🇧🇪
+DESCRIPTION:Սկիզբ: 20:45 (Europe/Madrid) · Բելգիայի գավա
+ թ\nՄարզադաշտ: Stade Maurice Dufrasne\, Liège
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20180131-standard-liege-club-brugge@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20180131T194500Z
+DTEND:20180131T213000Z
+SUMMARY:Standard Liège 4-1 Club Brugge
+DESCRIPTION:Բելգիայի գավաթ
+LOCATION:Stade Maurice Dufrasne\, Liège
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20180208-club-brugge-standard-liege-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180208
+DTEND;VALUE=DATE:20180209
+SUMMARY:STANDARD | Բելգիայի գավաթ | Second Legs | ✈️ | Clu
+ b Brugge 🇧🇪
+DESCRIPTION:Սկիզբ: 20:45 (Europe/Madrid) · Բելգիայի գավա
+ թ\nՄարզադաշտ: Jan Breydel Stadium\, Bruges
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20180208-club-brugge-standard-liege@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20180208T194500Z
+DTEND:20180208T213000Z
+SUMMARY:Club Brugge 3-2 Standard Liège
+DESCRIPTION:Բելգիայի գավաթ
+LOCATION:Jan Breydel Stadium\, Bruges
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20180317-genk-standard-liege-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180317
+DTEND;VALUE=DATE:20180318
+SUMMARY:STANDARD | Բելգիայի գավաթ | Եզրափակիչ | ✈
+ ️ | Genk 🇧🇪
+DESCRIPTION:Սկիզբ: 20:45 (Europe/Madrid) · Բելգիայի գավա
+ թ\nՄարզադաշտ: King Baudouin Stadium\, Brussels
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20180317-genk-standard-liege@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20180317T194500Z
+DTEND:20180317T213000Z
+SUMMARY:Genk 0-1 Standard Liège
+DESCRIPTION:Բելգիայի գավաթ
+LOCATION:King Baudouin Stadium\, Brussels
+END:VEVENT
+BEGIN:VEVENT
+UID:belgiansupercup-20180722-club-brugge-standard-liege-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180722
+DTEND;VALUE=DATE:20180723
+SUMMARY:STANDARD | Բելգիայի սուպերգավաթ | Եզրափակ
+ իչ | ✈️ | Club Brugge 🇧🇪
+DESCRIPTION:Սկիզբ: 20:00 (Europe/Madrid) · Բելգիայի սուպ
+ երգավաթ\nՄարզադաշտ: Jan Breydelstadion\, Bruges
+END:VEVENT
+BEGIN:VEVENT
+UID:belgiansupercup-20180722-club-brugge-standard-liege@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20180722T180000Z
+DTEND:20180722T194500Z
+SUMMARY:Club Brugge 2-1 Standard Liège
+DESCRIPTION:Բելգիայի սուպերգավաթ
+LOCATION:Jan Breydelstadion\, Bruges
+END:VEVENT
+BEGIN:VEVENT
 UID:proleaguebe-20180727-standard-liege-kaa-gent-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20180727
 DTEND;VALUE=DATE:20180728
 SUMMARY:STANDARD | Բելգիայի պրո լիգա | Տ1 | 🏟️ | KAA G
@@ -538,7 +1146,7 @@ DESCRIPTION:Սկիզբ: 20:30 (Europe/Madrid) · Բելգիայի պրո լ
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20180727-standard-liege-kaa-gent@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20180727T183000Z
 DTEND:20180727T201500Z
 SUMMARY:Standard Liège 3-2 KAA Gent
@@ -547,7 +1155,7 @@ LOCATION:Stade Maurice Dufrasne\, Liège
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20180803-waasland-beveren-standard-liege-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20180803
 DTEND;VALUE=DATE:20180804
 SUMMARY:STANDARD | Բելգիայի պրո լիգա | Տ2 | ✈️ | Waasla
@@ -557,7 +1165,7 @@ DESCRIPTION:Սկիզբ: 20:30 (Europe/Madrid) · Բելգիայի պրո լ
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20180803-waasland-beveren-standard-liege@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20180803T183000Z
 DTEND:20180803T201500Z
 SUMMARY:Waasland-Beveren 0-0 Standard Liège
@@ -565,7 +1173,7 @@ DESCRIPTION:Բելգիայի պրո լիգա
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20180811-standard-liege-cercle-brugge-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20180811
 DTEND;VALUE=DATE:20180812
 SUMMARY:STANDARD | Բելգիայի պրո լիգա | Տ3 | 🏟️ | Cercl
@@ -575,7 +1183,7 @@ DESCRIPTION:Սկիզբ: 18:00 (Europe/Madrid) · Բելգիայի պրո լ
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20180811-standard-liege-cercle-brugge@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20180811T160000Z
 DTEND:20180811T174500Z
 SUMMARY:Standard Liège 0-0 Cercle Brugge
@@ -584,7 +1192,7 @@ LOCATION:Stade Maurice Dufrasne\, Liège
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20180818-sporting-lokeren-standard-liege-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20180818
 DTEND;VALUE=DATE:20180819
 SUMMARY:STANDARD | Բելգիայի պրո լիգա | Տ4 | ✈️ | Sporti
@@ -594,7 +1202,7 @@ DESCRIPTION:Սկիզբ: 18:00 (Europe/Madrid) · Բելգիայի պրո լ
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20180818-sporting-lokeren-standard-liege@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20180818T160000Z
 DTEND:20180818T174500Z
 SUMMARY:Sporting Lokeren 0-3 Standard Liège
@@ -602,7 +1210,7 @@ DESCRIPTION:Բելգիայի պրո լիգա
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20180825-standard-liege-sint-truidense-vv-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20180825
 DTEND;VALUE=DATE:20180826
 SUMMARY:STANDARD | Բելգիայի պրո լիգա | Տ5 | 🏟️ | Sint-
@@ -612,7 +1220,7 @@ DESCRIPTION:Սկիզբ: 18:00 (Europe/Madrid) · Բելգիայի պրո լ
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20180825-standard-liege-sint-truidense-vv@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20180825T160000Z
 DTEND:20180825T174500Z
 SUMMARY:Standard Liège 3-2 Sint-Truidense VV
@@ -621,7 +1229,7 @@ LOCATION:Stade Maurice Dufrasne\, Liège
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20180901-kas-eupen-standard-liege-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20180901
 DTEND;VALUE=DATE:20180902
 SUMMARY:STANDARD | Բելգիայի պրո լիգա | Տ6 | ✈️ | KAS Eu
@@ -631,7 +1239,7 @@ DESCRIPTION:Սկիզբ: 18:00 (Europe/Madrid) · Բելգիայի պրո լ
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20180901-kas-eupen-standard-liege@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20180901T160000Z
 DTEND:20180901T174500Z
 SUMMARY:KAS Eupen 2-1 Standard Liège
@@ -639,7 +1247,7 @@ DESCRIPTION:Բելգիայի պրո լիգա
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20180915-standard-liege-sporting-charleroi-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20180915
 DTEND;VALUE=DATE:20180916
 SUMMARY:STANDARD | Բելգիայի պրո լիգա | Տ7 | 🏟️ | Sport
@@ -649,7 +1257,7 @@ DESCRIPTION:Սկիզբ: 18:00 (Europe/Madrid) · Բելգիայի պրո լ
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20180915-standard-liege-sporting-charleroi@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20180915T160000Z
 DTEND:20180915T174500Z
 SUMMARY:Standard Liège 0-0 Sporting Charleroi
@@ -658,7 +1266,7 @@ LOCATION:Stade Maurice Dufrasne\, Liège
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20180920-sevilla-fc-standard-liege-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20180920
 DTEND;VALUE=DATE:20180921
 SUMMARY:STANDARD | Եվրոպա լիգա | Տ1 | ✈️ | Sevilla FC
@@ -667,7 +1275,7 @@ DESCRIPTION:Սկիզբ: 18:55 (Europe/Madrid) · ՈւԵՖԱ-ի Եվրոպա
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20180920-sevilla-fc-standard-liege@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20180920T165500Z
 DTEND:20180920T184000Z
 SUMMARY:Sevilla FC 5-1 Standard Liège
@@ -676,7 +1284,7 @@ LOCATION:Estadio Ramón Sánchez Pizjuán\, Seville
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20180923-anderlecht-standard-liege-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20180923
 DTEND;VALUE=DATE:20180924
 SUMMARY:STANDARD | Բելգիայի պրո լիգա | Տ8 | ✈️ | Anderl
@@ -686,7 +1294,7 @@ DESCRIPTION:Սկիզբ: 18:00 (Europe/Madrid) · Բելգիայի պրո լ
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20180923-anderlecht-standard-liege@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20180923T160000Z
 DTEND:20180923T174500Z
 SUMMARY:Anderlecht 2-1 Standard Liège
@@ -695,7 +1303,7 @@ LOCATION:Lotto Park\, Anderlecht
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20180930-kv-oostende-standard-liege-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20180930
 DTEND;VALUE=DATE:20181001
 SUMMARY:STANDARD | Բելգիայի պրո լիգա | Տ9 | ✈️ | KV Oos
@@ -705,7 +1313,7 @@ DESCRIPTION:Սկիզբ: 18:00 (Europe/Madrid) · Բելգիայի պրո լ
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20180930-kv-oostende-standard-liege@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20180930T160000Z
 DTEND:20180930T174500Z
 SUMMARY:KV Oostende 1-3 Standard Liège
@@ -713,7 +1321,7 @@ DESCRIPTION:Բելգիայի պրո լիգա
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20181004-standard-liege-akhisarspor-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20181004
 DTEND;VALUE=DATE:20181005
 SUMMARY:STANDARD | Եվրոպա լիգա | Տ2 | 🏟️ | Akhisarspor
@@ -722,7 +1330,7 @@ DESCRIPTION:Սկիզբ: 21:00 (Europe/Madrid) · ՈւԵՖԱ-ի Եվրոպա
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20181004-standard-liege-akhisarspor@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20181004T190000Z
 DTEND:20181004T204500Z
 SUMMARY:Standard Liège 2-1 Akhisarspor
@@ -731,7 +1339,7 @@ LOCATION:Stade Maurice Dufrasne\, Liège
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20181007-standard-liege-club-brugge-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20181007
 DTEND;VALUE=DATE:20181008
 SUMMARY:STANDARD | Բելգիայի պրո լիգա | Տ10 | 🏟️ | Club
@@ -741,7 +1349,7 @@ DESCRIPTION:Սկիզբ: 18:00 (Europe/Madrid) · Բելգիայի պրո լ
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20181007-standard-liege-club-brugge@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20181007T160000Z
 DTEND:20181007T174500Z
 SUMMARY:Standard Liège 3-1 Club Brugge
@@ -750,7 +1358,7 @@ LOCATION:Stade Maurice Dufrasne\, Liège
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20181020-royal-excel-mouscron-standard-liege-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20181020
 DTEND;VALUE=DATE:20181021
 SUMMARY:STANDARD | Բելգիայի պրո լիգա | Տ11 | ✈️ | Royal
@@ -760,7 +1368,7 @@ DESCRIPTION:Սկիզբ: 18:00 (Europe/Madrid) · Բելգիայի պրո լ
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20181020-royal-excel-mouscron-standard-liege@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20181020T160000Z
 DTEND:20181020T174500Z
 SUMMARY:Royal Excel Mouscron 0-0 Standard Liège
@@ -768,7 +1376,7 @@ DESCRIPTION:Բելգիայի պրո լիգա
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20181025-standard-liege-krasnodar-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20181025
 DTEND;VALUE=DATE:20181026
 SUMMARY:STANDARD | Եվրոպա լիգա | Տ3 | 🏟️ | Krasnodar
@@ -777,7 +1385,7 @@ DESCRIPTION:Սկիզբ: 21:00 (Europe/Madrid) · ՈւԵՖԱ-ի Եվրոպա
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20181025-standard-liege-krasnodar@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20181025T190000Z
 DTEND:20181025T204500Z
 SUMMARY:Standard Liège 2-1 Krasnodar
@@ -786,7 +1394,7 @@ LOCATION:Stade Maurice Dufrasne\, Liège
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20181028-standard-liege-genk-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20181028
 DTEND;VALUE=DATE:20181029
 SUMMARY:STANDARD | Բելգիայի պրո լիգա | Տ12 | 🏟️ | Genk
@@ -796,7 +1404,7 @@ DESCRIPTION:Սկիզբ: 14:30 (Europe/Madrid) · Բելգիայի պրո լ
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20181028-standard-liege-genk@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20181028T133000Z
 DTEND:20181028T151500Z
 SUMMARY:Standard Liège 1-1 Genk
@@ -805,7 +1413,7 @@ LOCATION:Stade Maurice Dufrasne\, Liège
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20181101-zulte-waregem-standard-liege-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20181101
 DTEND;VALUE=DATE:20181102
 SUMMARY:STANDARD | Բելգիայի պրո լիգա | Տ13 | ✈️ | Zulte
@@ -815,7 +1423,7 @@ DESCRIPTION:Սկիզբ: 18:00 (Europe/Madrid) · Բելգիայի պրո լ
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20181101-zulte-waregem-standard-liege@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20181101T170000Z
 DTEND:20181101T184500Z
 SUMMARY:Zulte Waregem 3-1 Standard Liège
@@ -824,7 +1432,7 @@ LOCATION:Elindus Arena\, Waregem
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20181104-standard-liege-royal-antwerp-fc-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20181104
 DTEND;VALUE=DATE:20181105
 SUMMARY:STANDARD | Բելգիայի պրո լիգա | Տ14 | 🏟️ | Roya
@@ -834,7 +1442,7 @@ DESCRIPTION:Սկիզբ: 14:30 (Europe/Madrid) · Բելգիայի պրո լ
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20181104-standard-liege-royal-antwerp-fc@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20181104T133000Z
 DTEND:20181104T151500Z
 SUMMARY:Standard Liège 0-2 Royal Antwerp FC
@@ -843,7 +1451,7 @@ LOCATION:Stade Maurice Dufrasne\, Liège
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20181108-krasnodar-standard-liege-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20181108
 DTEND;VALUE=DATE:20181109
 SUMMARY:STANDARD | Եվրոպա լիգա | Տ4 | ✈️ | Krasnodar
@@ -852,7 +1460,7 @@ DESCRIPTION:Սկիզբ: 16:55 (Europe/Madrid) · ՈւԵՖԱ-ի Եվրոպա
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20181108-krasnodar-standard-liege@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20181108T155500Z
 DTEND:20181108T174000Z
 SUMMARY:Krasnodar 2-1 Standard Liège
@@ -861,7 +1469,7 @@ LOCATION:Krasnodar Stadium\, Krasnodar
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20181111-kortrijk-standard-liege-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20181111
 DTEND;VALUE=DATE:20181112
 SUMMARY:STANDARD | Բելգիայի պրո լիգա | Տ15 | ✈️ | Kortr
@@ -871,7 +1479,7 @@ DESCRIPTION:Սկիզբ: 18:00 (Europe/Madrid) · Բելգիայի պրո լ
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20181111-kortrijk-standard-liege@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20181111T170000Z
 DTEND:20181111T184500Z
 SUMMARY:Kortrijk 0-2 Standard Liège
@@ -880,7 +1488,7 @@ LOCATION:Guldensporenstadion\, Kortrijk
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20181124-standard-liege-kas-eupen-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20181124
 DTEND;VALUE=DATE:20181125
 SUMMARY:STANDARD | Բելգիայի պրո լիգա | Տ16 | 🏟️ | KAS 
@@ -890,7 +1498,7 @@ DESCRIPTION:Սկիզբ: 18:00 (Europe/Madrid) · Բելգիայի պրո լ
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20181124-standard-liege-kas-eupen@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20181124T170000Z
 DTEND:20181124T184500Z
 SUMMARY:Standard Liège 3-0 KAS Eupen
@@ -899,7 +1507,7 @@ LOCATION:Stade Maurice Dufrasne\, Liège
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20181129-standard-liege-sevilla-fc-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20181129
 DTEND;VALUE=DATE:20181130
 SUMMARY:STANDARD | Եվրոպա լիգա | Տ5 | 🏟️ | Sevilla FC
@@ -908,7 +1516,7 @@ DESCRIPTION:Սկիզբ: 21:00 (Europe/Madrid) · ՈւԵՖԱ-ի Եվրոպա
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20181129-standard-liege-sevilla-fc@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20181129T200000Z
 DTEND:20181129T214500Z
 SUMMARY:Standard Liège 1-0 Sevilla FC
@@ -917,7 +1525,7 @@ LOCATION:Stade Maurice Dufrasne\, Liège
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20181202-club-brugge-standard-liege-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20181202
 DTEND;VALUE=DATE:20181203
 SUMMARY:STANDARD | Բելգիայի պրո լիգա | Տ17 | ✈️ | Club 
@@ -927,7 +1535,7 @@ DESCRIPTION:Սկիզբ: 14:30 (Europe/Madrid) · Բելգիայի պրո լ
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20181202-club-brugge-standard-liege@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20181202T133000Z
 DTEND:20181202T151500Z
 SUMMARY:Club Brugge 3-0 Standard Liège
@@ -936,7 +1544,7 @@ LOCATION:Jan Breydel Stadium\, Bruges
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20181208-sint-truidense-vv-standard-liege-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20181208
 DTEND;VALUE=DATE:20181209
 SUMMARY:STANDARD | Բելգիայի պրո լիգա | Տ18 | ✈️ | Sint-
@@ -946,7 +1554,7 @@ DESCRIPTION:Սկիզբ: 20:30 (Europe/Madrid) · Բելգիայի պրո լ
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20181208-sint-truidense-vv-standard-liege@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20181208T193000Z
 DTEND:20181208T211500Z
 SUMMARY:Sint-Truidense VV 1-1 Standard Liège
@@ -954,7 +1562,7 @@ DESCRIPTION:Բելգիայի պրո լիգա
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20181213-akhisarspor-standard-liege-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20181213
 DTEND;VALUE=DATE:20181214
 SUMMARY:STANDARD | Եվրոպա լիգա | Տ6 | ✈️ | Akhisarspor
@@ -963,7 +1571,7 @@ DESCRIPTION:Սկիզբ: 16:55 (Europe/Madrid) · ՈւԵՖԱ-ի Եվրոպա
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20181213-akhisarspor-standard-liege@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20181213T155500Z
 DTEND:20181213T174000Z
 SUMMARY:Akhisarspor 0-0 Standard Liège
@@ -972,7 +1580,7 @@ LOCATION:Spor Toto Akhisar Stadium\, Akhisar
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20181216-standard-liege-zulte-waregem-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20181216
 DTEND;VALUE=DATE:20181217
 SUMMARY:STANDARD | Բելգիայի պրո լիգա | Տ19 | 🏟️ | Zult
@@ -982,7 +1590,7 @@ DESCRIPTION:Սկիզբ: 20:00 (Europe/Madrid) · Բելգիայի պրո լ
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20181216-standard-liege-zulte-waregem@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20181216T190000Z
 DTEND:20181216T204500Z
 SUMMARY:Standard Liège 4-1 Zulte Waregem
@@ -991,7 +1599,7 @@ LOCATION:Stade Maurice Dufrasne\, Liège
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20181222-standard-liege-kv-oostende-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20181222
 DTEND;VALUE=DATE:20181223
 SUMMARY:STANDARD | Բելգիայի պրո լիգա | Տ20 | 🏟️ | KV O
@@ -1001,7 +1609,7 @@ DESCRIPTION:Սկիզբ: 20:30 (Europe/Madrid) · Բելգիայի պրո լ
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20181222-standard-liege-kv-oostende@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20181222T193000Z
 DTEND:20181222T211500Z
 SUMMARY:Standard Liège 3-1 KV Oostende
@@ -1010,7 +1618,7 @@ LOCATION:Stade Maurice Dufrasne\, Liège
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20181226-sporting-charleroi-standard-liege-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20181226
 DTEND;VALUE=DATE:20181227
 SUMMARY:STANDARD | Բելգիայի պրո լիգա | Տ21 | ✈️ | Sport
@@ -1020,7 +1628,7 @@ DESCRIPTION:Սկիզբ: 18:00 (Europe/Madrid) · Բելգիայի պրո լ
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20181226-sporting-charleroi-standard-liege@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20181226T170000Z
 DTEND:20181226T184500Z
 SUMMARY:Sporting Charleroi 0-1 Standard Liège
@@ -1028,7 +1636,7 @@ DESCRIPTION:Բելգիայի պրո լիգա
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20190119-standard-liege-kortrijk-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20190119
 DTEND;VALUE=DATE:20190120
 SUMMARY:STANDARD | Բելգիայի պրո լիգա | Տ22 | 🏟️ | Kort
@@ -1038,7 +1646,7 @@ DESCRIPTION:Սկիզբ: 18:00 (Europe/Madrid) · Բելգիայի պրո լ
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20190119-standard-liege-kortrijk@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20190119T170000Z
 DTEND:20190119T184500Z
 SUMMARY:Standard Liège 2-1 Kortrijk
@@ -1047,7 +1655,7 @@ LOCATION:Stade Maurice Dufrasne\, Liège
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20190125-royal-antwerp-fc-standard-liege-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20190125
 DTEND;VALUE=DATE:20190126
 SUMMARY:STANDARD | Բելգիայի պրո լիգա | Տ23 | ✈️ | Royal
@@ -1057,7 +1665,7 @@ DESCRIPTION:Սկիզբ: 20:30 (Europe/Madrid) · Բելգիայի պրո լ
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20190125-royal-antwerp-fc-standard-liege@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20190125T193000Z
 DTEND:20190125T211500Z
 SUMMARY:Royal Antwerp FC 1-1 Standard Liège
@@ -1065,7 +1673,7 @@ DESCRIPTION:Բելգիայի պրո լիգա
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20190203-standard-liege-anderlecht-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20190203
 DTEND;VALUE=DATE:20190204
 SUMMARY:STANDARD | Բելգիայի պրո լիգա | Տ24 | 🏟️ | Ande
@@ -1075,7 +1683,7 @@ DESCRIPTION:Սկիզբ: 18:00 (Europe/Madrid) · Բելգիայի պրո լ
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20190203-standard-liege-anderlecht@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20190203T170000Z
 DTEND:20190203T184500Z
 SUMMARY:Standard Liège 2-1 Anderlecht
@@ -1084,7 +1692,7 @@ LOCATION:Stade Maurice Dufrasne\, Liège
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20190208-genk-standard-liege-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20190208
 DTEND;VALUE=DATE:20190209
 SUMMARY:STANDARD | Բելգիայի պրո լիգա | Տ25 | ✈️ | Genk 
@@ -1094,7 +1702,7 @@ DESCRIPTION:Սկիզբ: 20:30 (Europe/Madrid) · Բելգիայի պրո լ
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20190208-genk-standard-liege@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20190208T193000Z
 DTEND:20190208T211500Z
 SUMMARY:Genk 2-0 Standard Liège
@@ -1103,7 +1711,7 @@ LOCATION:Cegeka Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20190215-standard-liege-sporting-lokeren-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20190215
 DTEND;VALUE=DATE:20190216
 SUMMARY:STANDARD | Բելգիայի պրո լիգա | Տ26 | 🏟️ | Spor
@@ -1113,7 +1721,7 @@ DESCRIPTION:Սկիզբ: 20:30 (Europe/Madrid) · Բելգիայի պրո լ
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20190215-standard-liege-sporting-lokeren@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20190215T193000Z
 DTEND:20190215T211500Z
 SUMMARY:Standard Liège 3-1 Sporting Lokeren
@@ -1122,7 +1730,7 @@ LOCATION:Stade Maurice Dufrasne\, Liège
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20190222-kaa-gent-standard-liege-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20190222
 DTEND;VALUE=DATE:20190223
 SUMMARY:STANDARD | Բելգիայի պրո լիգա | Տ27 | ✈️ | KAA G
@@ -1132,7 +1740,7 @@ DESCRIPTION:Սկիզբ: 20:30 (Europe/Madrid) · Բելգիայի պրո լ
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20190222-kaa-gent-standard-liege@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20190222T193000Z
 DTEND:20190222T211500Z
 SUMMARY:KAA Gent 2-1 Standard Liège
@@ -1140,7 +1748,7 @@ DESCRIPTION:Բելգիայի պրո լիգա
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20190301-standard-liege-royal-excel-mouscron-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20190301
 DTEND;VALUE=DATE:20190302
 SUMMARY:STANDARD | Բելգիայի պրո լիգա | Տ28 | 🏟️ | Roya
@@ -1150,7 +1758,7 @@ DESCRIPTION:Սկիզբ: 20:30 (Europe/Madrid) · Բելգիայի պրո լ
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20190301-standard-liege-royal-excel-mouscron@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20190301T193000Z
 DTEND:20190301T211500Z
 SUMMARY:Standard Liège 1-1 Royal Excel Mouscron
@@ -1159,7 +1767,7 @@ LOCATION:Stade Maurice Dufrasne\, Liège
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20190310-cercle-brugge-standard-liege-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20190310
 DTEND;VALUE=DATE:20190311
 SUMMARY:STANDARD | Բելգիայի պրո լիգա | Տ29 | ✈️ | Cercl
@@ -1169,7 +1777,7 @@ DESCRIPTION:Սկիզբ: 18:00 (Europe/Madrid) · Բելգիայի պրո լ
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20190310-cercle-brugge-standard-liege@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20190310T170000Z
 DTEND:20190310T184500Z
 SUMMARY:Cercle Brugge 1-2 Standard Liège
@@ -1178,7 +1786,7 @@ LOCATION:Jan Breydel Stadium\, Bruges
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20190317-standard-liege-waasland-beveren-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20190317
 DTEND;VALUE=DATE:20190318
 SUMMARY:STANDARD | Բելգիայի պրո լիգա | Տ30 | 🏟️ | Waas
@@ -1188,7 +1796,7 @@ DESCRIPTION:Սկիզբ: 18:00 (Europe/Madrid) · Բելգիայի պրո լ
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20190317-standard-liege-waasland-beveren@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20190317T170000Z
 DTEND:20190317T184500Z
 SUMMARY:Standard Liège 4-3 Waasland-Beveren
@@ -1197,7 +1805,7 @@ LOCATION:Stade Maurice Dufrasne\, Liège
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20190329-standard-liege-royal-antwerp-fc-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20190329
 DTEND;VALUE=DATE:20190330
 SUMMARY:STANDARD | Բելգիայի պրո լիգա | Տ1 | 🏟️ | Royal
@@ -1207,7 +1815,7 @@ DESCRIPTION:Սկիզբ: 20:30 (Europe/Madrid) · Բելգիայի պրո լ
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20190329-standard-liege-royal-antwerp-fc@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20190329T193000Z
 DTEND:20190329T211500Z
 SUMMARY:Standard Liège 3-1 Royal Antwerp FC
@@ -1216,7 +1824,7 @@ LOCATION:Stade Maurice Dufrasne\, Liège
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20190403-kaa-gent-standard-liege-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20190403
 DTEND;VALUE=DATE:20190404
 SUMMARY:STANDARD | Բելգիայի պրո լիգա | Տ2 | ✈️ | KAA Ge
@@ -1226,7 +1834,7 @@ DESCRIPTION:Սկիզբ: 20:30 (Europe/Madrid) · Բելգիայի պրո լ
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20190403-kaa-gent-standard-liege@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20190403T183000Z
 DTEND:20190403T201500Z
 SUMMARY:KAA Gent 1-2 Standard Liège
@@ -1234,7 +1842,7 @@ DESCRIPTION:Բելգիայի պրո լիգա
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20190408-club-brugge-standard-liege-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20190408
 DTEND;VALUE=DATE:20190409
 SUMMARY:STANDARD | Բելգիայի պրո լիգա | Տ3 | ✈️ | Club B
@@ -1244,7 +1852,7 @@ DESCRIPTION:Սկիզբ: 20:30 (Europe/Madrid) · Բելգիայի պրո լ
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20190408-club-brugge-standard-liege@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20190408T183000Z
 DTEND:20190408T201500Z
 SUMMARY:Club Brugge 4-0 Standard Liège
@@ -1253,7 +1861,7 @@ LOCATION:Jan Breydel Stadium\, Bruges
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20190412-standard-liege-anderlecht-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20190412
 DTEND;VALUE=DATE:20190413
 SUMMARY:STANDARD | Բելգիայի պրո լիգա | Տ4 | 🏟️ | Ander
@@ -1263,7 +1871,7 @@ DESCRIPTION:Սկիզբ: 20:30 (Europe/Madrid) · Բելգիայի պրո լ
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20190412-standard-liege-anderlecht@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20190412T183000Z
 DTEND:20190412T201500Z
 SUMMARY:Standard Liège 5-0 Anderlecht
@@ -1272,7 +1880,7 @@ LOCATION:Stade Maurice Dufrasne\, Liège
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20190419-standard-liege-genk-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20190419
 DTEND;VALUE=DATE:20190420
 SUMMARY:STANDARD | Բելգիայի պրո լիգա | Տ5 | 🏟️ | Genk 
@@ -1282,7 +1890,7 @@ DESCRIPTION:Սկիզբ: 20:30 (Europe/Madrid) · Բելգիայի պրո լ
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20190419-standard-liege-genk@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20190419T183000Z
 DTEND:20190419T201500Z
 SUMMARY:Standard Liège 1-3 Genk
@@ -1291,7 +1899,7 @@ LOCATION:Stade Maurice Dufrasne\, Liège
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20190426-royal-antwerp-fc-standard-liege-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20190426
 DTEND;VALUE=DATE:20190427
 SUMMARY:STANDARD | Բելգիայի պրո լիգա | Տ6 | ✈️ | Royal 
@@ -1301,7 +1909,7 @@ DESCRIPTION:Սկիզբ: 20:30 (Europe/Madrid) · Բելգիայի պրո լ
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20190426-royal-antwerp-fc-standard-liege@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20190426T183000Z
 DTEND:20190426T201500Z
 SUMMARY:Royal Antwerp FC 2-1 Standard Liège
@@ -1309,7 +1917,7 @@ DESCRIPTION:Բելգիայի պրո լիգա
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20190505-anderlecht-standard-liege-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20190505
 DTEND;VALUE=DATE:20190506
 SUMMARY:STANDARD | Բելգիայի պրո լիգա | Տ7 | ✈️ | Anderl
@@ -1319,7 +1927,7 @@ DESCRIPTION:Սկիզբ: 14:30 (Europe/Madrid) · Բելգիայի պրո լ
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20190505-anderlecht-standard-liege@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20190505T123000Z
 DTEND:20190505T141500Z
 SUMMARY:Anderlecht 2-1 Standard Liège
@@ -1328,7 +1936,7 @@ LOCATION:Lotto Park\, Anderlecht
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20190510-standard-liege-kaa-gent-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20190510
 DTEND;VALUE=DATE:20190511
 SUMMARY:STANDARD | Բելգիայի պրո լիգա | Տ8 | 🏟️ | KAA G
@@ -1338,7 +1946,7 @@ DESCRIPTION:Սկիզբ: 20:30 (Europe/Madrid) · Բելգիայի պրո լ
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20190510-standard-liege-kaa-gent@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20190510T183000Z
 DTEND:20190510T201500Z
 SUMMARY:Standard Liège 2-3 KAA Gent
@@ -1347,7 +1955,7 @@ LOCATION:Stade Maurice Dufrasne\, Liège
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20190516-standard-liege-club-brugge-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20190516
 DTEND;VALUE=DATE:20190517
 SUMMARY:STANDARD | Բելգիայի պրո լիգա | Տ9 | 🏟️ | Club 
@@ -1357,7 +1965,7 @@ DESCRIPTION:Սկիզբ: 20:30 (Europe/Madrid) · Բելգիայի պրո լ
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20190516-standard-liege-club-brugge@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20190516T183000Z
 DTEND:20190516T201500Z
 SUMMARY:Standard Liège 2-0 Club Brugge
@@ -1366,7 +1974,7 @@ LOCATION:Stade Maurice Dufrasne\, Liège
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20190519-genk-standard-liege-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20190519
 DTEND;VALUE=DATE:20190520
 SUMMARY:STANDARD | Բելգիայի պրո լիգա | Տ10 | ✈️ | Genk 
@@ -1376,7 +1984,7 @@ DESCRIPTION:Սկիզբ: 18:00 (Europe/Madrid) · Բելգիայի պրո լ
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20190519-genk-standard-liege@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20190519T160000Z
 DTEND:20190519T174500Z
 SUMMARY:Genk 0-0 Standard Liège
@@ -1385,7 +1993,7 @@ LOCATION:Cegeka Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20190727-cercle-brugge-standard-liege-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20190727
 DTEND;VALUE=DATE:20190728
 SUMMARY:STANDARD | Բելգիայի պրո լիգա | Տ1 | ✈️ | Cercle
@@ -1395,7 +2003,7 @@ DESCRIPTION:Սկիզբ: 18:00 (Europe/Madrid) · Բելգիայի պրո լ
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20190727-cercle-brugge-standard-liege@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20190727T160000Z
 DTEND:20190727T174500Z
 SUMMARY:Cercle Brugge 0-2 Standard Liège
@@ -1404,7 +2012,7 @@ LOCATION:Jan Breydel Stadium\, Bruges
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20190803-standard-liege-zulte-waregem-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20190803
 DTEND;VALUE=DATE:20190804
 SUMMARY:STANDARD | Բելգիայի պրո լիգա | Տ2 | 🏟️ | Zulte
@@ -1414,7 +2022,7 @@ DESCRIPTION:Սկիզբ: 18:00 (Europe/Madrid) · Բելգիայի պրո լ
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20190803-standard-liege-zulte-waregem@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20190803T160000Z
 DTEND:20190803T174500Z
 SUMMARY:Standard Liège 4-0 Zulte Waregem
@@ -1423,7 +2031,7 @@ LOCATION:Stade Maurice Dufrasne\, Liège
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20190811-sint-truidense-vv-standard-liege-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20190811
 DTEND;VALUE=DATE:20190812
 SUMMARY:STANDARD | Բելգիայի պրո լիգա | Տ3 | ✈️ | Sint-T
@@ -1433,7 +2041,7 @@ DESCRIPTION:Սկիզբ: 14:30 (Europe/Madrid) · Բելգիայի պրո լ
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20190811-sint-truidense-vv-standard-liege@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20190811T123000Z
 DTEND:20190811T141500Z
 SUMMARY:Sint-Truidense VV 2-1 Standard Liège
@@ -1441,7 +2049,7 @@ DESCRIPTION:Բելգիայի պրո լիգա
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20190818-standard-liege-royal-excel-mouscron-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20190818
 DTEND;VALUE=DATE:20190819
 SUMMARY:STANDARD | Բելգիայի պրո լիգա | Տ4 | 🏟️ | Royal
@@ -1451,7 +2059,7 @@ DESCRIPTION:Սկիզբ: 14:30 (Europe/Madrid) · Բելգիայի պրո լ
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20190818-standard-liege-royal-excel-mouscron@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20190818T123000Z
 DTEND:20190818T141500Z
 SUMMARY:Standard Liège 4-1 Royal Excel Mouscron
@@ -1460,7 +2068,7 @@ LOCATION:Stade Maurice Dufrasne\, Liège
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20190825-standard-liege-kortrijk-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20190825
 DTEND;VALUE=DATE:20190826
 SUMMARY:STANDARD | Բելգիայի պրո լիգա | Տ5 | 🏟️ | Kortr
@@ -1470,7 +2078,7 @@ DESCRIPTION:Սկիզբ: 18:00 (Europe/Madrid) · Բելգիայի պրո լ
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20190825-standard-liege-kortrijk@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20190825T160000Z
 DTEND:20190825T174500Z
 SUMMARY:Standard Liège 2-1 Kortrijk
@@ -1479,7 +2087,7 @@ LOCATION:Stade Maurice Dufrasne\, Liège
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20190901-anderlecht-standard-liege-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20190901
 DTEND;VALUE=DATE:20190902
 SUMMARY:STANDARD | Բելգիայի պրո լիգա | Տ6 | ✈️ | Anderl
@@ -1489,7 +2097,7 @@ DESCRIPTION:Սկիզբ: 18:00 (Europe/Madrid) · Բելգիայի պրո լ
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20190901-anderlecht-standard-liege@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20190901T160000Z
 DTEND:20190901T174500Z
 SUMMARY:Anderlecht 1-0 Standard Liège
@@ -1498,7 +2106,7 @@ LOCATION:Lotto Park\, Anderlecht
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20190914-kv-oostende-standard-liege-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20190914
 DTEND;VALUE=DATE:20190915
 SUMMARY:STANDARD | Բելգիայի պրո լիգա | Տ7 | ✈️ | KV Oos
@@ -1508,7 +2116,7 @@ DESCRIPTION:Սկիզբ: 18:00 (Europe/Madrid) · Բելգիայի պրո լ
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20190914-kv-oostende-standard-liege@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20190914T160000Z
 DTEND:20190914T174500Z
 SUMMARY:KV Oostende 1-4 Standard Liège
@@ -1516,7 +2124,7 @@ DESCRIPTION:Բելգիայի պրո լիգա
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20190919-standard-liege-vitoria-guimaraes-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20190919
 DTEND;VALUE=DATE:20190920
 SUMMARY:STANDARD | Եվրոպա լիգա | Տ1 | 🏟️ | Vitória Guimar
@@ -1526,7 +2134,7 @@ DESCRIPTION:Սկիզբ: 18:55 (Europe/Madrid) · ՈւԵՖԱ-ի Եվրոպա
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20190919-standard-liege-vitoria-guimaraes@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20190919T165500Z
 DTEND:20190919T184000Z
 SUMMARY:Standard Liège 2-0 Vitória Guimarães
@@ -1535,7 +2143,7 @@ LOCATION:Stade Maurice Dufrasne\, Liège
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20190922-standard-liege-kas-eupen-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20190922
 DTEND;VALUE=DATE:20190923
 SUMMARY:STANDARD | Բելգիայի պրո լիգա | Տ8 | 🏟️ | KAS E
@@ -1545,7 +2153,7 @@ DESCRIPTION:Սկիզբ: 14:30 (Europe/Madrid) · Բելգիայի պրո լ
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20190922-standard-liege-kas-eupen@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20190922T123000Z
 DTEND:20190922T141500Z
 SUMMARY:Standard Liège 3-0 KAS Eupen
@@ -1553,8 +2161,27 @@ DESCRIPTION:Բելգիայի պրո լիգա
 LOCATION:Stade Maurice Dufrasne\, Liège
 END:VEVENT
 BEGIN:VEVENT
+UID:bekervanbelgie-20190926-standard-liege-lommel-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190926
+DTEND;VALUE=DATE:20190927
+SUMMARY:STANDARD | Բելգիայի գավաթ | Վեցերորդ փուլ 
+ | 🏟️ | Lommel 🇧🇪
+DESCRIPTION:Սկիզբ: 20:30 (Europe/Madrid) · Բելգիայի գավա
+ թ\nՄարզադաշտ: Stade Maurice Dufrasne\, Liège
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20190926-standard-liege-lommel@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190926T183000Z
+DTEND:20190926T201500Z
+SUMMARY:Standard Liège 2-1 Lommel
+DESCRIPTION:Բելգիայի գավաթ
+LOCATION:Stade Maurice Dufrasne\, Liège
+END:VEVENT
+BEGIN:VEVENT
 UID:proleaguebe-20190929-standard-liege-sporting-charleroi-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20190929
 DTEND;VALUE=DATE:20190930
 SUMMARY:STANDARD | Բելգիայի պրո լիգա | Տ9 | 🏟️ | Sport
@@ -1564,7 +2191,7 @@ DESCRIPTION:Սկիզբ: 18:00 (Europe/Madrid) · Բելգիայի պրո լ
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20190929-standard-liege-sporting-charleroi@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20190929T160000Z
 DTEND:20190929T174500Z
 SUMMARY:Standard Liège 1-1 Sporting Charleroi
@@ -1573,7 +2200,7 @@ LOCATION:Stade Maurice Dufrasne\, Liège
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20191003-arsenal-standard-liege-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20191003
 DTEND;VALUE=DATE:20191004
 SUMMARY:STANDARD | Եվրոպա լիգա | Տ2 | ✈️ | Arsenal 🇬🇧
@@ -1582,7 +2209,7 @@ DESCRIPTION:Սկիզբ: 22:00 (Europe/Madrid) · ՈւԵՖԱ-ի Եվրոպա
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20191003-arsenal-standard-liege@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20191003T200000Z
 DTEND:20191003T214500Z
 SUMMARY:Arsenal 4-0 Standard Liège
@@ -1591,7 +2218,7 @@ LOCATION:Emirates Stadium\, London
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20191006-royal-antwerp-fc-standard-liege-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20191006
 DTEND;VALUE=DATE:20191007
 SUMMARY:STANDARD | Բելգիայի պրո լիգա | Տ10 | ✈️ | Royal
@@ -1601,7 +2228,7 @@ DESCRIPTION:Սկիզբ: 18:00 (Europe/Madrid) · Բելգիայի պրո լ
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20191006-royal-antwerp-fc-standard-liege@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20191006T160000Z
 DTEND:20191006T174500Z
 SUMMARY:Royal Antwerp FC 2-2 Standard Liège
@@ -1609,7 +2236,7 @@ DESCRIPTION:Բելգիայի պրո լիգա
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20191019-standard-liege-genk-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20191019
 DTEND;VALUE=DATE:20191020
 SUMMARY:STANDARD | Բելգիայի պրո լիգա | Տ11 | 🏟️ | Genk
@@ -1619,7 +2246,7 @@ DESCRIPTION:Սկիզբ: 18:00 (Europe/Madrid) · Բելգիայի պրո լ
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20191019-standard-liege-genk@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20191019T160000Z
 DTEND:20191019T174500Z
 SUMMARY:Standard Liège 1-0 Genk
@@ -1628,7 +2255,7 @@ LOCATION:Stade Maurice Dufrasne\, Liège
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20191024-eintracht-frankfurt-standard-liege-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20191024
 DTEND;VALUE=DATE:20191025
 SUMMARY:STANDARD | Եվրոպա լիգա | Տ3 | ✈️ | Eintracht Frankfu
@@ -1638,7 +2265,7 @@ DESCRIPTION:Սկիզբ: 21:00 (Europe/Madrid) · ՈւԵՖԱ-ի Եվրոպա
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20191024-eintracht-frankfurt-standard-liege@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20191024T190000Z
 DTEND:20191024T204500Z
 SUMMARY:Eintracht Frankfurt 2-1 Standard Liège
@@ -1647,7 +2274,7 @@ LOCATION:Waldstadion\, Frankfurt
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20191027-club-brugge-standard-liege-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20191027
 DTEND;VALUE=DATE:20191028
 SUMMARY:STANDARD | Բելգիայի պրո լիգա | Տ12 | ✈️ | Club 
@@ -1657,7 +2284,7 @@ DESCRIPTION:Սկիզբ: 14:30 (Europe/Madrid) · Բելգիայի պրո լ
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20191027-club-brugge-standard-liege@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20191027T133000Z
 DTEND:20191027T151500Z
 SUMMARY:Club Brugge 1-1 Standard Liège
@@ -1666,7 +2293,7 @@ LOCATION:Jan Breydel Stadium\, Bruges
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20191030-standard-liege-waasland-beveren-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20191030
 DTEND;VALUE=DATE:20191031
 SUMMARY:STANDARD | Բելգիայի պրո լիգա | Տ13 | 🏟️ | Waas
@@ -1676,7 +2303,7 @@ DESCRIPTION:Սկիզբ: 20:30 (Europe/Madrid) · Բելգիայի պրո լ
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20191030-standard-liege-waasland-beveren@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20191030T193000Z
 DTEND:20191030T211500Z
 SUMMARY:Standard Liège 2-0 Waasland-Beveren
@@ -1685,7 +2312,7 @@ LOCATION:Stade Maurice Dufrasne\, Liège
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20191103-kaa-gent-standard-liege-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20191103
 DTEND;VALUE=DATE:20191104
 SUMMARY:STANDARD | Բելգիայի պրո լիգա | Տ14 | ✈️ | KAA G
@@ -1695,7 +2322,7 @@ DESCRIPTION:Սկիզբ: 18:00 (Europe/Madrid) · Բելգիայի պրո լ
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20191103-kaa-gent-standard-liege@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20191103T170000Z
 DTEND:20191103T184500Z
 SUMMARY:KAA Gent 3-1 Standard Liège
@@ -1703,7 +2330,7 @@ DESCRIPTION:Բելգիայի պրո լիգա
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20191107-standard-liege-eintracht-frankfurt-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20191107
 DTEND;VALUE=DATE:20191108
 SUMMARY:STANDARD | Եվրոպա լիգա | Տ4 | 🏟️ | Eintracht Frankf
@@ -1713,7 +2340,7 @@ DESCRIPTION:Սկիզբ: 18:55 (Europe/Madrid) · ՈւԵՖԱ-ի Եվրոպա
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20191107-standard-liege-eintracht-frankfurt@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20191107T175500Z
 DTEND:20191107T194000Z
 SUMMARY:Standard Liège 2-1 Eintracht Frankfurt
@@ -1722,7 +2349,7 @@ LOCATION:Stade Maurice Dufrasne\, Liège
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20191110-standard-liege-kv-mechelen-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20191110
 DTEND;VALUE=DATE:20191111
 SUMMARY:STANDARD | Բելգիայի պրո լիգա | Տ15 | 🏟️ | KV M
@@ -1732,7 +2359,7 @@ DESCRIPTION:Սկիզբ: 20:00 (Europe/Madrid) · Բելգիայի պրո լ
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20191110-standard-liege-kv-mechelen@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20191110T190000Z
 DTEND:20191110T204500Z
 SUMMARY:Standard Liège 1-2 KV Mechelen
@@ -1741,7 +2368,7 @@ LOCATION:Stade Maurice Dufrasne\, Liège
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20191123-kas-eupen-standard-liege-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20191123
 DTEND;VALUE=DATE:20191124
 SUMMARY:STANDARD | Բելգիայի պրո լիգա | Տ16 | ✈️ | KAS E
@@ -1751,7 +2378,7 @@ DESCRIPTION:Սկիզբ: 18:00 (Europe/Madrid) · Բելգիայի պրո լ
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20191123-kas-eupen-standard-liege@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20191123T170000Z
 DTEND:20191123T184500Z
 SUMMARY:KAS Eupen 1-2 Standard Liège
@@ -1759,7 +2386,7 @@ DESCRIPTION:Բելգիայի պրո լիգա
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20191128-vitoria-guimaraes-standard-liege-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20191128
 DTEND;VALUE=DATE:20191129
 SUMMARY:STANDARD | Եվրոպա լիգա | Տ5 | ✈️ | Vitória Guimarã
@@ -1769,7 +2396,7 @@ DESCRIPTION:Սկիզբ: 22:00 (Europe/Madrid) · ՈւԵՖԱ-ի Եվրոպա
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20191128-vitoria-guimaraes-standard-liege@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20191128T210000Z
 DTEND:20191128T224500Z
 SUMMARY:Vitória Guimarães 1-1 Standard Liège
@@ -1778,7 +2405,7 @@ LOCATION:Estádio D. Afonso Henriques\, Guimarães
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20191201-standard-liege-cercle-brugge-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20191201
 DTEND;VALUE=DATE:20191202
 SUMMARY:STANDARD | Բելգիայի պրո լիգա | Տ17 | 🏟️ | Cerc
@@ -1788,7 +2415,7 @@ DESCRIPTION:Սկիզբ: 18:00 (Europe/Madrid) · Բելգիայի պրո լ
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20191201-standard-liege-cercle-brugge@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20191201T170000Z
 DTEND:20191201T184500Z
 SUMMARY:Standard Liège 2-1 Cercle Brugge
@@ -1796,8 +2423,27 @@ DESCRIPTION:Բելգիայի պրո լիգա
 LOCATION:Stade Maurice Dufrasne\, Liège
 END:VEVENT
 BEGIN:VEVENT
+UID:bekervanbelgie-20191204-standard-liege-rebecq-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20191204
+DTEND;VALUE=DATE:20191205
+SUMMARY:STANDARD | Բելգիայի գավաթ | Յոթերորդ փուլ 
+ | 🏟️ | Rebecq 🇧🇪
+DESCRIPTION:Սկիզբ: 20:00 (Europe/Madrid) · Բելգիայի գավա
+ թ\nՄարզադաշտ: Stade Maurice Dufrasne\, Liège
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20191204-standard-liege-rebecq@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20191204T190000Z
+DTEND:20191204T204500Z
+SUMMARY:Standard Liège 3-0 Rebecq
+DESCRIPTION:Բելգիայի գավաթ
+LOCATION:Stade Maurice Dufrasne\, Liège
+END:VEVENT
+BEGIN:VEVENT
 UID:proleaguebe-20191208-royal-excel-mouscron-standard-liege-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20191208
 DTEND;VALUE=DATE:20191209
 SUMMARY:STANDARD | Բելգիայի պրո լիգա | Տ18 | ✈️ | Royal
@@ -1807,7 +2453,7 @@ DESCRIPTION:Սկիզբ: 14:30 (Europe/Madrid) · Բելգիայի պրո լ
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20191208-royal-excel-mouscron-standard-liege@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20191208T133000Z
 DTEND:20191208T151500Z
 SUMMARY:Royal Excel Mouscron 2-2 Standard Liège
@@ -1815,7 +2461,7 @@ DESCRIPTION:Բելգիայի պրո լիգա
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20191212-standard-liege-arsenal-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20191212
 DTEND;VALUE=DATE:20191213
 SUMMARY:STANDARD | Եվրոպա լիգա | Տ6 | 🏟️ | Arsenal 🇬🇧
@@ -1824,7 +2470,7 @@ DESCRIPTION:Սկիզբ: 18:55 (Europe/Madrid) · ՈւԵՖԱ-ի Եվրոպա
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20191212-standard-liege-arsenal@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20191212T175500Z
 DTEND:20191212T194000Z
 SUMMARY:Standard Liège 2-2 Arsenal
@@ -1833,7 +2479,7 @@ LOCATION:Stade Maurice Dufrasne\, Liège
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20191215-standard-liege-anderlecht-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20191215
 DTEND;VALUE=DATE:20191216
 SUMMARY:STANDARD | Բելգիայի պրո լիգա | Տ19 | 🏟️ | Ande
@@ -1843,7 +2489,7 @@ DESCRIPTION:Սկիզբ: 14:30 (Europe/Madrid) · Բելգիայի պրո լ
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20191215-standard-liege-anderlecht@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20191215T133000Z
 DTEND:20191215T151500Z
 SUMMARY:Standard Liège 1-1 Anderlecht
@@ -1851,8 +2497,27 @@ DESCRIPTION:Բելգիայի պրո լիգա
 LOCATION:Stade Maurice Dufrasne\, Liège
 END:VEVENT
 BEGIN:VEVENT
+UID:bekervanbelgie-20191218-standard-liege-antwerp-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20191218
+DTEND;VALUE=DATE:20191219
+SUMMARY:STANDARD | Բելգիայի գավաթ | Քառորդ եզրափա
+ կիչներ | 🏟️ | Antwerp 🇧🇪
+DESCRIPTION:Սկիզբ: 20:45 (Europe/Madrid) · Բելգիայի գավա
+ թ\nՄարզադաշտ: Stade Maurice Dufrasne\, Liège
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20191218-standard-liege-antwerp@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20191218T194500Z
+DTEND:20191218T213000Z
+SUMMARY:Standard Liège 1-3 Antwerp
+DESCRIPTION:Բելգիայի գավաթ
+LOCATION:Stade Maurice Dufrasne\, Liège
+END:VEVENT
+BEGIN:VEVENT
 UID:proleaguebe-20191221-waasland-beveren-standard-liege-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20191221
 DTEND;VALUE=DATE:20191222
 SUMMARY:STANDARD | Բելգիայի պրո լիգա | Տ20 | ✈️ | Waasl
@@ -1862,7 +2527,7 @@ DESCRIPTION:Սկիզբ: 20:30 (Europe/Madrid) · Բելգիայի պրո լ
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20191221-waasland-beveren-standard-liege@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20191221T193000Z
 DTEND:20191221T211500Z
 SUMMARY:Waasland-Beveren 2-1 Standard Liège
@@ -1870,7 +2535,7 @@ DESCRIPTION:Բելգիայի պրո լիգա
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20191226-standard-liege-kaa-gent-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20191226
 DTEND;VALUE=DATE:20191227
 SUMMARY:STANDARD | Բելգիայի պրո լիգա | Տ21 | 🏟️ | KAA 
@@ -1880,7 +2545,7 @@ DESCRIPTION:Սկիզբ: 20:30 (Europe/Madrid) · Բելգիայի պրո լ
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20191226-standard-liege-kaa-gent@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20191226T193000Z
 DTEND:20191226T211500Z
 SUMMARY:Standard Liège 0-1 KAA Gent
@@ -1889,7 +2554,7 @@ LOCATION:Stade Maurice Dufrasne\, Liège
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20200117-kv-mechelen-standard-liege-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20200117
 DTEND;VALUE=DATE:20200118
 SUMMARY:STANDARD | Բելգիայի պրո լիգա | Տ22 | ✈️ | KV Me
@@ -1899,7 +2564,7 @@ DESCRIPTION:Սկիզբ: 20:30 (Europe/Madrid) · Բելգիայի պրո լ
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20200117-kv-mechelen-standard-liege@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20200117T193000Z
 DTEND:20200117T211500Z
 SUMMARY:KV Mechelen 2-3 Standard Liège
@@ -1908,7 +2573,7 @@ LOCATION:Achter de Kazerne\, Eupen
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20200124-standard-liege-kv-oostende-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20200124
 DTEND;VALUE=DATE:20200125
 SUMMARY:STANDARD | Բելգիայի պրո լիգա | Տ23 | 🏟️ | KV O
@@ -1918,7 +2583,7 @@ DESCRIPTION:Սկիզբ: 20:30 (Europe/Madrid) · Բելգիայի պրո լ
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20200124-standard-liege-kv-oostende@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20200124T193000Z
 DTEND:20200124T211500Z
 SUMMARY:Standard Liège 2-1 KV Oostende
@@ -1927,7 +2592,7 @@ LOCATION:Stade Maurice Dufrasne\, Liège
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20200131-kortrijk-standard-liege-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20200131
 DTEND;VALUE=DATE:20200201
 SUMMARY:STANDARD | Բելգիայի պրո լիգա | Տ24 | ✈️ | Kortr
@@ -1937,7 +2602,7 @@ DESCRIPTION:Սկիզբ: 20:30 (Europe/Madrid) · Բելգիայի պրո լ
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20200131-kortrijk-standard-liege@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20200131T193000Z
 DTEND:20200131T211500Z
 SUMMARY:Kortrijk 3-1 Standard Liège
@@ -1946,7 +2611,7 @@ LOCATION:Guldensporenstadion\, Kortrijk
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20200212-standard-liege-club-brugge-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20200212
 DTEND;VALUE=DATE:20200213
 SUMMARY:STANDARD | Բելգիայի պրո լիգա | Տ25 | 🏟️ | Club
@@ -1956,7 +2621,7 @@ DESCRIPTION:Սկիզբ: 20:30 (Europe/Madrid) · Բելգիայի պրո լ
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20200212-standard-liege-club-brugge@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20200212T193000Z
 DTEND:20200212T211500Z
 SUMMARY:Standard Liège 0-0 Club Brugge
@@ -1965,7 +2630,7 @@ LOCATION:Stade Maurice Dufrasne\, Liège
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20200216-genk-standard-liege-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20200216
 DTEND;VALUE=DATE:20200217
 SUMMARY:STANDARD | Բելգիայի պրո լիգա | Տ26 | ✈️ | Genk 
@@ -1975,7 +2640,7 @@ DESCRIPTION:Սկիզբ: 18:00 (Europe/Madrid) · Բելգիայի պրո լ
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20200216-genk-standard-liege@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20200216T170000Z
 DTEND:20200216T184500Z
 SUMMARY:Genk 1-3 Standard Liège
@@ -1984,7 +2649,7 @@ LOCATION:Cegeka Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20200222-standard-liege-royal-antwerp-fc-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20200222
 DTEND;VALUE=DATE:20200223
 SUMMARY:STANDARD | Բելգիայի պրո լիգա | Տ27 | 🏟️ | Roya
@@ -1994,7 +2659,7 @@ DESCRIPTION:Սկիզբ: 18:00 (Europe/Madrid) · Բելգիայի պրո լ
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20200222-standard-liege-royal-antwerp-fc@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20200222T170000Z
 DTEND:20200222T184500Z
 SUMMARY:Standard Liège 1-0 Royal Antwerp FC
@@ -2003,7 +2668,7 @@ LOCATION:Stade Maurice Dufrasne\, Liège
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20200301-sporting-charleroi-standard-liege-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20200301
 DTEND;VALUE=DATE:20200302
 SUMMARY:STANDARD | Բելգիայի պրո լիգա | Տ28 | ✈️ | Sport
@@ -2013,7 +2678,7 @@ DESCRIPTION:Սկիզբ: 18:00 (Europe/Madrid) · Բելգիայի պրո լ
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20200301-sporting-charleroi-standard-liege@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20200301T170000Z
 DTEND:20200301T184500Z
 SUMMARY:Sporting Charleroi 2-0 Standard Liège
@@ -2021,7 +2686,7 @@ DESCRIPTION:Բելգիայի պրո լիգա
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20200307-standard-liege-sint-truidense-vv-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20200307
 DTEND;VALUE=DATE:20200308
 SUMMARY:STANDARD | Բելգիայի պրո լիգա | Տ29 | 🏟️ | Sint
@@ -2031,7 +2696,7 @@ DESCRIPTION:Սկիզբ: 20:00 (Europe/Madrid) · Բելգիայի պրո լ
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20200307-standard-liege-sint-truidense-vv@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20200307T190000Z
 DTEND:20200307T204500Z
 SUMMARY:Standard Liège 0-0 Sint-Truidense VV
@@ -2040,7 +2705,7 @@ LOCATION:Stade Maurice Dufrasne\, Liège
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20200808-standard-liege-cercle-brugge-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20200808
 DTEND;VALUE=DATE:20200809
 SUMMARY:STANDARD | Բելգիայի պրո լիգա | Տ1 | 🏟️ | Cercl
@@ -2050,7 +2715,7 @@ DESCRIPTION:Սկիզբ: 19:00 (Europe/Madrid) · Բելգիայի պրո լ
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20200808-standard-liege-cercle-brugge@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20200808T170000Z
 DTEND:20200808T184500Z
 SUMMARY:Standard Liège 1-0 Cercle Brugge
@@ -2059,7 +2724,7 @@ LOCATION:Stade Maurice Dufrasne\, Liège
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20200817-waasland-beveren-standard-liege-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20200817
 DTEND;VALUE=DATE:20200818
 SUMMARY:STANDARD | Բելգիայի պրո լիգա | Տ2 | ✈️ | Waasla
@@ -2069,7 +2734,7 @@ DESCRIPTION:Սկիզբ: 19:00 (Europe/Madrid) · Բելգիայի պրո լ
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20200817-waasland-beveren-standard-liege@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20200817T170000Z
 DTEND:20200817T184500Z
 SUMMARY:Waasland-Beveren 1-2 Standard Liège
@@ -2077,7 +2742,7 @@ DESCRIPTION:Բելգիայի պրո լիգա
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20200823-standard-liege-genk-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20200823
 DTEND;VALUE=DATE:20200824
 SUMMARY:STANDARD | Բելգիայի պրո լիգա | Տ3 | 🏟️ | Genk 
@@ -2087,7 +2752,7 @@ DESCRIPTION:Սկիզբ: 13:30 (Europe/Madrid) · Բելգիայի պրո լ
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20200823-standard-liege-genk@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20200823T113000Z
 DTEND:20200823T131500Z
 SUMMARY:Standard Liège 0-0 Genk
@@ -2096,7 +2761,7 @@ LOCATION:Stade Maurice Dufrasne\, Liège
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20200830-k-beerschot-va-standard-liege-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20200830
 DTEND;VALUE=DATE:20200831
 SUMMARY:STANDARD | Բելգիայի պրո լիգա | Տ4 | ✈️ | K Beer
@@ -2106,7 +2771,7 @@ DESCRIPTION:Սկիզբ: 16:00 (Europe/Madrid) · Բելգիայի պրո լ
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20200830-k-beerschot-va-standard-liege@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20200830T140000Z
 DTEND:20200830T154500Z
 SUMMARY:K Beerschot VA 0-3 Standard Liège
@@ -2114,7 +2779,7 @@ DESCRIPTION:Բելգիայի պրո լիգա
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20200912-oud-heverlee-leuven-standard-liege-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20200912
 DTEND;VALUE=DATE:20200913
 SUMMARY:STANDARD | Բելգիայի պրո լիգա | Տ5 | ✈️ | Oud-He
@@ -2124,7 +2789,7 @@ DESCRIPTION:Սկիզբ: 18:30 (Europe/Madrid) · Բելգիայի պրո լ
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20200912-oud-heverlee-leuven-standard-liege@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20200912T163000Z
 DTEND:20200912T181500Z
 SUMMARY:Oud-Heverlee Leuven 1-0 Standard Liège
@@ -2132,7 +2797,7 @@ DESCRIPTION:Բելգիայի պրո լիգա
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20200920-standard-liege-kortrijk-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20200920
 DTEND;VALUE=DATE:20200921
 SUMMARY:STANDARD | Բելգիայի պրո լիգա | Տ6 | 🏟️ | Kortr
@@ -2142,7 +2807,7 @@ DESCRIPTION:Սկիզբ: 16:00 (Europe/Madrid) · Բելգիայի պրո լ
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20200920-standard-liege-kortrijk@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20200920T140000Z
 DTEND:20200920T154500Z
 SUMMARY:Standard Liège 2-1 Kortrijk
@@ -2151,7 +2816,7 @@ LOCATION:Stade Maurice Dufrasne\, Liège
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20200927-standard-liege-zulte-waregem-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20200927
 DTEND;VALUE=DATE:20200928
 SUMMARY:STANDARD | Բելգիայի պրո լիգա | Տ7 | 🏟️ | Zulte
@@ -2161,7 +2826,7 @@ DESCRIPTION:Սկիզբ: 13:30 (Europe/Madrid) · Բելգիայի պրո լ
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20200927-standard-liege-zulte-waregem@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20200927T113000Z
 DTEND:20200927T131500Z
 SUMMARY:Standard Liège 2-2 Zulte Waregem
@@ -2170,7 +2835,7 @@ LOCATION:Stade Maurice Dufrasne\, Liège
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20201004-sporting-charleroi-standard-liege-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20201004
 DTEND;VALUE=DATE:20201005
 SUMMARY:STANDARD | Բելգիայի պրո լիգա | Տ8 | ✈️ | Sporti
@@ -2180,7 +2845,7 @@ DESCRIPTION:Սկիզբ: 18:15 (Europe/Madrid) · Բելգիայի պրո լ
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20201004-sporting-charleroi-standard-liege@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20201004T161500Z
 DTEND:20201004T180000Z
 SUMMARY:Sporting Charleroi 1-2 Standard Liège
@@ -2188,7 +2853,7 @@ DESCRIPTION:Բելգիայի պրո լիգա
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20201017-standard-liege-club-brugge-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20201017
 DTEND;VALUE=DATE:20201018
 SUMMARY:STANDARD | Բելգիայի պրո լիգա | Տ9 | 🏟️ | Club 
@@ -2198,7 +2863,7 @@ DESCRIPTION:Սկիզբ: 20:45 (Europe/Madrid) · Բելգիայի պրո լ
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20201017-standard-liege-club-brugge@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20201017T184500Z
 DTEND:20201017T203000Z
 SUMMARY:Standard Liège 1-1 Club Brugge
@@ -2207,7 +2872,7 @@ LOCATION:Stade Maurice Dufrasne\, Liège
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20201022-standard-liege-rangers-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20201022
 DTEND;VALUE=DATE:20201023
 SUMMARY:STANDARD | Եվրոպա լիգա | Տ1 | 🏟️ | Rangers
@@ -2216,7 +2881,7 @@ DESCRIPTION:Սկիզբ: 18:55 (Europe/Madrid) · ՈւԵՖԱ-ի Եվրոպա
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20201022-standard-liege-rangers@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20201022T165500Z
 DTEND:20201022T184000Z
 SUMMARY:Standard Liège 0-2 Rangers
@@ -2224,7 +2889,7 @@ DESCRIPTION:ՈւԵՖԱ-ի Եվրոպա լիգա
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20201025-sint-truidense-vv-standard-liege-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20201025
 DTEND;VALUE=DATE:20201026
 SUMMARY:STANDARD | Բելգիայի պրո լիգա | Տ10 | ✈️ | Sint-
@@ -2234,7 +2899,7 @@ DESCRIPTION:Սկիզբ: 18:15 (Europe/Madrid) · Բելգիայի պրո լ
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20201025-sint-truidense-vv-standard-liege@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20201025T171500Z
 DTEND:20201025T190000Z
 SUMMARY:Sint-Truidense VV 2-0 Standard Liège
@@ -2242,7 +2907,7 @@ DESCRIPTION:Բելգիայի պրո լիգա
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20201029-benfica-standard-liege-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20201029
 DTEND;VALUE=DATE:20201030
 SUMMARY:STANDARD | Եվրոպա լիգա | Տ2 | ✈️ | Benfica 🇵🇹
@@ -2251,7 +2916,7 @@ DESCRIPTION:Սկիզբ: 21:00 (Europe/Madrid) · ՈւԵՖԱ-ի Եվրոպա
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20201029-benfica-standard-liege@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20201029T200000Z
 DTEND:20201029T214500Z
 SUMMARY:Benfica 3-0 Standard Liège
@@ -2260,7 +2925,7 @@ LOCATION:Estádio da Luz\, Lisbon
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20201101-standard-liege-kv-oostende-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20201101
 DTEND;VALUE=DATE:20201102
 SUMMARY:STANDARD | Բելգիայի պրո լիգա | Տ11 | 🏟️ | KV O
@@ -2270,7 +2935,7 @@ DESCRIPTION:Սկիզբ: 18:15 (Europe/Madrid) · Բելգիայի պրո լ
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20201101-standard-liege-kv-oostende@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20201101T171500Z
 DTEND:20201101T190000Z
 SUMMARY:Standard Liège 1-0 KV Oostende
@@ -2279,7 +2944,7 @@ LOCATION:Stade Maurice Dufrasne\, Liège
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20201105-lech-poznan-standard-liege-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20201105
 DTEND;VALUE=DATE:20201106
 SUMMARY:STANDARD | Եվրոպա լիգա | Տ3 | ✈️ | Lech Poznań 🇵
@@ -2289,7 +2954,7 @@ DESCRIPTION:Սկիզբ: 18:55 (Europe/Madrid) · ՈւԵՖԱ-ի Եվրոպա
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20201105-lech-poznan-standard-liege@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20201105T175500Z
 DTEND:20201105T194000Z
 SUMMARY:Lech Poznań 3-1 Standard Liège
@@ -2298,7 +2963,7 @@ LOCATION:Enea Stadion\, Poznań
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20201108-royal-antwerp-fc-standard-liege-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20201108
 DTEND;VALUE=DATE:20201109
 SUMMARY:STANDARD | Բելգիայի պրո լիգա | Տ12 | ✈️ | Royal
@@ -2308,7 +2973,7 @@ DESCRIPTION:Սկիզբ: 13:30 (Europe/Madrid) · Բելգիայի պրո լ
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20201108-royal-antwerp-fc-standard-liege@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20201108T123000Z
 DTEND:20201108T141500Z
 SUMMARY:Royal Antwerp FC 1-1 Standard Liège
@@ -2316,7 +2981,7 @@ DESCRIPTION:Բելգիայի պրո լիգա
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20201121-standard-liege-kas-eupen-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20201121
 DTEND;VALUE=DATE:20201122
 SUMMARY:STANDARD | Բելգիայի պրո լիգա | Տ13 | 🏟️ | KAS 
@@ -2326,7 +2991,7 @@ DESCRIPTION:Սկիզբ: 16:15 (Europe/Madrid) · Բելգիայի պրո լ
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20201121-standard-liege-kas-eupen@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20201121T151500Z
 DTEND:20201121T170000Z
 SUMMARY:Standard Liège 2-2 KAS Eupen
@@ -2335,7 +3000,7 @@ LOCATION:Stade Maurice Dufrasne\, Liège
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20201126-standard-liege-lech-poznan-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20201126
 DTEND;VALUE=DATE:20201127
 SUMMARY:STANDARD | Եվրոպա լիգա | Տ4 | 🏟️ | Lech Poznań 
@@ -2345,7 +3010,7 @@ DESCRIPTION:Սկիզբ: 21:00 (Europe/Madrid) · ՈւԵՖԱ-ի Եվրոպա
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20201126-standard-liege-lech-poznan@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20201126T200000Z
 DTEND:20201126T214500Z
 SUMMARY:Standard Liège 2-1 Lech Poznań
@@ -2353,7 +3018,7 @@ DESCRIPTION:ՈւԵՖԱ-ի Եվրոպա լիգա
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20201129-anderlecht-standard-liege-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20201129
 DTEND;VALUE=DATE:20201130
 SUMMARY:STANDARD | Բելգիայի պրո լիգա | Տ14 | ✈️ | Ander
@@ -2363,7 +3028,7 @@ DESCRIPTION:Սկիզբ: 18:15 (Europe/Madrid) · Բելգիայի պրո լ
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20201129-anderlecht-standard-liege@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20201129T171500Z
 DTEND:20201129T190000Z
 SUMMARY:Anderlecht 0-0 Standard Liège
@@ -2372,7 +3037,7 @@ LOCATION:Lotto Park\, Anderlecht
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20201203-rangers-standard-liege-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20201203
 DTEND;VALUE=DATE:20201204
 SUMMARY:STANDARD | Եվրոպա լիգա | Տ5 | ✈️ | Rangers
@@ -2381,7 +3046,7 @@ DESCRIPTION:Սկիզբ: 21:00 (Europe/Madrid) · ՈւԵՖԱ-ի Եվրոպա
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20201203-rangers-standard-liege@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20201203T200000Z
 DTEND:20201203T214500Z
 SUMMARY:Rangers 3-2 Standard Liège
@@ -2389,7 +3054,7 @@ DESCRIPTION:ՈւԵՖԱ-ի Եվրոպա լիգա
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20201206-standard-liege-kv-mechelen-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20201206
 DTEND;VALUE=DATE:20201207
 SUMMARY:STANDARD | Բելգիայի պրո լիգա | Տ15 | 🏟️ | KV M
@@ -2399,7 +3064,7 @@ DESCRIPTION:Սկիզբ: 18:15 (Europe/Madrid) · Բելգիայի պրո լ
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20201206-standard-liege-kv-mechelen@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20201206T171500Z
 DTEND:20201206T190000Z
 SUMMARY:Standard Liège 2-2 KV Mechelen
@@ -2408,7 +3073,7 @@ LOCATION:Stade Maurice Dufrasne\, Liège
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20201210-standard-liege-benfica-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20201210
 DTEND;VALUE=DATE:20201211
 SUMMARY:STANDARD | Եվրոպա լիգա | Տ6 | 🏟️ | Benfica 🇵🇹
@@ -2417,7 +3082,7 @@ DESCRIPTION:Սկիզբ: 18:55 (Europe/Madrid) · ՈւԵՖԱ-ի Եվրոպա
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20201210-standard-liege-benfica@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20201210T175500Z
 DTEND:20201210T194000Z
 SUMMARY:Standard Liège 2-2 Benfica
@@ -2425,7 +3090,7 @@ DESCRIPTION:ՈւԵՖԱ-ի Եվրոպա լիգա
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20201213-kaa-gent-standard-liege-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20201213
 DTEND;VALUE=DATE:20201214
 SUMMARY:STANDARD | Բելգիայի պրո լիգա | Տ16 | ✈️ | KAA G
@@ -2435,7 +3100,7 @@ DESCRIPTION:Սկիզբ: 18:15 (Europe/Madrid) · Բելգիայի պրո լ
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20201213-kaa-gent-standard-liege@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20201213T171500Z
 DTEND:20201213T190000Z
 SUMMARY:KAA Gent 2-1 Standard Liège
@@ -2443,7 +3108,7 @@ DESCRIPTION:Բելգիայի պրո լիգա
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20201216-kortrijk-standard-liege-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20201216
 DTEND;VALUE=DATE:20201217
 SUMMARY:STANDARD | Բելգիայի պրո լիգա | Տ18 | ✈️ | Kortr
@@ -2453,7 +3118,7 @@ DESCRIPTION:Սկիզբ: 21:00 (Europe/Madrid) · Բելգիայի պրո լ
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20201216-kortrijk-standard-liege@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20201216T200000Z
 DTEND:20201216T214500Z
 SUMMARY:Kortrijk 2-1 Standard Liège
@@ -2462,7 +3127,7 @@ LOCATION:Guldensporenstadion\, Kortrijk
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20201220-standard-liege-royal-excel-mouscron-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20201220
 DTEND;VALUE=DATE:20201221
 SUMMARY:STANDARD | Բելգիայի պրո լիգա | Տ17 | 🏟️ | Roya
@@ -2472,7 +3137,7 @@ DESCRIPTION:Սկիզբ: 18:15 (Europe/Madrid) · Բելգիայի պրո լ
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20201220-standard-liege-royal-excel-mouscron@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20201220T171500Z
 DTEND:20201220T190000Z
 SUMMARY:Standard Liège 0-1 Royal Excel Mouscron
@@ -2481,7 +3146,7 @@ LOCATION:Stade Maurice Dufrasne\, Liège
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20201226-standard-liege-sint-truidense-vv-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20201226
 DTEND;VALUE=DATE:20201227
 SUMMARY:STANDARD | Բելգիայի պրո լիգա | Տ19 | 🏟️ | Sint
@@ -2491,7 +3156,7 @@ DESCRIPTION:Սկիզբ: 20:45 (Europe/Madrid) · Բելգիայի պրո լ
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20201226-standard-liege-sint-truidense-vv@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20201226T194500Z
 DTEND:20201226T213000Z
 SUMMARY:Standard Liège 1-2 Sint-Truidense VV
@@ -2500,7 +3165,7 @@ LOCATION:Stade Maurice Dufrasne\, Liège
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20210111-standard-liege-waasland-beveren-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20210111
 DTEND;VALUE=DATE:20210112
 SUMMARY:STANDARD | Բելգիայի պրո լիգա | Տ30 | 🏟️ | Waas
@@ -2510,7 +3175,7 @@ DESCRIPTION:Սկիզբ: 20:45 (Europe/Madrid) · Բելգիայի պրո լ
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20210111-standard-liege-waasland-beveren@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20210111T194500Z
 DTEND:20210111T213000Z
 SUMMARY:Standard Liège 3-1 Waasland-Beveren
@@ -2519,7 +3184,7 @@ LOCATION:Stade Maurice Dufrasne\, Liège
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20210117-cercle-brugge-standard-liege-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20210117
 DTEND;VALUE=DATE:20210118
 SUMMARY:STANDARD | Բելգիայի պրո լիգա | Տ20 | ✈️ | Cercl
@@ -2529,7 +3194,7 @@ DESCRIPTION:Սկիզբ: 16:00 (Europe/Madrid) · Բելգիայի պրո լ
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20210117-cercle-brugge-standard-liege@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20210117T150000Z
 DTEND:20210117T164500Z
 SUMMARY:Cercle Brugge 0-1 Standard Liège
@@ -2538,7 +3203,7 @@ LOCATION:Jan Breydel Stadium\, Bruges
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20210120-kv-mechelen-standard-liege-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20210120
 DTEND;VALUE=DATE:20210121
 SUMMARY:STANDARD | Բելգիայի պրո լիգա | Տ25 | ✈️ | KV Me
@@ -2548,7 +3213,7 @@ DESCRIPTION:Սկիզբ: 18:45 (Europe/Madrid) · Բելգիայի պրո լ
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20210120-kv-mechelen-standard-liege@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20210120T174500Z
 DTEND:20210120T193000Z
 SUMMARY:KV Mechelen 0-4 Standard Liège
@@ -2557,7 +3222,7 @@ LOCATION:Achter de Kazerne\, Eupen
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20210124-standard-liege-sporting-charleroi-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20210124
 DTEND;VALUE=DATE:20210125
 SUMMARY:STANDARD | Բելգիայի պրո լիգա | Տ21 | 🏟️ | Spor
@@ -2567,7 +3232,7 @@ DESCRIPTION:Սկիզբ: 18:15 (Europe/Madrid) · Բելգիայի պրո լ
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20210124-standard-liege-sporting-charleroi@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20210124T171500Z
 DTEND:20210124T190000Z
 SUMMARY:Standard Liège 3-2 Sporting Charleroi
@@ -2576,7 +3241,7 @@ LOCATION:Stade Maurice Dufrasne\, Liège
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20210128-kv-oostende-standard-liege-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20210128
 DTEND;VALUE=DATE:20210129
 SUMMARY:STANDARD | Բելգիայի պրո լիգա | Տ22 | ✈️ | KV Oo
@@ -2586,7 +3251,7 @@ DESCRIPTION:Սկիզբ: 21:00 (Europe/Madrid) · Բելգիայի պրո լ
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20210128-kv-oostende-standard-liege@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20210128T200000Z
 DTEND:20210128T214500Z
 SUMMARY:KV Oostende 2-2 Standard Liège
@@ -2594,7 +3259,7 @@ DESCRIPTION:Բելգիայի պրո լիգա
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20210131-club-brugge-standard-liege-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20210131
 DTEND;VALUE=DATE:20210201
 SUMMARY:STANDARD | Բելգիայի պրո լիգա | Տ23 | ✈️ | Club 
@@ -2604,7 +3269,7 @@ DESCRIPTION:Սկիզբ: 13:30 (Europe/Madrid) · Բելգիայի պրո լ
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20210131-club-brugge-standard-liege@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20210131T123000Z
 DTEND:20210131T141500Z
 SUMMARY:Club Brugge 3-1 Standard Liège
@@ -2612,8 +3277,27 @@ DESCRIPTION:Բելգիայի պրո լիգա
 LOCATION:Jan Breydel Stadium\, Bruges
 END:VEVENT
 BEGIN:VEVENT
+UID:bekervanbelgie-20210203-seraing-standard-liege-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210203
+DTEND;VALUE=DATE:20210204
+SUMMARY:STANDARD | Բելգիայի գավաթ | Վեցերորդ փուլ 
+ | ✈️ | Seraing 🇧🇪
+DESCRIPTION:Սկիզբ: 19:00 (Europe/Madrid) · Բելգիայի գավա
+ թ\nՄարզադաշտ: Stade du Pairay\, Seraing
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20210203-seraing-standard-liege@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210203T180000Z
+DTEND:20210203T194500Z
+SUMMARY:Seraing 1-4 Standard Liège
+DESCRIPTION:Բելգիայի գավաթ
+LOCATION:Stade du Pairay\, Seraing
+END:VEVENT
+BEGIN:VEVENT
 UID:proleaguebe-20210206-standard-liege-oud-heverlee-leuven-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20210206
 DTEND;VALUE=DATE:20210207
 SUMMARY:STANDARD | Բելգիայի պրո լիգա | Տ24 | 🏟️ | Oud-
@@ -2623,7 +3307,7 @@ DESCRIPTION:Սկիզբ: 20:45 (Europe/Madrid) · Բելգիայի պրո լ
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20210206-standard-liege-oud-heverlee-leuven@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20210206T194500Z
 DTEND:20210206T213000Z
 SUMMARY:Standard Liège 1-1 Oud-Heverlee Leuven
@@ -2631,8 +3315,28 @@ DESCRIPTION:Բելգիայի պրո լիգա
 LOCATION:Stade Maurice Dufrasne\, Liège
 END:VEVENT
 BEGIN:VEVENT
+UID:bekervanbelgie-20210209-kortrijk-standard-liege-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210209
+DTEND;VALUE=DATE:20210210
+SUMMARY:STANDARD | Բելգիայի գավաթ | Յոթերորդ փուլ 
+ | ✈️ | Kortrijk 🇧🇪
+DESCRIPTION:Սկիզբ: 20:00 (Europe/Madrid) · Բելգիայի գավա
+ թ\nՄարզադաշտ: Guldensporen Stadion\, Kortrijk
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20210209-kortrijk-standard-liege@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210209T190000Z
+DTEND:20210209T204500Z
+SUMMARY:Kortrijk 1-1 Standard Liège
+DESCRIPTION:Բելգիայի գավաթ\nStandard Liège won 6–5 on penal
+ ties.
+LOCATION:Guldensporen Stadion\, Kortrijk
+END:VEVENT
+BEGIN:VEVENT
 UID:proleaguebe-20210214-standard-liege-royal-antwerp-fc-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20210214
 DTEND;VALUE=DATE:20210215
 SUMMARY:STANDARD | Բելգիայի պրո լիգա | Տ26 | 🏟️ | Roya
@@ -2642,7 +3346,7 @@ DESCRIPTION:Սկիզբ: 13:30 (Europe/Madrid) · Բելգիայի պրո լ
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20210214-standard-liege-royal-antwerp-fc@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20210214T123000Z
 DTEND:20210214T141500Z
 SUMMARY:Standard Liège 1-1 Royal Antwerp FC
@@ -2651,7 +3355,7 @@ LOCATION:Stade Maurice Dufrasne\, Liège
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20210221-zulte-waregem-standard-liege-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20210221
 DTEND;VALUE=DATE:20210222
 SUMMARY:STANDARD | Բելգիայի պրո լիգա | Տ27 | ✈️ | Zulte
@@ -2661,7 +3365,7 @@ DESCRIPTION:Սկիզբ: 16:00 (Europe/Madrid) · Բելգիայի պրո լ
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20210221-zulte-waregem-standard-liege@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20210221T150000Z
 DTEND:20210221T164500Z
 SUMMARY:Zulte Waregem 3-2 Standard Liège
@@ -2670,7 +3374,7 @@ LOCATION:Elindus Arena\, Waregem
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20210228-standard-liege-anderlecht-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20210228
 DTEND;VALUE=DATE:20210301
 SUMMARY:STANDARD | Բելգիայի պրո լիգա | Տ28 | 🏟️ | Ande
@@ -2680,7 +3384,7 @@ DESCRIPTION:Սկիզբ: 13:30 (Europe/Madrid) · Բելգիայի պրո լ
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20210228-standard-liege-anderlecht@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20210228T123000Z
 DTEND:20210228T141500Z
 SUMMARY:Standard Liège 1-3 Anderlecht
@@ -2688,8 +3392,27 @@ DESCRIPTION:Բելգիայի պրո լիգա
 LOCATION:Stade Maurice Dufrasne\, Liège
 END:VEVENT
 BEGIN:VEVENT
+UID:bekervanbelgie-20210304-standard-liege-club-brugge-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210304
+DTEND;VALUE=DATE:20210305
+SUMMARY:STANDARD | Բելգիայի գավաթ | Քառորդ եզրափա
+ կիչներ | 🏟️ | Club Brugge 🇧🇪
+DESCRIPTION:Սկիզբ: 20:45 (Europe/Madrid) · Բելգիայի գավա
+ թ\nՄարզադաշտ: Stade Maurice Dufrasne\, Liège
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20210304-standard-liege-club-brugge@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210304T194500Z
+DTEND:20210304T213000Z
+SUMMARY:Standard Liège 1-0 Club Brugge
+DESCRIPTION:Բելգիայի գավաթ
+LOCATION:Stade Maurice Dufrasne\, Liège
+END:VEVENT
+BEGIN:VEVENT
 UID:proleaguebe-20210307-royal-excel-mouscron-standard-liege-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20210307
 DTEND;VALUE=DATE:20210308
 SUMMARY:STANDARD | Բելգիայի պրո լիգա | Տ29 | ✈️ | Royal
@@ -2699,15 +3422,34 @@ DESCRIPTION:Սկիզբ: 13:30 (Europe/Madrid) · Բելգիայի պրո լ
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20210307-royal-excel-mouscron-standard-liege@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20210307T123000Z
 DTEND:20210307T141500Z
 SUMMARY:Royal Excel Mouscron 1-0 Standard Liège
 DESCRIPTION:Բելգիայի պրո լիգա
 END:VEVENT
 BEGIN:VEVENT
+UID:bekervanbelgie-20210313-eupen-standard-liege-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210313
+DTEND;VALUE=DATE:20210314
+SUMMARY:STANDARD | Բելգիայի գավաթ | Կիսաեզրափակիչ
+ ներ | ✈️ | Eupen 🇧🇪
+DESCRIPTION:Սկիզբ: 20:45 (Europe/Madrid) · Բելգիայի գավա
+ թ\nՄարզադաշտ: Kehrwegstadion\, Eupen
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20210313-eupen-standard-liege@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210313T194500Z
+DTEND:20210313T213000Z
+SUMMARY:Eupen 0-1 Standard Liège
+DESCRIPTION:Բելգիայի գավաթ
+LOCATION:Kehrwegstadion\, Eupen
+END:VEVENT
+BEGIN:VEVENT
 UID:proleaguebe-20210319-genk-standard-liege-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20210319
 DTEND;VALUE=DATE:20210320
 SUMMARY:STANDARD | Բելգիայի պրո լիգա | Տ31 | ✈️ | Genk 
@@ -2717,7 +3459,7 @@ DESCRIPTION:Սկիզբ: 20:45 (Europe/Madrid) · Բելգիայի պրո լ
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20210319-genk-standard-liege@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20210319T194500Z
 DTEND:20210319T213000Z
 SUMMARY:Genk 2-2 Standard Liège
@@ -2726,7 +3468,7 @@ LOCATION:Cegeka Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20210404-standard-liege-kaa-gent-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20210404
 DTEND;VALUE=DATE:20210405
 SUMMARY:STANDARD | Բելգիայի պրո լիգա | Տ32 | 🏟️ | KAA 
@@ -2736,7 +3478,7 @@ DESCRIPTION:Սկիզբ: 18:15 (Europe/Madrid) · Բելգիայի պրո լ
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20210404-standard-liege-kaa-gent@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20210404T161500Z
 DTEND:20210404T180000Z
 SUMMARY:Standard Liège 2-1 KAA Gent
@@ -2745,7 +3487,7 @@ LOCATION:Stade Maurice Dufrasne\, Liège
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20210409-kas-eupen-standard-liege-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20210409
 DTEND;VALUE=DATE:20210410
 SUMMARY:STANDARD | Բելգիայի պրո լիգա | Տ33 | ✈️ | KAS E
@@ -2755,7 +3497,7 @@ DESCRIPTION:Սկիզբ: 20:45 (Europe/Madrid) · Բելգիայի պրո լ
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20210409-kas-eupen-standard-liege@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20210409T184500Z
 DTEND:20210409T203000Z
 SUMMARY:KAS Eupen 0-4 Standard Liège
@@ -2763,7 +3505,7 @@ DESCRIPTION:Բելգիայի պրո լիգա
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20210418-standard-liege-k-beerschot-va-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20210418
 DTEND;VALUE=DATE:20210419
 SUMMARY:STANDARD | Բելգիայի պրո լիգա | Տ34 | 🏟️ | K Be
@@ -2773,7 +3515,7 @@ DESCRIPTION:Սկիզբ: 18:00 (Europe/Madrid) · Բելգիայի պրո լ
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20210418-standard-liege-k-beerschot-va@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20210418T160000Z
 DTEND:20210418T174500Z
 SUMMARY:Standard Liège 3-0 K Beerschot VA
@@ -2781,8 +3523,27 @@ DESCRIPTION:Բելգիայի պրո լիգա
 LOCATION:Stade Maurice Dufrasne\, Liège
 END:VEVENT
 BEGIN:VEVENT
+UID:bekervanbelgie-20210425-standard-liege-genk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210425
+DTEND;VALUE=DATE:20210426
+SUMMARY:STANDARD | Բելգիայի գավաթ | Եզրափակիչ | 🏟
+ ️ | Genk 🇧🇪
+DESCRIPTION:Սկիզբ: 20:45 (Europe/Madrid) · Բելգիայի գավա
+ թ\nՄարզադաշտ: King Baudouin Stadium\, Brussels
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20210425-standard-liege-genk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210425T184500Z
+DTEND:20210425T203000Z
+SUMMARY:Standard Liège 1-2 Genk
+DESCRIPTION:Բելգիայի գավաթ
+LOCATION:King Baudouin Stadium\, Brussels
+END:VEVENT
+BEGIN:VEVENT
 UID:proleaguebe-20210501-kv-oostende-standard-liege-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20210501
 DTEND;VALUE=DATE:20210502
 SUMMARY:STANDARD | Բելգիայի պրո լիգա | Տ1 | ✈️ | KV Oos
@@ -2792,7 +3553,7 @@ DESCRIPTION:Սկիզբ: 20:45 (Europe/Madrid) · Բելգիայի պրո լ
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20210501-kv-oostende-standard-liege@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20210501T184500Z
 DTEND:20210501T203000Z
 SUMMARY:KV Oostende 6-2 Standard Liège
@@ -2800,7 +3561,7 @@ DESCRIPTION:Բելգիայի պրո լիգա
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20210508-standard-liege-kaa-gent-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20210508
 DTEND;VALUE=DATE:20210509
 SUMMARY:STANDARD | Բելգիայի պրո լիգա | Տ2 | 🏟️ | KAA G
@@ -2810,7 +3571,7 @@ DESCRIPTION:Սկիզբ: 18:30 (Europe/Madrid) · Բելգիայի պրո լ
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20210508-standard-liege-kaa-gent@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20210508T163000Z
 DTEND:20210508T181500Z
 SUMMARY:Standard Liège 2-1 KAA Gent
@@ -2819,7 +3580,7 @@ LOCATION:Stade Maurice Dufrasne\, Liège
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20210513-standard-liege-kv-mechelen-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20210513
 DTEND;VALUE=DATE:20210514
 SUMMARY:STANDARD | Բելգիայի պրո լիգա | Տ3 | 🏟️ | KV Me
@@ -2829,7 +3590,7 @@ DESCRIPTION:Սկիզբ: 16:00 (Europe/Madrid) · Բելգիայի պրո լ
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20210513-standard-liege-kv-mechelen@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20210513T140000Z
 DTEND:20210513T154500Z
 SUMMARY:Standard Liège 1-2 KV Mechelen
@@ -2838,7 +3599,7 @@ LOCATION:Stade Maurice Dufrasne\, Liège
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20210516-kv-mechelen-standard-liege-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20210516
 DTEND;VALUE=DATE:20210517
 SUMMARY:STANDARD | Բելգիայի պրո լիգա | Տ4 | ✈️ | KV Mec
@@ -2848,7 +3609,7 @@ DESCRIPTION:Սկիզբ: 16:00 (Europe/Madrid) · Բելգիայի պրո լ
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20210516-kv-mechelen-standard-liege@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20210516T140000Z
 DTEND:20210516T154500Z
 SUMMARY:KV Mechelen 3-1 Standard Liège
@@ -2857,7 +3618,7 @@ LOCATION:Achter de Kazerne\, Eupen
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20210519-kaa-gent-standard-liege-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20210519
 DTEND;VALUE=DATE:20210520
 SUMMARY:STANDARD | Բելգիայի պրո լիգա | Տ5 | ✈️ | KAA Ge
@@ -2867,7 +3628,7 @@ DESCRIPTION:Սկիզբ: 21:00 (Europe/Madrid) · Բելգիայի պրո լ
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20210519-kaa-gent-standard-liege@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20210519T190000Z
 DTEND:20210519T204500Z
 SUMMARY:KAA Gent 2-0 Standard Liège
@@ -2875,7 +3636,7 @@ DESCRIPTION:Բելգիայի պրո լիգա
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20210522-standard-liege-kv-oostende-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20210522
 DTEND;VALUE=DATE:20210523
 SUMMARY:STANDARD | Բելգիայի պրո լիգա | Տ6 | 🏟️ | KV Oo
@@ -2885,7 +3646,7 @@ DESCRIPTION:Սկիզբ: 20:00 (Europe/Madrid) · Բելգիայի պրո լ
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20210522-standard-liege-kv-oostende@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20210522T180000Z
 DTEND:20210522T194500Z
 SUMMARY:Standard Liège 1-3 KV Oostende
@@ -2893,8 +3654,102 @@ DESCRIPTION:Բելգիայի պրո լիգա
 LOCATION:Stade Maurice Dufrasne\, Liège
 END:VEVENT
 BEGIN:VEVENT
+UID:bekervanbelgie-20211026-excel-mouscron-standard-liege-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20211026
+DTEND;VALUE=DATE:20211027
+SUMMARY:STANDARD | Բելգիայի գավաթ | Վեցերորդ փուլ 
+ | ✈️ | Excel Mouscron 🇧🇪
+DESCRIPTION:Սկիզբ: 20:45 (Europe/Madrid) · Բելգիայի գավա
+ թ\nՄարզադաշտ: Stade Le Canonnier\, Mouscron
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20211026-excel-mouscron-standard-liege@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20211026T184500Z
+DTEND:20211026T203000Z
+SUMMARY:Excel Mouscron 0-1 Standard Liège
+DESCRIPTION:Բելգիայի գավաթ
+LOCATION:Stade Le Canonnier\, Mouscron
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20211202-standard-liege-k-beerschot-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20211202
+DTEND;VALUE=DATE:20211203
+SUMMARY:STANDARD | Բելգիայի գավաթ | Յոթերորդ փուլ 
+ | 🏟️ | K Beerschot 🇧🇪
+DESCRIPTION:Սկիզբ: 20:45 (Europe/Madrid) · Բելգիայի գավա
+ թ\nՄարզադաշտ: Stade Maurice Dufrasne\, Liège
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20211202-standard-liege-k-beerschot@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20211202T194500Z
+DTEND:20211202T213000Z
+SUMMARY:Standard Liège 2-0 K Beerschot
+DESCRIPTION:Բելգիայի գավաթ
+LOCATION:Stade Maurice Dufrasne\, Liège
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20211222-k-a-a-gent-standard-liege-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20211222
+DTEND;VALUE=DATE:20211223
+SUMMARY:STANDARD | Բելգիայի գավաթ | Քառորդ եզրափա
+ կիչներ | ✈️ | K.A.A. Gent 🇧🇪
+DESCRIPTION:Սկիզբ: 20:30 (Europe/Madrid) · Բելգիայի գավա
+ թ\nՄարզադաշտ: Ghelamco Arena\, Ghent
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20211222-k-a-a-gent-standard-liege@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20211222T193000Z
+DTEND:20211222T211500Z
+SUMMARY:K.A.A. Gent 3-1 Standard Liège
+DESCRIPTION:Բելգիայի գավաթ
+LOCATION:Ghelamco Arena\, Ghent
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20221108-dender-eh-standard-liege-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221108
+DTEND;VALUE=DATE:20221109
+SUMMARY:STANDARD | Բելգիայի գավաթ | Վեցերորդ փուլ 
+ | ✈️ | Dender EH 🇧🇪
+DESCRIPTION:Սկիզբ: 20:30 (Europe/Madrid) · Բելգիայի գավա
+ թ
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20221108-dender-eh-standard-liege@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20221108T193000Z
+DTEND:20221108T211500Z
+SUMMARY:Dender EH 0-1 Standard Liège
+DESCRIPTION:Բելգիայի գավաթ
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20221220-antwerp-standard-liege-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221220
+DTEND;VALUE=DATE:20221221
+SUMMARY:STANDARD | Բելգիայի գավաթ | Յոթերորդ փուլ 
+ | ✈️ | Antwerp 🇧🇪
+DESCRIPTION:Սկիզբ: 20:45 (Europe/Madrid) · Բելգիայի գավա
+ թ\nՄարզադաշտ: Bosuilstadion\, Antwerp
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20221220-antwerp-standard-liege@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20221220T194500Z
+DTEND:20221220T213000Z
+SUMMARY:Antwerp 4-0 Standard Liège
+DESCRIPTION:Բելգիայի գավաթ
+LOCATION:Bosuilstadion\, Antwerp
+END:VEVENT
+BEGIN:VEVENT
 UID:proleaguebe-20230730-sint-truidense-vv-standard-liege-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20230730
 DTEND;VALUE=DATE:20230731
 SUMMARY:STANDARD | Բելգիայի պրո լիգա | Տ1 | ✈️ | Sint-T
@@ -2904,7 +3759,7 @@ DESCRIPTION:Սկիզբ: 19:15 (Europe/Madrid) · Բելգիայի պրո լ
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20230730-sint-truidense-vv-standard-liege@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20230730T171500Z
 DTEND:20230730T190000Z
 SUMMARY:Sint-Truidense VV 1-0 Standard Liège
@@ -2912,7 +3767,7 @@ DESCRIPTION:Բելգիայի պրո լիգա
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20230804-standard-liege-union-saint-gilloise-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20230804
 DTEND;VALUE=DATE:20230805
 SUMMARY:STANDARD | Բելգիայի պրո լիգա | Տ2 | 🏟️ | Union
@@ -2922,7 +3777,7 @@ DESCRIPTION:Սկիզբ: 20:45 (Europe/Madrid) · Բելգիայի պրո լ
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20230804-standard-liege-union-saint-gilloise@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20230804T184500Z
 DTEND:20230804T203000Z
 SUMMARY:Standard Liège 0-1 Union Saint-Gilloise
@@ -2931,7 +3786,7 @@ LOCATION:Stade Maurice Dufrasne\, Liège
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20230813-sporting-charleroi-standard-liege-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20230813
 DTEND;VALUE=DATE:20230814
 SUMMARY:STANDARD | Բելգիայի պրո լիգա | Տ3 | ✈️ | Sporti
@@ -2941,7 +3796,7 @@ DESCRIPTION:Սկիզբ: 18:30 (Europe/Madrid) · Բելգիայի պրո լ
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20230813-sporting-charleroi-standard-liege@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20230813T163000Z
 DTEND:20230813T181500Z
 SUMMARY:Sporting Charleroi 1-1 Standard Liège
@@ -2949,7 +3804,7 @@ DESCRIPTION:Բելգիայի պրո լիգա
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20230819-standard-liege-cercle-brugge-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20230819
 DTEND;VALUE=DATE:20230820
 SUMMARY:STANDARD | Բելգիայի պրո լիգա | Տ4 | 🏟️ | Cercl
@@ -2959,7 +3814,7 @@ DESCRIPTION:Սկիզբ: 16:00 (Europe/Madrid) · Բելգիայի պրո լ
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20230819-standard-liege-cercle-brugge@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20230819T140000Z
 DTEND:20230819T154500Z
 SUMMARY:Standard Liège 0-1 Cercle Brugge
@@ -2968,7 +3823,7 @@ LOCATION:Stade Maurice Dufrasne\, Liège
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20230826-kortrijk-standard-liege-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20230826
 DTEND;VALUE=DATE:20230827
 SUMMARY:STANDARD | Բելգիայի պրո լիգա | Տ5 | ✈️ | Kortri
@@ -2978,7 +3833,7 @@ DESCRIPTION:Սկիզբ: 20:45 (Europe/Madrid) · Բելգիայի պրո լ
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20230826-kortrijk-standard-liege@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20230826T184500Z
 DTEND:20230826T203000Z
 SUMMARY:Kortrijk 1-1 Standard Liège
@@ -2987,7 +3842,7 @@ LOCATION:Guldensporenstadion\, Kortrijk
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20230902-standard-liege-rwd-molenbeek-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20230902
 DTEND;VALUE=DATE:20230903
 SUMMARY:STANDARD | Բելգիայի պրո լիգա | Տ6 | 🏟️ | RWD M
@@ -2997,7 +3852,7 @@ DESCRIPTION:Սկիզբ: 20:45 (Europe/Madrid) · Բելգիայի պրո լ
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20230902-standard-liege-rwd-molenbeek@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20230902T184500Z
 DTEND:20230902T203000Z
 SUMMARY:Standard Liège 1-1 RWD Molenbeek
@@ -3006,7 +3861,7 @@ LOCATION:Stade Maurice Dufrasne\, Liège
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20230917-kas-eupen-standard-liege-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20230917
 DTEND;VALUE=DATE:20230918
 SUMMARY:STANDARD | Բելգիայի պրո լիգա | Տ7 | ✈️ | KAS Eu
@@ -3016,7 +3871,7 @@ DESCRIPTION:Սկիզբ: 13:30 (Europe/Madrid) · Բելգիայի պրո լ
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20230917-kas-eupen-standard-liege@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20230917T113000Z
 DTEND:20230917T131500Z
 SUMMARY:KAS Eupen 1-3 Standard Liège
@@ -3024,7 +3879,7 @@ DESCRIPTION:Բելգիայի պրո լիգա
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20230922-standard-liege-kvc-westerlo-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20230922
 DTEND;VALUE=DATE:20230923
 SUMMARY:STANDARD | Բելգիայի պրո լիգա | Տ8 | 🏟️ | KVC W
@@ -3034,7 +3889,7 @@ DESCRIPTION:Սկիզբ: 20:45 (Europe/Madrid) · Բելգիայի պրո լ
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20230922-standard-liege-kvc-westerlo@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20230922T184500Z
 DTEND:20230922T203000Z
 SUMMARY:Standard Liège 0-0 KVC Westerlo
@@ -3043,7 +3898,7 @@ LOCATION:Stade Maurice Dufrasne\, Liège
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20230930-oud-heverlee-leuven-standard-liege-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20230930
 DTEND;VALUE=DATE:20231001
 SUMMARY:STANDARD | Բելգիայի պրո լիգա | Տ9 | ✈️ | Oud-He
@@ -3053,7 +3908,7 @@ DESCRIPTION:Սկիզբ: 18:15 (Europe/Madrid) · Բելգիայի պրո լ
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20230930-oud-heverlee-leuven-standard-liege@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20230930T161500Z
 DTEND:20230930T180000Z
 SUMMARY:Oud-Heverlee Leuven 1-2 Standard Liège
@@ -3061,7 +3916,7 @@ DESCRIPTION:Բելգիայի պրո լիգա
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20231008-standard-liege-club-brugge-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20231008
 DTEND;VALUE=DATE:20231009
 SUMMARY:STANDARD | Բելգիայի պրո լիգա | Տ10 | 🏟️ | Club
@@ -3071,7 +3926,7 @@ DESCRIPTION:Սկիզբ: 13:30 (Europe/Madrid) · Բելգիայի պրո լ
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20231008-standard-liege-club-brugge@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20231008T113000Z
 DTEND:20231008T131500Z
 SUMMARY:Standard Liège 2-1 Club Brugge
@@ -3080,7 +3935,7 @@ LOCATION:Stade Maurice Dufrasne\, Liège
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20231022-standard-liege-anderlecht-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20231022
 DTEND;VALUE=DATE:20231023
 SUMMARY:STANDARD | Բելգիայի պրո լիգա | Տ11 | 🏟️ | Ande
@@ -3090,7 +3945,7 @@ DESCRIPTION:Սկիզբ: 18:30 (Europe/Madrid) · Բելգիայի պրո լ
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20231022-standard-liege-anderlecht@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20231022T163000Z
 DTEND:20231022T181500Z
 SUMMARY:Standard Liège 3-2 Anderlecht
@@ -3099,7 +3954,7 @@ LOCATION:Stade Maurice Dufrasne\, Liège
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20231029-kaa-gent-standard-liege-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20231029
 DTEND;VALUE=DATE:20231030
 SUMMARY:STANDARD | Բելգիայի պրո լիգա | Տ12 | ✈️ | KAA G
@@ -3109,15 +3964,34 @@ DESCRIPTION:Սկիզբ: 18:30 (Europe/Madrid) · Բելգիայի պրո լ
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20231029-kaa-gent-standard-liege@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20231029T173000Z
 DTEND:20231029T191500Z
 SUMMARY:KAA Gent 3-1 Standard Liège
 DESCRIPTION:Բելգիայի պրո լիգա
 END:VEVENT
 BEGIN:VEVENT
+UID:bekervanbelgie-20231101-standard-liege-harelbeke-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231101
+DTEND;VALUE=DATE:20231102
+SUMMARY:STANDARD | Բելգիայի գավաթ | Յոթերորդ փուլ 
+ | 🏟️ | Harelbeke 🇧🇪
+DESCRIPTION:Սկիզբ: 20:30 (Europe/Madrid) · Բելգիայի գավա
+ թ\nՄարզադաշտ: Stade Maurice Dufrasne\, Liège
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20231101-standard-liege-harelbeke@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20231101T193000Z
+DTEND:20231101T211500Z
+SUMMARY:Standard Liège 5-0 Harelbeke
+DESCRIPTION:Բելգիայի գավաթ
+LOCATION:Stade Maurice Dufrasne\, Liège
+END:VEVENT
+BEGIN:VEVENT
 UID:proleaguebe-20231105-standard-liege-kv-mechelen-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20231105
 DTEND;VALUE=DATE:20231106
 SUMMARY:STANDARD | Բելգիայի պրո լիգա | Տ13 | 🏟️ | KV M
@@ -3127,7 +4001,7 @@ DESCRIPTION:Սկիզբ: 16:00 (Europe/Madrid) · Բելգիայի պրո լ
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20231105-standard-liege-kv-mechelen@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20231105T150000Z
 DTEND:20231105T164500Z
 SUMMARY:Standard Liège 1-1 KV Mechelen
@@ -3136,7 +4010,7 @@ LOCATION:Stade Maurice Dufrasne\, Liège
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20231111-royal-antwerp-fc-standard-liege-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20231111
 DTEND;VALUE=DATE:20231112
 SUMMARY:STANDARD | Բելգիայի պրո լիգա | Տ14 | ✈️ | Royal
@@ -3146,7 +4020,7 @@ DESCRIPTION:Սկիզբ: 16:00 (Europe/Madrid) · Բելգիայի պրո լ
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20231111-royal-antwerp-fc-standard-liege@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20231111T150000Z
 DTEND:20231111T164500Z
 SUMMARY:Royal Antwerp FC 6-0 Standard Liège
@@ -3154,7 +4028,7 @@ DESCRIPTION:Բելգիայի պրո լիգա
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20231125-standard-liege-genk-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20231125
 DTEND;VALUE=DATE:20231126
 SUMMARY:STANDARD | Բելգիայի պրո լիգա | Տ15 | 🏟️ | Genk
@@ -3164,7 +4038,7 @@ DESCRIPTION:Սկիզբ: 20:45 (Europe/Madrid) · Բելգիայի պրո լ
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20231125-standard-liege-genk@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20231125T194500Z
 DTEND:20231125T213000Z
 SUMMARY:Standard Liège 1-0 Genk
@@ -3173,7 +4047,7 @@ LOCATION:Stade Maurice Dufrasne\, Liège
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20231203-club-brugge-standard-liege-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20231203
 DTEND;VALUE=DATE:20231204
 SUMMARY:STANDARD | Բելգիայի պրո լիգա | Տ16 | ✈️ | Club 
@@ -3183,7 +4057,7 @@ DESCRIPTION:Սկիզբ: 18:30 (Europe/Madrid) · Բելգիայի պրո լ
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20231203-club-brugge-standard-liege@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20231203T173000Z
 DTEND:20231203T191500Z
 SUMMARY:Club Brugge 2-0 Standard Liège
@@ -3191,8 +4065,27 @@ DESCRIPTION:Բելգիայի պրո լիգա
 LOCATION:Jan Breydel Stadium\, Bruges
 END:VEVENT
 BEGIN:VEVENT
+UID:bekervanbelgie-20231207-anderlecht-standard-liege-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231207
+DTEND;VALUE=DATE:20231208
+SUMMARY:STANDARD | Բելգիայի գավաթ | Ութերորդ փուլ 
+ | ✈️ | Anderlecht 🇧🇪
+DESCRIPTION:Սկիզբ: 20:30 (Europe/Madrid) · Բելգիայի գավա
+ թ\nՄարզադաշտ: Lotto Park\, Anderlecht
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20231207-anderlecht-standard-liege@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20231207T193000Z
+DTEND:20231207T211500Z
+SUMMARY:Anderlecht 2-0 Standard Liège
+DESCRIPTION:Բելգիայի գավաթ
+LOCATION:Lotto Park\, Anderlecht
+END:VEVENT
+BEGIN:VEVENT
 UID:proleaguebe-20231210-anderlecht-standard-liege-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20231210
 DTEND;VALUE=DATE:20231211
 SUMMARY:STANDARD | Բելգիայի պրո լիգա | Տ17 | ✈️ | Ander
@@ -3202,7 +4095,7 @@ DESCRIPTION:Սկիզբ: 18:30 (Europe/Madrid) · Բելգիայի պրո լ
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20231210-anderlecht-standard-liege@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20231210T173000Z
 DTEND:20231210T191500Z
 SUMMARY:Anderlecht 2-2 Standard Liège
@@ -3211,7 +4104,7 @@ LOCATION:Lotto Park\, Anderlecht
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20231216-standard-liege-sporting-charleroi-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20231216
 DTEND;VALUE=DATE:20231217
 SUMMARY:STANDARD | Բելգիայի պրո լիգա | Տ18 | 🏟️ | Spor
@@ -3221,7 +4114,7 @@ DESCRIPTION:Սկիզբ: 20:45 (Europe/Madrid) · Բելգիայի պրո լ
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20231216-standard-liege-sporting-charleroi@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20231216T194500Z
 DTEND:20231216T213000Z
 SUMMARY:Standard Liège 0-0 Sporting Charleroi
@@ -3230,7 +4123,7 @@ LOCATION:Stade Maurice Dufrasne\, Liège
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20231220-kv-mechelen-standard-liege-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20231220
 DTEND;VALUE=DATE:20231221
 SUMMARY:STANDARD | Բելգիայի պրո լիգա | Տ19 | ✈️ | KV Me
@@ -3240,7 +4133,7 @@ DESCRIPTION:Սկիզբ: 20:45 (Europe/Madrid) · Բելգիայի պրո լ
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20231220-kv-mechelen-standard-liege@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20231220T194500Z
 DTEND:20231220T213000Z
 SUMMARY:KV Mechelen 3-0 Standard Liège
@@ -3249,7 +4142,7 @@ LOCATION:Achter de Kazerne\, Eupen
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20231227-standard-liege-sint-truidense-vv-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20231227
 DTEND;VALUE=DATE:20231228
 SUMMARY:STANDARD | Բելգիայի պրո լիգա | Տ20 | 🏟️ | Sint
@@ -3259,7 +4152,7 @@ DESCRIPTION:Սկիզբ: 18:30 (Europe/Madrid) · Բելգիայի պրո լ
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20231227-standard-liege-sint-truidense-vv@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20231227T173000Z
 DTEND:20231227T191500Z
 SUMMARY:Standard Liège 1-1 Sint-Truidense VV
@@ -3268,7 +4161,7 @@ LOCATION:Stade Maurice Dufrasne\, Liège
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20240120-standard-liege-kortrijk-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20240120
 DTEND;VALUE=DATE:20240121
 SUMMARY:STANDARD | Բելգիայի պրո լիգա | Տ21 | 🏟️ | Kort
@@ -3278,7 +4171,7 @@ DESCRIPTION:Սկիզբ: 18:15 (Europe/Madrid) · Բելգիայի պրո լ
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20240120-standard-liege-kortrijk@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20240120T171500Z
 DTEND:20240120T190000Z
 SUMMARY:Standard Liège 0-1 Kortrijk
@@ -3287,7 +4180,7 @@ LOCATION:Stade Maurice Dufrasne\, Liège
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20240126-cercle-brugge-standard-liege-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20240126
 DTEND;VALUE=DATE:20240127
 SUMMARY:STANDARD | Բելգիայի պրո լիգա | Տ22 | ✈️ | Cercl
@@ -3297,7 +4190,7 @@ DESCRIPTION:Սկիզբ: 20:45 (Europe/Madrid) · Բելգիայի պրո լ
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20240126-cercle-brugge-standard-liege@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20240126T194500Z
 DTEND:20240126T213000Z
 SUMMARY:Cercle Brugge 1-1 Standard Liège
@@ -3306,7 +4199,7 @@ LOCATION:Jan Breydel Stadium\, Bruges
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20240131-standard-liege-royal-antwerp-fc-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20240131
 DTEND;VALUE=DATE:20240201
 SUMMARY:STANDARD | Բելգիայի պրո լիգա | Տ23 | 🏟️ | Roya
@@ -3316,7 +4209,7 @@ DESCRIPTION:Սկիզբ: 21:00 (Europe/Madrid) · Բելգիայի պրո լ
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20240131-standard-liege-royal-antwerp-fc@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20240131T200000Z
 DTEND:20240131T214500Z
 SUMMARY:Standard Liège 0-1 Royal Antwerp FC
@@ -3325,7 +4218,7 @@ LOCATION:Stade Maurice Dufrasne\, Liège
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20240203-rwd-molenbeek-standard-liege-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20240203
 DTEND;VALUE=DATE:20240204
 SUMMARY:STANDARD | Բելգիայի պրո լիգա | Տ24 | ✈️ | RWD M
@@ -3335,7 +4228,7 @@ DESCRIPTION:Սկիզբ: 16:00 (Europe/Madrid) · Բելգիայի պրո լ
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20240203-rwd-molenbeek-standard-liege@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20240203T150000Z
 DTEND:20240203T164500Z
 SUMMARY:RWD Molenbeek 2-2 Standard Liège
@@ -3343,7 +4236,7 @@ DESCRIPTION:Բելգիայի պրո լիգա
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20240210-standard-liege-oud-heverlee-leuven-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20240210
 DTEND;VALUE=DATE:20240211
 SUMMARY:STANDARD | Բելգիայի պրո լիգա | Տ25 | 🏟️ | Oud-
@@ -3353,7 +4246,7 @@ DESCRIPTION:Սկիզբ: 16:00 (Europe/Madrid) · Բելգիայի պրո լ
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20240210-standard-liege-oud-heverlee-leuven@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20240210T150000Z
 DTEND:20240210T164500Z
 SUMMARY:Standard Liège 1-0 Oud-Heverlee Leuven
@@ -3362,7 +4255,7 @@ LOCATION:Stade Maurice Dufrasne\, Liège
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20240216-kvc-westerlo-standard-liege-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20240216
 DTEND;VALUE=DATE:20240217
 SUMMARY:STANDARD | Բելգիայի պրո լիգա | Տ26 | ✈️ | KVC W
@@ -3372,7 +4265,7 @@ DESCRIPTION:Սկիզբ: 20:45 (Europe/Madrid) · Բելգիայի պրո լ
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20240216-kvc-westerlo-standard-liege@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20240216T194500Z
 DTEND:20240216T213000Z
 SUMMARY:KVC Westerlo 2-1 Standard Liège
@@ -3380,7 +4273,7 @@ DESCRIPTION:Բելգիայի պրո լիգա
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20240225-union-saint-gilloise-standard-liege-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20240225
 DTEND;VALUE=DATE:20240226
 SUMMARY:STANDARD | Բելգիայի պրո լիգա | Տ27 | ✈️ | Union
@@ -3390,7 +4283,7 @@ DESCRIPTION:Սկիզբ: 18:30 (Europe/Madrid) · Բելգիայի պրո լ
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20240225-union-saint-gilloise-standard-liege@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20240225T173000Z
 DTEND:20240225T191500Z
 SUMMARY:Union Saint-Gilloise 2-1 Standard Liège
@@ -3398,7 +4291,7 @@ DESCRIPTION:Բելգիայի պրո լիգա
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20240302-standard-liege-kaa-gent-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20240302
 DTEND;VALUE=DATE:20240303
 SUMMARY:STANDARD | Բելգիայի պրո լիգա | Տ28 | 🏟️ | KAA 
@@ -3408,7 +4301,7 @@ DESCRIPTION:Սկիզբ: 20:45 (Europe/Madrid) · Բելգիայի պրո լ
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20240302-standard-liege-kaa-gent@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20240302T194500Z
 DTEND:20240302T213000Z
 SUMMARY:Standard Liège 4-2 KAA Gent
@@ -3417,7 +4310,7 @@ LOCATION:Stade Maurice Dufrasne\, Liège
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20240310-genk-standard-liege-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20240310
 DTEND;VALUE=DATE:20240311
 SUMMARY:STANDARD | Բելգիայի պրո լիգա | Տ29 | ✈️ | Genk 
@@ -3427,7 +4320,7 @@ DESCRIPTION:Սկիզբ: 13:30 (Europe/Madrid) · Բելգիայի պրո լ
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20240310-genk-standard-liege@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20240310T123000Z
 DTEND:20240310T141500Z
 SUMMARY:Genk 1-0 Standard Liège
@@ -3436,7 +4329,7 @@ LOCATION:Cegeka Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20240316-standard-liege-kas-eupen-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20240316
 DTEND;VALUE=DATE:20240317
 SUMMARY:STANDARD | Բելգիայի պրո լիգա | Տ30 | 🏟️ | KAS 
@@ -3446,7 +4339,7 @@ DESCRIPTION:Սկիզբ: 18:15 (Europe/Madrid) · Բելգիայի պրո լ
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20240316-standard-liege-kas-eupen@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20240316T171500Z
 DTEND:20240316T190000Z
 SUMMARY:Standard Liège 4-0 KAS Eupen
@@ -3455,7 +4348,7 @@ LOCATION:Stade Maurice Dufrasne\, Liège
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20240329-kaa-gent-standard-liege-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20240329
 DTEND;VALUE=DATE:20240330
 SUMMARY:STANDARD | Բելգիայի պրո լիգա | Տ1 | ✈️ | KAA Ge
@@ -3465,7 +4358,7 @@ DESCRIPTION:Սկիզբ: 20:45 (Europe/Madrid) · Բելգիայի պրո լ
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20240329-kaa-gent-standard-liege@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20240329T194500Z
 DTEND:20240329T213000Z
 SUMMARY:KAA Gent 5-1 Standard Liège
@@ -3473,7 +4366,7 @@ DESCRIPTION:Բելգիայի պրո լիգա
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20240406-standard-liege-oud-heverlee-leuven-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20240406
 DTEND;VALUE=DATE:20240407
 SUMMARY:STANDARD | Բելգիայի պրո լիգա | Տ2 | 🏟️ | Oud-H
@@ -3483,7 +4376,7 @@ DESCRIPTION:Սկիզբ: 18:15 (Europe/Madrid) · Բելգիայի պրո լ
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20240406-standard-liege-oud-heverlee-leuven@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20240406T161500Z
 DTEND:20240406T180000Z
 SUMMARY:Standard Liège 0-0 Oud-Heverlee Leuven
@@ -3492,7 +4385,7 @@ LOCATION:Stade Maurice Dufrasne\, Liège
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20240412-sint-truidense-vv-standard-liege-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20240412
 DTEND;VALUE=DATE:20240413
 SUMMARY:STANDARD | Բելգիայի պրո լիգա | Տ3 | ✈️ | Sint-T
@@ -3502,7 +4395,7 @@ DESCRIPTION:Սկիզբ: 20:45 (Europe/Madrid) · Բելգիայի պրո լ
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20240412-sint-truidense-vv-standard-liege@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20240412T184500Z
 DTEND:20240412T203000Z
 SUMMARY:Sint-Truidense VV 3-3 Standard Liège
@@ -3510,7 +4403,7 @@ DESCRIPTION:Բելգիայի պրո լիգա
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20240420-kvc-westerlo-standard-liege-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20240420
 DTEND;VALUE=DATE:20240421
 SUMMARY:STANDARD | Բելգիայի պրո լիգա | Տ4 | ✈️ | KVC We
@@ -3520,7 +4413,7 @@ DESCRIPTION:Սկիզբ: 18:15 (Europe/Madrid) · Բելգիայի պրո լ
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20240420-kvc-westerlo-standard-liege@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20240420T161500Z
 DTEND:20240420T180000Z
 SUMMARY:KVC Westerlo 3-3 Standard Liège
@@ -3528,7 +4421,7 @@ DESCRIPTION:Բելգիայի պրո լիգա
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20240423-standard-liege-kv-mechelen-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20240423
 DTEND;VALUE=DATE:20240424
 SUMMARY:STANDARD | Բելգիայի պրո լիգա | Տ5 | 🏟️ | KV Me
@@ -3538,7 +4431,7 @@ DESCRIPTION:Սկիզբ: 20:30 (Europe/Madrid) · Բելգիայի պրո լ
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20240423-standard-liege-kv-mechelen@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20240423T183000Z
 DTEND:20240423T201500Z
 SUMMARY:Standard Liège 0-0 KV Mechelen
@@ -3547,7 +4440,7 @@ LOCATION:Stade Maurice Dufrasne\, Liège
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20240427-standard-liege-sint-truidense-vv-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20240427
 DTEND;VALUE=DATE:20240428
 SUMMARY:STANDARD | Բելգիայի պրո լիգա | Տ6 | 🏟️ | Sint-
@@ -3557,7 +4450,7 @@ DESCRIPTION:Սկիզբ: 18:15 (Europe/Madrid) · Բելգիայի պրո լ
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20240427-standard-liege-sint-truidense-vv@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20240427T161500Z
 DTEND:20240427T180000Z
 SUMMARY:Standard Liège 1-1 Sint-Truidense VV
@@ -3566,7 +4459,7 @@ LOCATION:Stade Maurice Dufrasne\, Liège
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20240505-oud-heverlee-leuven-standard-liege-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20240505
 DTEND;VALUE=DATE:20240506
 SUMMARY:STANDARD | Բելգիայի պրո լիգա | Տ7 | ✈️ | Oud-He
@@ -3576,7 +4469,7 @@ DESCRIPTION:Սկիզբ: 16:00 (Europe/Madrid) · Բելգիայի պրո լ
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20240505-oud-heverlee-leuven-standard-liege@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20240505T140000Z
 DTEND:20240505T154500Z
 SUMMARY:Oud-Heverlee Leuven 3-1 Standard Liège
@@ -3584,7 +4477,7 @@ DESCRIPTION:Բելգիայի պրո լիգա
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20240510-standard-liege-kvc-westerlo-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20240510
 DTEND;VALUE=DATE:20240511
 SUMMARY:STANDARD | Բելգիայի պրո լիգա | Տ8 | 🏟️ | KVC W
@@ -3594,7 +4487,7 @@ DESCRIPTION:Բելգիայի պրո լիգա\nՄարզադաշտ: Stade Mau
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20240510-standard-liege-kvc-westerlo@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20240510
 DTEND;VALUE=DATE:20240511
 SUMMARY:Standard Liège 0-5 KVC Westerlo
@@ -3603,7 +4496,7 @@ LOCATION:Stade Maurice Dufrasne\, Liège
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20240518-standard-liege-kaa-gent-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20240518
 DTEND;VALUE=DATE:20240519
 SUMMARY:STANDARD | Բելգիայի պրո լիգա | Տ9 | 🏟️ | KAA G
@@ -3613,7 +4506,7 @@ DESCRIPTION:Սկիզբ: 20:45 (Europe/Madrid) · Բելգիայի պրո լ
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20240518-standard-liege-kaa-gent@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20240518T184500Z
 DTEND:20240518T203000Z
 SUMMARY:Standard Liège 1-4 KAA Gent
@@ -3622,7 +4515,7 @@ LOCATION:Stade Maurice Dufrasne\, Liège
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20240525-kv-mechelen-standard-liege-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20240525
 DTEND;VALUE=DATE:20240526
 SUMMARY:STANDARD | Բելգիայի պրո լիգա | Տ10 | ✈️ | KV Me
@@ -3632,7 +4525,7 @@ DESCRIPTION:Սկիզբ: 20:30 (Europe/Madrid) · Բելգիայի պրո լ
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20240525-kv-mechelen-standard-liege@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20240525T183000Z
 DTEND:20240525T201500Z
 SUMMARY:KV Mechelen 3-2 Standard Liège
@@ -3641,7 +4534,7 @@ LOCATION:Achter de Kazerne\, Eupen
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20240728-genk-standard-liege-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20240728
 DTEND;VALUE=DATE:20240729
 SUMMARY:STANDARD | Բելգիայի պրո լիգա | Տ1 | ✈️ | Genk 
@@ -3651,7 +4544,7 @@ DESCRIPTION:Սկիզբ: 13:30 (Europe/Madrid) · Բելգիայի պրո լ
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20240728-genk-standard-liege@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20240728T113000Z
 DTEND:20240728T131500Z
 SUMMARY:Genk 0-0 Standard Liège
@@ -3660,7 +4553,7 @@ LOCATION:Cegeka Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20240804-standard-liege-club-brugge-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20240804
 DTEND;VALUE=DATE:20240805
 SUMMARY:STANDARD | Բելգիայի պրո լիգա | Տ2 | 🏟️ | Club 
@@ -3670,7 +4563,7 @@ DESCRIPTION:Սկիզբ: 18:30 (Europe/Madrid) · Բելգիայի պրո լ
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20240804-standard-liege-club-brugge@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20240804T163000Z
 DTEND:20240804T181500Z
 SUMMARY:Standard Liège 1-0 Club Brugge
@@ -3679,7 +4572,7 @@ LOCATION:Stade Maurice Dufrasne\, Liège
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20240809-standard-liege-kv-mechelen-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20240809
 DTEND;VALUE=DATE:20240810
 SUMMARY:STANDARD | Բելգիայի պրո լիգա | Տ3 | 🏟️ | KV Me
@@ -3689,7 +4582,7 @@ DESCRIPTION:Սկիզբ: 20:45 (Europe/Madrid) · Բելգիայի պրո լ
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20240809-standard-liege-kv-mechelen@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20240809T184500Z
 DTEND:20240809T203000Z
 SUMMARY:Standard Liège 0-0 KV Mechelen
@@ -3698,7 +4591,7 @@ LOCATION:Stade Maurice Dufrasne\, Liège
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20240818-kortrijk-standard-liege-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20240818
 DTEND;VALUE=DATE:20240819
 SUMMARY:STANDARD | Բելգիայի պրո լիգա | Տ4 | ✈️ | Kortri
@@ -3708,7 +4601,7 @@ DESCRIPTION:Սկիզբ: 18:30 (Europe/Madrid) · Բելգիայի պրո լ
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20240818-kortrijk-standard-liege@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20240818T163000Z
 DTEND:20240818T181500Z
 SUMMARY:Kortrijk 1-0 Standard Liège
@@ -3717,7 +4610,7 @@ LOCATION:Guldensporenstadion\, Kortrijk
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20240825-standard-liege-k-beerschot-va-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20240825
 DTEND;VALUE=DATE:20240826
 SUMMARY:STANDARD | Բելգիայի պրո լիգա | Տ5 | 🏟️ | K Bee
@@ -3727,7 +4620,7 @@ DESCRIPTION:Սկիզբ: 18:30 (Europe/Madrid) · Բելգիայի պրո լ
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20240825-standard-liege-k-beerschot-va@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20240825T163000Z
 DTEND:20240825T181500Z
 SUMMARY:Standard Liège 1-0 K Beerschot VA
@@ -3736,7 +4629,7 @@ LOCATION:Stade Maurice Dufrasne\, Liège
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20240831-oud-heverlee-leuven-standard-liege-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20240831
 DTEND;VALUE=DATE:20240901
 SUMMARY:STANDARD | Բելգիայի պրո լիգա | Տ6 | ✈️ | Oud-He
@@ -3746,7 +4639,7 @@ DESCRIPTION:Սկիզբ: 20:45 (Europe/Madrid) · Բելգիայի պրո լ
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20240831-oud-heverlee-leuven-standard-liege@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20240831T184500Z
 DTEND:20240831T203000Z
 SUMMARY:Oud-Heverlee Leuven 2-0 Standard Liège
@@ -3754,7 +4647,7 @@ DESCRIPTION:Բելգիայի պրո լիգա
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20240913-fcv-dender-eh-standard-liege-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20240913
 DTEND;VALUE=DATE:20240914
 SUMMARY:STANDARD | Բելգիայի պրո լիգա | Տ7 | ✈️ | FCV De
@@ -3764,7 +4657,7 @@ DESCRIPTION:Սկիզբ: 20:45 (Europe/Madrid) · Բելգիայի պրո լ
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20240913-fcv-dender-eh-standard-liege@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20240913T184500Z
 DTEND:20240913T203000Z
 SUMMARY:FCV Dender EH 0-2 Standard Liège
@@ -3772,7 +4665,7 @@ DESCRIPTION:Բելգիայի պրո լիգա
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20240920-standard-liege-union-saint-gilloise-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20240920
 DTEND;VALUE=DATE:20240921
 SUMMARY:STANDARD | Բելգիայի պրո լիգա | Տ8 | 🏟️ | Union
@@ -3782,7 +4675,7 @@ DESCRIPTION:Սկիզբ: 20:45 (Europe/Madrid) · Բելգիայի պրո լ
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20240920-standard-liege-union-saint-gilloise@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20240920T184500Z
 DTEND:20240920T203000Z
 SUMMARY:Standard Liège 0-0 Union Saint-Gilloise
@@ -3791,7 +4684,7 @@ LOCATION:Stade Maurice Dufrasne\, Liège
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20240928-standard-liege-kvc-westerlo-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20240928
 DTEND;VALUE=DATE:20240929
 SUMMARY:STANDARD | Բելգիայի պրո լիգա | Տ9 | 🏟️ | KVC W
@@ -3801,7 +4694,7 @@ DESCRIPTION:Սկիզբ: 18:15 (Europe/Madrid) · Բելգիայի պրո լ
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20240928-standard-liege-kvc-westerlo@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20240928T161500Z
 DTEND:20240928T180000Z
 SUMMARY:Standard Liège 1-2 KVC Westerlo
@@ -3810,7 +4703,7 @@ LOCATION:Stade Maurice Dufrasne\, Liège
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20241006-anderlecht-standard-liege-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20241006
 DTEND;VALUE=DATE:20241007
 SUMMARY:STANDARD | Բելգիայի պրո լիգա | Տ10 | ✈️ | Ander
@@ -3820,7 +4713,7 @@ DESCRIPTION:Սկիզբ: 13:30 (Europe/Madrid) · Բելգիայի պրո լ
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20241006-anderlecht-standard-liege@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20241006T113000Z
 DTEND:20241006T131500Z
 SUMMARY:Anderlecht 3-0 Standard Liège
@@ -3829,7 +4722,7 @@ LOCATION:Lotto Park\, Anderlecht
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20241020-standard-liege-sporting-charleroi-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20241020
 DTEND;VALUE=DATE:20241021
 SUMMARY:STANDARD | Բելգիայի պրո լիգա | Տ11 | 🏟️ | Spor
@@ -3839,7 +4732,7 @@ DESCRIPTION:Սկիզբ: 18:30 (Europe/Madrid) · Բելգիայի պրո լ
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20241020-standard-liege-sporting-charleroi@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20241020T163000Z
 DTEND:20241020T181500Z
 SUMMARY:Standard Liège 2-1 Sporting Charleroi
@@ -3848,7 +4741,7 @@ LOCATION:Stade Maurice Dufrasne\, Liège
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20241027-royal-antwerp-fc-standard-liege-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20241027
 DTEND;VALUE=DATE:20241028
 SUMMARY:STANDARD | Բելգիայի պրո լիգա | Տ12 | ✈️ | Royal
@@ -3858,7 +4751,7 @@ DESCRIPTION:Սկիզբ: 16:00 (Europe/Madrid) · Բելգիայի պրո լ
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20241027-royal-antwerp-fc-standard-liege@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20241027T150000Z
 DTEND:20241027T164500Z
 SUMMARY:Royal Antwerp FC 3-0 Standard Liège
@@ -3866,7 +4759,7 @@ DESCRIPTION:Բելգիայի պրո լիգա
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20241102-standard-liege-sint-truidense-vv-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20241102
 DTEND;VALUE=DATE:20241103
 SUMMARY:STANDARD | Բելգիայի պրո լիգա | Տ13 | 🏟️ | Sint
@@ -3876,7 +4769,7 @@ DESCRIPTION:Սկիզբ: 16:00 (Europe/Madrid) · Բելգիայի պրո լ
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20241102-standard-liege-sint-truidense-vv@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20241102T150000Z
 DTEND:20241102T164500Z
 SUMMARY:Standard Liège 2-1 Sint-Truidense VV
@@ -3885,7 +4778,7 @@ LOCATION:Stade Maurice Dufrasne\, Liège
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20241110-kaa-gent-standard-liege-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20241110
 DTEND;VALUE=DATE:20241111
 SUMMARY:STANDARD | Բելգիայի պրո լիգա | Տ14 | ✈️ | KAA G
@@ -3895,7 +4788,7 @@ DESCRIPTION:Սկիզբ: 16:00 (Europe/Madrid) · Բելգիայի պրո լ
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20241110-kaa-gent-standard-liege@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20241110T150000Z
 DTEND:20241110T164500Z
 SUMMARY:KAA Gent 5-0 Standard Liège
@@ -3903,7 +4796,7 @@ DESCRIPTION:Բելգիայի պրո լիգա
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20241123-standard-liege-cercle-brugge-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20241123
 DTEND;VALUE=DATE:20241124
 SUMMARY:STANDARD | Բելգիայի պրո լիգա | Տ15 | 🏟️ | Cerc
@@ -3913,7 +4806,7 @@ DESCRIPTION:Սկիզբ: 18:15 (Europe/Madrid) · Բելգիայի պրո լ
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20241123-standard-liege-cercle-brugge@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20241123T171500Z
 DTEND:20241123T190000Z
 SUMMARY:Standard Liège 1-0 Cercle Brugge
@@ -3922,7 +4815,7 @@ LOCATION:Stade Maurice Dufrasne\, Liège
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20241130-sporting-charleroi-standard-liege-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20241130
 DTEND;VALUE=DATE:20241201
 SUMMARY:STANDARD | Բելգիայի պրո լիգա | Տ16 | ✈️ | Sport
@@ -3932,15 +4825,34 @@ DESCRIPTION:Սկիզբ: 20:45 (Europe/Madrid) · Բելգիայի պրո լ
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20241130-sporting-charleroi-standard-liege@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20241130T194500Z
 DTEND:20241130T213000Z
 SUMMARY:Sporting Charleroi 1-1 Standard Liège
 DESCRIPTION:Բելգիայի պրո լիգա
 END:VEVENT
 BEGIN:VEVENT
+UID:bekervanbelgie-20241204-genk-standard-liege-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241204
+DTEND;VALUE=DATE:20241205
+SUMMARY:STANDARD | Բելգիայի գավաթ | Ութերորդ փուլ 
+ | ✈️ | Genk 🇧🇪
+DESCRIPTION:Սկիզբ: 20:30 (Europe/Madrid) · Բելգիայի գավա
+ թ\nՄարզադաշտ: Cegeka Arena\, Genk
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20241204-genk-standard-liege@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20241204T193000Z
+DTEND:20241204T211500Z
+SUMMARY:Genk 2-1 Standard Liège
+DESCRIPTION:Բելգիայի գավաթ
+LOCATION:Cegeka Arena\, Genk
+END:VEVENT
+BEGIN:VEVENT
 UID:proleaguebe-20241207-standard-liege-oud-heverlee-leuven-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20241207
 DTEND;VALUE=DATE:20241208
 SUMMARY:STANDARD | Բելգիայի պրո լիգա | Տ17 | 🏟️ | Oud-
@@ -3950,7 +4862,7 @@ DESCRIPTION:Սկիզբ: 18:15 (Europe/Madrid) · Բելգիայի պրո լ
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20241207-standard-liege-oud-heverlee-leuven@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20241207T171500Z
 DTEND:20241207T190000Z
 SUMMARY:Standard Liège 1-1 Oud-Heverlee Leuven
@@ -3959,7 +4871,7 @@ LOCATION:Stade Maurice Dufrasne\, Liège
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20241214-k-beerschot-va-standard-liege-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20241214
 DTEND;VALUE=DATE:20241215
 SUMMARY:STANDARD | Բելգիայի պրո լիգա | Տ18 | ✈️ | K Bee
@@ -3969,7 +4881,7 @@ DESCRIPTION:Սկիզբ: 16:00 (Europe/Madrid) · Բելգիայի պրո լ
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20241214-k-beerschot-va-standard-liege@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20241214T150000Z
 DTEND:20241214T164500Z
 SUMMARY:K Beerschot VA 0-0 Standard Liège
@@ -3977,7 +4889,7 @@ DESCRIPTION:Բելգիայի պրո լիգա
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20241222-standard-liege-kaa-gent-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20241222
 DTEND;VALUE=DATE:20241223
 SUMMARY:STANDARD | Բելգիայի պրո լիգա | Տ19 | 🏟️ | KAA 
@@ -3987,7 +4899,7 @@ DESCRIPTION:Սկիզբ: 16:00 (Europe/Madrid) · Բելգիայի պրո լ
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20241222-standard-liege-kaa-gent@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20241222T150000Z
 DTEND:20241222T164500Z
 SUMMARY:Standard Liège 0-1 KAA Gent
@@ -3996,7 +4908,7 @@ LOCATION:Stade Maurice Dufrasne\, Liège
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20241226-kv-mechelen-standard-liege-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20241226
 DTEND;VALUE=DATE:20241227
 SUMMARY:STANDARD | Բելգիայի պրո լիգա | Տ20 | ✈️ | KV Me
@@ -4006,7 +4918,7 @@ DESCRIPTION:Սկիզբ: 18:30 (Europe/Madrid) · Բելգիայի պրո լ
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20241226-kv-mechelen-standard-liege@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20241226T173000Z
 DTEND:20241226T191500Z
 SUMMARY:KV Mechelen 0-0 Standard Liège
@@ -4015,7 +4927,7 @@ LOCATION:Achter de Kazerne\, Eupen
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20250110-standard-liege-kortrijk-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20250110
 DTEND;VALUE=DATE:20250111
 SUMMARY:STANDARD | Բելգիայի պրո լիգա | Տ21 | 🏟️ | Kort
@@ -4025,7 +4937,7 @@ DESCRIPTION:Սկիզբ: 20:45 (Europe/Madrid) · Բելգիայի պրո լ
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20250110-standard-liege-kortrijk@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20250110T194500Z
 DTEND:20250110T213000Z
 SUMMARY:Standard Liège 1-0 Kortrijk
@@ -4034,7 +4946,7 @@ LOCATION:Stade Maurice Dufrasne\, Liège
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20250119-sint-truidense-vv-standard-liege-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20250119
 DTEND;VALUE=DATE:20250120
 SUMMARY:STANDARD | Բելգիայի պրո լիգա | Տ22 | ✈️ | Sint-
@@ -4044,7 +4956,7 @@ DESCRIPTION:Սկիզբ: 18:30 (Europe/Madrid) · Բելգիայի պրո լ
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20250119-sint-truidense-vv-standard-liege@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20250119T173000Z
 DTEND:20250119T191500Z
 SUMMARY:Sint-Truidense VV 1-2 Standard Liège
@@ -4052,7 +4964,7 @@ DESCRIPTION:Բելգիայի պրո լիգա
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20250126-standard-liege-fcv-dender-eh-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20250126
 DTEND;VALUE=DATE:20250127
 SUMMARY:STANDARD | Բելգիայի պրո լիգա | Տ23 | 🏟️ | FCV 
@@ -4062,7 +4974,7 @@ DESCRIPTION:Սկիզբ: 13:30 (Europe/Madrid) · Բելգիայի պրո լ
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20250126-standard-liege-fcv-dender-eh@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20250126T123000Z
 DTEND:20250126T141500Z
 SUMMARY:Standard Liège 1-0 FCV Dender EH
@@ -4071,7 +4983,7 @@ LOCATION:Stade Maurice Dufrasne\, Liège
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20250201-cercle-brugge-standard-liege-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20250201
 DTEND;VALUE=DATE:20250202
 SUMMARY:STANDARD | Բելգիայի պրո լիգա | Տ24 | ✈️ | Cercl
@@ -4081,7 +4993,7 @@ DESCRIPTION:Սկիզբ: 18:15 (Europe/Madrid) · Բելգիայի պրո լ
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20250201-cercle-brugge-standard-liege@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20250201T171500Z
 DTEND:20250201T190000Z
 SUMMARY:Cercle Brugge 1-1 Standard Liège
@@ -4090,7 +5002,7 @@ LOCATION:Jan Breydel Stadium\, Bruges
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20250209-kvc-westerlo-standard-liege-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20250209
 DTEND;VALUE=DATE:20250210
 SUMMARY:STANDARD | Բելգիայի պրո լիգա | Տ25 | ✈️ | KVC W
@@ -4100,7 +5012,7 @@ DESCRIPTION:Սկիզբ: 18:30 (Europe/Madrid) · Բելգիայի պրո լ
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20250209-kvc-westerlo-standard-liege@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20250209T173000Z
 DTEND:20250209T191500Z
 SUMMARY:KVC Westerlo 4-2 Standard Liège
@@ -4108,7 +5020,7 @@ DESCRIPTION:Բելգիայի պրո լիգա
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20250214-standard-liege-genk-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20250214
 DTEND;VALUE=DATE:20250215
 SUMMARY:STANDARD | Բելգիայի պրո լիգա | Տ26 | 🏟️ | Genk
@@ -4118,7 +5030,7 @@ DESCRIPTION:Սկիզբ: 20:45 (Europe/Madrid) · Բելգիայի պրո լ
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20250214-standard-liege-genk@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20250214T194500Z
 DTEND:20250214T213000Z
 SUMMARY:Standard Liège 1-2 Genk
@@ -4127,7 +5039,7 @@ LOCATION:Stade Maurice Dufrasne\, Liège
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20250223-club-brugge-standard-liege-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20250223
 DTEND;VALUE=DATE:20250224
 SUMMARY:STANDARD | Բելգիայի պրո լիգա | Տ27 | ✈️ | Club 
@@ -4137,7 +5049,7 @@ DESCRIPTION:Սկիզբ: 13:30 (Europe/Madrid) · Բելգիայի պրո լ
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20250223-club-brugge-standard-liege@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20250223T123000Z
 DTEND:20250223T141500Z
 SUMMARY:Club Brugge 1-2 Standard Liège
@@ -4146,7 +5058,7 @@ LOCATION:Jan Breydel Stadium\, Bruges
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20250302-standard-liege-anderlecht-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20250302
 DTEND;VALUE=DATE:20250303
 SUMMARY:STANDARD | Բելգիայի պրո լիգա | Տ28 | 🏟️ | Ande
@@ -4156,7 +5068,7 @@ DESCRIPTION:Սկիզբ: 18:30 (Europe/Madrid) · Բելգիայի պրո լ
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20250302-standard-liege-anderlecht@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20250302T173000Z
 DTEND:20250302T191500Z
 SUMMARY:Standard Liège 0-2 Anderlecht
@@ -4165,7 +5077,7 @@ LOCATION:Stade Maurice Dufrasne\, Liège
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20250309-union-saint-gilloise-standard-liege-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20250309
 DTEND;VALUE=DATE:20250310
 SUMMARY:STANDARD | Բելգիայի պրո լիգա | Տ29 | ✈️ | Union
@@ -4175,7 +5087,7 @@ DESCRIPTION:Սկիզբ: 19:15 (Europe/Madrid) · Բելգիայի պրո լ
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20250309-union-saint-gilloise-standard-liege@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20250309T181500Z
 DTEND:20250309T200000Z
 SUMMARY:Union Saint-Gilloise 3-0 Standard Liège
@@ -4183,7 +5095,7 @@ DESCRIPTION:Բելգիայի պրո լիգա
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20250316-standard-liege-royal-antwerp-fc-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20250316
 DTEND;VALUE=DATE:20250317
 SUMMARY:STANDARD | Բելգիայի պրո լիգա | Տ30 | 🏟️ | Roya
@@ -4193,7 +5105,7 @@ DESCRIPTION:Սկիզբ: 13:30 (Europe/Madrid) · Բելգիայի պրո լ
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20250316-standard-liege-royal-antwerp-fc@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20250316T123000Z
 DTEND:20250316T141500Z
 SUMMARY:Standard Liège 0-0 Royal Antwerp FC
@@ -4202,7 +5114,7 @@ LOCATION:Stade Maurice Dufrasne\, Liège
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20250329-standard-liege-kv-mechelen-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20250329
 DTEND;VALUE=DATE:20250330
 SUMMARY:STANDARD | Բելգիայի պրո լիգա | Տ1 | 🏟️ | KV Me
@@ -4212,7 +5124,7 @@ DESCRIPTION:Սկիզբ: 18:15 (Europe/Madrid) · Բելգիայի պրո լ
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20250329-standard-liege-kv-mechelen@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20250329T171500Z
 DTEND:20250329T190000Z
 SUMMARY:Standard Liège 2-2 KV Mechelen
@@ -4221,7 +5133,7 @@ LOCATION:Stade Maurice Dufrasne\, Liège
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20250406-sporting-charleroi-standard-liege-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20250406
 DTEND;VALUE=DATE:20250407
 SUMMARY:STANDARD | Բելգիայի պրո լիգա | Տ2 | ✈️ | Sporti
@@ -4231,7 +5143,7 @@ DESCRIPTION:Սկիզբ: 19:15 (Europe/Madrid) · Բելգիայի պրո լ
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20250406-sporting-charleroi-standard-liege@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20250406T171500Z
 DTEND:20250406T190000Z
 SUMMARY:Sporting Charleroi 1-0 Standard Liège
@@ -4239,7 +5151,7 @@ DESCRIPTION:Բելգիայի պրո լիգա
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20250413-fcv-dender-eh-standard-liege-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20250413
 DTEND;VALUE=DATE:20250414
 SUMMARY:STANDARD | Բելգիայի պրո լիգա | Տ3 | ✈️ | FCV De
@@ -4249,7 +5161,7 @@ DESCRIPTION:Սկիզբ: 19:15 (Europe/Madrid) · Բելգիայի պրո լ
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20250413-fcv-dender-eh-standard-liege@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20250413T171500Z
 DTEND:20250413T190000Z
 SUMMARY:FCV Dender EH 1-1 Standard Liège
@@ -4257,7 +5169,7 @@ DESCRIPTION:Բելգիայի պրո լիգա
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20250419-standard-liege-kvc-westerlo-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20250419
 DTEND;VALUE=DATE:20250420
 SUMMARY:STANDARD | Բելգիայի պրո լիգա | Տ4 | 🏟️ | KVC W
@@ -4267,7 +5179,7 @@ DESCRIPTION:Սկիզբ: 20:45 (Europe/Madrid) · Բելգիայի պրո լ
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20250419-standard-liege-kvc-westerlo@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20250419T184500Z
 DTEND:20250419T203000Z
 SUMMARY:Standard Liège 1-1 KVC Westerlo
@@ -4276,7 +5188,7 @@ LOCATION:Stade Maurice Dufrasne\, Liège
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20250422-standard-liege-oud-heverlee-leuven-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20250422
 DTEND;VALUE=DATE:20250423
 SUMMARY:STANDARD | Բելգիայի պրո լիգա | Տ5 | 🏟️ | Oud-H
@@ -4286,7 +5198,7 @@ DESCRIPTION:Սկիզբ: 20:30 (Europe/Madrid) · Բելգիայի պրո լ
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20250422-standard-liege-oud-heverlee-leuven@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20250422T183000Z
 DTEND:20250422T201500Z
 SUMMARY:Standard Liège 0-1 Oud-Heverlee Leuven
@@ -4295,7 +5207,7 @@ LOCATION:Stade Maurice Dufrasne\, Liège
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20250426-oud-heverlee-leuven-standard-liege-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20250426
 DTEND;VALUE=DATE:20250427
 SUMMARY:STANDARD | Բելգիայի պրո լիգա | Տ6 | ✈️ | Oud-He
@@ -4305,7 +5217,7 @@ DESCRIPTION:Սկիզբ: 16:00 (Europe/Madrid) · Բելգիայի պրո լ
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20250426-oud-heverlee-leuven-standard-liege@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20250426T140000Z
 DTEND:20250426T154500Z
 SUMMARY:Oud-Heverlee Leuven 1-1 Standard Liège
@@ -4313,7 +5225,7 @@ DESCRIPTION:Բելգիայի պրո լիգա
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20250504-standard-liege-sporting-charleroi-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20250504
 DTEND;VALUE=DATE:20250505
 SUMMARY:STANDARD | Բելգիայի պրո լիգա | Տ7 | 🏟️ | Sport
@@ -4323,7 +5235,7 @@ DESCRIPTION:Սկիզբ: 13:30 (Europe/Madrid) · Բելգիայի պրո լ
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20250504-standard-liege-sporting-charleroi@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20250504T113000Z
 DTEND:20250504T131500Z
 SUMMARY:Standard Liège 0-1 Sporting Charleroi
@@ -4332,7 +5244,7 @@ LOCATION:Stade Maurice Dufrasne\, Liège
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20250510-kv-mechelen-standard-liege-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20250510
 DTEND;VALUE=DATE:20250511
 SUMMARY:STANDARD | Բելգիայի պրո լիգա | Տ8 | ✈️ | KV Mec
@@ -4342,7 +5254,7 @@ DESCRIPTION:Սկիզբ: 18:15 (Europe/Madrid) · Բելգիայի պրո լ
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20250510-kv-mechelen-standard-liege@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20250510T161500Z
 DTEND:20250510T180000Z
 SUMMARY:KV Mechelen 0-0 Standard Liège
@@ -4351,7 +5263,7 @@ LOCATION:Achter de Kazerne\, Eupen
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20250517-standard-liege-fcv-dender-eh-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20250517
 DTEND;VALUE=DATE:20250518
 SUMMARY:STANDARD | Բելգիայի պրո լիգա | Տ9 | 🏟️ | FCV D
@@ -4361,7 +5273,7 @@ DESCRIPTION:Սկիզբ: 18:15 (Europe/Madrid) · Բելգիայի պրո լ
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20250517-standard-liege-fcv-dender-eh@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20250517T161500Z
 DTEND:20250517T180000Z
 SUMMARY:Standard Liège 0-0 FCV Dender EH
@@ -4370,7 +5282,7 @@ LOCATION:Stade Maurice Dufrasne\, Liège
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20250524-kvc-westerlo-standard-liege-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20250524
 DTEND;VALUE=DATE:20250525
 SUMMARY:STANDARD | Բելգիայի պրո լիգա | Տ10 | ✈️ | KVC W
@@ -4380,15 +5292,53 @@ DESCRIPTION:Սկիզբ: 20:00 (Europe/Madrid) · Բելգիայի պրո լ
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20250524-kvc-westerlo-standard-liege@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20250524T180000Z
 DTEND:20250524T194500Z
 SUMMARY:KVC Westerlo 0-0 Standard Liège
 DESCRIPTION:Բելգիայի պրո լիգա
 END:VEVENT
 BEGIN:VEVENT
+UID:bekervanbelgie-20251028-beveren-standard-liege-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20251028
+DTEND;VALUE=DATE:20251029
+SUMMARY:STANDARD | Բելգիայի գավաթ | Յոթերորդ փուլ 
+ | ✈️ | Beveren 🇧🇪
+DESCRIPTION:Սկիզբ: 20:30 (Europe/Madrid) · Բելգիայի գավա
+ թ\nՄարզադաշտ: Freethiel Stadion\, Beveren
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20251028-beveren-standard-liege@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20251028T193000Z
+DTEND:20251028T211500Z
+SUMMARY:Beveren 1-2 Standard Liège
+DESCRIPTION:Բելգիայի գավաթ
+LOCATION:Freethiel Stadion\, Beveren
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20251202-dender-eh-standard-liege-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20251202
+DTEND;VALUE=DATE:20251203
+SUMMARY:STANDARD | Բելգիայի գավաթ | Ութերորդ փուլ 
+ | ✈️ | Dender EH 🇧🇪
+DESCRIPTION:Սկիզբ: 20:30 (Europe/Madrid) · Բելգիայի գավա
+ թ\nՄարզադաշտ: Dender Football Complex\, Denderleeuw
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20251202-dender-eh-standard-liege@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20251202T193000Z
+DTEND:20251202T211500Z
+SUMMARY:Dender EH 3-2 Standard Liège
+DESCRIPTION:Բելգիայի գավաթ
+LOCATION:Dender Football Complex\, Denderleeuw
+END:VEVENT
+BEGIN:VEVENT
 UID:proleaguebe-20260808-standard-liege-cercle-brugge-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260808
 DTEND;VALUE=DATE:20260809
 SUMMARY:STANDARD | Բելգիայի պրո լիգա | Տ1 | 🏟️ | Cercl
@@ -4398,7 +5348,7 @@ DESCRIPTION:Սկիզբ: 18:15 (Europe/Madrid) · Բելգիայի պրո լ
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20260808-standard-liege-cercle-brugge@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260808T161500Z
 DTEND:20260808T180000Z
 SUMMARY:Standard Liège 2-2 Cercle Brugge
@@ -4407,7 +5357,7 @@ LOCATION:Stade Maurice Dufrasne\, Liège
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20260816-kv-mechelen-standard-liege-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260816
 DTEND;VALUE=DATE:20260817
 SUMMARY:STANDARD | Բելգիայի պրո լիգա | Տ2 | ✈️ | KV Mec
@@ -4417,7 +5367,7 @@ DESCRIPTION:Սկիզբ: 18:30 (Europe/Madrid) · Բելգիայի պրո լ
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20260816-kv-mechelen-standard-liege@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260816T163000Z
 DTEND:20260816T181500Z
 SUMMARY:KV Mechelen 3-3 Standard Liège
@@ -4426,7 +5376,7 @@ LOCATION:Achter de Kazerne\, Eupen
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20260821-standard-liege-la-louviere-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260821
 DTEND;VALUE=DATE:20260822
 SUMMARY:STANDARD | Բելգիայի պրո լիգա | Տ3 | 🏟️ | La Lo
@@ -4436,7 +5386,7 @@ DESCRIPTION:Սկիզբ: 20:45 (Europe/Madrid) · Բելգիայի պրո լ
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20260821-standard-liege-la-louviere@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260821T184500Z
 DTEND:20260821T203000Z
 SUMMARY:Standard Liège 2-0 La Louvière
@@ -4445,7 +5395,7 @@ LOCATION:Stade Maurice Dufrasne\, Liège
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20260829-oh-leuven-standard-liege-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260829
 DTEND;VALUE=DATE:20260830
 SUMMARY:STANDARD | Բելգիայի պրո լիգա | Տ4 | ✈️ | OH Leu
@@ -4455,7 +5405,7 @@ DESCRIPTION:Սկիզբ: 20:45 (Europe/Madrid) · Բելգիայի պրո լ
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20260829-oh-leuven-standard-liege@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260829T184500Z
 DTEND:20260829T203000Z
 SUMMARY:OH Leuven 1-2 Standard Liège
@@ -4464,7 +5414,7 @@ LOCATION:Den Dreef\, Leuven
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20260905-standard-liege-antwerp-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260905
 DTEND;VALUE=DATE:20260906
 SUMMARY:STANDARD | Բելգիայի պրո լիգա | Տ5 | 🏟️ | Antwe
@@ -4474,7 +5424,7 @@ DESCRIPTION:Սկիզբ: 20:45 (Europe/Madrid) · Բելգիայի պրո լ
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20260905-standard-liege-antwerp@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260905T184500Z
 DTEND:20260905T203000Z
 SUMMARY:Standard Liège 1-0 Antwerp
@@ -4483,7 +5433,7 @@ LOCATION:Stade Maurice Dufrasne\, Liège
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20260912-westerlo-standard-liege-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260912
 DTEND;VALUE=DATE:20260913
 SUMMARY:STANDARD | Բելգիայի պրո լիգա | Տ6 | ✈️ | Wester
@@ -4493,7 +5443,7 @@ DESCRIPTION:Սկիզբ: 18:15 (Europe/Madrid) · Բելգիայի պրո լ
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20260912-westerlo-standard-liege@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260912T161500Z
 DTEND:20260912T180000Z
 SUMMARY:Westerlo 4-2 Standard Liège
@@ -4502,7 +5452,7 @@ LOCATION:Het Kuipje\, Westerlo
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20260918-gent-standard-liege-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260918
 DTEND;VALUE=DATE:20260919
 SUMMARY:STANDARD | Բելգիայի պրո լիգա | Տ7 | ✈️ | Gent 
@@ -4512,7 +5462,7 @@ DESCRIPTION:Սկիզբ: 20:45 (Europe/Madrid) · Բելգիայի պրո լ
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20260918-gent-standard-liege@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260918T184500Z
 DTEND:20260918T203000Z
 SUMMARY:Gent 2-1 Standard Liège
@@ -4521,7 +5471,7 @@ LOCATION:Planet Group Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20261011-standard-liege-charleroi-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261011
 DTEND;VALUE=DATE:20261012
 SUMMARY:STANDARD | Բելգիայի պրո լիգա | Տ8 | 🏟️ | Charl
@@ -4531,7 +5481,7 @@ DESCRIPTION:Սկիզբ: 13:30 (Europe/Madrid) · Բելգիայի պրո լ
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20261011-standard-liege-charleroi@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261011T113000Z
 DTEND:20261011T131500Z
 SUMMARY:Standard Liège 0-1 Charleroi
@@ -4540,7 +5490,7 @@ LOCATION:Stade Maurice Dufrasne\, Liège
 END:VEVENT
 BEGIN:VEVENT
 UID:bekervanbelgie-20261016-standard-liege-dender-eh-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261016
 DTEND;VALUE=DATE:20261017
 SUMMARY:STANDARD | Բելգիայի գավաթ | Յոթերորդ փուլ 
@@ -4550,7 +5500,7 @@ DESCRIPTION:Սկիզբ: 21:00 (Europe/Madrid) · Բելգիայի գավա
 END:VEVENT
 BEGIN:VEVENT
 UID:bekervanbelgie-20261016-standard-liege-dender-eh@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261016T190000Z
 DTEND:20261016T204500Z
 SUMMARY:Standard Liège 2-0 Dender EH
@@ -4559,7 +5509,7 @@ LOCATION:Stade Maurice Dufrasne\, Liège
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20261025-genk-standard-liege-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261025
 DTEND;VALUE=DATE:20261026
 SUMMARY:STANDARD | Բելգիայի պրո լիգա | Տ9 | ✈️ | Genk 
@@ -4569,7 +5519,7 @@ DESCRIPTION:Սկիզբ: 13:30 (Europe/Madrid) · Բելգիայի պրո լ
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20261025-genk-standard-liege@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261025T123000Z
 DTEND:20261025T141500Z
 SUMMARY:Genk 2-1 Standard Liège
@@ -4578,7 +5528,7 @@ LOCATION:Cegeka Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20261031-standard-liege-kortrijk-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261031
 DTEND;VALUE=DATE:20261101
 SUMMARY:STANDARD | Բելգիայի պրո լիգա | Տ10 | 🏟️ | Kort
@@ -4588,7 +5538,7 @@ DESCRIPTION:Սկիզբ: 18:15 (Europe/Madrid) · Բելգիայի պրո լ
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20261031-standard-liege-kortrijk@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261031T171500Z
 DTEND:20261031T190000Z
 SUMMARY:Standard Liège 1-1 Kortrijk
@@ -4597,7 +5547,7 @@ LOCATION:Stade Maurice Dufrasne\, Liège
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20261106-standard-liege-beveren-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261106
 DTEND;VALUE=DATE:20261107
 SUMMARY:STANDARD | Բելգիայի պրո լիգա | Տ11 | 🏟️ | Beve
@@ -4607,7 +5557,7 @@ DESCRIPTION:Սկիզբ: 20:45 (Europe/Madrid) · Բելգիայի պրո լ
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20261106-standard-liege-beveren@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261106T194500Z
 DTEND:20261106T213000Z
 SUMMARY:Standard Liège 3-0 Beveren
@@ -4616,7 +5566,7 @@ LOCATION:Stade Maurice Dufrasne\, Liège
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20261129-standard-liege-club-brugge-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261129
 DTEND;VALUE=DATE:20261130
 SUMMARY:STANDARD | Բելգիայի պրո լիգա | Տ13 | 🏟️ | Club
@@ -4626,7 +5576,7 @@ DESCRIPTION:Սկիզբ: 18:30 (Europe/Madrid) · Բելգիայի պրո լ
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20261129-standard-liege-club-brugge@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261129T173000Z
 DTEND:20261129T191500Z
 SUMMARY:Standard Liège 3-1 Club Brugge
@@ -4635,7 +5585,7 @@ LOCATION:Stade Maurice Dufrasne\, Liège
 END:VEVENT
 BEGIN:VEVENT
 UID:bekervanbelgie-20261205-la-louviere-standard-liege-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:STANDARD | Բելգիայի գավաթ | Ութերորդ փուլ 
@@ -4645,7 +5595,7 @@ DESCRIPTION:Սկիզբ: 20:45 (Europe/Madrid) · Բելգիայի գավա
 END:VEVENT
 BEGIN:VEVENT
 UID:bekervanbelgie-20261205-la-louviere-standard-liege@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261205T194500Z
 DTEND:20261205T213000Z
 SUMMARY:La Louvière 2-1 Standard Liège
@@ -4654,7 +5604,7 @@ LOCATION:Easi Arena\, La Louvière
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20261212-zulte-waregem-standard-liege-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:STANDARD | Բելգիայի պրո լիգա | Տ14 | ✈️ | Zulte
@@ -4664,7 +5614,7 @@ DESCRIPTION:Սկիզբ: 20:45 (Europe/Madrid) · Բելգիայի պրո լ
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20261212-zulte-waregem-standard-liege@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261212T194500Z
 DTEND:20261212T213000Z
 SUMMARY:Zulte Waregem 4-2 Standard Liège
@@ -4673,7 +5623,7 @@ LOCATION:Elindus Arena\, Waregem
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20261220-standard-liege-anderlecht-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:STANDARD | Բելգիայի պրո լիգա | Տ15 | 🏟️ | Ande
@@ -4683,7 +5633,7 @@ DESCRIPTION:Սկիզբ: 13:30 (Europe/Madrid) · Բելգիայի պրո լ
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20261220-standard-liege-anderlecht@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261220T123000Z
 DTEND:20261220T141500Z
 SUMMARY:Standard Liège - Anderlecht
@@ -4692,7 +5642,7 @@ LOCATION:Stade Maurice Dufrasne\, Liège
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20261226-standard-liege-union-sg-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:STANDARD | Բելգիայի պրո լիգա | Տ16 | 🏟️ | Unio
@@ -4702,7 +5652,7 @@ DESCRIPTION:Սկիզբ: 20:45 (Europe/Madrid) · Բելգիայի պրո լ
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20261226-standard-liege-union-sg@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261226T194500Z
 DTEND:20261226T213000Z
 SUMMARY:Standard Liège - Union SG
@@ -4711,7 +5661,7 @@ LOCATION:Stade Maurice Dufrasne\, Liège
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20270117-sint-truiden-standard-liege-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 SUMMARY:STANDARD | Բելգիայի պրո լիգա | Տ17 | ✈️ | Sint-
@@ -4721,7 +5671,7 @@ DESCRIPTION:Սկիզբ: 13:30 (Europe/Madrid) · Բելգիայի պրո լ
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20270117-sint-truiden-standard-liege@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20270117T123000Z
 DTEND:20270117T141500Z
 SUMMARY:Sint-Truiden - Standard Liège
@@ -4730,7 +5680,7 @@ LOCATION:Stayen\, Sint-Truiden
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20270124-standard-liege-westerlo-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
 SUMMARY:STANDARD | Բելգիայի պրո լիգա | Տ18 | 🏟️ | West
@@ -4740,7 +5690,7 @@ DESCRIPTION:Սկիզբ: 13:30 (Europe/Madrid) · Բելգիայի պրո լ
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20270124-standard-liege-westerlo@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20270124T123000Z
 DTEND:20270124T141500Z
 SUMMARY:Standard Liège - Westerlo
@@ -4749,7 +5699,7 @@ LOCATION:Stade Maurice Dufrasne\, Liège
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20270129-cercle-brugge-standard-liege-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:STANDARD | Բելգիայի պրո լիգա | Տ19 | ✈️ | Cercl
@@ -4759,7 +5709,7 @@ DESCRIPTION:Սկիզբ: 20:45 (Europe/Madrid) · Բելգիայի պրո լ
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20270129-cercle-brugge-standard-liege@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20270129T194500Z
 DTEND:20270129T213000Z
 SUMMARY:Cercle Brugge - Standard Liège
@@ -4768,7 +5718,7 @@ LOCATION:Jan Breydel Stadium\, Bruges
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20270205-club-brugge-standard-liege-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:STANDARD | Բելգիայի պրո լիգա | Տ20 | ✈️ | Club 
@@ -4778,7 +5728,7 @@ DESCRIPTION:Սկիզբ: 20:45 (Europe/Madrid) · Բելգիայի պրո լ
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20270205-club-brugge-standard-liege@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20270205T194500Z
 DTEND:20270205T213000Z
 SUMMARY:Club Brugge - Standard Liège
@@ -4787,7 +5737,7 @@ LOCATION:Jan Breydel Stadium\, Bruges
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20270212-standard-liege-zulte-waregem-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:STANDARD | Բելգիայի պրո լիգա | Տ21 | 🏟️ | Zult
@@ -4797,7 +5747,7 @@ DESCRIPTION:Սկիզբ: 20:45 (Europe/Madrid) · Բելգիայի պրո լ
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20270212-standard-liege-zulte-waregem@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20270212T194500Z
 DTEND:20270212T213000Z
 SUMMARY:Standard Liège - Zulte Waregem
@@ -4806,7 +5756,7 @@ LOCATION:Stade Maurice Dufrasne\, Liège
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20270220-charleroi-standard-liege-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:STANDARD | Բելգիայի պրո լիգա | Տ22 | ✈️ | Charl
@@ -4816,7 +5766,7 @@ DESCRIPTION:Սկիզբ: 20:45 (Europe/Madrid) · Բելգիայի պրո լ
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20270220-charleroi-standard-liege@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20270220T194500Z
 DTEND:20270220T213000Z
 SUMMARY:Charleroi - Standard Liège
@@ -4825,7 +5775,7 @@ LOCATION:Stade du Pays de Charleroi\, Charleroi
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20270228-standard-liege-gent-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:STANDARD | Բելգիայի պրո լիգա | Տ23 | 🏟️ | Gent
@@ -4835,7 +5785,7 @@ DESCRIPTION:Սկիզբ: 16:00 (Europe/Madrid) · Բելգիայի պրո լ
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20270228-standard-liege-gent@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20270228T150000Z
 DTEND:20270228T164500Z
 SUMMARY:Standard Liège - Gent
@@ -4844,7 +5794,7 @@ LOCATION:Stade Maurice Dufrasne\, Liège
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20270307-union-sg-standard-liege-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270308
 SUMMARY:STANDARD | Բելգիայի պրո լիգա | Տ24 | ✈️ | Union
@@ -4854,7 +5804,7 @@ DESCRIPTION:Սկիզբ: 18:30 (Europe/Madrid) · Բելգիայի պրո լ
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20270307-union-sg-standard-liege@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20270307T173000Z
 DTEND:20270307T191500Z
 SUMMARY:Union SG - Standard Liège
@@ -4863,7 +5813,7 @@ LOCATION:Joseph Marien Stadium\, Forest
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20270312-standard-liege-kv-mechelen-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270312
 DTEND;VALUE=DATE:20270313
 SUMMARY:STANDARD | Բելգիայի պրո լիգա | Տ25 | 🏟️ | KV M
@@ -4873,7 +5823,7 @@ DESCRIPTION:Սկիզբ: 20:45 (Europe/Madrid) · Բելգիայի պրո լ
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20270312-standard-liege-kv-mechelen@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20270312T194500Z
 DTEND:20270312T213000Z
 SUMMARY:Standard Liège - KV Mechelen
@@ -4882,7 +5832,7 @@ LOCATION:Stade Maurice Dufrasne\, Liège
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20270321-anderlecht-standard-liege-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270321
 DTEND;VALUE=DATE:20270322
 SUMMARY:STANDARD | Բելգիայի պրո լիգա | Տ26 | ✈️ | Ander
@@ -4892,7 +5842,7 @@ DESCRIPTION:Սկիզբ: 18:30 (Europe/Madrid) · Բելգիայի պրո լ
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20270321-anderlecht-standard-liege@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20270321T173000Z
 DTEND:20270321T191500Z
 SUMMARY:Anderlecht - Standard Liège

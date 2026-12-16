@@ -3,24 +3,25 @@ VERSION:2.0
 PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Cwrt Y Vil · Cwpan Wales
+X-WR-CALNAME:Cwrt-Y-Vil · Cwpan Wales
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
-UID:welshcup-20260725-cwrt-y-vil-afan-united-dia@sportcal
-DTSTAMP:20261212T025340Z
-DTSTART;VALUE=DATE:20260725
-DTEND;VALUE=DATE:20260726
-SUMMARY:CWRT Y VIL | Cwpan Wales | Rownd gymhwyso gyntaf | 🏟️ | Afan U
- nited 🇬🇧
-DESCRIPTION:Cwpan Wales
+UID:welshcup-20230728-cardiff-corinthians-cwrt-y-vil-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230728
+DTEND;VALUE=DATE:20230729
+SUMMARY:CWRT-Y-VIL | Cwpan Wales | South Central | ✈️ | Cardiff Corinth
+ ians 🇬🇧
+DESCRIPTION:Cwpan Wales\nStadiwm: The Riverside GroundStation RoadRadyr
 END:VEVENT
 BEGIN:VEVENT
-UID:welshcup-20260725-cwrt-y-vil-afan-united@sportcal
-DTSTAMP:20261212T025340Z
-DTSTART;VALUE=DATE:20260725
-DTEND;VALUE=DATE:20260726
-SUMMARY:Cwrt Y Vil 0-2 Afan United
+UID:welshcup-20230728-cardiff-corinthians-cwrt-y-vil@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230728
+DTEND;VALUE=DATE:20230729
+SUMMARY:Cardiff Corinthians 7-2 Cwrt-Y-Vil
 DESCRIPTION:Cwpan Wales
+LOCATION:The Riverside GroundStation RoadRadyr
 END:VEVENT
 END:VCALENDAR

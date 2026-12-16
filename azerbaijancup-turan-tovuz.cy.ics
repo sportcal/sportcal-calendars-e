@@ -3,44 +3,83 @@ VERSION:2.0
 PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Turan Tovuz · Cwpan Aserbaijan
+X-WR-CALNAME:Turan-Tovuz · Cwpan Aserbaijan
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
-UID:azerbaijancup-20261201-turan-tovuz-kapaz-dia@sportcal
-DTSTAMP:20261215T012532Z
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261202
-SUMMARY:TURAN TOVUZ | Cwpan Aserbaijan | Last 16 | 🏟️ | Kapaz 🇦🇿
-DESCRIPTION:Cic gyntaf: 16:00 (Europe/Madrid) · Cwpan Aserbaijan\nStadiwm:
-  City Stadium\, Tovuz
+UID:azerbaijancup-20161012-turan-tovuz-bak-l-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20161012
+DTEND;VALUE=DATE:20161013
+SUMMARY:TURAN-TOVUZ | Cwpan Aserbaijan | Rownd gyntaf | 🏟️ | Bakılı 
+ 🇦🇿
+DESCRIPTION:Cic gyntaf: 12:00 (Europe/Madrid) · Cwpan Aserbaijan\nStadiwm:
+  Tovuz City Stadium\, Tovuz
 END:VEVENT
 BEGIN:VEVENT
-UID:azerbaijancup-20261201-turan-tovuz-kapaz@sportcal
-DTSTAMP:20261215T012532Z
-DTSTART:20261201T150000Z
-DTEND:20261201T164500Z
-SUMMARY:Turan Tovuz 2-0 Kapaz
+UID:azerbaijancup-20161012-turan-tovuz-bak-l@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20161012T100000Z
+DTEND:20161012T114500Z
+SUMMARY:Turan-Tovuz 4-0 Bakılı
 DESCRIPTION:Cwpan Aserbaijan
-LOCATION:City Stadium\, Tovuz
+LOCATION:Tovuz City Stadium\, Tovuz
 END:VEVENT
 BEGIN:VEVENT
-UID:azerbaijancup-20270202-zira-turan-tovuz-dia@sportcal
-DTSTAMP:20261215T012532Z
-DTSTART;VALUE=DATE:20270202
-DTEND;VALUE=DATE:20270203
-SUMMARY:TURAN TOVUZ | Cwpan Aserbaijan | Rownd yr wyth olaf | ✈️ | Zira
-  🇦🇿
-DESCRIPTION:Amser i'w gadarnhau · Cwpan Aserbaijan
+UID:azerbaijancup-20161203-turan-tovuz-zira-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20161203
+DTEND;VALUE=DATE:20161204
+SUMMARY:TURAN-TOVUZ | Cwpan Aserbaijan | Rownd ail | 🏟️ | Zira 🇦
+ 🇿
+DESCRIPTION:Cic gyntaf: 10:00 (Europe/Madrid) · Cwpan Aserbaijan\nStadiwm:
+  Tovuz City Stadium\, Tovuz
 END:VEVENT
 BEGIN:VEVENT
-UID:azerbaijancup-20270202-zira-turan-tovuz@sportcal
-DTSTAMP:20261215T012532Z
-DTSTART;VALUE=DATE:20270202
-DTEND;VALUE=DATE:20270203
-SUMMARY:Zira - Turan Tovuz · TBD
-DESCRIPTION:Yn aros am gadarnhad: nid yw'r amser dechrau'n swyddogol eto. 
- · Cwpan Aserbaijan
-LOCATION:Zira Olympic Sport Complex Stadium
+UID:azerbaijancup-20161203-turan-tovuz-zira@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20161203T090000Z
+DTEND:20161203T104500Z
+SUMMARY:Turan-Tovuz 0-1 Zira
+DESCRIPTION:Cwpan Aserbaijan
+LOCATION:Tovuz City Stadium\, Tovuz
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20171011-moik-baku-turan-tovuz-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20171011
+DTEND;VALUE=DATE:20171012
+SUMMARY:TURAN-TOVUZ | Cwpan Aserbaijan | Rownd gyntaf | ✈️ | MOIK Baku 
+ 🇦🇿
+DESCRIPTION:Cic gyntaf: 12:00 (Europe/Madrid) · Cwpan Aserbaijan\nStadiwm:
+  FC Baku Training Base\, Baku
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20171011-moik-baku-turan-tovuz@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20171011T100000Z
+DTEND:20171011T114500Z
+SUMMARY:MOIK Baku 2-1 Turan-Tovuz
+DESCRIPTION:Cwpan Aserbaijan
+LOCATION:FC Baku Training Base\, Baku
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20210125-turan-tovuz-gabala-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210125
+DTEND;VALUE=DATE:20210126
+SUMMARY:TURAN-TOVUZ | Cwpan Aserbaijan | Rownd gyntaf | 🏟️ | Gabala 
+ 🇦🇿
+DESCRIPTION:Cic gyntaf: 11:00 (Europe/Madrid) · Cwpan Aserbaijan\nStadiwm:
+  Tovuz City Stadium\, Tovuz
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20210125-turan-tovuz-gabala@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210125T100000Z
+DTEND:20210125T114500Z
+SUMMARY:Turan-Tovuz 0-2 Gabala
+DESCRIPTION:Cwpan Aserbaijan
+LOCATION:Tovuz City Stadium\, Tovuz
 END:VEVENT
 END:VCALENDAR

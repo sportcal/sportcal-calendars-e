@@ -4,12 +4,72 @@ PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Académica · Totes les competicions
-X-WR-CALDESC:Totes les competicions: Europa League\, Liga Portugal 2\, Taç
- a de Portugal.
-X-SPORTCAL-COMBINED:europa,ligaportugal2,tacadeportugal
+X-WR-CALDESC:Totes les competicions: Europa League\, Liga Portugal 2\, Supe
+ rtaça\, Taça da Liga\, Taça de Portugal.
+X-SPORTCAL-COMBINED:europa,ligaportugal2,supertaca,tacadaliga,tacadeportuga
+ l
+BEGIN:VEVENT
+UID:tacadaliga-20111008-penafiel-academica-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20111008
+DTEND;VALUE=DATE:20111009
+SUMMARY:ACADÉMICA | Португалия Лига кубогы | Екін
+ ші кезең - Бірінші матч | ✈️ | Penafiel 🇵🇹
+DESCRIPTION:Басталуы: 21:15 (Europe/Madrid) · Португалия
+  Лига кубогы\nСтадион: Estádio Municipal 25 de Abril\, P
+ enafiel\, Portugal
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadaliga-20111008-penafiel-academica@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20111008T191500Z
+DTEND:20111008T210000Z
+SUMMARY:Penafiel 1-1 Académica
+DESCRIPTION:Португалия Лига кубогы
+LOCATION:Estádio Municipal 25 de Abril\, Penafiel\, Portugal
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadaliga-20111113-academica-penafiel-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20111113
+DTEND;VALUE=DATE:20111114
+SUMMARY:ACADÉMICA | Португалия Лига кубогы | Екін
+ ші кезең - Қарымта матч | 🏟️ | Penafiel 🇵🇹
+DESCRIPTION:Басталуы: 20:15 (Europe/Madrid) · Португалия
+  Лига кубогы\nСтадион: Estádio Cidade de Coimbra\, Coimb
+ ra\, Portugal
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadaliga-20111113-academica-penafiel@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20111113T191500Z
+DTEND:20111113T210000Z
+SUMMARY:Académica 0-1 Penafiel
+DESCRIPTION:Португалия Лига кубогы
+LOCATION:Estádio Cidade de Coimbra\, Coimbra\, Portugal
+END:VEVENT
+BEGIN:VEVENT
+UID:supertaca-20120811-fc-porto-academica-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120811
+DTEND;VALUE=DATE:20120812
+SUMMARY:ACADÉMICA | Португалия Суперкубогы | Фина
+ л | ✈️ | FC Porto 🇵🇹
+DESCRIPTION:Португалия Суперкубогы\nСтадион: Es
+ tádio Municipal de Aveiro\, Aveiro
+END:VEVENT
+BEGIN:VEVENT
+UID:supertaca-20120811-fc-porto-academica@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120811
+DTEND;VALUE=DATE:20120812
+SUMMARY:FC Porto 1-0 Académica
+DESCRIPTION:Португалия Суперкубогы
+LOCATION:Estádio Municipal de Aveiro\, Aveiro
+END:VEVENT
 BEGIN:VEVENT
 UID:europa-20120920-fc-viktoria-plzen-academica-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20120920
 DTEND;VALUE=DATE:20120921
 SUMMARY:ACADÉMICA | Еуропа лигасы | Т1 | ✈️ | FC Viktoria
@@ -19,7 +79,7 @@ DESCRIPTION:Басталуы: 19:00 (Europe/Madrid) · УЕФА Еуроп
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20120920-fc-viktoria-plzen-academica@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20120920T170000Z
 DTEND:20120920T184500Z
 SUMMARY:FC Viktoria Plzen 3-1 Académica
@@ -28,7 +88,7 @@ LOCATION:Stadion města Plzně\, Plzeň
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20121004-academica-hapoel-tel-aviv-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20121004
 DTEND;VALUE=DATE:20121005
 SUMMARY:ACADÉMICA | Еуропа лигасы | Т2 | 🏟️ | Hapoel Tel
@@ -38,7 +98,7 @@ DESCRIPTION:Басталуы: 21:05 (Europe/Madrid) · УЕФА Еуроп
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20121004-academica-hapoel-tel-aviv@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20121004T190500Z
 DTEND:20121004T205000Z
 SUMMARY:Académica 1-1 Hapoel Tel Aviv
@@ -47,7 +107,7 @@ LOCATION:Estádio Cidade de Coimbra\, Coimbra
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20121025-atletico-madrid-academica-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20121025
 DTEND;VALUE=DATE:20121026
 SUMMARY:ACADÉMICA | Еуропа лигасы | Т3 | ✈️ | Atlético d
@@ -57,7 +117,7 @@ DESCRIPTION:Басталуы: 21:05 (Europe/Madrid) · УЕФА Еуроп
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20121025-atletico-madrid-academica@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20121025T190500Z
 DTEND:20121025T205000Z
 SUMMARY:Atlético de Madrid 2-1 Académica
@@ -66,7 +126,7 @@ LOCATION:Vicente Calderón\, Madrid
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20121108-academica-atletico-madrid-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20121108
 DTEND;VALUE=DATE:20121109
 SUMMARY:ACADÉMICA | Еуропа лигасы | Т4 | 🏟️ | Atlético 
@@ -76,7 +136,7 @@ DESCRIPTION:Басталуы: 19:00 (Europe/Madrid) · УЕФА Еуроп
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20121108-academica-atletico-madrid@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20121108T180000Z
 DTEND:20121108T194500Z
 SUMMARY:Académica 2-0 Atlético de Madrid
@@ -85,7 +145,7 @@ LOCATION:Estádio Cidade de Coimbra\, Coimbra
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20121122-academica-fc-viktoria-plzen-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20121122
 DTEND;VALUE=DATE:20121123
 SUMMARY:ACADÉMICA | Еуропа лигасы | Т5 | 🏟️ | FC Viktori
@@ -95,7 +155,7 @@ DESCRIPTION:Басталуы: 21:05 (Europe/Madrid) · УЕФА Еуроп
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20121122-academica-fc-viktoria-plzen@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20121122T200500Z
 DTEND:20121122T215000Z
 SUMMARY:Académica 1-1 FC Viktoria Plzen
@@ -104,7 +164,7 @@ LOCATION:Estádio Cidade de Coimbra\, Coimbra
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20121206-hapoel-tel-aviv-academica-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20121206
 DTEND;VALUE=DATE:20121207
 SUMMARY:ACADÉMICA | Еуропа лигасы | Т6 | ✈️ | Hapoel Tel 
@@ -114,7 +174,7 @@ DESCRIPTION:Басталуы: 19:00 (Europe/Madrid) · УЕФА Еуроп
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20121206-hapoel-tel-aviv-academica@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20121206T180000Z
 DTEND:20121206T194500Z
 SUMMARY:Hapoel Tel Aviv 2-0 Académica
@@ -122,8 +182,151 @@ DESCRIPTION:УЕФА Еуропа лигасы
 LOCATION:Bloomfield Stadium\, Tel Aviv
 END:VEVENT
 BEGIN:VEVENT
+UID:tacadaliga-20121219-moreirense-academica-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20121219
+DTEND;VALUE=DATE:20121220
+SUMMARY:ACADÉMICA | Португалия Лига кубогы | Үшін
+ ші кезең - D тобы | ✈️ | Moreirense 🇵🇹
+DESCRIPTION:Басталуы: 17:00 (Europe/Madrid) · Португалия
+  Лига кубогы\nСтадион: Parque de Jogos Comendador Joaquim
+  de Almeida Freitas\, Moreira de Cónegos
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadaliga-20121219-moreirense-academica@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20121219T160000Z
+DTEND:20121219T174500Z
+SUMMARY:Moreirense 2-2 Académica
+DESCRIPTION:Португалия Лига кубогы
+LOCATION:Parque de Jogos Comendador Joaquim de Almeida Freitas\, Moreira de
+  Cónegos
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadaliga-20121230-academica-olhanense-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20121230
+DTEND;VALUE=DATE:20121231
+SUMMARY:ACADÉMICA | Португалия Лига кубогы | Үшін
+ ші кезең - D тобы | 🏟️ | Olhanense 🇵🇹
+DESCRIPTION:Басталуы: 17:00 (Europe/Madrid) · Португалия
+  Лига кубогы\nСтадион: Estádio Cidade de Coimbra\, Coimb
+ ra
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadaliga-20121230-academica-olhanense@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20121230T160000Z
+DTEND:20121230T174500Z
+SUMMARY:Académica 0-0 Olhanense
+DESCRIPTION:Португалия Лига кубогы
+LOCATION:Estádio Cidade de Coimbra\, Coimbra
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadaliga-20130109-benfica-academica-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130109
+DTEND;VALUE=DATE:20130110
+SUMMARY:ACADÉMICA | Португалия Лига кубогы | Үшін
+ ші кезең - D тобы | ✈️ | Benfica 🇵🇹
+DESCRIPTION:Басталуы: 20:45 (Europe/Madrid) · Португалия
+  Лига кубогы\nСтадион: Estádio da Luz\, Lisbon
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadaliga-20130109-benfica-academica@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130109T194500Z
+DTEND:20130109T213000Z
+SUMMARY:Benfica 3-2 Académica
+DESCRIPTION:Португалия Лига кубогы
+LOCATION:Estádio da Luz\, Lisbon
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadaliga-20150916-maritimo-academica-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150916
+DTEND;VALUE=DATE:20150917
+SUMMARY:ACADÉMICA | Португалия Лига кубогы | Екін
+ ші кезең | ✈️ | Marítimo 🇵🇹
+DESCRIPTION:Басталуы: 17:00 (Europe/Madrid) · Португалия
+  Лига кубогы\nСтадион: Estádio dos Barreiros\, Funchal\,
+  Madeira
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadaliga-20150916-maritimo-academica@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150916T150000Z
+DTEND:20150916T164500Z
+SUMMARY:Marítimo 2-1 Académica
+DESCRIPTION:Португалия Лига кубогы
+LOCATION:Estádio dos Barreiros\, Funchal\, Madeira
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadaliga-20160730-gil-vicente-academica-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160730
+DTEND;VALUE=DATE:20160731
+SUMMARY:ACADÉMICA | Португалия Лига кубогы | Бірі
+ нші кезең | ✈️ | Gil Vicente 🇵🇹
+DESCRIPTION:Басталуы: 19:00 (Europe/Madrid) · Португалия
+  Лига кубогы\nСтадион: Estádio Cidade de Barcelos\, Barc
+ elos
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadaliga-20160730-gil-vicente-academica@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160730T170000Z
+DTEND:20160730T184500Z
+SUMMARY:Gil Vicente 0-0 Académica
+DESCRIPTION:Португалия Лига кубогы\nGil Vicente won 5
+ –4 on penalties.
+LOCATION:Estádio Cidade de Barcelos\, Barcelos
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadaliga-20170723-academica-arouca-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170723
+DTEND;VALUE=DATE:20170724
+SUMMARY:ACADÉMICA | Португалия Лига кубогы | Бірі
+ нші кезең | 🏟️ | Arouca 🇵🇹
+DESCRIPTION:Басталуы: 20:30 (Europe/Madrid) · Португалия
+  Лига кубогы\nСтадион: Estádio Cidade de Coimbra\, Coimb
+ ra
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadaliga-20170723-academica-arouca@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170723T183000Z
+DTEND:20170723T201500Z
+SUMMARY:Académica 0-0 Arouca
+DESCRIPTION:Португалия Лига кубогы\nArouca won 4–2 on
+  penalties.
+LOCATION:Estádio Cidade de Coimbra\, Coimbra
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadaliga-20180722-academica-leixoes-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180722
+DTEND;VALUE=DATE:20180723
+SUMMARY:ACADÉMICA | Португалия Лига кубогы | Бірі
+ нші кезең | 🏟️ | Leixões 🇵🇹
+DESCRIPTION:Басталуы: 20:45 (Europe/Madrid) · Португалия
+  Лига кубогы\nСтадион: Estádio Cidade de Coimbra\, Coimb
+ ra
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadaliga-20180722-academica-leixoes@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20180722T184500Z
+DTEND:20180722T203000Z
+SUMMARY:Académica 0-0 Leixões
+DESCRIPTION:Португалия Лига кубогы\nLeixões won 4–3 
+ on penalties.
+LOCATION:Estádio Cidade de Coimbra\, Coimbra
+END:VEVENT
+BEGIN:VEVENT
 UID:tacadeportugal-20180930-pedras-salgadas-academica-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20180930
 DTEND;VALUE=DATE:20181001
 SUMMARY:ACADÉMICA | Португалия кубогы | Екінші ке
@@ -133,7 +336,7 @@ DESCRIPTION:Басталуы: 16:00 (Europe/Madrid) · Португалия
 END:VEVENT
 BEGIN:VEVENT
 UID:tacadeportugal-20180930-pedras-salgadas-academica@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20180930T140000Z
 DTEND:20180930T154500Z
 SUMMARY:Pedras Salgadas 1-0 Académica
@@ -141,8 +344,49 @@ DESCRIPTION:Португалия кубогы
 LOCATION:Estádio da Portelinha\, Pedras Salgadas
 END:VEVENT
 BEGIN:VEVENT
+UID:tacadaliga-20190727-academica-farense-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190727
+DTEND;VALUE=DATE:20190728
+SUMMARY:ACADÉMICA | Португалия Лига кубогы | Бірі
+ нші кезең | 🏟️ | Farense 🇵🇹
+DESCRIPTION:Басталуы: 21:30 (Europe/Madrid) · Португалия
+  Лига кубогы\nСтадион: Estádio Cidade de Coimbra\, Coimb
+ ra
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadaliga-20190727-academica-farense@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190727T193000Z
+DTEND:20190727T211500Z
+SUMMARY:Académica 1-1 Farense
+DESCRIPTION:Португалия Лига кубогы\nAcadémica won 4–
+ 3 on penalties.
+LOCATION:Estádio Cidade de Coimbra\, Coimbra
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadaliga-20190803-portimonense-academica-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190803
+DTEND;VALUE=DATE:20190804
+SUMMARY:ACADÉMICA | Португалия Лига кубогы | Екін
+ ші кезең | ✈️ | Portimonense 🇵🇹
+DESCRIPTION:Басталуы: 19:00 (Europe/Madrid) · Португалия
+  Лига кубогы\nСтадион: Estádio Municipal de Portimão\, 
+ Portimão
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadaliga-20190803-portimonense-academica@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190803T170000Z
+DTEND:20190803T184500Z
+SUMMARY:Portimonense 2-0 Académica
+DESCRIPTION:Португалия Лига кубогы
+LOCATION:Estádio Municipal de Portimão\, Portimão
+END:VEVENT
+BEGIN:VEVENT
 UID:tacadeportugal-20190929-lusitano-vildemoinhos-academica-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20190929
 DTEND;VALUE=DATE:20190930
 SUMMARY:ACADÉMICA | Португалия кубогы | Екінші ке
@@ -153,7 +397,7 @@ DESCRIPTION:Басталуы: 16:00 (Europe/Madrid) · Португалия
 END:VEVENT
 BEGIN:VEVENT
 UID:tacadeportugal-20190929-lusitano-vildemoinhos-academica@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20190929T140000Z
 DTEND:20190929T154500Z
 SUMMARY:Lusitano Vildemoinhos 0-1 Académica
@@ -162,7 +406,7 @@ LOCATION:Estádio dos Trambelos\, Vildemoinhos\, Viseu
 END:VEVENT
 BEGIN:VEVENT
 UID:tacadeportugal-20191019-academica-portimonense-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20191019
 DTEND;VALUE=DATE:20191020
 SUMMARY:ACADÉMICA | Португалия кубогы | Үшінші ке
@@ -172,7 +416,7 @@ DESCRIPTION:Басталуы: 19:00 (Europe/Madrid) · Португалия
 END:VEVENT
 BEGIN:VEVENT
 UID:tacadeportugal-20191019-academica-portimonense@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20191019T170000Z
 DTEND:20191019T184500Z
 SUMMARY:Académica 2-1 Portimonense
@@ -181,7 +425,7 @@ LOCATION:Estádio Cidade de Coimbra\, Coimbra
 END:VEVENT
 BEGIN:VEVENT
 UID:tacadeportugal-20191123-fc-famalicao-academica-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20191123
 DTEND;VALUE=DATE:20191124
 SUMMARY:ACADÉMICA | Португалия кубогы | Төртінші 
@@ -192,7 +436,7 @@ DESCRIPTION:Басталуы: 17:45 (Europe/Madrid) · Португалия
 END:VEVENT
 BEGIN:VEVENT
 UID:tacadeportugal-20191123-fc-famalicao-academica@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20191123T164500Z
 DTEND:20191123T183000Z
 SUMMARY:FC Famalicão 1-0 Académica
@@ -201,7 +445,7 @@ LOCATION:Estádio Municipal 22 de Junho\, Vila Nova de Famalicão
 END:VEVENT
 BEGIN:VEVENT
 UID:tacadeportugal-20201123-academica-varzim-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20201123
 DTEND;VALUE=DATE:20201124
 SUMMARY:ACADÉMICA | Португалия кубогы | Үшінші ке
@@ -211,7 +455,7 @@ DESCRIPTION:Басталуы: 20:30 (Europe/Madrid) · Португалия
 END:VEVENT
 BEGIN:VEVENT
 UID:tacadeportugal-20201123-academica-varzim@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20201123T193000Z
 DTEND:20201123T211500Z
 SUMMARY:Académica 1-0 Varzim
@@ -220,7 +464,7 @@ LOCATION:Estádio Cidade de Coimbra\, Coimbra
 END:VEVENT
 BEGIN:VEVENT
 UID:tacadeportugal-20201211-academico-viseu-academica-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20201211
 DTEND;VALUE=DATE:20201212
 SUMMARY:ACADÉMICA | Португалия кубогы | Төртінші 
@@ -230,7 +474,7 @@ DESCRIPTION:Басталуы: 15:00 (Europe/Madrid) · Португалия
 END:VEVENT
 BEGIN:VEVENT
 UID:tacadeportugal-20201211-academico-viseu-academica@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20201211T140000Z
 DTEND:20201211T154500Z
 SUMMARY:Academico Viseu 3-0 Académica
@@ -238,8 +482,28 @@ DESCRIPTION:Португалия кубогы
 LOCATION:Estádio do Fontelo\, Viseu
 END:VEVENT
 BEGIN:VEVENT
+UID:tacadaliga-20210723-portimonense-academica-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210723
+DTEND;VALUE=DATE:20210724
+SUMMARY:ACADÉMICA | Португалия Лига кубогы | Бірі
+ нші кезең | ✈️ | Portimonense 🇵🇹
+DESCRIPTION:Басталуы: 21:15 (Europe/Madrid) · Португалия
+  Лига кубогы\nСтадион: Estádio Municipal de Portimão\, 
+ Portimão
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadaliga-20210723-portimonense-academica@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210723T191500Z
+DTEND:20210723T210000Z
+SUMMARY:Portimonense 2-1 Académica
+DESCRIPTION:Португалия Лига кубогы
+LOCATION:Estádio Municipal de Portimão\, Portimão
+END:VEVENT
+BEGIN:VEVENT
 UID:tacadeportugal-20210925-alpendorada-academica-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20210925
 DTEND;VALUE=DATE:20210926
 SUMMARY:ACADÉMICA | Португалия кубогы | Екінші ке
@@ -250,7 +514,7 @@ DESCRIPTION:Басталуы: 16:00 (Europe/Madrid) · Португалия
 END:VEVENT
 BEGIN:VEVENT
 UID:tacadeportugal-20210925-alpendorada-academica@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20210925T140000Z
 DTEND:20210925T154500Z
 SUMMARY:Alpendorada 1-2 Académica
@@ -259,7 +523,7 @@ LOCATION:Estádio Municipal de Alpendorada\, Alpendurada e Matos
 END:VEVENT
 BEGIN:VEVENT
 UID:tacadeportugal-20211015-academica-fc-famalicao-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20211015
 DTEND;VALUE=DATE:20211016
 SUMMARY:ACADÉMICA | Португалия кубогы | Үшінші ке
@@ -269,7 +533,7 @@ DESCRIPTION:Басталуы: 19:00 (Europe/Madrid) · Португалия
 END:VEVENT
 BEGIN:VEVENT
 UID:tacadeportugal-20211015-academica-fc-famalicao@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20211015T170000Z
 DTEND:20211015T184500Z
 SUMMARY:Académica 0-4 FC Famalicão
@@ -278,7 +542,7 @@ LOCATION:Estádio Cidade de Coimbra\, Coimbra
 END:VEVENT
 BEGIN:VEVENT
 UID:tacadeportugal-20221002-academica-tondela-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20221002
 DTEND;VALUE=DATE:20221003
 SUMMARY:ACADÉMICA | Португалия кубогы | Екінші ке
@@ -288,7 +552,7 @@ DESCRIPTION:Басталуы: 21:00 (Europe/Madrid) · Португалия
 END:VEVENT
 BEGIN:VEVENT
 UID:tacadeportugal-20221002-academica-tondela@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20221002T190000Z
 DTEND:20221002T204500Z
 SUMMARY:Académica 1-1 Tondela
@@ -298,7 +562,7 @@ LOCATION:Estádio Cidade de Coimbra\, Coimbra
 END:VEVENT
 BEGIN:VEVENT
 UID:tacadeportugal-20240907-academica-benfica-castelo-branco-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20240907
 DTEND;VALUE=DATE:20240908
 SUMMARY:ACADÉMICA | Португалия кубогы | Бірінші к
@@ -308,7 +572,7 @@ DESCRIPTION:Португалия кубогы\nСтадион: Estádio Cid
 END:VEVENT
 BEGIN:VEVENT
 UID:tacadeportugal-20240907-academica-benfica-castelo-branco@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20240907
 DTEND;VALUE=DATE:20240908
 SUMMARY:Académica 2-0 Benfica Castelo Branco
@@ -317,7 +581,7 @@ LOCATION:Estádio Cidade de Coimbra
 END:VEVENT
 BEGIN:VEVENT
 UID:tacadeportugal-20240921-academica-torreense-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20240921
 DTEND;VALUE=DATE:20240922
 SUMMARY:ACADÉMICA | Португалия кубогы | Екінші ке
@@ -327,7 +591,7 @@ DESCRIPTION:Португалия кубогы\nСтадион: Estádio Cid
 END:VEVENT
 BEGIN:VEVENT
 UID:tacadeportugal-20240921-academica-torreense@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20240921
 DTEND;VALUE=DATE:20240922
 SUMMARY:Académica 0-1 Torreense
@@ -337,7 +601,7 @@ LOCATION:Estádio Cidade de Coimbra
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20260808-chaves-academica-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260808
 DTEND;VALUE=DATE:20260809
 SUMMARY:ACADÉMICA | Лига Португалия 2 | Т1 | ✈️ | Chave
@@ -347,7 +611,7 @@ DESCRIPTION:Басталуы: 12:00 (Europe/Madrid) · Лига Порту
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20260808-chaves-academica@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260808T100000Z
 DTEND:20260808T114500Z
 SUMMARY:Chaves 1-4 Académica
@@ -356,7 +620,7 @@ LOCATION:Estádio Municipal de Chaves
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20260814-academica-feirense-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260814
 DTEND;VALUE=DATE:20260815
 SUMMARY:ACADÉMICA | Лига Португалия 2 | Т2 | 🏟️ | Feir
@@ -366,7 +630,7 @@ DESCRIPTION:Басталуы: 19:00 (Europe/Madrid) · Лига Порту
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20260814-academica-feirense@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260814T170000Z
 DTEND:20260814T184500Z
 SUMMARY:Académica 1-0 Feirense
@@ -375,7 +639,7 @@ LOCATION:Estádio Cidade de Coimbra
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20260821-tondela-academica-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260821
 DTEND;VALUE=DATE:20260822
 SUMMARY:ACADÉMICA | Лига Португалия 2 | Т3 | ✈️ | Tonde
@@ -385,7 +649,7 @@ DESCRIPTION:Басталуы: 21:15 (Europe/Madrid) · Лига Порту
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20260821-tondela-academica@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260821T191500Z
 DTEND:20260821T210000Z
 SUMMARY:Tondela 0-2 Académica
@@ -394,7 +658,7 @@ LOCATION:Estádio João Cardoso
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20260829-academica-lusitania-de-lourosa-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260829
 DTEND;VALUE=DATE:20260830
 SUMMARY:ACADÉMICA | Лига Португалия 2 | Т4 | 🏟️ | Lusi
@@ -404,7 +668,7 @@ DESCRIPTION:Басталуы: 15:00 (Europe/Madrid) · Лига Порту
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20260829-academica-lusitania-de-lourosa@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260829T130000Z
 DTEND:20260829T144500Z
 SUMMARY:Académica 0-2 Lusitânia de Lourosa
@@ -413,7 +677,7 @@ LOCATION:Estádio Cidade de Coimbra
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20260905-penafiel-academica-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260905
 DTEND;VALUE=DATE:20260906
 SUMMARY:ACADÉMICA | Лига Португалия 2 | Т5 | ✈️ | Penaf
@@ -423,7 +687,7 @@ DESCRIPTION:Басталуы: 15:00 (Europe/Madrid) · Лига Порту
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20260905-penafiel-academica@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260905T130000Z
 DTEND:20260905T144500Z
 SUMMARY:Penafiel 4-1 Académica
@@ -432,7 +696,7 @@ LOCATION:Estádio Municipal 25 de Abril
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20260911-academica-benfica-b-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260911
 DTEND;VALUE=DATE:20260912
 SUMMARY:ACADÉMICA | Лига Португалия 2 | Т6 | 🏟️ | Benf
@@ -442,7 +706,7 @@ DESCRIPTION:Басталуы: 21:45 (Europe/Madrid) · Лига Порту
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20260911-academica-benfica-b@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260911T194500Z
 DTEND:20260911T213000Z
 SUMMARY:Académica 0-3 Benfica B
@@ -451,7 +715,7 @@ LOCATION:Estádio Cidade de Coimbra
 END:VEVENT
 BEGIN:VEVENT
 UID:tacadeportugal-20260918-real-sc-academica-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260918
 DTEND;VALUE=DATE:20260919
 SUMMARY:ACADÉMICA | Португалия кубогы | Екінші ке
@@ -461,7 +725,7 @@ DESCRIPTION:Португалия кубогы\nСтадион: Complexo Des
 END:VEVENT
 BEGIN:VEVENT
 UID:tacadeportugal-20260918-real-sc-academica@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260918
 DTEND;VALUE=DATE:20260919
 SUMMARY:Real SC 1-4 Académica
@@ -470,7 +734,7 @@ LOCATION:Complexo Desportivo do Real SC
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20261011-uniao-de-leiria-academica-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261011
 DTEND;VALUE=DATE:20261012
 SUMMARY:ACADÉMICA | Лига Португалия 2 | Т7 | ✈️ | Uniã
@@ -480,7 +744,7 @@ DESCRIPTION:Басталуы: 19:00 (Europe/Madrid) · Лига Порту
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20261011-uniao-de-leiria-academica@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261011T170000Z
 DTEND:20261011T184500Z
 SUMMARY:União de Leiria 0-2 Académica
@@ -489,7 +753,7 @@ LOCATION:Estádio Dr. Magalhães Pessoa
 END:VEVENT
 BEGIN:VEVENT
 UID:tacadeportugal-20261017-academica-amarante-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261017
 DTEND;VALUE=DATE:20261018
 SUMMARY:ACADÉMICA | Португалия кубогы | Үшінші ке
@@ -499,7 +763,7 @@ DESCRIPTION:Португалия кубогы\nСтадион: Estádio Cid
 END:VEVENT
 BEGIN:VEVENT
 UID:tacadeportugal-20261017-academica-amarante@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261017
 DTEND;VALUE=DATE:20261018
 SUMMARY:Académica 3-2 Amarante
@@ -508,7 +772,7 @@ LOCATION:Estádio Cidade de Coimbra
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20261024-academica-leixoes-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261024
 DTEND;VALUE=DATE:20261025
 SUMMARY:ACADÉMICA | Лига Португалия 2 | Т8 | 🏟️ | Leix
@@ -518,7 +782,7 @@ DESCRIPTION:Басталуы: 12:00 (Europe/Madrid) · Лига Порту
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20261024-academica-leixoes@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261024T100000Z
 DTEND:20261024T114500Z
 SUMMARY:Académica 4-0 Leixões
@@ -527,7 +791,7 @@ LOCATION:Estádio Cidade de Coimbra
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20261101-vizela-academica-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261101
 DTEND;VALUE=DATE:20261102
 SUMMARY:ACADÉMICA | Лига Португалия 2 | Т9 | ✈️ | Vizel
@@ -537,7 +801,7 @@ DESCRIPTION:Басталуы: 12:00 (Europe/Madrid) · Лига Порту
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20261101-vizela-academica@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261101T110000Z
 DTEND:20261101T124500Z
 SUMMARY:Vizela 2-1 Académica
@@ -546,7 +810,7 @@ LOCATION:Estádio do FC Vizela
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20261107-academica-amarante-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261107
 DTEND;VALUE=DATE:20261108
 SUMMARY:ACADÉMICA | Лига Португалия 2 | Т10 | 🏟️ | Ama
@@ -556,7 +820,7 @@ DESCRIPTION:Басталуы: 16:30 (Europe/Madrid) · Лига Порту
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20261107-academica-amarante@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261107T153000Z
 DTEND:20261107T171500Z
 SUMMARY:Académica 1-1 Amarante
@@ -565,7 +829,7 @@ LOCATION:Estádio Cidade de Coimbra
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20261115-portimonense-academica-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261115
 DTEND;VALUE=DATE:20261116
 SUMMARY:ACADÉMICA | Лига Португалия 2 | Т11 | ✈️ | Port
@@ -575,7 +839,7 @@ DESCRIPTION:Басталуы: 15:00 (Europe/Madrid) · Лига Порту
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20261115-portimonense-academica@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261115T140000Z
 DTEND:20261115T154500Z
 SUMMARY:Portimonense 0-0 Académica
@@ -584,7 +848,7 @@ LOCATION:Estádio Municipal de Portimão
 END:VEVENT
 BEGIN:VEVENT
 UID:tacadeportugal-20261122-sanjoanense-academica-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261122
 DTEND;VALUE=DATE:20261123
 SUMMARY:ACADÉMICA | Португалия кубогы | Төртінші 
@@ -594,7 +858,7 @@ DESCRIPTION:Португалия кубогы\nСтадион: Estádio Con
 END:VEVENT
 BEGIN:VEVENT
 UID:tacadeportugal-20261122-sanjoanense-academica@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261122
 DTEND;VALUE=DATE:20261123
 SUMMARY:Sanjoanense 1-2 Académica
@@ -603,7 +867,7 @@ LOCATION:Estádio Conde Dias Garcia
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20261130-academica-torreense-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261130
 DTEND;VALUE=DATE:20261201
 SUMMARY:ACADÉMICA | Лига Португалия 2 | Т12 | 🏟️ | Tor
@@ -613,7 +877,7 @@ DESCRIPTION:Басталуы: 19:00 (Europe/Madrid) · Лига Порту
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20261130-academica-torreense@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261130T180000Z
 DTEND:20261130T194500Z
 SUMMARY:Académica 0-0 Torreense
@@ -622,7 +886,7 @@ LOCATION:Estádio Cidade de Coimbra
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20261205-porto-b-academica-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:ACADÉMICA | Лига Португалия 2 | Т13 | ✈️ | Port
@@ -632,7 +896,7 @@ DESCRIPTION:Басталуы: 12:00 (Europe/Madrid) · Лига Порту
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20261205-porto-b-academica@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261205T110000Z
 DTEND:20261205T124500Z
 SUMMARY:Porto B 2-3 Académica
@@ -641,7 +905,7 @@ LOCATION:Estádio Luís Filipe de Menezes
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20261213-sporting-b-academica-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:ACADÉMICA | Лига Португалия 2 | Т14 | ✈️ | Spor
@@ -651,7 +915,7 @@ DESCRIPTION:Басталуы: 12:00 (Europe/Madrid) · Лига Порту
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20261213-sporting-b-academica@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261213T110000Z
 DTEND:20261213T124500Z
 SUMMARY:Sporting B 2-3 Académica
@@ -660,7 +924,7 @@ LOCATION:Estádio Aurélio Pereira
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20261219-academica-avs-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:ACADÉMICA | Лига Португалия 2 | Т15 | 🏟️ | AVS
@@ -670,7 +934,7 @@ DESCRIPTION:Басталуы: 12:00 (Europe/Madrid) · Лига Порту
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20261219-academica-avs@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261219T110000Z
 DTEND:20261219T124500Z
 SUMMARY:Académica - AVS
@@ -679,7 +943,7 @@ LOCATION:Estádio Cidade de Coimbra
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20261227-felgueiras-academica-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 SUMMARY:ACADÉMICA | Лига Португалия 2 | Т16 | ✈️ | Felg
@@ -689,7 +953,7 @@ DESCRIPTION:Басталуы: 19:00 (Europe/Madrid) · Лига Порту
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20261227-felgueiras-academica@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261227T180000Z
 DTEND:20261227T194500Z
 SUMMARY:Felgueiras - Académica
@@ -698,7 +962,7 @@ LOCATION:Estádio Dr. Machado de Matos
 END:VEVENT
 BEGIN:VEVENT
 UID:tacadeportugal-20270103-farense-academica-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
 SUMMARY:ACADÉMICA | Португалия кубогы | Бесінші к
@@ -708,7 +972,7 @@ DESCRIPTION:Уақыты растауды күтуде · Португал
 END:VEVENT
 BEGIN:VEVENT
 UID:tacadeportugal-20270103-farense-academica@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
 SUMMARY:Farense - Académica · TBD
@@ -718,7 +982,7 @@ LOCATION:Estádio de São Luís
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20270108-academica-farense-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:ACADÉMICA | Лига Португалия 2 | Т17 | 🏟️ | Far
@@ -728,7 +992,7 @@ DESCRIPTION:Уақыты растауды күтуде · Лига Порт
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20270108-academica-farense@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:Académica - Farense · TBD

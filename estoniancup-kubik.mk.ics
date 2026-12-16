@@ -1,0 +1,44 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Kubik · Куп Естонија
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:estoniancup-20240806-kubik-marjamaa-kompanii-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240806
+DTEND;VALUE=DATE:20240807
+SUMMARY:KUBIK | Куп Естонија | 1/32-финале | 🏟️ | Mä
+ rjamaa Kompanii 🇪🇪
+DESCRIPTION:Куп Естонија
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20240806-kubik-marjamaa-kompanii@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240806
+DTEND;VALUE=DATE:20240807
+SUMMARY:Kubik 3-4 Märjamaa Kompanii
+DESCRIPTION:Куп Естонија\nПо продолженијата.
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20250610-marjamaa-kompanii-kubik-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250610
+DTEND;VALUE=DATE:20250611
+SUMMARY:KUBIK | Куп Естонија | Прво коло | ✈️ | Mär
+ jamaa Kompanii 🇪🇪
+DESCRIPTION:Куп Естонија\nСтадион: Amahoro Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20250610-marjamaa-kompanii-kubik@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250610
+DTEND;VALUE=DATE:20250611
+SUMMARY:Märjamaa Kompanii 4-0 Kubik
+DESCRIPTION:Куп Естонија
+LOCATION:Amahoro Stadium
+END:VEVENT
+END:VCALENDAR

@@ -4,12 +4,32 @@ PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:KAA Gent · Totes les competicions
-X-WR-CALDESC:Totes les competicions: Belgian Cup\, Champions\, Conference L
- eague\, Europa League\, Belgian Pro League.
-X-SPORTCAL-COMBINED:bekervanbelgie,champions,conference,europa,proleaguebe
+X-WR-CALDESC:Totes les competicions: Belgian Cup\, Belgian Super Cup\, Cham
+ pions\, Conference League\, Europa League\, Belgian Pro League.
+X-SPORTCAL-COMBINED:bekervanbelgie,belgiansupercup,champions,conference,eur
+ opa,proleaguebe
+BEGIN:VEVENT
+UID:belgiansupercup-20100723-anderlecht-gent-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20100723
+DTEND;VALUE=DATE:20100724
+SUMMARY:GENT | Суперкубак Бельгіі | Фінал | ✈️ | 
+ Anderlecht 🇧🇪
+DESCRIPTION:Пачатак: 21:45 (Europe/Madrid) · Суперкубак 
+ Бельгіі\nСтадыён: Constant Vanden Stock Stadium\, Brussels
+END:VEVENT
+BEGIN:VEVENT
+UID:belgiansupercup-20100723-anderlecht-gent@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20100723T194500Z
+DTEND:20100723T213000Z
+SUMMARY:Anderlecht 1-0 Gent
+DESCRIPTION:Суперкубак Бельгіі
+LOCATION:Constant Vanden Stock Stadium\, Brussels
+END:VEVENT
 BEGIN:VEVENT
 UID:europa-20100916-pfc-levski-sofia-kaa-gent-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20100916
 DTEND;VALUE=DATE:20100917
 SUMMARY:GENT | Ліга Еўропы | Т1 | ✈️ | PFC Levski Sofia 🇧
@@ -19,7 +39,7 @@ DESCRIPTION:Пачатак: 19:00 (Europe/Madrid) · Ліга Еўропы
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20100916-pfc-levski-sofia-kaa-gent@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20100916T170000Z
 DTEND:20100916T184500Z
 SUMMARY:PFC Levski Sofia 3-2 KAA Gent
@@ -28,7 +48,7 @@ LOCATION:Georgi Asparuhov Stadium\, Sofia
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20100930-kaa-gent-lille-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20100930
 DTEND;VALUE=DATE:20101001
 SUMMARY:GENT | Ліга Еўропы | Т2 | 🏟️ | Lille 🇫🇷
@@ -37,7 +57,7 @@ DESCRIPTION:Пачатак: 21:05 (Europe/Madrid) · Ліга Еўропы
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20100930-kaa-gent-lille@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20100930T190500Z
 DTEND:20100930T205000Z
 SUMMARY:KAA Gent 1-1 Lille
@@ -46,7 +66,7 @@ LOCATION:Jules Ottenstadion\, Ghent
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20101021-sporting-portugal-kaa-gent-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20101021
 DTEND;VALUE=DATE:20101022
 SUMMARY:GENT | Ліга Еўропы | Т3 | ✈️ | Sporting Portugal 
@@ -56,7 +76,7 @@ DESCRIPTION:Пачатак: 21:05 (Europe/Madrid) · Ліга Еўропы
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20101021-sporting-portugal-kaa-gent@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20101021T190500Z
 DTEND:20101021T205000Z
 SUMMARY:Sporting Portugal 5-1 KAA Gent
@@ -64,8 +84,27 @@ DESCRIPTION:Ліга Еўропы УЕФА
 LOCATION:Estádio José Alvalade\, Lisbon
 END:VEVENT
 BEGIN:VEVENT
+UID:bekervanbelgie-20101027-gent-tienen-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20101027
+DTEND;VALUE=DATE:20101028
+SUMMARY:GENT | Кубак Бельгіі | Раўнд 6 | 🏟️ | Tienen 
+ 🇧🇪
+DESCRIPTION:Пачатак: 20:30 (Europe/Madrid) · Кубак Бельг
+ іі\nСтадыён: Jules Ottenstadion\, Ghent
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20101027-gent-tienen@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20101027T183000Z
+DTEND:20101027T201500Z
+SUMMARY:Gent 4-1 Tienen
+DESCRIPTION:Кубак Бельгіі
+LOCATION:Jules Ottenstadion\, Ghent
+END:VEVENT
+BEGIN:VEVENT
 UID:europa-20101104-kaa-gent-sporting-portugal-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20101104
 DTEND;VALUE=DATE:20101105
 SUMMARY:GENT | Ліга Еўропы | Т4 | 🏟️ | Sporting Portugal 
@@ -75,7 +114,7 @@ DESCRIPTION:Пачатак: 19:00 (Europe/Madrid) · Ліга Еўропы
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20101104-kaa-gent-sporting-portugal@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20101104T180000Z
 DTEND:20101104T194500Z
 SUMMARY:KAA Gent 3-1 Sporting Portugal
@@ -83,8 +122,27 @@ DESCRIPTION:Ліга Еўропы УЕФА
 LOCATION:Jules Ottenstadion\, Ghent
 END:VEVENT
 BEGIN:VEVENT
+UID:bekervanbelgie-20101110-gent-eupen-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20101110
+DTEND;VALUE=DATE:20101111
+SUMMARY:GENT | Кубак Бельгіі | Раўнд 7 | 🏟️ | Eupen 
+ 🇧🇪
+DESCRIPTION:Пачатак: 20:00 (Europe/Madrid) · Кубак Бельг
+ іі\nСтадыён: Jules Ottenstadion\, Ghent
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20101110-gent-eupen@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20101110T190000Z
+DTEND:20101110T204500Z
+SUMMARY:Gent 3-1 Eupen
+DESCRIPTION:Кубак Бельгіі
+LOCATION:Jules Ottenstadion\, Ghent
+END:VEVENT
+BEGIN:VEVENT
 UID:europa-20101201-kaa-gent-pfc-levski-sofia-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20101201
 DTEND;VALUE=DATE:20101202
 SUMMARY:GENT | Ліга Еўропы | Т5 | 🏟️ | PFC Levski Sofia 
@@ -94,7 +152,7 @@ DESCRIPTION:Пачатак: 21:05 (Europe/Madrid) · Ліга Еўропы
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20101201-kaa-gent-pfc-levski-sofia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20101201T200500Z
 DTEND:20101201T215000Z
 SUMMARY:KAA Gent 1-0 PFC Levski Sofia
@@ -103,7 +161,7 @@ LOCATION:Jules Ottenstadion\, Ghent
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20101216-lille-kaa-gent-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20101216
 DTEND;VALUE=DATE:20101217
 SUMMARY:GENT | Ліга Еўропы | Т6 | ✈️ | Lille 🇫🇷
@@ -112,7 +170,7 @@ DESCRIPTION:Пачатак: 19:00 (Europe/Madrid) · Ліга Еўропы
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20101216-lille-kaa-gent@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20101216T180000Z
 DTEND:20101216T194500Z
 SUMMARY:Lille 3-0 KAA Gent
@@ -120,8 +178,464 @@ DESCRIPTION:Ліга Еўропы УЕФА
 LOCATION:Stadium Lille Métropole\, Villeneuve-d'Ascq
 END:VEVENT
 BEGIN:VEVENT
+UID:bekervanbelgie-20110126-white-star-woluwe-gent-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110126
+DTEND;VALUE=DATE:20110127
+SUMMARY:GENT | Кубак Бельгіі | First legs | ✈️ | White Star
+  Woluwe 🇧🇪
+DESCRIPTION:Пачатак: 20:30 (Europe/Madrid) · Кубак Бельг
+ іі\nСтадыён: Stade Communal Fallon\, Woluwe-Saint-Lambert
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20110126-white-star-woluwe-gent@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20110126T193000Z
+DTEND:20110126T211500Z
+SUMMARY:White Star Woluwe 0-2 Gent
+DESCRIPTION:Кубак Бельгіі
+LOCATION:Stade Communal Fallon\, Woluwe-Saint-Lambert
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20110302-gent-white-star-woluwe-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110302
+DTEND;VALUE=DATE:20110303
+SUMMARY:GENT | Кубак Бельгіі | Second legs | 🏟️ | White St
+ ar Woluwe 🇧🇪
+DESCRIPTION:Пачатак: 20:30 (Europe/Madrid) · Кубак Бельг
+ іі\nСтадыён: Jules Ottenstadion\, Ghent
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20110302-gent-white-star-woluwe@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20110302T193000Z
+DTEND:20110302T211500Z
+SUMMARY:Gent 1-0 White Star Woluwe
+DESCRIPTION:Кубак Бельгіі
+LOCATION:Jules Ottenstadion\, Ghent
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20110316-gent-standard-liege-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110316
+DTEND;VALUE=DATE:20110317
+SUMMARY:GENT | Кубак Бельгіі | First legs | 🏟️ | Standard 
+ Liège 🇧🇪
+DESCRIPTION:Кубак Бельгіі\nСтадыён: Jules Ottenstadion\,
+  Ghent
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20110316-gent-standard-liege@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110316
+DTEND;VALUE=DATE:20110317
+SUMMARY:Gent 1-0 Standard Liège
+DESCRIPTION:Кубак Бельгіі
+LOCATION:Jules Ottenstadion\, Ghent
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20110406-standard-liege-gent-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110406
+DTEND;VALUE=DATE:20110407
+SUMMARY:GENT | Кубак Бельгіі | Second legs | ✈️ | Standard 
+ Liège 🇧🇪
+DESCRIPTION:Кубак Бельгіі\nСтадыён: Stade Maurice Dufras
+ ne\, Liège
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20110406-standard-liege-gent@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110406
+DTEND;VALUE=DATE:20110407
+SUMMARY:Standard Liège 4-2 Gent
+DESCRIPTION:Кубак Бельгіі
+LOCATION:Stade Maurice Dufrasne\, Liège
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20110921-gent-roeselare-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110921
+DTEND;VALUE=DATE:20110922
+SUMMARY:GENT | Кубак Бельгіі | Раўнд 6 | 🏟️ | Roesela
+ re 🇧🇪
+DESCRIPTION:Пачатак: 20:30 (Europe/Madrid) · Кубак Бельг
+ іі\nСтадыён: Jules Ottenstadion\, Ghent
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20110921-gent-roeselare@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20110921T183000Z
+DTEND:20110921T201500Z
+SUMMARY:Gent 4-0 Roeselare
+DESCRIPTION:Кубак Бельгіі
+LOCATION:Jules Ottenstadion\, Ghent
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20111026-gent-club-brugge-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20111026
+DTEND;VALUE=DATE:20111027
+SUMMARY:GENT | Кубак Бельгіі | Раўнд 7 | 🏟️ | Club Br
+ ugge 🇧🇪
+DESCRIPTION:Пачатак: 20:45 (Europe/Madrid) · Кубак Бельг
+ іі\nСтадыён: Jules Ottenstadion\, Ghent
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20111026-gent-club-brugge@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20111026T184500Z
+DTEND:20111026T203000Z
+SUMMARY:Gent 4-4 Club Brugge
+DESCRIPTION:Кубак Бельгіі\nGent won 4–2 on penalties.
+LOCATION:Jules Ottenstadion\, Ghent
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20111221-lokeren-gent-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20111221
+DTEND;VALUE=DATE:20111222
+SUMMARY:GENT | Кубак Бельгіі | First legs | ✈️ | Lokeren 
+ 🇧🇪
+DESCRIPTION:Пачатак: 20:45 (Europe/Madrid) · Кубак Бельг
+ іі\nСтадыён: Daknamstadion\, Lokeren
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20111221-lokeren-gent@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20111221T194500Z
+DTEND:20111221T213000Z
+SUMMARY:Lokeren 1-1 Gent
+DESCRIPTION:Кубак Бельгіі
+LOCATION:Daknamstadion\, Lokeren
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20120118-gent-lokeren-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120118
+DTEND;VALUE=DATE:20120119
+SUMMARY:GENT | Кубак Бельгіі | Second legs | 🏟️ | Lokeren 
+ 🇧🇪
+DESCRIPTION:Пачатак: 20:30 (Europe/Madrid) · Кубак Бельг
+ іі\nСтадыён: Jules Ottenstadion\, Ghent
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20120118-gent-lokeren@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20120118T193000Z
+DTEND:20120118T211500Z
+SUMMARY:Gent 3-3 Lokeren
+DESCRIPTION:Кубак Бельгіі
+LOCATION:Jules Ottenstadion\, Ghent
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20120926-gent-k-bocholter-vv-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120926
+DTEND;VALUE=DATE:20120927
+SUMMARY:GENT | Кубак Бельгіі | Раўнд 6 | 🏟️ | K.Bocho
+ lter VV. 🇧🇪
+DESCRIPTION:Пачатак: 20:00 (Europe/Madrid) · Кубак Бельг
+ іі\nСтадыён: Jules Ottenstadion\, Ghent
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20120926-gent-k-bocholter-vv@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20120926T180000Z
+DTEND:20120926T194500Z
+SUMMARY:Gent 8-0 K.Bocholter VV.
+DESCRIPTION:Кубак Бельгіі
+LOCATION:Jules Ottenstadion\, Ghent
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20121128-gent-lokeren-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20121128
+DTEND;VALUE=DATE:20121129
+SUMMARY:GENT | Кубак Бельгіі | Раўнд 7 | 🏟️ | Lokeren
+  🇧🇪
+DESCRIPTION:Пачатак: 20:00 (Europe/Madrid) · Кубак Бельг
+ іі\nСтадыён: Jules Ottenstadion\, Ghent
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20121128-gent-lokeren@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20121128T190000Z
+DTEND:20121128T204500Z
+SUMMARY:Gent 0-0 Lokeren
+DESCRIPTION:Кубак Бельгіі\nGent won 4–2 on penalties.
+LOCATION:Jules Ottenstadion\, Ghent
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20121211-gent-anderlecht-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20121211
+DTEND;VALUE=DATE:20121212
+SUMMARY:GENT | Кубак Бельгіі | First legs | 🏟️ | Anderlech
+ t 🇧🇪
+DESCRIPTION:Пачатак: 20:00 (Europe/Madrid) · Кубак Бельг
+ іі\nСтадыён: Jules Ottenstadion\, Ghent
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20121211-gent-anderlecht@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20121211T190000Z
+DTEND:20121211T204500Z
+SUMMARY:Gent 1-1 Anderlecht
+DESCRIPTION:Кубак Бельгіі
+LOCATION:Jules Ottenstadion\, Ghent
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20130116-anderlecht-gent-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130116
+DTEND;VALUE=DATE:20130117
+SUMMARY:GENT | Кубак Бельгіі | Second legs | ✈️ | Anderlech
+ t 🇧🇪
+DESCRIPTION:Пачатак: 20:00 (Europe/Madrid) · Кубак Бельг
+ іі\nСтадыён: Constant Vanden Stock Stadium\, Brussels
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20130116-anderlecht-gent@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130116T190000Z
+DTEND:20130116T204500Z
+SUMMARY:Anderlecht 1-0 Gent
+DESCRIPTION:Кубак Бельгіі
+LOCATION:Constant Vanden Stock Stadium\, Brussels
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20130925-gent-oosterzonen-oosterwijk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130925
+DTEND;VALUE=DATE:20130926
+SUMMARY:GENT | Кубак Бельгіі | Раўнд 6 | 🏟️ | Oosterz
+ onen Oosterwijk 🇧🇪
+DESCRIPTION:Пачатак: 20:00 (Europe/Madrid) · Кубак Бельг
+ іі\nСтадыён: Ghelamco Arena\, Ghent
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20130925-gent-oosterzonen-oosterwijk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130925T180000Z
+DTEND:20130925T194500Z
+SUMMARY:Gent 4-0 Oosterzonen Oosterwijk
+DESCRIPTION:Кубак Бельгіі
+LOCATION:Ghelamco Arena\, Ghent
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20131204-gent-oh-leuven-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131204
+DTEND;VALUE=DATE:20131205
+SUMMARY:GENT | Кубак Бельгіі | Раўнд 7 | 🏟️ | OH Leuv
+ en 🇧🇪
+DESCRIPTION:Пачатак: 20:30 (Europe/Madrid) · Кубак Бельг
+ іі\nСтадыён: Ghelamco Arena\, Ghent
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20131204-gent-oh-leuven@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20131204T193000Z
+DTEND:20131204T211500Z
+SUMMARY:Gent 3-0 OH Leuven
+DESCRIPTION:Кубак Бельгіі
+LOCATION:Ghelamco Arena\, Ghent
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20131218-gent-kortrijk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131218
+DTEND;VALUE=DATE:20131219
+SUMMARY:GENT | Кубак Бельгіі | First legs | 🏟️ | Kortrijk 
+ 🇧🇪
+DESCRIPTION:Пачатак: 20:45 (Europe/Madrid) · Кубак Бельг
+ іі\nСтадыён: Ghelamco Arena\, Ghent
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20131218-gent-kortrijk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20131218T194500Z
+DTEND:20131218T213000Z
+SUMMARY:Gent 1-0 Kortrijk
+DESCRIPTION:Кубак Бельгіі
+LOCATION:Ghelamco Arena\, Ghent
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20140114-kortrijk-gent-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140114
+DTEND;VALUE=DATE:20140115
+SUMMARY:GENT | Кубак Бельгіі | Second legs | ✈️ | Kortrijk 
+ 🇧🇪
+DESCRIPTION:Пачатак: 20:45 (Europe/Madrid) · Кубак Бельг
+ іі\nСтадыён: Guldensporen Stadion\, Kortrijk
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20140114-kortrijk-gent@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140114T194500Z
+DTEND:20140114T213000Z
+SUMMARY:Kortrijk 1-0 Gent
+DESCRIPTION:Кубак Бельгіі
+LOCATION:Guldensporen Stadion\, Kortrijk
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20140129-gent-zulte-waregem-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140129
+DTEND;VALUE=DATE:20140130
+SUMMARY:GENT | Кубак Бельгіі | First legs | 🏟️ | Zulte War
+ egem 🇧🇪
+DESCRIPTION:Пачатак: 20:45 (Europe/Madrid) · Кубак Бельг
+ іі\nСтадыён: Ghelamco Arena\, Ghent
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20140129-gent-zulte-waregem@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140129T194500Z
+DTEND:20140129T213000Z
+SUMMARY:Gent 0-1 Zulte Waregem
+DESCRIPTION:Кубак Бельгіі
+LOCATION:Ghelamco Arena\, Ghent
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20140205-zulte-waregem-gent-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140205
+DTEND;VALUE=DATE:20140206
+SUMMARY:GENT | Кубак Бельгіі | Second legs | ✈️ | Zulte War
+ egem 🇧🇪
+DESCRIPTION:Пачатак: 20:45 (Europe/Madrid) · Кубак Бельг
+ іі\nСтадыён: Regenboogstadion\, Waregem
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20140205-zulte-waregem-gent@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140205T194500Z
+DTEND:20140205T213000Z
+SUMMARY:Zulte Waregem 0-0 Gent
+DESCRIPTION:Кубак Бельгіі
+LOCATION:Regenboogstadion\, Waregem
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20141203-lommel-united-gent-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20141203
+DTEND;VALUE=DATE:20141204
+SUMMARY:GENT | Кубак Бельгіі | Сёмы раўнд | ✈️ | L
+ ommel United 🇧🇪
+DESCRIPTION:Пачатак: 20:30 (Europe/Madrid) · Кубак Бельг
+ іі\nСтадыён: Soevereinstadion\, Lommel
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20141203-lommel-united-gent@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20141203T193000Z
+DTEND:20141203T211500Z
+SUMMARY:Lommel United 0-1 Gent
+DESCRIPTION:Кубак Бельгіі
+LOCATION:Soevereinstadion\, Lommel
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20141217-lokeren-gent-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20141217
+DTEND;VALUE=DATE:20141218
+SUMMARY:GENT | Кубак Бельгіі | First legs | ✈️ | Lokeren 
+ 🇧🇪
+DESCRIPTION:Пачатак: 20:30 (Europe/Madrid) · Кубак Бельг
+ іі\nСтадыён: Daknamstadion\, Lokeren
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20141217-lokeren-gent@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20141217T193000Z
+DTEND:20141217T211500Z
+SUMMARY:Lokeren 1-4 Gent
+DESCRIPTION:Кубак Бельгіі
+LOCATION:Daknamstadion\, Lokeren
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20150121-gent-lokeren-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150121
+DTEND;VALUE=DATE:20150122
+SUMMARY:GENT | Кубак Бельгіі | Second legs | 🏟️ | Lokeren 
+ 🇧🇪
+DESCRIPTION:Пачатак: 20:30 (Europe/Madrid) · Кубак Бельг
+ іі\nСтадыён: Ghelamco Arena\, Ghent
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20150121-gent-lokeren@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150121T193000Z
+DTEND:20150121T211500Z
+SUMMARY:Gent 1-0 Lokeren
+DESCRIPTION:Кубак Бельгіі
+LOCATION:Ghelamco Arena\, Ghent
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20150204-gent-anderlecht-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150204
+DTEND;VALUE=DATE:20150205
+SUMMARY:GENT | Кубак Бельгіі | First legs | 🏟️ | Anderlech
+ t 🇧🇪
+DESCRIPTION:Пачатак: 20:45 (Europe/Madrid) · Кубак Бельг
+ іі\nСтадыён: Ghelamco Arena\, Ghent
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20150204-gent-anderlecht@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150204T194500Z
+DTEND:20150204T213000Z
+SUMMARY:Gent 0-2 Anderlecht
+DESCRIPTION:Кубак Бельгіі
+LOCATION:Ghelamco Arena\, Ghent
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20150212-anderlecht-gent-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150212
+DTEND;VALUE=DATE:20150213
+SUMMARY:GENT | Кубак Бельгіі | Second legs | ✈️ | Anderlech
+ t 🇧🇪
+DESCRIPTION:Пачатак: 20:45 (Europe/Madrid) · Кубак Бельг
+ іі\nСтадыён: Constant Vanden Stock Stadium\, Brussels
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20150212-anderlecht-gent@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150212T194500Z
+DTEND:20150212T213000Z
+SUMMARY:Anderlecht 3-0 Gent
+DESCRIPTION:Кубак Бельгіі
+LOCATION:Constant Vanden Stock Stadium\, Brussels
+END:VEVENT
+BEGIN:VEVENT
+UID:belgiansupercup-20150716-gent-club-brugge-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150716
+DTEND;VALUE=DATE:20150717
+SUMMARY:GENT | Суперкубак Бельгіі | Фінал | 🏟️ |
+  Club Brugge 🇧🇪
+DESCRIPTION:Пачатак: 20:30 (Europe/Madrid) · Суперкубак 
+ Бельгіі\nСтадыён: Ghelamco Arena\, Ghent
+END:VEVENT
+BEGIN:VEVENT
+UID:belgiansupercup-20150716-gent-club-brugge@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150716T183000Z
+DTEND:20150716T201500Z
+SUMMARY:Gent 1-0 Club Brugge
+DESCRIPTION:Суперкубак Бельгіі
+LOCATION:Ghelamco Arena\, Ghent
+END:VEVENT
+BEGIN:VEVENT
 UID:champions-20150916-kaa-gent-olympique-lyonnais-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20150916
 DTEND;VALUE=DATE:20150917
 SUMMARY:GENT | Ліга чэмпіёнаў | Т1 | 🏟️ | Olympique Lyon
@@ -131,15 +645,34 @@ DESCRIPTION:Пачатак: 20:45 (Europe/Madrid) · Ліга чэмпіё
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20150916-kaa-gent-olympique-lyonnais@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20150916T184500Z
 DTEND:20150916T203000Z
 SUMMARY:KAA Gent 1-1 Olympique Lyonnais
 DESCRIPTION:Ліга чэмпіёнаў УЕФА
 END:VEVENT
 BEGIN:VEVENT
+UID:bekervanbelgie-20150923-gent-eupen-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150923
+DTEND;VALUE=DATE:20150924
+SUMMARY:GENT | Кубак Бельгіі | 6th Round | 🏟️ | Eupen 🇧
+ 🇪
+DESCRIPTION:Пачатак: 20:30 (Europe/Madrid) · Кубак Бельг
+ іі\nСтадыён: Ghelamco Arena\, Ghent
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20150923-gent-eupen@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150923T183000Z
+DTEND:20150923T201500Z
+SUMMARY:Gent 3-0 Eupen
+DESCRIPTION:Кубак Бельгіі
+LOCATION:Ghelamco Arena\, Ghent
+END:VEVENT
+BEGIN:VEVENT
 UID:champions-20150929-zenit-saint-petersburg-kaa-gent-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20150929
 DTEND;VALUE=DATE:20150930
 SUMMARY:GENT | Ліга чэмпіёнаў | Т2 | ✈️ | Zenit Saint Pet
@@ -149,7 +682,7 @@ DESCRIPTION:Пачатак: 20:45 (Europe/Madrid) · Ліга чэмпіё
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20150929-zenit-saint-petersburg-kaa-gent@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20150929T184500Z
 DTEND:20150929T203000Z
 SUMMARY:Zenit Saint Petersburg 2-1 KAA Gent
@@ -157,7 +690,7 @@ DESCRIPTION:Ліга чэмпіёнаў УЕФА
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20151020-valencia-kaa-gent-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20151020
 DTEND;VALUE=DATE:20151021
 SUMMARY:GENT | Ліга чэмпіёнаў | Т3 | ✈️ | Valencia
@@ -166,7 +699,7 @@ DESCRIPTION:Пачатак: 20:45 (Europe/Madrid) · Ліга чэмпіё
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20151020-valencia-kaa-gent@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20151020T184500Z
 DTEND:20151020T203000Z
 SUMMARY:Valencia 2-1 KAA Gent
@@ -174,7 +707,7 @@ DESCRIPTION:Ліга чэмпіёнаў УЕФА
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20151104-kaa-gent-valencia-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20151104
 DTEND;VALUE=DATE:20151105
 SUMMARY:GENT | Ліга чэмпіёнаў | Т4 | 🏟️ | Valencia
@@ -183,7 +716,7 @@ DESCRIPTION:Пачатак: 20:45 (Europe/Madrid) · Ліга чэмпіё
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20151104-kaa-gent-valencia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20151104T194500Z
 DTEND:20151104T213000Z
 SUMMARY:KAA Gent 1-0 Valencia
@@ -191,7 +724,7 @@ DESCRIPTION:Ліга чэмпіёнаў УЕФА
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20151124-olympique-lyonnais-kaa-gent-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20151124
 DTEND;VALUE=DATE:20151125
 SUMMARY:GENT | Ліга чэмпіёнаў | Т5 | ✈️ | Olympique Lyonn
@@ -201,15 +734,34 @@ DESCRIPTION:Пачатак: 20:45 (Europe/Madrid) · Ліга чэмпіё
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20151124-olympique-lyonnais-kaa-gent@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20151124T194500Z
 DTEND:20151124T213000Z
 SUMMARY:Olympique Lyonnais 1-2 KAA Gent
 DESCRIPTION:Ліга чэмпіёнаў УЕФА
 END:VEVENT
 BEGIN:VEVENT
+UID:bekervanbelgie-20151201-gent-zulte-waregem-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20151201
+DTEND;VALUE=DATE:20151202
+SUMMARY:GENT | Кубак Бельгіі | 7th Round | 🏟️ | Zulte Ware
+ gem 🇧🇪
+DESCRIPTION:Пачатак: 20:30 (Europe/Madrid) · Кубак Бельг
+ іі\nСтадыён: Ghelamco Arena\, Ghent
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20151201-gent-zulte-waregem@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20151201T193000Z
+DTEND:20151201T211500Z
+SUMMARY:Gent 1-0 Zulte Waregem
+DESCRIPTION:Кубак Бельгіі
+LOCATION:Ghelamco Arena\, Ghent
+END:VEVENT
+BEGIN:VEVENT
 UID:champions-20151209-kaa-gent-zenit-saint-petersburg-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20151209
 DTEND;VALUE=DATE:20151210
 SUMMARY:GENT | Ліга чэмпіёнаў | Т6 | 🏟️ | Zenit Saint Pe
@@ -219,15 +771,72 @@ DESCRIPTION:Пачатак: 20:45 (Europe/Madrid) · Ліга чэмпіё
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20151209-kaa-gent-zenit-saint-petersburg@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20151209T194500Z
 DTEND:20151209T213000Z
 SUMMARY:KAA Gent 2-1 Zenit Saint Petersburg
 DESCRIPTION:Ліга чэмпіёнаў УЕФА
 END:VEVENT
 BEGIN:VEVENT
+UID:bekervanbelgie-20151216-gent-mechelen-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20151216
+DTEND;VALUE=DATE:20151217
+SUMMARY:GENT | Кубак Бельгіі | Чвэрцьфіналы | 🏟
+ ️ | Mechelen 🇧🇪
+DESCRIPTION:Пачатак: 20:45 (Europe/Madrid) · Кубак Бельг
+ іі\nСтадыён: Ghelamco Arena\, Ghent
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20151216-gent-mechelen@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20151216T194500Z
+DTEND:20151216T213000Z
+SUMMARY:Gent 1-0 Mechelen
+DESCRIPTION:Кубак Бельгіі
+LOCATION:Ghelamco Arena\, Ghent
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20160121-gent-club-brugge-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160121
+DTEND;VALUE=DATE:20160122
+SUMMARY:GENT | Кубак Бельгіі | First legs | 🏟️ | Club Brug
+ ge 🇧🇪
+DESCRIPTION:Пачатак: 20:45 (Europe/Madrid) · Кубак Бельг
+ іі\nСтадыён: Ghelamco Arena\, Ghent
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20160121-gent-club-brugge@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160121T194500Z
+DTEND:20160121T213000Z
+SUMMARY:Gent 2-1 Club Brugge
+DESCRIPTION:Кубак Бельгіі
+LOCATION:Ghelamco Arena\, Ghent
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20160203-club-brugge-gent-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160203
+DTEND;VALUE=DATE:20160204
+SUMMARY:GENT | Кубак Бельгіі | Second legs | ✈️ | Club Brug
+ ge 🇧🇪
+DESCRIPTION:Пачатак: 20:45 (Europe/Madrid) · Кубак Бельг
+ іі\nСтадыён: Jan Breydel Stadium\, Bruges
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20160203-club-brugge-gent@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160203T194500Z
+DTEND:20160203T213000Z
+SUMMARY:Club Brugge 1-0 Gent
+DESCRIPTION:Кубак Бельгіі
+LOCATION:Jan Breydel Stadium\, Bruges
+END:VEVENT
+BEGIN:VEVENT
 UID:champions-20160217-kaa-gent-vfl-wolfsburg-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20160217
 DTEND;VALUE=DATE:20160218
 SUMMARY:GENT | Ліга чэмпіёнаў | 1/8 фіналу | 🏟️ | V
@@ -237,7 +846,7 @@ DESCRIPTION:Пачатак: 20:45 (Europe/Madrid) · Ліга чэмпіё
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20160217-kaa-gent-vfl-wolfsburg@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20160217T194500Z
 DTEND:20160217T213000Z
 SUMMARY:KAA Gent 2-3 VfL Wolfsburg
@@ -245,7 +854,7 @@ DESCRIPTION:Ліга чэмпіёнаў УЕФА
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20160308-vfl-wolfsburg-kaa-gent-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20160308
 DTEND;VALUE=DATE:20160309
 SUMMARY:GENT | Ліга чэмпіёнаў | 1/8 фіналу | ✈️ | Vf
@@ -255,7 +864,7 @@ DESCRIPTION:Пачатак: 20:45 (Europe/Madrid) · Ліга чэмпіё
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20160308-vfl-wolfsburg-kaa-gent@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20160308T194500Z
 DTEND:20160308T213000Z
 SUMMARY:VfL Wolfsburg 1-0 KAA Gent
@@ -263,7 +872,7 @@ DESCRIPTION:Ліга чэмпіёнаў УЕФА
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20160915-sporting-braga-kaa-gent-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20160915
 DTEND;VALUE=DATE:20160916
 SUMMARY:GENT | Ліга Еўропы | Т1 | ✈️ | Sporting Braga 🇵
@@ -273,7 +882,7 @@ DESCRIPTION:Пачатак: 21:05 (Europe/Madrid) · Ліга Еўропы
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20160915-sporting-braga-kaa-gent@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20160915T190500Z
 DTEND:20160915T205000Z
 SUMMARY:Sporting Braga 1-1 KAA Gent
@@ -281,8 +890,27 @@ DESCRIPTION:Ліга Еўропы УЕФА
 LOCATION:Estádio Municipal\, Braga
 END:VEVENT
 BEGIN:VEVENT
+UID:bekervanbelgie-20160921-lierse-gent-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160921
+DTEND;VALUE=DATE:20160922
+SUMMARY:GENT | Кубак Бельгіі | Шосты раўнд | ✈️ |
+  Lierse 🇧🇪
+DESCRIPTION:Пачатак: 20:30 (Europe/Madrid) · Кубак Бельг
+ іі\nСтадыён: Herman Vanderpoortenstadion\, Lier
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20160921-lierse-gent@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160921T183000Z
+DTEND:20160921T201500Z
+SUMMARY:Lierse 1-2 Gent
+DESCRIPTION:Кубак Бельгіі
+LOCATION:Herman Vanderpoortenstadion\, Lier
+END:VEVENT
+BEGIN:VEVENT
 UID:europa-20160929-kaa-gent-konyaspor-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20160929
 DTEND;VALUE=DATE:20160930
 SUMMARY:GENT | Ліга Еўропы | Т2 | 🏟️ | Konyaspor
@@ -291,7 +919,7 @@ DESCRIPTION:Пачатак: 19:00 (Europe/Madrid) · Ліга Еўропы
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20160929-kaa-gent-konyaspor@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20160929T170000Z
 DTEND:20160929T184500Z
 SUMMARY:KAA Gent 2-0 Konyaspor
@@ -300,7 +928,7 @@ LOCATION:Ghelamco Arena\, Ghent
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20161020-shakhtar-donetsk-kaa-gent-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20161020
 DTEND;VALUE=DATE:20161021
 SUMMARY:GENT | Ліга Еўропы | Т3 | ✈️ | Shakhtar Donetsk 🇺
@@ -310,7 +938,7 @@ DESCRIPTION:Пачатак: 19:00 (Europe/Madrid) · Ліга Еўропы
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20161020-shakhtar-donetsk-kaa-gent@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20161020T170000Z
 DTEND:20161020T184500Z
 SUMMARY:Shakhtar Donetsk 5-0 KAA Gent
@@ -319,7 +947,7 @@ LOCATION:Arena Lviv\, Lviv
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20161103-kaa-gent-shakhtar-donetsk-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20161103
 DTEND;VALUE=DATE:20161104
 SUMMARY:GENT | Ліга Еўропы | Т4 | 🏟️ | Shakhtar Donetsk 
@@ -329,7 +957,7 @@ DESCRIPTION:Пачатак: 21:05 (Europe/Madrid) · Ліга Еўропы
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20161103-kaa-gent-shakhtar-donetsk@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20161103T200500Z
 DTEND:20161103T215000Z
 SUMMARY:KAA Gent 3-5 Shakhtar Donetsk
@@ -338,7 +966,7 @@ LOCATION:Ghelamco Arena\, Ghent
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20161124-kaa-gent-sporting-braga-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20161124
 DTEND;VALUE=DATE:20161125
 SUMMARY:GENT | Ліга Еўропы | Т5 | 🏟️ | Sporting Braga 🇵
@@ -348,7 +976,7 @@ DESCRIPTION:Пачатак: 19:00 (Europe/Madrid) · Ліга Еўропы
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20161124-kaa-gent-sporting-braga@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20161124T180000Z
 DTEND:20161124T194500Z
 SUMMARY:KAA Gent 2-2 Sporting Braga
@@ -356,8 +984,27 @@ DESCRIPTION:Ліга Еўропы УЕФА
 LOCATION:Ghelamco Arena\, Ghent
 END:VEVENT
 BEGIN:VEVENT
+UID:bekervanbelgie-20161130-gent-lokeren-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20161130
+DTEND;VALUE=DATE:20161201
+SUMMARY:GENT | Кубак Бельгіі | Сёмы раўнд | 🏟️ | 
+ Lokeren 🇧🇪
+DESCRIPTION:Пачатак: 20:45 (Europe/Madrid) · Кубак Бельг
+ іі\nСтадыён: Ghelamco Arena\, Ghent
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20161130-gent-lokeren@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20161130T194500Z
+DTEND:20161130T213000Z
+SUMMARY:Gent 1-0 Lokeren
+DESCRIPTION:Кубак Бельгіі
+LOCATION:Ghelamco Arena\, Ghent
+END:VEVENT
+BEGIN:VEVENT
 UID:europa-20161208-konyaspor-kaa-gent-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20161208
 DTEND;VALUE=DATE:20161209
 SUMMARY:GENT | Ліга Еўропы | Т6 | ✈️ | Konyaspor
@@ -366,7 +1013,7 @@ DESCRIPTION:Пачатак: 17:00 (Europe/Madrid) · Ліга Еўропы
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20161208-konyaspor-kaa-gent@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20161208T160000Z
 DTEND:20161208T174500Z
 SUMMARY:Konyaspor 0-1 KAA Gent
@@ -374,8 +1021,27 @@ DESCRIPTION:Ліга Еўропы УЕФА
 LOCATION:Torku Arena\, Konya
 END:VEVENT
 BEGIN:VEVENT
+UID:bekervanbelgie-20161214-oostende-gent-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20161214
+DTEND;VALUE=DATE:20161215
+SUMMARY:GENT | Кубак Бельгіі | Чвэрцьфіналы | ✈
+ ️ | Oostende 🇧🇪
+DESCRIPTION:Пачатак: 20:45 (Europe/Madrid) · Кубак Бельг
+ іі\nСтадыён: Albertpark\, Ostend
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20161214-oostende-gent@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20161214T194500Z
+DTEND:20161214T213000Z
+SUMMARY:Oostende 1-0 Gent
+DESCRIPTION:Кубак Бельгіі
+LOCATION:Albertpark\, Ostend
+END:VEVENT
+BEGIN:VEVENT
 UID:europa-20170216-kaa-gent-tottenham-hotspur-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20170216
 DTEND;VALUE=DATE:20170217
 SUMMARY:GENT | Ліга Еўропы | 1/16 фіналу | 🏟️ | Totten
@@ -385,7 +1051,7 @@ DESCRIPTION:Пачатак: 19:00 (Europe/Madrid) · Ліга Еўропы
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20170216-kaa-gent-tottenham-hotspur@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20170216T180000Z
 DTEND:20170216T194500Z
 SUMMARY:KAA Gent 1-0 Tottenham Hotspur
@@ -394,7 +1060,7 @@ LOCATION:Ghelamco Arena\, Ghent
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20170223-tottenham-hotspur-kaa-gent-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20170223
 DTEND;VALUE=DATE:20170224
 SUMMARY:GENT | Ліга Еўропы | 1/16 фіналу | ✈️ | Tottenh
@@ -404,7 +1070,7 @@ DESCRIPTION:Пачатак: 21:05 (Europe/Madrid) · Ліга Еўропы
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20170223-tottenham-hotspur-kaa-gent@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20170223T200500Z
 DTEND:20170223T215000Z
 SUMMARY:Tottenham Hotspur 2-2 KAA Gent
@@ -413,7 +1079,7 @@ LOCATION:Wembley Stadium\, London
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20170309-kaa-gent-genk-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20170309
 DTEND;VALUE=DATE:20170310
 SUMMARY:GENT | Ліга Еўропы | 1/8 фіналу | 🏟️ | Genk
@@ -422,7 +1088,7 @@ DESCRIPTION:Пачатак: 21:05 (Europe/Madrid) · Ліга Еўропы
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20170309-kaa-gent-genk@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20170309T200500Z
 DTEND:20170309T215000Z
 SUMMARY:KAA Gent 2-5 Genk
@@ -431,7 +1097,7 @@ LOCATION:Ghelamco Arena\, Ghent
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20170316-genk-kaa-gent-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20170316
 DTEND;VALUE=DATE:20170317
 SUMMARY:GENT | Ліга Еўропы | 1/8 фіналу | ✈️ | Genk
@@ -440,7 +1106,7 @@ DESCRIPTION:Пачатак: 19:00 (Europe/Madrid) · Ліга Еўропы
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20170316-genk-kaa-gent@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20170316T180000Z
 DTEND:20170316T194500Z
 SUMMARY:Genk 1-1 KAA Gent
@@ -448,8 +1114,65 @@ DESCRIPTION:Ліга Еўропы УЕФА
 LOCATION:Luminus Arena\, Genk
 END:VEVENT
 BEGIN:VEVENT
+UID:bekervanbelgie-20170920-geel-gent-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170920
+DTEND;VALUE=DATE:20170921
+SUMMARY:GENT | Кубак Бельгіі | Шосты раўнд | ✈️ |
+  Geel 🇧🇪
+DESCRIPTION:Пачатак: 20:30 (Europe/Madrid) · Кубак Бельг
+ іі\nСтадыён: De Leunen\, Geel
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20170920-geel-gent@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170920T183000Z
+DTEND:20170920T201500Z
+SUMMARY:Geel 2-3 Gent
+DESCRIPTION:Кубак Бельгіі
+LOCATION:De Leunen\, Geel
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20171129-gent-lokeren-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20171129
+DTEND;VALUE=DATE:20171130
+SUMMARY:GENT | Кубак Бельгіі | Сёмы раўнд | 🏟️ | 
+ Lokeren 🇧🇪
+DESCRIPTION:Пачатак: 20:30 (Europe/Madrid) · Кубак Бельг
+ іі\nСтадыён: Ghelamco Arena\, Ghent
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20171129-gent-lokeren@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20171129T193000Z
+DTEND:20171129T211500Z
+SUMMARY:Gent 2-1 Lokeren
+DESCRIPTION:Кубак Бельгіі
+LOCATION:Ghelamco Arena\, Ghent
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20171212-kortrijk-gent-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20171212
+DTEND;VALUE=DATE:20171213
+SUMMARY:GENT | Кубак Бельгіі | Чвэрцьфіналы | ✈
+ ️ | Kortrijk 🇧🇪
+DESCRIPTION:Пачатак: 20:00 (Europe/Madrid) · Кубак Бельг
+ іі\nСтадыён: Guldensporen Stadion\, Kortrijk
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20171212-kortrijk-gent@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20171212T190000Z
+DTEND:20171212T204500Z
+SUMMARY:Kortrijk 4-1 Gent
+DESCRIPTION:Кубак Бельгіі
+LOCATION:Guldensporen Stadion\, Kortrijk
+END:VEVENT
+BEGIN:VEVENT
 UID:proleaguebe-20180727-standard-liege-kaa-gent-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20180727
 DTEND;VALUE=DATE:20180728
 SUMMARY:GENT | Бельгійская Про-ліга | Т1 | ✈️ | Stan
@@ -459,7 +1182,7 @@ DESCRIPTION:Пачатак: 20:30 (Europe/Madrid) · Бельгійская
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20180727-standard-liege-kaa-gent@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20180727T183000Z
 DTEND:20180727T201500Z
 SUMMARY:Standard Liège 3-2 KAA Gent
@@ -468,7 +1191,7 @@ LOCATION:Stade Maurice Dufrasne\, Liège
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20180804-kaa-gent-zulte-waregem-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20180804
 DTEND;VALUE=DATE:20180805
 SUMMARY:GENT | Бельгійская Про-ліга | Т2 | 🏟️ | Zul
@@ -478,7 +1201,7 @@ DESCRIPTION:Пачатак: 20:30 (Europe/Madrid) · Бельгійская
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20180804-kaa-gent-zulte-waregem@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20180804T183000Z
 DTEND:20180804T201500Z
 SUMMARY:KAA Gent 1-1 Zulte Waregem
@@ -486,7 +1209,7 @@ DESCRIPTION:Бельгійская Про-ліга
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20180812-kaa-gent-waasland-beveren-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20180812
 DTEND;VALUE=DATE:20180813
 SUMMARY:GENT | Бельгійская Про-ліга | Т3 | 🏟️ | Waa
@@ -496,7 +1219,7 @@ DESCRIPTION:Пачатак: 20:00 (Europe/Madrid) · Бельгійская
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20180812-kaa-gent-waasland-beveren@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20180812T180000Z
 DTEND:20180812T194500Z
 SUMMARY:KAA Gent 4-1 Waasland-Beveren
@@ -504,7 +1227,7 @@ DESCRIPTION:Бельгійская Про-ліга
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20180819-kas-eupen-kaa-gent-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20180819
 DTEND;VALUE=DATE:20180820
 SUMMARY:GENT | Бельгійская Про-ліга | Т4 | ✈️ | KAS 
@@ -514,7 +1237,7 @@ DESCRIPTION:Пачатак: 20:00 (Europe/Madrid) · Бельгійская
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20180819-kas-eupen-kaa-gent@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20180819T180000Z
 DTEND:20180819T194500Z
 SUMMARY:KAS Eupen 2-3 KAA Gent
@@ -522,7 +1245,7 @@ DESCRIPTION:Бельгійская Про-ліга
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20180826-kaa-gent-sporting-lokeren-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20180826
 DTEND;VALUE=DATE:20180827
 SUMMARY:GENT | Бельгійская Про-ліга | Т5 | 🏟️ | Spo
@@ -532,7 +1255,7 @@ DESCRIPTION:Пачатак: 18:00 (Europe/Madrid) · Бельгійская
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20180826-kaa-gent-sporting-lokeren@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20180826T160000Z
 DTEND:20180826T174500Z
 SUMMARY:KAA Gent 2-1 Sporting Lokeren
@@ -540,7 +1263,7 @@ DESCRIPTION:Бельгійская Про-ліга
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20180902-cercle-brugge-kaa-gent-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20180902
 DTEND;VALUE=DATE:20180903
 SUMMARY:GENT | Бельгійская Про-ліга | Т6 | ✈️ | Cerc
@@ -550,7 +1273,7 @@ DESCRIPTION:Пачатак: 18:00 (Europe/Madrid) · Бельгійская
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20180902-cercle-brugge-kaa-gent@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20180902T160000Z
 DTEND:20180902T174500Z
 SUMMARY:Cercle Brugge 0-3 KAA Gent
@@ -559,7 +1282,7 @@ LOCATION:Jan Breydel Stadium\, Bruges
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20180916-kaa-gent-sint-truidense-vv-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20180916
 DTEND;VALUE=DATE:20180917
 SUMMARY:GENT | Бельгійская Про-ліга | Т7 | 🏟️ | Sin
@@ -569,7 +1292,7 @@ DESCRIPTION:Пачатак: 20:00 (Europe/Madrid) · Бельгійская
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20180916-kaa-gent-sint-truidense-vv@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20180916T180000Z
 DTEND:20180916T194500Z
 SUMMARY:KAA Gent 1-2 Sint-Truidense VV
@@ -577,7 +1300,7 @@ DESCRIPTION:Бельгійская Про-ліга
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20180923-kaa-gent-club-brugge-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20180923
 DTEND;VALUE=DATE:20180924
 SUMMARY:GENT | Бельгійская Про-ліга | Т8 | 🏟️ | Clu
@@ -587,7 +1310,7 @@ DESCRIPTION:Пачатак: 14:30 (Europe/Madrid) · Бельгійская
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20180923-kaa-gent-club-brugge@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20180923T123000Z
 DTEND:20180923T141500Z
 SUMMARY:KAA Gent 0-4 Club Brugge
@@ -595,7 +1318,7 @@ DESCRIPTION:Бельгійская Про-ліга
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20180930-royal-antwerp-fc-kaa-gent-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20180930
 DTEND;VALUE=DATE:20181001
 SUMMARY:GENT | Бельгійская Про-ліга | Т9 | ✈️ | Roya
@@ -605,7 +1328,7 @@ DESCRIPTION:Пачатак: 20:00 (Europe/Madrid) · Бельгійская
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20180930-royal-antwerp-fc-kaa-gent@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20180930T180000Z
 DTEND:20180930T194500Z
 SUMMARY:Royal Antwerp FC 2-2 KAA Gent
@@ -613,7 +1336,7 @@ DESCRIPTION:Бельгійская Про-ліга
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20181007-kaa-gent-genk-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20181007
 DTEND;VALUE=DATE:20181008
 SUMMARY:GENT | Бельгійская Про-ліга | Т10 | 🏟️ | Ge
@@ -623,7 +1346,7 @@ DESCRIPTION:Пачатак: 20:00 (Europe/Madrid) · Бельгійская
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20181007-kaa-gent-genk@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20181007T180000Z
 DTEND:20181007T194500Z
 SUMMARY:KAA Gent 1-5 Genk
@@ -631,7 +1354,7 @@ DESCRIPTION:Бельгійская Про-ліга
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20181021-kv-oostende-kaa-gent-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20181021
 DTEND;VALUE=DATE:20181022
 SUMMARY:GENT | Бельгійская Про-ліга | Т11 | ✈️ | KV 
@@ -641,7 +1364,7 @@ DESCRIPTION:Пачатак: 18:00 (Europe/Madrid) · Бельгійская
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20181021-kv-oostende-kaa-gent@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20181021T160000Z
 DTEND:20181021T174500Z
 SUMMARY:KV Oostende 0-4 KAA Gent
@@ -649,7 +1372,7 @@ DESCRIPTION:Бельгійская Про-ліга
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20181026-kaa-gent-sporting-charleroi-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20181026
 DTEND;VALUE=DATE:20181027
 SUMMARY:GENT | Бельгійская Про-ліга | Т12 | 🏟️ | Sp
@@ -659,7 +1382,7 @@ DESCRIPTION:Пачатак: 20:30 (Europe/Madrid) · Бельгійская
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20181026-kaa-gent-sporting-charleroi@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20181026T183000Z
 DTEND:20181026T201500Z
 SUMMARY:KAA Gent 2-1 Sporting Charleroi
@@ -667,7 +1390,7 @@ DESCRIPTION:Бельгійская Про-ліга
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20181030-royal-excel-mouscron-kaa-gent-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20181030
 DTEND;VALUE=DATE:20181031
 SUMMARY:GENT | Бельгійская Про-ліга | Т13 | ✈️ | Roy
@@ -677,7 +1400,7 @@ DESCRIPTION:Пачатак: 20:30 (Europe/Madrid) · Бельгійская
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20181030-royal-excel-mouscron-kaa-gent@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20181030T193000Z
 DTEND:20181030T211500Z
 SUMMARY:Royal Excel Mouscron 3-1 KAA Gent
@@ -685,7 +1408,7 @@ DESCRIPTION:Бельгійская Про-ліга
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20181103-kaa-gent-kortrijk-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20181103
 DTEND;VALUE=DATE:20181104
 SUMMARY:GENT | Бельгійская Про-ліга | Т14 | 🏟️ | Ko
@@ -695,7 +1418,7 @@ DESCRIPTION:Пачатак: 20:30 (Europe/Madrid) · Бельгійская
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20181103-kaa-gent-kortrijk@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20181103T193000Z
 DTEND:20181103T211500Z
 SUMMARY:KAA Gent 3-1 Kortrijk
@@ -703,7 +1426,7 @@ DESCRIPTION:Бельгійская Про-ліга
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20181111-anderlecht-kaa-gent-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20181111
 DTEND;VALUE=DATE:20181112
 SUMMARY:GENT | Бельгійская Про-ліга | Т15 | ✈️ | And
@@ -713,7 +1436,7 @@ DESCRIPTION:Пачатак: 14:30 (Europe/Madrid) · Бельгійская
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20181111-anderlecht-kaa-gent@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20181111T133000Z
 DTEND:20181111T151500Z
 SUMMARY:Anderlecht 2-0 KAA Gent
@@ -722,7 +1445,7 @@ LOCATION:Lotto Park\, Anderlecht
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20181125-kaa-gent-royal-antwerp-fc-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20181125
 DTEND;VALUE=DATE:20181126
 SUMMARY:GENT | Бельгійская Про-ліга | Т16 | 🏟️ | Ro
@@ -732,7 +1455,7 @@ DESCRIPTION:Пачатак: 14:30 (Europe/Madrid) · Бельгійская
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20181125-kaa-gent-royal-antwerp-fc@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20181125T133000Z
 DTEND:20181125T151500Z
 SUMMARY:KAA Gent 0-0 Royal Antwerp FC
@@ -740,7 +1463,7 @@ DESCRIPTION:Бельгійская Про-ліга
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20181130-sporting-lokeren-kaa-gent-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20181130
 DTEND;VALUE=DATE:20181201
 SUMMARY:GENT | Бельгійская Про-ліга | Т17 | ✈️ | Spo
@@ -750,7 +1473,7 @@ DESCRIPTION:Пачатак: 20:30 (Europe/Madrid) · Бельгійская
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20181130-sporting-lokeren-kaa-gent@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20181130T193000Z
 DTEND:20181130T211500Z
 SUMMARY:Sporting Lokeren 2-2 KAA Gent
@@ -758,7 +1481,7 @@ DESCRIPTION:Бельгійская Про-ліга
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20181209-kaa-gent-kas-eupen-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20181209
 DTEND;VALUE=DATE:20181210
 SUMMARY:GENT | Бельгійская Про-ліга | Т18 | 🏟️ | KA
@@ -768,7 +1491,7 @@ DESCRIPTION:Пачатак: 20:00 (Europe/Madrid) · Бельгійская
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20181209-kaa-gent-kas-eupen@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20181209T190000Z
 DTEND:20181209T204500Z
 SUMMARY:KAA Gent 2-0 KAS Eupen
@@ -776,7 +1499,7 @@ DESCRIPTION:Бельгійская Про-ліга
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20181214-sporting-charleroi-kaa-gent-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20181214
 DTEND;VALUE=DATE:20181215
 SUMMARY:GENT | Бельгійская Про-ліга | Т19 | ✈️ | Spo
@@ -786,7 +1509,7 @@ DESCRIPTION:Пачатак: 20:30 (Europe/Madrid) · Бельгійская
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20181214-sporting-charleroi-kaa-gent@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20181214T193000Z
 DTEND:20181214T211500Z
 SUMMARY:Sporting Charleroi 2-0 KAA Gent
@@ -794,7 +1517,7 @@ DESCRIPTION:Бельгійская Про-ліга
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20181221-kaa-gent-cercle-brugge-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20181221
 DTEND;VALUE=DATE:20181222
 SUMMARY:GENT | Бельгійская Про-ліга | Т20 | 🏟️ | Ce
@@ -804,7 +1527,7 @@ DESCRIPTION:Пачатак: 20:30 (Europe/Madrid) · Бельгійская
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20181221-kaa-gent-cercle-brugge@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20181221T193000Z
 DTEND:20181221T211500Z
 SUMMARY:KAA Gent 4-1 Cercle Brugge
@@ -812,7 +1535,7 @@ DESCRIPTION:Бельгійская Про-ліга
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20181226-genk-kaa-gent-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20181226
 DTEND;VALUE=DATE:20181227
 SUMMARY:GENT | Бельгійская Про-ліга | Т21 | ✈️ | Gen
@@ -822,7 +1545,7 @@ DESCRIPTION:Пачатак: 20:30 (Europe/Madrid) · Бельгійская
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20181226-genk-kaa-gent@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20181226T193000Z
 DTEND:20181226T211500Z
 SUMMARY:Genk 3-1 KAA Gent
@@ -831,7 +1554,7 @@ LOCATION:Cegeka Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20190120-kaa-gent-anderlecht-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20190120
 DTEND;VALUE=DATE:20190121
 SUMMARY:GENT | Бельгійская Про-ліга | Т22 | 🏟️ | An
@@ -841,7 +1564,7 @@ DESCRIPTION:Пачатак: 18:00 (Europe/Madrid) · Бельгійская
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20190120-kaa-gent-anderlecht@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20190120T170000Z
 DTEND:20190120T184500Z
 SUMMARY:KAA Gent 1-0 Anderlecht
@@ -849,7 +1572,7 @@ DESCRIPTION:Бельгійская Про-ліга
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20190127-kortrijk-kaa-gent-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20190127
 DTEND;VALUE=DATE:20190128
 SUMMARY:GENT | Бельгійская Про-ліга | Т23 | ✈️ | Kor
@@ -859,7 +1582,7 @@ DESCRIPTION:Пачатак: 20:00 (Europe/Madrid) · Бельгійская
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20190127-kortrijk-kaa-gent@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20190127T190000Z
 DTEND:20190127T204500Z
 SUMMARY:Kortrijk 1-2 KAA Gent
@@ -868,7 +1591,7 @@ LOCATION:Guldensporenstadion\, Kortrijk
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20190203-club-brugge-kaa-gent-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20190203
 DTEND;VALUE=DATE:20190204
 SUMMARY:GENT | Бельгійская Про-ліга | Т24 | ✈️ | Clu
@@ -878,7 +1601,7 @@ DESCRIPTION:Пачатак: 14:30 (Europe/Madrid) · Бельгійская
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20190203-club-brugge-kaa-gent@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20190203T133000Z
 DTEND:20190203T151500Z
 SUMMARY:Club Brugge 1-1 KAA Gent
@@ -887,7 +1610,7 @@ LOCATION:Jan Breydel Stadium\, Bruges
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20190210-kaa-gent-royal-excel-mouscron-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20190210
 DTEND;VALUE=DATE:20190211
 SUMMARY:GENT | Бельгійская Про-ліга | Т25 | 🏟️ | Ro
@@ -897,7 +1620,7 @@ DESCRIPTION:Пачатак: 20:00 (Europe/Madrid) · Бельгійская
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20190210-kaa-gent-royal-excel-mouscron@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20190210T190000Z
 DTEND:20190210T204500Z
 SUMMARY:KAA Gent 1-2 Royal Excel Mouscron
@@ -905,7 +1628,7 @@ DESCRIPTION:Бельгійская Про-ліга
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20190216-waasland-beveren-kaa-gent-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20190216
 DTEND;VALUE=DATE:20190217
 SUMMARY:GENT | Бельгійская Про-ліга | Т26 | ✈️ | Waa
@@ -915,7 +1638,7 @@ DESCRIPTION:Пачатак: 20:30 (Europe/Madrid) · Бельгійская
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20190216-waasland-beveren-kaa-gent@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20190216T193000Z
 DTEND:20190216T211500Z
 SUMMARY:Waasland-Beveren 2-1 KAA Gent
@@ -923,7 +1646,7 @@ DESCRIPTION:Бельгійская Про-ліга
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20190222-kaa-gent-standard-liege-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20190222
 DTEND;VALUE=DATE:20190223
 SUMMARY:GENT | Бельгійская Про-ліга | Т27 | 🏟️ | St
@@ -933,7 +1656,7 @@ DESCRIPTION:Пачатак: 20:30 (Europe/Madrid) · Бельгійская
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20190222-kaa-gent-standard-liege@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20190222T193000Z
 DTEND:20190222T211500Z
 SUMMARY:KAA Gent 2-1 Standard Liège
@@ -941,7 +1664,7 @@ DESCRIPTION:Бельгійская Про-ліга
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20190303-zulte-waregem-kaa-gent-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20190303
 DTEND;VALUE=DATE:20190304
 SUMMARY:GENT | Бельгійская Про-ліга | Т28 | ✈️ | Zul
@@ -951,7 +1674,7 @@ DESCRIPTION:Пачатак: 14:30 (Europe/Madrid) · Бельгійская
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20190303-zulte-waregem-kaa-gent@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20190303T133000Z
 DTEND:20190303T151500Z
 SUMMARY:Zulte Waregem 1-3 KAA Gent
@@ -960,7 +1683,7 @@ LOCATION:Elindus Arena\, Waregem
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20190310-kaa-gent-kv-oostende-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20190310
 DTEND;VALUE=DATE:20190311
 SUMMARY:GENT | Бельгійская Про-ліга | Т29 | 🏟️ | KV
@@ -970,7 +1693,7 @@ DESCRIPTION:Пачатак: 18:00 (Europe/Madrid) · Бельгійская
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20190310-kaa-gent-kv-oostende@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20190310T170000Z
 DTEND:20190310T184500Z
 SUMMARY:KAA Gent 2-1 KV Oostende
@@ -978,7 +1701,7 @@ DESCRIPTION:Бельгійская Про-ліга
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20190317-sint-truidense-vv-kaa-gent-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20190317
 DTEND;VALUE=DATE:20190318
 SUMMARY:GENT | Бельгійская Про-ліга | Т30 | ✈️ | Sin
@@ -988,7 +1711,7 @@ DESCRIPTION:Пачатак: 18:00 (Europe/Madrid) · Бельгійская
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20190317-sint-truidense-vv-kaa-gent@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20190317T170000Z
 DTEND:20190317T184500Z
 SUMMARY:Sint-Truidense VV 0-2 KAA Gent
@@ -996,7 +1719,7 @@ DESCRIPTION:Бельгійская Про-ліга
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20190331-club-brugge-kaa-gent-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20190331
 DTEND;VALUE=DATE:20190401
 SUMMARY:GENT | Бельгійская Про-ліга | Т1 | ✈️ | Club
@@ -1006,7 +1729,7 @@ DESCRIPTION:Пачатак: 18:00 (Europe/Madrid) · Бельгійская
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20190331-club-brugge-kaa-gent@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20190331T160000Z
 DTEND:20190331T174500Z
 SUMMARY:Club Brugge 3-0 KAA Gent
@@ -1015,7 +1738,7 @@ LOCATION:Jan Breydel Stadium\, Bruges
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20190403-kaa-gent-standard-liege-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20190403
 DTEND;VALUE=DATE:20190404
 SUMMARY:GENT | Бельгійская Про-ліга | Т2 | 🏟️ | Sta
@@ -1025,7 +1748,7 @@ DESCRIPTION:Пачатак: 20:30 (Europe/Madrid) · Бельгійская
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20190403-kaa-gent-standard-liege@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20190403T183000Z
 DTEND:20190403T201500Z
 SUMMARY:KAA Gent 1-2 Standard Liège
@@ -1033,7 +1756,7 @@ DESCRIPTION:Бельгійская Про-ліга
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20190406-genk-kaa-gent-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20190406
 DTEND;VALUE=DATE:20190407
 SUMMARY:GENT | Бельгійская Про-ліга | Т3 | ✈️ | Genk
@@ -1043,7 +1766,7 @@ DESCRIPTION:Пачатак: 20:30 (Europe/Madrid) · Бельгійская
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20190406-genk-kaa-gent@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20190406T183000Z
 DTEND:20190406T201500Z
 SUMMARY:Genk 2-1 KAA Gent
@@ -1052,7 +1775,7 @@ LOCATION:Cegeka Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20190413-kaa-gent-royal-antwerp-fc-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20190413
 DTEND;VALUE=DATE:20190414
 SUMMARY:GENT | Бельгійская Про-ліга | Т4 | 🏟️ | Roy
@@ -1062,7 +1785,7 @@ DESCRIPTION:Пачатак: 20:30 (Europe/Madrid) · Бельгійская
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20190413-kaa-gent-royal-antwerp-fc@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20190413T183000Z
 DTEND:20190413T201500Z
 SUMMARY:KAA Gent 1-2 Royal Antwerp FC
@@ -1070,7 +1793,7 @@ DESCRIPTION:Бельгійская Про-ліга
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20190421-anderlecht-kaa-gent-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20190421
 DTEND;VALUE=DATE:20190422
 SUMMARY:GENT | Бельгійская Про-ліга | Т5 | ✈️ | Ande
@@ -1080,7 +1803,7 @@ DESCRIPTION:Пачатак: 18:00 (Europe/Madrid) · Бельгійская
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20190421-anderlecht-kaa-gent@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20190421T160000Z
 DTEND:20190421T174500Z
 SUMMARY:Anderlecht 0-0 KAA Gent
@@ -1089,7 +1812,7 @@ LOCATION:Lotto Park\, Anderlecht
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20190427-kaa-gent-genk-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20190427
 DTEND;VALUE=DATE:20190428
 SUMMARY:GENT | Бельгійская Про-ліга | Т6 | 🏟️ | Gen
@@ -1099,7 +1822,7 @@ DESCRIPTION:Пачатак: 20:30 (Europe/Madrid) · Бельгійская
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20190427-kaa-gent-genk@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20190427T183000Z
 DTEND:20190427T201500Z
 SUMMARY:KAA Gent 0-1 Genk
@@ -1107,7 +1830,7 @@ DESCRIPTION:Бельгійская Про-ліга
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20190505-kaa-gent-club-brugge-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20190505
 DTEND;VALUE=DATE:20190506
 SUMMARY:GENT | Бельгійская Про-ліга | Т7 | 🏟️ | Clu
@@ -1117,7 +1840,7 @@ DESCRIPTION:Пачатак: 18:00 (Europe/Madrid) · Бельгійская
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20190505-kaa-gent-club-brugge@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20190505T160000Z
 DTEND:20190505T174500Z
 SUMMARY:KAA Gent 0-1 Club Brugge
@@ -1125,7 +1848,7 @@ DESCRIPTION:Бельгійская Про-ліга
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20190510-standard-liege-kaa-gent-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20190510
 DTEND;VALUE=DATE:20190511
 SUMMARY:GENT | Бельгійская Про-ліга | Т8 | ✈️ | Stan
@@ -1135,7 +1858,7 @@ DESCRIPTION:Пачатак: 20:30 (Europe/Madrid) · Бельгійская
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20190510-standard-liege-kaa-gent@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20190510T183000Z
 DTEND:20190510T201500Z
 SUMMARY:Standard Liège 2-3 KAA Gent
@@ -1144,7 +1867,7 @@ LOCATION:Stade Maurice Dufrasne\, Liège
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20190516-royal-antwerp-fc-kaa-gent-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20190516
 DTEND;VALUE=DATE:20190517
 SUMMARY:GENT | Бельгійская Про-ліга | Т9 | ✈️ | Roya
@@ -1154,7 +1877,7 @@ DESCRIPTION:Пачатак: 20:30 (Europe/Madrid) · Бельгійская
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20190516-royal-antwerp-fc-kaa-gent@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20190516T183000Z
 DTEND:20190516T201500Z
 SUMMARY:Royal Antwerp FC 1-2 KAA Gent
@@ -1162,7 +1885,7 @@ DESCRIPTION:Бельгійская Про-ліга
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20190519-kaa-gent-anderlecht-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20190519
 DTEND;VALUE=DATE:20190520
 SUMMARY:GENT | Бельгійская Про-ліга | Т10 | 🏟️ | An
@@ -1172,7 +1895,7 @@ DESCRIPTION:Пачатак: 18:00 (Europe/Madrid) · Бельгійская
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20190519-kaa-gent-anderlecht@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20190519T160000Z
 DTEND:20190519T174500Z
 SUMMARY:KAA Gent 2-1 Anderlecht
@@ -1180,7 +1903,7 @@ DESCRIPTION:Бельгійская Про-ліга
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20190728-sporting-charleroi-kaa-gent-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20190728
 DTEND;VALUE=DATE:20190729
 SUMMARY:GENT | Бельгійская Про-ліга | Т1 | ✈️ | Spor
@@ -1190,7 +1913,7 @@ DESCRIPTION:Пачатак: 18:00 (Europe/Madrid) · Бельгійская
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20190728-sporting-charleroi-kaa-gent@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20190728T160000Z
 DTEND:20190728T174500Z
 SUMMARY:Sporting Charleroi 1-1 KAA Gent
@@ -1198,7 +1921,7 @@ DESCRIPTION:Бельгійская Про-ліга
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20190804-kaa-gent-kas-eupen-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20190804
 DTEND;VALUE=DATE:20190805
 SUMMARY:GENT | Бельгійская Про-ліга | Т2 | 🏟️ | KAS
@@ -1208,7 +1931,7 @@ DESCRIPTION:Пачатак: 14:30 (Europe/Madrid) · Бельгійская
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20190804-kaa-gent-kas-eupen@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20190804T123000Z
 DTEND:20190804T141500Z
 SUMMARY:KAA Gent 6-1 KAS Eupen
@@ -1216,7 +1939,7 @@ DESCRIPTION:Бельгійская Про-ліга
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20190811-royal-excel-mouscron-kaa-gent-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20190811
 DTEND;VALUE=DATE:20190812
 SUMMARY:GENT | Бельгійская Про-ліга | Т3 | ✈️ | Roya
@@ -1226,7 +1949,7 @@ DESCRIPTION:Пачатак: 20:00 (Europe/Madrid) · Бельгійская
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20190811-royal-excel-mouscron-kaa-gent@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20190811T180000Z
 DTEND:20190811T194500Z
 SUMMARY:Royal Excel Mouscron 2-1 KAA Gent
@@ -1234,7 +1957,7 @@ DESCRIPTION:Бельгійская Про-ліга
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20190818-kaa-gent-kv-oostende-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20190818
 DTEND;VALUE=DATE:20190819
 SUMMARY:GENT | Бельгійская Про-ліга | Т4 | 🏟️ | KV 
@@ -1244,7 +1967,7 @@ DESCRIPTION:Пачатак: 20:00 (Europe/Madrid) · Бельгійская
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20190818-kaa-gent-kv-oostende@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20190818T180000Z
 DTEND:20190818T194500Z
 SUMMARY:KAA Gent 2-0 KV Oostende
@@ -1252,7 +1975,7 @@ DESCRIPTION:Бельгійская Про-ліга
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20190901-kaa-gent-cercle-brugge-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20190901
 DTEND;VALUE=DATE:20190902
 SUMMARY:GENT | Бельгійская Про-ліга | Т6 | 🏟️ | Cer
@@ -1262,7 +1985,7 @@ DESCRIPTION:Пачатак: 20:00 (Europe/Madrid) · Бельгійская
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20190901-kaa-gent-cercle-brugge@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20190901T180000Z
 DTEND:20190901T194500Z
 SUMMARY:KAA Gent 3-2 Cercle Brugge
@@ -1270,7 +1993,7 @@ DESCRIPTION:Бельгійская Про-ліга
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20190915-kaa-gent-kv-mechelen-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20190915
 DTEND;VALUE=DATE:20190916
 SUMMARY:GENT | Бельгійская Про-ліга | Т7 | 🏟️ | KV 
@@ -1280,7 +2003,7 @@ DESCRIPTION:Пачатак: 18:00 (Europe/Madrid) · Бельгійская
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20190915-kaa-gent-kv-mechelen@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20190915T160000Z
 DTEND:20190915T174500Z
 SUMMARY:KAA Gent 3-0 KV Mechelen
@@ -1288,7 +2011,7 @@ DESCRIPTION:Бельгійская Про-ліга
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20190919-kaa-gent-saint-etienne-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20190919
 DTEND;VALUE=DATE:20190920
 SUMMARY:GENT | Ліга Еўропы | Т1 | 🏟️ | Saint-Étienne
@@ -1297,7 +2020,7 @@ DESCRIPTION:Пачатак: 21:00 (Europe/Madrid) · Ліга Еўропы
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20190919-kaa-gent-saint-etienne@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20190919T190000Z
 DTEND:20190919T204500Z
 SUMMARY:KAA Gent 3-2 Saint-Étienne
@@ -1306,7 +2029,7 @@ LOCATION:Ghelamco Arena\, Ghent
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20190922-zulte-waregem-kaa-gent-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20190922
 DTEND;VALUE=DATE:20190923
 SUMMARY:GENT | Бельгійская Про-ліга | Т8 | ✈️ | Zult
@@ -1316,7 +2039,7 @@ DESCRIPTION:Пачатак: 20:00 (Europe/Madrid) · Бельгійская
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20190922-zulte-waregem-kaa-gent@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20190922T180000Z
 DTEND:20190922T194500Z
 SUMMARY:Zulte Waregem 2-2 KAA Gent
@@ -1324,8 +2047,27 @@ DESCRIPTION:Бельгійская Про-ліга
 LOCATION:Elindus Arena\, Waregem
 END:VEVENT
 BEGIN:VEVENT
+UID:bekervanbelgie-20190925-eendracht-aalst-gent-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190925
+DTEND;VALUE=DATE:20190926
+SUMMARY:GENT | Кубак Бельгіі | Шосты раўнд | ✈️ |
+  Eendracht Aalst 🇧🇪
+DESCRIPTION:Пачатак: 20:30 (Europe/Madrid) · Кубак Бельг
+ іі\nСтадыён: Pierre Cornelisstadion\, Aalst
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20190925-eendracht-aalst-gent@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190925T183000Z
+DTEND:20190925T201500Z
+SUMMARY:Eendracht Aalst 0-4 Gent
+DESCRIPTION:Кубак Бельгіі
+LOCATION:Pierre Cornelisstadion\, Aalst
+END:VEVENT
+BEGIN:VEVENT
 UID:proleaguebe-20190928-kaa-gent-kortrijk-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20190928
 DTEND;VALUE=DATE:20190929
 SUMMARY:GENT | Бельгійская Про-ліга | Т9 | 🏟️ | Kor
@@ -1335,7 +2077,7 @@ DESCRIPTION:Пачатак: 20:00 (Europe/Madrid) · Бельгійская
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20190928-kaa-gent-kortrijk@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20190928T180000Z
 DTEND:20190928T194500Z
 SUMMARY:KAA Gent 2-0 Kortrijk
@@ -1343,7 +2085,7 @@ DESCRIPTION:Бельгійская Про-ліга
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20191003-oleksandriya-kaa-gent-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20191003
 DTEND;VALUE=DATE:20191004
 SUMMARY:GENT | Ліга Еўропы | Т2 | ✈️ | Oleksandriya
@@ -1352,7 +2094,7 @@ DESCRIPTION:Пачатак: 17:55 (Europe/Madrid) · Ліга Еўропы
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20191003-oleksandriya-kaa-gent@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20191003T155500Z
 DTEND:20191003T174000Z
 SUMMARY:Oleksandriya 1-1 KAA Gent
@@ -1361,7 +2103,7 @@ LOCATION:Arena Lviv\, Lviv
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20191006-club-brugge-kaa-gent-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20191006
 DTEND;VALUE=DATE:20191007
 SUMMARY:GENT | Бельгійская Про-ліга | Т10 | ✈️ | Clu
@@ -1371,7 +2113,7 @@ DESCRIPTION:Пачатак: 14:30 (Europe/Madrid) · Бельгійская
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20191006-club-brugge-kaa-gent@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20191006T123000Z
 DTEND:20191006T141500Z
 SUMMARY:Club Brugge 4-0 KAA Gent
@@ -1380,7 +2122,7 @@ LOCATION:Jan Breydel Stadium\, Bruges
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20191019-kaa-gent-waasland-beveren-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20191019
 DTEND;VALUE=DATE:20191020
 SUMMARY:GENT | Бельгійская Про-ліга | Т11 | 🏟️ | Wa
@@ -1390,7 +2132,7 @@ DESCRIPTION:Пачатак: 20:30 (Europe/Madrid) · Бельгійская
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20191019-kaa-gent-waasland-beveren@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20191019T183000Z
 DTEND:20191019T201500Z
 SUMMARY:KAA Gent 2-0 Waasland-Beveren
@@ -1398,7 +2140,7 @@ DESCRIPTION:Бельгійская Про-ліга
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20191024-kaa-gent-vfl-wolfsburg-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20191024
 DTEND;VALUE=DATE:20191025
 SUMMARY:GENT | Ліга Еўропы | Т3 | 🏟️ | VfL Wolfsburg 🇩
@@ -1408,7 +2150,7 @@ DESCRIPTION:Пачатак: 18:55 (Europe/Madrid) · Ліга Еўропы
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20191024-kaa-gent-vfl-wolfsburg@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20191024T165500Z
 DTEND:20191024T184000Z
 SUMMARY:KAA Gent 2-2 VfL Wolfsburg
@@ -1417,7 +2159,7 @@ LOCATION:Ghelamco Arena\, Ghent
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20191027-sint-truidense-vv-kaa-gent-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20191027
 DTEND;VALUE=DATE:20191028
 SUMMARY:GENT | Бельгійская Про-ліга | Т12 | ✈️ | Sin
@@ -1427,7 +2169,7 @@ DESCRIPTION:Пачатак: 18:00 (Europe/Madrid) · Бельгійская
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20191027-sint-truidense-vv-kaa-gent@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20191027T170000Z
 DTEND:20191027T184500Z
 SUMMARY:Sint-Truidense VV 0-0 KAA Gent
@@ -1435,7 +2177,7 @@ DESCRIPTION:Бельгійская Про-ліга
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20191031-anderlecht-kaa-gent-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20191031
 DTEND;VALUE=DATE:20191101
 SUMMARY:GENT | Бельгійская Про-ліга | Т13 | ✈️ | And
@@ -1445,7 +2187,7 @@ DESCRIPTION:Пачатак: 20:30 (Europe/Madrid) · Бельгійская
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20191031-anderlecht-kaa-gent@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20191031T193000Z
 DTEND:20191031T211500Z
 SUMMARY:Anderlecht 3-3 KAA Gent
@@ -1454,7 +2196,7 @@ LOCATION:Lotto Park\, Anderlecht
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20191103-kaa-gent-standard-liege-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20191103
 DTEND;VALUE=DATE:20191104
 SUMMARY:GENT | Бельгійская Про-ліга | Т14 | 🏟️ | St
@@ -1464,7 +2206,7 @@ DESCRIPTION:Пачатак: 18:00 (Europe/Madrid) · Бельгійская
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20191103-kaa-gent-standard-liege@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20191103T170000Z
 DTEND:20191103T184500Z
 SUMMARY:KAA Gent 3-1 Standard Liège
@@ -1472,7 +2214,7 @@ DESCRIPTION:Бельгійская Про-ліга
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20191107-vfl-wolfsburg-kaa-gent-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20191107
 DTEND;VALUE=DATE:20191108
 SUMMARY:GENT | Ліга Еўропы | Т4 | ✈️ | VfL Wolfsburg 🇩
@@ -1482,7 +2224,7 @@ DESCRIPTION:Пачатак: 21:00 (Europe/Madrid) · Ліга Еўропы
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20191107-vfl-wolfsburg-kaa-gent@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20191107T200000Z
 DTEND:20191107T214500Z
 SUMMARY:VfL Wolfsburg 1-3 KAA Gent
@@ -1491,7 +2233,7 @@ LOCATION:Volkswagen Arena\, Wolfsburg
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20191110-genk-kaa-gent-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20191110
 DTEND;VALUE=DATE:20191111
 SUMMARY:GENT | Бельгійская Про-ліга | Т15 | ✈️ | Gen
@@ -1501,7 +2243,7 @@ DESCRIPTION:Пачатак: 18:00 (Europe/Madrid) · Бельгійская
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20191110-genk-kaa-gent@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20191110T170000Z
 DTEND:20191110T184500Z
 SUMMARY:Genk 0-2 KAA Gent
@@ -1510,7 +2252,7 @@ LOCATION:Cegeka Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20191121-royal-antwerp-fc-kaa-gent-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20191121
 DTEND;VALUE=DATE:20191122
 SUMMARY:GENT | Бельгійская Про-ліга | Т5 | ✈️ | Roya
@@ -1520,7 +2262,7 @@ DESCRIPTION:Пачатак: 20:30 (Europe/Madrid) · Бельгійская
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20191121-royal-antwerp-fc-kaa-gent@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20191121T193000Z
 DTEND:20191121T211500Z
 SUMMARY:Royal Antwerp FC 3-2 KAA Gent
@@ -1528,7 +2270,7 @@ DESCRIPTION:Бельгійская Про-ліга
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20191124-kaa-gent-royal-antwerp-fc-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20191124
 DTEND;VALUE=DATE:20191125
 SUMMARY:GENT | Бельгійская Про-ліга | Т16 | 🏟️ | Ro
@@ -1538,7 +2280,7 @@ DESCRIPTION:Пачатак: 14:30 (Europe/Madrid) · Бельгійская
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20191124-kaa-gent-royal-antwerp-fc@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20191124T133000Z
 DTEND:20191124T151500Z
 SUMMARY:KAA Gent 1-1 Royal Antwerp FC
@@ -1546,7 +2288,7 @@ DESCRIPTION:Бельгійская Про-ліга
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20191128-saint-etienne-kaa-gent-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20191128
 DTEND;VALUE=DATE:20191129
 SUMMARY:GENT | Ліга Еўропы | Т5 | ✈️ | Saint-Étienne
@@ -1555,7 +2297,7 @@ DESCRIPTION:Пачатак: 18:55 (Europe/Madrid) · Ліга Еўропы
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20191128-saint-etienne-kaa-gent@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20191128T175500Z
 DTEND:20191128T194000Z
 SUMMARY:Saint-Étienne 0-0 KAA Gent
@@ -1564,7 +2306,7 @@ LOCATION:Stade Geoffroy-Guichard\, Saint-Étienne
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20191201-kortrijk-kaa-gent-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20191201
 DTEND;VALUE=DATE:20191202
 SUMMARY:GENT | Бельгійская Про-ліга | Т17 | ✈️ | Kor
@@ -1574,7 +2316,7 @@ DESCRIPTION:Пачатак: 20:00 (Europe/Madrid) · Бельгійская
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20191201-kortrijk-kaa-gent@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20191201T190000Z
 DTEND:20191201T204500Z
 SUMMARY:Kortrijk 0-2 KAA Gent
@@ -1582,8 +2324,27 @@ DESCRIPTION:Бельгійская Про-ліга
 LOCATION:Guldensporenstadion\, Kortrijk
 END:VEVENT
 BEGIN:VEVENT
+UID:bekervanbelgie-20191204-charleroi-gent-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20191204
+DTEND;VALUE=DATE:20191205
+SUMMARY:GENT | Кубак Бельгіі | Сёмы раўнд | ✈️ | C
+ harleroi 🇧🇪
+DESCRIPTION:Пачатак: 20:45 (Europe/Madrid) · Кубак Бельг
+ іі\nСтадыён: Stade du Pays de Charleroi\, Charleroi
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20191204-charleroi-gent@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20191204T194500Z
+DTEND:20191204T213000Z
+SUMMARY:Charleroi 1-0 Gent
+DESCRIPTION:Кубак Бельгіі
+LOCATION:Stade du Pays de Charleroi\, Charleroi
+END:VEVENT
+BEGIN:VEVENT
 UID:proleaguebe-20191207-kaa-gent-zulte-waregem-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20191207
 DTEND;VALUE=DATE:20191208
 SUMMARY:GENT | Бельгійская Про-ліга | Т18 | 🏟️ | Zu
@@ -1593,7 +2354,7 @@ DESCRIPTION:Пачатак: 20:00 (Europe/Madrid) · Бельгійская
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20191207-kaa-gent-zulte-waregem@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20191207T190000Z
 DTEND:20191207T204500Z
 SUMMARY:KAA Gent 2-0 Zulte Waregem
@@ -1601,7 +2362,7 @@ DESCRIPTION:Бельгійская Про-ліга
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20191212-kaa-gent-oleksandriya-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20191212
 DTEND;VALUE=DATE:20191213
 SUMMARY:GENT | Ліга Еўропы | Т6 | 🏟️ | Oleksandriya
@@ -1610,7 +2371,7 @@ DESCRIPTION:Пачатак: 21:00 (Europe/Madrid) · Ліга Еўропы
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20191212-kaa-gent-oleksandriya@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20191212T200000Z
 DTEND:20191212T214500Z
 SUMMARY:KAA Gent 2-1 Oleksandriya
@@ -1619,7 +2380,7 @@ LOCATION:Ghelamco Arena\, Ghent
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20191215-kv-oostende-kaa-gent-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20191215
 DTEND;VALUE=DATE:20191216
 SUMMARY:GENT | Бельгійская Про-ліга | Т19 | ✈️ | KV 
@@ -1629,7 +2390,7 @@ DESCRIPTION:Пачатак: 20:00 (Europe/Madrid) · Бельгійская
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20191215-kv-oostende-kaa-gent@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20191215T190000Z
 DTEND:20191215T204500Z
 SUMMARY:KV Oostende 2-1 KAA Gent
@@ -1637,7 +2398,7 @@ DESCRIPTION:Бельгійская Про-ліга
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20191222-kaa-gent-club-brugge-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20191222
 DTEND;VALUE=DATE:20191223
 SUMMARY:GENT | Бельгійская Про-ліга | Т20 | 🏟️ | Cl
@@ -1647,7 +2408,7 @@ DESCRIPTION:Пачатак: 14:30 (Europe/Madrid) · Бельгійская
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20191222-kaa-gent-club-brugge@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20191222T133000Z
 DTEND:20191222T151500Z
 SUMMARY:KAA Gent 1-1 Club Brugge
@@ -1655,7 +2416,7 @@ DESCRIPTION:Бельгійская Про-ліга
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20191226-standard-liege-kaa-gent-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20191226
 DTEND;VALUE=DATE:20191227
 SUMMARY:GENT | Бельгійская Про-ліга | Т21 | ✈️ | Sta
@@ -1665,7 +2426,7 @@ DESCRIPTION:Пачатак: 20:30 (Europe/Madrid) · Бельгійская
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20191226-standard-liege-kaa-gent@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20191226T193000Z
 DTEND:20191226T211500Z
 SUMMARY:Standard Liège 0-1 KAA Gent
@@ -1674,7 +2435,7 @@ LOCATION:Stade Maurice Dufrasne\, Liège
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20200118-kaa-gent-royal-excel-mouscron-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20200118
 DTEND;VALUE=DATE:20200119
 SUMMARY:GENT | Бельгійская Про-ліга | Т22 | 🏟️ | Ro
@@ -1684,7 +2445,7 @@ DESCRIPTION:Пачатак: 20:30 (Europe/Madrid) · Бельгійская
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20200118-kaa-gent-royal-excel-mouscron@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20200118T193000Z
 DTEND:20200118T211500Z
 SUMMARY:KAA Gent 3-1 Royal Excel Mouscron
@@ -1692,7 +2453,7 @@ DESCRIPTION:Бельгійская Про-ліга
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20200125-kaa-gent-genk-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20200125
 DTEND;VALUE=DATE:20200126
 SUMMARY:GENT | Бельгійская Про-ліга | Т23 | 🏟️ | Ge
@@ -1702,7 +2463,7 @@ DESCRIPTION:Пачатак: 20:30 (Europe/Madrid) · Бельгійская
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20200125-kaa-gent-genk@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20200125T193000Z
 DTEND:20200125T211500Z
 SUMMARY:KAA Gent 4-1 Genk
@@ -1710,7 +2471,7 @@ DESCRIPTION:Бельгійская Про-ліга
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20200201-kv-mechelen-kaa-gent-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20200201
 DTEND;VALUE=DATE:20200202
 SUMMARY:GENT | Бельгійская Про-ліга | Т24 | ✈️ | KV 
@@ -1720,7 +2481,7 @@ DESCRIPTION:Пачатак: 20:30 (Europe/Madrid) · Бельгійская
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20200201-kv-mechelen-kaa-gent@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20200201T193000Z
 DTEND:20200201T211500Z
 SUMMARY:KV Mechelen 0-3 KAA Gent
@@ -1729,7 +2490,7 @@ LOCATION:Achter de Kazerne\, Eupen
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20200207-kaa-gent-anderlecht-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20200207
 DTEND;VALUE=DATE:20200208
 SUMMARY:GENT | Бельгійская Про-ліга | Т25 | 🏟️ | An
@@ -1739,7 +2500,7 @@ DESCRIPTION:Пачатак: 20:30 (Europe/Madrid) · Бельгійская
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20200207-kaa-gent-anderlecht@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20200207T193000Z
 DTEND:20200207T211500Z
 SUMMARY:KAA Gent 1-1 Anderlecht
@@ -1747,7 +2508,7 @@ DESCRIPTION:Бельгійская Про-ліга
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20200214-kas-eupen-kaa-gent-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20200214
 DTEND;VALUE=DATE:20200215
 SUMMARY:GENT | Бельгійская Про-ліга | Т26 | ✈️ | KAS
@@ -1757,7 +2518,7 @@ DESCRIPTION:Пачатак: 20:30 (Europe/Madrid) · Бельгійская
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20200214-kas-eupen-kaa-gent@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20200214T193000Z
 DTEND:20200214T211500Z
 SUMMARY:KAS Eupen 2-3 KAA Gent
@@ -1765,7 +2526,7 @@ DESCRIPTION:Бельгійская Про-ліга
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20200220-as-roma-kaa-gent-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20200220
 DTEND;VALUE=DATE:20200221
 SUMMARY:GENT | Ліга Еўропы | 1/16 фіналу | ✈️ | AS Roma
@@ -1775,7 +2536,7 @@ DESCRIPTION:Пачатак: 21:00 (Europe/Madrid) · Ліга Еўропы
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20200220-as-roma-kaa-gent@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20200220T200000Z
 DTEND:20200220T214500Z
 SUMMARY:AS Roma 1-0 KAA Gent
@@ -1784,7 +2545,7 @@ LOCATION:Stadio Olimpico\, Rome
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20200223-kaa-gent-sint-truidense-vv-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20200223
 DTEND;VALUE=DATE:20200224
 SUMMARY:GENT | Бельгійская Про-ліга | Т27 | 🏟️ | Si
@@ -1794,7 +2555,7 @@ DESCRIPTION:Пачатак: 20:00 (Europe/Madrid) · Бельгійская
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20200223-kaa-gent-sint-truidense-vv@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20200223T190000Z
 DTEND:20200223T204500Z
 SUMMARY:KAA Gent 4-1 Sint-Truidense VV
@@ -1802,7 +2563,7 @@ DESCRIPTION:Бельгійская Про-ліга
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20200227-kaa-gent-as-roma-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20200227
 DTEND;VALUE=DATE:20200228
 SUMMARY:GENT | Ліга Еўропы | 1/16 фіналу | 🏟️ | AS Rom
@@ -1812,7 +2573,7 @@ DESCRIPTION:Пачатак: 18:55 (Europe/Madrid) · Ліга Еўропы
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20200227-kaa-gent-as-roma@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20200227T175500Z
 DTEND:20200227T194000Z
 SUMMARY:KAA Gent 1-1 AS Roma
@@ -1821,7 +2582,7 @@ LOCATION:Ghelamco Arena\, Ghent
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20200301-cercle-brugge-kaa-gent-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20200301
 DTEND;VALUE=DATE:20200302
 SUMMARY:GENT | Бельгійская Про-ліга | Т28 | ✈️ | Cer
@@ -1831,7 +2592,7 @@ DESCRIPTION:Пачатак: 20:00 (Europe/Madrid) · Бельгійская
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20200301-cercle-brugge-kaa-gent@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20200301T190000Z
 DTEND:20200301T204500Z
 SUMMARY:Cercle Brugge 1-0 KAA Gent
@@ -1840,7 +2601,7 @@ LOCATION:Jan Breydel Stadium\, Bruges
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20200307-kaa-gent-sporting-charleroi-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20200307
 DTEND;VALUE=DATE:20200308
 SUMMARY:GENT | Бельгійская Про-ліга | Т29 | 🏟️ | Sp
@@ -1850,7 +2611,7 @@ DESCRIPTION:Пачатак: 20:00 (Europe/Madrid) · Бельгійская
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20200307-kaa-gent-sporting-charleroi@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20200307T190000Z
 DTEND:20200307T204500Z
 SUMMARY:KAA Gent 1-4 Sporting Charleroi
@@ -1858,7 +2619,7 @@ DESCRIPTION:Бельгійская Про-ліга
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20200809-sint-truidense-vv-kaa-gent-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20200809
 DTEND;VALUE=DATE:20200810
 SUMMARY:GENT | Бельгійская Про-ліга | Т1 | ✈️ | Sint
@@ -1868,7 +2629,7 @@ DESCRIPTION:Пачатак: 13:30 (Europe/Madrid) · Бельгійская
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20200809-sint-truidense-vv-kaa-gent@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20200809T113000Z
 DTEND:20200809T131500Z
 SUMMARY:Sint-Truidense VV 2-1 KAA Gent
@@ -1876,7 +2637,7 @@ DESCRIPTION:Бельгійская Про-ліга
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20200815-kaa-gent-kortrijk-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20200815
 DTEND;VALUE=DATE:20200816
 SUMMARY:GENT | Бельгійская Про-ліга | Т2 | 🏟️ | Kor
@@ -1886,7 +2647,7 @@ DESCRIPTION:Пачатак: 19:00 (Europe/Madrid) · Бельгійская
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20200815-kaa-gent-kortrijk@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20200815T170000Z
 DTEND:20200815T184500Z
 SUMMARY:KAA Gent 1-2 Kortrijk
@@ -1894,7 +2655,7 @@ DESCRIPTION:Бельгійская Про-ліга
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20200822-royal-antwerp-fc-kaa-gent-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20200822
 DTEND;VALUE=DATE:20200823
 SUMMARY:GENT | Бельгійская Про-ліга | Т3 | ✈️ | Roya
@@ -1904,7 +2665,7 @@ DESCRIPTION:Пачатак: 20:45 (Europe/Madrid) · Бельгійская
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20200822-royal-antwerp-fc-kaa-gent@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20200822T184500Z
 DTEND:20200822T203000Z
 SUMMARY:Royal Antwerp FC 1-0 KAA Gent
@@ -1912,7 +2673,7 @@ DESCRIPTION:Бельгійская Про-ліга
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20200830-kaa-gent-kv-mechelen-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20200830
 DTEND;VALUE=DATE:20200831
 SUMMARY:GENT | Бельгійская Про-ліга | Т4 | 🏟️ | KV 
@@ -1922,7 +2683,7 @@ DESCRIPTION:Пачатак: 20:45 (Europe/Madrid) · Бельгійская
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20200830-kaa-gent-kv-mechelen@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20200830T184500Z
 DTEND:20200830T203000Z
 SUMMARY:KAA Gent 1-0 KV Mechelen
@@ -1930,7 +2691,7 @@ DESCRIPTION:Бельгійская Про-ліга
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20200911-kas-eupen-kaa-gent-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20200911
 DTEND;VALUE=DATE:20200912
 SUMMARY:GENT | Бельгійская Про-ліга | Т5 | ✈️ | KAS 
@@ -1940,7 +2701,7 @@ DESCRIPTION:Пачатак: 20:45 (Europe/Madrid) · Бельгійская
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20200911-kas-eupen-kaa-gent@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20200911T184500Z
 DTEND:20200911T203000Z
 SUMMARY:KAS Eupen 2-1 KAA Gent
@@ -1948,7 +2709,7 @@ DESCRIPTION:Бельгійская Про-ліга
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20200919-royal-excel-mouscron-kaa-gent-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20200919
 DTEND;VALUE=DATE:20200920
 SUMMARY:GENT | Бельгійская Про-ліга | Т6 | ✈️ | Roya
@@ -1958,7 +2719,7 @@ DESCRIPTION:Пачатак: 18:30 (Europe/Madrid) · Бельгійская
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20200919-royal-excel-mouscron-kaa-gent@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20200919T163000Z
 DTEND:20200919T181500Z
 SUMMARY:Royal Excel Mouscron 0-1 KAA Gent
@@ -1966,7 +2727,7 @@ DESCRIPTION:Бельгійская Про-ліга
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20200926-kaa-gent-oud-heverlee-leuven-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20200926
 DTEND;VALUE=DATE:20200927
 SUMMARY:GENT | Бельгійская Про-ліга | Т7 | 🏟️ | Oud
@@ -1976,7 +2737,7 @@ DESCRIPTION:Пачатак: 20:45 (Europe/Madrid) · Бельгійская
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20200926-kaa-gent-oud-heverlee-leuven@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20200926T184500Z
 DTEND:20200926T203000Z
 SUMMARY:KAA Gent 2-3 Oud-Heverlee Leuven
@@ -1984,7 +2745,7 @@ DESCRIPTION:Бельгійская Про-ліга
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20201004-kaa-gent-k-beerschot-va-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20201004
 DTEND;VALUE=DATE:20201005
 SUMMARY:GENT | Бельгійская Про-ліга | Т8 | 🏟️ | K B
@@ -1994,7 +2755,7 @@ DESCRIPTION:Пачатак: 16:00 (Europe/Madrid) · Бельгійская
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20201004-kaa-gent-k-beerschot-va@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20201004T140000Z
 DTEND:20201004T154500Z
 SUMMARY:KAA Gent 5-1 K Beerschot VA
@@ -2002,7 +2763,7 @@ DESCRIPTION:Бельгійская Про-ліга
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20201017-cercle-brugge-kaa-gent-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20201017
 DTEND;VALUE=DATE:20201018
 SUMMARY:GENT | Бельгійская Про-ліга | Т9 | ✈️ | Cerc
@@ -2012,7 +2773,7 @@ DESCRIPTION:Пачатак: 16:15 (Europe/Madrid) · Бельгійская
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20201017-cercle-brugge-kaa-gent@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20201017T141500Z
 DTEND:20201017T160000Z
 SUMMARY:Cercle Brugge 5-2 KAA Gent
@@ -2021,7 +2782,7 @@ LOCATION:Jan Breydel Stadium\, Bruges
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20201022-slovan-liberec-kaa-gent-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20201022
 DTEND;VALUE=DATE:20201023
 SUMMARY:GENT | Ліга Еўропы | Т1 | ✈️ | Slovan Liberec
@@ -2030,7 +2791,7 @@ DESCRIPTION:Пачатак: 21:00 (Europe/Madrid) · Ліга Еўропы
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20201022-slovan-liberec-kaa-gent@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20201022T190000Z
 DTEND:20201022T204500Z
 SUMMARY:Slovan Liberec 1-0 KAA Gent
@@ -2038,7 +2799,7 @@ DESCRIPTION:Ліга Еўропы УЕФА
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20201026-kaa-gent-genk-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20201026
 DTEND;VALUE=DATE:20201027
 SUMMARY:GENT | Бельгійская Про-ліга | Т10 | 🏟️ | Ge
@@ -2048,7 +2809,7 @@ DESCRIPTION:Пачатак: 20:45 (Europe/Madrid) · Бельгійская
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20201026-kaa-gent-genk@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20201026T194500Z
 DTEND:20201026T213000Z
 SUMMARY:KAA Gent 1-2 Genk
@@ -2056,7 +2817,7 @@ DESCRIPTION:Бельгійская Про-ліга
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20201029-kaa-gent-1899-hoffenheim-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20201029
 DTEND;VALUE=DATE:20201030
 SUMMARY:GENT | Ліга Еўропы | Т2 | 🏟️ | 1899 Hoffenheim 🇩
@@ -2066,7 +2827,7 @@ DESCRIPTION:Пачатак: 18:55 (Europe/Madrid) · Ліга Еўропы
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20201029-kaa-gent-1899-hoffenheim@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20201029T175500Z
 DTEND:20201029T194000Z
 SUMMARY:KAA Gent 1-4 1899 Hoffenheim
@@ -2074,7 +2835,7 @@ DESCRIPTION:Ліга Еўропы УЕФА
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20201101-waasland-beveren-kaa-gent-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20201101
 DTEND;VALUE=DATE:20201102
 SUMMARY:GENT | Бельгійская Про-ліга | Т11 | ✈️ | Waa
@@ -2084,7 +2845,7 @@ DESCRIPTION:Пачатак: 20:45 (Europe/Madrid) · Бельгійская
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20201101-waasland-beveren-kaa-gent@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20201101T194500Z
 DTEND:20201101T213000Z
 SUMMARY:Waasland-Beveren 1-4 KAA Gent
@@ -2092,7 +2853,7 @@ DESCRIPTION:Бельгійская Про-ліга
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20201105-red-star-belgrade-kaa-gent-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20201105
 DTEND;VALUE=DATE:20201106
 SUMMARY:GENT | Ліга Еўропы | Т3 | ✈️ | Red Star Belgrade 
@@ -2102,7 +2863,7 @@ DESCRIPTION:Пачатак: 21:00 (Europe/Madrid) · Ліга Еўропы
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20201105-red-star-belgrade-kaa-gent@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20201105T200000Z
 DTEND:20201105T214500Z
 SUMMARY:Red Star Belgrade 2-1 KAA Gent
@@ -2110,7 +2871,7 @@ DESCRIPTION:Ліга Еўропы УЕФА
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20201108-kaa-gent-anderlecht-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20201108
 DTEND;VALUE=DATE:20201109
 SUMMARY:GENT | Бельгійская Про-ліга | Т12 | 🏟️ | An
@@ -2120,7 +2881,7 @@ DESCRIPTION:Пачатак: 18:15 (Europe/Madrid) · Бельгійская
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20201108-kaa-gent-anderlecht@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20201108T171500Z
 DTEND:20201108T190000Z
 SUMMARY:KAA Gent 1-1 Anderlecht
@@ -2128,7 +2889,7 @@ DESCRIPTION:Бельгійская Про-ліга
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20201122-sporting-charleroi-kaa-gent-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20201122
 DTEND;VALUE=DATE:20201123
 SUMMARY:GENT | Бельгійская Про-ліга | Т13 | ✈️ | Spo
@@ -2138,7 +2899,7 @@ DESCRIPTION:Пачатак: 18:15 (Europe/Madrid) · Бельгійская
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20201122-sporting-charleroi-kaa-gent@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20201122T171500Z
 DTEND:20201122T190000Z
 SUMMARY:Sporting Charleroi 0-1 KAA Gent
@@ -2146,7 +2907,7 @@ DESCRIPTION:Бельгійская Про-ліга
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20201126-kaa-gent-red-star-belgrade-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20201126
 DTEND;VALUE=DATE:20201127
 SUMMARY:GENT | Ліга Еўропы | Т4 | 🏟️ | Red Star Belgrade 
@@ -2156,7 +2917,7 @@ DESCRIPTION:Пачатак: 18:55 (Europe/Madrid) · Ліга Еўропы
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20201126-kaa-gent-red-star-belgrade@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20201126T175500Z
 DTEND:20201126T194000Z
 SUMMARY:KAA Gent 0-2 Red Star Belgrade
@@ -2164,7 +2925,7 @@ DESCRIPTION:Ліга Еўропы УЕФА
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20201129-kaa-gent-zulte-waregem-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20201129
 DTEND;VALUE=DATE:20201130
 SUMMARY:GENT | Бельгійская Про-ліга | Т14 | 🏟️ | Zu
@@ -2174,7 +2935,7 @@ DESCRIPTION:Пачатак: 16:00 (Europe/Madrid) · Бельгійская
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20201129-kaa-gent-zulte-waregem@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20201129T150000Z
 DTEND:20201129T164500Z
 SUMMARY:KAA Gent 0-3 Zulte Waregem
@@ -2182,7 +2943,7 @@ DESCRIPTION:Бельгійская Про-ліга
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20201203-kaa-gent-slovan-liberec-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20201203
 DTEND;VALUE=DATE:20201204
 SUMMARY:GENT | Ліга Еўропы | Т5 | 🏟️ | Slovan Liberec
@@ -2191,7 +2952,7 @@ DESCRIPTION:Пачатак: 18:55 (Europe/Madrid) · Ліга Еўропы
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20201203-kaa-gent-slovan-liberec@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20201203T175500Z
 DTEND:20201203T194000Z
 SUMMARY:KAA Gent 1-2 Slovan Liberec
@@ -2199,7 +2960,7 @@ DESCRIPTION:Ліга Еўропы УЕФА
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20201206-kv-oostende-kaa-gent-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20201206
 DTEND;VALUE=DATE:20201207
 SUMMARY:GENT | Бельгійская Про-ліга | Т15 | ✈️ | KV 
@@ -2209,7 +2970,7 @@ DESCRIPTION:Пачатак: 20:45 (Europe/Madrid) · Бельгійская
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20201206-kv-oostende-kaa-gent@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20201206T194500Z
 DTEND:20201206T213000Z
 SUMMARY:KV Oostende 2-1 KAA Gent
@@ -2217,7 +2978,7 @@ DESCRIPTION:Бельгійская Про-ліга
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20201210-1899-hoffenheim-kaa-gent-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20201210
 DTEND;VALUE=DATE:20201211
 SUMMARY:GENT | Ліга Еўропы | Т6 | ✈️ | 1899 Hoffenheim 🇩
@@ -2227,7 +2988,7 @@ DESCRIPTION:Пачатак: 21:00 (Europe/Madrid) · Ліга Еўропы
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20201210-1899-hoffenheim-kaa-gent@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20201210T200000Z
 DTEND:20201210T214500Z
 SUMMARY:1899 Hoffenheim 4-1 KAA Gent
@@ -2236,7 +2997,7 @@ LOCATION:PreZero Arena\, Sinsheim
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20201213-kaa-gent-standard-liege-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20201213
 DTEND;VALUE=DATE:20201214
 SUMMARY:GENT | Бельгійская Про-ліга | Т16 | 🏟️ | St
@@ -2246,7 +3007,7 @@ DESCRIPTION:Пачатак: 18:15 (Europe/Madrid) · Бельгійская
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20201213-kaa-gent-standard-liege@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20201213T171500Z
 DTEND:20201213T190000Z
 SUMMARY:KAA Gent 2-1 Standard Liège
@@ -2254,7 +3015,7 @@ DESCRIPTION:Бельгійская Про-ліга
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20201216-kaa-gent-waasland-beveren-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20201216
 DTEND;VALUE=DATE:20201217
 SUMMARY:GENT | Бельгійская Про-ліга | Т18 | 🏟️ | Wa
@@ -2264,7 +3025,7 @@ DESCRIPTION:Пачатак: 21:00 (Europe/Madrid) · Бельгійская
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20201216-kaa-gent-waasland-beveren@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20201216T200000Z
 DTEND:20201216T214500Z
 SUMMARY:KAA Gent 3-0 Waasland-Beveren
@@ -2272,7 +3033,7 @@ DESCRIPTION:Бельгійская Про-ліга
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20201220-club-brugge-kaa-gent-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20201220
 DTEND;VALUE=DATE:20201221
 SUMMARY:GENT | Бельгійская Про-ліга | Т17 | ✈️ | Clu
@@ -2282,7 +3043,7 @@ DESCRIPTION:Пачатак: 13:30 (Europe/Madrid) · Бельгійская
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20201220-club-brugge-kaa-gent@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20201220T123000Z
 DTEND:20201220T141500Z
 SUMMARY:Club Brugge 0-1 KAA Gent
@@ -2291,7 +3052,7 @@ LOCATION:Jan Breydel Stadium\, Bruges
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20201226-kortrijk-kaa-gent-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20201226
 DTEND;VALUE=DATE:20201227
 SUMMARY:GENT | Бельгійская Про-ліга | Т19 | ✈️ | Kor
@@ -2301,7 +3062,7 @@ DESCRIPTION:Пачатак: 18:30 (Europe/Madrid) · Бельгійская
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20201226-kortrijk-kaa-gent@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20201226T173000Z
 DTEND:20201226T191500Z
 SUMMARY:Kortrijk 1-0 KAA Gent
@@ -2310,7 +3071,7 @@ LOCATION:Guldensporenstadion\, Kortrijk
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20210110-k-beerschot-va-kaa-gent-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20210110
 DTEND;VALUE=DATE:20210111
 SUMMARY:GENT | Бельгійская Про-ліга | Т30 | ✈️ | K B
@@ -2320,7 +3081,7 @@ DESCRIPTION:Пачатак: 16:00 (Europe/Madrid) · Бельгійская
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20210110-k-beerschot-va-kaa-gent@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20210110T150000Z
 DTEND:20210110T164500Z
 SUMMARY:K Beerschot VA 1-1 KAA Gent
@@ -2328,7 +3089,7 @@ DESCRIPTION:Бельгійская Про-ліга
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20210117-kaa-gent-royal-antwerp-fc-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20210117
 DTEND;VALUE=DATE:20210118
 SUMMARY:GENT | Бельгійская Про-ліга | Т20 | 🏟️ | Ro
@@ -2338,7 +3099,7 @@ DESCRIPTION:Пачатак: 13:30 (Europe/Madrid) · Бельгійская
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20210117-kaa-gent-royal-antwerp-fc@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20210117T123000Z
 DTEND:20210117T141500Z
 SUMMARY:KAA Gent 0-1 Royal Antwerp FC
@@ -2346,7 +3107,7 @@ DESCRIPTION:Бельгійская Про-ліга
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20210121-genk-kaa-gent-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20210121
 DTEND;VALUE=DATE:20210122
 SUMMARY:GENT | Бельгійская Про-ліга | Т25 | ✈️ | Gen
@@ -2356,7 +3117,7 @@ DESCRIPTION:Пачатак: 21:00 (Europe/Madrid) · Бельгійская
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20210121-genk-kaa-gent@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20210121T200000Z
 DTEND:20210121T214500Z
 SUMMARY:Genk 1-1 KAA Gent
@@ -2365,7 +3126,7 @@ LOCATION:Cegeka Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20210124-oud-heverlee-leuven-kaa-gent-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20210124
 DTEND;VALUE=DATE:20210125
 SUMMARY:GENT | Бельгійская Про-ліга | Т21 | ✈️ | Oud
@@ -2375,7 +3136,7 @@ DESCRIPTION:Пачатак: 20:45 (Europe/Madrid) · Бельгійская
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20210124-oud-heverlee-leuven-kaa-gent@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20210124T194500Z
 DTEND:20210124T213000Z
 SUMMARY:Oud-Heverlee Leuven 0-3 KAA Gent
@@ -2383,7 +3144,7 @@ DESCRIPTION:Бельгійская Про-ліга
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20210127-kaa-gent-sint-truidense-vv-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20210127
 DTEND;VALUE=DATE:20210128
 SUMMARY:GENT | Бельгійская Про-ліга | Т22 | 🏟️ | Si
@@ -2393,7 +3154,7 @@ DESCRIPTION:Пачатак: 21:00 (Europe/Madrid) · Бельгійская
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20210127-kaa-gent-sint-truidense-vv@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20210127T200000Z
 DTEND:20210127T214500Z
 SUMMARY:KAA Gent 1-1 Sint-Truidense VV
@@ -2401,7 +3162,7 @@ DESCRIPTION:Бельгійская Про-ліга
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20210131-anderlecht-kaa-gent-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20210131
 DTEND;VALUE=DATE:20210201
 SUMMARY:GENT | Бельгійская Про-ліга | Т23 | ✈️ | And
@@ -2411,7 +3172,7 @@ DESCRIPTION:Пачатак: 18:15 (Europe/Madrid) · Бельгійская
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20210131-anderlecht-kaa-gent@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20210131T171500Z
 DTEND:20210131T190000Z
 SUMMARY:Anderlecht 0-0 KAA Gent
@@ -2419,8 +3180,27 @@ DESCRIPTION:Бельгійская Про-ліга
 LOCATION:Lotto Park\, Anderlecht
 END:VEVENT
 BEGIN:VEVENT
+UID:bekervanbelgie-20210203-gent-heur-tongeren-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210203
+DTEND;VALUE=DATE:20210204
+SUMMARY:GENT | Кубак Бельгіі | Шосты раўнд | 🏟️ 
+ | Heur-Tongeren 🇧🇪
+DESCRIPTION:Пачатак: 18:00 (Europe/Madrid) · Кубак Бельг
+ іі\nСтадыён: Ghelamco Arena\, Ghent
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20210203-gent-heur-tongeren@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210203T170000Z
+DTEND:20210203T184500Z
+SUMMARY:Gent 5-0 Heur-Tongeren
+DESCRIPTION:Кубак Бельгіі
+LOCATION:Ghelamco Arena\, Ghent
+END:VEVENT
+BEGIN:VEVENT
 UID:proleaguebe-20210207-kaa-gent-kas-eupen-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20210207
 DTEND;VALUE=DATE:20210208
 SUMMARY:GENT | Бельгійская Про-ліга | Т24 | 🏟️ | KA
@@ -2430,15 +3210,34 @@ DESCRIPTION:Пачатак: 20:45 (Europe/Madrid) · Бельгійская
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20210207-kaa-gent-kas-eupen@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20210207T194500Z
 DTEND:20210207T213000Z
 SUMMARY:KAA Gent 2-2 KAS Eupen
 DESCRIPTION:Бельгійская Про-ліга
 END:VEVENT
 BEGIN:VEVENT
+UID:bekervanbelgie-20210211-gent-charleroi-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210211
+DTEND;VALUE=DATE:20210212
+SUMMARY:GENT | Кубак Бельгіі | Сёмы раўнд | 🏟️ | 
+ Charleroi 🇧🇪
+DESCRIPTION:Пачатак: 18:00 (Europe/Madrid) · Кубак Бельг
+ іі\nСтадыён: Ghelamco Arena\, Ghent
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20210211-gent-charleroi@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210211T170000Z
+DTEND:20210211T184500Z
+SUMMARY:Gent 3-1 Charleroi
+DESCRIPTION:Кубак Бельгіі
+LOCATION:Ghelamco Arena\, Ghent
+END:VEVENT
+BEGIN:VEVENT
 UID:proleaguebe-20210215-kaa-gent-royal-excel-mouscron-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20210215
 DTEND;VALUE=DATE:20210216
 SUMMARY:GENT | Бельгійская Про-ліга | Т26 | 🏟️ | Ro
@@ -2448,7 +3247,7 @@ DESCRIPTION:Пачатак: 20:45 (Europe/Madrid) · Бельгійская
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20210215-kaa-gent-royal-excel-mouscron@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20210215T194500Z
 DTEND:20210215T213000Z
 SUMMARY:KAA Gent 4-0 Royal Excel Mouscron
@@ -2456,7 +3255,7 @@ DESCRIPTION:Бельгійская Про-ліга
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20210219-kv-mechelen-kaa-gent-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20210219
 DTEND;VALUE=DATE:20210220
 SUMMARY:GENT | Бельгійская Про-ліга | Т27 | ✈️ | KV 
@@ -2466,7 +3265,7 @@ DESCRIPTION:Пачатак: 20:45 (Europe/Madrid) · Бельгійская
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20210219-kv-mechelen-kaa-gent@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20210219T194500Z
 DTEND:20210219T213000Z
 SUMMARY:KV Mechelen 1-1 KAA Gent
@@ -2474,8 +3273,27 @@ DESCRIPTION:Бельгійская Про-ліга
 LOCATION:Achter de Kazerne\, Eupen
 END:VEVENT
 BEGIN:VEVENT
+UID:bekervanbelgie-20210303-eupen-gent-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210303
+DTEND;VALUE=DATE:20210304
+SUMMARY:GENT | Кубак Бельгіі | Чвэрцьфіналы | ✈
+ ️ | Eupen 🇧🇪
+DESCRIPTION:Пачатак: 18:00 (Europe/Madrid) · Кубак Бельг
+ іі\nСтадыён: Kehrwegstadion\, Eupen
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20210303-eupen-gent@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210303T170000Z
+DTEND:20210303T184500Z
+SUMMARY:Eupen 1-0 Gent
+DESCRIPTION:Кубак Бельгіі
+LOCATION:Kehrwegstadion\, Eupen
+END:VEVENT
+BEGIN:VEVENT
 UID:proleaguebe-20210308-kaa-gent-kv-oostende-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20210308
 DTEND;VALUE=DATE:20210309
 SUMMARY:GENT | Бельгійская Про-ліга | Т29 | 🏟️ | KV
@@ -2485,7 +3303,7 @@ DESCRIPTION:Пачатак: 20:45 (Europe/Madrid) · Бельгійская
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20210308-kaa-gent-kv-oostende@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20210308T194500Z
 DTEND:20210308T213000Z
 SUMMARY:KAA Gent 1-0 KV Oostende
@@ -2493,7 +3311,7 @@ DESCRIPTION:Бельгійская Про-ліга
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20210315-kaa-gent-club-brugge-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20210315
 DTEND;VALUE=DATE:20210316
 SUMMARY:GENT | Бельгійская Про-ліга | Т28 | 🏟️ | Cl
@@ -2503,7 +3321,7 @@ DESCRIPTION:Пачатак: 20:45 (Europe/Madrid) · Бельгійская
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20210315-kaa-gent-club-brugge@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20210315T194500Z
 DTEND:20210315T213000Z
 SUMMARY:KAA Gent 0-4 Club Brugge
@@ -2511,7 +3329,7 @@ DESCRIPTION:Бельгійская Про-ліга
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20210321-kaa-gent-cercle-brugge-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20210321
 DTEND;VALUE=DATE:20210322
 SUMMARY:GENT | Бельгійская Про-ліга | Т31 | 🏟️ | Ce
@@ -2521,7 +3339,7 @@ DESCRIPTION:Пачатак: 20:45 (Europe/Madrid) · Бельгійская
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20210321-kaa-gent-cercle-brugge@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20210321T194500Z
 DTEND:20210321T213000Z
 SUMMARY:KAA Gent 1-0 Cercle Brugge
@@ -2529,7 +3347,7 @@ DESCRIPTION:Бельгійская Про-ліга
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20210404-standard-liege-kaa-gent-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20210404
 DTEND;VALUE=DATE:20210405
 SUMMARY:GENT | Бельгійская Про-ліга | Т32 | ✈️ | Sta
@@ -2539,7 +3357,7 @@ DESCRIPTION:Пачатак: 18:15 (Europe/Madrid) · Бельгійская
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20210404-standard-liege-kaa-gent@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20210404T161500Z
 DTEND:20210404T180000Z
 SUMMARY:Standard Liège 2-1 KAA Gent
@@ -2548,7 +3366,7 @@ LOCATION:Stade Maurice Dufrasne\, Liège
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20210410-kaa-gent-sporting-charleroi-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20210410
 DTEND;VALUE=DATE:20210411
 SUMMARY:GENT | Бельгійская Про-ліга | Т33 | 🏟️ | Sp
@@ -2558,7 +3376,7 @@ DESCRIPTION:Пачатак: 20:45 (Europe/Madrid) · Бельгійская
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20210410-kaa-gent-sporting-charleroi@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20210410T184500Z
 DTEND:20210410T203000Z
 SUMMARY:KAA Gent 4-0 Sporting Charleroi
@@ -2566,7 +3384,7 @@ DESCRIPTION:Бельгійская Про-ліга
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20210418-zulte-waregem-kaa-gent-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20210418
 DTEND;VALUE=DATE:20210419
 SUMMARY:GENT | Бельгійская Про-ліга | Т34 | ✈️ | Zul
@@ -2576,7 +3394,7 @@ DESCRIPTION:Пачатак: 18:00 (Europe/Madrid) · Бельгійская
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20210418-zulte-waregem-kaa-gent@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20210418T160000Z
 DTEND:20210418T174500Z
 SUMMARY:Zulte Waregem 2-7 KAA Gent
@@ -2585,7 +3403,7 @@ LOCATION:Elindus Arena\, Waregem
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20210502-kaa-gent-kv-mechelen-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20210502
 DTEND;VALUE=DATE:20210503
 SUMMARY:GENT | Бельгійская Про-ліга | Т1 | 🏟️ | KV 
@@ -2595,7 +3413,7 @@ DESCRIPTION:Пачатак: 16:00 (Europe/Madrid) · Бельгійская
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20210502-kaa-gent-kv-mechelen@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20210502T140000Z
 DTEND:20210502T154500Z
 SUMMARY:KAA Gent 2-2 KV Mechelen
@@ -2603,7 +3421,7 @@ DESCRIPTION:Бельгійская Про-ліга
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20210508-standard-liege-kaa-gent-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20210508
 DTEND;VALUE=DATE:20210509
 SUMMARY:GENT | Бельгійская Про-ліга | Т2 | ✈️ | Stan
@@ -2613,7 +3431,7 @@ DESCRIPTION:Пачатак: 18:30 (Europe/Madrid) · Бельгійская
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20210508-standard-liege-kaa-gent@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20210508T163000Z
 DTEND:20210508T181500Z
 SUMMARY:Standard Liège 2-1 KAA Gent
@@ -2622,7 +3440,7 @@ LOCATION:Stade Maurice Dufrasne\, Liège
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20210513-kaa-gent-kv-oostende-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20210513
 DTEND;VALUE=DATE:20210514
 SUMMARY:GENT | Бельгійская Про-ліга | Т3 | 🏟️ | KV 
@@ -2632,7 +3450,7 @@ DESCRIPTION:Пачатак: 13:30 (Europe/Madrid) · Бельгійская
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20210513-kaa-gent-kv-oostende@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20210513T113000Z
 DTEND:20210513T131500Z
 SUMMARY:KAA Gent 2-1 KV Oostende
@@ -2640,7 +3458,7 @@ DESCRIPTION:Бельгійская Про-ліга
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20210516-kv-oostende-kaa-gent-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20210516
 DTEND;VALUE=DATE:20210517
 SUMMARY:GENT | Бельгійская Про-ліга | Т4 | ✈️ | KV O
@@ -2650,7 +3468,7 @@ DESCRIPTION:Пачатак: 13:30 (Europe/Madrid) · Бельгійская
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20210516-kv-oostende-kaa-gent@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20210516T113000Z
 DTEND:20210516T131500Z
 SUMMARY:KV Oostende 0-4 KAA Gent
@@ -2658,7 +3476,7 @@ DESCRIPTION:Бельгійская Про-ліга
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20210519-kaa-gent-standard-liege-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20210519
 DTEND;VALUE=DATE:20210520
 SUMMARY:GENT | Бельгійская Про-ліга | Т5 | 🏟️ | Sta
@@ -2668,7 +3486,7 @@ DESCRIPTION:Пачатак: 21:00 (Europe/Madrid) · Бельгійская
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20210519-kaa-gent-standard-liege@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20210519T190000Z
 DTEND:20210519T204500Z
 SUMMARY:KAA Gent 2-0 Standard Liège
@@ -2676,7 +3494,7 @@ DESCRIPTION:Бельгійская Про-ліга
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20210522-kv-mechelen-kaa-gent-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20210522
 DTEND;VALUE=DATE:20210523
 SUMMARY:GENT | Бельгійская Про-ліга | Т6 | ✈️ | KV M
@@ -2686,7 +3504,7 @@ DESCRIPTION:Пачатак: 20:00 (Europe/Madrid) · Бельгійская
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20210522-kv-mechelen-kaa-gent@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20210522T180000Z
 DTEND:20210522T194500Z
 SUMMARY:KV Mechelen 1-2 KAA Gent
@@ -2695,7 +3513,7 @@ LOCATION:Achter de Kazerne\, Eupen
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20210916-fc-flora-kaa-gent-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20210916
 DTEND;VALUE=DATE:20210917
 SUMMARY:GENT | Ліга канферэнцый | Т1 | ✈️ | FC Flora
@@ -2704,7 +3522,7 @@ DESCRIPTION:Пачатак: 18:45 (Europe/Madrid) · Ліга канфер
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20210916-fc-flora-kaa-gent@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20210916T164500Z
 DTEND:20210916T183000Z
 SUMMARY:FC Flora 0-1 KAA Gent
@@ -2712,7 +3530,7 @@ DESCRIPTION:Ліга канферэнцый УЕФА
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20210930-kaa-gent-anorthosis-famagusta-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20210930
 DTEND;VALUE=DATE:20211001
 SUMMARY:GENT | Ліга канферэнцый | Т2 | 🏟️ | Anorthosis
@@ -2722,7 +3540,7 @@ DESCRIPTION:Пачатак: 18:45 (Europe/Madrid) · Ліга канфер
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20210930-kaa-gent-anorthosis-famagusta@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20210930T164500Z
 DTEND:20210930T183000Z
 SUMMARY:KAA Gent 2-0 Anorthosis Famagusta
@@ -2731,7 +3549,7 @@ LOCATION:Planet Group Arena\, Ghent
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20211021-partizan-belgrade-kaa-gent-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20211021
 DTEND;VALUE=DATE:20211022
 SUMMARY:GENT | Ліга канферэнцый | Т3 | ✈️ | Partizan Be
@@ -2741,7 +3559,7 @@ DESCRIPTION:Пачатак: 21:00 (Europe/Madrid) · Ліга канфер
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20211021-partizan-belgrade-kaa-gent@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20211021T190000Z
 DTEND:20211021T204500Z
 SUMMARY:Partizan Belgrade 0-1 KAA Gent
@@ -2749,7 +3567,7 @@ DESCRIPTION:Ліга канферэнцый УЕФА
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20211104-kaa-gent-partizan-belgrade-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20211104
 DTEND;VALUE=DATE:20211105
 SUMMARY:GENT | Ліга канферэнцый | Т4 | 🏟️ | Partizan B
@@ -2759,7 +3577,7 @@ DESCRIPTION:Пачатак: 18:45 (Europe/Madrid) · Ліга канфер
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20211104-kaa-gent-partizan-belgrade@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20211104T174500Z
 DTEND:20211104T193000Z
 SUMMARY:KAA Gent 1-1 Partizan Belgrade
@@ -2768,7 +3586,7 @@ LOCATION:Planet Group Arena\, Ghent
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20211125-anorthosis-famagusta-kaa-gent-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20211125
 DTEND;VALUE=DATE:20211126
 SUMMARY:GENT | Ліга канферэнцый | Т5 | ✈️ | Anorthosis 
@@ -2778,7 +3596,7 @@ DESCRIPTION:Пачатак: 21:00 (Europe/Madrid) · Ліга канфер
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20211125-anorthosis-famagusta-kaa-gent@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20211125T200000Z
 DTEND:20211125T214500Z
 SUMMARY:Anorthosis Famagusta 1-0 KAA Gent
@@ -2786,7 +3604,7 @@ DESCRIPTION:Ліга канферэнцый УЕФА
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20211209-kaa-gent-fc-flora-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20211209
 DTEND;VALUE=DATE:20211210
 SUMMARY:GENT | Ліга канферэнцый | Т6 | 🏟️ | FC Flora
@@ -2795,7 +3613,7 @@ DESCRIPTION:Пачатак: 18:45 (Europe/Madrid) · Ліга канфер
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20211209-kaa-gent-fc-flora@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20211209T174500Z
 DTEND:20211209T193000Z
 SUMMARY:KAA Gent 1-0 FC Flora
@@ -2804,7 +3622,7 @@ LOCATION:Planet Group Arena\, Ghent
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20220310-paok-kaa-gent-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20220310
 DTEND;VALUE=DATE:20220311
 SUMMARY:GENT | Ліга канферэнцый | 1/8 фіналу | ✈️ 
@@ -2814,7 +3632,7 @@ DESCRIPTION:Пачатак: 18:45 (Europe/Madrid) · Ліга канфер
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20220310-paok-kaa-gent@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20220310T174500Z
 DTEND:20220310T193000Z
 SUMMARY:PAOK 1-0 KAA Gent
@@ -2822,7 +3640,7 @@ DESCRIPTION:Ліга канферэнцый УЕФА
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20220317-kaa-gent-paok-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20220317
 DTEND;VALUE=DATE:20220318
 SUMMARY:GENT | Ліга канферэнцый | 1/8 фіналу | 🏟️
@@ -2832,7 +3650,7 @@ DESCRIPTION:Пачатак: 21:00 (Europe/Madrid) · Ліга канфер
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20220317-kaa-gent-paok@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20220317T200000Z
 DTEND:20220317T214500Z
 SUMMARY:KAA Gent 1-2 PAOK
@@ -2840,8 +3658,46 @@ DESCRIPTION:Ліга канферэнцый УЕФА
 LOCATION:Planet Group Arena\, Ghent
 END:VEVENT
 BEGIN:VEVENT
+UID:bekervanbelgie-20220418-gent-anderlecht-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220418
+DTEND;VALUE=DATE:20220419
+SUMMARY:GENT | Кубак Бельгіі | Фінал | 🏟️ | Anderlech
+ t 🇧🇪
+DESCRIPTION:Пачатак: 15:00 (Europe/Madrid) · Кубак Бельг
+ іі\nСтадыён: King Baudouin Stadium\, Brussels
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20220418-gent-anderlecht@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220418T130000Z
+DTEND:20220418T144500Z
+SUMMARY:Gent 0-0 Anderlecht
+DESCRIPTION:Кубак Бельгіі\nGent won 4–3 on penalties.
+LOCATION:King Baudouin Stadium\, Brussels
+END:VEVENT
+BEGIN:VEVENT
+UID:belgiansupercup-20220717-club-brugge-gent-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220717
+DTEND;VALUE=DATE:20220718
+SUMMARY:GENT | Суперкубак Бельгіі | Фінал | ✈️ | 
+ Club Brugge 🇧🇪
+DESCRIPTION:Пачатак: 18:00 (Europe/Madrid) · Суперкубак 
+ Бельгіі\nСтадыён: Jan Breydel Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:belgiansupercup-20220717-club-brugge-gent@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220717T160000Z
+DTEND:20220717T174500Z
+SUMMARY:Club Brugge 1-0 Gent
+DESCRIPTION:Суперкубак Бельгіі
+LOCATION:Jan Breydel Stadium
+END:VEVENT
+BEGIN:VEVENT
 UID:conference-20220908-molde-kaa-gent-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20220908
 DTEND;VALUE=DATE:20220909
 SUMMARY:GENT | Ліга канферэнцый | Т1 | ✈️ | Molde
@@ -2850,7 +3706,7 @@ DESCRIPTION:Пачатак: 21:00 (Europe/Madrid) · Ліга канфер
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20220908-molde-kaa-gent@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20220908T190000Z
 DTEND:20220908T204500Z
 SUMMARY:Molde 0-0 KAA Gent
@@ -2858,7 +3714,7 @@ DESCRIPTION:Ліга канферэнцый УЕФА
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20220915-kaa-gent-shamrock-rovers-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20220915
 DTEND;VALUE=DATE:20220916
 SUMMARY:GENT | Ліга канферэнцый | Т2 | 🏟️ | Shamrock R
@@ -2868,7 +3724,7 @@ DESCRIPTION:Пачатак: 18:45 (Europe/Madrid) · Ліга канфер
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20220915-kaa-gent-shamrock-rovers@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20220915T164500Z
 DTEND:20220915T183000Z
 SUMMARY:KAA Gent 3-0 Shamrock Rovers
@@ -2877,7 +3733,7 @@ LOCATION:Planet Group Arena\, Ghent
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20221006-kaa-gent-djurgarden-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20221006
 DTEND;VALUE=DATE:20221007
 SUMMARY:GENT | Ліга канферэнцый | Т3 | 🏟️ | Djurgårde
@@ -2887,7 +3743,7 @@ DESCRIPTION:Пачатак: 21:00 (Europe/Madrid) · Ліга канфер
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20221006-kaa-gent-djurgarden@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20221006T190000Z
 DTEND:20221006T204500Z
 SUMMARY:KAA Gent 0-1 Djurgården
@@ -2896,7 +3752,7 @@ LOCATION:Planet Group Arena\, Ghent
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20221013-djurgarden-kaa-gent-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20221013
 DTEND;VALUE=DATE:20221014
 SUMMARY:GENT | Ліга канферэнцый | Т4 | ✈️ | Djurgården
@@ -2905,7 +3761,7 @@ DESCRIPTION:Пачатак: 18:45 (Europe/Madrid) · Ліга канфер
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20221013-djurgarden-kaa-gent@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20221013T164500Z
 DTEND:20221013T183000Z
 SUMMARY:Djurgården 4-2 KAA Gent
@@ -2913,7 +3769,7 @@ DESCRIPTION:Ліга канферэнцый УЕФА
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20221027-shamrock-rovers-kaa-gent-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20221027
 DTEND;VALUE=DATE:20221028
 SUMMARY:GENT | Ліга канферэнцый | Т5 | ✈️ | Shamrock Ro
@@ -2923,7 +3779,7 @@ DESCRIPTION:Пачатак: 21:00 (Europe/Madrid) · Ліга канфер
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20221027-shamrock-rovers-kaa-gent@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20221027T190000Z
 DTEND:20221027T204500Z
 SUMMARY:Shamrock Rovers 1-1 KAA Gent
@@ -2931,7 +3787,7 @@ DESCRIPTION:Ліга канферэнцый УЕФА
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20221103-kaa-gent-molde-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20221103
 DTEND;VALUE=DATE:20221104
 SUMMARY:GENT | Ліга канферэнцый | Т6 | 🏟️ | Molde
@@ -2940,7 +3796,7 @@ DESCRIPTION:Пачатак: 18:45 (Europe/Madrid) · Ліга канфер
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20221103-kaa-gent-molde@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20221103T174500Z
 DTEND:20221103T193000Z
 SUMMARY:KAA Gent 4-0 Molde
@@ -2948,8 +3804,65 @@ DESCRIPTION:Ліга канферэнцый УЕФА
 LOCATION:Planet Group Arena\, Ghent
 END:VEVENT
 BEGIN:VEVENT
+UID:bekervanbelgie-20221109-dessel-sport-gent-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221109
+DTEND;VALUE=DATE:20221110
+SUMMARY:GENT | Кубак Бельгіі | Шосты раўнд | ✈️ |
+  Dessel Sport 🇧🇪
+DESCRIPTION:Пачатак: 20:30 (Europe/Madrid) · Кубак Бельг
+ іі\nСтадыён: Armand Melis Stadium\, Dessel
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20221109-dessel-sport-gent@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20221109T193000Z
+DTEND:20221109T211500Z
+SUMMARY:Dessel Sport 0-5 Gent
+DESCRIPTION:Кубак Бельгіі
+LOCATION:Armand Melis Stadium\, Dessel
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20221220-gent-cercle-brugge-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221220
+DTEND;VALUE=DATE:20221221
+SUMMARY:GENT | Кубак Бельгіі | Сёмы раўнд | 🏟️ | 
+ Cercle Brugge 🇧🇪
+DESCRIPTION:Пачатак: 20:00 (Europe/Madrid) · Кубак Бельг
+ іі\nСтадыён: Ghelamco Arena\, Ghent
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20221220-gent-cercle-brugge@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20221220T190000Z
+DTEND:20221220T204500Z
+SUMMARY:Gent 2-0 Cercle Brugge
+DESCRIPTION:Кубак Бельгіі
+LOCATION:Ghelamco Arena\, Ghent
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20230112-union-sg-gent-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230112
+DTEND;VALUE=DATE:20230113
+SUMMARY:GENT | Кубак Бельгіі | Чвэрцьфіналы | ✈
+ ️ | Union SG 🇧🇪
+DESCRIPTION:Пачатак: 20:45 (Europe/Madrid) · Кубак Бельг
+ іі\nСтадыён: Joseph Marien Stadium\, Vorst
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20230112-union-sg-gent@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230112T194500Z
+DTEND:20230112T213000Z
+SUMMARY:Union SG 4-0 Gent
+DESCRIPTION:Кубак Бельгіі
+LOCATION:Joseph Marien Stadium\, Vorst
+END:VEVENT
+BEGIN:VEVENT
 UID:conference-20230216-qarabag-kaa-gent-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20230216
 DTEND;VALUE=DATE:20230217
 SUMMARY:GENT | Ліга канферэнцый | Плэй-оф | ✈️ | Q
@@ -2959,7 +3872,7 @@ DESCRIPTION:Пачатак: 18:45 (Europe/Madrid) · Ліга канфер
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20230216-qarabag-kaa-gent@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20230216T174500Z
 DTEND:20230216T193000Z
 SUMMARY:Qarabağ 1-0 KAA Gent
@@ -2967,7 +3880,7 @@ DESCRIPTION:Ліга канферэнцый УЕФА
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20230223-kaa-gent-qarabag-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20230223
 DTEND;VALUE=DATE:20230224
 SUMMARY:GENT | Ліга канферэнцый | Плэй-оф | 🏟️ | 
@@ -2977,7 +3890,7 @@ DESCRIPTION:Пачатак: 21:00 (Europe/Madrid) · Ліга канфер
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20230223-kaa-gent-qarabag@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20230223T200000Z
 DTEND:20230223T214500Z
 SUMMARY:KAA Gent 1-0 Qarabağ
@@ -2986,7 +3899,7 @@ LOCATION:Planet Group Arena\, Ghent
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20230309-kaa-gent-istanbul-basaksehir-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20230309
 DTEND;VALUE=DATE:20230310
 SUMMARY:GENT | Ліга канферэнцый | 1/8 фіналу | 🏟️
@@ -2996,7 +3909,7 @@ DESCRIPTION:Пачатак: 21:00 (Europe/Madrid) · Ліга канфер
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20230309-kaa-gent-istanbul-basaksehir@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20230309T200000Z
 DTEND:20230309T214500Z
 SUMMARY:KAA Gent 1-1 İstanbul Başakşehir
@@ -3005,7 +3918,7 @@ LOCATION:Planet Group Arena\, Ghent
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20230315-istanbul-basaksehir-kaa-gent-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20230315
 DTEND;VALUE=DATE:20230316
 SUMMARY:GENT | Ліга канферэнцый | 1/8 фіналу | ✈️ 
@@ -3015,7 +3928,7 @@ DESCRIPTION:Пачатак: 18:00 (Europe/Madrid) · Ліга канфер
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20230315-istanbul-basaksehir-kaa-gent@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20230315T170000Z
 DTEND:20230315T184500Z
 SUMMARY:İstanbul Başakşehir 1-4 KAA Gent
@@ -3023,7 +3936,7 @@ DESCRIPTION:Ліга канферэнцый УЕФА
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20230413-kaa-gent-west-ham-united-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20230413
 DTEND;VALUE=DATE:20230414
 SUMMARY:GENT | Ліга канферэнцый | Чвэрцьфіналы |
@@ -3033,7 +3946,7 @@ DESCRIPTION:Пачатак: 18:45 (Europe/Madrid) · Ліга канфер
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20230413-kaa-gent-west-ham-united@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20230413T164500Z
 DTEND:20230413T183000Z
 SUMMARY:KAA Gent 1-1 West Ham United
@@ -3042,7 +3955,7 @@ LOCATION:Planet Group Arena\, Ghent
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20230420-west-ham-united-kaa-gent-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20230420
 DTEND;VALUE=DATE:20230421
 SUMMARY:GENT | Ліга канферэнцый | Чвэрцьфіналы |
@@ -3052,7 +3965,7 @@ DESCRIPTION:Пачатак: 21:00 (Europe/Madrid) · Ліга канфер
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20230420-west-ham-united-kaa-gent@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20230420T190000Z
 DTEND:20230420T204500Z
 SUMMARY:West Ham United 4-1 KAA Gent
@@ -3060,7 +3973,7 @@ DESCRIPTION:Ліга канферэнцый УЕФА
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20230730-kaa-gent-kortrijk-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20230730
 DTEND;VALUE=DATE:20230731
 SUMMARY:GENT | Бельгійская Про-ліга | Т1 | 🏟️ | Kor
@@ -3070,7 +3983,7 @@ DESCRIPTION:Пачатак: 16:00 (Europe/Madrid) · Бельгійская
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20230730-kaa-gent-kortrijk@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20230730T140000Z
 DTEND:20230730T154500Z
 SUMMARY:KAA Gent 3-2 Kortrijk
@@ -3078,7 +3991,7 @@ DESCRIPTION:Бельгійская Про-ліга
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20230806-kv-mechelen-kaa-gent-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20230806
 DTEND;VALUE=DATE:20230807
 SUMMARY:GENT | Бельгійская Про-ліга | Т2 | ✈️ | KV M
@@ -3088,7 +4001,7 @@ DESCRIPTION:Пачатак: 16:00 (Europe/Madrid) · Бельгійская
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20230806-kv-mechelen-kaa-gent@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20230806T140000Z
 DTEND:20230806T154500Z
 SUMMARY:KV Mechelen 0-1 KAA Gent
@@ -3097,7 +4010,7 @@ LOCATION:Achter de Kazerne\, Eupen
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20230813-kvc-westerlo-kaa-gent-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20230813
 DTEND;VALUE=DATE:20230814
 SUMMARY:GENT | Бельгійская Про-ліга | Т3 | ✈️ | KVC 
@@ -3107,7 +4020,7 @@ DESCRIPTION:Пачатак: 19:15 (Europe/Madrid) · Бельгійская
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20230813-kvc-westerlo-kaa-gent@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20230813T171500Z
 DTEND:20230813T190000Z
 SUMMARY:KVC Westerlo 1-3 KAA Gent
@@ -3115,7 +4028,7 @@ DESCRIPTION:Бельгійская Про-ліга
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20230820-kaa-gent-sint-truidense-vv-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20230820
 DTEND;VALUE=DATE:20230821
 SUMMARY:GENT | Бельгійская Про-ліга | Т4 | 🏟️ | Sin
@@ -3125,7 +4038,7 @@ DESCRIPTION:Пачатак: 16:00 (Europe/Madrid) · Бельгійская
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20230820-kaa-gent-sint-truidense-vv@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20230820T140000Z
 DTEND:20230820T154500Z
 SUMMARY:KAA Gent 2-2 Sint-Truidense VV
@@ -3133,7 +4046,7 @@ DESCRIPTION:Бельгійская Про-ліга
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20230903-kaa-gent-club-brugge-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20230903
 DTEND;VALUE=DATE:20230904
 SUMMARY:GENT | Бельгійская Про-ліга | Т6 | 🏟️ | Clu
@@ -3143,7 +4056,7 @@ DESCRIPTION:Пачатак: 13:30 (Europe/Madrid) · Бельгійская
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20230903-kaa-gent-club-brugge@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20230903T113000Z
 DTEND:20230903T131500Z
 SUMMARY:KAA Gent 2-1 Club Brugge
@@ -3151,7 +4064,7 @@ DESCRIPTION:Бельгійская Про-ліга
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20230917-oud-heverlee-leuven-kaa-gent-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20230917
 DTEND;VALUE=DATE:20230918
 SUMMARY:GENT | Бельгійская Про-ліга | Т7 | ✈️ | Oud-
@@ -3161,7 +4074,7 @@ DESCRIPTION:Пачатак: 18:30 (Europe/Madrid) · Бельгійская
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20230917-oud-heverlee-leuven-kaa-gent@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20230917T163000Z
 DTEND:20230917T181500Z
 SUMMARY:Oud-Heverlee Leuven 1-1 KAA Gent
@@ -3169,7 +4082,7 @@ DESCRIPTION:Бельгійская Про-ліга
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20230921-zorya-luhansk-kaa-gent-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20230921
 DTEND;VALUE=DATE:20230922
 SUMMARY:GENT | Ліга канферэнцый | Т1 | ✈️ | Zorya Luhan
@@ -3179,7 +4092,7 @@ DESCRIPTION:Пачатак: 21:00 (Europe/Madrid) · Ліга канфер
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20230921-zorya-luhansk-kaa-gent@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20230921T190000Z
 DTEND:20230921T204500Z
 SUMMARY:Zorya Luhansk 1-1 KAA Gent
@@ -3187,7 +4100,7 @@ DESCRIPTION:Ліга канферэнцый УЕФА
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20230924-kaa-gent-kas-eupen-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20230924
 DTEND;VALUE=DATE:20230925
 SUMMARY:GENT | Бельгійская Про-ліга | Т8 | 🏟️ | KAS
@@ -3197,7 +4110,7 @@ DESCRIPTION:Пачатак: 19:15 (Europe/Madrid) · Бельгійская
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20230924-kaa-gent-kas-eupen@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20230924T171500Z
 DTEND:20230924T190000Z
 SUMMARY:KAA Gent 2-1 KAS Eupen
@@ -3205,7 +4118,7 @@ DESCRIPTION:Бельгійская Про-ліга
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20230927-royal-antwerp-fc-kaa-gent-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20230927
 DTEND;VALUE=DATE:20230928
 SUMMARY:GENT | Бельгійская Про-ліга | Т5 | ✈️ | Roya
@@ -3215,7 +4128,7 @@ DESCRIPTION:Пачатак: 20:45 (Europe/Madrid) · Бельгійская
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20230927-royal-antwerp-fc-kaa-gent@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20230927T184500Z
 DTEND:20230927T203000Z
 SUMMARY:Royal Antwerp FC 0-0 KAA Gent
@@ -3223,7 +4136,7 @@ DESCRIPTION:Бельгійская Про-ліга
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20231001-rwd-molenbeek-kaa-gent-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20231001
 DTEND;VALUE=DATE:20231002
 SUMMARY:GENT | Бельгійская Про-ліга | Т9 | ✈️ | RWD 
@@ -3233,7 +4146,7 @@ DESCRIPTION:Пачатак: 19:15 (Europe/Madrid) · Бельгійская
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20231001-rwd-molenbeek-kaa-gent@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20231001T171500Z
 DTEND:20231001T190000Z
 SUMMARY:RWD Molenbeek 1-1 KAA Gent
@@ -3241,7 +4154,7 @@ DESCRIPTION:Бельгійская Про-ліга
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20231005-kaa-gent-maccabi-tel-aviv-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20231005
 DTEND;VALUE=DATE:20231006
 SUMMARY:GENT | Ліга канферэнцый | Т2 | 🏟️ | Maccabi Te
@@ -3251,7 +4164,7 @@ DESCRIPTION:Пачатак: 18:45 (Europe/Madrid) · Ліга канфер
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20231005-kaa-gent-maccabi-tel-aviv@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20231005T164500Z
 DTEND:20231005T183000Z
 SUMMARY:KAA Gent 2-0 Maccabi Tel Aviv
@@ -3260,7 +4173,7 @@ LOCATION:Planet Group Arena\, Ghent
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20231008-kaa-gent-genk-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20231008
 DTEND;VALUE=DATE:20231009
 SUMMARY:GENT | Бельгійская Про-ліга | Т10 | 🏟️ | Ge
@@ -3270,7 +4183,7 @@ DESCRIPTION:Пачатак: 18:30 (Europe/Madrid) · Бельгійская
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20231008-kaa-gent-genk@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20231008T163000Z
 DTEND:20231008T181500Z
 SUMMARY:KAA Gent 1-1 Genk
@@ -3278,7 +4191,7 @@ DESCRIPTION:Бельгійская Про-ліга
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20231022-cercle-brugge-kaa-gent-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20231022
 DTEND;VALUE=DATE:20231023
 SUMMARY:GENT | Бельгійская Про-ліга | Т11 | ✈️ | Cer
@@ -3288,7 +4201,7 @@ DESCRIPTION:Пачатак: 16:00 (Europe/Madrid) · Бельгійская
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20231022-cercle-brugge-kaa-gent@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20231022T140000Z
 DTEND:20231022T154500Z
 SUMMARY:Cercle Brugge 2-0 KAA Gent
@@ -3297,7 +4210,7 @@ LOCATION:Jan Breydel Stadium\, Bruges
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20231026-kaa-gent-brei-ablik-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20231026
 DTEND;VALUE=DATE:20231027
 SUMMARY:GENT | Ліга канферэнцый | Т3 | 🏟️ | Breiðabli
@@ -3307,7 +4220,7 @@ DESCRIPTION:Пачатак: 18:45 (Europe/Madrid) · Ліга канфер
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20231026-kaa-gent-brei-ablik@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20231026T164500Z
 DTEND:20231026T183000Z
 SUMMARY:KAA Gent 5-0 Breiðablik
@@ -3316,7 +4229,7 @@ LOCATION:Planet Group Arena\, Ghent
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20231029-kaa-gent-standard-liege-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20231029
 DTEND;VALUE=DATE:20231030
 SUMMARY:GENT | Бельгійская Про-ліга | Т12 | 🏟️ | St
@@ -3326,15 +4239,35 @@ DESCRIPTION:Пачатак: 18:30 (Europe/Madrid) · Бельгійская
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20231029-kaa-gent-standard-liege@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20231029T173000Z
 DTEND:20231029T191500Z
 SUMMARY:KAA Gent 3-1 Standard Liège
 DESCRIPTION:Бельгійская Про-ліга
 END:VEVENT
 BEGIN:VEVENT
+UID:bekervanbelgie-20231101-patro-eisden-maasmechelen-gent-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231101
+DTEND;VALUE=DATE:20231102
+SUMMARY:GENT | Кубак Бельгіі | Сёмы раўнд | ✈️ | P
+ atro Eisden Maasmechelen 🇧🇪
+DESCRIPTION:Пачатак: 19:00 (Europe/Madrid) · Кубак Бельг
+ іі\nСтадыён: Gemeentelijk Sportparkstadion Maasmechelen\, Maasmec
+ helen
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20231101-patro-eisden-maasmechelen-gent@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20231101T180000Z
+DTEND:20231101T194500Z
+SUMMARY:Patro Eisden Maasmechelen 1-3 Gent
+DESCRIPTION:Кубак Бельгіі
+LOCATION:Gemeentelijk Sportparkstadion Maasmechelen\, Maasmechelen
+END:VEVENT
+BEGIN:VEVENT
 UID:proleaguebe-20231105-sporting-charleroi-kaa-gent-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20231105
 DTEND;VALUE=DATE:20231106
 SUMMARY:GENT | Бельгійская Про-ліга | Т13 | ✈️ | Spo
@@ -3344,7 +4277,7 @@ DESCRIPTION:Пачатак: 19:15 (Europe/Madrid) · Бельгійская
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20231105-sporting-charleroi-kaa-gent@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20231105T181500Z
 DTEND:20231105T200000Z
 SUMMARY:Sporting Charleroi 1-3 KAA Gent
@@ -3352,7 +4285,7 @@ DESCRIPTION:Бельгійская Про-ліга
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20231109-brei-ablik-kaa-gent-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20231109
 DTEND;VALUE=DATE:20231110
 SUMMARY:GENT | Ліга канферэнцый | Т4 | ✈️ | Breiðablik
@@ -3361,7 +4294,7 @@ DESCRIPTION:Пачатак: 21:00 (Europe/Madrid) · Ліга канфер
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20231109-brei-ablik-kaa-gent@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20231109T200000Z
 DTEND:20231109T214500Z
 SUMMARY:Breiðablik 2-3 KAA Gent
@@ -3369,7 +4302,7 @@ DESCRIPTION:Ліга канферэнцый УЕФА
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20231112-kaa-gent-anderlecht-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20231112
 DTEND;VALUE=DATE:20231113
 SUMMARY:GENT | Бельгійская Про-ліга | Т14 | 🏟️ | An
@@ -3379,7 +4312,7 @@ DESCRIPTION:Пачатак: 18:30 (Europe/Madrid) · Бельгійская
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20231112-kaa-gent-anderlecht@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20231112T173000Z
 DTEND:20231112T191500Z
 SUMMARY:KAA Gent 1-1 Anderlecht
@@ -3387,7 +4320,7 @@ DESCRIPTION:Бельгійская Про-ліга
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20231126-kaa-gent-union-saint-gilloise-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20231126
 DTEND;VALUE=DATE:20231127
 SUMMARY:GENT | Бельгійская Про-ліга | Т15 | 🏟️ | Un
@@ -3397,7 +4330,7 @@ DESCRIPTION:Пачатак: 13:30 (Europe/Madrid) · Бельгійская
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20231126-kaa-gent-union-saint-gilloise@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20231126T123000Z
 DTEND:20231126T141500Z
 SUMMARY:KAA Gent 1-1 Union Saint-Gilloise
@@ -3405,7 +4338,7 @@ DESCRIPTION:Бельгійская Про-ліга
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20231130-kaa-gent-zorya-luhansk-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20231130
 DTEND;VALUE=DATE:20231201
 SUMMARY:GENT | Ліга канферэнцый | Т5 | 🏟️ | Zorya Luha
@@ -3415,7 +4348,7 @@ DESCRIPTION:Пачатак: 18:45 (Europe/Madrid) · Ліга канфер
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20231130-kaa-gent-zorya-luhansk@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20231130T174500Z
 DTEND:20231130T193000Z
 SUMMARY:KAA Gent 4-1 Zorya Luhansk
@@ -3424,7 +4357,7 @@ LOCATION:Planet Group Arena\, Ghent
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20231203-genk-kaa-gent-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20231203
 DTEND;VALUE=DATE:20231204
 SUMMARY:GENT | Бельгійская Про-ліга | Т16 | ✈️ | Gen
@@ -3434,7 +4367,7 @@ DESCRIPTION:Пачатак: 13:30 (Europe/Madrid) · Бельгійская
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20231203-genk-kaa-gent@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20231203T123000Z
 DTEND:20231203T141500Z
 SUMMARY:Genk 2-2 KAA Gent
@@ -3442,8 +4375,27 @@ DESCRIPTION:Бельгійская Про-ліга
 LOCATION:Cegeka Arena
 END:VEVENT
 BEGIN:VEVENT
+UID:bekervanbelgie-20231206-sint-truiden-gent-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231206
+DTEND;VALUE=DATE:20231207
+SUMMARY:GENT | Кубак Бельгіі | Восьмы раўнд | ✈️
+  | Sint-Truiden 🇧🇪
+DESCRIPTION:Пачатак: 20:30 (Europe/Madrid) · Кубак Бельг
+ іі\nСтадыён: Stayen\, Sint-Truiden
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20231206-sint-truiden-gent@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20231206T193000Z
+DTEND:20231206T211500Z
+SUMMARY:Sint-Truiden 0-1 Gent
+DESCRIPTION:Кубак Бельгіі
+LOCATION:Stayen\, Sint-Truiden
+END:VEVENT
+BEGIN:VEVENT
 UID:proleaguebe-20231209-kaa-gent-rwd-molenbeek-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20231209
 DTEND;VALUE=DATE:20231210
 SUMMARY:GENT | Бельгійская Про-ліга | Т17 | 🏟️ | RW
@@ -3453,7 +4405,7 @@ DESCRIPTION:Пачатак: 20:45 (Europe/Madrid) · Бельгійская
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20231209-kaa-gent-rwd-molenbeek@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20231209T194500Z
 DTEND:20231209T213000Z
 SUMMARY:KAA Gent 4-0 RWD Molenbeek
@@ -3461,7 +4413,7 @@ DESCRIPTION:Бельгійская Про-ліга
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20231214-maccabi-tel-aviv-kaa-gent-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20231214
 DTEND;VALUE=DATE:20231215
 SUMMARY:GENT | Ліга канферэнцый | Т6 | ✈️ | Maccabi Tel
@@ -3471,7 +4423,7 @@ DESCRIPTION:Пачатак: 21:00 (Europe/Madrid) · Ліга канфер
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20231214-maccabi-tel-aviv-kaa-gent@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20231214T200000Z
 DTEND:20231214T214500Z
 SUMMARY:Maccabi Tel Aviv 3-1 KAA Gent
@@ -3479,7 +4431,7 @@ DESCRIPTION:Ліга канферэнцый УЕФА
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20231217-club-brugge-kaa-gent-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20231217
 DTEND;VALUE=DATE:20231218
 SUMMARY:GENT | Бельгійская Про-ліга | Т18 | ✈️ | Clu
@@ -3489,7 +4441,7 @@ DESCRIPTION:Пачатак: 13:30 (Europe/Madrid) · Бельгійская
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20231217-club-brugge-kaa-gent@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20231217T123000Z
 DTEND:20231217T141500Z
 SUMMARY:Club Brugge 2-0 KAA Gent
@@ -3498,7 +4450,7 @@ LOCATION:Jan Breydel Stadium\, Bruges
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20231221-kaa-gent-oud-heverlee-leuven-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20231221
 DTEND;VALUE=DATE:20231222
 SUMMARY:GENT | Бельгійская Про-ліга | Т19 | 🏟️ | Ou
@@ -3508,7 +4460,7 @@ DESCRIPTION:Пачатак: 20:45 (Europe/Madrid) · Бельгійская
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20231221-kaa-gent-oud-heverlee-leuven@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20231221T194500Z
 DTEND:20231221T213000Z
 SUMMARY:KAA Gent 4-0 Oud-Heverlee Leuven
@@ -3516,7 +4468,7 @@ DESCRIPTION:Бельгійская Про-ліга
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20231226-kortrijk-kaa-gent-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20231226
 DTEND;VALUE=DATE:20231227
 SUMMARY:GENT | Бельгійская Про-ліга | Т20 | ✈️ | Kor
@@ -3526,7 +4478,7 @@ DESCRIPTION:Пачатак: 16:00 (Europe/Madrid) · Бельгійская
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20231226-kortrijk-kaa-gent@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20231226T150000Z
 DTEND:20231226T164500Z
 SUMMARY:Kortrijk 0-2 KAA Gent
@@ -3534,8 +4486,27 @@ DESCRIPTION:Бельгійская Про-ліга
 LOCATION:Guldensporenstadion\, Kortrijk
 END:VEVENT
 BEGIN:VEVENT
+UID:bekervanbelgie-20240116-gent-club-brugge-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240116
+DTEND;VALUE=DATE:20240117
+SUMMARY:GENT | Кубак Бельгіі | Чвэрцьфіналы | 🏟
+ ️ | Club Brugge 🇧🇪
+DESCRIPTION:Пачатак: 20:45 (Europe/Madrid) · Кубак Бельг
+ іі\nСтадыён: Ghelamco Arena\, Ghent
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20240116-gent-club-brugge@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240116T194500Z
+DTEND:20240116T213000Z
+SUMMARY:Gent 0-1 Club Brugge
+DESCRIPTION:Кубак Бельгіі
+LOCATION:Ghelamco Arena\, Ghent
+END:VEVENT
+BEGIN:VEVENT
 UID:proleaguebe-20240119-kaa-gent-kv-mechelen-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20240119
 DTEND;VALUE=DATE:20240120
 SUMMARY:GENT | Бельгійская Про-ліга | Т21 | 🏟️ | KV
@@ -3545,7 +4516,7 @@ DESCRIPTION:Пачатак: 20:45 (Europe/Madrid) · Бельгійская
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20240119-kaa-gent-kv-mechelen@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20240119T194500Z
 DTEND:20240119T213000Z
 SUMMARY:KAA Gent 1-2 KV Mechelen
@@ -3553,7 +4524,7 @@ DESCRIPTION:Бельгійская Про-ліга
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20240127-kaa-gent-kvc-westerlo-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20240127
 DTEND;VALUE=DATE:20240128
 SUMMARY:GENT | Бельгійская Про-ліга | Т22 | 🏟️ | KV
@@ -3563,7 +4534,7 @@ DESCRIPTION:Пачатак: 20:45 (Europe/Madrid) · Бельгійская
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20240127-kaa-gent-kvc-westerlo@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20240127T194500Z
 DTEND:20240127T213000Z
 SUMMARY:KAA Gent 2-2 KVC Westerlo
@@ -3571,7 +4542,7 @@ DESCRIPTION:Бельгійская Про-ліга
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20240201-sint-truidense-vv-kaa-gent-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20240201
 DTEND;VALUE=DATE:20240202
 SUMMARY:GENT | Бельгійская Про-ліга | Т23 | ✈️ | Sin
@@ -3581,7 +4552,7 @@ DESCRIPTION:Пачатак: 20:30 (Europe/Madrid) · Бельгійская
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20240201-sint-truidense-vv-kaa-gent@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20240201T193000Z
 DTEND:20240201T211500Z
 SUMMARY:Sint-Truidense VV 4-1 KAA Gent
@@ -3589,7 +4560,7 @@ DESCRIPTION:Бельгійская Про-ліга
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20240204-anderlecht-kaa-gent-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20240204
 DTEND;VALUE=DATE:20240205
 SUMMARY:GENT | Бельгійская Про-ліга | Т24 | ✈️ | And
@@ -3599,7 +4570,7 @@ DESCRIPTION:Пачатак: 18:30 (Europe/Madrid) · Бельгійская
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20240204-anderlecht-kaa-gent@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20240204T173000Z
 DTEND:20240204T191500Z
 SUMMARY:Anderlecht 1-0 KAA Gent
@@ -3608,7 +4579,7 @@ LOCATION:Lotto Park\, Anderlecht
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20240211-kaa-gent-cercle-brugge-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20240211
 DTEND;VALUE=DATE:20240212
 SUMMARY:GENT | Бельгійская Про-ліга | Т25 | 🏟️ | Ce
@@ -3618,7 +4589,7 @@ DESCRIPTION:Пачатак: 19:15 (Europe/Madrid) · Бельгійская
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20240211-kaa-gent-cercle-brugge@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20240211T181500Z
 DTEND:20240211T200000Z
 SUMMARY:KAA Gent 1-2 Cercle Brugge
@@ -3626,7 +4597,7 @@ DESCRIPTION:Бельгійская Про-ліга
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20240215-maccabi-haifa-kaa-gent-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20240215
 DTEND;VALUE=DATE:20240216
 SUMMARY:GENT | Ліга канферэнцый | Плэй-оф | ✈️ | M
@@ -3636,7 +4607,7 @@ DESCRIPTION:Пачатак: 21:00 (Europe/Madrid) · Ліга канфер
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20240215-maccabi-haifa-kaa-gent@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20240215T200000Z
 DTEND:20240215T214500Z
 SUMMARY:Maccabi Haifa 1-0 KAA Gent
@@ -3644,7 +4615,7 @@ DESCRIPTION:Ліга канферэнцый УЕФА
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20240218-kas-eupen-kaa-gent-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20240218
 DTEND;VALUE=DATE:20240219
 SUMMARY:GENT | Бельгійская Про-ліга | Т26 | ✈️ | KAS
@@ -3654,7 +4625,7 @@ DESCRIPTION:Пачатак: 19:15 (Europe/Madrid) · Бельгійская
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20240218-kas-eupen-kaa-gent@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20240218T181500Z
 DTEND:20240218T200000Z
 SUMMARY:KAS Eupen 0-2 KAA Gent
@@ -3662,7 +4633,7 @@ DESCRIPTION:Бельгійская Про-ліга
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20240221-kaa-gent-maccabi-haifa-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20240221
 DTEND;VALUE=DATE:20240222
 SUMMARY:GENT | Ліга канферэнцый | Плэй-оф | 🏟️ | 
@@ -3672,7 +4643,7 @@ DESCRIPTION:Пачатак: 18:00 (Europe/Madrid) · Ліга канфер
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20240221-kaa-gent-maccabi-haifa@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20240221T170000Z
 DTEND:20240221T184500Z
 SUMMARY:KAA Gent 1-1 Maccabi Haifa
@@ -3681,7 +4652,7 @@ LOCATION:Planet Group Arena\, Ghent
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20240225-kaa-gent-royal-antwerp-fc-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20240225
 DTEND;VALUE=DATE:20240226
 SUMMARY:GENT | Бельгійская Про-ліга | Т27 | 🏟️ | Ro
@@ -3691,7 +4662,7 @@ DESCRIPTION:Пачатак: 16:00 (Europe/Madrid) · Бельгійская
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20240225-kaa-gent-royal-antwerp-fc@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20240225T150000Z
 DTEND:20240225T164500Z
 SUMMARY:KAA Gent 2-2 Royal Antwerp FC
@@ -3699,7 +4670,7 @@ DESCRIPTION:Бельгійская Про-ліга
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20240302-standard-liege-kaa-gent-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20240302
 DTEND;VALUE=DATE:20240303
 SUMMARY:GENT | Бельгійская Про-ліга | Т28 | ✈️ | Sta
@@ -3709,7 +4680,7 @@ DESCRIPTION:Пачатак: 20:45 (Europe/Madrid) · Бельгійская
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20240302-standard-liege-kaa-gent@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20240302T194500Z
 DTEND:20240302T213000Z
 SUMMARY:Standard Liège 4-2 KAA Gent
@@ -3718,7 +4689,7 @@ LOCATION:Stade Maurice Dufrasne\, Liège
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20240310-union-saint-gilloise-kaa-gent-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20240310
 DTEND;VALUE=DATE:20240311
 SUMMARY:GENT | Бельгійская Про-ліга | Т29 | ✈️ | Uni
@@ -3728,7 +4699,7 @@ DESCRIPTION:Пачатак: 18:30 (Europe/Madrid) · Бельгійская
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20240310-union-saint-gilloise-kaa-gent@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20240310T173000Z
 DTEND:20240310T191500Z
 SUMMARY:Union Saint-Gilloise 1-1 KAA Gent
@@ -3736,7 +4707,7 @@ DESCRIPTION:Бельгійская Про-ліга
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20240317-kaa-gent-sporting-charleroi-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20240317
 DTEND;VALUE=DATE:20240318
 SUMMARY:GENT | Бельгійская Про-ліга | Т30 | 🏟️ | Sp
@@ -3746,7 +4717,7 @@ DESCRIPTION:Пачатак: 18:30 (Europe/Madrid) · Бельгійская
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20240317-kaa-gent-sporting-charleroi@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20240317T173000Z
 DTEND:20240317T191500Z
 SUMMARY:KAA Gent 5-0 Sporting Charleroi
@@ -3754,7 +4725,7 @@ DESCRIPTION:Бельгійская Про-ліга
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20240329-kaa-gent-standard-liege-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20240329
 DTEND;VALUE=DATE:20240330
 SUMMARY:GENT | Бельгійская Про-ліга | Т1 | 🏟️ | Sta
@@ -3764,7 +4735,7 @@ DESCRIPTION:Пачатак: 20:45 (Europe/Madrid) · Бельгійская
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20240329-kaa-gent-standard-liege@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20240329T194500Z
 DTEND:20240329T213000Z
 SUMMARY:KAA Gent 5-1 Standard Liège
@@ -3772,7 +4743,7 @@ DESCRIPTION:Бельгійская Про-ліга
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20240407-kvc-westerlo-kaa-gent-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20240407
 DTEND;VALUE=DATE:20240408
 SUMMARY:GENT | Бельгійская Про-ліга | Т2 | ✈️ | KVC 
@@ -3782,7 +4753,7 @@ DESCRIPTION:Пачатак: 19:15 (Europe/Madrid) · Бельгійская
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20240407-kvc-westerlo-kaa-gent@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20240407T171500Z
 DTEND:20240407T190000Z
 SUMMARY:KVC Westerlo 0-3 KAA Gent
@@ -3790,7 +4761,7 @@ DESCRIPTION:Бельгійская Про-ліга
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20240414-oud-heverlee-leuven-kaa-gent-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20240414
 DTEND;VALUE=DATE:20240415
 SUMMARY:GENT | Бельгійская Про-ліга | Т3 | ✈️ | Oud-
@@ -3800,7 +4771,7 @@ DESCRIPTION:Пачатак: 19:15 (Europe/Madrid) · Бельгійская
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20240414-oud-heverlee-leuven-kaa-gent@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20240414T171500Z
 DTEND:20240414T190000Z
 SUMMARY:Oud-Heverlee Leuven 2-1 KAA Gent
@@ -3808,7 +4779,7 @@ DESCRIPTION:Бельгійская Про-ліга
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20240420-kaa-gent-kv-mechelen-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20240420
 DTEND;VALUE=DATE:20240421
 SUMMARY:GENT | Бельгійская Про-ліга | Т4 | 🏟️ | KV 
@@ -3818,7 +4789,7 @@ DESCRIPTION:Пачатак: 20:00 (Europe/Madrid) · Бельгійская
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20240420-kaa-gent-kv-mechelen@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20240420T180000Z
 DTEND:20240420T194500Z
 SUMMARY:KAA Gent 3-1 KV Mechelen
@@ -3826,7 +4797,7 @@ DESCRIPTION:Бельгійская Про-ліга
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20240423-sint-truidense-vv-kaa-gent-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20240423
 DTEND;VALUE=DATE:20240424
 SUMMARY:GENT | Бельгійская Про-ліга | Т5 | ✈️ | Sint
@@ -3836,7 +4807,7 @@ DESCRIPTION:Пачатак: 20:30 (Europe/Madrid) · Бельгійская
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20240423-sint-truidense-vv-kaa-gent@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20240423T183000Z
 DTEND:20240423T201500Z
 SUMMARY:Sint-Truidense VV 0-2 KAA Gent
@@ -3844,7 +4815,7 @@ DESCRIPTION:Бельгійская Про-ліга
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20240427-kaa-gent-kvc-westerlo-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20240427
 DTEND;VALUE=DATE:20240428
 SUMMARY:GENT | Бельгійская Про-ліга | Т6 | 🏟️ | KVC
@@ -3854,7 +4825,7 @@ DESCRIPTION:Пачатак: 20:45 (Europe/Madrid) · Бельгійская
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20240427-kaa-gent-kvc-westerlo@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20240427T184500Z
 DTEND:20240427T203000Z
 SUMMARY:KAA Gent 3-2 KVC Westerlo
@@ -3862,7 +4833,7 @@ DESCRIPTION:Бельгійская Про-ліга
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20240504-kv-mechelen-kaa-gent-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20240504
 DTEND;VALUE=DATE:20240505
 SUMMARY:GENT | Бельгійская Про-ліга | Т7 | ✈️ | KV M
@@ -3872,7 +4843,7 @@ DESCRIPTION:Пачатак: 18:15 (Europe/Madrid) · Бельгійская
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20240504-kv-mechelen-kaa-gent@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20240504T161500Z
 DTEND:20240504T180000Z
 SUMMARY:KV Mechelen 2-4 KAA Gent
@@ -3881,7 +4852,7 @@ LOCATION:Achter de Kazerne\, Eupen
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20240512-kaa-gent-oud-heverlee-leuven-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20240512
 DTEND;VALUE=DATE:20240513
 SUMMARY:GENT | Бельгійская Про-ліга | Т8 | 🏟️ | Oud
@@ -3891,7 +4862,7 @@ DESCRIPTION:Пачатак: 13:30 (Europe/Madrid) · Бельгійская
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20240512-kaa-gent-oud-heverlee-leuven@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20240512T113000Z
 DTEND:20240512T131500Z
 SUMMARY:KAA Gent 0-1 Oud-Heverlee Leuven
@@ -3899,7 +4870,7 @@ DESCRIPTION:Бельгійская Про-ліга
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20240518-standard-liege-kaa-gent-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20240518
 DTEND;VALUE=DATE:20240519
 SUMMARY:GENT | Бельгійская Про-ліга | Т9 | ✈️ | Stan
@@ -3909,7 +4880,7 @@ DESCRIPTION:Пачатак: 20:45 (Europe/Madrid) · Бельгійская
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20240518-standard-liege-kaa-gent@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20240518T184500Z
 DTEND:20240518T203000Z
 SUMMARY:Standard Liège 1-4 KAA Gent
@@ -3918,7 +4889,7 @@ LOCATION:Stade Maurice Dufrasne\, Liège
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20240525-kaa-gent-sint-truidense-vv-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20240525
 DTEND;VALUE=DATE:20240526
 SUMMARY:GENT | Бельгійская Про-ліга | Т10 | 🏟️ | Si
@@ -3928,7 +4899,7 @@ DESCRIPTION:Пачатак: 20:30 (Europe/Madrid) · Бельгійская
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20240525-kaa-gent-sint-truidense-vv@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20240525T183000Z
 DTEND:20240525T201500Z
 SUMMARY:KAA Gent 2-0 Sint-Truidense VV
@@ -3936,7 +4907,7 @@ DESCRIPTION:Бельгійская Про-ліга
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20240602-genk-kaa-gent-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20240602
 DTEND;VALUE=DATE:20240603
 SUMMARY:GENT | Бельгійская Про-ліга | Плэй-оф | ✈
@@ -3946,7 +4917,7 @@ DESCRIPTION:Пачатак: 13:30 (Europe/Madrid) · Бельгійская
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20240602-genk-kaa-gent@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20240602T113000Z
 DTEND:20240602T131500Z
 SUMMARY:Genk 0-1 KAA Gent
@@ -3955,7 +4926,7 @@ LOCATION:Cegeka Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20240728-kortrijk-kaa-gent-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20240728
 DTEND;VALUE=DATE:20240729
 SUMMARY:GENT | Бельгійская Про-ліга | Т1 | ✈️ | Kort
@@ -3965,7 +4936,7 @@ DESCRIPTION:Пачатак: 16:00 (Europe/Madrid) · Бельгійская
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20240728-kortrijk-kaa-gent@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20240728T140000Z
 DTEND:20240728T154500Z
 SUMMARY:Kortrijk 0-1 KAA Gent
@@ -3974,7 +4945,7 @@ LOCATION:Guldensporenstadion\, Kortrijk
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20240804-kaa-gent-fcv-dender-eh-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20240804
 DTEND;VALUE=DATE:20240805
 SUMMARY:GENT | Бельгійская Про-ліга | Т2 | 🏟️ | FCV
@@ -3984,7 +4955,7 @@ DESCRIPTION:Пачатак: 19:15 (Europe/Madrid) · Бельгійская
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20240804-kaa-gent-fcv-dender-eh@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20240804T171500Z
 DTEND:20240804T190000Z
 SUMMARY:KAA Gent 1-2 FCV Dender EH
@@ -3992,7 +4963,7 @@ DESCRIPTION:Бельгійская Про-ліга
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20240811-sporting-charleroi-kaa-gent-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20240811
 DTEND;VALUE=DATE:20240812
 SUMMARY:GENT | Бельгійская Про-ліга | Т3 | ✈️ | Spor
@@ -4002,7 +4973,7 @@ DESCRIPTION:Пачатак: 18:30 (Europe/Madrid) · Бельгійская
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20240811-sporting-charleroi-kaa-gent@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20240811T163000Z
 DTEND:20240811T181500Z
 SUMMARY:Sporting Charleroi 1-0 KAA Gent
@@ -4010,7 +4981,7 @@ DESCRIPTION:Бельгійская Про-ліга
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20240818-kaa-gent-kvc-westerlo-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20240818
 DTEND;VALUE=DATE:20240819
 SUMMARY:GENT | Бельгійская Про-ліга | Т4 | 🏟️ | KVC
@@ -4020,7 +4991,7 @@ DESCRIPTION:Пачатак: 19:15 (Europe/Madrid) · Бельгійская
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20240818-kaa-gent-kvc-westerlo@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20240818T171500Z
 DTEND:20240818T190000Z
 SUMMARY:KAA Gent 4-1 KVC Westerlo
@@ -4028,7 +4999,7 @@ DESCRIPTION:Бельгійская Про-ліга
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20240901-kaa-gent-royal-antwerp-fc-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20240901
 DTEND;VALUE=DATE:20240902
 SUMMARY:GENT | Бельгійская Про-ліга | Т6 | 🏟️ | Roy
@@ -4038,7 +5009,7 @@ DESCRIPTION:Пачатак: 16:00 (Europe/Madrid) · Бельгійская
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20240901-kaa-gent-royal-antwerp-fc@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20240901T140000Z
 DTEND:20240901T154500Z
 SUMMARY:KAA Gent 1-1 Royal Antwerp FC
@@ -4046,7 +5017,7 @@ DESCRIPTION:Бельгійская Про-ліга
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20240915-kaa-gent-kv-mechelen-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20240915
 DTEND;VALUE=DATE:20240916
 SUMMARY:GENT | Бельгійская Про-ліга | Т7 | 🏟️ | KV 
@@ -4056,7 +5027,7 @@ DESCRIPTION:Пачатак: 19:15 (Europe/Madrid) · Бельгійская
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20240915-kaa-gent-kv-mechelen@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20240915T171500Z
 DTEND:20240915T190000Z
 SUMMARY:KAA Gent 2-0 KV Mechelen
@@ -4064,7 +5035,7 @@ DESCRIPTION:Бельгійская Про-ліга
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20240922-club-brugge-kaa-gent-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20240922
 DTEND;VALUE=DATE:20240923
 SUMMARY:GENT | Бельгійская Про-ліга | Т8 | ✈️ | Club
@@ -4074,7 +5045,7 @@ DESCRIPTION:Пачатак: 13:30 (Europe/Madrid) · Бельгійская
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20240922-club-brugge-kaa-gent@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20240922T113000Z
 DTEND:20240922T131500Z
 SUMMARY:Club Brugge 2-4 KAA Gent
@@ -4083,7 +5054,7 @@ LOCATION:Jan Breydel Stadium\, Bruges
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20240926-cercle-brugge-kaa-gent-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20240926
 DTEND;VALUE=DATE:20240927
 SUMMARY:GENT | Бельгійская Про-ліга | Т5 | ✈️ | Cerc
@@ -4093,7 +5064,7 @@ DESCRIPTION:Пачатак: 20:45 (Europe/Madrid) · Бельгійская
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20240926-cercle-brugge-kaa-gent@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20240926T184500Z
 DTEND:20240926T203000Z
 SUMMARY:Cercle Brugge 2-1 KAA Gent
@@ -4102,7 +5073,7 @@ LOCATION:Jan Breydel Stadium\, Bruges
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20240929-kaa-gent-oud-heverlee-leuven-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20240929
 DTEND;VALUE=DATE:20240930
 SUMMARY:GENT | Бельгійская Про-ліга | Т9 | 🏟️ | Oud
@@ -4112,7 +5083,7 @@ DESCRIPTION:Пачатак: 18:30 (Europe/Madrid) · Бельгійская
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20240929-kaa-gent-oud-heverlee-leuven@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20240929T163000Z
 DTEND:20240929T181500Z
 SUMMARY:KAA Gent 3-0 Oud-Heverlee Leuven
@@ -4120,7 +5091,7 @@ DESCRIPTION:Бельгійская Про-ліга
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20241003-chelsea-kaa-gent-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20241003
 DTEND;VALUE=DATE:20241004
 SUMMARY:GENT | Ліга канферэнцый | Т1 | ✈️ | Chelsea
@@ -4129,7 +5100,7 @@ DESCRIPTION:Пачатак: 21:00 (Europe/Madrid) · Ліга канфер
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20241003-chelsea-kaa-gent@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20241003T190000Z
 DTEND:20241003T204500Z
 SUMMARY:Chelsea 4-2 KAA Gent
@@ -4137,7 +5108,7 @@ DESCRIPTION:Ліга канферэнцый УЕФА
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20241006-sint-truidense-vv-kaa-gent-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20241006
 DTEND;VALUE=DATE:20241007
 SUMMARY:GENT | Бельгійская Про-ліга | Т10 | ✈️ | Sin
@@ -4147,7 +5118,7 @@ DESCRIPTION:Пачатак: 19:15 (Europe/Madrid) · Бельгійская
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20241006-sint-truidense-vv-kaa-gent@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20241006T171500Z
 DTEND:20241006T190000Z
 SUMMARY:Sint-Truidense VV 1-1 KAA Gent
@@ -4155,7 +5126,7 @@ DESCRIPTION:Бельгійская Про-ліга
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20241019-union-saint-gilloise-kaa-gent-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20241019
 DTEND;VALUE=DATE:20241020
 SUMMARY:GENT | Бельгійская Про-ліга | Т11 | ✈️ | Uni
@@ -4165,7 +5136,7 @@ DESCRIPTION:Пачатак: 20:45 (Europe/Madrid) · Бельгійская
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20241019-union-saint-gilloise-kaa-gent@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20241019T184500Z
 DTEND:20241019T203000Z
 SUMMARY:Union Saint-Gilloise 0-0 KAA Gent
@@ -4173,7 +5144,7 @@ DESCRIPTION:Бельгійская Про-ліга
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20241024-kaa-gent-molde-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20241024
 DTEND;VALUE=DATE:20241025
 SUMMARY:GENT | Ліга канферэнцый | Т2 | 🏟️ | Molde
@@ -4182,7 +5153,7 @@ DESCRIPTION:Пачатак: 18:45 (Europe/Madrid) · Ліга канфер
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20241024-kaa-gent-molde@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20241024T164500Z
 DTEND:20241024T183000Z
 SUMMARY:KAA Gent 2-1 Molde
@@ -4191,7 +5162,7 @@ LOCATION:Planet Group Arena\, Ghent
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20241027-kaa-gent-genk-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20241027
 DTEND;VALUE=DATE:20241028
 SUMMARY:GENT | Бельгійская Про-ліга | Т12 | 🏟️ | Ge
@@ -4201,15 +5172,34 @@ DESCRIPTION:Пачатак: 18:30 (Europe/Madrid) · Бельгійская
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20241027-kaa-gent-genk@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20241027T173000Z
 DTEND:20241027T191500Z
 SUMMARY:KAA Gent 0-2 Genk
 DESCRIPTION:Бельгійская Про-ліга
 END:VEVENT
 BEGIN:VEVENT
+UID:bekervanbelgie-20241030-gent-rochefort-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241030
+DTEND;VALUE=DATE:20241031
+SUMMARY:GENT | Кубак Бельгіі | Сёмы раўнд | 🏟️ | 
+ Rochefort 🇧🇪
+DESCRIPTION:Пачатак: 20:00 (Europe/Madrid) · Кубак Бельг
+ іі\nСтадыён: Ghelamco Arena\, Ghent
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20241030-gent-rochefort@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20241030T190000Z
+DTEND:20241030T204500Z
+SUMMARY:Gent 7-0 Rochefort
+DESCRIPTION:Кубак Бельгіі
+LOCATION:Ghelamco Arena\, Ghent
+END:VEVENT
+BEGIN:VEVENT
 UID:proleaguebe-20241103-k-beerschot-va-kaa-gent-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20241103
 DTEND;VALUE=DATE:20241104
 SUMMARY:GENT | Бельгійская Про-ліга | Т13 | ✈️ | K B
@@ -4219,7 +5209,7 @@ DESCRIPTION:Пачатак: 19:15 (Europe/Madrid) · Бельгійская
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20241103-k-beerschot-va-kaa-gent@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20241103T181500Z
 DTEND:20241103T200000Z
 SUMMARY:K Beerschot VA 0-0 KAA Gent
@@ -4227,7 +5217,7 @@ DESCRIPTION:Бельгійская Про-ліга
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20241107-kaa-gent-omonia-nicosia-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20241107
 DTEND;VALUE=DATE:20241108
 SUMMARY:GENT | Ліга канферэнцый | Т3 | 🏟️ | Omonia Nic
@@ -4237,7 +5227,7 @@ DESCRIPTION:Пачатак: 18:45 (Europe/Madrid) · Ліга канфер
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20241107-kaa-gent-omonia-nicosia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20241107T174500Z
 DTEND:20241107T193000Z
 SUMMARY:KAA Gent 1-0 Omonia Nicosia
@@ -4246,7 +5236,7 @@ LOCATION:Planet Group Arena\, Ghent
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20241110-kaa-gent-standard-liege-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20241110
 DTEND;VALUE=DATE:20241111
 SUMMARY:GENT | Бельгійская Про-ліга | Т14 | 🏟️ | St
@@ -4256,7 +5246,7 @@ DESCRIPTION:Пачатак: 16:00 (Europe/Madrid) · Бельгійская
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20241110-kaa-gent-standard-liege@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20241110T150000Z
 DTEND:20241110T164500Z
 SUMMARY:KAA Gent 5-0 Standard Liège
@@ -4264,7 +5254,7 @@ DESCRIPTION:Бельгійская Про-ліга
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20241124-anderlecht-kaa-gent-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20241124
 DTEND;VALUE=DATE:20241125
 SUMMARY:GENT | Бельгійская Про-ліга | Т15 | ✈️ | And
@@ -4274,7 +5264,7 @@ DESCRIPTION:Пачатак: 18:30 (Europe/Madrid) · Бельгійская
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20241124-anderlecht-kaa-gent@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20241124T173000Z
 DTEND:20241124T191500Z
 SUMMARY:Anderlecht 6-0 KAA Gent
@@ -4283,7 +5273,7 @@ LOCATION:Lotto Park\, Anderlecht
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20241128-fc-lugano-kaa-gent-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20241128
 DTEND;VALUE=DATE:20241129
 SUMMARY:GENT | Ліга канферэнцый | Т4 | ✈️ | FC Lugano 
@@ -4293,7 +5283,7 @@ DESCRIPTION:Пачатак: 21:00 (Europe/Madrid) · Ліга канфер
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20241128-fc-lugano-kaa-gent@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20241128T200000Z
 DTEND:20241128T214500Z
 SUMMARY:FC Lugano 2-0 KAA Gent
@@ -4302,7 +5292,7 @@ LOCATION:Cornaredo Stadium\, Lugano
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20241201-kvc-westerlo-kaa-gent-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20241201
 DTEND;VALUE=DATE:20241202
 SUMMARY:GENT | Бельгійская Про-ліга | Т16 | ✈️ | KVC
@@ -4312,15 +5302,34 @@ DESCRIPTION:Пачатак: 19:15 (Europe/Madrid) · Бельгійская
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20241201-kvc-westerlo-kaa-gent@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20241201T181500Z
 DTEND:20241201T200000Z
 SUMMARY:KVC Westerlo 2-2 KAA Gent
 DESCRIPTION:Бельгійская Про-ліга
 END:VEVENT
 BEGIN:VEVENT
+UID:bekervanbelgie-20241204-union-sg-gent-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241204
+DTEND;VALUE=DATE:20241205
+SUMMARY:GENT | Кубак Бельгіі | Восьмы раўнд | ✈️
+  | Union SG 🇧🇪
+DESCRIPTION:Пачатак: 20:00 (Europe/Madrid) · Кубак Бельг
+ іі\nСтадыён: Joseph Marien Stadium\, Forest
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20241204-union-sg-gent@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20241204T190000Z
+DTEND:20241204T204500Z
+SUMMARY:Union SG 3-2 Gent
+DESCRIPTION:Кубак Бельгіі
+LOCATION:Joseph Marien Stadium\, Forest
+END:VEVENT
+BEGIN:VEVENT
 UID:proleaguebe-20241207-kaa-gent-sint-truidense-vv-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20241207
 DTEND;VALUE=DATE:20241208
 SUMMARY:GENT | Бельгійская Про-ліга | Т17 | 🏟️ | Si
@@ -4330,7 +5339,7 @@ DESCRIPTION:Пачатак: 20:45 (Europe/Madrid) · Бельгійская
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20241207-kaa-gent-sint-truidense-vv@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20241207T194500Z
 DTEND:20241207T213000Z
 SUMMARY:KAA Gent 2-0 Sint-Truidense VV
@@ -4338,7 +5347,7 @@ DESCRIPTION:Бельгійская Про-ліга
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20241212-kaa-gent-tsc-backa-topola-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20241212
 DTEND;VALUE=DATE:20241213
 SUMMARY:GENT | Ліга канферэнцый | Т5 | 🏟️ | TSC Bačka
@@ -4348,7 +5357,7 @@ DESCRIPTION:Пачатак: 21:00 (Europe/Madrid) · Ліга канфер
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20241212-kaa-gent-tsc-backa-topola@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20241212T200000Z
 DTEND:20241212T214500Z
 SUMMARY:KAA Gent 3-0 TSC Bačka Topola
@@ -4357,7 +5366,7 @@ LOCATION:Planet Group Arena\, Ghent
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20241215-kaa-gent-cercle-brugge-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20241215
 DTEND;VALUE=DATE:20241216
 SUMMARY:GENT | Бельгійская Про-ліга | Т18 | 🏟️ | Ce
@@ -4367,7 +5376,7 @@ DESCRIPTION:Пачатак: 19:15 (Europe/Madrid) · Бельгійская
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20241215-kaa-gent-cercle-brugge@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20241215T181500Z
 DTEND:20241215T200000Z
 SUMMARY:KAA Gent 1-1 Cercle Brugge
@@ -4375,7 +5384,7 @@ DESCRIPTION:Бельгійская Про-ліга
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20241219-larne-kaa-gent-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20241219
 DTEND;VALUE=DATE:20241220
 SUMMARY:GENT | Ліга канферэнцый | Т6 | ✈️ | Larne
@@ -4384,7 +5393,7 @@ DESCRIPTION:Пачатак: 21:00 (Europe/Madrid) · Ліга канфер
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20241219-larne-kaa-gent@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20241219T200000Z
 DTEND:20241219T214500Z
 SUMMARY:Larne 1-0 KAA Gent
@@ -4392,7 +5401,7 @@ DESCRIPTION:Ліга канферэнцый УЕФА
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20241222-standard-liege-kaa-gent-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20241222
 DTEND;VALUE=DATE:20241223
 SUMMARY:GENT | Бельгійская Про-ліга | Т19 | ✈️ | Sta
@@ -4402,7 +5411,7 @@ DESCRIPTION:Пачатак: 16:00 (Europe/Madrid) · Бельгійская
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20241222-standard-liege-kaa-gent@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20241222T150000Z
 DTEND:20241222T164500Z
 SUMMARY:Standard Liège 0-1 KAA Gent
@@ -4411,7 +5420,7 @@ LOCATION:Stade Maurice Dufrasne\, Liège
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20241226-kaa-gent-union-saint-gilloise-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20241226
 DTEND;VALUE=DATE:20241227
 SUMMARY:GENT | Бельгійская Про-ліга | Т20 | 🏟️ | Un
@@ -4421,7 +5430,7 @@ DESCRIPTION:Пачатак: 20:45 (Europe/Madrid) · Бельгійская
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20241226-kaa-gent-union-saint-gilloise@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20241226T194500Z
 DTEND:20241226T213000Z
 SUMMARY:KAA Gent 1-3 Union Saint-Gilloise
@@ -4429,7 +5438,7 @@ DESCRIPTION:Бельгійская Про-ліга
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20250112-fcv-dender-eh-kaa-gent-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20250112
 DTEND;VALUE=DATE:20250113
 SUMMARY:GENT | Бельгійская Про-ліга | Т21 | ✈️ | FCV
@@ -4439,7 +5448,7 @@ DESCRIPTION:Пачатак: 16:00 (Europe/Madrid) · Бельгійская
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20250112-fcv-dender-eh-kaa-gent@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20250112T150000Z
 DTEND:20250112T164500Z
 SUMMARY:FCV Dender EH 0-0 KAA Gent
@@ -4447,7 +5456,7 @@ DESCRIPTION:Бельгійская Про-ліга
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20250117-kaa-gent-sporting-charleroi-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20250117
 DTEND;VALUE=DATE:20250118
 SUMMARY:GENT | Бельгійская Про-ліга | Т22 | 🏟️ | Sp
@@ -4457,7 +5466,7 @@ DESCRIPTION:Пачатак: 20:45 (Europe/Madrid) · Бельгійская
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20250117-kaa-gent-sporting-charleroi@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20250117T194500Z
 DTEND:20250117T213000Z
 SUMMARY:KAA Gent 1-1 Sporting Charleroi
@@ -4465,7 +5474,7 @@ DESCRIPTION:Бельгійская Про-ліга
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20250126-oud-heverlee-leuven-kaa-gent-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20250126
 DTEND;VALUE=DATE:20250127
 SUMMARY:GENT | Бельгійская Про-ліга | Т23 | ✈️ | Oud
@@ -4475,7 +5484,7 @@ DESCRIPTION:Пачатак: 19:15 (Europe/Madrid) · Бельгійская
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20250126-oud-heverlee-leuven-kaa-gent@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20250126T181500Z
 DTEND:20250126T200000Z
 SUMMARY:Oud-Heverlee Leuven 0-0 KAA Gent
@@ -4483,7 +5492,7 @@ DESCRIPTION:Бельгійская Про-ліга
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20250202-kaa-gent-anderlecht-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20250202
 DTEND;VALUE=DATE:20250203
 SUMMARY:GENT | Бельгійская Про-ліга | Т24 | 🏟️ | An
@@ -4493,7 +5502,7 @@ DESCRIPTION:Пачатак: 18:30 (Europe/Madrid) · Бельгійская
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20250202-kaa-gent-anderlecht@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20250202T173000Z
 DTEND:20250202T191500Z
 SUMMARY:KAA Gent 1-0 Anderlecht
@@ -4501,7 +5510,7 @@ DESCRIPTION:Бельгійская Про-ліга
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20250207-kv-mechelen-kaa-gent-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20250207
 DTEND;VALUE=DATE:20250208
 SUMMARY:GENT | Бельгійская Про-ліга | Т25 | ✈️ | KV 
@@ -4511,7 +5520,7 @@ DESCRIPTION:Пачатак: 20:45 (Europe/Madrid) · Бельгійская
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20250207-kv-mechelen-kaa-gent@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20250207T194500Z
 DTEND:20250207T213000Z
 SUMMARY:KV Mechelen 3-3 KAA Gent
@@ -4520,7 +5529,7 @@ LOCATION:Achter de Kazerne\, Eupen
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20250213-kaa-gent-real-betis-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20250213
 DTEND;VALUE=DATE:20250214
 SUMMARY:GENT | Ліга канферэнцый | Плэй-оф | 🏟️ | 
@@ -4530,7 +5539,7 @@ DESCRIPTION:Пачатак: 21:00 (Europe/Madrid) · Ліга канфер
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20250213-kaa-gent-real-betis@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20250213T200000Z
 DTEND:20250213T214500Z
 SUMMARY:KAA Gent 0-3 Real Betis
@@ -4539,7 +5548,7 @@ LOCATION:Planet Group Arena\, Ghent
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20250216-kaa-gent-k-beerschot-va-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20250216
 DTEND;VALUE=DATE:20250217
 SUMMARY:GENT | Бельгійская Про-ліга | Т26 | 🏟️ | K 
@@ -4549,7 +5558,7 @@ DESCRIPTION:Пачатак: 13:30 (Europe/Madrid) · Бельгійская
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20250216-kaa-gent-k-beerschot-va@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20250216T123000Z
 DTEND:20250216T141500Z
 SUMMARY:KAA Gent 3-2 K Beerschot VA
@@ -4557,7 +5566,7 @@ DESCRIPTION:Бельгійская Про-ліга
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20250220-real-betis-kaa-gent-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20250220
 DTEND;VALUE=DATE:20250221
 SUMMARY:GENT | Ліга канферэнцый | Плэй-оф | ✈️ | R
@@ -4567,7 +5576,7 @@ DESCRIPTION:Пачатак: 18:45 (Europe/Madrid) · Ліга канфер
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20250220-real-betis-kaa-gent@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20250220T174500Z
 DTEND:20250220T193000Z
 SUMMARY:Real Betis 0-1 KAA Gent
@@ -4575,7 +5584,7 @@ DESCRIPTION:Ліга канферэнцый УЕФА
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20250223-genk-kaa-gent-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20250223
 DTEND;VALUE=DATE:20250224
 SUMMARY:GENT | Бельгійская Про-ліга | Т27 | ✈️ | Gen
@@ -4585,7 +5594,7 @@ DESCRIPTION:Пачатак: 16:00 (Europe/Madrid) · Бельгійская
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20250223-genk-kaa-gent@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20250223T150000Z
 DTEND:20250223T164500Z
 SUMMARY:Genk 0-0 KAA Gent
@@ -4594,7 +5603,7 @@ LOCATION:Cegeka Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20250301-kaa-gent-club-brugge-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20250301
 DTEND;VALUE=DATE:20250302
 SUMMARY:GENT | Бельгійская Про-ліга | Т28 | 🏟️ | Cl
@@ -4604,7 +5613,7 @@ DESCRIPTION:Пачатак: 16:00 (Europe/Madrid) · Бельгійская
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20250301-kaa-gent-club-brugge@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20250301T150000Z
 DTEND:20250301T164500Z
 SUMMARY:KAA Gent 1-1 Club Brugge
@@ -4612,7 +5621,7 @@ DESCRIPTION:Бельгійская Про-ліга
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20250309-royal-antwerp-fc-kaa-gent-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20250309
 DTEND;VALUE=DATE:20250310
 SUMMARY:GENT | Бельгійская Про-ліга | Т29 | ✈️ | Roy
@@ -4622,7 +5631,7 @@ DESCRIPTION:Пачатак: 18:30 (Europe/Madrid) · Бельгійская
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20250309-royal-antwerp-fc-kaa-gent@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20250309T173000Z
 DTEND:20250309T191500Z
 SUMMARY:Royal Antwerp FC 0-1 KAA Gent
@@ -4630,7 +5639,7 @@ DESCRIPTION:Бельгійская Про-ліга
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20250316-kaa-gent-kortrijk-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20250316
 DTEND;VALUE=DATE:20250317
 SUMMARY:GENT | Бельгійская Про-ліга | Т30 | 🏟️ | Ko
@@ -4640,7 +5649,7 @@ DESCRIPTION:Пачатак: 18:30 (Europe/Madrid) · Бельгійская
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20250316-kaa-gent-kortrijk@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20250316T173000Z
 DTEND:20250316T191500Z
 SUMMARY:KAA Gent 1-2 Kortrijk
@@ -4648,7 +5657,7 @@ DESCRIPTION:Бельгійская Про-ліга
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20250330-genk-kaa-gent-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20250330
 DTEND;VALUE=DATE:20250331
 SUMMARY:GENT | Бельгійская Про-ліга | Т1 | ✈️ | Genk
@@ -4658,7 +5667,7 @@ DESCRIPTION:Пачатак: 18:30 (Europe/Madrid) · Бельгійская
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20250330-genk-kaa-gent@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20250330T163000Z
 DTEND:20250330T181500Z
 SUMMARY:Genk 4-0 KAA Gent
@@ -4667,7 +5676,7 @@ LOCATION:Cegeka Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20250405-kaa-gent-union-saint-gilloise-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20250405
 DTEND;VALUE=DATE:20250406
 SUMMARY:GENT | Бельгійская Про-ліга | Т2 | 🏟️ | Uni
@@ -4677,7 +5686,7 @@ DESCRIPTION:Пачатак: 20:45 (Europe/Madrid) · Бельгійская
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20250405-kaa-gent-union-saint-gilloise@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20250405T184500Z
 DTEND:20250405T203000Z
 SUMMARY:KAA Gent 0-3 Union Saint-Gilloise
@@ -4685,7 +5694,7 @@ DESCRIPTION:Бельгійская Про-ліга
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20250413-royal-antwerp-fc-kaa-gent-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20250413
 DTEND;VALUE=DATE:20250414
 SUMMARY:GENT | Бельгійская Про-ліга | Т3 | ✈️ | Roya
@@ -4695,7 +5704,7 @@ DESCRIPTION:Пачатак: 13:30 (Europe/Madrid) · Бельгійская
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20250413-royal-antwerp-fc-kaa-gent@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20250413T113000Z
 DTEND:20250413T131500Z
 SUMMARY:Royal Antwerp FC 0-1 KAA Gent
@@ -4703,7 +5712,7 @@ DESCRIPTION:Бельгійская Про-ліга
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20250420-kaa-gent-club-brugge-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20250420
 DTEND;VALUE=DATE:20250421
 SUMMARY:GENT | Бельгійская Про-ліга | Т4 | 🏟️ | Clu
@@ -4713,7 +5722,7 @@ DESCRIPTION:Пачатак: 18:30 (Europe/Madrid) · Бельгійская
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20250420-kaa-gent-club-brugge@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20250420T163000Z
 DTEND:20250420T181500Z
 SUMMARY:KAA Gent 0-5 Club Brugge
@@ -4721,7 +5730,7 @@ DESCRIPTION:Бельгійская Про-ліга
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20250423-anderlecht-kaa-gent-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20250423
 DTEND;VALUE=DATE:20250424
 SUMMARY:GENT | Бельгійская Про-ліга | Т5 | ✈️ | Ande
@@ -4731,7 +5740,7 @@ DESCRIPTION:Пачатак: 20:30 (Europe/Madrid) · Бельгійская
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20250423-anderlecht-kaa-gent@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20250423T183000Z
 DTEND:20250423T201500Z
 SUMMARY:Anderlecht 5-0 KAA Gent
@@ -4740,7 +5749,7 @@ LOCATION:Lotto Park\, Anderlecht
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20250427-kaa-gent-anderlecht-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20250427
 DTEND;VALUE=DATE:20250428
 SUMMARY:GENT | Бельгійская Про-ліга | Т6 | 🏟️ | And
@@ -4750,7 +5759,7 @@ DESCRIPTION:Пачатак: 13:30 (Europe/Madrid) · Бельгійская
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20250427-kaa-gent-anderlecht@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20250427T113000Z
 DTEND:20250427T131500Z
 SUMMARY:KAA Gent 0-1 Anderlecht
@@ -4758,7 +5767,7 @@ DESCRIPTION:Бельгійская Про-ліга
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20250501-club-brugge-kaa-gent-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20250501
 DTEND;VALUE=DATE:20250502
 SUMMARY:GENT | Бельгійская Про-ліга | Т7 | ✈️ | Club
@@ -4768,7 +5777,7 @@ DESCRIPTION:Пачатак: 16:00 (Europe/Madrid) · Бельгійская
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20250501-club-brugge-kaa-gent@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20250501T140000Z
 DTEND:20250501T154500Z
 SUMMARY:Club Brugge 4-1 KAA Gent
@@ -4777,7 +5786,7 @@ LOCATION:Jan Breydel Stadium\, Bruges
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20250511-kaa-gent-royal-antwerp-fc-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20250511
 DTEND;VALUE=DATE:20250512
 SUMMARY:GENT | Бельгійская Про-ліга | Т8 | 🏟️ | Roy
@@ -4787,7 +5796,7 @@ DESCRIPTION:Пачатак: 13:30 (Europe/Madrid) · Бельгійская
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20250511-kaa-gent-royal-antwerp-fc@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20250511T113000Z
 DTEND:20250511T131500Z
 SUMMARY:KAA Gent 0-3 Royal Antwerp FC
@@ -4795,7 +5804,7 @@ DESCRIPTION:Бельгійская Про-ліга
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20250518-kaa-gent-genk-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20250518
 DTEND;VALUE=DATE:20250519
 SUMMARY:GENT | Бельгійская Про-ліга | Т9 | 🏟️ | Gen
@@ -4805,7 +5814,7 @@ DESCRIPTION:Пачатак: 18:30 (Europe/Madrid) · Бельгійская
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20250518-kaa-gent-genk@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20250518T163000Z
 DTEND:20250518T181500Z
 SUMMARY:KAA Gent 1-4 Genk
@@ -4813,7 +5822,7 @@ DESCRIPTION:Бельгійская Про-ліга
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20250525-union-saint-gilloise-kaa-gent-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20250525
 DTEND;VALUE=DATE:20250526
 SUMMARY:GENT | Бельгійская Про-ліга | Т10 | ✈️ | Uni
@@ -4823,15 +5832,72 @@ DESCRIPTION:Пачатак: 18:30 (Europe/Madrid) · Бельгійская
 END:VEVENT
 BEGIN:VEVENT
 UID:proleaguebe-20250525-union-saint-gilloise-kaa-gent@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20250525T163000Z
 DTEND:20250525T181500Z
 SUMMARY:Union Saint-Gilloise 3-1 KAA Gent
 DESCRIPTION:Бельгійская Про-ліга
 END:VEVENT
 BEGIN:VEVENT
+UID:bekervanbelgie-20251030-gent-patro-eisden-maasmechelen-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20251030
+DTEND;VALUE=DATE:20251031
+SUMMARY:GENT | Кубак Бельгіі | Сёмы раўнд | 🏟️ | 
+ Patro Eisden Maasmechelen 🇧🇪
+DESCRIPTION:Пачатак: 20:30 (Europe/Madrid) · Кубак Бельг
+ іі\nСтадыён: Planet Group Arena\, Gent
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20251030-gent-patro-eisden-maasmechelen@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20251030T193000Z
+DTEND:20251030T211500Z
+SUMMARY:Gent 5-0 Patro Eisden Maasmechelen
+DESCRIPTION:Кубак Бельгіі
+LOCATION:Planet Group Arena\, Gent
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20251203-cercle-brugge-gent-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20251203
+DTEND;VALUE=DATE:20251204
+SUMMARY:GENT | Кубак Бельгіі | Восьмы раўнд | ✈️
+  | Cercle Brugge 🇧🇪
+DESCRIPTION:Пачатак: 20:30 (Europe/Madrid) · Кубак Бельг
+ іі\nСтадыён: Jan Breydel Stadium\, Bruges
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20251203-cercle-brugge-gent@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20251203T193000Z
+DTEND:20251203T211500Z
+SUMMARY:Cercle Brugge 1-3 Gent
+DESCRIPTION:Кубак Бельгіі
+LOCATION:Jan Breydel Stadium\, Bruges
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20260115-anderlecht-gent-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20260115
+DTEND;VALUE=DATE:20260116
+SUMMARY:GENT | Кубак Бельгіі | Чвэрцьфіналы | ✈
+ ️ | Anderlecht 🇧🇪
+DESCRIPTION:Пачатак: 20:30 (Europe/Madrid) · Кубак Бельг
+ іі\nСтадыён: Constant Vanden Stock Stadium\, Anderlecht
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20260115-anderlecht-gent@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20260115T193000Z
+DTEND:20260115T211500Z
+SUMMARY:Anderlecht 1-0 Gent
+DESCRIPTION:Кубак Бельгіі
+LOCATION:Constant Vanden Stock Stadium\, Anderlecht
+END:VEVENT
+BEGIN:VEVENT
 UID:conference-20261015-kaa-gent-agf-aarhus-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261015
 DTEND;VALUE=DATE:20261016
 SUMMARY:GENT | Ліга канферэнцый | Т1 | 🏟️ | AGF Aarhus
@@ -4841,7 +5907,7 @@ DESCRIPTION:Пачатак: 18:45 (Europe/Madrid) · Ліга канфер
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20261015-kaa-gent-agf-aarhus@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261015T164500Z
 DTEND:20261015T183000Z
 SUMMARY:KAA Gent 1-0 AGF Aarhus
@@ -4850,7 +5916,7 @@ LOCATION:Planet Group Arena\, Ghent
 END:VEVENT
 BEGIN:VEVENT
 UID:bekervanbelgie-20261018-rochefort-gent-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261018
 DTEND;VALUE=DATE:20261019
 SUMMARY:GENT | Кубак Бельгіі | Сёмы раўнд | ✈️ | R
@@ -4860,7 +5926,7 @@ DESCRIPTION:Пачатак: 13:30 (Europe/Madrid) · Кубак Бельг
 END:VEVENT
 BEGIN:VEVENT
 UID:bekervanbelgie-20261018-rochefort-gent@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261018T113000Z
 DTEND:20261018T131500Z
 SUMMARY:Rochefort 3-3 Gent
@@ -4869,7 +5935,7 @@ LOCATION:Stade du Parc des Roches\, Rochefort
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20261022-sporting-braga-kaa-gent-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261022
 DTEND;VALUE=DATE:20261023
 SUMMARY:GENT | Ліга канферэнцый | Т2 | ✈️ | Sporting Br
@@ -4879,7 +5945,7 @@ DESCRIPTION:Пачатак: 21:00 (Europe/Madrid) · Ліга канфер
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20261022-sporting-braga-kaa-gent@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261022T190000Z
 DTEND:20261022T204500Z
 SUMMARY:Sporting Braga 2-0 KAA Gent
@@ -4888,7 +5954,7 @@ LOCATION:Estádio Municipal de Braga\, Braga
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20261105-kups-kaa-gent-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261105
 DTEND;VALUE=DATE:20261106
 SUMMARY:GENT | Ліга канферэнцый | Т3 | ✈️ | KuPS 🇫
@@ -4898,7 +5964,7 @@ DESCRIPTION:Пачатак: 18:45 (Europe/Madrid) · Ліга канфер
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20261105-kups-kaa-gent@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261105T174500Z
 DTEND:20261105T193000Z
 SUMMARY:KuPS 0-0 KAA Gent
@@ -4907,7 +5973,7 @@ LOCATION:Väre Areena\, Kuopio
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20261126-kaa-gent-red-star-belgrade-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261126
 DTEND;VALUE=DATE:20261127
 SUMMARY:GENT | Ліга канферэнцый | Т4 | 🏟️ | Red Star B
@@ -4917,7 +5983,7 @@ DESCRIPTION:Пачатак: 21:00 (Europe/Madrid) · Ліга канфер
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20261126-kaa-gent-red-star-belgrade@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261126T200000Z
 DTEND:20261126T214500Z
 SUMMARY:KAA Gent 1-1 Red Star Belgrade
@@ -4926,7 +5992,7 @@ LOCATION:Planet Group Arena\, Ghent
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20261210-fc-thun-kaa-gent-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:GENT | Ліга канферэнцый | Т5 | ✈️ | FC Thun 
@@ -4936,7 +6002,7 @@ DESCRIPTION:Пачатак: 21:00 (Europe/Madrid) · Ліга канфер
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20261210-fc-thun-kaa-gent@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261210T200000Z
 DTEND:20261210T214500Z
 SUMMARY:FC Thun 2-3 KAA Gent
@@ -4945,7 +6011,7 @@ LOCATION:Visana Stadion\, Thun
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20261217-kaa-gent-sk-brann-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:GENT | Ліга канферэнцый | Т6 | 🏟️ | SK Brann 
@@ -4955,7 +6021,7 @@ DESCRIPTION:Пачатак: 21:00 (Europe/Madrid) · Ліга канфер
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20261217-kaa-gent-sk-brann@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261217T200000Z
 DTEND:20261217T214500Z
 SUMMARY:KAA Gent - SK Brann

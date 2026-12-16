@@ -3,24 +3,61 @@ VERSION:2.0
 PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Viimsi Lovid · Kupa e Estoni
+X-WR-CALNAME:Viimsi Lõvid · Kupa e Estoni
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
-UID:estoniancup-20260610-saue-viimsi-lovid-dia@sportcal
-DTSTAMP:20261212T025235Z
-DTSTART;VALUE=DATE:20260610
-DTEND;VALUE=DATE:20260611
-SUMMARY:VIIMSI LOVID | Kupa e Estoni | Raundi i parë | ✈️ | Saue 🇪
- 🇪
+UID:estoniancup-20190807-fc-elva-viimsi-lovid-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190807
+DTEND;VALUE=DATE:20190808
+SUMMARY:VIIMSI LÕVID | Kupa e Estoni | Second round (1/32) | ✈️ | FC E
+ lva 🇪🇪
 DESCRIPTION:Kupa e Estoni
 END:VEVENT
 BEGIN:VEVENT
-UID:estoniancup-20260610-saue-viimsi-lovid@sportcal
-DTSTAMP:20261212T025235Z
-DTSTART;VALUE=DATE:20260610
-DTEND;VALUE=DATE:20260611
-SUMMARY:Saue 6-0 Viimsi Lovid
+UID:estoniancup-20190807-fc-elva-viimsi-lovid@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190807
+DTEND;VALUE=DATE:20190808
+SUMMARY:FC Elva 7-0 Viimsi Lõvid
 DESCRIPTION:Kupa e Estoni
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20200802-viimsi-lovid-parnu-jk-vaprus-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20200802
+DTEND;VALUE=DATE:20200803
+SUMMARY:VIIMSI LÕVID | Kupa e Estoni | Second round (1/32) | 🏟️ | Pä
+ rnu JK Vaprus 🇪🇪
+DESCRIPTION:Fillimi: 18:00 (Europe/Madrid) · Kupa e Estoni\nStadiumi: Viim
+ si staadion\, Viimsi
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20200802-viimsi-lovid-parnu-jk-vaprus@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20200802T160000Z
+DTEND:20200802T174500Z
+SUMMARY:Viimsi Lõvid 0-4 Pärnu JK Vaprus
+DESCRIPTION:Kupa e Estoni
+LOCATION:Viimsi staadion\, Viimsi
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20210622-viimsi-lovid-fc-flora-u19-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210622
+DTEND;VALUE=DATE:20210623
+SUMMARY:VIIMSI LÕVID | Kupa e Estoni | First round (1/64) | 🏟️ | FC F
+ lora U19 🇪🇪
+DESCRIPTION:Kupa e Estoni\nStadiumi: Viimsi
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20210622-viimsi-lovid-fc-flora-u19@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210622
+DTEND;VALUE=DATE:20210623
+SUMMARY:Viimsi Lõvid 0-3 FC Flora U19
+DESCRIPTION:Kupa e Estoni
+LOCATION:Viimsi
 END:VEVENT
 END:VCALENDAR

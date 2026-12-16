@@ -3,45 +3,147 @@ VERSION:2.0
 PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Gerečja Vas · Sloveniya Kuboku
+X-WR-CALNAME:Gerečja vas · Sloveniya Kuboku
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
-UID:sloveniancup-20260902-rogoznica-gerecja-vas-dia@sportcal
-DTSTAMP:20261211T191500Z
-DTSTART;VALUE=DATE:20260902
-DTEND;VALUE=DATE:20260903
-SUMMARY:GEREČJA VAS | Sloveniya Kuboku | Birinci mərhələ | ✈️ | Rog
- oznica 🇸🇮
-DESCRIPTION:Başlanğıc: 17:00 (Europe/Madrid) · Sloveniya Kuboku\nStadio
- n: Igrišče Rogoznica\, Hajdina
+UID:sloveniancup-20220824-gerecja-vas-ormoz-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220824
+DTEND;VALUE=DATE:20220825
+SUMMARY:GEREČJA VAS | Sloveniya Kuboku | MNZ Ptuj | 🏟️ | Ormož 🇸
+ 🇮
+DESCRIPTION:Başlanğıc: 17:30 (Europe/Madrid) · Sloveniya Kuboku\nStadio
+ n: ŠD Gerečja Vas\, Gerečja Vas
 END:VEVENT
 BEGIN:VEVENT
-UID:sloveniancup-20260902-rogoznica-gerecja-vas@sportcal
-DTSTAMP:20261211T191500Z
-DTSTART:20260902T150000Z
-DTEND:20260902T164500Z
-SUMMARY:Rogoznica 0-3 Gerečja Vas
+UID:sloveniancup-20220824-gerecja-vas-ormoz@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220824T153000Z
+DTEND:20220824T171500Z
+SUMMARY:Gerečja vas 2-1 Ormož
 DESCRIPTION:Sloveniya Kuboku
-LOCATION:Igrišče Rogoznica\, Hajdina
+LOCATION:ŠD Gerečja Vas\, Gerečja Vas
 END:VEVENT
 BEGIN:VEVENT
-UID:sloveniancup-20260916-gerecja-vas-zase-videm-dia@sportcal
-DTSTAMP:20261211T191500Z
-DTSTART;VALUE=DATE:20260916
-DTEND;VALUE=DATE:20260917
-SUMMARY:GEREČJA VAS | Sloveniya Kuboku | Ikinci mərhələ | 🏟️ | ZAS
- E Videm 🇸🇮
-DESCRIPTION:Başlanğıc: 17:00 (Europe/Madrid) · Sloveniya Kuboku\nStadio
- n: ŠD Gerečja Vas\, Hajdina
+UID:sloveniancup-20220914-videm-gerecja-vas-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220914
+DTEND;VALUE=DATE:20220915
+SUMMARY:GEREČJA VAS | Sloveniya Kuboku | MNZ Ptuj | ✈️ | Videm 🇸
+ 🇮
+DESCRIPTION:Başlanğıc: 16:45 (Europe/Madrid) · Sloveniya Kuboku\nStadio
+ n: Videm Sports Park\, Videm pri Ptuju
 END:VEVENT
 BEGIN:VEVENT
-UID:sloveniancup-20260916-gerecja-vas-zase-videm@sportcal
-DTSTAMP:20261211T191500Z
-DTSTART:20260916T150000Z
-DTEND:20260916T164500Z
-SUMMARY:Gerečja Vas 0-4 ZASE Videm
+UID:sloveniancup-20220914-videm-gerecja-vas@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220914T144500Z
+DTEND:20220914T163000Z
+SUMMARY:Videm 3-1 Gerečja vas
 DESCRIPTION:Sloveniya Kuboku
-LOCATION:ŠD Gerečja Vas\, Hajdina
+LOCATION:Videm Sports Park\, Videm pri Ptuju
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20230826-podlehnik-gerecja-vas-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230826
+DTEND;VALUE=DATE:20230827
+SUMMARY:GEREČJA VAS | Sloveniya Kuboku | İlkin mərhələ | ✈️ | Podl
+ ehnik 🇸🇮
+DESCRIPTION:Sloveniya Kuboku
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20230826-podlehnik-gerecja-vas@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230826
+DTEND;VALUE=DATE:20230827
+SUMMARY:Podlehnik 0-2 Gerečja vas
+DESCRIPTION:Sloveniya Kuboku
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20230927-gerecja-vas-drava-ptuj-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230927
+DTEND;VALUE=DATE:20230928
+SUMMARY:GEREČJA VAS | Sloveniya Kuboku | Birinci mərhələ | 🏟️ | Dr
+ ava Ptuj 🇸🇮
+DESCRIPTION:Sloveniya Kuboku
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20230927-gerecja-vas-drava-ptuj@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230927
+DTEND;VALUE=DATE:20230928
+SUMMARY:Gerečja vas 1-7 Drava Ptuj
+DESCRIPTION:Sloveniya Kuboku
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20240820-hajdose-gerecja-vas-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240820
+DTEND;VALUE=DATE:20240821
+SUMMARY:GEREČJA VAS | Sloveniya Kuboku | İlkin mərhələ | ✈️ | Hajd
+ oše 🇸🇮
+DESCRIPTION:Sloveniya Kuboku
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20240820-hajdose-gerecja-vas@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240820
+DTEND;VALUE=DATE:20240821
+SUMMARY:Hajdoše 1-10 Gerečja vas
+DESCRIPTION:Sloveniya Kuboku
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20240903-gerecja-vas-aluminij-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240903
+DTEND;VALUE=DATE:20240904
+SUMMARY:GEREČJA VAS | Sloveniya Kuboku | Birinci mərhələ | 🏟️ | Al
+ uminij 🇸🇮
+DESCRIPTION:Sloveniya Kuboku
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20240903-gerecja-vas-aluminij@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240903
+DTEND;VALUE=DATE:20240904
+SUMMARY:Gerečja vas 0-3 Aluminij
+DESCRIPTION:Sloveniya Kuboku
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20250820-skorba-gerecja-vas-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250820
+DTEND;VALUE=DATE:20250821
+SUMMARY:GEREČJA VAS | Sloveniya Kuboku | MNZ Ptuj | ✈️ | Skorba 🇸
+ 🇮
+DESCRIPTION:Sloveniya Kuboku
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20250820-skorba-gerecja-vas@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250820
+DTEND;VALUE=DATE:20250821
+SUMMARY:Skorba 1-4 Gerečja vas
+DESCRIPTION:Sloveniya Kuboku
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20250902-gerecja-vas-zavrc-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250902
+DTEND;VALUE=DATE:20250903
+SUMMARY:GEREČJA VAS | Sloveniya Kuboku | MNZ Ptuj | 🏟️ | Zavrč 🇸
+ 🇮
+DESCRIPTION:Sloveniya Kuboku
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20250902-gerecja-vas-zavrc@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250902
+DTEND;VALUE=DATE:20250903
+SUMMARY:Gerečja vas 0-5 Zavrč
+DESCRIPTION:Sloveniya Kuboku
 END:VEVENT
 END:VCALENDAR

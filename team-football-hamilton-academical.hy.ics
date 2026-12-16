@@ -4,12 +4,493 @@ PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Hamilton Academical · Totes les competicions
-X-WR-CALDESC:Totes les competicions: League One\, Premiership\, Scottish Cu
- p.
-X-SPORTCAL-COMBINED:scotleague1,scotprem,scottishcup
+X-WR-CALDESC:Totes les competicions: League One\, League Cup\, Premiership\
+ , Scottish Cup.
+X-SPORTCAL-COMBINED:scotleague1,scotleaguecup,scotprem,scottishcup
+BEGIN:VEVENT
+UID:scotleaguecup-20110823-hamilton-academical-ross-county-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110823
+DTEND;VALUE=DATE:20110824
+SUMMARY:HAMILTON | Լիգայի գավաթ | Երկրորդ փուլ | 🏟
+ ️ | Ross County 🇬🇧
+DESCRIPTION:Սկիզբ: 20:45 (Europe/Madrid) · Շոտլանդիայի Լ
+ իգայի գավաթ\nՄարզադաշտ: New Douglas Park\, Hamilton
+END:VEVENT
+BEGIN:VEVENT
+UID:scotleaguecup-20110823-hamilton-academical-ross-county@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20110823T184500Z
+DTEND:20110823T203000Z
+SUMMARY:Hamilton Academical 1-2 Ross County
+DESCRIPTION:Շոտլանդիայի Լիգայի գավաթ
+LOCATION:New Douglas Park\, Hamilton
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20120107-st-mirren-hamilton-academical-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120107
+DTEND;VALUE=DATE:20120108
+SUMMARY:HAMILTON | Շոտլանդիայի գավաթ | Չորրորդ փո
+ ւլ | ✈️ | St Mirren 🇬🇧
+DESCRIPTION:Սկիզբ: 16:00 (Europe/Madrid) · Շոտլանդիայի գ
+ ավաթ\nՄարզադաշտ: St Mirren Park\, Paisley
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20120107-st-mirren-hamilton-academical@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20120107T150000Z
+DTEND:20120107T164500Z
+SUMMARY:St Mirren 0-0 Hamilton Academical
+DESCRIPTION:Շոտլանդիայի գավաթ
+LOCATION:St Mirren Park\, Paisley
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20120117-hamilton-academical-st-mirren-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120117
+DTEND;VALUE=DATE:20120118
+SUMMARY:HAMILTON | Շոտլանդիայի գավաթ | Fourth round replays
+  | 🏟️ | St Mirren 🇬🇧
+DESCRIPTION:Սկիզբ: 20:45 (Europe/Madrid) · Շոտլանդիայի գ
+ ավաթ\nՄարզադաշտ: New Douglas Park\, Hamilton
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20120117-hamilton-academical-st-mirren@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20120117T194500Z
+DTEND:20120117T213000Z
+SUMMARY:Hamilton Academical 0-1 St Mirren
+DESCRIPTION:Շոտլանդիայի գավաթ
+LOCATION:New Douglas Park\, Hamilton
+END:VEVENT
+BEGIN:VEVENT
+UID:scotleaguecup-20120804-hamilton-academical-annan-athletic-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120804
+DTEND;VALUE=DATE:20120805
+SUMMARY:HAMILTON | Լիգայի գավաթ | Առաջին փուլ | 🏟
+ ️ | Annan Athletic 🇬🇧
+DESCRIPTION:Սկիզբ: 16:00 (Europe/Madrid) · Շոտլանդիայի Լ
+ իգայի գավաթ\nՄարզադաշտ: New Douglas Park
+END:VEVENT
+BEGIN:VEVENT
+UID:scotleaguecup-20120804-hamilton-academical-annan-athletic@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20120804T140000Z
+DTEND:20120804T154500Z
+SUMMARY:Hamilton Academical 2-0 Annan Athletic
+DESCRIPTION:Շոտլանդիայի Լիգայի գավաթ
+LOCATION:New Douglas Park
+END:VEVENT
+BEGIN:VEVENT
+UID:scotleaguecup-20120828-hamilton-academical-partick-thistle-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120828
+DTEND;VALUE=DATE:20120829
+SUMMARY:HAMILTON | Լիգայի գավաթ | Երկրորդ փուլ | 🏟
+ ️ | Partick Thistle 🇬🇧
+DESCRIPTION:Սկիզբ: 20:45 (Europe/Madrid) · Շոտլանդիայի Լ
+ իգայի գավաթ\nՄարզադաշտ: New Douglas Park
+END:VEVENT
+BEGIN:VEVENT
+UID:scotleaguecup-20120828-hamilton-academical-partick-thistle@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20120828T184500Z
+DTEND:20120828T203000Z
+SUMMARY:Hamilton Academical 1-0 Partick Thistle
+DESCRIPTION:Շոտլանդիայի Լիգայի գավաթ
+LOCATION:New Douglas Park
+END:VEVENT
+BEGIN:VEVENT
+UID:scotleaguecup-20120925-st-mirren-hamilton-academical-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120925
+DTEND;VALUE=DATE:20120926
+SUMMARY:HAMILTON | Լիգայի գավաթ | Երրորդ փուլ | ✈️
+  | St Mirren 🇬🇧
+DESCRIPTION:Սկիզբ: 20:45 (Europe/Madrid) · Շոտլանդիայի Լ
+ իգայի գավաթ\nՄարզադաշտ: St Mirren Park
+END:VEVENT
+BEGIN:VEVENT
+UID:scotleaguecup-20120925-st-mirren-hamilton-academical@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20120925T184500Z
+DTEND:20120925T203000Z
+SUMMARY:St Mirren 1-0 Hamilton Academical
+DESCRIPTION:Շոտլանդիայի Լիգայի գավաթ
+LOCATION:St Mirren Park
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20121217-dumbarton-hamilton-academical-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20121217
+DTEND;VALUE=DATE:20121218
+SUMMARY:HAMILTON | Շոտլանդիայի գավաթ | Չորրորդ փո
+ ւլ | ✈️ | Dumbarton 🇬🇧
+DESCRIPTION:Սկիզբ: 20:30 (Europe/Madrid) · Շոտլանդիայի գ
+ ավաթ\nՄարզադաշտ: Dumbarton Football Stadium\, Dumbarton
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20121217-dumbarton-hamilton-academical@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20121217T193000Z
+DTEND:20121217T211500Z
+SUMMARY:Dumbarton 1-3 Hamilton Academical
+DESCRIPTION:Շոտլանդիայի գավաթ
+LOCATION:Dumbarton Football Stadium\, Dumbarton
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20130202-dunfermline-athletic-hamilton-academical-dia@sport
+ cal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130202
+DTEND;VALUE=DATE:20130203
+SUMMARY:HAMILTON | Շոտլանդիայի գավաթ | Հինգերորդ 
+ փուլ | ✈️ | Dunfermline Athletic 🇬🇧
+DESCRIPTION:Սկիզբ: 16:00 (Europe/Madrid) · Շոտլանդիայի գ
+ ավաթ\nՄարզադաշտ: East End Park\, Dunfermline
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20130202-dunfermline-athletic-hamilton-academical@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130202T150000Z
+DTEND:20130202T164500Z
+SUMMARY:Dunfermline Athletic 0-2 Hamilton Academical
+DESCRIPTION:Շոտլանդիայի գավաթ
+LOCATION:East End Park\, Dunfermline
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20130302-hamilton-academical-falkirk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130302
+DTEND;VALUE=DATE:20130303
+SUMMARY:HAMILTON | Շոտլանդիայի գավաթ | Քառորդ եզր
+ ափակիչներ | 🏟️ | Falkirk 🇬🇧
+DESCRIPTION:Սկիզբ: 16:00 (Europe/Madrid) · Շոտլանդիայի գ
+ ավաթ\nՄարզադաշտ: New Douglas Park\, Hamilton
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20130302-hamilton-academical-falkirk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130302T150000Z
+DTEND:20130302T164500Z
+SUMMARY:Hamilton Academical 1-2 Falkirk
+DESCRIPTION:Շոտլանդիայի գավաթ
+LOCATION:New Douglas Park\, Hamilton
+END:VEVENT
+BEGIN:VEVENT
+UID:scotleaguecup-20130803-stirling-albion-hamilton-academical-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130803
+DTEND;VALUE=DATE:20130804
+SUMMARY:HAMILTON | Լիգայի գավաթ | Առաջին փուլ | ✈️
+  | Stirling Albion 🇬🇧
+DESCRIPTION:Սկիզբ: 16:00 (Europe/Madrid) · Շոտլանդիայի Լ
+ իգայի գավաթ\nՄարզադաշտ: Forthbank Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:scotleaguecup-20130803-stirling-albion-hamilton-academical@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130803T140000Z
+DTEND:20130803T154500Z
+SUMMARY:Stirling Albion 0-3 Hamilton Academical
+DESCRIPTION:Շոտլանդիայի Լիգայի գավաթ
+LOCATION:Forthbank Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:scotleaguecup-20130827-kilmarnock-hamilton-academical-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130827
+DTEND;VALUE=DATE:20130828
+SUMMARY:HAMILTON | Լիգայի գավաթ | Երկրորդ փուլ | ✈
+ ️ | Kilmarnock 🇬🇧
+DESCRIPTION:Սկիզբ: 20:45 (Europe/Madrid) · Շոտլանդիայի Լ
+ իգայի գավաթ\nՄարզադաշտ: Rugby Park
+END:VEVENT
+BEGIN:VEVENT
+UID:scotleaguecup-20130827-kilmarnock-hamilton-academical@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130827T184500Z
+DTEND:20130827T203000Z
+SUMMARY:Kilmarnock 0-1 Hamilton Academical
+DESCRIPTION:Շոտլանդիայի Լիգայի գավաթ
+LOCATION:Rugby Park
+END:VEVENT
+BEGIN:VEVENT
+UID:scotleaguecup-20130924-hamilton-academical-st-johnstone-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130924
+DTEND;VALUE=DATE:20130925
+SUMMARY:HAMILTON | Լիգայի գավաթ | Երրորդ փուլ | 🏟
+ ️ | St Johnstone 🇬🇧
+DESCRIPTION:Սկիզբ: 20:45 (Europe/Madrid) · Շոտլանդիայի Լ
+ իգայի գավաթ\nՄարզադաշտ: New Douglas Park
+END:VEVENT
+BEGIN:VEVENT
+UID:scotleaguecup-20130924-hamilton-academical-st-johnstone@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130924T184500Z
+DTEND:20130924T203000Z
+SUMMARY:Hamilton Academical 0-3 St Johnstone
+DESCRIPTION:Շոտլանդիայի Լիգայի գավաթ
+LOCATION:New Douglas Park
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20131102-queen-of-the-south-hamilton-academical-dia@sportca
+ l
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131102
+DTEND;VALUE=DATE:20131103
+SUMMARY:HAMILTON | Շոտլանդիայի գավաթ | Երրորդ փու
+ լ | ✈️ | Queen of the South 🇬🇧
+DESCRIPTION:Սկիզբ: 16:00 (Europe/Madrid) · Շոտլանդիայի գ
+ ավաթ\nՄարզադաշտ: Palmerston Park\, Dumfries
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20131102-queen-of-the-south-hamilton-academical@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20131102T150000Z
+DTEND:20131102T164500Z
+SUMMARY:Queen of the South 1-0 Hamilton Academical
+DESCRIPTION:Շոտլանդիայի գավաթ
+LOCATION:Palmerston Park\, Dumfries
+END:VEVENT
+BEGIN:VEVENT
+UID:scotleaguecup-20140802-hamilton-academical-arbroath-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140802
+DTEND;VALUE=DATE:20140803
+SUMMARY:HAMILTON | Լիգայի գավաթ | Առաջին փուլ | 🏟
+ ️ | Arbroath 🇬🇧
+DESCRIPTION:Սկիզբ: 16:00 (Europe/Madrid) · Շոտլանդիայի Լ
+ իգայի գավաթ\nՄարզադաշտ: New Douglas Park\, Hamilton
+END:VEVENT
+BEGIN:VEVENT
+UID:scotleaguecup-20140802-hamilton-academical-arbroath@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140802T140000Z
+DTEND:20140802T154500Z
+SUMMARY:Hamilton Academical 2-1 Arbroath
+DESCRIPTION:Շոտլանդիայի Լիգայի գավաթ
+LOCATION:New Douglas Park\, Hamilton
+END:VEVENT
+BEGIN:VEVENT
+UID:scotleaguecup-20140826-hamilton-academical-alloa-athletic-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140826
+DTEND;VALUE=DATE:20140827
+SUMMARY:HAMILTON | Լիգայի գավաթ | Երկրորդ փուլ | 🏟
+ ️ | Alloa Athletic 🇬🇧
+DESCRIPTION:Սկիզբ: 20:45 (Europe/Madrid) · Շոտլանդիայի Լ
+ իգայի գավաթ\nՄարզադաշտ: New Douglas Park\, Hamilton
+END:VEVENT
+BEGIN:VEVENT
+UID:scotleaguecup-20140826-hamilton-academical-alloa-athletic@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140826T184500Z
+DTEND:20140826T203000Z
+SUMMARY:Hamilton Academical 4-1 Alloa Athletic
+DESCRIPTION:Շոտլանդիայի Լիգայի գավաթ
+LOCATION:New Douglas Park\, Hamilton
+END:VEVENT
+BEGIN:VEVENT
+UID:scotleaguecup-20140924-hamilton-academical-motherwell-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140924
+DTEND;VALUE=DATE:20140925
+SUMMARY:HAMILTON | Լիգայի գավաթ | Երրորդ փուլ | 🏟
+ ️ | Motherwell 🇬🇧
+DESCRIPTION:Սկիզբ: 20:45 (Europe/Madrid) · Շոտլանդիայի Լ
+ իգայի գավաթ\nՄարզադաշտ: New Douglas Park\, Hamilton
+END:VEVENT
+BEGIN:VEVENT
+UID:scotleaguecup-20140924-hamilton-academical-motherwell@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140924T184500Z
+DTEND:20140924T203000Z
+SUMMARY:Hamilton Academical 0-0 Motherwell
+DESCRIPTION:Շոտլանդիայի Լիգայի գավաթ\nHamilton Academ
+ ical won 6–5 on penalties.
+LOCATION:New Douglas Park\, Hamilton
+END:VEVENT
+BEGIN:VEVENT
+UID:scotleaguecup-20141029-aberdeen-hamilton-academical-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20141029
+DTEND;VALUE=DATE:20141030
+SUMMARY:HAMILTON | Լիգայի գավաթ | Quarter-final | ✈️ | Aberd
+ een 🇬🇧
+DESCRIPTION:Սկիզբ: 20:45 (Europe/Madrid) · Շոտլանդիայի Լ
+ իգայի գավաթ\nՄարզադաշտ: Pittodrie Stadium\, Aberdeen
+END:VEVENT
+BEGIN:VEVENT
+UID:scotleaguecup-20141029-aberdeen-hamilton-academical@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20141029T194500Z
+DTEND:20141029T213000Z
+SUMMARY:Aberdeen 1-0 Hamilton Academical
+DESCRIPTION:Շոտլանդիայի Լիգայի գավաթ
+LOCATION:Pittodrie Stadium\, Aberdeen
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20141129-partick-thistle-hamilton-academical-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20141129
+DTEND;VALUE=DATE:20141130
+SUMMARY:HAMILTON | Շոտլանդիայի գավաթ | Չորրորդ փո
+ ւլ | ✈️ | Partick Thistle 🇬🇧
+DESCRIPTION:Սկիզբ: 16:00 (Europe/Madrid) · Շոտլանդիայի գ
+ ավաթ\nՄարզադաշտ: Firhill Stadium\, Maryhill\, Glasgow
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20141129-partick-thistle-hamilton-academical@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20141129T150000Z
+DTEND:20141129T164500Z
+SUMMARY:Partick Thistle 2-0 Hamilton Academical
+DESCRIPTION:Շոտլանդիայի գավաթ
+LOCATION:Firhill Stadium\, Maryhill\, Glasgow
+END:VEVENT
+BEGIN:VEVENT
+UID:scotleaguecup-20150825-raith-rovers-hamilton-academical-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150825
+DTEND;VALUE=DATE:20150826
+SUMMARY:HAMILTON | Լիգայի գավաթ | Երկրորդ փուլ | ✈
+ ️ | Raith Rovers 🇬🇧
+DESCRIPTION:Սկիզբ: 20:45 (Europe/Madrid) · Շոտլանդիայի Լ
+ իգայի գավաթ\nՄարզադաշտ: Stark's Park\, Kirkcaldy
+END:VEVENT
+BEGIN:VEVENT
+UID:scotleaguecup-20150825-raith-rovers-hamilton-academical@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150825T184500Z
+DTEND:20150825T203000Z
+SUMMARY:Raith Rovers 2-1 Hamilton Academical
+DESCRIPTION:Շոտլանդիայի Լիգայի գավաթ
+LOCATION:Stark's Park\, Kirkcaldy
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20160109-annan-athletic-hamilton-academical-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160109
+DTEND;VALUE=DATE:20160110
+SUMMARY:HAMILTON | Շոտլանդիայի գավաթ | Չորրորդ փո
+ ւլ | ✈️ | Annan Athletic 🇬🇧
+DESCRIPTION:Սկիզբ: 16:00 (Europe/Madrid) · Շոտլանդիայի գ
+ ավաթ\nՄարզադաշտ: Galabank\, Annan
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20160109-annan-athletic-hamilton-academical@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160109T150000Z
+DTEND:20160109T164500Z
+SUMMARY:Annan Athletic 4-1 Hamilton Academical
+DESCRIPTION:Շոտլանդիայի գավաթ
+LOCATION:Galabank\, Annan
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20170121-kilmarnock-hamilton-academical-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170121
+DTEND;VALUE=DATE:20170122
+SUMMARY:HAMILTON | Շոտլանդիայի գավաթ | Չորրորդ փո
+ ւլ | ✈️ | Kilmarnock 🇬🇧
+DESCRIPTION:Սկիզբ: 16:00 (Europe/Madrid) · Շոտլանդիայի գ
+ ավաթ\nՄարզադաշտ: Rugby Park\, Kilmarnock
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20170121-kilmarnock-hamilton-academical@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170121T150000Z
+DTEND:20170121T164500Z
+SUMMARY:Kilmarnock 0-1 Hamilton Academical
+DESCRIPTION:Շոտլանդիայի գավաթ
+LOCATION:Rugby Park\, Kilmarnock
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20170211-dunfermline-athletic-hamilton-academical-dia@sport
+ cal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170211
+DTEND;VALUE=DATE:20170212
+SUMMARY:HAMILTON | Շոտլանդիայի գավաթ | Հինգերորդ 
+ փուլ | ✈️ | Dunfermline Athletic 🇬🇧
+DESCRIPTION:Սկիզբ: 16:00 (Europe/Madrid) · Շոտլանդիայի գ
+ ավաթ\nՄարզադաշտ: East End Park\, Dunfermline
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20170211-dunfermline-athletic-hamilton-academical@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170211T150000Z
+DTEND:20170211T164500Z
+SUMMARY:Dunfermline Athletic 1-1 Hamilton Academical
+DESCRIPTION:Շոտլանդիայի գավաթ
+LOCATION:East End Park\, Dunfermline
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20170214-hamilton-academical-dunfermline-athletic-dia@sport
+ cal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170214
+DTEND;VALUE=DATE:20170215
+SUMMARY:HAMILTON | Շոտլանդիայի գավաթ | Replays | 🏟️ | 
+ Dunfermline Athletic 🇬🇧
+DESCRIPTION:Սկիզբ: 20:45 (Europe/Madrid) · Շոտլանդիայի գ
+ ավաթ\nՄարզադաշտ: Superseal Stadium\, Hamilton
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20170214-hamilton-academical-dunfermline-athletic@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170214T194500Z
+DTEND:20170214T213000Z
+SUMMARY:Hamilton Academical 1-1 Dunfermline Athletic
+DESCRIPTION:Շոտլանդիայի գավաթ\nHamilton Academical won 3–
+ 0 on penalties.
+LOCATION:Superseal Stadium\, Hamilton
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20170304-rangers-hamilton-academical-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170304
+DTEND;VALUE=DATE:20170305
+SUMMARY:HAMILTON | Շոտլանդիայի գավաթ | Քառորդ եզր
+ ափակիչներ | ✈️ | Rangers 🇬🇧
+DESCRIPTION:Սկիզբ: 13:30 (Europe/Madrid) · Շոտլանդիայի գ
+ ավաթ\nՄարզադաշտ: Ibrox Stadium\, Glasgow
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20170304-rangers-hamilton-academical@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170304T123000Z
+DTEND:20170304T141500Z
+SUMMARY:Rangers 6-0 Hamilton Academical
+DESCRIPTION:Շոտլանդիայի գավաթ
+LOCATION:Ibrox Stadium\, Glasgow
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20180120-motherwell-hamilton-academical-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180120
+DTEND;VALUE=DATE:20180121
+SUMMARY:HAMILTON | Շոտլանդիայի գավաթ | Չորրորդ փո
+ ւլ | ✈️ | Motherwell 🇬🇧
+DESCRIPTION:Սկիզբ: 16:00 (Europe/Madrid) · Շոտլանդիայի գ
+ ավաթ\nՄարզադաշտ: Fir Park\, Motherwell
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20180120-motherwell-hamilton-academical@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20180120T150000Z
+DTEND:20180120T164500Z
+SUMMARY:Motherwell 2-0 Hamilton Academical
+DESCRIPTION:Շոտլանդիայի գավաթ
+LOCATION:Fir Park\, Motherwell
+END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20180804-hamilton-academical-heart-of-midlothian-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20180804
 DTEND;VALUE=DATE:20180805
 SUMMARY:HAMILTON | Պրեմիերշիփ | Տ1 | 🏟️ | Heart of Midlothi
@@ -19,7 +500,7 @@ DESCRIPTION:Սկիզբ: 16:00 (Europe/Madrid) · Շոտլանդիայի Պ
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20180804-hamilton-academical-heart-of-midlothian@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20180804T140000Z
 DTEND:20180804T154500Z
 SUMMARY:Hamilton Academical 1-4 Heart of Midlothian
@@ -27,7 +508,7 @@ DESCRIPTION:Շոտլանդիայի Պրեմիերշիփ
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20180811-motherwell-hamilton-academical-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20180811
 DTEND;VALUE=DATE:20180812
 SUMMARY:HAMILTON | Պրեմիերշիփ | Տ2 | ✈️ | Motherwell 🇬
@@ -37,7 +518,7 @@ DESCRIPTION:Սկիզբ: 16:00 (Europe/Madrid) · Շոտլանդիայի Պ
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20180811-motherwell-hamilton-academical@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20180811T140000Z
 DTEND:20180811T154500Z
 SUMMARY:Motherwell 0-1 Hamilton Academical
@@ -46,7 +527,7 @@ LOCATION:Fir Park\, Motherwell
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20180826-celtic-hamilton-academical-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20180826
 DTEND;VALUE=DATE:20180827
 SUMMARY:HAMILTON | Պրեմիերշիփ | Տ3 | ✈️ | Celtic 🇬🇧
@@ -55,7 +536,7 @@ DESCRIPTION:Սկիզբ: 16:00 (Europe/Madrid) · Շոտլանդիայի Պ
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20180826-celtic-hamilton-academical@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20180826T140000Z
 DTEND:20180826T154500Z
 SUMMARY:Celtic 1-0 Hamilton Academical
@@ -64,7 +545,7 @@ LOCATION:Celtic Park\, Glasgow
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20180901-hamilton-academical-st-johnstone-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20180901
 DTEND;VALUE=DATE:20180902
 SUMMARY:HAMILTON | Պրեմիերշիփ | Տ4 | 🏟️ | St Johnstone 🇬
@@ -74,7 +555,7 @@ DESCRIPTION:Սկիզբ: 16:00 (Europe/Madrid) · Շոտլանդիայի Պ
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20180901-hamilton-academical-st-johnstone@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20180901T140000Z
 DTEND:20180901T154500Z
 SUMMARY:Hamilton Academical 1-2 St Johnstone
@@ -82,7 +563,7 @@ DESCRIPTION:Շոտլանդիայի Պրեմիերշիփ
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20180915-livingston-fc-hamilton-academical-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20180915
 DTEND;VALUE=DATE:20180916
 SUMMARY:HAMILTON | Պրեմիերշիփ | Տ5 | ✈️ | Livingston FC 🇬
@@ -92,7 +573,7 @@ DESCRIPTION:Սկիզբ: 16:00 (Europe/Madrid) · Շոտլանդիայի Պ
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20180915-livingston-fc-hamilton-academical@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20180915T140000Z
 DTEND:20180915T154500Z
 SUMMARY:Livingston FC 1-0 Hamilton Academical
@@ -100,7 +581,7 @@ DESCRIPTION:Շոտլանդիայի Պրեմիերշիփ
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20180922-hamilton-academical-st-mirren-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20180922
 DTEND;VALUE=DATE:20180923
 SUMMARY:HAMILTON | Պրեմիերշիփ | Տ6 | 🏟️ | St Mirren 🇬
@@ -110,7 +591,7 @@ DESCRIPTION:Սկիզբ: 16:00 (Europe/Madrid) · Շոտլանդիայի Պ
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20180922-hamilton-academical-st-mirren@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20180922T140000Z
 DTEND:20180922T154500Z
 SUMMARY:Hamilton Academical 3-0 St Mirren
@@ -118,7 +599,7 @@ DESCRIPTION:Շոտլանդիայի Պրեմիերշիփ
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20180929-hamilton-academical-dundee-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20180929
 DTEND;VALUE=DATE:20180930
 SUMMARY:HAMILTON | Պրեմիերշիփ | Տ7 | 🏟️ | Dundee 🇬🇧
@@ -127,7 +608,7 @@ DESCRIPTION:Սկիզբ: 16:00 (Europe/Madrid) · Շոտլանդիայի Պ
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20180929-hamilton-academical-dundee@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20180929T140000Z
 DTEND:20180929T154500Z
 SUMMARY:Hamilton Academical 0-2 Dundee
@@ -135,7 +616,7 @@ DESCRIPTION:Շոտլանդիայի Պրեմիերշիփ
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20181006-hibernian-hamilton-academical-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20181006
 DTEND;VALUE=DATE:20181007
 SUMMARY:HAMILTON | Պրեմիերշիփ | Տ8 | ✈️ | Hibernian 🇬🇧
@@ -144,7 +625,7 @@ DESCRIPTION:Սկիզբ: 16:00 (Europe/Madrid) · Շոտլանդիայի Պ
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20181006-hibernian-hamilton-academical@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20181006T140000Z
 DTEND:20181006T154500Z
 SUMMARY:Hibernian 6-0 Hamilton Academical
@@ -153,7 +634,7 @@ LOCATION:Easter Road\, Edinburgh
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20181021-hamilton-academical-rangers-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20181021
 DTEND;VALUE=DATE:20181022
 SUMMARY:HAMILTON | Պրեմիերշիփ | Տ9 | 🏟️ | Rangers 🇬🇧
@@ -162,7 +643,7 @@ DESCRIPTION:Սկիզբ: 14:30 (Europe/Madrid) · Շոտլանդիայի Պ
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20181021-hamilton-academical-rangers@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20181021T123000Z
 DTEND:20181021T141500Z
 SUMMARY:Hamilton Academical 1-4 Rangers
@@ -170,7 +651,7 @@ DESCRIPTION:Շոտլանդիայի Պրեմիերշիփ
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20181027-kilmarnock-hamilton-academical-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20181027
 DTEND;VALUE=DATE:20181028
 SUMMARY:HAMILTON | Պրեմիերշիփ | Տ10 | ✈️ | Kilmarnock 🇬
@@ -180,7 +661,7 @@ DESCRIPTION:Սկիզբ: 16:00 (Europe/Madrid) · Շոտլանդիայի Պ
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20181027-kilmarnock-hamilton-academical@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20181027T140000Z
 DTEND:20181027T154500Z
 SUMMARY:Kilmarnock 1-1 Hamilton Academical
@@ -189,7 +670,7 @@ LOCATION:Rugby Park\, Kilmarnock
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20181031-aberdeen-hamilton-academical-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20181031
 DTEND;VALUE=DATE:20181101
 SUMMARY:HAMILTON | Պրեմիերշիփ | Տ11 | ✈️ | Aberdeen 🇬🇧
@@ -198,7 +679,7 @@ DESCRIPTION:Սկիզբ: 20:45 (Europe/Madrid) · Շոտլանդիայի Պ
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20181031-aberdeen-hamilton-academical@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20181031T194500Z
 DTEND:20181031T213000Z
 SUMMARY:Aberdeen 3-0 Hamilton Academical
@@ -207,7 +688,7 @@ LOCATION:Pittodrie Stadium\, Aberdeen
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20181103-hamilton-academical-livingston-fc-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20181103
 DTEND;VALUE=DATE:20181104
 SUMMARY:HAMILTON | Պրեմիերշիփ | Տ12 | 🏟️ | Livingston FC 
@@ -217,7 +698,7 @@ DESCRIPTION:Սկիզբ: 16:00 (Europe/Madrid) · Շոտլանդիայի Պ
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20181103-hamilton-academical-livingston-fc@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20181103T150000Z
 DTEND:20181103T164500Z
 SUMMARY:Hamilton Academical 1-0 Livingston FC
@@ -225,7 +706,7 @@ DESCRIPTION:Շոտլանդիայի Պրեմիերշիփ
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20181110-st-johnstone-hamilton-academical-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20181110
 DTEND;VALUE=DATE:20181111
 SUMMARY:HAMILTON | Պրեմիերշիփ | Տ13 | ✈️ | St Johnstone 🇬
@@ -235,7 +716,7 @@ DESCRIPTION:Սկիզբ: 16:00 (Europe/Madrid) · Շոտլանդիայի Պ
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20181110-st-johnstone-hamilton-academical@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20181110T150000Z
 DTEND:20181110T164500Z
 SUMMARY:St Johnstone 4-0 Hamilton Academical
@@ -244,7 +725,7 @@ LOCATION:McDiarmid Park\, Perth and Kinross
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20181124-hamilton-academical-celtic-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20181124
 DTEND;VALUE=DATE:20181125
 SUMMARY:HAMILTON | Պրեմիերշիփ | Տ14 | 🏟️ | Celtic 🇬🇧
@@ -253,7 +734,7 @@ DESCRIPTION:Սկիզբ: 13:30 (Europe/Madrid) · Շոտլանդիայի Պ
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20181124-hamilton-academical-celtic@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20181124T123000Z
 DTEND:20181124T141500Z
 SUMMARY:Hamilton Academical 0-3 Celtic
@@ -261,7 +742,7 @@ DESCRIPTION:Շոտլանդիայի Պրեմիերշիփ
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20181201-st-mirren-hamilton-academical-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20181201
 DTEND;VALUE=DATE:20181202
 SUMMARY:HAMILTON | Պրեմիերշիփ | Տ15 | ✈️ | St Mirren 🇬
@@ -271,7 +752,7 @@ DESCRIPTION:Սկիզբ: 16:00 (Europe/Madrid) · Շոտլանդիայի Պ
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20181201-st-mirren-hamilton-academical@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20181201T150000Z
 DTEND:20181201T164500Z
 SUMMARY:St Mirren 1-3 Hamilton Academical
@@ -280,7 +761,7 @@ LOCATION:St. Mirren Park\, Renfrewshire
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20181205-dundee-hamilton-academical-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20181205
 DTEND;VALUE=DATE:20181206
 SUMMARY:HAMILTON | Պրեմիերշիփ | Տ16 | ✈️ | Dundee 🇬🇧
@@ -289,7 +770,7 @@ DESCRIPTION:Սկիզբ: 20:45 (Europe/Madrid) · Շոտլանդիայի Պ
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20181205-dundee-hamilton-academical@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20181205T194500Z
 DTEND:20181205T213000Z
 SUMMARY:Dundee 4-0 Hamilton Academical
@@ -298,7 +779,7 @@ LOCATION:Tannadice Park
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20181208-hamilton-academical-hibernian-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20181208
 DTEND;VALUE=DATE:20181209
 SUMMARY:HAMILTON | Պրեմիերշիփ | Տ17 | 🏟️ | Hibernian 🇬
@@ -308,7 +789,7 @@ DESCRIPTION:Սկիզբ: 16:00 (Europe/Madrid) · Շոտլանդիայի Պ
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20181208-hamilton-academical-hibernian@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20181208T150000Z
 DTEND:20181208T164500Z
 SUMMARY:Hamilton Academical 0-1 Hibernian
@@ -316,7 +797,7 @@ DESCRIPTION:Շոտլանդիայի Պրեմիերշիփ
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20181216-rangers-hamilton-academical-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20181216
 DTEND;VALUE=DATE:20181217
 SUMMARY:HAMILTON | Պրեմիերշիփ | Տ18 | ✈️ | Rangers 🇬🇧
@@ -325,7 +806,7 @@ DESCRIPTION:Սկիզբ: 16:00 (Europe/Madrid) · Շոտլանդիայի Պ
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20181216-rangers-hamilton-academical@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20181216T150000Z
 DTEND:20181216T164500Z
 SUMMARY:Rangers 1-0 Hamilton Academical
@@ -334,7 +815,7 @@ LOCATION:Ibrox Stadium\, Glasgow
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20181222-hamilton-academical-kilmarnock-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20181222
 DTEND;VALUE=DATE:20181223
 SUMMARY:HAMILTON | Պրեմիերշիփ | Տ19 | 🏟️ | Kilmarnock 🇬
@@ -344,7 +825,7 @@ DESCRIPTION:Սկիզբ: 16:00 (Europe/Madrid) · Շոտլանդիայի Պ
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20181222-hamilton-academical-kilmarnock@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20181222T150000Z
 DTEND:20181222T164500Z
 SUMMARY:Hamilton Academical 1-1 Kilmarnock
@@ -352,7 +833,7 @@ DESCRIPTION:Շոտլանդիայի Պրեմիերշիփ
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20181226-heart-of-midlothian-hamilton-academical-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20181226
 DTEND;VALUE=DATE:20181227
 SUMMARY:HAMILTON | Պրեմիերշիփ | Տ20 | ✈️ | Heart of Midlothi
@@ -362,7 +843,7 @@ DESCRIPTION:Սկիզբ: 16:00 (Europe/Madrid) · Շոտլանդիայի Պ
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20181226-heart-of-midlothian-hamilton-academical@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20181226T150000Z
 DTEND:20181226T164500Z
 SUMMARY:Heart of Midlothian 2-0 Hamilton Academical
@@ -371,7 +852,7 @@ LOCATION:Tynecastle Park\, Edinburgh
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20181229-hamilton-academical-motherwell-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20181229
 DTEND;VALUE=DATE:20181230
 SUMMARY:HAMILTON | Պրեմիերշիփ | Տ21 | 🏟️ | Motherwell 🇬
@@ -381,15 +862,34 @@ DESCRIPTION:Սկիզբ: 16:00 (Europe/Madrid) · Շոտլանդիայի Պ
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20181229-hamilton-academical-motherwell@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20181229T150000Z
 DTEND:20181229T164500Z
 SUMMARY:Hamilton Academical 1-2 Motherwell
 DESCRIPTION:Շոտլանդիայի Պրեմիերշիփ
 END:VEVENT
 BEGIN:VEVENT
+UID:scottishcup-20190119-st-johnstone-hamilton-academical-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190119
+DTEND;VALUE=DATE:20190120
+SUMMARY:HAMILTON | Շոտլանդիայի գավաթ | Չորրորդ փո
+ ւլ | ✈️ | St Johnstone 🇬🇧
+DESCRIPTION:Սկիզբ: 16:00 (Europe/Madrid) · Շոտլանդիայի գ
+ ավաթ\nՄարզադաշտ: McDiarmid Park\, Perth
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20190119-st-johnstone-hamilton-academical@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190119T150000Z
+DTEND:20190119T164500Z
+SUMMARY:St Johnstone 2-0 Hamilton Academical
+DESCRIPTION:Շոտլանդիայի գավաթ
+LOCATION:McDiarmid Park\, Perth
+END:VEVENT
+BEGIN:VEVENT
 UID:scotprem-20190123-hamilton-academical-aberdeen-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20190123
 DTEND;VALUE=DATE:20190124
 SUMMARY:HAMILTON | Պրեմիերշիփ | Տ22 | 🏟️ | Aberdeen 🇬
@@ -399,7 +899,7 @@ DESCRIPTION:Սկիզբ: 20:45 (Europe/Madrid) · Շոտլանդիայի Պ
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20190123-hamilton-academical-aberdeen@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20190123T194500Z
 DTEND:20190123T213000Z
 SUMMARY:Hamilton Academical 0-3 Aberdeen
@@ -407,7 +907,7 @@ DESCRIPTION:Շոտլանդիայի Պրեմիերշիփ
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20190126-celtic-hamilton-academical-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20190126
 DTEND;VALUE=DATE:20190127
 SUMMARY:HAMILTON | Պրեմիերշիփ | Տ23 | ✈️ | Celtic 🇬🇧
@@ -416,7 +916,7 @@ DESCRIPTION:Սկիզբ: 16:00 (Europe/Madrid) · Շոտլանդիայի Պ
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20190126-celtic-hamilton-academical@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20190126T150000Z
 DTEND:20190126T164500Z
 SUMMARY:Celtic 3-0 Hamilton Academical
@@ -425,7 +925,7 @@ LOCATION:Celtic Park\, Glasgow
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20190202-hamilton-academical-dundee-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20190202
 DTEND;VALUE=DATE:20190203
 SUMMARY:HAMILTON | Պրեմիերշիփ | Տ24 | 🏟️ | Dundee 🇬🇧
@@ -434,7 +934,7 @@ DESCRIPTION:Սկիզբ: 16:00 (Europe/Madrid) · Շոտլանդիայի Պ
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20190202-hamilton-academical-dundee@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20190202T150000Z
 DTEND:20190202T164500Z
 SUMMARY:Hamilton Academical 1-1 Dundee
@@ -442,7 +942,7 @@ DESCRIPTION:Շոտլանդիայի Պրեմիերշիփ
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20190206-hamilton-academical-st-johnstone-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20190206
 DTEND;VALUE=DATE:20190207
 SUMMARY:HAMILTON | Պրեմիերշիփ | Տ25 | 🏟️ | St Johnstone 
@@ -452,7 +952,7 @@ DESCRIPTION:Սկիզբ: 20:45 (Europe/Madrid) · Շոտլանդիայի Պ
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20190206-hamilton-academical-st-johnstone@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20190206T194500Z
 DTEND:20190206T213000Z
 SUMMARY:Hamilton Academical 2-1 St Johnstone
@@ -460,7 +960,7 @@ DESCRIPTION:Շոտլանդիայի Պրեմիերշիփ
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20190216-hibernian-hamilton-academical-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20190216
 DTEND;VALUE=DATE:20190217
 SUMMARY:HAMILTON | Պրեմիերշիփ | Տ26 | ✈️ | Hibernian 🇬
@@ -470,7 +970,7 @@ DESCRIPTION:Սկիզբ: 16:00 (Europe/Madrid) · Շոտլանդիայի Պ
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20190216-hibernian-hamilton-academical@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20190216T150000Z
 DTEND:20190216T164500Z
 SUMMARY:Hibernian 2-0 Hamilton Academical
@@ -479,7 +979,7 @@ LOCATION:Easter Road\, Edinburgh
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20190224-hamilton-academical-rangers-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20190224
 DTEND;VALUE=DATE:20190225
 SUMMARY:HAMILTON | Պրեմիերշիփ | Տ27 | 🏟️ | Rangers 🇬🇧
@@ -488,7 +988,7 @@ DESCRIPTION:Սկիզբ: 13:15 (Europe/Madrid) · Շոտլանդիայի Պ
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20190224-hamilton-academical-rangers@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20190224T121500Z
 DTEND:20190224T140000Z
 SUMMARY:Hamilton Academical 0-5 Rangers
@@ -496,7 +996,7 @@ DESCRIPTION:Շոտլանդիայի Պրեմիերշիփ
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20190227-aberdeen-hamilton-academical-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20190227
 DTEND;VALUE=DATE:20190228
 SUMMARY:HAMILTON | Պրեմիերշիփ | Տ28 | ✈️ | Aberdeen 🇬🇧
@@ -505,7 +1005,7 @@ DESCRIPTION:Սկիզբ: 20:45 (Europe/Madrid) · Շոտլանդիայի Պ
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20190227-aberdeen-hamilton-academical@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20190227T194500Z
 DTEND:20190227T213000Z
 SUMMARY:Aberdeen 0-2 Hamilton Academical
@@ -514,7 +1014,7 @@ LOCATION:Pittodrie Stadium\, Aberdeen
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20190309-motherwell-hamilton-academical-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20190309
 DTEND;VALUE=DATE:20190310
 SUMMARY:HAMILTON | Պրեմիերշիփ | Տ29 | ✈️ | Motherwell 🇬
@@ -524,7 +1024,7 @@ DESCRIPTION:Սկիզբ: 16:00 (Europe/Madrid) · Շոտլանդիայի Պ
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20190309-motherwell-hamilton-academical@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20190309T150000Z
 DTEND:20190309T164500Z
 SUMMARY:Motherwell 3-0 Hamilton Academical
@@ -533,7 +1033,7 @@ LOCATION:Fir Park\, Motherwell
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20190316-hamilton-academical-heart-of-midlothian-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20190316
 DTEND;VALUE=DATE:20190317
 SUMMARY:HAMILTON | Պրեմիերշիփ | Տ30 | 🏟️ | Heart of Midloth
@@ -543,7 +1043,7 @@ DESCRIPTION:Սկիզբ: 16:00 (Europe/Madrid) · Շոտլանդիայի Պ
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20190316-hamilton-academical-heart-of-midlothian@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20190316T150000Z
 DTEND:20190316T164500Z
 SUMMARY:Hamilton Academical 1-0 Heart of Midlothian
@@ -551,7 +1051,7 @@ DESCRIPTION:Շոտլանդիայի Պրեմիերշիփ
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20190330-kilmarnock-hamilton-academical-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20190330
 DTEND;VALUE=DATE:20190331
 SUMMARY:HAMILTON | Պրեմիերշիփ | Տ31 | ✈️ | Kilmarnock 🇬
@@ -561,7 +1061,7 @@ DESCRIPTION:Սկիզբ: 16:00 (Europe/Madrid) · Շոտլանդիայի Պ
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20190330-kilmarnock-hamilton-academical@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20190330T150000Z
 DTEND:20190330T164500Z
 SUMMARY:Kilmarnock 5-0 Hamilton Academical
@@ -570,7 +1070,7 @@ LOCATION:Rugby Park\, Kilmarnock
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20190403-livingston-fc-hamilton-academical-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20190403
 DTEND;VALUE=DATE:20190404
 SUMMARY:HAMILTON | Պրեմիերշիփ | Տ32 | ✈️ | Livingston FC 
@@ -580,7 +1080,7 @@ DESCRIPTION:Սկիզբ: 20:45 (Europe/Madrid) · Շոտլանդիայի Պ
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20190403-livingston-fc-hamilton-academical@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20190403T184500Z
 DTEND:20190403T203000Z
 SUMMARY:Livingston FC 2-0 Hamilton Academical
@@ -588,7 +1088,7 @@ DESCRIPTION:Շոտլանդիայի Պրեմիերշիփ
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20190406-hamilton-academical-st-mirren-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20190406
 DTEND;VALUE=DATE:20190407
 SUMMARY:HAMILTON | Պրեմիերշիփ | Տ33 | 🏟️ | St Mirren 🇬
@@ -598,7 +1098,7 @@ DESCRIPTION:Սկիզբ: 16:00 (Europe/Madrid) · Շոտլանդիայի Պ
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20190406-hamilton-academical-st-mirren@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20190406T140000Z
 DTEND:20190406T154500Z
 SUMMARY:Hamilton Academical 1-1 St Mirren
@@ -606,7 +1106,7 @@ DESCRIPTION:Շոտլանդիայի Պրեմիերշիփ
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20190803-ross-county-fc-hamilton-academical-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20190803
 DTEND;VALUE=DATE:20190804
 SUMMARY:HAMILTON | Պրեմիերշիփ | Տ1 | ✈️ | Ross County FC 
@@ -616,7 +1116,7 @@ DESCRIPTION:Սկիզբ: 16:00 (Europe/Madrid) · Շոտլանդիայի Պ
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20190803-ross-county-fc-hamilton-academical@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20190803T140000Z
 DTEND:20190803T154500Z
 SUMMARY:Ross County FC 3-0 Hamilton Academical
@@ -624,7 +1124,7 @@ DESCRIPTION:Շոտլանդիայի Պրեմիերշիփ
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20190810-hamilton-academical-kilmarnock-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20190810
 DTEND;VALUE=DATE:20190811
 SUMMARY:HAMILTON | Պրեմիերշիփ | Տ2 | 🏟️ | Kilmarnock 🇬
@@ -634,7 +1134,7 @@ DESCRIPTION:Սկիզբ: 16:00 (Europe/Madrid) · Շոտլանդիայի Պ
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20190810-hamilton-academical-kilmarnock@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20190810T140000Z
 DTEND:20190810T154500Z
 SUMMARY:Hamilton Academical 2-0 Kilmarnock
@@ -642,7 +1142,7 @@ DESCRIPTION:Շոտլանդիայի Պրեմիերշիփ
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20190824-hamilton-academical-motherwell-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20190824
 DTEND;VALUE=DATE:20190825
 SUMMARY:HAMILTON | Պրեմիերշիփ | Տ3 | 🏟️ | Motherwell 🇬
@@ -652,7 +1152,7 @@ DESCRIPTION:Սկիզբ: 16:00 (Europe/Madrid) · Շոտլանդիայի Պ
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20190824-hamilton-academical-motherwell@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20190824T140000Z
 DTEND:20190824T154500Z
 SUMMARY:Hamilton Academical 1-3 Motherwell
@@ -660,7 +1160,7 @@ DESCRIPTION:Շոտլանդիայի Պրեմիերշիփ
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20190831-heart-of-midlothian-hamilton-academical-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20190831
 DTEND;VALUE=DATE:20190901
 SUMMARY:HAMILTON | Պրեմիերշիփ | Տ4 | ✈️ | Heart of Midlothia
@@ -670,7 +1170,7 @@ DESCRIPTION:Սկիզբ: 16:00 (Europe/Madrid) · Շոտլանդիայի Պ
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20190831-heart-of-midlothian-hamilton-academical@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20190831T140000Z
 DTEND:20190831T154500Z
 SUMMARY:Heart of Midlothian 2-2 Hamilton Academical
@@ -679,7 +1179,7 @@ LOCATION:Tynecastle Park\, Edinburgh
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20190914-hamilton-academical-celtic-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20190914
 DTEND;VALUE=DATE:20190915
 SUMMARY:HAMILTON | Պրեմիերշիփ | Տ5 | 🏟️ | Celtic 🇬🇧
@@ -688,7 +1188,7 @@ DESCRIPTION:Սկիզբ: 13:00 (Europe/Madrid) · Շոտլանդիայի Պ
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20190914-hamilton-academical-celtic@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20190914T110000Z
 DTEND:20190914T124500Z
 SUMMARY:Hamilton Academical 0-1 Celtic
@@ -696,7 +1196,7 @@ DESCRIPTION:Շոտլանդիայի Պրեմիերշիփ
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20190921-st-mirren-hamilton-academical-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20190921
 DTEND;VALUE=DATE:20190922
 SUMMARY:HAMILTON | Պրեմիերշիփ | Տ6 | ✈️ | St Mirren 🇬🇧
@@ -705,7 +1205,7 @@ DESCRIPTION:Սկիզբ: 16:00 (Europe/Madrid) · Շոտլանդիայի Պ
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20190921-st-mirren-hamilton-academical@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20190921T140000Z
 DTEND:20190921T154500Z
 SUMMARY:St Mirren 0-0 Hamilton Academical
@@ -714,7 +1214,7 @@ LOCATION:St. Mirren Park\, Renfrewshire
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20190928-hamilton-academical-livingston-fc-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20190928
 DTEND;VALUE=DATE:20190929
 SUMMARY:HAMILTON | Պրեմիերշիփ | Տ7 | 🏟️ | Livingston FC 
@@ -724,7 +1224,7 @@ DESCRIPTION:Սկիզբ: 16:00 (Europe/Madrid) · Շոտլանդիայի Պ
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20190928-hamilton-academical-livingston-fc@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20190928T140000Z
 DTEND:20190928T154500Z
 SUMMARY:Hamilton Academical 2-1 Livingston FC
@@ -732,7 +1232,7 @@ DESCRIPTION:Շոտլանդիայի Պրեմիերշիփ
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20191006-rangers-hamilton-academical-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20191006
 DTEND;VALUE=DATE:20191007
 SUMMARY:HAMILTON | Պրեմիերշիփ | Տ8 | ✈️ | Rangers 🇬🇧
@@ -741,7 +1241,7 @@ DESCRIPTION:Սկիզբ: 16:00 (Europe/Madrid) · Շոտլանդիայի Պ
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20191006-rangers-hamilton-academical@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20191006T140000Z
 DTEND:20191006T154500Z
 SUMMARY:Rangers 5-0 Hamilton Academical
@@ -750,7 +1250,7 @@ LOCATION:Ibrox Stadium\, Glasgow
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20191019-hamilton-academical-hibernian-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20191019
 DTEND;VALUE=DATE:20191020
 SUMMARY:HAMILTON | Պրեմիերշիփ | Տ9 | 🏟️ | Hibernian 🇬
@@ -760,7 +1260,7 @@ DESCRIPTION:Սկիզբ: 16:00 (Europe/Madrid) · Շոտլանդիայի Պ
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20191019-hamilton-academical-hibernian@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20191019T140000Z
 DTEND:20191019T154500Z
 SUMMARY:Hamilton Academical 1-1 Hibernian
@@ -768,7 +1268,7 @@ DESCRIPTION:Շոտլանդիայի Պրեմիերշիփ
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20191026-st-johnstone-hamilton-academical-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20191026
 DTEND;VALUE=DATE:20191027
 SUMMARY:HAMILTON | Պրեմիերշիփ | Տ10 | ✈️ | St Johnstone 🇬
@@ -778,7 +1278,7 @@ DESCRIPTION:Սկիզբ: 16:00 (Europe/Madrid) · Շոտլանդիայի Պ
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20191026-st-johnstone-hamilton-academical@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20191026T140000Z
 DTEND:20191026T154500Z
 SUMMARY:St Johnstone 3-2 Hamilton Academical
@@ -787,7 +1287,7 @@ LOCATION:McDiarmid Park\, Perth and Kinross
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20191030-hamilton-academical-aberdeen-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20191030
 DTEND;VALUE=DATE:20191031
 SUMMARY:HAMILTON | Պրեմիերշիփ | Տ11 | 🏟️ | Aberdeen 🇬
@@ -797,7 +1297,7 @@ DESCRIPTION:Սկիզբ: 20:45 (Europe/Madrid) · Շոտլանդիայի Պ
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20191030-hamilton-academical-aberdeen@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20191030T194500Z
 DTEND:20191030T213000Z
 SUMMARY:Hamilton Academical 0-1 Aberdeen
@@ -805,7 +1305,7 @@ DESCRIPTION:Շոտլանդիայի Պրեմիերշիփ
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20191102-hamilton-academical-ross-county-fc-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20191102
 DTEND;VALUE=DATE:20191103
 SUMMARY:HAMILTON | Պրեմիերշիփ | Տ12 | 🏟️ | Ross County FC 
@@ -815,7 +1315,7 @@ DESCRIPTION:Սկիզբ: 16:00 (Europe/Madrid) · Շոտլանդիայի Պ
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20191102-hamilton-academical-ross-county-fc@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20191102T150000Z
 DTEND:20191102T164500Z
 SUMMARY:Hamilton Academical 2-2 Ross County FC
@@ -823,7 +1323,7 @@ DESCRIPTION:Շոտլանդիայի Պրեմիերշիփ
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20191109-kilmarnock-hamilton-academical-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20191109
 DTEND;VALUE=DATE:20191110
 SUMMARY:HAMILTON | Պրեմիերշիփ | Տ13 | ✈️ | Kilmarnock 🇬
@@ -833,7 +1333,7 @@ DESCRIPTION:Սկիզբ: 16:00 (Europe/Madrid) · Շոտլանդիայի Պ
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20191109-kilmarnock-hamilton-academical@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20191109T150000Z
 DTEND:20191109T164500Z
 SUMMARY:Kilmarnock 2-2 Hamilton Academical
@@ -842,7 +1342,7 @@ LOCATION:Rugby Park\, Kilmarnock
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20191124-hamilton-academical-rangers-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20191124
 DTEND;VALUE=DATE:20191125
 SUMMARY:HAMILTON | Պրեմիերշիփ | Տ14 | 🏟️ | Rangers 🇬🇧
@@ -851,7 +1351,7 @@ DESCRIPTION:Սկիզբ: 13:15 (Europe/Madrid) · Շոտլանդիայի Պ
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20191124-hamilton-academical-rangers@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20191124T121500Z
 DTEND:20191124T140000Z
 SUMMARY:Hamilton Academical 1-3 Rangers
@@ -859,7 +1359,7 @@ DESCRIPTION:Շոտլանդիայի Պրեմիերշիփ
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20191130-livingston-fc-hamilton-academical-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20191130
 DTEND;VALUE=DATE:20191201
 SUMMARY:HAMILTON | Պրեմիերշիփ | Տ15 | ✈️ | Livingston FC 
@@ -869,7 +1369,7 @@ DESCRIPTION:Սկիզբ: 16:00 (Europe/Madrid) · Շոտլանդիայի Պ
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20191130-livingston-fc-hamilton-academical@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20191130T150000Z
 DTEND:20191130T164500Z
 SUMMARY:Livingston FC 0-0 Hamilton Academical
@@ -877,7 +1377,7 @@ DESCRIPTION:Շոտլանդիայի Պրեմիերշիփ
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20191204-celtic-hamilton-academical-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20191204
 DTEND;VALUE=DATE:20191205
 SUMMARY:HAMILTON | Պրեմիերշիփ | Տ16 | ✈️ | Celtic 🇬🇧
@@ -886,7 +1386,7 @@ DESCRIPTION:Սկիզբ: 20:45 (Europe/Madrid) · Շոտլանդիայի Պ
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20191204-celtic-hamilton-academical@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20191204T194500Z
 DTEND:20191204T213000Z
 SUMMARY:Celtic 2-1 Hamilton Academical
@@ -895,7 +1395,7 @@ LOCATION:Celtic Park\, Glasgow
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20191207-hamilton-academical-st-mirren-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20191207
 DTEND;VALUE=DATE:20191208
 SUMMARY:HAMILTON | Պրեմիերշիփ | Տ17 | 🏟️ | St Mirren 🇬
@@ -905,7 +1405,7 @@ DESCRIPTION:Սկիզբ: 16:00 (Europe/Madrid) · Շոտլանդիայի Պ
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20191207-hamilton-academical-st-mirren@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20191207T150000Z
 DTEND:20191207T164500Z
 SUMMARY:Hamilton Academical 0-1 St Mirren
@@ -913,7 +1413,7 @@ DESCRIPTION:Շոտլանդիայի Պրեմիերշիփ
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20191214-aberdeen-hamilton-academical-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20191214
 DTEND;VALUE=DATE:20191215
 SUMMARY:HAMILTON | Պրեմիերշիփ | Տ18 | ✈️ | Aberdeen 🇬🇧
@@ -922,7 +1422,7 @@ DESCRIPTION:Սկիզբ: 16:00 (Europe/Madrid) · Շոտլանդիայի Պ
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20191214-aberdeen-hamilton-academical@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20191214T150000Z
 DTEND:20191214T164500Z
 SUMMARY:Aberdeen 1-0 Hamilton Academical
@@ -931,7 +1431,7 @@ LOCATION:Pittodrie Stadium\, Aberdeen
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20191221-hamilton-academical-heart-of-midlothian-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20191221
 DTEND;VALUE=DATE:20191222
 SUMMARY:HAMILTON | Պրեմիերշիփ | Տ19 | 🏟️ | Heart of Midloth
@@ -941,7 +1441,7 @@ DESCRIPTION:Սկիզբ: 16:00 (Europe/Madrid) · Շոտլանդիայի Պ
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20191221-hamilton-academical-heart-of-midlothian@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20191221T150000Z
 DTEND:20191221T164500Z
 SUMMARY:Hamilton Academical 2-1 Heart of Midlothian
@@ -949,7 +1449,7 @@ DESCRIPTION:Շոտլանդիայի Պրեմիերշիփ
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20191226-hamilton-academical-st-johnstone-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20191226
 DTEND;VALUE=DATE:20191227
 SUMMARY:HAMILTON | Պրեմիերշիփ | Տ20 | 🏟️ | St Johnstone 
@@ -959,7 +1459,7 @@ DESCRIPTION:Սկիզբ: 16:00 (Europe/Madrid) · Շոտլանդիայի Պ
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20191226-hamilton-academical-st-johnstone@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20191226T150000Z
 DTEND:20191226T164500Z
 SUMMARY:Hamilton Academical 0-1 St Johnstone
@@ -967,7 +1467,7 @@ DESCRIPTION:Շոտլանդիայի Պրեմիերշիփ
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20191229-motherwell-hamilton-academical-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20191229
 DTEND;VALUE=DATE:20191230
 SUMMARY:HAMILTON | Պրեմիերշիփ | Տ21 | ✈️ | Motherwell 🇬
@@ -977,7 +1477,7 @@ DESCRIPTION:Սկիզբ: 16:00 (Europe/Madrid) · Շոտլանդիայի Պ
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20191229-motherwell-hamilton-academical@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20191229T150000Z
 DTEND:20191229T164500Z
 SUMMARY:Motherwell 1-2 Hamilton Academical
@@ -985,8 +1485,27 @@ DESCRIPTION:Շոտլանդիայի Պրեմիերշիփ
 LOCATION:Fir Park\, Motherwell
 END:VEVENT
 BEGIN:VEVENT
+UID:scottishcup-20200118-hamilton-academical-edinburgh-city-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20200118
+DTEND;VALUE=DATE:20200119
+SUMMARY:HAMILTON | Շոտլանդիայի գավաթ | Չորրորդ փո
+ ւլ | 🏟️ | Edinburgh City 🇬🇧
+DESCRIPTION:Սկիզբ: 16:00 (Europe/Madrid) · Շոտլանդիայի գ
+ ավաթ\nՄարզադաշտ: New Douglas Park\, Hamilton
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20200118-hamilton-academical-edinburgh-city@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20200118T150000Z
+DTEND:20200118T164500Z
+SUMMARY:Hamilton Academical 5-0 Edinburgh City
+DESCRIPTION:Շոտլանդիայի գավաթ
+LOCATION:New Douglas Park\, Hamilton
+END:VEVENT
+BEGIN:VEVENT
 UID:scotprem-20200122-hibernian-hamilton-academical-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20200122
 DTEND;VALUE=DATE:20200123
 SUMMARY:HAMILTON | Պրեմիերշիփ | Տ22 | ✈️ | Hibernian 🇬
@@ -996,7 +1515,7 @@ DESCRIPTION:Սկիզբ: 20:45 (Europe/Madrid) · Շոտլանդիայի Պ
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20200122-hibernian-hamilton-academical@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20200122T194500Z
 DTEND:20200122T213000Z
 SUMMARY:Hibernian 2-1 Hamilton Academical
@@ -1005,7 +1524,7 @@ LOCATION:Easter Road\, Edinburgh
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20200125-hamilton-academical-livingston-fc-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20200125
 DTEND;VALUE=DATE:20200126
 SUMMARY:HAMILTON | Պրեմիերշիփ | Տ23 | 🏟️ | Livingston FC 
@@ -1015,7 +1534,7 @@ DESCRIPTION:Սկիզբ: 16:00 (Europe/Madrid) · Շոտլանդիայի Պ
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20200125-hamilton-academical-livingston-fc@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20200125T150000Z
 DTEND:20200125T164500Z
 SUMMARY:Hamilton Academical 2-4 Livingston FC
@@ -1023,7 +1542,7 @@ DESCRIPTION:Շոտլանդիայի Պրեմիերշիփ
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20200202-hamilton-academical-celtic-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20200202
 DTEND;VALUE=DATE:20200203
 SUMMARY:HAMILTON | Պրեմիերշիփ | Տ24 | 🏟️ | Celtic 🇬🇧
@@ -1032,7 +1551,7 @@ DESCRIPTION:Սկիզբ: 13:30 (Europe/Madrid) · Շոտլանդիայի Պ
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20200202-hamilton-academical-celtic@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20200202T123000Z
 DTEND:20200202T141500Z
 SUMMARY:Hamilton Academical 1-4 Celtic
@@ -1040,7 +1559,7 @@ DESCRIPTION:Շոտլանդիայի Պրեմիերշիփ
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20200205-st-mirren-hamilton-academical-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20200205
 DTEND;VALUE=DATE:20200206
 SUMMARY:HAMILTON | Պրեմիերշիփ | Տ25 | ✈️ | St Mirren 🇬
@@ -1050,7 +1569,7 @@ DESCRIPTION:Սկիզբ: 20:45 (Europe/Madrid) · Շոտլանդիայի Պ
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20200205-st-mirren-hamilton-academical@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20200205T194500Z
 DTEND:20200205T213000Z
 SUMMARY:St Mirren 1-1 Hamilton Academical
@@ -1058,8 +1577,27 @@ DESCRIPTION:Շոտլանդիայի Պրեմիերշիփ
 LOCATION:St. Mirren Park\, Renfrewshire
 END:VEVENT
 BEGIN:VEVENT
+UID:scottishcup-20200208-hamilton-academical-rangers-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20200208
+DTEND;VALUE=DATE:20200209
+SUMMARY:HAMILTON | Շոտլանդիայի գավաթ | Հինգերորդ 
+ փուլ | 🏟️ | Rangers 🇬🇧
+DESCRIPTION:Սկիզբ: 13:31 (Europe/Madrid) · Շոտլանդիայի գ
+ ավաթ\nՄարզադաշտ: New Douglas Park\, Hamilton
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20200208-hamilton-academical-rangers@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20200208T123100Z
+DTEND:20200208T141600Z
+SUMMARY:Hamilton Academical 1-4 Rangers
+DESCRIPTION:Շոտլանդիայի գավաթ
+LOCATION:New Douglas Park\, Hamilton
+END:VEVENT
+BEGIN:VEVENT
 UID:scotprem-20200211-hamilton-academical-aberdeen-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20200211
 DTEND;VALUE=DATE:20200212
 SUMMARY:HAMILTON | Պրեմիերշիփ | Տ26 | 🏟️ | Aberdeen 🇬
@@ -1069,7 +1607,7 @@ DESCRIPTION:Սկիզբ: 20:45 (Europe/Madrid) · Շոտլանդիայի Պ
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20200211-hamilton-academical-aberdeen@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20200211T194500Z
 DTEND:20200211T213000Z
 SUMMARY:Hamilton Academical 1-3 Aberdeen
@@ -1077,7 +1615,7 @@ DESCRIPTION:Շոտլանդիայի Պրեմիերշիփ
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20200215-heart-of-midlothian-hamilton-academical-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20200215
 DTEND;VALUE=DATE:20200216
 SUMMARY:HAMILTON | Պրեմիերշիփ | Տ27 | ✈️ | Heart of Midlothi
@@ -1087,7 +1625,7 @@ DESCRIPTION:Սկիզբ: 16:00 (Europe/Madrid) · Շոտլանդիայի Պ
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20200215-heart-of-midlothian-hamilton-academical@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20200215T150000Z
 DTEND:20200215T164500Z
 SUMMARY:Heart of Midlothian 2-2 Hamilton Academical
@@ -1096,7 +1634,7 @@ LOCATION:Tynecastle Park\, Edinburgh
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20200222-hamilton-academical-motherwell-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20200222
 DTEND;VALUE=DATE:20200223
 SUMMARY:HAMILTON | Պրեմիերշիփ | Տ28 | 🏟️ | Motherwell 🇬
@@ -1106,7 +1644,7 @@ DESCRIPTION:Սկիզբ: 16:00 (Europe/Madrid) · Շոտլանդիայի Պ
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20200222-hamilton-academical-motherwell@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20200222T150000Z
 DTEND:20200222T164500Z
 SUMMARY:Hamilton Academical 0-0 Motherwell
@@ -1114,7 +1652,7 @@ DESCRIPTION:Շոտլանդիայի Պրեմիերշիփ
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20200304-rangers-hamilton-academical-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20200304
 DTEND;VALUE=DATE:20200305
 SUMMARY:HAMILTON | Պրեմիերշիփ | Տ29 | ✈️ | Rangers 🇬🇧
@@ -1123,7 +1661,7 @@ DESCRIPTION:Սկիզբ: 20:45 (Europe/Madrid) · Շոտլանդիայի Պ
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20200304-rangers-hamilton-academical@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20200304T194500Z
 DTEND:20200304T213000Z
 SUMMARY:Rangers 0-1 Hamilton Academical
@@ -1132,7 +1670,7 @@ LOCATION:Ibrox Stadium\, Glasgow
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20200307-hamilton-academical-kilmarnock-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20200307
 DTEND;VALUE=DATE:20200308
 SUMMARY:HAMILTON | Պրեմիերշիփ | Տ30 | 🏟️ | Kilmarnock 🇬
@@ -1142,7 +1680,7 @@ DESCRIPTION:Սկիզբ: 16:00 (Europe/Madrid) · Շոտլանդիայի Պ
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20200307-hamilton-academical-kilmarnock@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20200307T150000Z
 DTEND:20200307T164500Z
 SUMMARY:Hamilton Academical 1-0 Kilmarnock
@@ -1150,7 +1688,7 @@ DESCRIPTION:Շոտլանդիայի Պրեմիերշիփ
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20200802-celtic-hamilton-academical-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20200802
 DTEND;VALUE=DATE:20200803
 SUMMARY:HAMILTON | Պրեմիերշիփ | Տ1 | ✈️ | Celtic 🇬🇧
@@ -1159,7 +1697,7 @@ DESCRIPTION:Սկիզբ: 17:30 (Europe/Madrid) · Շոտլանդիայի Պ
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20200802-celtic-hamilton-academical@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20200802T153000Z
 DTEND:20200802T171500Z
 SUMMARY:Celtic 5-1 Hamilton Academical
@@ -1168,7 +1706,7 @@ LOCATION:Celtic Park\, Glasgow
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20200808-hamilton-academical-ross-county-fc-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20200808
 DTEND;VALUE=DATE:20200809
 SUMMARY:HAMILTON | Պրեմիերշիփ | Տ2 | 🏟️ | Ross County FC 
@@ -1178,7 +1716,7 @@ DESCRIPTION:Սկիզբ: 16:00 (Europe/Madrid) · Շոտլանդիայի Պ
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20200808-hamilton-academical-ross-county-fc@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20200808T140000Z
 DTEND:20200808T154500Z
 SUMMARY:Hamilton Academical 0-1 Ross County FC
@@ -1186,7 +1724,7 @@ DESCRIPTION:Շոտլանդիայի Պրեմիերշիփ
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20200815-hamilton-academical-st-mirren-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20200815
 DTEND;VALUE=DATE:20200816
 SUMMARY:HAMILTON | Պրեմիերշիփ | Տ4 | 🏟️ | St Mirren 🇬
@@ -1196,7 +1734,7 @@ DESCRIPTION:Սկիզբ: 16:00 (Europe/Madrid) · Շոտլանդիայի Պ
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20200815-hamilton-academical-st-mirren@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20200815T140000Z
 DTEND:20200815T154500Z
 SUMMARY:Hamilton Academical 0-1 St Mirren
@@ -1204,7 +1742,7 @@ DESCRIPTION:Շոտլանդիայի Պրեմիերշիփ
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20200822-motherwell-hamilton-academical-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20200822
 DTEND;VALUE=DATE:20200823
 SUMMARY:HAMILTON | Պրեմիերշիփ | Տ5 | ✈️ | Motherwell 🇬
@@ -1214,7 +1752,7 @@ DESCRIPTION:Սկիզբ: 16:00 (Europe/Madrid) · Շոտլանդիայի Պ
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20200822-motherwell-hamilton-academical@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20200822T140000Z
 DTEND:20200822T154500Z
 SUMMARY:Motherwell 0-1 Hamilton Academical
@@ -1223,7 +1761,7 @@ LOCATION:Fir Park\, Motherwell
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20200829-hamilton-academical-rangers-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20200829
 DTEND;VALUE=DATE:20200830
 SUMMARY:HAMILTON | Պրեմիերշիփ | Տ6 | 🏟️ | Rangers 🇬🇧
@@ -1232,7 +1770,7 @@ DESCRIPTION:Սկիզբ: 18:30 (Europe/Madrid) · Շոտլանդիայի Պ
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20200829-hamilton-academical-rangers@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20200829T163000Z
 DTEND:20200829T181500Z
 SUMMARY:Hamilton Academical 0-2 Rangers
@@ -1240,7 +1778,7 @@ DESCRIPTION:Շոտլանդիայի Պրեմիերշիփ
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20200912-livingston-fc-hamilton-academical-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20200912
 DTEND;VALUE=DATE:20200913
 SUMMARY:HAMILTON | Պրեմիերշիփ | Տ7 | ✈️ | Livingston FC 🇬
@@ -1250,7 +1788,7 @@ DESCRIPTION:Սկիզբ: 16:00 (Europe/Madrid) · Շոտլանդիայի Պ
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20200912-livingston-fc-hamilton-academical@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20200912T140000Z
 DTEND:20200912T154500Z
 SUMMARY:Livingston FC 1-2 Hamilton Academical
@@ -1258,7 +1796,7 @@ DESCRIPTION:Շոտլանդիայի Պրեմիերշիփ
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20200919-kilmarnock-hamilton-academical-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20200919
 DTEND;VALUE=DATE:20200920
 SUMMARY:HAMILTON | Պրեմիերշիփ | Տ8 | ✈️ | Kilmarnock 🇬
@@ -1268,7 +1806,7 @@ DESCRIPTION:Սկիզբ: 16:00 (Europe/Madrid) · Շոտլանդիայի Պ
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20200919-kilmarnock-hamilton-academical@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20200919T140000Z
 DTEND:20200919T154500Z
 SUMMARY:Kilmarnock 2-1 Hamilton Academical
@@ -1277,7 +1815,7 @@ LOCATION:Rugby Park\, Kilmarnock
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20200926-hamilton-academical-dundee-united-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20200926
 DTEND;VALUE=DATE:20200927
 SUMMARY:HAMILTON | Պրեմիերշիփ | Տ9 | 🏟️ | Dundee United 
@@ -1287,7 +1825,7 @@ DESCRIPTION:Սկիզբ: 16:00 (Europe/Madrid) · Շոտլանդիայի Պ
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20200926-hamilton-academical-dundee-united@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20200926T140000Z
 DTEND:20200926T154500Z
 SUMMARY:Hamilton Academical 1-1 Dundee United
@@ -1295,7 +1833,7 @@ DESCRIPTION:Շոտլանդիայի Պրեմիերշիփ
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20201002-hibernian-hamilton-academical-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20201002
 DTEND;VALUE=DATE:20201003
 SUMMARY:HAMILTON | Պրեմիերշիփ | Տ10 | ✈️ | Hibernian 🇬
@@ -1305,7 +1843,7 @@ DESCRIPTION:Սկիզբ: 20:45 (Europe/Madrid) · Շոտլանդիայի Պ
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20201002-hibernian-hamilton-academical@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20201002T184500Z
 DTEND:20201002T203000Z
 SUMMARY:Hibernian 3-2 Hamilton Academical
@@ -1314,7 +1852,7 @@ LOCATION:Easter Road\, Edinburgh
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20201017-hamilton-academical-st-johnstone-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20201017
 DTEND;VALUE=DATE:20201018
 SUMMARY:HAMILTON | Պրեմիերշիփ | Տ11 | 🏟️ | St Johnstone 
@@ -1324,7 +1862,7 @@ DESCRIPTION:Սկիզբ: 16:00 (Europe/Madrid) · Շոտլանդիայի Պ
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20201017-hamilton-academical-st-johnstone@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20201017T140000Z
 DTEND:20201017T154500Z
 SUMMARY:Hamilton Academical 3-5 St Johnstone
@@ -1332,7 +1870,7 @@ DESCRIPTION:Շոտլանդիայի Պրեմիերշիփ
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20201020-aberdeen-hamilton-academical-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20201020
 DTEND;VALUE=DATE:20201021
 SUMMARY:HAMILTON | Պրեմիերշիփ | Տ3 | ✈️ | Aberdeen 🇬🇧
@@ -1341,7 +1879,7 @@ DESCRIPTION:Սկիզբ: 20:00 (Europe/Madrid) · Շոտլանդիայի Պ
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20201020-aberdeen-hamilton-academical@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20201020T180000Z
 DTEND:20201020T194500Z
 SUMMARY:Aberdeen 4-2 Hamilton Academical
@@ -1350,7 +1888,7 @@ LOCATION:Pittodrie Stadium\, Aberdeen
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20201108-rangers-hamilton-academical-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20201108
 DTEND;VALUE=DATE:20201109
 SUMMARY:HAMILTON | Պրեմիերշիփ | Տ14 | ✈️ | Rangers 🇬🇧
@@ -1359,7 +1897,7 @@ DESCRIPTION:Սկիզբ: 16:00 (Europe/Madrid) · Շոտլանդիայի Պ
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20201108-rangers-hamilton-academical@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20201108T150000Z
 DTEND:20201108T164500Z
 SUMMARY:Rangers 8-0 Hamilton Academical
@@ -1368,7 +1906,7 @@ LOCATION:Ibrox Stadium\, Glasgow
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20201121-dundee-united-hamilton-academical-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20201121
 DTEND;VALUE=DATE:20201122
 SUMMARY:HAMILTON | Պրեմիերշիփ | Տ15 | ✈️ | Dundee United 
@@ -1378,7 +1916,7 @@ DESCRIPTION:Սկիզբ: 16:00 (Europe/Madrid) · Շոտլանդիայի Պ
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20201121-dundee-united-hamilton-academical@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20201121T150000Z
 DTEND:20201121T164500Z
 SUMMARY:Dundee United 2-1 Hamilton Academical
@@ -1387,7 +1925,7 @@ LOCATION:Tannadice Park\, Dundee
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20201125-hamilton-academical-aberdeen-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20201125
 DTEND;VALUE=DATE:20201126
 SUMMARY:HAMILTON | Պրեմիերշիփ | Տ13 | 🏟️ | Aberdeen 🇬
@@ -1397,7 +1935,7 @@ DESCRIPTION:Սկիզբ: 20:00 (Europe/Madrid) · Շոտլանդիայի Պ
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20201125-hamilton-academical-aberdeen@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20201125T190000Z
 DTEND:20201125T204500Z
 SUMMARY:Hamilton Academical 1-1 Aberdeen
@@ -1405,7 +1943,7 @@ DESCRIPTION:Շոտլանդիայի Պրեմիերշիփ
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20201205-hamilton-academical-kilmarnock-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20201205
 DTEND;VALUE=DATE:20201206
 SUMMARY:HAMILTON | Պրեմիերշիփ | Տ16 | 🏟️ | Kilmarnock 🇬
@@ -1415,7 +1953,7 @@ DESCRIPTION:Սկիզբ: 16:00 (Europe/Madrid) · Շոտլանդիայի Պ
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20201205-hamilton-academical-kilmarnock@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20201205T150000Z
 DTEND:20201205T164500Z
 SUMMARY:Hamilton Academical 1-0 Kilmarnock
@@ -1423,7 +1961,7 @@ DESCRIPTION:Շոտլանդիայի Պրեմիերշիփ
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20201212-hamilton-academical-hibernian-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20201212
 DTEND;VALUE=DATE:20201213
 SUMMARY:HAMILTON | Պրեմիերշիփ | Տ17 | 🏟️ | Hibernian 🇬
@@ -1433,7 +1971,7 @@ DESCRIPTION:Սկիզբ: 16:00 (Europe/Madrid) · Շոտլանդիայի Պ
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20201212-hamilton-academical-hibernian@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20201212T150000Z
 DTEND:20201212T164500Z
 SUMMARY:Hamilton Academical 0-4 Hibernian
@@ -1441,7 +1979,7 @@ DESCRIPTION:Շոտլանդիայի Պրեմիերշիփ
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20201219-ross-county-fc-hamilton-academical-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20201219
 DTEND;VALUE=DATE:20201220
 SUMMARY:HAMILTON | Պրեմիերշիփ | Տ18 | ✈️ | Ross County FC 
@@ -1451,7 +1989,7 @@ DESCRIPTION:Սկիզբ: 16:00 (Europe/Madrid) · Շոտլանդիայի Պ
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20201219-ross-county-fc-hamilton-academical@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20201219T150000Z
 DTEND:20201219T164500Z
 SUMMARY:Ross County FC 0-2 Hamilton Academical
@@ -1459,7 +1997,7 @@ DESCRIPTION:Շոտլանդիայի Պրեմիերշիփ
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20201223-hamilton-academical-livingston-fc-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20201223
 DTEND;VALUE=DATE:20201224
 SUMMARY:HAMILTON | Պրեմիերշիփ | Տ19 | 🏟️ | Livingston FC 
@@ -1469,7 +2007,7 @@ DESCRIPTION:Սկիզբ: 19:00 (Europe/Madrid) · Շոտլանդիայի Պ
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20201223-hamilton-academical-livingston-fc@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20201223T180000Z
 DTEND:20201223T194500Z
 SUMMARY:Hamilton Academical 0-2 Livingston FC
@@ -1477,7 +2015,7 @@ DESCRIPTION:Շոտլանդիայի Պրեմիերշիփ
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20201226-hamilton-academical-celtic-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20201226
 DTEND;VALUE=DATE:20201227
 SUMMARY:HAMILTON | Պրեմիերշիփ | Տ20 | 🏟️ | Celtic 🇬🇧
@@ -1486,7 +2024,7 @@ DESCRIPTION:Սկիզբ: 16:00 (Europe/Madrid) · Շոտլանդիայի Պ
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20201226-hamilton-academical-celtic@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20201226T150000Z
 DTEND:20201226T164500Z
 SUMMARY:Hamilton Academical 0-3 Celtic
@@ -1494,7 +2032,7 @@ DESCRIPTION:Շոտլանդիայի Պրեմիերշիփ
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20201230-st-johnstone-hamilton-academical-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20201230
 DTEND;VALUE=DATE:20201231
 SUMMARY:HAMILTON | Պրեմիերշիփ | Տ21 | ✈️ | St Johnstone 🇬
@@ -1504,7 +2042,7 @@ DESCRIPTION:Սկիզբ: 16:00 (Europe/Madrid) · Շոտլանդիայի Պ
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20201230-st-johnstone-hamilton-academical@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20201230T150000Z
 DTEND:20201230T164500Z
 SUMMARY:St Johnstone 0-0 Hamilton Academical
@@ -1513,7 +2051,7 @@ LOCATION:McDiarmid Park\, Perth and Kinross
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20210102-hamilton-academical-motherwell-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20210102
 DTEND;VALUE=DATE:20210103
 SUMMARY:HAMILTON | Պրեմիերշիփ | Տ22 | 🏟️ | Motherwell 🇬
@@ -1523,7 +2061,7 @@ DESCRIPTION:Սկիզբ: 16:00 (Europe/Madrid) · Շոտլանդիայի Պ
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20210102-hamilton-academical-motherwell@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20210102T150000Z
 DTEND:20210102T164500Z
 SUMMARY:Hamilton Academical 3-0 Motherwell
@@ -1531,7 +2069,7 @@ DESCRIPTION:Շոտլանդիայի Պրեմիերշիփ
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20210109-kilmarnock-hamilton-academical-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20210109
 DTEND;VALUE=DATE:20210110
 SUMMARY:HAMILTON | Պրեմիերշիփ | Տ23 | ✈️ | Kilmarnock 🇬
@@ -1541,7 +2079,7 @@ DESCRIPTION:Սկիզբ: 16:00 (Europe/Madrid) · Շոտլանդիայի Պ
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20210109-kilmarnock-hamilton-academical@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20210109T150000Z
 DTEND:20210109T164500Z
 SUMMARY:Kilmarnock 2-0 Hamilton Academical
@@ -1550,7 +2088,7 @@ LOCATION:Rugby Park\, Kilmarnock
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20210116-hamilton-academical-dundee-united-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20210116
 DTEND;VALUE=DATE:20210117
 SUMMARY:HAMILTON | Պրեմիերշիփ | Տ24 | 🏟️ | Dundee United 
@@ -1560,7 +2098,7 @@ DESCRIPTION:Սկիզբ: 16:00 (Europe/Madrid) · Շոտլանդիայի Պ
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20210116-hamilton-academical-dundee-united@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20210116T150000Z
 DTEND:20210116T164500Z
 SUMMARY:Hamilton Academical 0-0 Dundee United
@@ -1568,7 +2106,7 @@ DESCRIPTION:Շոտլանդիայի Պրեմիերշիփ
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20210127-celtic-hamilton-academical-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20210127
 DTEND;VALUE=DATE:20210128
 SUMMARY:HAMILTON | Պրեմիերշիփ | Տ26 | ✈️ | Celtic 🇬🇧
@@ -1577,7 +2115,7 @@ DESCRIPTION:Սկիզբ: 20:45 (Europe/Madrid) · Շոտլանդիայի Պ
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20210127-celtic-hamilton-academical@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20210127T194500Z
 DTEND:20210127T213000Z
 SUMMARY:Celtic 2-0 Hamilton Academical
@@ -1586,7 +2124,7 @@ LOCATION:Celtic Park\, Glasgow
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20210203-hamilton-academical-ross-county-fc-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20210203
 DTEND;VALUE=DATE:20210204
 SUMMARY:HAMILTON | Պրեմիերշիփ | Տ27 | 🏟️ | Ross County FC 
@@ -1596,7 +2134,7 @@ DESCRIPTION:Սկիզբ: 19:00 (Europe/Madrid) · Շոտլանդիայի Պ
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20210203-hamilton-academical-ross-county-fc@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20210203T180000Z
 DTEND:20210203T194500Z
 SUMMARY:Hamilton Academical 1-2 Ross County FC
@@ -1604,7 +2142,7 @@ DESCRIPTION:Շոտլանդիայի Պրեմիերշիփ
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20210207-hamilton-academical-rangers-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20210207
 DTEND;VALUE=DATE:20210208
 SUMMARY:HAMILTON | Պրեմիերշիփ | Տ28 | 🏟️ | Rangers 🇬🇧
@@ -1613,7 +2151,7 @@ DESCRIPTION:Սկիզբ: 13:00 (Europe/Madrid) · Շոտլանդիայի Պ
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20210207-hamilton-academical-rangers@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20210207T120000Z
 DTEND:20210207T134500Z
 SUMMARY:Hamilton Academical 1-1 Rangers
@@ -1621,7 +2159,7 @@ DESCRIPTION:Շոտլանդիայի Պրեմիերշիփ
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20210213-motherwell-hamilton-academical-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20210213
 DTEND;VALUE=DATE:20210214
 SUMMARY:HAMILTON | Պրեմիերշիփ | Տ29 | ✈️ | Motherwell 🇬
@@ -1631,7 +2169,7 @@ DESCRIPTION:Սկիզբ: 16:00 (Europe/Madrid) · Շոտլանդիայի Պ
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20210213-motherwell-hamilton-academical@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20210213T150000Z
 DTEND:20210213T164500Z
 SUMMARY:Motherwell 1-4 Hamilton Academical
@@ -1640,7 +2178,7 @@ LOCATION:Fir Park\, Motherwell
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20210217-st-mirren-hamilton-academical-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20210217
 DTEND;VALUE=DATE:20210218
 SUMMARY:HAMILTON | Պրեմիերշիփ | Տ12 | ✈️ | St Mirren 🇬
@@ -1650,7 +2188,7 @@ DESCRIPTION:Սկիզբ: 19:00 (Europe/Madrid) · Շոտլանդիայի Պ
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20210217-st-mirren-hamilton-academical@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20210217T180000Z
 DTEND:20210217T194500Z
 SUMMARY:St Mirren 1-1 Hamilton Academical
@@ -1659,7 +2197,7 @@ LOCATION:St. Mirren Park\, Renfrewshire
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20210220-hibernian-hamilton-academical-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20210220
 DTEND;VALUE=DATE:20210221
 SUMMARY:HAMILTON | Պրեմիերշիփ | Տ33 | ✈️ | Hibernian 🇬
@@ -1669,7 +2207,7 @@ DESCRIPTION:Սկիզբ: 16:00 (Europe/Madrid) · Շոտլանդիայի Պ
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20210220-hibernian-hamilton-academical@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20210220T150000Z
 DTEND:20210220T164500Z
 SUMMARY:Hibernian 2-0 Hamilton Academical
@@ -1678,7 +2216,7 @@ LOCATION:Easter Road\, Edinburgh
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20210303-hamilton-academical-st-johnstone-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20210303
 DTEND;VALUE=DATE:20210304
 SUMMARY:HAMILTON | Պրեմիերշիփ | Տ30 | 🏟️ | St Johnstone 
@@ -1688,7 +2226,7 @@ DESCRIPTION:Սկիզբ: 19:00 (Europe/Madrid) · Շոտլանդիայի Պ
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20210303-hamilton-academical-st-johnstone@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20210303T180000Z
 DTEND:20210303T194500Z
 SUMMARY:Hamilton Academical 1-1 St Johnstone
@@ -1696,7 +2234,7 @@ DESCRIPTION:Շոտլանդիայի Պրեմիերշիփ
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20210306-aberdeen-hamilton-academical-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20210306
 DTEND;VALUE=DATE:20210307
 SUMMARY:HAMILTON | Պրեմիերշիփ | Տ31 | ✈️ | Aberdeen 🇬🇧
@@ -1705,7 +2243,7 @@ DESCRIPTION:Սկիզբ: 16:00 (Europe/Madrid) · Շոտլանդիայի Պ
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20210306-aberdeen-hamilton-academical@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20210306T150000Z
 DTEND:20210306T164500Z
 SUMMARY:Aberdeen 0-0 Hamilton Academical
@@ -1714,7 +2252,7 @@ LOCATION:Pittodrie Stadium\, Aberdeen
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20210313-livingston-fc-hamilton-academical-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20210313
 DTEND;VALUE=DATE:20210314
 SUMMARY:HAMILTON | Պրեմիերշիփ | Տ25 | ✈️ | Livingston FC 
@@ -1724,7 +2262,7 @@ DESCRIPTION:Սկիզբ: 16:00 (Europe/Madrid) · Շոտլանդիայի Պ
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20210313-livingston-fc-hamilton-academical@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20210313T150000Z
 DTEND:20210313T164500Z
 SUMMARY:Livingston FC 2-1 Hamilton Academical
@@ -1732,7 +2270,7 @@ DESCRIPTION:Շոտլանդիայի Պրեմիերշիփ
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20210320-hamilton-academical-st-mirren-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20210320
 DTEND;VALUE=DATE:20210321
 SUMMARY:HAMILTON | Պրեմիերշիփ | Տ32 | 🏟️ | St Mirren 🇬
@@ -1742,15 +2280,208 @@ DESCRIPTION:Սկիզբ: 16:00 (Europe/Madrid) · Շոտլանդիայի Պ
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20210320-hamilton-academical-st-mirren@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20210320T150000Z
 DTEND:20210320T164500Z
 SUMMARY:Hamilton Academical 1-1 St Mirren
 DESCRIPTION:Շոտլանդիայի Պրեմիերշիփ
 END:VEVENT
 BEGIN:VEVENT
+UID:scottishcup-20210403-hamilton-academical-st-mirren-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210403
+DTEND;VALUE=DATE:20210404
+SUMMARY:HAMILTON | Շոտլանդիայի գավաթ | Երրորդ փու
+ լ | 🏟️ | St Mirren 🇬🇧
+DESCRIPTION:Սկիզբ: 16:00 (Europe/Madrid) · Շոտլանդիայի գ
+ ավաթ\nՄարզադաշտ: New Douglas Park\, Hamilton
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20210403-hamilton-academical-st-mirren@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210403T140000Z
+DTEND:20210403T154500Z
+SUMMARY:Hamilton Academical 0-3 St Mirren
+DESCRIPTION:Շոտլանդիայի գավաթ
+LOCATION:New Douglas Park\, Hamilton
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20211127-auchinleck-talbot-hamilton-academical-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20211127
+DTEND;VALUE=DATE:20211128
+SUMMARY:HAMILTON | Շոտլանդիայի գավաթ | Երրորդ փու
+ լ | ✈️ | Auchinleck Talbot 🇬🇧
+DESCRIPTION:Սկիզբ: 16:00 (Europe/Madrid) · Շոտլանդիայի գ
+ ավաթ\nՄարզադաշտ: Beechwood Park\, Auchinleck
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20211127-auchinleck-talbot-hamilton-academical@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20211127T150000Z
+DTEND:20211127T164500Z
+SUMMARY:Auchinleck Talbot 1-0 Hamilton Academical
+DESCRIPTION:Շոտլանդիայի գավաթ
+LOCATION:Beechwood Park\, Auchinleck
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20221126-hamilton-academical-east-kilbride-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221126
+DTEND;VALUE=DATE:20221127
+SUMMARY:HAMILTON | Շոտլանդիայի գավաթ | Երրորդ փու
+ լ | 🏟️ | East Kilbride 🇬🇧
+DESCRIPTION:Սկիզբ: 15:30 (Europe/Madrid) · Շոտլանդիայի գ
+ ավաթ\nՄարզադաշտ: New Douglas Park\, Hamilton
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20221126-hamilton-academical-east-kilbride@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20221126T143000Z
+DTEND:20221126T161500Z
+SUMMARY:Hamilton Academical 4-0 East Kilbride
+DESCRIPTION:Շոտլանդիայի գավաթ
+LOCATION:New Douglas Park\, Hamilton
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20230121-hamilton-academical-ross-county-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230121
+DTEND;VALUE=DATE:20230122
+SUMMARY:HAMILTON | Շոտլանդիայի գավաթ | Չորրորդ փո
+ ւլ | 🏟️ | Ross County 🇬🇧
+DESCRIPTION:Սկիզբ: 16:00 (Europe/Madrid) · Շոտլանդիայի գ
+ ավաթ\nՄարզադաշտ: New Douglas Park\, Hamilton
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20230121-hamilton-academical-ross-county@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230121T150000Z
+DTEND:20230121T164500Z
+SUMMARY:Hamilton Academical 0-0 Ross County
+DESCRIPTION:Շոտլանդիայի գավաթ\nHamilton Academical won 5–
+ 3 on penalties.
+LOCATION:New Douglas Park\, Hamilton
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20230210-hamilton-academical-heart-of-midlothian-dia@sportc
+ al
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230210
+DTEND;VALUE=DATE:20230211
+SUMMARY:HAMILTON | Շոտլանդիայի գավաթ | Հինգերորդ 
+ փուլ | 🏟️ | Heart of Midlothian 🇬🇧
+DESCRIPTION:Սկիզբ: 20:45 (Europe/Madrid) · Շոտլանդիայի գ
+ ավաթ\nՄարզադաշտ: New Douglas Park\, Hamilton
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20230210-hamilton-academical-heart-of-midlothian@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230210T194500Z
+DTEND:20230210T213000Z
+SUMMARY:Hamilton Academical 0-2 Heart of Midlothian
+DESCRIPTION:Շոտլանդիայի գավաթ
+LOCATION:New Douglas Park\, Hamilton
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20231125-hamilton-academical-kelty-hearts-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231125
+DTEND;VALUE=DATE:20231126
+SUMMARY:HAMILTON | Շոտլանդիայի գավաթ | Երրորդ փու
+ լ | 🏟️ | Kelty Hearts 🇬🇧
+DESCRIPTION:Սկիզբ: 16:00 (Europe/Madrid) · Շոտլանդիայի գ
+ ավաթ\nՄարզադաշտ: New Douglas Park\, Hamilton
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20231125-hamilton-academical-kelty-hearts@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20231125T150000Z
+DTEND:20231125T164500Z
+SUMMARY:Hamilton Academical 0-2 Kelty Hearts
+DESCRIPTION:Շոտլանդիայի գավաթ
+LOCATION:New Douglas Park\, Hamilton
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20241130-banks-o-dee-hamilton-academical-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241130
+DTEND;VALUE=DATE:20241201
+SUMMARY:HAMILTON | Շոտլանդիայի գավաթ | Երրորդ փու
+ լ | ✈️ | Banks O' Dee 🇬🇧
+DESCRIPTION:Սկիզբ: 16:00 (Europe/Madrid) · Շոտլանդիայի գ
+ ավաթ\nՄարզադաշտ: Spain Park\, Aberdeen
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20241130-banks-o-dee-hamilton-academical@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20241130T150000Z
+DTEND:20241130T164500Z
+SUMMARY:Banks O' Dee 1-2 Hamilton Academical
+DESCRIPTION:Շոտլանդիայի գավաթ
+LOCATION:Spain Park\, Aberdeen
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20250118-hamilton-academical-musselburgh-athletic-dia@sport
+ cal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250118
+DTEND;VALUE=DATE:20250119
+SUMMARY:HAMILTON | Շոտլանդիայի գավաթ | Չորրորդ փո
+ ւլ | 🏟️ | Musselburgh Athletic 🇬🇧
+DESCRIPTION:Սկիզբ: 16:00 (Europe/Madrid) · Շոտլանդիայի գ
+ ավաթ\nՄարզադաշտ: New Douglas Park\, Hamilton
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20250118-hamilton-academical-musselburgh-athletic@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250118T150000Z
+DTEND:20250118T164500Z
+SUMMARY:Hamilton Academical 3-1 Musselburgh Athletic
+DESCRIPTION:Շոտլանդիայի գավաթ
+LOCATION:New Douglas Park\, Hamilton
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20250208-st-johnstone-hamilton-academical-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250208
+DTEND;VALUE=DATE:20250209
+SUMMARY:HAMILTON | Շոտլանդիայի գավաթ | Հինգերորդ 
+ փուլ | ✈️ | St Johnstone 🇬🇧
+DESCRIPTION:Սկիզբ: 16:00 (Europe/Madrid) · Շոտլանդիայի գ
+ ավաթ\nՄարզադաշտ: McDiarmid Park\, Perth
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20250208-st-johnstone-hamilton-academical@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250208T150000Z
+DTEND:20250208T164500Z
+SUMMARY:St Johnstone 1-0 Hamilton Academical
+DESCRIPTION:Շոտլանդիայի գավաթ
+LOCATION:McDiarmid Park\, Perth
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20251129-airdrieonians-hamilton-academical-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20251129
+DTEND;VALUE=DATE:20251130
+SUMMARY:HAMILTON | Շոտլանդիայի գավաթ | Երրորդ փու
+ լ | ✈️ | Airdrieonians 🇬🇧
+DESCRIPTION:Սկիզբ: 16:00 (Europe/Madrid) · Շոտլանդիայի գ
+ ավաթ\nՄարզադաշտ: Excelsior Stadium\, Airdrie
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20251129-airdrieonians-hamilton-academical@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20251129T150000Z
+DTEND:20251129T164500Z
+SUMMARY:Airdrieonians 4-0 Hamilton Academical
+DESCRIPTION:Շոտլանդիայի գավաթ
+LOCATION:Excelsior Stadium\, Airdrie
+END:VEVENT
+BEGIN:VEVENT
 UID:scottishcup-20261128-montrose-hamilton-academical-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
 SUMMARY:HAMILTON | Շոտլանդիայի գավաթ | Երրորդ փու
@@ -1760,7 +2491,7 @@ DESCRIPTION:Սկիզբ: 16:00 (Europe/Madrid) · Շոտլանդիայի գ
 END:VEVENT
 BEGIN:VEVENT
 UID:scottishcup-20261128-montrose-hamilton-academical@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261128T150000Z
 DTEND:20261128T164500Z
 SUMMARY:Montrose 2-3 Hamilton Academical
@@ -1769,7 +2500,7 @@ LOCATION:Links Park\, Montrose
 END:VEVENT
 BEGIN:VEVENT
 UID:scotleague1-20261212-peterhead-hamilton-academical-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:HAMILTON | League One | ✈️ | Peterhead 🇬🇧
@@ -1778,7 +2509,7 @@ DESCRIPTION:Շոտլանդիայի Լիգա Ուան\nՄարզադաշտ: B
 END:VEVENT
 BEGIN:VEVENT
 UID:scotleague1-20261212-peterhead-hamilton-academical@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:Peterhead 0-0 Hamilton Academical
@@ -1787,7 +2518,7 @@ LOCATION:Balmoor Stadium\, Peterhead
 END:VEVENT
 BEGIN:VEVENT
 UID:scotleague1-20261219-hamilton-academical-alloa-athletic-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:HAMILTON | League One | 🏟️ | Alloa Athletic 🇬🇧
@@ -1796,7 +2527,7 @@ DESCRIPTION:Ժամը սպասում է հաստատման · Շոտլանդ
 END:VEVENT
 BEGIN:VEVENT
 UID:scotleague1-20261219-hamilton-academical-alloa-athletic@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:Hamilton Academical - Alloa Athletic · TBD
@@ -1806,7 +2537,7 @@ LOCATION:New Douglas Park\, South Lanarkshire
 END:VEVENT
 BEGIN:VEVENT
 UID:scotleague1-20261226-hamilton-academical-airdrieonians-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:HAMILTON | League One | 🏟️ | Airdrieonians 🇬🇧
@@ -1815,7 +2546,7 @@ DESCRIPTION:Ժամը սպասում է հաստատման · Շոտլանդ
 END:VEVENT
 BEGIN:VEVENT
 UID:scotleague1-20261226-hamilton-academical-airdrieonians@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:Hamilton Academical - Airdrieonians · TBD
@@ -1825,7 +2556,7 @@ LOCATION:New Douglas Park\, South Lanarkshire
 END:VEVENT
 BEGIN:VEVENT
 UID:scotleague1-20270102-east-fife-hamilton-academical-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
 SUMMARY:HAMILTON | League One | ✈️ | East Fife 🇬🇧
@@ -1834,7 +2565,7 @@ DESCRIPTION:Ժամը սպասում է հաստատման · Շոտլանդ
 END:VEVENT
 BEGIN:VEVENT
 UID:scotleague1-20270102-east-fife-hamilton-academical@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
 SUMMARY:East Fife - Hamilton Academical · TBD
@@ -1845,7 +2576,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:scotleague1-20270109-hamilton-academical-queen-of-the-south-dia@sportca
  l
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:HAMILTON | League One | 🏟️ | Queen of the South 🇬🇧
@@ -1854,7 +2585,7 @@ DESCRIPTION:Ժամը սպասում է հաստատման · Շոտլանդ
 END:VEVENT
 BEGIN:VEVENT
 UID:scotleague1-20270109-hamilton-academical-queen-of-the-south@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:Hamilton Academical - Queen of the South · TBD
@@ -1864,7 +2595,7 @@ LOCATION:New Douglas Park\, South Lanarkshire
 END:VEVENT
 BEGIN:VEVENT
 UID:scottishcup-20270116-johnstone-burgh-hamilton-academical-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:HAMILTON | Շոտլանդիայի գավաթ | Չորրորդ փո
@@ -1874,7 +2605,7 @@ DESCRIPTION:Սկիզբ: 16:00 (Europe/Madrid) · Շոտլանդիայի գ
 END:VEVENT
 BEGIN:VEVENT
 UID:scottishcup-20270116-johnstone-burgh-hamilton-academical@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20270116T150000Z
 DTEND:20270116T164500Z
 SUMMARY:Johnstone Burgh - Hamilton Academical
@@ -1883,7 +2614,7 @@ LOCATION:James Y. Keanie Park\, Johnstone
 END:VEVENT
 BEGIN:VEVENT
 UID:scotleague1-20270123-montrose-hamilton-academical-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
 SUMMARY:HAMILTON | League One | ✈️ | Montrose 🇬🇧
@@ -1892,7 +2623,7 @@ DESCRIPTION:Ժամը սպասում է հաստատման · Շոտլանդ
 END:VEVENT
 BEGIN:VEVENT
 UID:scotleague1-20270123-montrose-hamilton-academical@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
 SUMMARY:Montrose - Hamilton Academical · TBD
@@ -1902,7 +2633,7 @@ LOCATION:Links Park\, Montrose
 END:VEVENT
 BEGIN:VEVENT
 UID:scotleague1-20270130-hamilton-academical-peterhead-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:HAMILTON | League One | 🏟️ | Peterhead 🇬🇧
@@ -1911,7 +2642,7 @@ DESCRIPTION:Ժամը սպասում է հաստատման · Շոտլանդ
 END:VEVENT
 BEGIN:VEVENT
 UID:scotleague1-20270130-hamilton-academical-peterhead@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:Hamilton Academical - Peterhead · TBD
@@ -1921,7 +2652,7 @@ LOCATION:New Douglas Park\, South Lanarkshire
 END:VEVENT
 BEGIN:VEVENT
 UID:scotleague1-20270213-east-kilbride-hamilton-academical-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 SUMMARY:HAMILTON | League One | ✈️ | East Kilbride 🇬🇧
@@ -1930,7 +2661,7 @@ DESCRIPTION:Ժամը սպասում է հաստատման · Շոտլանդ
 END:VEVENT
 BEGIN:VEVENT
 UID:scotleague1-20270213-east-kilbride-hamilton-academical@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 SUMMARY:East Kilbride - Hamilton Academical · TBD
@@ -1940,7 +2671,7 @@ LOCATION:K-Park Training Academy\, East Kilbride
 END:VEVENT
 BEGIN:VEVENT
 UID:scotleague1-20270220-hamilton-academical-cove-rangers-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:HAMILTON | League One | 🏟️ | Cove Rangers 🇬🇧
@@ -1949,7 +2680,7 @@ DESCRIPTION:Ժամը սպասում է հաստատման · Շոտլանդ
 END:VEVENT
 BEGIN:VEVENT
 UID:scotleague1-20270220-hamilton-academical-cove-rangers@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:Hamilton Academical - Cove Rangers · TBD
@@ -1959,7 +2690,7 @@ LOCATION:New Douglas Park\, South Lanarkshire
 END:VEVENT
 BEGIN:VEVENT
 UID:scotleague1-20270227-ross-county-hamilton-academical-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:HAMILTON | League One | ✈️ | Ross County 🇬🇧
@@ -1968,7 +2699,7 @@ DESCRIPTION:Ժամը սպասում է հաստատման · Շոտլանդ
 END:VEVENT
 BEGIN:VEVENT
 UID:scotleague1-20270227-ross-county-hamilton-academical@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:Ross County - Hamilton Academical · TBD
@@ -1978,7 +2709,7 @@ LOCATION:Victoria Park\, Dingwall
 END:VEVENT
 BEGIN:VEVENT
 UID:scotleague1-20270306-alloa-athletic-hamilton-academical-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20270307
 SUMMARY:HAMILTON | League One | ✈️ | Alloa Athletic 🇬🇧
@@ -1987,7 +2718,7 @@ DESCRIPTION:Ժամը սպասում է հաստատման · Շոտլանդ
 END:VEVENT
 BEGIN:VEVENT
 UID:scotleague1-20270306-alloa-athletic-hamilton-academical@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20270307
 SUMMARY:Alloa Athletic - Hamilton Academical · TBD
@@ -1997,7 +2728,7 @@ LOCATION:Recreation Park\, Alloa
 END:VEVENT
 BEGIN:VEVENT
 UID:scotleague1-20270313-hamilton-academical-montrose-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
 SUMMARY:HAMILTON | League One | 🏟️ | Montrose 🇬🇧
@@ -2006,7 +2737,7 @@ DESCRIPTION:Ժամը սպասում է հաստատման · Շոտլանդ
 END:VEVENT
 BEGIN:VEVENT
 UID:scotleague1-20270313-hamilton-academical-montrose@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
 SUMMARY:Hamilton Academical - Montrose · TBD
@@ -2016,7 +2747,7 @@ LOCATION:New Douglas Park\, South Lanarkshire
 END:VEVENT
 BEGIN:VEVENT
 UID:scotleague1-20270320-airdrieonians-hamilton-academical-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 SUMMARY:HAMILTON | League One | ✈️ | Airdrieonians 🇬🇧
@@ -2025,7 +2756,7 @@ DESCRIPTION:Ժամը սպասում է հաստատման · Շոտլանդ
 END:VEVENT
 BEGIN:VEVENT
 UID:scotleague1-20270320-airdrieonians-hamilton-academical@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 SUMMARY:Airdrieonians - Hamilton Academical · TBD
@@ -2035,7 +2766,7 @@ LOCATION:Excelsior Stadium\, North Lanarkshire
 END:VEVENT
 BEGIN:VEVENT
 UID:scotleague1-20270327-hamilton-academical-east-kilbride-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270327
 DTEND;VALUE=DATE:20270328
 SUMMARY:HAMILTON | League One | 🏟️ | East Kilbride 🇬🇧
@@ -2044,7 +2775,7 @@ DESCRIPTION:Ժամը սպասում է հաստատման · Շոտլանդ
 END:VEVENT
 BEGIN:VEVENT
 UID:scotleague1-20270327-hamilton-academical-east-kilbride@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270327
 DTEND;VALUE=DATE:20270328
 SUMMARY:Hamilton Academical - East Kilbride · TBD
@@ -2054,7 +2785,7 @@ LOCATION:New Douglas Park\, South Lanarkshire
 END:VEVENT
 BEGIN:VEVENT
 UID:scotleague1-20270403-peterhead-hamilton-academical-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270403
 DTEND;VALUE=DATE:20270404
 SUMMARY:HAMILTON | League One | ✈️ | Peterhead 🇬🇧
@@ -2063,7 +2794,7 @@ DESCRIPTION:Ժամը սպասում է հաստատման · Շոտլանդ
 END:VEVENT
 BEGIN:VEVENT
 UID:scotleague1-20270403-peterhead-hamilton-academical@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270403
 DTEND;VALUE=DATE:20270404
 SUMMARY:Peterhead - Hamilton Academical · TBD
@@ -2073,7 +2804,7 @@ LOCATION:Balmoor Stadium\, Peterhead
 END:VEVENT
 BEGIN:VEVENT
 UID:scotleague1-20270410-hamilton-academical-east-fife-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
 SUMMARY:HAMILTON | League One | 🏟️ | East Fife 🇬🇧
@@ -2082,7 +2813,7 @@ DESCRIPTION:Ժամը սպասում է հաստատման · Շոտլանդ
 END:VEVENT
 BEGIN:VEVENT
 UID:scotleague1-20270410-hamilton-academical-east-fife@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
 SUMMARY:Hamilton Academical - East Fife · TBD
@@ -2092,7 +2823,7 @@ LOCATION:New Douglas Park\, South Lanarkshire
 END:VEVENT
 BEGIN:VEVENT
 UID:scotleague1-20270417-cove-rangers-hamilton-academical-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270418
 SUMMARY:HAMILTON | League One | ✈️ | Cove Rangers 🇬🇧
@@ -2101,7 +2832,7 @@ DESCRIPTION:Ժամը սպասում է հաստատման · Շոտլանդ
 END:VEVENT
 BEGIN:VEVENT
 UID:scotleague1-20270417-cove-rangers-hamilton-academical@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270418
 SUMMARY:Cove Rangers - Hamilton Academical · TBD
@@ -2111,7 +2842,7 @@ LOCATION:Allan Park\, Aberdeen\, Aberdeen City
 END:VEVENT
 BEGIN:VEVENT
 UID:scotleague1-20270424-hamilton-academical-ross-county-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270425
 SUMMARY:HAMILTON | League One | 🏟️ | Ross County 🇬🇧
@@ -2120,7 +2851,7 @@ DESCRIPTION:Ժամը սպասում է հաստատման · Շոտլանդ
 END:VEVENT
 BEGIN:VEVENT
 UID:scotleague1-20270424-hamilton-academical-ross-county@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270425
 SUMMARY:Hamilton Academical - Ross County · TBD
@@ -2131,7 +2862,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:scotleague1-20270501-queen-of-the-south-hamilton-academical-dia@sportca
  l
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
 SUMMARY:HAMILTON | League One | ✈️ | Queen of the South 🇬🇧
@@ -2140,7 +2871,7 @@ DESCRIPTION:Ժամը սպասում է հաստատման · Շոտլանդ
 END:VEVENT
 BEGIN:VEVENT
 UID:scotleague1-20270501-queen-of-the-south-hamilton-academical@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
 SUMMARY:Queen of the South - Hamilton Academical · TBD

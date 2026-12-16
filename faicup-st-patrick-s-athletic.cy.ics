@@ -3,63 +3,138 @@ VERSION:2.0
 PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:St Patrick's Athletic · Cwpan Iwerddon
+X-WR-CALNAME:St. Patrick's Athletic · Cwpan Iwerddon
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
-UID:faicup-20260717-st-patrick-s-athletic-wexford-dia@sportcal
-DTSTAMP:20261212T025212Z
-DTSTART;VALUE=DATE:20260717
-DTEND;VALUE=DATE:20260718
-SUMMARY:ST PAT'S | Cwpan Iwerddon | Rownd ail | 🏟️ | Wexford 🇮🇪
+UID:faicup-20110916-cork-city-st-patrick-s-athletic-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110916
+DTEND;VALUE=DATE:20110917
+SUMMARY:ST. PATRICK'S ATHLETIC | Cwpan Iwerddon | Rownd yr wyth olaf | ✈
+ ️ | Cork City 🇮🇪
+DESCRIPTION:Cwpan Iwerddon\nStadiwm: Turners Cross
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20110916-cork-city-st-patrick-s-athletic@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110916
+DTEND;VALUE=DATE:20110917
+SUMMARY:Cork City 0-1 St. Patrick's Athletic
+DESCRIPTION:Cwpan Iwerddon
+LOCATION:Turners Cross
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20120527-crumlin-united-st-patrick-s-athletic-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120527
+DTEND;VALUE=DATE:20120528
+SUMMARY:ST. PATRICK'S ATHLETIC | Cwpan Iwerddon | Rownd ail | ✈️ | Crum
+ lin United 🇮🇪
+DESCRIPTION:Cwpan Iwerddon\nStadiwm: Richmond Park
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20120527-crumlin-united-st-patrick-s-athletic@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120527
+DTEND;VALUE=DATE:20120528
+SUMMARY:Crumlin United 0-3 St. Patrick's Athletic
+DESCRIPTION:Cwpan Iwerddon
+LOCATION:Richmond Park
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20130823-bray-wanderers-st-patrick-s-athletic-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130823
+DTEND;VALUE=DATE:20130824
+SUMMARY:ST. PATRICK'S ATHLETIC | Cwpan Iwerddon | Rownd drydedd | ✈️ | 
+ Bray Wanderers 🇮🇪
+DESCRIPTION:Cic gyntaf: 20:45 (Europe/Madrid) · Cwpan Iwerddon\nStadiwm: C
+ arlisle Grounds\, Bray
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20130823-bray-wanderers-st-patrick-s-athletic@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130823T184500Z
+DTEND:20130823T203000Z
+SUMMARY:Bray Wanderers 0-3 St. Patrick's Athletic
+DESCRIPTION:Cwpan Iwerddon
+LOCATION:Carlisle Grounds\, Bray
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20130913-st-patrick-s-athletic-shamrock-rovers-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130913
+DTEND;VALUE=DATE:20130914
+SUMMARY:ST. PATRICK'S ATHLETIC | Cwpan Iwerddon | Rownd yr wyth olaf | 🏟
+ ️ | Shamrock Rovers 🇮🇪
 DESCRIPTION:Cic gyntaf: 20:45 (Europe/Madrid) · Cwpan Iwerddon\nStadiwm: R
- ichmond Park\, Inchicore\, Dublin 8
+ ichmond Park\, Dublin
 END:VEVENT
 BEGIN:VEVENT
-UID:faicup-20260717-st-patrick-s-athletic-wexford@sportcal
-DTSTAMP:20261212T025212Z
-DTSTART:20260717T184500Z
-DTEND:20260717T203000Z
-SUMMARY:St Patrick's Athletic 2-1 Wexford
+UID:faicup-20130913-st-patrick-s-athletic-shamrock-rovers@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130913T184500Z
+DTEND:20130913T203000Z
+SUMMARY:St. Patrick's Athletic 0-2 Shamrock Rovers
 DESCRIPTION:Cwpan Iwerddon
-LOCATION:Richmond Park\, Inchicore\, Dublin 8
+LOCATION:Richmond Park\, Dublin
 END:VEVENT
 BEGIN:VEVENT
-UID:faicup-20260816-st-patrick-s-athletic-shamrock-rovers-dia@sportcal
-DTSTAMP:20261212T025212Z
-DTSTART;VALUE=DATE:20260816
-DTEND;VALUE=DATE:20260817
-SUMMARY:ST PAT'S | Cwpan Iwerddon | Rownd drydedd | 🏟️ | Shamrock Rove
- rs 🇮🇪
-DESCRIPTION:Cic gyntaf: 15:00 (Europe/Madrid) · Cwpan Iwerddon\nStadiwm: R
- ichmond Park\, Inchicore\, Dublin 8
+UID:faicup-20140912-st-patrick-s-athletic-bohemians-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140912
+DTEND;VALUE=DATE:20140913
+SUMMARY:ST. PATRICK'S ATHLETIC | Cwpan Iwerddon | Rownd yr wyth olaf | 🏟
+ ️ | Bohemians 🇮🇪
+DESCRIPTION:Cic gyntaf: 20:45 (Europe/Madrid) · Cwpan Iwerddon\nStadiwm: R
+ ichmond Park
 END:VEVENT
 BEGIN:VEVENT
-UID:faicup-20260816-st-patrick-s-athletic-shamrock-rovers@sportcal
-DTSTAMP:20261212T025212Z
-DTSTART:20260816T130000Z
-DTEND:20260816T144500Z
-SUMMARY:St Patrick's Athletic 3-2 Shamrock Rovers
+UID:faicup-20140912-st-patrick-s-athletic-bohemians@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140912T184500Z
+DTEND:20140912T203000Z
+SUMMARY:St. Patrick's Athletic 3-2 Bohemians
 DESCRIPTION:Cwpan Iwerddon
-LOCATION:Richmond Park\, Inchicore\, Dublin 8
+LOCATION:Richmond Park
 END:VEVENT
 BEGIN:VEVENT
-UID:faicup-20260905-st-patrick-s-athletic-bohemians-dia@sportcal
-DTSTAMP:20261212T025212Z
-DTSTART;VALUE=DATE:20260905
-DTEND;VALUE=DATE:20260906
-SUMMARY:ST PAT'S | Cwpan Iwerddon | Quarter Final | 🏟️ | Bohemians 
- 🇮🇪
-DESCRIPTION:Cic gyntaf: 17:00 (Europe/Madrid) · Cwpan Iwerddon\nStadiwm: R
- ichmond Park\, Inchicore\, Dublin 8
+UID:faicup-20141005-st-patrick-s-athletic-finn-harps-f-c-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20141005
+DTEND;VALUE=DATE:20141006
+SUMMARY:ST. PATRICK'S ATHLETIC | Cwpan Iwerddon | Rowndiau cynderfynol | 
+ 🏟️ | Finn Harps F.C. 🇮🇪
+DESCRIPTION:Cic gyntaf: 14:45 (Europe/Madrid) · Cwpan Iwerddon\nStadiwm: R
+ ichmond Park
 END:VEVENT
 BEGIN:VEVENT
-UID:faicup-20260905-st-patrick-s-athletic-bohemians@sportcal
-DTSTAMP:20261212T025212Z
-DTSTART:20260905T150000Z
-DTEND:20260905T164500Z
-SUMMARY:St Patrick's Athletic 1-1 Bohemians
-DESCRIPTION:Cwpan Iwerddon\nBohemians won 8–7 on penalties.
-LOCATION:Richmond Park\, Inchicore\, Dublin 8
+UID:faicup-20141005-st-patrick-s-athletic-finn-harps-f-c@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20141005T124500Z
+DTEND:20141005T143000Z
+SUMMARY:St. Patrick's Athletic 6-1 Finn Harps F.C.
+DESCRIPTION:Cwpan Iwerddon
+LOCATION:Richmond Park
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20141102-st-patrick-s-athletic-derry-city-f-c-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20141102
+DTEND;VALUE=DATE:20141103
+SUMMARY:ST. PATRICK'S ATHLETIC | Cwpan Iwerddon | Rownd derfynol | 🏟️ 
+ | Derry City F.C. 🇮🇪
+DESCRIPTION:Cic gyntaf: 16:30 (Europe/Madrid) · Cwpan Iwerddon\nStadiwm: A
+ viva Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20141102-st-patrick-s-athletic-derry-city-f-c@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20141102T153000Z
+DTEND:20141102T171500Z
+SUMMARY:St. Patrick's Athletic 2-0 Derry City F.C.
+DESCRIPTION:Cwpan Iwerddon
+LOCATION:Aviva Stadium
 END:VEVENT
 END:VCALENDAR

@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:DOS Kampen · КНВБ Бекер
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:beker-20200829-dos-kampen-rkvv-evv-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20200829
+DTEND;VALUE=DATE:20200830
+SUMMARY:DOS KAMPEN | КНВБ Бекер | Бірінші алдын ала
+  кезең | 🏟️ | RKVV EVV 🇳🇱
+DESCRIPTION:Басталуы: 17:00 (Europe/Madrid) · КНВБ Бекер\
+ nСтадион: Sportpark De Maten\, Kampen
+END:VEVENT
+BEGIN:VEVENT
+UID:beker-20200829-dos-kampen-rkvv-evv@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20200829T150000Z
+DTEND:20200829T164500Z
+SUMMARY:DOS Kampen 0-0 RKVV EVV
+DESCRIPTION:КНВБ Бекер\nDOS Kampen won 5–4 on penalties.
+LOCATION:Sportpark De Maten\, Kampen
+END:VEVENT
+BEGIN:VEVENT
+UID:beker-20201007-ofc-oostzaan-dos-kampen-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20201007
+DTEND;VALUE=DATE:20201008
+SUMMARY:DOS KAMPEN | КНВБ Бекер | Екінші алдын ала 
+ кезең | ✈️ | OFC Oostzaan 🇳🇱
+DESCRIPTION:Басталуы: 18:00 (Europe/Madrid) · КНВБ Бекер\
+ nСтадион: Sportpark OFC\, Oostzaan
+END:VEVENT
+BEGIN:VEVENT
+UID:beker-20201007-ofc-oostzaan-dos-kampen@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20201007T160000Z
+DTEND:20201007T174500Z
+SUMMARY:OFC Oostzaan 7-1 DOS Kampen
+DESCRIPTION:КНВБ Бекер
+LOCATION:Sportpark OFC\, Oostzaan
+END:VEVENT
+END:VCALENDAR

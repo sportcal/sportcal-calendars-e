@@ -3,27 +3,95 @@ VERSION:2.0
 PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Kosana · Kupa e Sllovenisë
+X-WR-CALNAME:Košana · Kupa e Sllovenisë
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
-UID:sloveniancup-20260826-kosana-pergola-misteral-jadran-dekani-dia@sportca
- l
-DTSTAMP:20261211T191500Z
-DTSTART;VALUE=DATE:20260826
-DTEND;VALUE=DATE:20260827
-SUMMARY:KOSANA | Kupa e Sllovenisë | Raundi i parë | 🏟️ | Pergola Mi
- steral Jadran Dekani 🇸🇮
+UID:sloveniancup-20220824-kosana-ilirska-bistrica-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220824
+DTEND;VALUE=DATE:20220825
+SUMMARY:KOŠANA | Kupa e Sllovenisë | MNZ Koper | 🏟️ | Ilirska Bistri
+ ca 🇸🇮
 DESCRIPTION:Fillimi: 17:00 (Europe/Madrid) · Kupa e Sllovenisë\nStadiumi:
-  Igrišče na Vidmu\, Pivka
+  Igrišče na Vidmu\, Dolnja Košana
 END:VEVENT
 BEGIN:VEVENT
-UID:sloveniancup-20260826-kosana-pergola-misteral-jadran-dekani@sportcal
-DTSTAMP:20261211T191500Z
-DTSTART:20260826T150000Z
-DTEND:20260826T164500Z
-SUMMARY:Kosana 0-4 Pergola Misteral Jadran Dekani
+UID:sloveniancup-20220824-kosana-ilirska-bistrica@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220824T150000Z
+DTEND:20220824T164500Z
+SUMMARY:Košana 3-2 Ilirska Bistrica
 DESCRIPTION:Kupa e Sllovenisë
-LOCATION:Igrišče na Vidmu\, Pivka
+LOCATION:Igrišče na Vidmu\, Dolnja Košana
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20220914-kosana-komen-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220914
+DTEND;VALUE=DATE:20220915
+SUMMARY:KOŠANA | Kupa e Sllovenisë | MNZ Koper | 🏟️ | Komen 🇸🇮
+DESCRIPTION:Fillimi: 17:30 (Europe/Madrid) · Kupa e Sllovenisë\nStadiumi:
+  Igrišče na Vidmu\, Dolnja Košana
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20220914-kosana-komen@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220914T153000Z
+DTEND:20220914T171500Z
+SUMMARY:Košana 0-1 Komen
+DESCRIPTION:Kupa e Sllovenisë
+LOCATION:Igrišče na Vidmu\, Dolnja Košana
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20230826-kosana-korte-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230826
+DTEND;VALUE=DATE:20230827
+SUMMARY:KOŠANA | Kupa e Sllovenisë | Raundi paraprak | 🏟️ | Korte 
+ 🇸🇮
+DESCRIPTION:Kupa e Sllovenisë
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20230826-kosana-korte@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230826
+DTEND;VALUE=DATE:20230827
+SUMMARY:Košana 1-2 Korte
+DESCRIPTION:Kupa e Sllovenisë
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20240828-kosana-tabor-sezana-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240828
+DTEND;VALUE=DATE:20240829
+SUMMARY:KOŠANA | Kupa e Sllovenisë | Raundi i parë | 🏟️ | Tabor Se
+ žana 🇸🇮
+DESCRIPTION:Kupa e Sllovenisë
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20240828-kosana-tabor-sezana@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240828
+DTEND;VALUE=DATE:20240829
+SUMMARY:Košana 0-3 Tabor Sežana
+DESCRIPTION:Kupa e Sllovenisë
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20250827-kosana-jadran-dekani-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250827
+DTEND;VALUE=DATE:20250828
+SUMMARY:KOŠANA | Kupa e Sllovenisë | MNZ Koper | 🏟️ | Jadran Dekani 
+ 🇸🇮
+DESCRIPTION:Kupa e Sllovenisë
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20250827-kosana-jadran-dekani@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250827
+DTEND;VALUE=DATE:20250828
+SUMMARY:Košana 1-7 Jadran Dekani
+DESCRIPTION:Kupa e Sllovenisë
 END:VEVENT
 END:VCALENDAR

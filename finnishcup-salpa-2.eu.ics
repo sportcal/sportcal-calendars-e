@@ -3,64 +3,25 @@ VERSION:2.0
 PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:SalPa 2 · Finlandia Kopa
+X-WR-CALNAME:Salpa 2 · Finlandia Kopa
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
-UID:finnishcup-20260318-tpk-salpa-2-dia@sportcal
-DTSTAMP:20261212T025146Z
-DTSTART;VALUE=DATE:20260318
-DTEND;VALUE=DATE:20260319
-SUMMARY:SALPA 2 | Finlandia Kopa | Group 3 (Turku\, Åland\, Raseborg\, Sal
- o) | ✈️ | TPK 🇫🇮
-DESCRIPTION:Hasiera: 19:00 (Europe/Madrid) · Finlandia Kopa\nEstadioa: Kup
- ittaa 5 TN\, Turku
+UID:finnishcup-20230304-turun-raittius-kerho-salpa-2-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230304
+DTEND;VALUE=DATE:20230305
+SUMMARY:SALPA 2 | Finlandia Kopa | 1. kanporaketa - Grup 3 | ✈️ | Turun
+  Raittius Kerho 🇫🇮
+DESCRIPTION:Finlandia Kopa\nEstadioa: Kupittaa\, Turku
 END:VEVENT
 BEGIN:VEVENT
-UID:finnishcup-20260318-tpk-salpa-2@sportcal
-DTSTAMP:20261212T025146Z
-DTSTART:20260318T180000Z
-DTEND:20260318T194500Z
-SUMMARY:TPK 0-9 SalPa 2
+UID:finnishcup-20230304-turun-raittius-kerho-salpa-2@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230304
+DTEND;VALUE=DATE:20230305
+SUMMARY:Turun Raittius Kerho 3-1 Salpa 2
 DESCRIPTION:Finlandia Kopa
-LOCATION:Kupittaa 5 TN\, Turku
-END:VEVENT
-BEGIN:VEVENT
-UID:finnishcup-20260326-peimari-utd-2-salpa-2-dia@sportcal
-DTSTAMP:20261212T025146Z
-DTSTART;VALUE=DATE:20260326
-DTEND;VALUE=DATE:20260327
-SUMMARY:SALPA 2 | Finlandia Kopa | 2. kanporaketa - Grup 2 | ✈️ | Peima
- ri Utd 2 🇫🇮
-DESCRIPTION:Hasiera: 18:00 (Europe/Madrid) · Finlandia Kopa\nEstadioa: Hak
- kispaana TN\, Sauvo
-END:VEVENT
-BEGIN:VEVENT
-UID:finnishcup-20260326-peimari-utd-2-salpa-2@sportcal
-DTSTAMP:20261212T025146Z
-DTSTART:20260326T170000Z
-DTEND:20260326T184500Z
-SUMMARY:Peimari Utd 2 2-3 SalPa 2
-DESCRIPTION:Finlandia Kopa
-LOCATION:Hakkispaana TN\, Sauvo
-END:VEVENT
-BEGIN:VEVENT
-UID:finnishcup-20260414-salpa-2-vps-dia@sportcal
-DTSTAMP:20261212T025146Z
-DTSTART;VALUE=DATE:20260414
-DTEND;VALUE=DATE:20260415
-SUMMARY:SALPA 2 | Finlandia Kopa | 3. kanporaketa - Grup 2 | 🏟️ | VPS 
- 🇫🇮
-DESCRIPTION:Hasiera: 18:15 (Europe/Madrid) · Finlandia Kopa\nEstadioa: Urh
- eilupuisto TN\, Salo
-END:VEVENT
-BEGIN:VEVENT
-UID:finnishcup-20260414-salpa-2-vps@sportcal
-DTSTAMP:20261212T025146Z
-DTSTART:20260414T161500Z
-DTEND:20260414T180000Z
-SUMMARY:SalPa 2 0-11 VPS
-DESCRIPTION:Finlandia Kopa
-LOCATION:Urheilupuisto TN\, Salo
+LOCATION:Kupittaa\, Turku
 END:VEVENT
 END:VCALENDAR

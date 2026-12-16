@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:SV DFS · KNVB Beker
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:beker-20180818-sv-dfs-bvv-barendrecht-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180818
+DTEND;VALUE=DATE:20180819
+SUMMARY:SV DFS | KNVB Beker | Segunda rolda previa | 🏟️ | BVV Barendre
+ cht 🇳🇱
+DESCRIPTION:Inicio: 14:30 (Europe/Madrid) · KNVB Beker\nEstadio: Sportpark
+  't Heerenland\, Opheusden
+END:VEVENT
+BEGIN:VEVENT
+UID:beker-20180818-sv-dfs-bvv-barendrecht@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20180818T123000Z
+DTEND:20180818T141500Z
+SUMMARY:SV DFS 2-1 BVV Barendrecht
+DESCRIPTION:KNVB Beker
+LOCATION:Sportpark 't Heerenland\, Opheusden
+END:VEVENT
+BEGIN:VEVENT
+UID:beker-20180925-sv-spakenburg-sv-dfs-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180925
+DTEND;VALUE=DATE:20180926
+SUMMARY:SV DFS | KNVB Beker | Primeira rolda | ✈️ | SV Spakenburg 🇳
+ 🇱
+DESCRIPTION:Inicio: 19:45 (Europe/Madrid) · KNVB Beker\nEstadio: Sportpark
+  De Westmaat\, Bunschoten-Spakenburg
+END:VEVENT
+BEGIN:VEVENT
+UID:beker-20180925-sv-spakenburg-sv-dfs@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20180925T174500Z
+DTEND:20180925T193000Z
+SUMMARY:SV Spakenburg 3-0 SV DFS
+DESCRIPTION:KNVB Beker
+LOCATION:Sportpark De Westmaat\, Bunschoten-Spakenburg
+END:VEVENT
+END:VCALENDAR

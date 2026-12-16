@@ -1,0 +1,45 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Porto · Emirates Cup
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:emiratescup-20130803-galatasaray-porto-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130803
+DTEND;VALUE=DATE:20130804
+SUMMARY:PORTO | Emirates Cup | Emirates Cup | ✈️ | Galatasaray 🇹🇷
+DESCRIPTION:Fillimi: 15:00 (Europe/Madrid) · Emirates Cup\nStadiumi: Emira
+ tes Stadium\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:emiratescup-20130803-galatasaray-porto@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130803T130000Z
+DTEND:20130803T144500Z
+SUMMARY:Galatasaray 1-0 Porto
+DESCRIPTION:Emirates Cup
+LOCATION:Emirates Stadium\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:emiratescup-20130804-napoli-porto-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130804
+DTEND;VALUE=DATE:20130805
+SUMMARY:PORTO | Emirates Cup | Emirates Cup | ✈️ | Napoli 🇮🇹
+DESCRIPTION:Fillimi: 15:00 (Europe/Madrid) · Emirates Cup\nStadiumi: Emira
+ tes Stadium\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:emiratescup-20130804-napoli-porto@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130804T130000Z
+DTEND:20130804T144500Z
+SUMMARY:Napoli 1-3 Porto
+DESCRIPTION:Emirates Cup
+LOCATION:Emirates Stadium\, London
+END:VEVENT
+END:VCALENDAR

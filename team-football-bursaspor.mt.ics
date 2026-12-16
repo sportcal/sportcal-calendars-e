@@ -5,11 +5,30 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Bursaspor · Totes les competicions
 X-WR-CALDESC:Totes les competicions: Champions\, 1. Lig\, Süper Lig\, Turk
- ish Cup.
-X-SPORTCAL-COMBINED:champions,lig1tr,superligtr,turkishcup
+ ish Cup\, Turkish Super Cup.
+X-SPORTCAL-COMBINED:champions,lig1tr,superligtr,turkishcup,turkishsupercup
+BEGIN:VEVENT
+UID:turkishsupercup-20100807-bursaspor-trabzonspor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20100807
+DTEND;VALUE=DATE:20100808
+SUMMARY:BURSASPOR | Supertazza tat-Turkija | Finali | 🏟️ | Trabzonspor
+  🇹🇷
+DESCRIPTION:Bidu tal-logħba: 19:30 (Europe/Madrid) · Supertazza tat-Turki
+ ja\nStadjum: Atatürk Olympic Stadium\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishsupercup-20100807-bursaspor-trabzonspor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20100807T173000Z
+DTEND:20100807T191500Z
+SUMMARY:Bursaspor 0-3 Trabzonspor
+DESCRIPTION:Supertazza tat-Turkija
+LOCATION:Atatürk Olympic Stadium\, Istanbul
+END:VEVENT
 BEGIN:VEVENT
 UID:champions-20100914-bursaspor-valencia-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20100914
 DTEND;VALUE=DATE:20100915
 SUMMARY:BURSASPOR | Lig taċ-Ċampjins | Ġ1 | 🏟️ | Valencia
@@ -18,7 +37,7 @@ DESCRIPTION:Bidu tal-logħba: 19:45 (Europe/Madrid) · Lig taċ-Ċampjins t
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20100914-bursaspor-valencia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20100914T174500Z
 DTEND:20100914T193000Z
 SUMMARY:Bursaspor 0-4 Valencia
@@ -27,7 +46,7 @@ LOCATION:Bursa Atatürk Stadium\, Bursa
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20100929-rangers-bursaspor-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20100929
 DTEND;VALUE=DATE:20100930
 SUMMARY:BURSASPOR | Lig taċ-Ċampjins | Ġ2 | ✈️ | Rangers
@@ -36,7 +55,7 @@ DESCRIPTION:Bidu tal-logħba: 21:45 (Europe/Madrid) · Lig taċ-Ċampjins t
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20100929-rangers-bursaspor@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20100929T194500Z
 DTEND:20100929T213000Z
 SUMMARY:Rangers 1-0 Bursaspor
@@ -45,7 +64,7 @@ LOCATION:Ibrox Stadium\, Glasgow
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20101020-manchester-united-bursaspor-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20101020
 DTEND;VALUE=DATE:20101021
 SUMMARY:BURSASPOR | Lig taċ-Ċampjins | Ġ3 | ✈️ | Manchester United 
@@ -55,7 +74,7 @@ DESCRIPTION:Bidu tal-logħba: 21:45 (Europe/Madrid) · Lig taċ-Ċampjins t
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20101020-manchester-united-bursaspor@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20101020T194500Z
 DTEND:20101020T213000Z
 SUMMARY:Manchester United 1-0 Bursaspor
@@ -64,7 +83,7 @@ LOCATION:Old Trafford\, Manchester
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20101102-bursaspor-manchester-united-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20101102
 DTEND;VALUE=DATE:20101103
 SUMMARY:BURSASPOR | Lig taċ-Ċampjins | Ġ4 | 🏟️ | Manchester United 
@@ -74,7 +93,7 @@ DESCRIPTION:Bidu tal-logħba: 19:45 (Europe/Madrid) · Lig taċ-Ċampjins t
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20101102-bursaspor-manchester-united@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20101102T184500Z
 DTEND:20101102T203000Z
 SUMMARY:Bursaspor 0-3 Manchester United
@@ -83,7 +102,7 @@ LOCATION:Bursa Atatürk Stadium\, Bursa
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20101124-valencia-bursaspor-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20101124
 DTEND;VALUE=DATE:20101125
 SUMMARY:BURSASPOR | Lig taċ-Ċampjins | Ġ5 | ✈️ | Valencia
@@ -92,7 +111,7 @@ DESCRIPTION:Bidu tal-logħba: 20:45 (Europe/Madrid) · Lig taċ-Ċampjins t
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20101124-valencia-bursaspor@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20101124T194500Z
 DTEND:20101124T213000Z
 SUMMARY:Valencia 6-1 Bursaspor
@@ -101,7 +120,7 @@ LOCATION:Mestalla\, Valencia
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20101207-bursaspor-rangers-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20101207
 DTEND;VALUE=DATE:20101208
 SUMMARY:BURSASPOR | Lig taċ-Ċampjins | Ġ6 | 🏟️ | Rangers
@@ -110,7 +129,7 @@ DESCRIPTION:Bidu tal-logħba: 19:45 (Europe/Madrid) · Lig taċ-Ċampjins t
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20101207-bursaspor-rangers@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20101207T184500Z
 DTEND:20101207T203000Z
 SUMMARY:Bursaspor 1-1 Rangers
@@ -118,8 +137,137 @@ DESCRIPTION:Lig taċ-Ċampjins tal-UEFA
 LOCATION:Bursa Atatürk Stadium\, Bursa
 END:VEVENT
 BEGIN:VEVENT
+UID:turkishsupercup-20150808-galatasaray-bursaspor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150808
+DTEND;VALUE=DATE:20150809
+SUMMARY:BURSASPOR | Supertazza tat-Turkija | Finali | ✈️ | Galatasaray 
+ 🇹🇷
+DESCRIPTION:Bidu tal-logħba: 19:30 (Europe/Madrid) · Supertazza tat-Turki
+ ja\nStadjum: Osmanlı Stadyumu\, Ankara
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishsupercup-20150808-galatasaray-bursaspor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150808T173000Z
+DTEND:20150808T191500Z
+SUMMARY:Galatasaray 1-0 Bursaspor
+DESCRIPTION:Supertazza tat-Turkija
+LOCATION:Osmanlı Stadyumu\, Ankara
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20170920-bursaspor-tarsus-idman-yurdu-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170920
+DTEND;VALUE=DATE:20170921
+SUMMARY:BURSASPOR | Tazza tat-Turkija | It-tielet rawnd | 🏟️ | Tarsus 
+ İdman Yurdu 🇹🇷
+DESCRIPTION:Tazza tat-Turkija
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20170920-bursaspor-tarsus-idman-yurdu@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170920
+DTEND;VALUE=DATE:20170921
+SUMMARY:Bursaspor 4-0 Tarsus İdman Yurdu
+DESCRIPTION:Tazza tat-Turkija
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20171026-yeni-alt-ndag-bld-bursaspor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20171026
+DTEND;VALUE=DATE:20171027
+SUMMARY:BURSASPOR | Tazza tat-Turkija | Ir-raba' rawnd | ✈️ | Yeni Alt
+ ındağ Bld. 🇹🇷
+DESCRIPTION:Tazza tat-Turkija
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20171026-yeni-alt-ndag-bld-bursaspor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20171026
+DTEND;VALUE=DATE:20171027
+SUMMARY:Yeni Altındağ Bld. 0-0 Bursaspor
+DESCRIPTION:Tazza tat-Turkija
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20171129-adanaspor-bursaspor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20171129
+DTEND;VALUE=DATE:20171130
+SUMMARY:BURSASPOR | Tazza tat-Turkija | Il-ħames rawnd - L-ewwel leg | ✈
+ ️ | Adanaspor 🇹🇷
+DESCRIPTION:Bidu tal-logħba: 16:45 (Europe/Madrid) · Tazza tat-Turkija\nS
+ tadjum: 5 Ocak Fatih Terim\, Adana
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20171129-adanaspor-bursaspor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20171129T154500Z
+DTEND:20171129T173000Z
+SUMMARY:Adanaspor 0-2 Bursaspor
+DESCRIPTION:Tazza tat-Turkija
+LOCATION:5 Ocak Fatih Terim\, Adana
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20171212-bursaspor-adanaspor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20171212
+DTEND;VALUE=DATE:20171213
+SUMMARY:BURSASPOR | Tazza tat-Turkija | Il-ħames rawnd - It-tieni leg | 
+ 🏟️ | Adanaspor 🇹🇷
+DESCRIPTION:Bidu tal-logħba: 13:30 (Europe/Madrid) · Tazza tat-Turkija\nS
+ tadjum: Büyükşehir Belediye\, Bursa
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20171212-bursaspor-adanaspor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20171212T123000Z
+DTEND:20171212T141500Z
+SUMMARY:Bursaspor 2-0 Adanaspor
+DESCRIPTION:Tazza tat-Turkija
+LOCATION:Büyükşehir Belediye\, Bursa
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20171226-genclerbirligi-bursaspor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20171226
+DTEND;VALUE=DATE:20171227
+SUMMARY:BURSASPOR | Tazza tat-Turkija | Ottavi tal-finali - L-ewwel leg | 
+ ✈️ | Gençlerbirliği 🇹🇷
+DESCRIPTION:Bidu tal-logħba: 16:30 (Europe/Madrid) · Tazza tat-Turkija\nS
+ tadjum: 19 Mayıs\, Ankara
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20171226-genclerbirligi-bursaspor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20171226T153000Z
+DTEND:20171226T171500Z
+SUMMARY:Gençlerbirliği 1-0 Bursaspor
+DESCRIPTION:Tazza tat-Turkija
+LOCATION:19 Mayıs\, Ankara
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20180116-bursaspor-genclerbirligi-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180116
+DTEND;VALUE=DATE:20180117
+SUMMARY:BURSASPOR | Tazza tat-Turkija | Ottavi tal-finali - It-tieni leg | 
+ 🏟️ | Gençlerbirliği 🇹🇷
+DESCRIPTION:Bidu tal-logħba: 14:00 (Europe/Madrid) · Tazza tat-Turkija\nS
+ tadjum: Büyükşehir Belediye\, Bursa
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20180116-bursaspor-genclerbirligi@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20180116T130000Z
+DTEND:20180116T144500Z
+SUMMARY:Bursaspor 2-1 Gençlerbirliği
+DESCRIPTION:Tazza tat-Turkija
+LOCATION:Büyükşehir Belediye\, Bursa
+END:VEVENT
+BEGIN:VEVENT
 UID:superligtr-20180811-fenerbahce-bursaspor-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20180811
 DTEND;VALUE=DATE:20180812
 SUMMARY:BURSASPOR | Süper Lig | Ġ1 | ✈️ | Fenerbahçe 🇹🇷
@@ -128,7 +276,7 @@ DESCRIPTION:Bidu tal-logħba: 20:45 (Europe/Madrid) · Süper Lig\nStadjum:
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20180811-fenerbahce-bursaspor@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20180811T184500Z
 DTEND:20180811T203000Z
 SUMMARY:Fenerbahçe 2-1 Bursaspor
@@ -137,7 +285,7 @@ LOCATION:Chobani Stadyumu\, Istanbul
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20180818-bursaspor-kayserispor-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20180818
 DTEND;VALUE=DATE:20180819
 SUMMARY:BURSASPOR | Süper Lig | Ġ2 | 🏟️ | Kayserispor 🇹🇷
@@ -145,7 +293,7 @@ DESCRIPTION:Bidu tal-logħba: 18:15 (Europe/Madrid) · Süper Lig
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20180818-bursaspor-kayserispor@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20180818T161500Z
 DTEND:20180818T180000Z
 SUMMARY:Bursaspor 0-0 Kayserispor
@@ -153,7 +301,7 @@ DESCRIPTION:Süper Lig
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20180826-atiker-konyaspor-bursaspor-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20180826
 DTEND;VALUE=DATE:20180827
 SUMMARY:BURSASPOR | Süper Lig | Ġ3 | ✈️ | Atiker Konyaspor 🇹🇷
@@ -161,7 +309,7 @@ DESCRIPTION:Bidu tal-logħba: 20:45 (Europe/Madrid) · Süper Lig
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20180826-atiker-konyaspor-bursaspor@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20180826T184500Z
 DTEND:20180826T203000Z
 SUMMARY:Atiker Konyaspor 1-1 Bursaspor
@@ -169,7 +317,7 @@ DESCRIPTION:Süper Lig
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20180902-bursaspor-besiktas-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20180902
 DTEND;VALUE=DATE:20180903
 SUMMARY:BURSASPOR | Süper Lig | Ġ4 | 🏟️ | Beşiktaş 🇹🇷
@@ -177,7 +325,7 @@ DESCRIPTION:Bidu tal-logħba: 20:45 (Europe/Madrid) · Süper Lig
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20180902-bursaspor-besiktas@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20180902T184500Z
 DTEND:20180902T203000Z
 SUMMARY:Bursaspor 1-1 Beşiktaş
@@ -185,7 +333,7 @@ DESCRIPTION:Süper Lig
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20180916-caykur-rizespor-bursaspor-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20180916
 DTEND;VALUE=DATE:20180917
 SUMMARY:BURSASPOR | Süper Lig | Ġ5 | ✈️ | Çaykur Rizespor 🇹🇷
@@ -193,7 +341,7 @@ DESCRIPTION:Bidu tal-logħba: 19:00 (Europe/Madrid) · Süper Lig
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20180916-caykur-rizespor-bursaspor@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20180916T170000Z
 DTEND:20180916T184500Z
 SUMMARY:Çaykur Rizespor 1-1 Bursaspor
@@ -201,7 +349,7 @@ DESCRIPTION:Süper Lig
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20180921-bursaspor-istanbul-basaksehir-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20180921
 DTEND;VALUE=DATE:20180922
 SUMMARY:BURSASPOR | Süper Lig | Ġ6 | 🏟️ | İstanbul Başakşehir 
@@ -210,7 +358,7 @@ DESCRIPTION:Bidu tal-logħba: 19:00 (Europe/Madrid) · Süper Lig
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20180921-bursaspor-istanbul-basaksehir@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20180921T170000Z
 DTEND:20180921T184500Z
 SUMMARY:Bursaspor 0-0 İstanbul Başakşehir
@@ -218,7 +366,7 @@ DESCRIPTION:Süper Lig
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20180930-sivasspor-bursaspor-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20180930
 DTEND;VALUE=DATE:20181001
 SUMMARY:BURSASPOR | Süper Lig | Ġ7 | ✈️ | Sivasspor 🇹🇷
@@ -226,7 +374,7 @@ DESCRIPTION:Bidu tal-logħba: 12:30 (Europe/Madrid) · Süper Lig
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20180930-sivasspor-bursaspor@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20180930T103000Z
 DTEND:20180930T121500Z
 SUMMARY:Sivasspor 2-0 Bursaspor
@@ -234,7 +382,7 @@ DESCRIPTION:Süper Lig
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20181006-bursaspor-mke-ankaragucu-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20181006
 DTEND;VALUE=DATE:20181007
 SUMMARY:BURSASPOR | Süper Lig | Ġ8 | 🏟️ | MKE Ankaragücü 🇹🇷
@@ -242,7 +390,7 @@ DESCRIPTION:Bidu tal-logħba: 15:00 (Europe/Madrid) · Süper Lig
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20181006-bursaspor-mke-ankaragucu@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20181006T130000Z
 DTEND:20181006T144500Z
 SUMMARY:Bursaspor 1-0 MKE Ankaragücü
@@ -250,7 +398,7 @@ DESCRIPTION:Süper Lig
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20181019-galatasaray-bursaspor-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20181019
 DTEND;VALUE=DATE:20181020
 SUMMARY:BURSASPOR | Süper Lig | Ġ9 | ✈️ | Galatasaray 🇹🇷
@@ -259,7 +407,7 @@ DESCRIPTION:Bidu tal-logħba: 19:30 (Europe/Madrid) · Süper Lig\nStadjum:
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20181019-galatasaray-bursaspor@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20181019T173000Z
 DTEND:20181019T191500Z
 SUMMARY:Galatasaray 1-1 Bursaspor
@@ -268,7 +416,7 @@ LOCATION:Rams Park\, İstanbul
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20181026-bursaspor-alanyaspor-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20181026
 DTEND;VALUE=DATE:20181027
 SUMMARY:BURSASPOR | Süper Lig | Ġ10 | 🏟️ | Alanyaspor 🇹🇷
@@ -276,15 +424,32 @@ DESCRIPTION:Bidu tal-logħba: 19:30 (Europe/Madrid) · Süper Lig
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20181026-bursaspor-alanyaspor@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20181026T173000Z
 DTEND:20181026T191500Z
 SUMMARY:Bursaspor 2-0 Alanyaspor
 DESCRIPTION:Süper Lig
 END:VEVENT
 BEGIN:VEVENT
+UID:turkishcup-20181030-bursaspor-1461-trabzon-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20181030
+DTEND;VALUE=DATE:20181031
+SUMMARY:BURSASPOR | Tazza tat-Turkija | Ir-raba' rawnd | 🏟️ | 1461 Tra
+ bzon 🇹🇷
+DESCRIPTION:Tazza tat-Turkija
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20181030-bursaspor-1461-trabzon@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20181030
+DTEND;VALUE=DATE:20181031
+SUMMARY:Bursaspor 1-2 1461 Trabzon
+DESCRIPTION:Tazza tat-Turkija\nWara l-ħin supplementari.
+END:VEVENT
+BEGIN:VEVENT
 UID:superligtr-20181104-trabzonspor-bursaspor-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20181104
 DTEND;VALUE=DATE:20181105
 SUMMARY:BURSASPOR | Süper Lig | Ġ11 | ✈️ | Trabzonspor 🇹🇷
@@ -293,7 +458,7 @@ DESCRIPTION:Bidu tal-logħba: 17:00 (Europe/Madrid) · Süper Lig\nStadjum:
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20181104-trabzonspor-bursaspor@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20181104T160000Z
 DTEND:20181104T174500Z
 SUMMARY:Trabzonspor 1-1 Bursaspor
@@ -302,7 +467,7 @@ LOCATION:Papara Park\, Trabzon
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20181111-bursaspor-kas-mpasa-sk-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20181111
 DTEND;VALUE=DATE:20181112
 SUMMARY:BURSASPOR | Süper Lig | Ġ12 | 🏟️ | Kasımpaşa SK 🇹🇷
@@ -310,7 +475,7 @@ DESCRIPTION:Bidu tal-logħba: 11:30 (Europe/Madrid) · Süper Lig
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20181111-bursaspor-kas-mpasa-sk@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20181111T103000Z
 DTEND:20181111T121500Z
 SUMMARY:Bursaspor 1-2 Kasımpaşa SK
@@ -318,7 +483,7 @@ DESCRIPTION:Süper Lig
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20181125-akhisar-belediyespor-bursaspor-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20181125
 DTEND;VALUE=DATE:20181126
 SUMMARY:BURSASPOR | Süper Lig | Ġ13 | ✈️ | Akhisar Belediyespor 🇹
@@ -327,7 +492,7 @@ DESCRIPTION:Bidu tal-logħba: 14:00 (Europe/Madrid) · Süper Lig
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20181125-akhisar-belediyespor-bursaspor@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20181125T130000Z
 DTEND:20181125T144500Z
 SUMMARY:Akhisar Belediyespor 2-4 Bursaspor
@@ -335,7 +500,7 @@ DESCRIPTION:Süper Lig
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20181202-bursaspor-bb-erzurumspor-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20181202
 DTEND;VALUE=DATE:20181203
 SUMMARY:BURSASPOR | Süper Lig | Ġ14 | 🏟️ | BB Erzurumspor 🇹🇷
@@ -343,7 +508,7 @@ DESCRIPTION:Bidu tal-logħba: 14:00 (Europe/Madrid) · Süper Lig
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20181202-bursaspor-bb-erzurumspor@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20181202T130000Z
 DTEND:20181202T144500Z
 SUMMARY:Bursaspor 2-1 BB Erzurumspor
@@ -351,7 +516,7 @@ DESCRIPTION:Süper Lig
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20181209-bursaspor-antalyaspor-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20181209
 DTEND;VALUE=DATE:20181210
 SUMMARY:BURSASPOR | Süper Lig | Ġ15 | 🏟️ | Antalyaspor 🇹🇷
@@ -359,7 +524,7 @@ DESCRIPTION:Bidu tal-logħba: 14:00 (Europe/Madrid) · Süper Lig
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20181209-bursaspor-antalyaspor@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20181209T130000Z
 DTEND:20181209T144500Z
 SUMMARY:Bursaspor 0-2 Antalyaspor
@@ -367,7 +532,7 @@ DESCRIPTION:Süper Lig
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20181214-goztepe-bursaspor-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20181214
 DTEND;VALUE=DATE:20181215
 SUMMARY:BURSASPOR | Süper Lig | Ġ16 | ✈️ | Göztepe 🇹🇷
@@ -376,7 +541,7 @@ DESCRIPTION:Bidu tal-logħba: 18:30 (Europe/Madrid) · Süper Lig\nStadjum:
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20181214-goztepe-bursaspor@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20181214T173000Z
 DTEND:20181214T191500Z
 SUMMARY:Göztepe 0-0 Bursaspor
@@ -385,7 +550,7 @@ LOCATION:Isonem Park Gürsel Aksel\, İzmir
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20181223-bursaspor-yeni-malatyaspor-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20181223
 DTEND;VALUE=DATE:20181224
 SUMMARY:BURSASPOR | Süper Lig | Ġ17 | 🏟️ | Yeni Malatyaspor 🇹🇷
@@ -393,7 +558,7 @@ DESCRIPTION:Bidu tal-logħba: 14:00 (Europe/Madrid) · Süper Lig
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20181223-bursaspor-yeni-malatyaspor@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20181223T130000Z
 DTEND:20181223T144500Z
 SUMMARY:Bursaspor 1-1 Yeni Malatyaspor
@@ -401,7 +566,7 @@ DESCRIPTION:Süper Lig
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20190121-bursaspor-fenerbahce-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20190121
 DTEND;VALUE=DATE:20190122
 SUMMARY:BURSASPOR | Süper Lig | Ġ18 | 🏟️ | Fenerbahçe 🇹🇷
@@ -409,7 +574,7 @@ DESCRIPTION:Bidu tal-logħba: 18:00 (Europe/Madrid) · Süper Lig
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20190121-bursaspor-fenerbahce@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20190121T170000Z
 DTEND:20190121T184500Z
 SUMMARY:Bursaspor 1-1 Fenerbahçe
@@ -417,7 +582,7 @@ DESCRIPTION:Süper Lig
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20190126-kayserispor-bursaspor-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20190126
 DTEND;VALUE=DATE:20190127
 SUMMARY:BURSASPOR | Süper Lig | Ġ19 | ✈️ | Kayserispor 🇹🇷
@@ -425,7 +590,7 @@ DESCRIPTION:Bidu tal-logħba: 14:00 (Europe/Madrid) · Süper Lig
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20190126-kayserispor-bursaspor@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20190126T130000Z
 DTEND:20190126T144500Z
 SUMMARY:Kayserispor 1-1 Bursaspor
@@ -433,7 +598,7 @@ DESCRIPTION:Süper Lig
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20190204-bursaspor-atiker-konyaspor-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20190204
 DTEND;VALUE=DATE:20190205
 SUMMARY:BURSASPOR | Süper Lig | Ġ20 | 🏟️ | Atiker Konyaspor 🇹🇷
@@ -441,7 +606,7 @@ DESCRIPTION:Bidu tal-logħba: 18:00 (Europe/Madrid) · Süper Lig
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20190204-bursaspor-atiker-konyaspor@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20190204T170000Z
 DTEND:20190204T184500Z
 SUMMARY:Bursaspor 0-0 Atiker Konyaspor
@@ -449,7 +614,7 @@ DESCRIPTION:Süper Lig
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20190209-besiktas-bursaspor-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20190209
 DTEND;VALUE=DATE:20190210
 SUMMARY:BURSASPOR | Süper Lig | Ġ21 | ✈️ | Beşiktaş 🇹🇷
@@ -458,7 +623,7 @@ DESCRIPTION:Bidu tal-logħba: 17:00 (Europe/Madrid) · Süper Lig\nStadjum:
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20190209-besiktas-bursaspor@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20190209T160000Z
 DTEND:20190209T174500Z
 SUMMARY:Beşiktaş 2-0 Bursaspor
@@ -467,7 +632,7 @@ LOCATION:Beşiktaş Park\, İstanbul
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20190216-bursaspor-caykur-rizespor-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20190216
 DTEND;VALUE=DATE:20190217
 SUMMARY:BURSASPOR | Süper Lig | Ġ22 | 🏟️ | Çaykur Rizespor 🇹🇷
@@ -475,7 +640,7 @@ DESCRIPTION:Bidu tal-logħba: 14:00 (Europe/Madrid) · Süper Lig
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20190216-bursaspor-caykur-rizespor@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20190216T130000Z
 DTEND:20190216T144500Z
 SUMMARY:Bursaspor 0-2 Çaykur Rizespor
@@ -483,7 +648,7 @@ DESCRIPTION:Süper Lig
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20190224-istanbul-basaksehir-bursaspor-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20190224
 DTEND;VALUE=DATE:20190225
 SUMMARY:BURSASPOR | Süper Lig | Ġ23 | ✈️ | İstanbul Başakşehir 
@@ -492,7 +657,7 @@ DESCRIPTION:Bidu tal-logħba: 17:00 (Europe/Madrid) · Süper Lig
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20190224-istanbul-basaksehir-bursaspor@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20190224T160000Z
 DTEND:20190224T174500Z
 SUMMARY:İstanbul Başakşehir 3-0 Bursaspor
@@ -500,7 +665,7 @@ DESCRIPTION:Süper Lig
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20190302-bursaspor-sivasspor-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20190302
 DTEND;VALUE=DATE:20190303
 SUMMARY:BURSASPOR | Süper Lig | Ġ24 | 🏟️ | Sivasspor 🇹🇷
@@ -508,7 +673,7 @@ DESCRIPTION:Bidu tal-logħba: 14:00 (Europe/Madrid) · Süper Lig
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20190302-bursaspor-sivasspor@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20190302T130000Z
 DTEND:20190302T144500Z
 SUMMARY:Bursaspor 3-2 Sivasspor
@@ -516,7 +681,7 @@ DESCRIPTION:Süper Lig
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20190309-mke-ankaragucu-bursaspor-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20190309
 DTEND;VALUE=DATE:20190310
 SUMMARY:BURSASPOR | Süper Lig | Ġ25 | ✈️ | MKE Ankaragücü 🇹🇷
@@ -524,7 +689,7 @@ DESCRIPTION:Bidu tal-logħba: 17:00 (Europe/Madrid) · Süper Lig
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20190309-mke-ankaragucu-bursaspor@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20190309T160000Z
 DTEND:20190309T174500Z
 SUMMARY:MKE Ankaragücü 0-0 Bursaspor
@@ -532,7 +697,7 @@ DESCRIPTION:Süper Lig
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20190317-bursaspor-galatasaray-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20190317
 DTEND;VALUE=DATE:20190318
 SUMMARY:BURSASPOR | Süper Lig | Ġ26 | 🏟️ | Galatasaray 🇹🇷
@@ -540,7 +705,7 @@ DESCRIPTION:Bidu tal-logħba: 17:00 (Europe/Madrid) · Süper Lig
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20190317-bursaspor-galatasaray@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20190317T160000Z
 DTEND:20190317T174500Z
 SUMMARY:Bursaspor 2-3 Galatasaray
@@ -548,7 +713,7 @@ DESCRIPTION:Süper Lig
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20190406-alanyaspor-bursaspor-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20190406
 DTEND;VALUE=DATE:20190407
 SUMMARY:BURSASPOR | Süper Lig | Ġ27 | ✈️ | Alanyaspor 🇹🇷
@@ -557,7 +722,7 @@ DESCRIPTION:Bidu tal-logħba: 15:00 (Europe/Madrid) · Süper Lig\nStadjum:
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20190406-alanyaspor-bursaspor@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20190406T130000Z
 DTEND:20190406T144500Z
 SUMMARY:Alanyaspor 1-0 Bursaspor
@@ -566,7 +731,7 @@ LOCATION:Alanya Oba\, Antalya
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20190412-bursaspor-trabzonspor-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20190412
 DTEND;VALUE=DATE:20190413
 SUMMARY:BURSASPOR | Süper Lig | Ġ28 | 🏟️ | Trabzonspor 🇹🇷
@@ -574,7 +739,7 @@ DESCRIPTION:Bidu tal-logħba: 19:30 (Europe/Madrid) · Süper Lig
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20190412-bursaspor-trabzonspor@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20190412T173000Z
 DTEND:20190412T191500Z
 SUMMARY:Bursaspor 0-1 Trabzonspor
@@ -582,7 +747,7 @@ DESCRIPTION:Süper Lig
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20190419-kas-mpasa-sk-bursaspor-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20190419
 DTEND;VALUE=DATE:20190420
 SUMMARY:BURSASPOR | Süper Lig | Ġ29 | ✈️ | Kasımpaşa SK 🇹🇷
@@ -590,7 +755,7 @@ DESCRIPTION:Bidu tal-logħba: 19:30 (Europe/Madrid) · Süper Lig
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20190419-kas-mpasa-sk-bursaspor@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20190419T173000Z
 DTEND:20190419T191500Z
 SUMMARY:Kasımpaşa SK 1-1 Bursaspor
@@ -598,7 +763,7 @@ DESCRIPTION:Süper Lig
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20190428-bursaspor-akhisar-belediyespor-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20190428
 DTEND;VALUE=DATE:20190429
 SUMMARY:BURSASPOR | Süper Lig | Ġ30 | 🏟️ | Akhisar Belediyespor 🇹
@@ -607,7 +772,7 @@ DESCRIPTION:Bidu tal-logħba: 15:00 (Europe/Madrid) · Süper Lig
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20190428-bursaspor-akhisar-belediyespor@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20190428T130000Z
 DTEND:20190428T144500Z
 SUMMARY:Bursaspor 0-0 Akhisar Belediyespor
@@ -615,7 +780,7 @@ DESCRIPTION:Süper Lig
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20190504-bb-erzurumspor-bursaspor-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20190504
 DTEND;VALUE=DATE:20190505
 SUMMARY:BURSASPOR | Süper Lig | Ġ31 | ✈️ | BB Erzurumspor 🇹🇷
@@ -623,7 +788,7 @@ DESCRIPTION:Bidu tal-logħba: 15:00 (Europe/Madrid) · Süper Lig
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20190504-bb-erzurumspor-bursaspor@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20190504T130000Z
 DTEND:20190504T144500Z
 SUMMARY:BB Erzurumspor 2-0 Bursaspor
@@ -631,7 +796,7 @@ DESCRIPTION:Süper Lig
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20190510-antalyaspor-bursaspor-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20190510
 DTEND;VALUE=DATE:20190511
 SUMMARY:BURSASPOR | Süper Lig | Ġ32 | ✈️ | Antalyaspor 🇹🇷
@@ -639,7 +804,7 @@ DESCRIPTION:Bidu tal-logħba: 19:30 (Europe/Madrid) · Süper Lig
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20190510-antalyaspor-bursaspor@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20190510T173000Z
 DTEND:20190510T191500Z
 SUMMARY:Antalyaspor 0-1 Bursaspor
@@ -647,7 +812,7 @@ DESCRIPTION:Süper Lig
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20190519-bursaspor-goztepe-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20190519
 DTEND;VALUE=DATE:20190520
 SUMMARY:BURSASPOR | Süper Lig | Ġ33 | 🏟️ | Göztepe 🇹🇷
@@ -655,7 +820,7 @@ DESCRIPTION:Bidu tal-logħba: 15:00 (Europe/Madrid) · Süper Lig
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20190519-bursaspor-goztepe@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20190519T130000Z
 DTEND:20190519T144500Z
 SUMMARY:Bursaspor 0-0 Göztepe
@@ -663,7 +828,7 @@ DESCRIPTION:Süper Lig
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20190526-yeni-malatyaspor-bursaspor-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20190526
 DTEND;VALUE=DATE:20190527
 SUMMARY:BURSASPOR | Süper Lig | Ġ34 | ✈️ | Yeni Malatyaspor 🇹🇷
@@ -671,15 +836,319 @@ DESCRIPTION:Bidu tal-logħba: 18:00 (Europe/Madrid) · Süper Lig
 END:VEVENT
 BEGIN:VEVENT
 UID:superligtr-20190526-yeni-malatyaspor-bursaspor@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20190526T160000Z
 DTEND:20190526T174500Z
 SUMMARY:Yeni Malatyaspor 1-2 Bursaspor
 DESCRIPTION:Süper Lig
 END:VEVENT
 BEGIN:VEVENT
+UID:turkishcup-20201104-bursaspor-kars-yaka-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20201104
+DTEND;VALUE=DATE:20201105
+SUMMARY:BURSASPOR | Tazza tat-Turkija | It-tielet rawnd | 🏟️ | Karşı
+ yaka 🇹🇷
+DESCRIPTION:Bidu tal-logħba: 18:30 (Europe/Madrid) · Tazza tat-Turkija\nS
+ tadjum: Bursa Büyükşehir Belediye\, Bursa
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20201104-bursaspor-kars-yaka@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20201104T173000Z
+DTEND:20201104T191500Z
+SUMMARY:Bursaspor 1-1 Karşıyaka
+DESCRIPTION:Tazza tat-Turkija\nBursaspor won 7–6 on penalties.
+LOCATION:Bursa Büyükşehir Belediye\, Bursa
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20201124-bursaspor-1922-konyaspor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20201124
+DTEND;VALUE=DATE:20201125
+SUMMARY:BURSASPOR | Tazza tat-Turkija | Ir-raba' rawnd | 🏟️ | 1922 Kon
+ yaspor 🇹🇷
+DESCRIPTION:Bidu tal-logħba: 17:00 (Europe/Madrid) · Tazza tat-Turkija\nS
+ tadjum: Bursa Büyükşehir Belediye\, Bursa
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20201124-bursaspor-1922-konyaspor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20201124T160000Z
+DTEND:20201124T174500Z
+SUMMARY:Bursaspor 1-0 1922 Konyaspor
+DESCRIPTION:Tazza tat-Turkija
+LOCATION:Bursa Büyükşehir Belediye\, Bursa
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20201215-goztepe-bursaspor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20201215
+DTEND;VALUE=DATE:20201216
+SUMMARY:BURSASPOR | Tazza tat-Turkija | Il-ħames rawnd | ✈️ | Göztepe
+  🇹🇷
+DESCRIPTION:Bidu tal-logħba: 16:30 (Europe/Madrid) · Tazza tat-Turkija\nS
+ tadjum: Gürsel Aksel\, İzmir
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20201215-goztepe-bursaspor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20201215T153000Z
+DTEND:20201215T171500Z
+SUMMARY:Göztepe 4-5 Bursaspor
+DESCRIPTION:Tazza tat-Turkija
+LOCATION:Gürsel Aksel\, İzmir
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20210112-bursaspor-antalyaspor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210112
+DTEND;VALUE=DATE:20210113
+SUMMARY:BURSASPOR | Tazza tat-Turkija | Ottavi tal-finali | 🏟️ | Antal
+ yaspor 🇹🇷
+DESCRIPTION:Bidu tal-logħba: 13:45 (Europe/Madrid) · Tazza tat-Turkija\nS
+ tadjum: Bursa Büyükşehir Belediye\, Bursa
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20210112-bursaspor-antalyaspor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210112T124500Z
+DTEND:20210112T143000Z
+SUMMARY:Bursaspor 0-3 Antalyaspor
+DESCRIPTION:Tazza tat-Turkija
+LOCATION:Bursa Büyükşehir Belediye\, Bursa
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20211027-bursaspor-ceyhanspor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20211027
+DTEND;VALUE=DATE:20211028
+SUMMARY:BURSASPOR | Tazza tat-Turkija | It-tielet rawnd | 🏟️ | Ceyhans
+ por 🇹🇷
+DESCRIPTION:Bidu tal-logħba: 17:00 (Europe/Madrid) · Tazza tat-Turkija\nS
+ tadjum: Bitci Timsah\, Bursa
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20211027-bursaspor-ceyhanspor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20211027T150000Z
+DTEND:20211027T164500Z
+SUMMARY:Bursaspor 6-1 Ceyhanspor
+DESCRIPTION:Tazza tat-Turkija
+LOCATION:Bitci Timsah\, Bursa
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20211130-bursaspor-k-rsehir-belediyespor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20211130
+DTEND;VALUE=DATE:20211201
+SUMMARY:BURSASPOR | Tazza tat-Turkija | Ir-raba' rawnd | 🏟️ | Kırşeh
+ ir Belediyespor 🇹🇷
+DESCRIPTION:Bidu tal-logħba: 13:00 (Europe/Madrid) · Tazza tat-Turkija\nS
+ tadjum: Bitci Timsah\, Bursa
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20211130-bursaspor-k-rsehir-belediyespor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20211130T120000Z
+DTEND:20211130T134500Z
+SUMMARY:Bursaspor 2-1 Kırşehir Belediyespor
+DESCRIPTION:Tazza tat-Turkija
+LOCATION:Bitci Timsah\, Bursa
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20211230-gaziantep-bursaspor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20211230
+DTEND;VALUE=DATE:20211231
+SUMMARY:BURSASPOR | Tazza tat-Turkija | Il-ħames rawnd | ✈️ | Gaziante
+ p FK 🇹🇷
+DESCRIPTION:Bidu tal-logħba: 16:30 (Europe/Madrid) · Tazza tat-Turkija\nS
+ tadjum: Kalyon\, Gaziantep
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20211230-gaziantep-bursaspor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20211230T153000Z
+DTEND:20211230T171500Z
+SUMMARY:Gaziantep FK 1-1 Bursaspor
+DESCRIPTION:Tazza tat-Turkija\nGaziantep FK won 5–4 on penalties.
+LOCATION:Kalyon\, Gaziantep
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20220928-bursaspor-boyabat-1868-spor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220928
+DTEND;VALUE=DATE:20220929
+SUMMARY:BURSASPOR | Tazza tat-Turkija | It-tieni rawnd | 🏟️ | Boyabat 
+ 1868 Spor 🇹🇷
+DESCRIPTION:Bidu tal-logħba: 19:00 (Europe/Madrid) · Tazza tat-Turkija\nS
+ tadjum: -\, -
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20220928-bursaspor-boyabat-1868-spor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220928T170000Z
+DTEND:20220928T184500Z
+SUMMARY:Bursaspor 0-1 Boyabat 1868 Spor
+DESCRIPTION:Tazza tat-Turkija
+LOCATION:-\, -
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20231010-bursaspor-golcukspor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231010
+DTEND;VALUE=DATE:20231011
+SUMMARY:BURSASPOR | Tazza tat-Turkija | It-tieni rawnd | 🏟️ | Gölcük
+ spor 🇹🇷
+DESCRIPTION:Bidu tal-logħba: 19:00 (Europe/Madrid) · Tazza tat-Turkija\nS
+ tadjum: Sütaş Timsah\, Bursa
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20231010-bursaspor-golcukspor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20231010T170000Z
+DTEND:20231010T184500Z
+SUMMARY:Bursaspor 1-2 Gölcükspor
+DESCRIPTION:Tazza tat-Turkija
+LOCATION:Sütaş Timsah\, Bursa
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20240912-bozuyuk-vitraspor-bursaspor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240912
+DTEND;VALUE=DATE:20240913
+SUMMARY:BURSASPOR | Tazza tat-Turkija | L-ewwel rawnd | ✈️ | Bozüyük 
+ Vitraspor 🇹🇷
+DESCRIPTION:Bidu tal-logħba: 15:00 (Europe/Madrid) · Tazza tat-Turkija\nS
+ tadjum: Gölpazarı İlçe\, Bilecik
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20240912-bozuyuk-vitraspor-bursaspor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240912T130000Z
+DTEND:20240912T144500Z
+SUMMARY:Bozüyük Vitraspor 0-1 Bursaspor
+DESCRIPTION:Tazza tat-Turkija
+LOCATION:Gölpazarı İlçe\, Bilecik
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20241010-usakspor-bursaspor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241010
+DTEND;VALUE=DATE:20241011
+SUMMARY:BURSASPOR | Tazza tat-Turkija | It-tieni rawnd | ✈️ | Uşakspor
+  🇹🇷
+DESCRIPTION:Bidu tal-logħba: 14:00 (Europe/Madrid) · Tazza tat-Turkija\nS
+ tadjum: Uşak 1 Eylül\, Usak
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20241010-usakspor-bursaspor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20241010T120000Z
+DTEND:20241010T134500Z
+SUMMARY:Uşakspor 0-1 Bursaspor
+DESCRIPTION:Tazza tat-Turkija
+LOCATION:Uşak 1 Eylül\, Usak
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20241031-bursaspor-turgutluspor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241031
+DTEND;VALUE=DATE:20241101
+SUMMARY:BURSASPOR | Tazza tat-Turkija | It-tielet rawnd | 🏟️ | Turgutl
+ uspor 🇹🇷
+DESCRIPTION:Bidu tal-logħba: 18:30 (Europe/Madrid) · Tazza tat-Turkija\nS
+ tadjum: Yüzüncü Yıl Atatürk\, Bursa
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20241031-bursaspor-turgutluspor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20241031T173000Z
+DTEND:20241031T191500Z
+SUMMARY:Bursaspor 3-1 Turgutluspor
+DESCRIPTION:Tazza tat-Turkija
+LOCATION:Yüzüncü Yıl Atatürk\, Bursa
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20241204-bursaspor-vanspor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241204
+DTEND;VALUE=DATE:20241205
+SUMMARY:BURSASPOR | Tazza tat-Turkija | Ir-raba' rawnd | 🏟️ | Vanspor 
+ 🇹🇷
+DESCRIPTION:Bidu tal-logħba: 18:30 (Europe/Madrid) · Tazza tat-Turkija\nS
+ tadjum: Yüzüncü Yıl Atatürk\, Bursa
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20241204-bursaspor-vanspor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20241204T173000Z
+DTEND:20241204T191500Z
+SUMMARY:Bursaspor 2-2 Vanspor
+DESCRIPTION:Tazza tat-Turkija\nVanspor won 7–6 on penalties.
+LOCATION:Yüzüncü Yıl Atatürk\, Bursa
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20250904-bursaspor-sogutspor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250904
+DTEND;VALUE=DATE:20250905
+SUMMARY:BURSASPOR | Tazza tat-Turkija | L-ewwel rawnd | 🏟️ | Söğüts
+ por 🇹🇷
+DESCRIPTION:Bidu tal-logħba: 20:00 (Europe/Madrid) · Tazza tat-Turkija\nS
+ tadjum: Atatürk Spor Kompleksi Matlı\, Bursa
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20250904-bursaspor-sogutspor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250904T180000Z
+DTEND:20250904T194500Z
+SUMMARY:Bursaspor 7-0 Söğütspor
+DESCRIPTION:Tazza tat-Turkija
+LOCATION:Atatürk Spor Kompleksi Matlı\, Bursa
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20250917-karadeniz-eregli-belediye-bursaspor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250917
+DTEND;VALUE=DATE:20250918
+SUMMARY:BURSASPOR | Tazza tat-Turkija | It-tieni rawnd | ✈️ | Karadeniz
+  Ereğli Belediye 🇹🇷
+DESCRIPTION:Bidu tal-logħba: 13:00 (Europe/Madrid) · Tazza tat-Turkija\nS
+ tadjum: Şehit Vefa Karakurdu Stadium\, Zonguldak
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20250917-karadeniz-eregli-belediye-bursaspor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250917T110000Z
+DTEND:20250917T124500Z
+SUMMARY:Karadeniz Ereğli Belediye 1-2 Bursaspor
+DESCRIPTION:Tazza tat-Turkija
+LOCATION:Şehit Vefa Karakurdu Stadium\, Zonguldak
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20251029-antalyaspor-bursaspor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20251029
+DTEND;VALUE=DATE:20251030
+SUMMARY:BURSASPOR | Tazza tat-Turkija | It-tielet rawnd | ✈️ | Antalyas
+ por 🇹🇷
+DESCRIPTION:Bidu tal-logħba: 18:30 (Europe/Madrid) · Tazza tat-Turkija\nS
+ tadjum: Antalya Stadium\, Antalya
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20251029-antalyaspor-bursaspor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20251029T173000Z
+DTEND:20251029T191500Z
+SUMMARY:Antalyaspor 3-0 Bursaspor
+DESCRIPTION:Tazza tat-Turkija
+LOCATION:Antalya Stadium\, Antalya
+END:VEVENT
+BEGIN:VEVENT
 UID:lig1tr-20260809-bodrum-bursaspor-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260809
 DTEND;VALUE=DATE:20260810
 SUMMARY:BURSASPOR | 1. Lig | Ġ1 | ✈️ | Bodrum 🇹🇷
@@ -688,7 +1157,7 @@ DESCRIPTION:Bidu tal-logħba: 20:30 (Europe/Madrid) · TFF 1. Lig\nStadjum:
 END:VEVENT
 BEGIN:VEVENT
 UID:lig1tr-20260809-bodrum-bursaspor@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260809T183000Z
 DTEND:20260809T201500Z
 SUMMARY:Bodrum 0-2 Bursaspor
@@ -697,7 +1166,7 @@ LOCATION:Bodrum İlçe Stadyumu
 END:VEVENT
 BEGIN:VEVENT
 UID:lig1tr-20260815-bursaspor-igd-r-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260815
 DTEND;VALUE=DATE:20260816
 SUMMARY:BURSASPOR | 1. Lig | Ġ2 | 🏟️ | Iğdır 🇹🇷
@@ -706,7 +1175,7 @@ DESCRIPTION:Bidu tal-logħba: 20:30 (Europe/Madrid) · TFF 1. Lig\nStadjum:
 END:VEVENT
 BEGIN:VEVENT
 UID:lig1tr-20260815-bursaspor-igd-r@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260815T183000Z
 DTEND:20260815T201500Z
 SUMMARY:Bursaspor 1-0 Iğdır
@@ -715,7 +1184,7 @@ LOCATION:Bursa Büyükşehir Belediye Stadyumu
 END:VEVENT
 BEGIN:VEVENT
 UID:lig1tr-20260821-karagumruk-bursaspor-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260821
 DTEND;VALUE=DATE:20260822
 SUMMARY:BURSASPOR | 1. Lig | Ġ3 | ✈️ | Karagümrük 🇹🇷
@@ -724,7 +1193,7 @@ DESCRIPTION:Bidu tal-logħba: 20:30 (Europe/Madrid) · TFF 1. Lig\nStadjum:
 END:VEVENT
 BEGIN:VEVENT
 UID:lig1tr-20260821-karagumruk-bursaspor@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260821T183000Z
 DTEND:20260821T201500Z
 SUMMARY:Karagümrük 2-1 Bursaspor
@@ -733,7 +1202,7 @@ LOCATION:Yusuf Ziya Öniş Stadyumu
 END:VEVENT
 BEGIN:VEVENT
 UID:lig1tr-20260829-kayserispor-bursaspor-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260829
 DTEND;VALUE=DATE:20260830
 SUMMARY:BURSASPOR | 1. Lig | Ġ4 | ✈️ | Kayserispor 🇹🇷
@@ -742,7 +1211,7 @@ DESCRIPTION:Bidu tal-logħba: 18:00 (Europe/Madrid) · TFF 1. Lig\nStadjum:
 END:VEVENT
 BEGIN:VEVENT
 UID:lig1tr-20260829-kayserispor-bursaspor@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260829T160000Z
 DTEND:20260829T174500Z
 SUMMARY:Kayserispor 1-2 Bursaspor
@@ -751,7 +1220,7 @@ LOCATION:Kayseri Kadir Has Şehir Stadyumu
 END:VEVENT
 BEGIN:VEVENT
 UID:lig1tr-20260903-bursaspor-istanbulspor-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260903
 DTEND;VALUE=DATE:20260904
 SUMMARY:BURSASPOR | 1. Lig | Ġ5 | 🏟️ | İstanbulspor 🇹🇷
@@ -760,7 +1229,7 @@ DESCRIPTION:Bidu tal-logħba: 19:00 (Europe/Madrid) · TFF 1. Lig\nStadjum:
 END:VEVENT
 BEGIN:VEVENT
 UID:lig1tr-20260903-bursaspor-istanbulspor@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260903T170000Z
 DTEND:20260903T184500Z
 SUMMARY:Bursaspor 4-0 İstanbulspor
@@ -769,7 +1238,7 @@ LOCATION:Bursa Büyükşehir Belediye Stadyumu
 END:VEVENT
 BEGIN:VEVENT
 UID:lig1tr-20260907-manisa-bursaspor-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260907
 DTEND;VALUE=DATE:20260908
 SUMMARY:BURSASPOR | 1. Lig | Ġ6 | ✈️ | Manisa 🇹🇷
@@ -778,7 +1247,7 @@ DESCRIPTION:Bidu tal-logħba: 19:00 (Europe/Madrid) · TFF 1. Lig\nStadjum:
 END:VEVENT
 BEGIN:VEVENT
 UID:lig1tr-20260907-manisa-bursaspor@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260907T170000Z
 DTEND:20260907T184500Z
 SUMMARY:Manisa 1-2 Bursaspor
@@ -787,7 +1256,7 @@ LOCATION:Manisa 19 Mayıs Stadyumu
 END:VEVENT
 BEGIN:VEVENT
 UID:lig1tr-20260913-bursaspor-esenler-erokspor-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260913
 DTEND;VALUE=DATE:20260914
 SUMMARY:BURSASPOR | 1. Lig | Ġ7 | 🏟️ | Esenler Erokspor 🇹🇷
@@ -796,7 +1265,7 @@ DESCRIPTION:Bidu tal-logħba: 19:00 (Europe/Madrid) · TFF 1. Lig\nStadjum:
 END:VEVENT
 BEGIN:VEVENT
 UID:lig1tr-20260913-bursaspor-esenler-erokspor@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260913T170000Z
 DTEND:20260913T184500Z
 SUMMARY:Bursaspor 2-2 Esenler Erokspor
@@ -805,7 +1274,7 @@ LOCATION:Bursa Büyükşehir Belediye Stadyumu
 END:VEVENT
 BEGIN:VEVENT
 UID:lig1tr-20260919-batman-petrolspor-bursaspor-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260919
 DTEND;VALUE=DATE:20260920
 SUMMARY:BURSASPOR | 1. Lig | Ġ8 | ✈️ | Batman Petrolspor 🇹🇷
@@ -814,7 +1283,7 @@ DESCRIPTION:Bidu tal-logħba: 19:00 (Europe/Madrid) · TFF 1. Lig\nStadjum:
 END:VEVENT
 BEGIN:VEVENT
 UID:lig1tr-20260919-batman-petrolspor-bursaspor@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260919T170000Z
 DTEND:20260919T184500Z
 SUMMARY:Batman Petrolspor 1-2 Bursaspor
@@ -823,7 +1292,7 @@ LOCATION:Batman Yeni Şehir Stadyumu
 END:VEVENT
 BEGIN:VEVENT
 UID:lig1tr-20261011-bursaspor-mardin-1969-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261011
 DTEND;VALUE=DATE:20261012
 SUMMARY:BURSASPOR | 1. Lig | Ġ9 | 🏟️ | Mardin 1969 🇹🇷
@@ -831,7 +1300,7 @@ DESCRIPTION:TFF 1. Lig\nStadjum: Bursa Büyükşehir Belediye Stadyumu
 END:VEVENT
 BEGIN:VEVENT
 UID:lig1tr-20261011-bursaspor-mardin-1969@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261011
 DTEND;VALUE=DATE:20261012
 SUMMARY:Bursaspor 1-2 Mardin 1969
@@ -840,7 +1309,7 @@ LOCATION:Bursa Büyükşehir Belediye Stadyumu
 END:VEVENT
 BEGIN:VEVENT
 UID:lig1tr-20261014-muglaspor-bursaspor-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261014
 DTEND;VALUE=DATE:20261015
 SUMMARY:BURSASPOR | 1. Lig | Ġ10 | ✈️ | Muğlaspor 🇹🇷
@@ -848,7 +1317,7 @@ DESCRIPTION:TFF 1. Lig\nStadjum: Bodrum İlçe Stadyumu
 END:VEVENT
 BEGIN:VEVENT
 UID:lig1tr-20261014-muglaspor-bursaspor@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261014
 DTEND;VALUE=DATE:20261015
 SUMMARY:Muğlaspor 0-3 Bursaspor
@@ -857,7 +1326,7 @@ LOCATION:Bodrum İlçe Stadyumu
 END:VEVENT
 BEGIN:VEVENT
 UID:lig1tr-20261018-bursaspor-pendikspor-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261018
 DTEND;VALUE=DATE:20261019
 SUMMARY:BURSASPOR | 1. Lig | Ġ11 | 🏟️ | Pendikspor 🇹🇷
@@ -865,7 +1334,7 @@ DESCRIPTION:TFF 1. Lig\nStadjum: Bursa Büyükşehir Belediye Stadyumu
 END:VEVENT
 BEGIN:VEVENT
 UID:lig1tr-20261018-bursaspor-pendikspor@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261018
 DTEND;VALUE=DATE:20261019
 SUMMARY:Bursaspor 2-0 Pendikspor
@@ -874,7 +1343,7 @@ LOCATION:Bursa Büyükşehir Belediye Stadyumu
 END:VEVENT
 BEGIN:VEVENT
 UID:lig1tr-20261025-keciorengucu-bursaspor-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261025
 DTEND;VALUE=DATE:20261026
 SUMMARY:BURSASPOR | 1. Lig | Ġ12 | ✈️ | Keçiörengücü 🇹🇷
@@ -882,7 +1351,7 @@ DESCRIPTION:TFF 1. Lig\nStadjum: Aktepe Stadyumu
 END:VEVENT
 BEGIN:VEVENT
 UID:lig1tr-20261025-keciorengucu-bursaspor@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261025
 DTEND;VALUE=DATE:20261026
 SUMMARY:Keçiörengücü 2-4 Bursaspor
@@ -891,7 +1360,7 @@ LOCATION:Aktepe Stadyumu
 END:VEVENT
 BEGIN:VEVENT
 UID:lig1tr-20261101-bursaspor-band-rmaspor-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261101
 DTEND;VALUE=DATE:20261102
 SUMMARY:BURSASPOR | 1. Lig | Ġ13 | 🏟️ | Bandırmaspor 🇹🇷
@@ -899,7 +1368,7 @@ DESCRIPTION:TFF 1. Lig\nStadjum: Bursa Büyükşehir Belediye Stadyumu
 END:VEVENT
 BEGIN:VEVENT
 UID:lig1tr-20261101-bursaspor-band-rmaspor@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261101
 DTEND;VALUE=DATE:20261102
 SUMMARY:Bursaspor 3-0 Bandırmaspor
@@ -908,7 +1377,7 @@ LOCATION:Bursa Büyükşehir Belediye Stadyumu
 END:VEVENT
 BEGIN:VEVENT
 UID:lig1tr-20261108-antalyaspor-bursaspor-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261108
 DTEND;VALUE=DATE:20261109
 SUMMARY:BURSASPOR | 1. Lig | Ġ14 | ✈️ | Antalyaspor 🇹🇷
@@ -916,7 +1385,7 @@ DESCRIPTION:TFF 1. Lig\nStadjum: Antalya Stadyumu
 END:VEVENT
 BEGIN:VEVENT
 UID:lig1tr-20261108-antalyaspor-bursaspor@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261108
 DTEND;VALUE=DATE:20261109
 SUMMARY:Antalyaspor 1-1 Bursaspor
@@ -925,7 +1394,7 @@ LOCATION:Antalya Stadyumu
 END:VEVENT
 BEGIN:VEVENT
 UID:lig1tr-20261122-bursaspor-sivasspor-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261122
 DTEND;VALUE=DATE:20261123
 SUMMARY:BURSASPOR | 1. Lig | Ġ15 | 🏟️ | Sivasspor 🇹🇷
@@ -933,7 +1402,7 @@ DESCRIPTION:TFF 1. Lig\nStadjum: Bursa Büyükşehir Belediye Stadyumu
 END:VEVENT
 BEGIN:VEVENT
 UID:lig1tr-20261122-bursaspor-sivasspor@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261122
 DTEND;VALUE=DATE:20261123
 SUMMARY:Bursaspor 2-0 Sivasspor
@@ -942,7 +1411,7 @@ LOCATION:Bursa Büyükşehir Belediye Stadyumu
 END:VEVENT
 BEGIN:VEVENT
 UID:lig1tr-20261129-vanspor-bursaspor-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261129
 DTEND;VALUE=DATE:20261130
 SUMMARY:BURSASPOR | 1. Lig | Ġ16 | ✈️ | Vanspor 🇹🇷
@@ -950,7 +1419,7 @@ DESCRIPTION:TFF 1. Lig\nStadjum: Spor Toto Akhisar Stadyumu
 END:VEVENT
 BEGIN:VEVENT
 UID:lig1tr-20261129-vanspor-bursaspor@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261129
 DTEND;VALUE=DATE:20261130
 SUMMARY:Vanspor 1-1 Bursaspor
@@ -959,7 +1428,7 @@ LOCATION:Spor Toto Akhisar Stadyumu
 END:VEVENT
 BEGIN:VEVENT
 UID:turkishcup-20261202-silivrispor-bursaspor-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261203
 SUMMARY:BURSASPOR | Tazza tat-Turkija | Ir-raba' rawnd | ✈️ | Silivrisp
@@ -969,7 +1438,7 @@ DESCRIPTION:Bidu tal-logħba: 11:30 (Europe/Madrid) · Tazza tat-Turkija\nS
 END:VEVENT
 BEGIN:VEVENT
 UID:turkishcup-20261202-silivrispor-bursaspor@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261202T103000Z
 DTEND:20261202T121500Z
 SUMMARY:Silivrispor 2-7 Bursaspor
@@ -978,7 +1447,7 @@ LOCATION:Silivri Müjdat Gürsu\, Istanbul
 END:VEVENT
 BEGIN:VEVENT
 UID:lig1tr-20261206-bursaspor-boluspor-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:BURSASPOR | 1. Lig | Ġ17 | 🏟️ | Boluspor 🇹🇷
@@ -986,7 +1455,7 @@ DESCRIPTION:TFF 1. Lig\nStadjum: Bursa Büyükşehir Belediye Stadyumu
 END:VEVENT
 BEGIN:VEVENT
 UID:lig1tr-20261206-bursaspor-boluspor@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:Bursaspor 4-1 Boluspor
@@ -995,7 +1464,7 @@ LOCATION:Bursa Büyükşehir Belediye Stadyumu
 END:VEVENT
 BEGIN:VEVENT
 UID:lig1tr-20261220-bursaspor-umraniyespor-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:BURSASPOR | 1. Lig | Ġ19 | 🏟️ | Ümraniyespor 🇹🇷
@@ -1003,7 +1472,7 @@ DESCRIPTION:Ħin għad irid jiġi kkonfermat · TFF 1. Lig
 END:VEVENT
 BEGIN:VEVENT
 UID:lig1tr-20261220-bursaspor-umraniyespor@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:Bursaspor - Ümraniyespor · TBD
@@ -1013,7 +1482,7 @@ LOCATION:Bursa Büyükşehir Belediye Stadyumu
 END:VEVENT
 BEGIN:VEVENT
 UID:turkishcup-20261222-basaksehir-bursaspor-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
 SUMMARY:BURSASPOR | Tazza tat-Turkija | Il-ħames rawnd | ✈️ | Başakş
@@ -1023,7 +1492,7 @@ DESCRIPTION:Bidu tal-logħba: 16:30 (Europe/Madrid) · Tazza tat-Turkija\nS
 END:VEVENT
 BEGIN:VEVENT
 UID:turkishcup-20261222-basaksehir-bursaspor@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261222T153000Z
 DTEND:20261222T171500Z
 SUMMARY:Başakşehir - Bursaspor
@@ -1032,7 +1501,7 @@ LOCATION:Başakşehir Fatih Terim\, İstanbul
 END:VEVENT
 BEGIN:VEVENT
 UID:lig1tr-20270110-bursaspor-bodrum-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:BURSASPOR | 1. Lig | Ġ20 | 🏟️ | Bodrum 🇹🇷
@@ -1040,7 +1509,7 @@ DESCRIPTION:Ħin għad irid jiġi kkonfermat · TFF 1. Lig
 END:VEVENT
 BEGIN:VEVENT
 UID:lig1tr-20270110-bursaspor-bodrum@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:Bursaspor - Bodrum · TBD
@@ -1050,7 +1519,7 @@ LOCATION:Bursa Büyükşehir Belediye Stadyumu
 END:VEVENT
 BEGIN:VEVENT
 UID:lig1tr-20270117-igd-r-bursaspor-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 SUMMARY:BURSASPOR | 1. Lig | Ġ21 | ✈️ | Iğdır 🇹🇷
@@ -1058,7 +1527,7 @@ DESCRIPTION:Ħin għad irid jiġi kkonfermat · TFF 1. Lig
 END:VEVENT
 BEGIN:VEVENT
 UID:lig1tr-20270117-igd-r-bursaspor@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 SUMMARY:Iğdır - Bursaspor · TBD
@@ -1068,7 +1537,7 @@ LOCATION:Aktepe Stadyumu
 END:VEVENT
 BEGIN:VEVENT
 UID:lig1tr-20270124-bursaspor-karagumruk-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
 SUMMARY:BURSASPOR | 1. Lig | Ġ22 | 🏟️ | Karagümrük 🇹🇷
@@ -1076,7 +1545,7 @@ DESCRIPTION:Ħin għad irid jiġi kkonfermat · TFF 1. Lig
 END:VEVENT
 BEGIN:VEVENT
 UID:lig1tr-20270124-bursaspor-karagumruk@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
 SUMMARY:Bursaspor - Karagümrük · TBD
@@ -1086,7 +1555,7 @@ LOCATION:Bursa Büyükşehir Belediye Stadyumu
 END:VEVENT
 BEGIN:VEVENT
 UID:lig1tr-20270131-bursaspor-kayserispor-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:BURSASPOR | 1. Lig | Ġ23 | 🏟️ | Kayserispor 🇹🇷
@@ -1094,7 +1563,7 @@ DESCRIPTION:Ħin għad irid jiġi kkonfermat · TFF 1. Lig
 END:VEVENT
 BEGIN:VEVENT
 UID:lig1tr-20270131-bursaspor-kayserispor@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:Bursaspor - Kayserispor · TBD
@@ -1104,7 +1573,7 @@ LOCATION:Bursa Büyükşehir Belediye Stadyumu
 END:VEVENT
 BEGIN:VEVENT
 UID:lig1tr-20270207-istanbulspor-bursaspor-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
 SUMMARY:BURSASPOR | 1. Lig | Ġ24 | ✈️ | İstanbulspor 🇹🇷
@@ -1112,7 +1581,7 @@ DESCRIPTION:Ħin għad irid jiġi kkonfermat · TFF 1. Lig
 END:VEVENT
 BEGIN:VEVENT
 UID:lig1tr-20270207-istanbulspor-bursaspor@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
 SUMMARY:İstanbulspor - Bursaspor · TBD
@@ -1122,7 +1591,7 @@ LOCATION:Necmi Kadıoğlu Stadyumu
 END:VEVENT
 BEGIN:VEVENT
 UID:lig1tr-20270214-bursaspor-manisa-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
 SUMMARY:BURSASPOR | 1. Lig | Ġ25 | 🏟️ | Manisa 🇹🇷
@@ -1130,7 +1599,7 @@ DESCRIPTION:Ħin għad irid jiġi kkonfermat · TFF 1. Lig
 END:VEVENT
 BEGIN:VEVENT
 UID:lig1tr-20270214-bursaspor-manisa@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
 SUMMARY:Bursaspor - Manisa · TBD
@@ -1140,7 +1609,7 @@ LOCATION:Bursa Büyükşehir Belediye Stadyumu
 END:VEVENT
 BEGIN:VEVENT
 UID:lig1tr-20270217-esenler-erokspor-bursaspor-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270217
 DTEND;VALUE=DATE:20270218
 SUMMARY:BURSASPOR | 1. Lig | Ġ26 | ✈️ | Esenler Erokspor 🇹🇷
@@ -1148,7 +1617,7 @@ DESCRIPTION:Ħin għad irid jiġi kkonfermat · TFF 1. Lig
 END:VEVENT
 BEGIN:VEVENT
 UID:lig1tr-20270217-esenler-erokspor-bursaspor@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270217
 DTEND;VALUE=DATE:20270218
 SUMMARY:Esenler Erokspor - Bursaspor · TBD
@@ -1158,7 +1627,7 @@ LOCATION:Esenler Stadyumu
 END:VEVENT
 BEGIN:VEVENT
 UID:lig1tr-20270221-bursaspor-batman-petrolspor-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270221
 DTEND;VALUE=DATE:20270222
 SUMMARY:BURSASPOR | 1. Lig | Ġ27 | 🏟️ | Batman Petrolspor 🇹🇷
@@ -1166,7 +1635,7 @@ DESCRIPTION:Ħin għad irid jiġi kkonfermat · TFF 1. Lig
 END:VEVENT
 BEGIN:VEVENT
 UID:lig1tr-20270221-bursaspor-batman-petrolspor@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270221
 DTEND;VALUE=DATE:20270222
 SUMMARY:Bursaspor - Batman Petrolspor · TBD
@@ -1176,7 +1645,7 @@ LOCATION:Bursa Büyükşehir Belediye Stadyumu
 END:VEVENT
 BEGIN:VEVENT
 UID:lig1tr-20270228-mardin-1969-bursaspor-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:BURSASPOR | 1. Lig | Ġ28 | ✈️ | Mardin 1969 🇹🇷
@@ -1184,7 +1653,7 @@ DESCRIPTION:Ħin għad irid jiġi kkonfermat · TFF 1. Lig
 END:VEVENT
 BEGIN:VEVENT
 UID:lig1tr-20270228-mardin-1969-bursaspor@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:Mardin 1969 - Bursaspor · TBD
@@ -1194,7 +1663,7 @@ LOCATION:21 Kasım Stadyumu
 END:VEVENT
 BEGIN:VEVENT
 UID:lig1tr-20270307-bursaspor-muglaspor-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270308
 SUMMARY:BURSASPOR | 1. Lig | Ġ29 | 🏟️ | Muğlaspor 🇹🇷
@@ -1202,7 +1671,7 @@ DESCRIPTION:Ħin għad irid jiġi kkonfermat · TFF 1. Lig
 END:VEVENT
 BEGIN:VEVENT
 UID:lig1tr-20270307-bursaspor-muglaspor@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270308
 SUMMARY:Bursaspor - Muğlaspor · TBD
@@ -1212,7 +1681,7 @@ LOCATION:Bursa Büyükşehir Belediye Stadyumu
 END:VEVENT
 BEGIN:VEVENT
 UID:lig1tr-20270314-pendikspor-bursaspor-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
 SUMMARY:BURSASPOR | 1. Lig | Ġ30 | ✈️ | Pendikspor 🇹🇷
@@ -1220,7 +1689,7 @@ DESCRIPTION:Ħin għad irid jiġi kkonfermat · TFF 1. Lig
 END:VEVENT
 BEGIN:VEVENT
 UID:lig1tr-20270314-pendikspor-bursaspor@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
 SUMMARY:Pendikspor - Bursaspor · TBD
@@ -1230,7 +1699,7 @@ LOCATION:Pendik Stadyumu
 END:VEVENT
 BEGIN:VEVENT
 UID:lig1tr-20270321-bursaspor-keciorengucu-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270321
 DTEND;VALUE=DATE:20270322
 SUMMARY:BURSASPOR | 1. Lig | Ġ31 | 🏟️ | Keçiörengücü 🇹🇷
@@ -1238,7 +1707,7 @@ DESCRIPTION:Ħin għad irid jiġi kkonfermat · TFF 1. Lig
 END:VEVENT
 BEGIN:VEVENT
 UID:lig1tr-20270321-bursaspor-keciorengucu@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270321
 DTEND;VALUE=DATE:20270322
 SUMMARY:Bursaspor - Keçiörengücü · TBD
@@ -1248,7 +1717,7 @@ LOCATION:Bursa Büyükşehir Belediye Stadyumu
 END:VEVENT
 BEGIN:VEVENT
 UID:lig1tr-20270404-band-rmaspor-bursaspor-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270404
 DTEND;VALUE=DATE:20270405
 SUMMARY:BURSASPOR | 1. Lig | Ġ32 | ✈️ | Bandırmaspor 🇹🇷
@@ -1256,7 +1725,7 @@ DESCRIPTION:Ħin għad irid jiġi kkonfermat · TFF 1. Lig
 END:VEVENT
 BEGIN:VEVENT
 UID:lig1tr-20270404-band-rmaspor-bursaspor@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270404
 DTEND;VALUE=DATE:20270405
 SUMMARY:Bandırmaspor - Bursaspor · TBD
@@ -1266,7 +1735,7 @@ LOCATION:Bandırma 17 Eylül Stadyumu
 END:VEVENT
 BEGIN:VEVENT
 UID:lig1tr-20270411-bursaspor-antalyaspor-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270411
 DTEND;VALUE=DATE:20270412
 SUMMARY:BURSASPOR | 1. Lig | Ġ33 | 🏟️ | Antalyaspor 🇹🇷
@@ -1274,7 +1743,7 @@ DESCRIPTION:Ħin għad irid jiġi kkonfermat · TFF 1. Lig
 END:VEVENT
 BEGIN:VEVENT
 UID:lig1tr-20270411-bursaspor-antalyaspor@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270411
 DTEND;VALUE=DATE:20270412
 SUMMARY:Bursaspor - Antalyaspor · TBD
@@ -1284,7 +1753,7 @@ LOCATION:Bursa Büyükşehir Belediye Stadyumu
 END:VEVENT
 BEGIN:VEVENT
 UID:lig1tr-20270414-sivasspor-bursaspor-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270414
 DTEND;VALUE=DATE:20270415
 SUMMARY:BURSASPOR | 1. Lig | Ġ34 | ✈️ | Sivasspor 🇹🇷
@@ -1292,7 +1761,7 @@ DESCRIPTION:Ħin għad irid jiġi kkonfermat · TFF 1. Lig
 END:VEVENT
 BEGIN:VEVENT
 UID:lig1tr-20270414-sivasspor-bursaspor@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270414
 DTEND;VALUE=DATE:20270415
 SUMMARY:Sivasspor - Bursaspor · TBD
@@ -1302,7 +1771,7 @@ LOCATION:Yeni 4 Eylül Stadyumu
 END:VEVENT
 BEGIN:VEVENT
 UID:lig1tr-20270418-bursaspor-vanspor-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270418
 DTEND;VALUE=DATE:20270419
 SUMMARY:BURSASPOR | 1. Lig | Ġ35 | 🏟️ | Vanspor 🇹🇷
@@ -1310,7 +1779,7 @@ DESCRIPTION:Ħin għad irid jiġi kkonfermat · TFF 1. Lig
 END:VEVENT
 BEGIN:VEVENT
 UID:lig1tr-20270418-bursaspor-vanspor@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270418
 DTEND;VALUE=DATE:20270419
 SUMMARY:Bursaspor - Vanspor · TBD
@@ -1320,7 +1789,7 @@ LOCATION:Bursa Büyükşehir Belediye Stadyumu
 END:VEVENT
 BEGIN:VEVENT
 UID:lig1tr-20270425-boluspor-bursaspor-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270425
 DTEND;VALUE=DATE:20270426
 SUMMARY:BURSASPOR | 1. Lig | Ġ36 | ✈️ | Boluspor 🇹🇷
@@ -1328,7 +1797,7 @@ DESCRIPTION:Ħin għad irid jiġi kkonfermat · TFF 1. Lig
 END:VEVENT
 BEGIN:VEVENT
 UID:lig1tr-20270425-boluspor-bursaspor@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270425
 DTEND;VALUE=DATE:20270426
 SUMMARY:Boluspor - Bursaspor · TBD
@@ -1338,7 +1807,7 @@ LOCATION:Bolu Atatürk Stadyumu
 END:VEVENT
 BEGIN:VEVENT
 UID:lig1tr-20270502-bursaspor-sar-yer-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270502
 DTEND;VALUE=DATE:20270503
 SUMMARY:BURSASPOR | 1. Lig | Ġ37 | 🏟️ | Sarıyer 🇹🇷
@@ -1346,7 +1815,7 @@ DESCRIPTION:Ħin għad irid jiġi kkonfermat · TFF 1. Lig
 END:VEVENT
 BEGIN:VEVENT
 UID:lig1tr-20270502-bursaspor-sar-yer@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270502
 DTEND;VALUE=DATE:20270503
 SUMMARY:Bursaspor - Sarıyer · TBD
@@ -1356,7 +1825,7 @@ LOCATION:Bursa Büyükşehir Belediye Stadyumu
 END:VEVENT
 BEGIN:VEVENT
 UID:lig1tr-20270508-umraniyespor-bursaspor-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270508
 DTEND;VALUE=DATE:20270509
 SUMMARY:BURSASPOR | 1. Lig | Ġ38 | ✈️ | Ümraniyespor 🇹🇷
@@ -1364,7 +1833,7 @@ DESCRIPTION:Ħin għad irid jiġi kkonfermat · TFF 1. Lig
 END:VEVENT
 BEGIN:VEVENT
 UID:lig1tr-20270508-umraniyespor-bursaspor@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270508
 DTEND;VALUE=DATE:20270509
 SUMMARY:Ümraniyespor - Bursaspor · TBD

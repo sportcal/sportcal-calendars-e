@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Energetik · Totes les competicions
+X-WR-CALDESC:Totes les competicions: Azerbaijan Cup\, Belarusian Cup.
+X-SPORTCAL-COMBINED:azerbaijancup,belarusiancup
+BEGIN:VEVENT
+UID:azerbaijancup-20221123-energetik-zira-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221123
+DTEND;VALUE=DATE:20221124
+SUMMARY:ENERGETIK | Куп Азербејџан | Прво коло | 🏟
+ ️ | Zira 🇦🇿
+DESCRIPTION:Почеток: 11:00 (Europe/Madrid) · Куп Азербеј
+ џан\nСтадион: Yashar Mammadzade Stadium\, Mingachevir
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20221123-energetik-zira@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20221123T100000Z
+DTEND:20221123T114500Z
+SUMMARY:Energetik 0-2 Zira
+DESCRIPTION:Куп Азербејџан
+LOCATION:Yashar Mammadzade Stadium\, Mingachevir
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20260513-energetik-bsu-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20260513
+DTEND;VALUE=DATE:20260514
+SUMMARY:ENERGETIK | Куп Белорусија | Второ коло - Min
+ sk | 🏟️ | BSU 🇧🇾
+DESCRIPTION:Куп Белорусија\nСтадион: RCOP-Staiki Stadiu
+ m\, Minsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20260513-energetik-bsu@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20260513
+DTEND;VALUE=DATE:20260514
+SUMMARY:Energetik 1-1 BSU
+DESCRIPTION:Куп Белорусија\nBSU won 6–5 on penalties.
+LOCATION:RCOP-Staiki Stadium\, Minsk
+END:VEVENT
+END:VCALENDAR

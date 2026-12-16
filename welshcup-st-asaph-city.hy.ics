@@ -3,60 +3,44 @@ VERSION:2.0
 PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:St Asaph City · Wales գավաթ
+X-WR-CALNAME:St. Asaph City · Wales գավաթ
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
-UID:welshcup-20260725-llanilar-st-asaph-city-dia@sportcal
-DTSTAMP:20261215T012532Z
-DTSTART;VALUE=DATE:20260725
-DTEND;VALUE=DATE:20260726
-SUMMARY:ST ASAPH CITY | Wales գավաթ | Առաջին որակավորմ
- ան փուլ | ✈️ | Llanilar 🇬🇧
+UID:welshcup-20160910-mochdre-sports-st-asaph-city-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160910
+DTEND;VALUE=DATE:20160911
+SUMMARY:ST. ASAPH CITY | Wales գավաթ | Երկրորդ որակավոր
+ ման փուլ | ✈️ | Mochdre Sports 🇬🇧
+DESCRIPTION:Wales գավաթ\nՄարզադաշտ: MSA Sports Arena\, Swan R
+ oad
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20160910-mochdre-sports-st-asaph-city@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160910
+DTEND;VALUE=DATE:20160911
+SUMMARY:Mochdre Sports 0-3 St. Asaph City
 DESCRIPTION:Wales գավաթ
+LOCATION:MSA Sports Arena\, Swan Road
 END:VEVENT
 BEGIN:VEVENT
-UID:welshcup-20260725-llanilar-st-asaph-city@sportcal
-DTSTAMP:20261215T012532Z
-DTSTART;VALUE=DATE:20260725
-DTEND;VALUE=DATE:20260726
-SUMMARY:Llanilar 1-4 St Asaph City
+UID:welshcup-20181117-llangefni-town-st-asaph-city-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20181117
+DTEND;VALUE=DATE:20181118
+SUMMARY:ST. ASAPH CITY | Wales գավաթ | Երկրորդ փուլ | ✈
+ ️ | Llangefni Town 🇬🇧
+DESCRIPTION:Wales գավաթ\nՄարզադաշտ: Cae Bob Parry\, Llangefni
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20181117-llangefni-town-st-asaph-city@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20181117
+DTEND;VALUE=DATE:20181118
+SUMMARY:Llangefni Town 5-1 St. Asaph City
 DESCRIPTION:Wales գավաթ
-END:VEVENT
-BEGIN:VEVENT
-UID:welshcup-20260822-bow-street-st-asaph-city-dia@sportcal
-DTSTAMP:20261215T012532Z
-DTSTART;VALUE=DATE:20260822
-DTEND;VALUE=DATE:20260823
-SUMMARY:ST ASAPH CITY | Wales գավաթ | Երկրորդ որակավոր
- ման փուլ | ✈️ | Bow Street 🇬🇧
-DESCRIPTION:Wales գավաթ
-END:VEVENT
-BEGIN:VEVENT
-UID:welshcup-20260822-bow-street-st-asaph-city@sportcal
-DTSTAMP:20261215T012532Z
-DTSTART;VALUE=DATE:20260822
-DTEND;VALUE=DATE:20260823
-SUMMARY:Bow Street 1-1 St Asaph City
-DESCRIPTION:Wales գավաթ\nԼրացուցիչ ժամանակից հետ
- ո։
-END:VEVENT
-BEGIN:VEVENT
-UID:welshcup-20260919-coedpoeth-united-st-asaph-city-dia@sportcal
-DTSTAMP:20261215T012532Z
-DTSTART;VALUE=DATE:20260919
-DTEND;VALUE=DATE:20260920
-SUMMARY:ST ASAPH CITY | Wales գավաթ | Առաջին փուլ | ✈️ |
-  Coedpoeth United 🇬🇧
-DESCRIPTION:Wales գավաթ\nՄարզադաշտ: Wern Mynach\, Barmouth
-END:VEVENT
-BEGIN:VEVENT
-UID:welshcup-20260919-coedpoeth-united-st-asaph-city@sportcal
-DTSTAMP:20261215T012532Z
-DTSTART;VALUE=DATE:20260919
-DTEND;VALUE=DATE:20260920
-SUMMARY:Coedpoeth United 3-3 St Asaph City
-DESCRIPTION:Wales գավաթ\nCoedpoeth United won 4–3 on penalties.
-LOCATION:Wern Mynach\, Barmouth
+LOCATION:Cae Bob Parry\, Llangefni
 END:VEVENT
 END:VCALENDAR

@@ -3,59 +3,43 @@ VERSION:2.0
 PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:St Asaph City · Wales Kuboku
+X-WR-CALNAME:St. Asaph City · Wales Kuboku
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
-UID:welshcup-20260725-llanilar-st-asaph-city-dia@sportcal
-DTSTAMP:20261215T012532Z
-DTSTART;VALUE=DATE:20260725
-DTEND;VALUE=DATE:20260726
-SUMMARY:ST ASAPH CITY | Wales Kuboku | Birinci təsnifat mərhələsi | ✈
- ️ | Llanilar 🇬🇧
+UID:welshcup-20160910-mochdre-sports-st-asaph-city-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160910
+DTEND;VALUE=DATE:20160911
+SUMMARY:ST. ASAPH CITY | Wales Kuboku | Ikinci təsnifat mərhələsi | ✈
+ ️ | Mochdre Sports 🇬🇧
+DESCRIPTION:Wales Kuboku\nStadion: MSA Sports Arena\, Swan Road
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20160910-mochdre-sports-st-asaph-city@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160910
+DTEND;VALUE=DATE:20160911
+SUMMARY:Mochdre Sports 0-3 St. Asaph City
 DESCRIPTION:Wales Kuboku
+LOCATION:MSA Sports Arena\, Swan Road
 END:VEVENT
 BEGIN:VEVENT
-UID:welshcup-20260725-llanilar-st-asaph-city@sportcal
-DTSTAMP:20261215T012532Z
-DTSTART;VALUE=DATE:20260725
-DTEND;VALUE=DATE:20260726
-SUMMARY:Llanilar 1-4 St Asaph City
+UID:welshcup-20181117-llangefni-town-st-asaph-city-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20181117
+DTEND;VALUE=DATE:20181118
+SUMMARY:ST. ASAPH CITY | Wales Kuboku | Ikinci mərhələ | ✈️ | Llange
+ fni Town 🇬🇧
+DESCRIPTION:Wales Kuboku\nStadion: Cae Bob Parry\, Llangefni
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20181117-llangefni-town-st-asaph-city@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20181117
+DTEND;VALUE=DATE:20181118
+SUMMARY:Llangefni Town 5-1 St. Asaph City
 DESCRIPTION:Wales Kuboku
-END:VEVENT
-BEGIN:VEVENT
-UID:welshcup-20260822-bow-street-st-asaph-city-dia@sportcal
-DTSTAMP:20261215T012532Z
-DTSTART;VALUE=DATE:20260822
-DTEND;VALUE=DATE:20260823
-SUMMARY:ST ASAPH CITY | Wales Kuboku | Ikinci təsnifat mərhələsi | ✈
- ️ | Bow Street 🇬🇧
-DESCRIPTION:Wales Kuboku
-END:VEVENT
-BEGIN:VEVENT
-UID:welshcup-20260822-bow-street-st-asaph-city@sportcal
-DTSTAMP:20261215T012532Z
-DTSTART;VALUE=DATE:20260822
-DTEND;VALUE=DATE:20260823
-SUMMARY:Bow Street 1-1 St Asaph City
-DESCRIPTION:Wales Kuboku\nƏlavə vaxtdan sonra.
-END:VEVENT
-BEGIN:VEVENT
-UID:welshcup-20260919-coedpoeth-united-st-asaph-city-dia@sportcal
-DTSTAMP:20261215T012532Z
-DTSTART;VALUE=DATE:20260919
-DTEND;VALUE=DATE:20260920
-SUMMARY:ST ASAPH CITY | Wales Kuboku | Birinci mərhələ | ✈️ | Coedpo
- eth United 🇬🇧
-DESCRIPTION:Wales Kuboku\nStadion: Wern Mynach\, Barmouth
-END:VEVENT
-BEGIN:VEVENT
-UID:welshcup-20260919-coedpoeth-united-st-asaph-city@sportcal
-DTSTAMP:20261215T012532Z
-DTSTART;VALUE=DATE:20260919
-DTEND;VALUE=DATE:20260920
-SUMMARY:Coedpoeth United 3-3 St Asaph City
-DESCRIPTION:Wales Kuboku\nCoedpoeth United won 4–3 on penalties.
-LOCATION:Wern Mynach\, Barmouth
+LOCATION:Cae Bob Parry\, Llangefni
 END:VEVENT
 END:VCALENDAR

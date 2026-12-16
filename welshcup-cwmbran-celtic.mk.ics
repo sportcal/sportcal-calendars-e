@@ -3,25 +3,26 @@ VERSION:2.0
 PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Cwmbran Celtic · Куп Wales
+X-WR-CALNAME:Cwmbrân Celtic · Куп Wales
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
-UID:welshcup-20260822-cwmbran-celtic-newport-corinthians-dia@sportcal
-DTSTAMP:20261215T012532Z
-DTSTART;VALUE=DATE:20260822
-DTEND;VALUE=DATE:20260823
-SUMMARY:CWMBRAN CELTIC | Куп Wales | Второ квалификацис
- ко коло | 🏟️ | Newport Corinthians 🇬🇧
-DESCRIPTION:Куп Wales\nСтадион: Celtic Park\, Cwmbran|
+UID:welshcup-20220917-cwmbran-celtic-ammanford-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220917
+DTEND;VALUE=DATE:20220918
+SUMMARY:CWMBRÂN CELTIC | Куп Wales | South | 🏟️ | Ammanford 🇬
+ 🇧
+DESCRIPTION:Почеток: 15:30 (Europe/Madrid) · Куп Wales\nСтад
+ ион: Celtic Park\, Cwmbrân
 END:VEVENT
 BEGIN:VEVENT
-UID:welshcup-20260822-cwmbran-celtic-newport-corinthians@sportcal
-DTSTAMP:20261215T012532Z
-DTSTART;VALUE=DATE:20260822
-DTEND;VALUE=DATE:20260823
-SUMMARY:Cwmbran Celtic 1-2 Newport Corinthians
+UID:welshcup-20220917-cwmbran-celtic-ammanford@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220917T133000Z
+DTEND:20220917T151500Z
+SUMMARY:Cwmbrân Celtic 1-0 Ammanford
 DESCRIPTION:Куп Wales
-LOCATION:Celtic Park\, Cwmbran|
+LOCATION:Celtic Park\, Cwmbrân
 END:VEVENT
 END:VCALENDAR

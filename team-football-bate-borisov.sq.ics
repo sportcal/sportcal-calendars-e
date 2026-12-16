@@ -4,12 +4,50 @@ PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:BATE Borisov · Totes les competicions
-X-WR-CALDESC:Totes les competicions: Belarusian Cup\, Champions\, Europa Le
- ague\, Premier League.
-X-SPORTCAL-COMBINED:belarusiancup,champions,europa,premierleagueby
+X-WR-CALDESC:Totes les competicions: Belarusian Cup\, Belarusian Super Cup\
+ , Champions\, Europa League\, Premier League.
+X-SPORTCAL-COMBINED:belarusiancup,belarusiansupercup,champions,europa,premi
+ erleagueby
+BEGIN:VEVENT
+UID:belarusiansupercup-20100308-bate-borisov-naftan-novopolotsk-dia@sportca
+ l
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20100308
+DTEND;VALUE=DATE:20100309
+SUMMARY:BATE | Superkupa e Bjellorusi | Finalja | 🏟️ | Naftan Novopolo
+ tsk 🇧🇾
+DESCRIPTION:Superkupa e Bjellorusi\nStadiumi: Football Manege\, Minsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiansupercup-20100308-bate-borisov-naftan-novopolotsk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20100308
+DTEND;VALUE=DATE:20100309
+SUMMARY:BATE Borisov 0-0 Naftan Novopolotsk
+DESCRIPTION:Superkupa e Bjellorusi\nBATE Borisov won 3–2 on penalties.
+LOCATION:Football Manege\, Minsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20100707-baranovichi-bate-borisov-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20100707
+DTEND;VALUE=DATE:20100708
+SUMMARY:BATE | Kupa e Bjellorusi | 1/16 e finales | ✈️ | Baranovichi 
+ 🇧🇾
+DESCRIPTION:Kupa e Bjellorusi\nStadiumi: Lokomotiv Stadium\, Baranovichi
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20100707-baranovichi-bate-borisov@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20100707
+DTEND;VALUE=DATE:20100708
+SUMMARY:Baranovichi 0-3 BATE Borisov
+DESCRIPTION:Kupa e Bjellorusi
+LOCATION:Lokomotiv Stadium\, Baranovichi
+END:VEVENT
 BEGIN:VEVENT
 UID:europa-20100916-dynamo-kyiv-bate-borisov-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20100916
 DTEND;VALUE=DATE:20100917
 SUMMARY:BATE | Liga e Evropës | J1 | ✈️ | Dynamo Kyiv
@@ -18,7 +56,7 @@ DESCRIPTION:Fillimi: 19:00 (Europe/Madrid) · Liga e Evropës e UEFA-s\nSta
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20100916-dynamo-kyiv-bate-borisov@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20100916T170000Z
 DTEND:20100916T184500Z
 SUMMARY:Dynamo Kyiv 2-2 BATE Borisov
@@ -27,7 +65,7 @@ LOCATION:Lobanovsky Dynamo Stadium\, Kyiv
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20100930-bate-borisov-az-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20100930
 DTEND;VALUE=DATE:20101001
 SUMMARY:BATE | Liga e Evropës | J2 | 🏟️ | AZ 🇳🇱
@@ -36,7 +74,7 @@ DESCRIPTION:Fillimi: 21:05 (Europe/Madrid) · Liga e Evropës e UEFA-s\nSta
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20100930-bate-borisov-az@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20100930T190500Z
 DTEND:20100930T205000Z
 SUMMARY:BATE Borisov 4-1 AZ
@@ -45,7 +83,7 @@ LOCATION:Dinamo Stadium\, Minsk
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20101021-sheriff-tiraspol-bate-borisov-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20101021
 DTEND;VALUE=DATE:20101022
 SUMMARY:BATE | Liga e Evropës | J3 | ✈️ | Sheriff Tiraspol
@@ -54,7 +92,7 @@ DESCRIPTION:Fillimi: 21:05 (Europe/Madrid) · Liga e Evropës e UEFA-s\nSta
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20101021-sheriff-tiraspol-bate-borisov@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20101021T190500Z
 DTEND:20101021T205000Z
 SUMMARY:Sheriff Tiraspol 0-1 BATE Borisov
@@ -63,7 +101,7 @@ LOCATION:Sheriff Stadium\, Tiraspol
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20101104-bate-borisov-sheriff-tiraspol-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20101104
 DTEND;VALUE=DATE:20101105
 SUMMARY:BATE | Liga e Evropës | J4 | 🏟️ | Sheriff Tiraspol
@@ -72,7 +110,7 @@ DESCRIPTION:Fillimi: 19:00 (Europe/Madrid) · Liga e Evropës e UEFA-s\nSta
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20101104-bate-borisov-sheriff-tiraspol@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20101104T180000Z
 DTEND:20101104T194500Z
 SUMMARY:BATE Borisov 3-1 Sheriff Tiraspol
@@ -80,8 +118,26 @@ DESCRIPTION:Liga e Evropës e UEFA-s
 LOCATION:Dinamo Stadium\, Minsk
 END:VEVENT
 BEGIN:VEVENT
+UID:belarusiancup-20101127-bate-borisov-dinamo-brest-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20101127
+DTEND;VALUE=DATE:20101128
+SUMMARY:BATE | Kupa e Bjellorusi | 1/8 e finales | 🏟️ | Dinamo Brest 
+ 🇧🇾
+DESCRIPTION:Kupa e Bjellorusi\nStadiumi: City Stadium\, Borisov
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20101127-bate-borisov-dinamo-brest@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20101127
+DTEND;VALUE=DATE:20101128
+SUMMARY:BATE Borisov 0-1 Dinamo Brest
+DESCRIPTION:Kupa e Bjellorusi
+LOCATION:City Stadium\, Borisov
+END:VEVENT
+BEGIN:VEVENT
 UID:europa-20101202-bate-borisov-dynamo-kyiv-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20101202
 DTEND;VALUE=DATE:20101203
 SUMMARY:BATE | Liga e Evropës | J5 | 🏟️ | Dynamo Kyiv
@@ -90,7 +146,7 @@ DESCRIPTION:Fillimi: 21:05 (Europe/Madrid) · Liga e Evropës e UEFA-s\nSta
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20101202-bate-borisov-dynamo-kyiv@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20101202T200500Z
 DTEND:20101202T215000Z
 SUMMARY:BATE Borisov 1-4 Dynamo Kyiv
@@ -99,7 +155,7 @@ LOCATION:Dinamo Stadium\, Minsk
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20101215-az-bate-borisov-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20101215
 DTEND;VALUE=DATE:20101216
 SUMMARY:BATE | Liga e Evropës | J6 | ✈️ | AZ 🇳🇱
@@ -108,7 +164,7 @@ DESCRIPTION:Fillimi: 19:00 (Europe/Madrid) · Liga e Evropës e UEFA-s\nSta
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20101215-az-bate-borisov@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20101215T180000Z
 DTEND:20101215T194500Z
 SUMMARY:AZ 3-0 BATE Borisov
@@ -117,7 +173,7 @@ LOCATION:AFAS Stadion\, Alkmaar
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20110217-bate-borisov-paris-saint-germain-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20110217
 DTEND;VALUE=DATE:20110218
 SUMMARY:BATE | Liga e Evropës | 1/16 e finales | 🏟️ | Paris Saint-Ger
@@ -127,7 +183,7 @@ DESCRIPTION:Fillimi: 19:00 (Europe/Madrid) · Liga e Evropës e UEFA-s\nSta
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20110217-bate-borisov-paris-saint-germain@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20110217T180000Z
 DTEND:20110217T194500Z
 SUMMARY:BATE Borisov 2-2 Paris Saint-Germain
@@ -136,7 +192,7 @@ LOCATION:Dinamo Stadium\, Minsk
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20110224-paris-saint-germain-bate-borisov-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20110224
 DTEND;VALUE=DATE:20110225
 SUMMARY:BATE | Liga e Evropës | 1/16 e finales | ✈️ | Paris Saint-Germ
@@ -146,7 +202,7 @@ DESCRIPTION:Fillimi: 21:05 (Europe/Madrid) · Liga e Evropës e UEFA-s\nSta
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20110224-paris-saint-germain-bate-borisov@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20110224T200500Z
 DTEND:20110224T215000Z
 SUMMARY:Paris Saint-Germain 0-0 BATE Borisov
@@ -154,8 +210,46 @@ DESCRIPTION:Liga e Evropës e UEFA-s
 LOCATION:Parc des Princes\, Paris
 END:VEVENT
 BEGIN:VEVENT
+UID:belarusiansupercup-20110227-bate-borisov-torpedo-belaz-zhodino-dia@spor
+ tcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110227
+DTEND;VALUE=DATE:20110228
+SUMMARY:BATE | Superkupa e Bjellorusi | Finalja | 🏟️ | Torpedo-BelAZ Z
+ hodino 🇧🇾
+DESCRIPTION:Superkupa e Bjellorusi\nStadiumi: Football Manege\, Minsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiansupercup-20110227-bate-borisov-torpedo-belaz-zhodino@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110227
+DTEND;VALUE=DATE:20110228
+SUMMARY:BATE Borisov 3-0 Torpedo-BelAZ Zhodino
+DESCRIPTION:Superkupa e Bjellorusi
+LOCATION:Football Manege\, Minsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20110722-gorodeya-bate-borisov-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110722
+DTEND;VALUE=DATE:20110723
+SUMMARY:BATE | Kupa e Bjellorusi | 1/16 e finales | ✈️ | Gorodeya 🇧
+ 🇾
+DESCRIPTION:Fillimi: 17:00 (Europe/Madrid) · Kupa e Bjellorusi\nStadiumi: 
+ Gorodeya Stadium\, Gorodeya
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20110722-gorodeya-bate-borisov@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20110722T150000Z
+DTEND:20110722T164500Z
+SUMMARY:Gorodeya 0-7 BATE Borisov
+DESCRIPTION:Kupa e Bjellorusi
+LOCATION:Gorodeya Stadium\, Gorodeya
+END:VEVENT
+BEGIN:VEVENT
 UID:champions-20110913-fc-viktoria-plzen-bate-borisov-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20110913
 DTEND;VALUE=DATE:20110914
 SUMMARY:BATE | Liga e Kampionëve | J1 | ✈️ | FC Viktoria Plzen 🇨
@@ -164,7 +258,7 @@ DESCRIPTION:Fillimi: 20:45 (Europe/Madrid) · Liga e Kampionëve e UEFA-s
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20110913-fc-viktoria-plzen-bate-borisov@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20110913T184500Z
 DTEND:20110913T203000Z
 SUMMARY:FC Viktoria Plzen 1-1 BATE Borisov
@@ -172,7 +266,7 @@ DESCRIPTION:Liga e Kampionëve e UEFA-s
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20110928-bate-borisov-fc-barcelona-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20110928
 DTEND;VALUE=DATE:20110929
 SUMMARY:BATE | Liga e Kampionëve | J2 | 🏟️ | FC Barcelona 🇪🇸
@@ -180,7 +274,7 @@ DESCRIPTION:Fillimi: 20:45 (Europe/Madrid) · Liga e Kampionëve e UEFA-s
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20110928-bate-borisov-fc-barcelona@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20110928T184500Z
 DTEND:20110928T203000Z
 SUMMARY:BATE Borisov 0-5 FC Barcelona
@@ -188,7 +282,7 @@ DESCRIPTION:Liga e Kampionëve e UEFA-s
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20111019-ac-milan-bate-borisov-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20111019
 DTEND;VALUE=DATE:20111020
 SUMMARY:BATE | Liga e Kampionëve | J3 | ✈️ | AC Milan 🇮🇹
@@ -196,7 +290,7 @@ DESCRIPTION:Fillimi: 20:45 (Europe/Madrid) · Liga e Kampionëve e UEFA-s
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20111019-ac-milan-bate-borisov@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20111019T184500Z
 DTEND:20111019T203000Z
 SUMMARY:AC Milan 2-0 BATE Borisov
@@ -204,7 +298,7 @@ DESCRIPTION:Liga e Kampionëve e UEFA-s
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20111101-bate-borisov-ac-milan-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20111101
 DTEND;VALUE=DATE:20111102
 SUMMARY:BATE | Liga e Kampionëve | J4 | 🏟️ | AC Milan 🇮🇹
@@ -212,15 +306,34 @@ DESCRIPTION:Fillimi: 18:00 (Europe/Madrid) · Liga e Kampionëve e UEFA-s
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20111101-bate-borisov-ac-milan@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20111101T170000Z
 DTEND:20111101T184500Z
 SUMMARY:BATE Borisov 1-1 AC Milan
 DESCRIPTION:Liga e Kampionëve e UEFA-s
 END:VEVENT
 BEGIN:VEVENT
+UID:belarusiancup-20111113-dinamo-brest-bate-borisov-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20111113
+DTEND;VALUE=DATE:20111114
+SUMMARY:BATE | Kupa e Bjellorusi | 1/8 e finales | ✈️ | Dinamo Brest 
+ 🇧🇾
+DESCRIPTION:Fillimi: 12:00 (Europe/Madrid) · Kupa e Bjellorusi\nStadiumi: 
+ OSK Brestskiy\, Brest
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20111113-dinamo-brest-bate-borisov@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20111113T110000Z
+DTEND:20111113T124500Z
+SUMMARY:Dinamo Brest 3-1 BATE Borisov
+DESCRIPTION:Kupa e Bjellorusi
+LOCATION:OSK Brestskiy\, Brest
+END:VEVENT
+BEGIN:VEVENT
 UID:champions-20111123-bate-borisov-fc-viktoria-plzen-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20111123
 DTEND;VALUE=DATE:20111124
 SUMMARY:BATE | Liga e Kampionëve | J5 | 🏟️ | FC Viktoria Plzen 🇨
@@ -229,7 +342,7 @@ DESCRIPTION:Fillimi: 19:00 (Europe/Madrid) · Liga e Kampionëve e UEFA-s
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20111123-bate-borisov-fc-viktoria-plzen@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20111123T180000Z
 DTEND:20111123T194500Z
 SUMMARY:BATE Borisov 0-1 FC Viktoria Plzen
@@ -237,7 +350,7 @@ DESCRIPTION:Liga e Kampionëve e UEFA-s
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20111206-fc-barcelona-bate-borisov-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20111206
 DTEND;VALUE=DATE:20111207
 SUMMARY:BATE | Liga e Kampionëve | J6 | ✈️ | FC Barcelona 🇪🇸
@@ -246,7 +359,7 @@ DESCRIPTION:Fillimi: 20:45 (Europe/Madrid) · Liga e Kampionëve e UEFA-s\n
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20111206-fc-barcelona-bate-borisov@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20111206T194500Z
 DTEND:20111206T213000Z
 SUMMARY:FC Barcelona 4-0 BATE Borisov
@@ -254,8 +367,44 @@ DESCRIPTION:Liga e Kampionëve e UEFA-s
 LOCATION:Spotify Camp Nou\, Barcelona
 END:VEVENT
 BEGIN:VEVENT
+UID:belarusiansupercup-20120306-bate-borisov-gomel-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120306
+DTEND;VALUE=DATE:20120307
+SUMMARY:BATE | Superkupa e Bjellorusi | Finalja | 🏟️ | Gomel 🇧🇾
+DESCRIPTION:Superkupa e Bjellorusi\nStadiumi: Football Manege\, Minsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiansupercup-20120306-bate-borisov-gomel@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120306
+DTEND;VALUE=DATE:20120307
+SUMMARY:BATE Borisov 0-2 Gomel
+DESCRIPTION:Superkupa e Bjellorusi
+LOCATION:Football Manege\, Minsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20120909-rudensk-bate-borisov-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120909
+DTEND;VALUE=DATE:20120910
+SUMMARY:BATE | Kupa e Bjellorusi | 1/16 e finales | ✈️ | Rudensk 🇧
+ 🇾
+DESCRIPTION:Fillimi: 15:00 (Europe/Madrid) · Kupa e Bjellorusi\nStadiumi: 
+ City Stadium\, Maryina Horka
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20120909-rudensk-bate-borisov@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20120909T130000Z
+DTEND:20120909T144500Z
+SUMMARY:Rudensk 0-4 BATE Borisov
+DESCRIPTION:Kupa e Bjellorusi
+LOCATION:City Stadium\, Maryina Horka
+END:VEVENT
+BEGIN:VEVENT
 UID:champions-20120919-lille-bate-borisov-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20120919
 DTEND;VALUE=DATE:20120920
 SUMMARY:BATE | Liga e Kampionëve | J1 | ✈️ | Lille 🇫🇷
@@ -264,7 +413,7 @@ DESCRIPTION:Fillimi: 20:45 (Europe/Madrid) · Liga e Kampionëve e UEFA-s\n
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20120919-lille-bate-borisov@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20120919T184500Z
 DTEND:20120919T203000Z
 SUMMARY:Lille 1-3 BATE Borisov
@@ -273,7 +422,7 @@ LOCATION:Decathlon Arena – Stade Pierre-Mauroy\, Lille
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20121002-bate-borisov-bayern-munchen-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20121002
 DTEND;VALUE=DATE:20121003
 SUMMARY:BATE | Liga e Kampionëve | J2 | 🏟️ | Bayern München 🇩🇪
@@ -281,15 +430,34 @@ DESCRIPTION:Fillimi: 20:45 (Europe/Madrid) · Liga e Kampionëve e UEFA-s
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20121002-bate-borisov-bayern-munchen@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20121002T184500Z
 DTEND:20121002T203000Z
 SUMMARY:BATE Borisov 3-1 Bayern München
 DESCRIPTION:Liga e Kampionëve e UEFA-s
 END:VEVENT
 BEGIN:VEVENT
+UID:belarusiancup-20121013-bate-borisov-torpedo-belaz-zhodino-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20121013
+DTEND;VALUE=DATE:20121014
+SUMMARY:BATE | Kupa e Bjellorusi | 1/8 e finales | 🏟️ | Torpedo-BelAZ 
+ Zhodino 🇧🇾
+DESCRIPTION:Fillimi: 16:00 (Europe/Madrid) · Kupa e Bjellorusi\nStadiumi: 
+ City Stadium\, Borisov
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20121013-bate-borisov-torpedo-belaz-zhodino@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20121013T140000Z
+DTEND:20121013T154500Z
+SUMMARY:BATE Borisov 0-1 Torpedo-BelAZ Zhodino
+DESCRIPTION:Kupa e Bjellorusi
+LOCATION:City Stadium\, Borisov
+END:VEVENT
+BEGIN:VEVENT
 UID:champions-20121023-bate-borisov-valencia-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20121023
 DTEND;VALUE=DATE:20121024
 SUMMARY:BATE | Liga e Kampionëve | J3 | 🏟️ | Valencia
@@ -297,7 +465,7 @@ DESCRIPTION:Fillimi: 20:45 (Europe/Madrid) · Liga e Kampionëve e UEFA-s
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20121023-bate-borisov-valencia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20121023T184500Z
 DTEND:20121023T203000Z
 SUMMARY:BATE Borisov 0-3 Valencia
@@ -305,7 +473,7 @@ DESCRIPTION:Liga e Kampionëve e UEFA-s
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20121107-valencia-bate-borisov-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20121107
 DTEND;VALUE=DATE:20121108
 SUMMARY:BATE | Liga e Kampionëve | J4 | ✈️ | Valencia
@@ -313,7 +481,7 @@ DESCRIPTION:Fillimi: 20:45 (Europe/Madrid) · Liga e Kampionëve e UEFA-s
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20121107-valencia-bate-borisov@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20121107T194500Z
 DTEND:20121107T213000Z
 SUMMARY:Valencia 4-2 BATE Borisov
@@ -321,7 +489,7 @@ DESCRIPTION:Liga e Kampionëve e UEFA-s
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20121120-bate-borisov-lille-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20121120
 DTEND;VALUE=DATE:20121121
 SUMMARY:BATE | Liga e Kampionëve | J5 | 🏟️ | Lille 🇫🇷
@@ -329,7 +497,7 @@ DESCRIPTION:Fillimi: 18:00 (Europe/Madrid) · Liga e Kampionëve e UEFA-s
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20121120-bate-borisov-lille@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20121120T170000Z
 DTEND:20121120T184500Z
 SUMMARY:BATE Borisov 0-2 Lille
@@ -337,7 +505,7 @@ DESCRIPTION:Liga e Kampionëve e UEFA-s
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20121205-bayern-munchen-bate-borisov-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20121205
 DTEND;VALUE=DATE:20121206
 SUMMARY:BATE | Liga e Kampionëve | J6 | ✈️ | Bayern München 🇩🇪
@@ -346,7 +514,7 @@ DESCRIPTION:Fillimi: 20:45 (Europe/Madrid) · Liga e Kampionëve e UEFA-s\n
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20121205-bayern-munchen-bate-borisov@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20121205T194500Z
 DTEND:20121205T213000Z
 SUMMARY:Bayern München 4-1 BATE Borisov
@@ -355,7 +523,7 @@ LOCATION:Allianz Arena\, Munich
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20130214-bate-borisov-fenerbahce-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20130214
 DTEND;VALUE=DATE:20130215
 SUMMARY:BATE | Liga e Evropës | 1/16 e finales | 🏟️ | Fenerbahçe 
@@ -365,7 +533,7 @@ DESCRIPTION:Fillimi: 19:00 (Europe/Madrid) · Liga e Evropës e UEFA-s\nSta
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20130214-bate-borisov-fenerbahce@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20130214T180000Z
 DTEND:20130214T194500Z
 SUMMARY:BATE Borisov 0-0 Fenerbahçe
@@ -374,7 +542,7 @@ LOCATION:Neman Stadium\, Grodno
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20130221-fenerbahce-bate-borisov-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20130221
 DTEND;VALUE=DATE:20130222
 SUMMARY:BATE | Liga e Evropës | 1/16 e finales | ✈️ | Fenerbahçe 🇹
@@ -384,7 +552,7 @@ DESCRIPTION:Fillimi: 21:05 (Europe/Madrid) · Liga e Evropës e UEFA-s\nSta
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20130221-fenerbahce-bate-borisov@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20130221T200500Z
 DTEND:20130221T215000Z
 SUMMARY:Fenerbahçe 1-0 BATE Borisov
@@ -392,8 +560,82 @@ DESCRIPTION:Liga e Evropës e UEFA-s
 LOCATION:Şükrü Saracoğlu Stadium\, Istanbul
 END:VEVENT
 BEGIN:VEVENT
+UID:belarusiansupercup-20130317-naftan-novopolotsk-bate-borisov-dia@sportca
+ l
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130317
+DTEND;VALUE=DATE:20130318
+SUMMARY:BATE | Superkupa e Bjellorusi | Finalja | ✈️ | Naftan Novopolot
+ sk 🇧🇾
+DESCRIPTION:Superkupa e Bjellorusi\nStadiumi: Football Manege\, Minsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiansupercup-20130317-naftan-novopolotsk-bate-borisov@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130317
+DTEND;VALUE=DATE:20130318
+SUMMARY:Naftan Novopolotsk 0-1 BATE Borisov
+DESCRIPTION:Superkupa e Bjellorusi
+LOCATION:Football Manege\, Minsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20130825-bate-borisov-smorgon-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130825
+DTEND;VALUE=DATE:20130826
+SUMMARY:BATE | Kupa e Bjellorusi | 1/8 e finales | 🏟️ | Smorgon 🇧
+ 🇾
+DESCRIPTION:Fillimi: 16:00 (Europe/Madrid) · Kupa e Bjellorusi\nStadiumi: 
+ City Stadium\, Borisov
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20130825-bate-borisov-smorgon@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130825T140000Z
+DTEND:20130825T154500Z
+SUMMARY:BATE Borisov 7-0 Smorgon
+DESCRIPTION:Kupa e Bjellorusi
+LOCATION:City Stadium\, Borisov
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiansupercup-20140315-bate-borisov-minsk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140315
+DTEND;VALUE=DATE:20140316
+SUMMARY:BATE | Superkupa e Bjellorusi | Finalja | 🏟️ | Minsk 🇧🇾
+DESCRIPTION:Superkupa e Bjellorusi\nStadiumi: Football Manege\, Minsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiansupercup-20140315-bate-borisov-minsk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140315
+DTEND;VALUE=DATE:20140316
+SUMMARY:BATE Borisov 1-0 Minsk
+DESCRIPTION:Superkupa e Bjellorusi
+LOCATION:Football Manege\, Minsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20140322-neman-grodno-bate-borisov-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140322
+DTEND;VALUE=DATE:20140323
+SUMMARY:BATE | Kupa e Bjellorusi | Çerekfinalet | ✈️ | Neman Grodno 
+ 🇧🇾
+DESCRIPTION:Fillimi: 14:00 (Europe/Madrid) · Kupa e Bjellorusi\nStadiumi: 
+ Neman Stadium\, Grodno
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20140322-neman-grodno-bate-borisov@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140322T130000Z
+DTEND:20140322T144500Z
+SUMMARY:Neman Grodno 2-1 BATE Borisov
+DESCRIPTION:Kupa e Bjellorusi
+LOCATION:Neman Stadium\, Grodno
+END:VEVENT
+BEGIN:VEVENT
 UID:champions-20140917-fc-porto-bate-borisov-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20140917
 DTEND;VALUE=DATE:20140918
 SUMMARY:BATE | Liga e Kampionëve | J1 | ✈️ | FC Porto 🇵🇹
@@ -402,7 +644,7 @@ DESCRIPTION:Fillimi: 20:45 (Europe/Madrid) · Liga e Kampionëve e UEFA-s\n
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20140917-fc-porto-bate-borisov@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20140917T184500Z
 DTEND:20140917T203000Z
 SUMMARY:FC Porto 6-0 BATE Borisov
@@ -411,7 +653,7 @@ LOCATION:Estádio do Dragão\, Porto
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20140930-bate-borisov-athletic-bilbao-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20140930
 DTEND;VALUE=DATE:20141001
 SUMMARY:BATE | Liga e Kampionëve | J2 | 🏟️ | Athletic Club 🇪🇸
@@ -419,15 +661,34 @@ DESCRIPTION:Fillimi: 20:45 (Europe/Madrid) · Liga e Kampionëve e UEFA-s
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20140930-bate-borisov-athletic-bilbao@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20140930T184500Z
 DTEND:20140930T203000Z
 SUMMARY:BATE Borisov 2-1 Athletic Club
 DESCRIPTION:Liga e Kampionëve e UEFA-s
 END:VEVENT
 BEGIN:VEVENT
+UID:belarusiancup-20141011-bate-borisov-slutsk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20141011
+DTEND;VALUE=DATE:20141012
+SUMMARY:BATE | Kupa e Bjellorusi | 1/8 e finales | 🏟️ | Slutsk 🇧
+ 🇾
+DESCRIPTION:Fillimi: 16:00 (Europe/Madrid) · Kupa e Bjellorusi\nStadiumi: 
+ City Stadium\, Borisov
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20141011-bate-borisov-slutsk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20141011T140000Z
+DTEND:20141011T154500Z
+SUMMARY:BATE Borisov 2-1 Slutsk
+DESCRIPTION:Kupa e Bjellorusi
+LOCATION:City Stadium\, Borisov
+END:VEVENT
+BEGIN:VEVENT
 UID:champions-20141021-bate-borisov-shakhtar-donetsk-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20141021
 DTEND;VALUE=DATE:20141022
 SUMMARY:BATE | Liga e Kampionëve | J3 | 🏟️ | Shakhtar Donetsk 🇺
@@ -436,7 +697,7 @@ DESCRIPTION:Fillimi: 20:45 (Europe/Madrid) · Liga e Kampionëve e UEFA-s
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20141021-bate-borisov-shakhtar-donetsk@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20141021T184500Z
 DTEND:20141021T203000Z
 SUMMARY:BATE Borisov 0-7 Shakhtar Donetsk
@@ -444,7 +705,7 @@ DESCRIPTION:Liga e Kampionëve e UEFA-s
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20141105-shakhtar-donetsk-bate-borisov-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20141105
 DTEND;VALUE=DATE:20141106
 SUMMARY:BATE | Liga e Kampionëve | J4 | ✈️ | Shakhtar Donetsk 🇺🇦
@@ -453,7 +714,7 @@ DESCRIPTION:Fillimi: 20:45 (Europe/Madrid) · Liga e Kampionëve e UEFA-s\n
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20141105-shakhtar-donetsk-bate-borisov@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20141105T194500Z
 DTEND:20141105T213000Z
 SUMMARY:Shakhtar Donetsk 5-0 BATE Borisov
@@ -462,7 +723,7 @@ LOCATION:Stadion Miejski im. Henryka Reymana\, Kraków
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20141125-bate-borisov-fc-porto-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20141125
 DTEND;VALUE=DATE:20141126
 SUMMARY:BATE | Liga e Kampionëve | J5 | 🏟️ | FC Porto 🇵🇹
@@ -470,7 +731,7 @@ DESCRIPTION:Fillimi: 18:00 (Europe/Madrid) · Liga e Kampionëve e UEFA-s
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20141125-bate-borisov-fc-porto@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20141125T170000Z
 DTEND:20141125T184500Z
 SUMMARY:BATE Borisov 0-3 FC Porto
@@ -478,7 +739,7 @@ DESCRIPTION:Liga e Kampionëve e UEFA-s
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20141210-athletic-bilbao-bate-borisov-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20141210
 DTEND;VALUE=DATE:20141211
 SUMMARY:BATE | Liga e Kampionëve | J6 | ✈️ | Athletic Club 🇪🇸
@@ -486,15 +747,168 @@ DESCRIPTION:Fillimi: 20:45 (Europe/Madrid) · Liga e Kampionëve e UEFA-s
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20141210-athletic-bilbao-bate-borisov@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20141210T194500Z
 DTEND:20141210T213000Z
 SUMMARY:Athletic Club 2-0 BATE Borisov
 DESCRIPTION:Liga e Kampionëve e UEFA-s
 END:VEVENT
 BEGIN:VEVENT
+UID:belarusiansupercup-20150314-shakhtyor-soligorsk-bate-borisov-dia@sportc
+ al
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150314
+DTEND;VALUE=DATE:20150315
+SUMMARY:BATE | Superkupa e Bjellorusi | Finalja | ✈️ | Shakhtyor Soligo
+ rsk 🇧🇾
+DESCRIPTION:Fillimi: 13:00 (Europe/Madrid) · Superkupa e Bjellorusi\nStadi
+ umi: Volna Stadium\, Pinsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiansupercup-20150314-shakhtyor-soligorsk-bate-borisov@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150314T120000Z
+DTEND:20150314T134500Z
+SUMMARY:Shakhtyor Soligorsk 0-0 BATE Borisov
+DESCRIPTION:Superkupa e Bjellorusi\nBATE Borisov won 3–0 on penalties.
+LOCATION:Volna Stadium\, Pinsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20150321-bate-borisov-neman-grodno-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150321
+DTEND;VALUE=DATE:20150322
+SUMMARY:BATE | Kupa e Bjellorusi | Çerekfinalet - Ndeshja e parë | 🏟
+ ️ | Neman Grodno 🇧🇾
+DESCRIPTION:Fillimi: 17:30 (Europe/Madrid) · Kupa e Bjellorusi\nStadiumi: 
+ Borisov Arena\, Borisov
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20150321-bate-borisov-neman-grodno@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150321T163000Z
+DTEND:20150321T181500Z
+SUMMARY:BATE Borisov 1-0 Neman Grodno
+DESCRIPTION:Kupa e Bjellorusi
+LOCATION:Borisov Arena\, Borisov
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20150404-neman-grodno-bate-borisov-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150404
+DTEND;VALUE=DATE:20150405
+SUMMARY:BATE | Kupa e Bjellorusi | Çerekfinalet - Ndeshja e kthimit | ✈
+ ️ | Neman Grodno 🇧🇾
+DESCRIPTION:Fillimi: 15:00 (Europe/Madrid) · Kupa e Bjellorusi\nStadiumi: 
+ Neman Stadium\, Grodno
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20150404-neman-grodno-bate-borisov@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150404T130000Z
+DTEND:20150404T144500Z
+SUMMARY:Neman Grodno 1-2 BATE Borisov
+DESCRIPTION:Kupa e Bjellorusi
+LOCATION:Neman Stadium\, Grodno
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20150415-bate-borisov-dinamo-minsk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150415
+DTEND;VALUE=DATE:20150416
+SUMMARY:BATE | Kupa e Bjellorusi | Gjysmëfinalet - Ndeshja e parë | 🏟
+ ️ | Dinamo Minsk 🇧🇾
+DESCRIPTION:Fillimi: 18:30 (Europe/Madrid) · Kupa e Bjellorusi\nStadiumi: 
+ Borisov Arena\, Borisov
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20150415-bate-borisov-dinamo-minsk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150415T163000Z
+DTEND:20150415T181500Z
+SUMMARY:BATE Borisov 0-0 Dinamo Minsk
+DESCRIPTION:Kupa e Bjellorusi
+LOCATION:Borisov Arena\, Borisov
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20150429-dinamo-minsk-bate-borisov-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150429
+DTEND;VALUE=DATE:20150430
+SUMMARY:BATE | Kupa e Bjellorusi | Gjysmëfinalet - Ndeshja e kthimit | ✈
+ ️ | Dinamo Minsk 🇧🇾
+DESCRIPTION:Fillimi: 16:30 (Europe/Madrid) · Kupa e Bjellorusi\nStadiumi: 
+ Traktor Stadium\, Minsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20150429-dinamo-minsk-bate-borisov@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150429T143000Z
+DTEND:20150429T161500Z
+SUMMARY:Dinamo Minsk 1-3 BATE Borisov
+DESCRIPTION:Kupa e Bjellorusi
+LOCATION:Traktor Stadium\, Minsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20150524-bate-borisov-shakhtyor-soligorsk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150524
+DTEND;VALUE=DATE:20150525
+SUMMARY:BATE | Kupa e Bjellorusi | Finalja | 🏟️ | Shakhtyor Soligorsk 
+ 🇧🇾
+DESCRIPTION:Fillimi: 16:00 (Europe/Madrid) · Kupa e Bjellorusi\nStadiumi: 
+ Central Stadium\, Gomel
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20150524-bate-borisov-shakhtyor-soligorsk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150524T140000Z
+DTEND:20150524T154500Z
+SUMMARY:BATE Borisov 4-1 Shakhtyor Soligorsk
+DESCRIPTION:Kupa e Bjellorusi
+LOCATION:Central Stadium\, Gomel
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20150718-spartak-shklov-bate-borisov-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150718
+DTEND;VALUE=DATE:20150719
+SUMMARY:BATE | Kupa e Bjellorusi | 1/16 e finales - Ndeshja e parë | ✈
+ ️ | Spartak Shklov 🇧🇾
+DESCRIPTION:Fillimi: 17:30 (Europe/Madrid) · Kupa e Bjellorusi\nStadiumi: 
+ Spartak Stadium\, Shklov
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20150718-spartak-shklov-bate-borisov@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150718T153000Z
+DTEND:20150718T171500Z
+SUMMARY:Spartak Shklov 2-1 BATE Borisov
+DESCRIPTION:Kupa e Bjellorusi
+LOCATION:Spartak Stadium\, Shklov
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20150801-bate-borisov-spartak-shklov-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150801
+DTEND;VALUE=DATE:20150802
+SUMMARY:BATE | Kupa e Bjellorusi | 1/16 e finales - Ndeshja e kthimit | 
+ 🏟️ | Spartak Shklov 🇧🇾
+DESCRIPTION:Fillimi: 18:30 (Europe/Madrid) · Kupa e Bjellorusi\nStadiumi: 
+ City Stadium\, Borisov
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20150801-bate-borisov-spartak-shklov@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150801T163000Z
+DTEND:20150801T181500Z
+SUMMARY:BATE Borisov 7-0 Spartak Shklov
+DESCRIPTION:Kupa e Bjellorusi
+LOCATION:City Stadium\, Borisov
+END:VEVENT
+BEGIN:VEVENT
 UID:champions-20150916-bayer-leverkusen-bate-borisov-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20150916
 DTEND;VALUE=DATE:20150917
 SUMMARY:BATE | Liga e Kampionëve | J1 | ✈️ | Bayer Leverkusen 🇩🇪
@@ -502,7 +916,7 @@ DESCRIPTION:Fillimi: 20:45 (Europe/Madrid) · Liga e Kampionëve e UEFA-s
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20150916-bayer-leverkusen-bate-borisov@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20150916T184500Z
 DTEND:20150916T203000Z
 SUMMARY:Bayer Leverkusen 4-1 BATE Borisov
@@ -510,7 +924,7 @@ DESCRIPTION:Liga e Kampionëve e UEFA-s
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20150929-bate-borisov-as-roma-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20150929
 DTEND;VALUE=DATE:20150930
 SUMMARY:BATE | Liga e Kampionëve | J2 | 🏟️ | AS Roma 🇮🇹
@@ -518,7 +932,7 @@ DESCRIPTION:Fillimi: 20:45 (Europe/Madrid) · Liga e Kampionëve e UEFA-s
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20150929-bate-borisov-as-roma@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20150929T184500Z
 DTEND:20150929T203000Z
 SUMMARY:BATE Borisov 3-2 AS Roma
@@ -526,7 +940,7 @@ DESCRIPTION:Liga e Kampionëve e UEFA-s
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20151020-bate-borisov-fc-barcelona-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20151020
 DTEND;VALUE=DATE:20151021
 SUMMARY:BATE | Liga e Kampionëve | J3 | 🏟️ | FC Barcelona 🇪🇸
@@ -534,7 +948,7 @@ DESCRIPTION:Fillimi: 20:45 (Europe/Madrid) · Liga e Kampionëve e UEFA-s
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20151020-bate-borisov-fc-barcelona@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20151020T184500Z
 DTEND:20151020T203000Z
 SUMMARY:BATE Borisov 0-2 FC Barcelona
@@ -542,7 +956,7 @@ DESCRIPTION:Liga e Kampionëve e UEFA-s
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20151104-fc-barcelona-bate-borisov-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20151104
 DTEND;VALUE=DATE:20151105
 SUMMARY:BATE | Liga e Kampionëve | J4 | ✈️ | FC Barcelona 🇪🇸
@@ -551,7 +965,7 @@ DESCRIPTION:Fillimi: 20:45 (Europe/Madrid) · Liga e Kampionëve e UEFA-s\n
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20151104-fc-barcelona-bate-borisov@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20151104T194500Z
 DTEND:20151104T213000Z
 SUMMARY:FC Barcelona 3-0 BATE Borisov
@@ -559,8 +973,27 @@ DESCRIPTION:Liga e Kampionëve e UEFA-s
 LOCATION:Spotify Camp Nou\, Barcelona
 END:VEVENT
 BEGIN:VEVENT
+UID:belarusiancup-20151120-bate-borisov-granit-mikashevichi-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20151120
+DTEND;VALUE=DATE:20151121
+SUMMARY:BATE | Kupa e Bjellorusi | 1/8 e finales - Ndeshja e parë | 🏟
+ ️ | Granit Mikashevichi 🇧🇾
+DESCRIPTION:Fillimi: 16:00 (Europe/Madrid) · Kupa e Bjellorusi\nStadiumi: 
+ City Stadium\, Borisov
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20151120-bate-borisov-granit-mikashevichi@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20151120T150000Z
+DTEND:20151120T164500Z
+SUMMARY:BATE Borisov 5-0 Granit Mikashevichi
+DESCRIPTION:Kupa e Bjellorusi
+LOCATION:City Stadium\, Borisov
+END:VEVENT
+BEGIN:VEVENT
 UID:champions-20151124-bate-borisov-bayer-leverkusen-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20151124
 DTEND;VALUE=DATE:20151125
 SUMMARY:BATE | Liga e Kampionëve | J5 | 🏟️ | Bayer Leverkusen 🇩
@@ -569,15 +1002,34 @@ DESCRIPTION:Fillimi: 18:00 (Europe/Madrid) · Liga e Kampionëve e UEFA-s
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20151124-bate-borisov-bayer-leverkusen@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20151124T170000Z
 DTEND:20151124T184500Z
 SUMMARY:BATE Borisov 1-1 Bayer Leverkusen
 DESCRIPTION:Liga e Kampionëve e UEFA-s
 END:VEVENT
 BEGIN:VEVENT
+UID:belarusiancup-20151129-granit-mikashevichi-bate-borisov-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20151129
+DTEND;VALUE=DATE:20151130
+SUMMARY:BATE | Kupa e Bjellorusi | 1/8 e finales - Ndeshja e kthimit | ✈
+ ️ | Granit Mikashevichi 🇧🇾
+DESCRIPTION:Fillimi: 12:00 (Europe/Madrid) · Kupa e Bjellorusi\nStadiumi: 
+ Polesye Stadium\, Luninets
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20151129-granit-mikashevichi-bate-borisov@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20151129T110000Z
+DTEND:20151129T124500Z
+SUMMARY:Granit Mikashevichi 1-3 BATE Borisov
+DESCRIPTION:Kupa e Bjellorusi
+LOCATION:Polesye Stadium\, Luninets
+END:VEVENT
+BEGIN:VEVENT
 UID:champions-20151209-as-roma-bate-borisov-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20151209
 DTEND;VALUE=DATE:20151210
 SUMMARY:BATE | Liga e Kampionëve | J6 | ✈️ | AS Roma 🇮🇹
@@ -586,7 +1038,7 @@ DESCRIPTION:Fillimi: 20:45 (Europe/Madrid) · Liga e Kampionëve e UEFA-s\n
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20151209-as-roma-bate-borisov@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20151209T194500Z
 DTEND:20151209T213000Z
 SUMMARY:AS Roma 0-0 BATE Borisov
@@ -594,8 +1046,277 @@ DESCRIPTION:Liga e Kampionëve e UEFA-s
 LOCATION:Stadio Olimpico\, Rome
 END:VEVENT
 BEGIN:VEVENT
+UID:belarusiansupercup-20160313-bate-borisov-shakhtyor-soligorsk-dia@sportc
+ al
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160313
+DTEND;VALUE=DATE:20160314
+SUMMARY:BATE | Superkupa e Bjellorusi | Finalja | 🏟️ | Shakhtyor Solig
+ orsk 🇧🇾
+DESCRIPTION:Fillimi: 13:00 (Europe/Madrid) · Superkupa e Bjellorusi\nStadi
+ umi: FC Minsk Stadium\, Minsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiansupercup-20160313-bate-borisov-shakhtyor-soligorsk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160313T120000Z
+DTEND:20160313T134500Z
+SUMMARY:BATE Borisov 2-1 Shakhtyor Soligorsk
+DESCRIPTION:Superkupa e Bjellorusi
+LOCATION:FC Minsk Stadium\, Minsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20160319-bate-borisov-slutsk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160319
+DTEND;VALUE=DATE:20160320
+SUMMARY:BATE | Kupa e Bjellorusi | Çerekfinalet - Ndeshja e parë | 🏟
+ ️ | Slutsk 🇧🇾
+DESCRIPTION:Fillimi: 16:00 (Europe/Madrid) · Kupa e Bjellorusi\nStadiumi: 
+ Borisov Arena\, Borisov
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20160319-bate-borisov-slutsk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160319T150000Z
+DTEND:20160319T164500Z
+SUMMARY:BATE Borisov 1-0 Slutsk
+DESCRIPTION:Kupa e Bjellorusi
+LOCATION:Borisov Arena\, Borisov
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20160406-slutsk-bate-borisov-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160406
+DTEND;VALUE=DATE:20160407
+SUMMARY:BATE | Kupa e Bjellorusi | Çerekfinalet - Ndeshja e kthimit | ✈
+ ️ | Slutsk 🇧🇾
+DESCRIPTION:Fillimi: 15:30 (Europe/Madrid) · Kupa e Bjellorusi\nStadiumi: 
+ City Stadium\, Slutsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20160406-slutsk-bate-borisov@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160406T133000Z
+DTEND:20160406T151500Z
+SUMMARY:Slutsk 0-2 BATE Borisov
+DESCRIPTION:Kupa e Bjellorusi
+LOCATION:City Stadium\, Slutsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20160420-naftan-novopolotsk-bate-borisov-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160420
+DTEND;VALUE=DATE:20160421
+SUMMARY:BATE | Kupa e Bjellorusi | Gjysmëfinalet - Ndeshja e parë | ✈
+ ️ | Naftan Novopolotsk 🇧🇾
+DESCRIPTION:Fillimi: 17:00 (Europe/Madrid) · Kupa e Bjellorusi\nStadiumi: 
+ Atlant Stadium\, Novopolotsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20160420-naftan-novopolotsk-bate-borisov@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160420T150000Z
+DTEND:20160420T164500Z
+SUMMARY:Naftan Novopolotsk 2-2 BATE Borisov
+DESCRIPTION:Kupa e Bjellorusi
+LOCATION:Atlant Stadium\, Novopolotsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20160504-bate-borisov-naftan-novopolotsk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160504
+DTEND;VALUE=DATE:20160505
+SUMMARY:BATE | Kupa e Bjellorusi | Gjysmëfinalet - Ndeshja e kthimit | 
+ 🏟️ | Naftan Novopolotsk 🇧🇾
+DESCRIPTION:Fillimi: 18:30 (Europe/Madrid) · Kupa e Bjellorusi\nStadiumi: 
+ Borisov Arena\, Borisov
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20160504-bate-borisov-naftan-novopolotsk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160504T163000Z
+DTEND:20160504T181500Z
+SUMMARY:BATE Borisov 0-0 Naftan Novopolotsk
+DESCRIPTION:Kupa e Bjellorusi
+LOCATION:Borisov Arena\, Borisov
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20160521-bate-borisov-torpedo-belaz-zhodino-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160521
+DTEND;VALUE=DATE:20160522
+SUMMARY:BATE | Kupa e Bjellorusi | Finalja | 🏟️ | Torpedo-BelAZ Zhodin
+ o 🇧🇾
+DESCRIPTION:Fillimi: 17:00 (Europe/Madrid) · Kupa e Bjellorusi\nStadiumi: 
+ OSK Brestsky\, Brest
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20160521-bate-borisov-torpedo-belaz-zhodino@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160521T150000Z
+DTEND:20160521T164500Z
+SUMMARY:BATE Borisov 0-0 Torpedo-BelAZ Zhodino
+DESCRIPTION:Kupa e Bjellorusi\nTorpedo-BelAZ Zhodino won 3–2 on penalties
+ .
+LOCATION:OSK Brestsky\, Brest
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20160914-torpedo-mogilev-bate-borisov-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160914
+DTEND;VALUE=DATE:20160915
+SUMMARY:BATE | Kupa e Bjellorusi | 1/16 e finales | ✈️ | Torpedo Mogile
+ v 🇧🇾
+DESCRIPTION:Fillimi: 17:00 (Europe/Madrid) · Kupa e Bjellorusi\nStadiumi: 
+ Spartak Stadium\, Mogilev
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20160914-torpedo-mogilev-bate-borisov@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160914T150000Z
+DTEND:20160914T164500Z
+SUMMARY:Torpedo Mogilev 0-4 BATE Borisov
+DESCRIPTION:Kupa e Bjellorusi
+LOCATION:Spartak Stadium\, Mogilev
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20160921-bate-borisov-isloch-minsk-raion-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160921
+DTEND;VALUE=DATE:20160922
+SUMMARY:BATE | Kupa e Bjellorusi | 1/8 e finales | 🏟️ | Isloch Minsk R
+ aion 🇧🇾
+DESCRIPTION:Fillimi: 18:00 (Europe/Madrid) · Kupa e Bjellorusi\nStadiumi: 
+ Borisov Arena\, Borisov
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20160921-bate-borisov-isloch-minsk-raion@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160921T160000Z
+DTEND:20160921T174500Z
+SUMMARY:BATE Borisov 4-2 Isloch Minsk Raion
+DESCRIPTION:Kupa e Bjellorusi
+LOCATION:Borisov Arena\, Borisov
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiansupercup-20170311-torpedo-belaz-zhodino-bate-borisov-dia@spor
+ tcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170311
+DTEND;VALUE=DATE:20170312
+SUMMARY:BATE | Superkupa e Bjellorusi | Finalja | ✈️ | Torpedo-BelAZ Zh
+ odino 🇧🇾
+DESCRIPTION:Fillimi: 13:00 (Europe/Madrid) · Superkupa e Bjellorusi\nStadi
+ umi: FC Minsk Stadium\, Minsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiansupercup-20170311-torpedo-belaz-zhodino-bate-borisov@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170311T120000Z
+DTEND:20170311T134500Z
+SUMMARY:Torpedo-BelAZ Zhodino 1-3 BATE Borisov
+DESCRIPTION:Superkupa e Bjellorusi
+LOCATION:FC Minsk Stadium\, Minsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20170315-minsk-bate-borisov-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170315
+DTEND;VALUE=DATE:20170316
+SUMMARY:BATE | Kupa e Bjellorusi | Çerekfinalet - Ndeshja e parë | ✈️
+  | Minsk 🇧🇾
+DESCRIPTION:Fillimi: 16:00 (Europe/Madrid) · Kupa e Bjellorusi\nStadiumi: 
+ FC Minsk Stadium\, Minsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20170315-minsk-bate-borisov@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170315T150000Z
+DTEND:20170315T164500Z
+SUMMARY:Minsk 0-1 BATE Borisov
+DESCRIPTION:Kupa e Bjellorusi
+LOCATION:FC Minsk Stadium\, Minsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20170319-bate-borisov-minsk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170319
+DTEND;VALUE=DATE:20170320
+SUMMARY:BATE | Kupa e Bjellorusi | Çerekfinalet - Ndeshja e kthimit | 🏟
+ ️ | Minsk 🇧🇾
+DESCRIPTION:Fillimi: 17:00 (Europe/Madrid) · Kupa e Bjellorusi\nStadiumi: 
+ Borisov Arena\, Borisov
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20170319-bate-borisov-minsk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170319T160000Z
+DTEND:20170319T174500Z
+SUMMARY:BATE Borisov 2-1 Minsk
+DESCRIPTION:Kupa e Bjellorusi
+LOCATION:Borisov Arena\, Borisov
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20170405-dinamo-brest-bate-borisov-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170405
+DTEND;VALUE=DATE:20170406
+SUMMARY:BATE | Kupa e Bjellorusi | Gjysmëfinalet - Ndeshja e parë | ✈
+ ️ | Dinamo Brest 🇧🇾
+DESCRIPTION:Fillimi: 18:30 (Europe/Madrid) · Kupa e Bjellorusi\nStadiumi: 
+ OSK Brestsky\, Brest
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20170405-dinamo-brest-bate-borisov@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170405T163000Z
+DTEND:20170405T181500Z
+SUMMARY:Dinamo Brest 2-0 BATE Borisov
+DESCRIPTION:Kupa e Bjellorusi
+LOCATION:OSK Brestsky\, Brest
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20170426-bate-borisov-dinamo-brest-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170426
+DTEND;VALUE=DATE:20170427
+SUMMARY:BATE | Kupa e Bjellorusi | Gjysmëfinalet - Ndeshja e kthimit | 
+ 🏟️ | Dinamo Brest 🇧🇾
+DESCRIPTION:Fillimi: 19:30 (Europe/Madrid) · Kupa e Bjellorusi\nStadiumi: 
+ Borisov Arena\, Borisov
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20170426-bate-borisov-dinamo-brest@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170426T173000Z
+DTEND:20170426T191500Z
+SUMMARY:BATE Borisov 1-0 Dinamo Brest
+DESCRIPTION:Kupa e Bjellorusi
+LOCATION:Borisov Arena\, Borisov
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20170707-neman-agro-stolbtsy-bate-borisov-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170707
+DTEND;VALUE=DATE:20170708
+SUMMARY:BATE | Kupa e Bjellorusi | 1/16 e finales | ✈️ | Neman-Agro Sto
+ lbtsy 🇧🇾
+DESCRIPTION:Fillimi: 17:30 (Europe/Madrid) · Kupa e Bjellorusi\nStadiumi: 
+ City Stadium\, Stolbtsy
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20170707-neman-agro-stolbtsy-bate-borisov@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170707T153000Z
+DTEND:20170707T171500Z
+SUMMARY:Neman-Agro Stolbtsy 1-5 BATE Borisov
+DESCRIPTION:Kupa e Bjellorusi
+LOCATION:City Stadium\, Stolbtsy
+END:VEVENT
+BEGIN:VEVENT
 UID:europa-20170914-red-star-belgrade-bate-borisov-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20170914
 DTEND;VALUE=DATE:20170915
 SUMMARY:BATE | Liga e Evropës | J1 | ✈️ | Red Star Belgrade 🇷🇸
@@ -604,7 +1325,7 @@ DESCRIPTION:Fillimi: 21:05 (Europe/Madrid) · Liga e Evropës e UEFA-s\nSta
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20170914-red-star-belgrade-bate-borisov@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20170914T190500Z
 DTEND:20170914T205000Z
 SUMMARY:Red Star Belgrade 1-1 BATE Borisov
@@ -613,7 +1334,7 @@ LOCATION:Red Star Stadium\, Belgrade
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20170928-bate-borisov-arsenal-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20170928
 DTEND;VALUE=DATE:20170929
 SUMMARY:BATE | Liga e Evropës | J2 | 🏟️ | Arsenal 🇬🇧
@@ -622,7 +1343,7 @@ DESCRIPTION:Fillimi: 19:00 (Europe/Madrid) · Liga e Evropës e UEFA-s\nSta
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20170928-bate-borisov-arsenal@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20170928T170000Z
 DTEND:20170928T184500Z
 SUMMARY:BATE Borisov 2-4 Arsenal
@@ -631,7 +1352,7 @@ LOCATION:Borisov Arena\, Barysaw
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20171019-bate-borisov-1-fc-koln-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20171019
 DTEND;VALUE=DATE:20171020
 SUMMARY:BATE | Liga e Evropës | J3 | 🏟️ | 1. FC Köln
@@ -640,7 +1361,7 @@ DESCRIPTION:Fillimi: 19:00 (Europe/Madrid) · Liga e Evropës e UEFA-s\nSta
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20171019-bate-borisov-1-fc-koln@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20171019T170000Z
 DTEND:20171019T184500Z
 SUMMARY:BATE Borisov 1-0 1. FC Köln
@@ -649,7 +1370,7 @@ LOCATION:Borisov Arena\, Barysaw
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20171102-1-fc-koln-bate-borisov-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20171102
 DTEND;VALUE=DATE:20171103
 SUMMARY:BATE | Liga e Evropës | J4 | ✈️ | 1. FC Köln
@@ -658,7 +1379,7 @@ DESCRIPTION:Fillimi: 21:05 (Europe/Madrid) · Liga e Evropës e UEFA-s\nSta
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20171102-1-fc-koln-bate-borisov@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20171102T200500Z
 DTEND:20171102T215000Z
 SUMMARY:1. FC Köln 5-2 BATE Borisov
@@ -666,8 +1387,27 @@ DESCRIPTION:Liga e Evropës e UEFA-s
 LOCATION:RheinEnergieStadion\, Cologne
 END:VEVENT
 BEGIN:VEVENT
+UID:belarusiancup-20171112-bate-borisov-torpedo-belaz-zhodino-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20171112
+DTEND;VALUE=DATE:20171113
+SUMMARY:BATE | Kupa e Bjellorusi | 1/8 e finales | 🏟️ | Torpedo-BelAZ 
+ Zhodino 🇧🇾
+DESCRIPTION:Fillimi: 15:00 (Europe/Madrid) · Kupa e Bjellorusi\nStadiumi: 
+ Borisov Arena\, Borisov
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20171112-bate-borisov-torpedo-belaz-zhodino@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20171112T140000Z
+DTEND:20171112T154500Z
+SUMMARY:BATE Borisov 2-1 Torpedo-BelAZ Zhodino
+DESCRIPTION:Kupa e Bjellorusi
+LOCATION:Borisov Arena\, Borisov
+END:VEVENT
+BEGIN:VEVENT
 UID:europa-20171123-bate-borisov-red-star-belgrade-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20171123
 DTEND;VALUE=DATE:20171124
 SUMMARY:BATE | Liga e Evropës | J5 | 🏟️ | Red Star Belgrade 🇷🇸
@@ -676,7 +1416,7 @@ DESCRIPTION:Fillimi: 19:00 (Europe/Madrid) · Liga e Evropës e UEFA-s\nSta
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20171123-bate-borisov-red-star-belgrade@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20171123T180000Z
 DTEND:20171123T194500Z
 SUMMARY:BATE Borisov 0-0 Red Star Belgrade
@@ -685,7 +1425,7 @@ LOCATION:Borisov Arena\, Barysaw
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20171207-arsenal-bate-borisov-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20171207
 DTEND;VALUE=DATE:20171208
 SUMMARY:BATE | Liga e Evropës | J6 | ✈️ | Arsenal 🇬🇧
@@ -694,7 +1434,7 @@ DESCRIPTION:Fillimi: 21:05 (Europe/Madrid) · Liga e Evropës e UEFA-s\nSta
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20171207-arsenal-bate-borisov@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20171207T200500Z
 DTEND:20171207T215000Z
 SUMMARY:Arsenal 6-0 BATE Borisov
@@ -702,8 +1442,141 @@ DESCRIPTION:Liga e Evropës e UEFA-s
 LOCATION:Emirates Stadium\, London
 END:VEVENT
 BEGIN:VEVENT
+UID:belarusiansupercup-20180310-bate-borisov-dinamo-brest-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180310
+DTEND;VALUE=DATE:20180311
+SUMMARY:BATE | Superkupa e Bjellorusi | Finalja | 🏟️ | Dinamo Brest 
+ 🇧🇾
+DESCRIPTION:Fillimi: 14:30 (Europe/Madrid) · Superkupa e Bjellorusi\nStadi
+ umi: FC Minsk Stadium\, Minsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiansupercup-20180310-bate-borisov-dinamo-brest@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20180310T133000Z
+DTEND:20180310T151500Z
+SUMMARY:BATE Borisov 1-2 Dinamo Brest
+DESCRIPTION:Superkupa e Bjellorusi
+LOCATION:FC Minsk Stadium\, Minsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20180314-isloch-minsk-raion-bate-borisov-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180314
+DTEND;VALUE=DATE:20180315
+SUMMARY:BATE | Kupa e Bjellorusi | Çerekfinalet - Ndeshja e parë | ✈️
+  | Isloch Minsk Raion 🇧🇾
+DESCRIPTION:Fillimi: 16:30 (Europe/Madrid) · Kupa e Bjellorusi\nStadiumi: 
+ FC Minsk Stadium\, Minsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20180314-isloch-minsk-raion-bate-borisov@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20180314T153000Z
+DTEND:20180314T171500Z
+SUMMARY:Isloch Minsk Raion 1-2 BATE Borisov
+DESCRIPTION:Kupa e Bjellorusi
+LOCATION:FC Minsk Stadium\, Minsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20180318-bate-borisov-isloch-minsk-raion-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180318
+DTEND;VALUE=DATE:20180319
+SUMMARY:BATE | Kupa e Bjellorusi | Çerekfinalet - Ndeshja e kthimit | 🏟
+ ️ | Isloch Minsk Raion 🇧🇾
+DESCRIPTION:Fillimi: 15:00 (Europe/Madrid) · Kupa e Bjellorusi\nStadiumi: 
+ Borisov Arena\, Borisov
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20180318-bate-borisov-isloch-minsk-raion@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20180318T140000Z
+DTEND:20180318T154500Z
+SUMMARY:BATE Borisov 2-1 Isloch Minsk Raion
+DESCRIPTION:Kupa e Bjellorusi
+LOCATION:Borisov Arena\, Borisov
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20180418-bate-borisov-neman-grodno-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180418
+DTEND;VALUE=DATE:20180419
+SUMMARY:BATE | Kupa e Bjellorusi | Gjysmëfinalet - Ndeshja e parë | 🏟
+ ️ | Neman Grodno 🇧🇾
+DESCRIPTION:Fillimi: 17:45 (Europe/Madrid) · Kupa e Bjellorusi\nStadiumi: 
+ Borisov Arena\, Borisov
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20180418-bate-borisov-neman-grodno@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20180418T154500Z
+DTEND:20180418T173000Z
+SUMMARY:BATE Borisov 2-0 Neman Grodno
+DESCRIPTION:Kupa e Bjellorusi
+LOCATION:Borisov Arena\, Borisov
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20180502-neman-grodno-bate-borisov-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180502
+DTEND;VALUE=DATE:20180503
+SUMMARY:BATE | Kupa e Bjellorusi | Gjysmëfinalet - Ndeshja e kthimit | ✈
+ ️ | Neman Grodno 🇧🇾
+DESCRIPTION:Fillimi: 18:45 (Europe/Madrid) · Kupa e Bjellorusi\nStadiumi: 
+ Neman Stadium\, Grodno
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20180502-neman-grodno-bate-borisov@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20180502T164500Z
+DTEND:20180502T183000Z
+SUMMARY:Neman Grodno 0-0 BATE Borisov
+DESCRIPTION:Kupa e Bjellorusi
+LOCATION:Neman Stadium\, Grodno
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20180519-bate-borisov-dinamo-brest-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180519
+DTEND;VALUE=DATE:20180520
+SUMMARY:BATE | Kupa e Bjellorusi | Finalja | 🏟️ | Dinamo Brest 🇧
+ 🇾
+DESCRIPTION:Fillimi: 17:30 (Europe/Madrid) · Kupa e Bjellorusi\nStadiumi: 
+ Spartak Stadium\, Mogilev
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20180519-bate-borisov-dinamo-brest@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20180519T153000Z
+DTEND:20180519T171500Z
+SUMMARY:BATE Borisov 2-3 Dinamo Brest
+DESCRIPTION:Kupa e Bjellorusi
+LOCATION:Spartak Stadium\, Mogilev
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20180711-energetik-bgu-minsk-bate-borisov-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180711
+DTEND;VALUE=DATE:20180712
+SUMMARY:BATE | Kupa e Bjellorusi | 1/16 e finales | ✈️ | Energetik-BGU 
+ Minsk 🇧🇾
+DESCRIPTION:Fillimi: 15:00 (Europe/Madrid) · Kupa e Bjellorusi\nStadiumi: 
+ RCOP-BGU Stadium\, Minsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20180711-energetik-bgu-minsk-bate-borisov@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20180711T130000Z
+DTEND:20180711T144500Z
+SUMMARY:Energetik-BGU Minsk 1-2 BATE Borisov
+DESCRIPTION:Kupa e Bjellorusi
+LOCATION:RCOP-BGU Stadium\, Minsk
+END:VEVENT
+BEGIN:VEVENT
 UID:europa-20180920-fehervar-bate-borisov-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20180920
 DTEND;VALUE=DATE:20180921
 SUMMARY:BATE | Liga e Evropës | J1 | ✈️ | Fehérvár
@@ -712,7 +1585,7 @@ DESCRIPTION:Fillimi: 18:55 (Europe/Madrid) · Liga e Evropës e UEFA-s\nSta
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20180920-fehervar-bate-borisov@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20180920T165500Z
 DTEND:20180920T184000Z
 SUMMARY:Fehérvár 0-2 BATE Borisov
@@ -721,7 +1594,7 @@ LOCATION:Groupama Arena\, Budapest
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20181004-bate-borisov-paok-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20181004
 DTEND;VALUE=DATE:20181005
 SUMMARY:BATE | Liga e Evropës | J2 | 🏟️ | PAOK 🇬🇷
@@ -730,7 +1603,7 @@ DESCRIPTION:Fillimi: 20:00 (Europe/Madrid) · Liga e Evropës e UEFA-s\nSta
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20181004-bate-borisov-paok@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20181004T180000Z
 DTEND:20181004T194500Z
 SUMMARY:BATE Borisov 1-4 PAOK
@@ -739,7 +1612,7 @@ LOCATION:Borisov Arena\, Barysaw
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20181025-chelsea-bate-borisov-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20181025
 DTEND;VALUE=DATE:20181026
 SUMMARY:BATE | Liga e Evropës | J3 | ✈️ | Chelsea
@@ -748,7 +1621,7 @@ DESCRIPTION:Fillimi: 22:00 (Europe/Madrid) · Liga e Evropës e UEFA-s\nSta
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20181025-chelsea-bate-borisov@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20181025T200000Z
 DTEND:20181025T214500Z
 SUMMARY:Chelsea 3-1 BATE Borisov
@@ -757,7 +1630,7 @@ LOCATION:Stamford Bridge\, London
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20181108-bate-borisov-chelsea-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20181108
 DTEND;VALUE=DATE:20181109
 SUMMARY:BATE | Liga e Evropës | J4 | 🏟️ | Chelsea
@@ -766,7 +1639,7 @@ DESCRIPTION:Fillimi: 16:55 (Europe/Madrid) · Liga e Evropës e UEFA-s\nSta
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20181108-bate-borisov-chelsea@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20181108T155500Z
 DTEND:20181108T174000Z
 SUMMARY:BATE Borisov 0-1 Chelsea
@@ -774,8 +1647,27 @@ DESCRIPTION:Liga e Evropës e UEFA-s
 LOCATION:Borisov Arena\, Barysaw
 END:VEVENT
 BEGIN:VEVENT
+UID:belarusiancup-20181117-bate-borisov-gorodeya-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20181117
+DTEND;VALUE=DATE:20181118
+SUMMARY:BATE | Kupa e Bjellorusi | 1/8 e finales | 🏟️ | Gorodeya 🇧
+ 🇾
+DESCRIPTION:Fillimi: 14:00 (Europe/Madrid) · Kupa e Bjellorusi\nStadiumi: 
+ Borisov Arena\, Borisov
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20181117-bate-borisov-gorodeya@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20181117T130000Z
+DTEND:20181117T144500Z
+SUMMARY:BATE Borisov 0-0 Gorodeya
+DESCRIPTION:Kupa e Bjellorusi\nBATE Borisov won 4–2 on penalties.
+LOCATION:Borisov Arena\, Borisov
+END:VEVENT
+BEGIN:VEVENT
 UID:europa-20181129-bate-borisov-fehervar-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20181129
 DTEND;VALUE=DATE:20181130
 SUMMARY:BATE | Liga e Evropës | J5 | 🏟️ | Fehérvár
@@ -784,7 +1676,7 @@ DESCRIPTION:Fillimi: 16:55 (Europe/Madrid) · Liga e Evropës e UEFA-s\nSta
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20181129-bate-borisov-fehervar@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20181129T155500Z
 DTEND:20181129T174000Z
 SUMMARY:BATE Borisov 2-0 Fehérvár
@@ -793,7 +1685,7 @@ LOCATION:Borisov Arena\, Barysaw
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20181213-paok-bate-borisov-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20181213
 DTEND;VALUE=DATE:20181214
 SUMMARY:BATE | Liga e Evropës | J6 | ✈️ | PAOK 🇬🇷
@@ -802,7 +1694,7 @@ DESCRIPTION:Fillimi: 17:55 (Europe/Madrid) · Liga e Evropës e UEFA-s\nSta
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20181213-paok-bate-borisov@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20181213T165500Z
 DTEND:20181213T184000Z
 SUMMARY:PAOK 1-3 BATE Borisov
@@ -811,7 +1703,7 @@ LOCATION:Toumba Stadium\, Thessaloniki
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20190214-bate-borisov-arsenal-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20190214
 DTEND;VALUE=DATE:20190215
 SUMMARY:BATE | Liga e Evropës | 1/16 e finales | 🏟️ | Arsenal 🇬
@@ -821,7 +1713,7 @@ DESCRIPTION:Fillimi: 16:55 (Europe/Madrid) · Liga e Evropës e UEFA-s\nSta
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20190214-bate-borisov-arsenal@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20190214T155500Z
 DTEND:20190214T174000Z
 SUMMARY:BATE Borisov 1-0 Arsenal
@@ -830,7 +1722,7 @@ LOCATION:Borisov Arena\, Barysaw
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20190221-arsenal-bate-borisov-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20190221
 DTEND;VALUE=DATE:20190222
 SUMMARY:BATE | Liga e Evropës | 1/16 e finales | ✈️ | Arsenal 🇬🇧
@@ -839,7 +1731,7 @@ DESCRIPTION:Fillimi: 19:55 (Europe/Madrid) · Liga e Evropës e UEFA-s\nSta
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20190221-arsenal-bate-borisov@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20190221T185500Z
 DTEND:20190221T204000Z
 SUMMARY:Arsenal 3-0 BATE Borisov
@@ -847,8 +1739,371 @@ DESCRIPTION:Liga e Evropës e UEFA-s
 LOCATION:Emirates Stadium\, London
 END:VEVENT
 BEGIN:VEVENT
+UID:belarusiansupercup-20190302-bate-borisov-dinamo-brest-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190302
+DTEND;VALUE=DATE:20190303
+SUMMARY:BATE | Superkupa e Bjellorusi | Finalja | 🏟️ | Dinamo Brest 
+ 🇧🇾
+DESCRIPTION:Fillimi: 13:00 (Europe/Madrid) · Superkupa e Bjellorusi\nStadi
+ umi: FC Minsk Stadium\, Minsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiansupercup-20190302-bate-borisov-dinamo-brest@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190302T120000Z
+DTEND:20190302T134500Z
+SUMMARY:BATE Borisov 1-3 Dinamo Brest
+DESCRIPTION:Superkupa e Bjellorusi
+LOCATION:FC Minsk Stadium\, Minsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20190309-bate-borisov-isloch-minsk-raion-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190309
+DTEND;VALUE=DATE:20190310
+SUMMARY:BATE | Kupa e Bjellorusi | Çerekfinalet - Ndeshja e parë | 🏟
+ ️ | Isloch Minsk Raion 🇧🇾
+DESCRIPTION:Fillimi: 12:00 (Europe/Madrid) · Kupa e Bjellorusi\nStadiumi: 
+ Borisov Arena\, Borisov
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20190309-bate-borisov-isloch-minsk-raion@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190309T110000Z
+DTEND:20190309T124500Z
+SUMMARY:BATE Borisov 1-1 Isloch Minsk Raion
+DESCRIPTION:Kupa e Bjellorusi
+LOCATION:Borisov Arena\, Borisov
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20190314-isloch-minsk-raion-bate-borisov-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190314
+DTEND;VALUE=DATE:20190315
+SUMMARY:BATE | Kupa e Bjellorusi | Çerekfinalet - Ndeshja e kthimit | ✈
+ ️ | Isloch Minsk Raion 🇧🇾
+DESCRIPTION:Fillimi: 14:30 (Europe/Madrid) · Kupa e Bjellorusi\nStadiumi: 
+ FC Minsk Stadium\, Minsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20190314-isloch-minsk-raion-bate-borisov@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190314T133000Z
+DTEND:20190314T151500Z
+SUMMARY:Isloch Minsk Raion 1-0 BATE Borisov
+DESCRIPTION:Kupa e Bjellorusi
+LOCATION:FC Minsk Stadium\, Minsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20200829-granit-mikashevichi-bate-borisov-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20200829
+DTEND;VALUE=DATE:20200830
+SUMMARY:BATE | Kupa e Bjellorusi | 1/16 e finales | ✈️ | Granit Mikashe
+ vichi 🇧🇾
+DESCRIPTION:Fillimi: 16:00 (Europe/Madrid) · Kupa e Bjellorusi\nStadiumi: 
+ Polesye Stadium\, Luninets
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20200829-granit-mikashevichi-bate-borisov@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20200829T140000Z
+DTEND:20200829T154500Z
+SUMMARY:Granit Mikashevichi 0-5 BATE Borisov
+DESCRIPTION:Kupa e Bjellorusi
+LOCATION:Polesye Stadium\, Luninets
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20201205-bate-borisov-dinamo-brest-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20201205
+DTEND;VALUE=DATE:20201206
+SUMMARY:BATE | Kupa e Bjellorusi | 1/8 e finales | 🏟️ | Dinamo Brest 
+ 🇧🇾
+DESCRIPTION:Fillimi: 16:45 (Europe/Madrid) · Kupa e Bjellorusi\nStadiumi: 
+ Borisov Arena\, Borisov
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20201205-bate-borisov-dinamo-brest@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20201205T154500Z
+DTEND:20201205T173000Z
+SUMMARY:BATE Borisov 4-2 Dinamo Brest
+DESCRIPTION:Kupa e Bjellorusi
+LOCATION:Borisov Arena\, Borisov
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiansupercup-20210302-shakhtyor-soligorsk-bate-borisov-dia@sportc
+ al
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210302
+DTEND;VALUE=DATE:20210303
+SUMMARY:BATE | Superkupa e Bjellorusi | Finalja | ✈️ | Shakhtyor Soligo
+ rsk 🇧🇾
+DESCRIPTION:Fillimi: 17:00 (Europe/Madrid) · Superkupa e Bjellorusi\nStadi
+ umi: FC Minsk Stadium\, Minsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiansupercup-20210302-shakhtyor-soligorsk-bate-borisov@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210302T160000Z
+DTEND:20210302T174500Z
+SUMMARY:Shakhtyor Soligorsk 0-0 BATE Borisov
+DESCRIPTION:Superkupa e Bjellorusi\nShakhtyor Soligorsk won 5–4 on penalt
+ ies.
+LOCATION:FC Minsk Stadium\, Minsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20210307-bate-borisov-vitebsk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210307
+DTEND;VALUE=DATE:20210308
+SUMMARY:BATE | Kupa e Bjellorusi | Çerekfinalet - Ndeshja e parë | 🏟
+ ️ | Vitebsk 🇧🇾
+DESCRIPTION:Fillimi: 12:30 (Europe/Madrid) · Kupa e Bjellorusi\nStadiumi: 
+ FC Minsk Stadium\, Minsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20210307-bate-borisov-vitebsk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210307T113000Z
+DTEND:20210307T131500Z
+SUMMARY:BATE Borisov 2-1 Vitebsk
+DESCRIPTION:Kupa e Bjellorusi
+LOCATION:FC Minsk Stadium\, Minsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20210407-vitebsk-bate-borisov-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210407
+DTEND;VALUE=DATE:20210408
+SUMMARY:BATE | Kupa e Bjellorusi | Çerekfinalet - Ndeshja e kthimit | ✈
+ ️ | Vitebsk 🇧🇾
+DESCRIPTION:Fillimi: 16:00 (Europe/Madrid) · Kupa e Bjellorusi\nStadiumi: 
+ Vitebsky CSK\, Vitebsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20210407-vitebsk-bate-borisov@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210407T140000Z
+DTEND:20210407T154500Z
+SUMMARY:Vitebsk 2-3 BATE Borisov
+DESCRIPTION:Kupa e Bjellorusi
+LOCATION:Vitebsky CSK\, Vitebsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20210421-bate-borisov-torpedo-belaz-zhodino-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210421
+DTEND;VALUE=DATE:20210422
+SUMMARY:BATE | Kupa e Bjellorusi | Gjysmëfinalet - Ndeshja e parë | 🏟
+ ️ | Torpedo-BelAZ Zhodino 🇧🇾
+DESCRIPTION:Fillimi: 19:45 (Europe/Madrid) · Kupa e Bjellorusi\nStadiumi: 
+ City Stadium\, Borisov
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20210421-bate-borisov-torpedo-belaz-zhodino@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210421T174500Z
+DTEND:20210421T193000Z
+SUMMARY:BATE Borisov 4-1 Torpedo-BelAZ Zhodino
+DESCRIPTION:Kupa e Bjellorusi
+LOCATION:City Stadium\, Borisov
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20210505-torpedo-belaz-zhodino-bate-borisov-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210505
+DTEND;VALUE=DATE:20210506
+SUMMARY:BATE | Kupa e Bjellorusi | Gjysmëfinalet - Ndeshja e kthimit | ✈
+ ️ | Torpedo-BelAZ Zhodino 🇧🇾
+DESCRIPTION:Fillimi: 18:30 (Europe/Madrid) · Kupa e Bjellorusi\nStadiumi: 
+ Torpedo Stadium\, Zhodino
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20210505-torpedo-belaz-zhodino-bate-borisov@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210505T163000Z
+DTEND:20210505T181500Z
+SUMMARY:Torpedo-BelAZ Zhodino 1-1 BATE Borisov
+DESCRIPTION:Kupa e Bjellorusi
+LOCATION:Torpedo Stadium\, Zhodino
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20210523-bate-borisov-isloch-minsk-raion-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210523
+DTEND;VALUE=DATE:20210524
+SUMMARY:BATE | Kupa e Bjellorusi | Finalja | 🏟️ | Isloch Minsk Raion 
+ 🇧🇾
+DESCRIPTION:Fillimi: 18:00 (Europe/Madrid) · Kupa e Bjellorusi\nStadiumi: 
+ Central Stadium\, Gomel
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20210523-bate-borisov-isloch-minsk-raion@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210523T160000Z
+DTEND:20210523T174500Z
+SUMMARY:BATE Borisov 2-1 Isloch Minsk Raion
+DESCRIPTION:Kupa e Bjellorusi
+LOCATION:Central Stadium\, Gomel
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20210622-baranovichi-bate-borisov-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210622
+DTEND;VALUE=DATE:20210623
+SUMMARY:BATE | Kupa e Bjellorusi | Raundi i tretë | ✈️ | Baranovichi 
+ 🇧🇾
+DESCRIPTION:Fillimi: 17:30 (Europe/Madrid) · Kupa e Bjellorusi\nStadiumi: 
+ Klenovka Arena\, Ivatsevichy
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20210622-baranovichi-bate-borisov@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210622T153000Z
+DTEND:20210622T171500Z
+SUMMARY:Baranovichi 1-6 BATE Borisov
+DESCRIPTION:Kupa e Bjellorusi
+LOCATION:Klenovka Arena\, Ivatsevichy
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20210808-slavia-mozyr-bate-borisov-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210808
+DTEND;VALUE=DATE:20210809
+SUMMARY:BATE | Kupa e Bjellorusi | 1/8 e finales | ✈️ | Slavia Mozyr 
+ 🇧🇾
+DESCRIPTION:Fillimi: 14:30 (Europe/Madrid) · Kupa e Bjellorusi\nStadiumi: 
+ Yunost Stadium\, Mozyr
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20210808-slavia-mozyr-bate-borisov@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210808T123000Z
+DTEND:20210808T141500Z
+SUMMARY:Slavia Mozyr 1-2 BATE Borisov
+DESCRIPTION:Kupa e Bjellorusi
+LOCATION:Yunost Stadium\, Mozyr
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiansupercup-20220305-bate-borisov-shakhtyor-soligorsk-dia@sportc
+ al
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220305
+DTEND;VALUE=DATE:20220306
+SUMMARY:BATE | Superkupa e Bjellorusi | Finalja | 🏟️ | Shakhtyor Solig
+ orsk 🇧🇾
+DESCRIPTION:Fillimi: 13:00 (Europe/Madrid) · Superkupa e Bjellorusi\nStadi
+ umi: Dinamo-Yuni Stadium\, Minsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiansupercup-20220305-bate-borisov-shakhtyor-soligorsk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220305T120000Z
+DTEND:20220305T134500Z
+SUMMARY:BATE Borisov 1-0 Shakhtyor Soligorsk
+DESCRIPTION:Superkupa e Bjellorusi
+LOCATION:Dinamo-Yuni Stadium\, Minsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20220309-bate-borisov-torpedo-belaz-zhodino-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220309
+DTEND;VALUE=DATE:20220310
+SUMMARY:BATE | Kupa e Bjellorusi | Çerekfinalet - Ndeshja e parë | 🏟
+ ️ | Torpedo-BelAZ Zhodino 🇧🇾
+DESCRIPTION:Fillimi: 14:30 (Europe/Madrid) · Kupa e Bjellorusi\nStadiumi: 
+ Dinamo-Yuni Stadium\, Minsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20220309-bate-borisov-torpedo-belaz-zhodino@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220309T133000Z
+DTEND:20220309T151500Z
+SUMMARY:BATE Borisov 1-1 Torpedo-BelAZ Zhodino
+DESCRIPTION:Kupa e Bjellorusi
+LOCATION:Dinamo-Yuni Stadium\, Minsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20220313-torpedo-belaz-zhodino-bate-borisov-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220313
+DTEND;VALUE=DATE:20220314
+SUMMARY:BATE | Kupa e Bjellorusi | Çerekfinalet - Ndeshja e kthimit | ✈
+ ️ | Torpedo-BelAZ Zhodino 🇧🇾
+DESCRIPTION:Fillimi: 17:00 (Europe/Madrid) · Kupa e Bjellorusi\nStadiumi: 
+ SOK Olimpiysky\, Minsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20220313-torpedo-belaz-zhodino-bate-borisov@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220313T160000Z
+DTEND:20220313T174500Z
+SUMMARY:Torpedo-BelAZ Zhodino 0-1 BATE Borisov
+DESCRIPTION:Kupa e Bjellorusi
+LOCATION:SOK Olimpiysky\, Minsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20220406-neman-grodno-bate-borisov-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220406
+DTEND;VALUE=DATE:20220407
+SUMMARY:BATE | Kupa e Bjellorusi | Gjysmëfinalet - Ndeshja e parë | ✈
+ ️ | Neman Grodno 🇧🇾
+DESCRIPTION:Fillimi: 16:00 (Europe/Madrid) · Kupa e Bjellorusi\nStadiumi: 
+ Neman Stadium\, Grodno
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20220406-neman-grodno-bate-borisov@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220406T140000Z
+DTEND:20220406T154500Z
+SUMMARY:Neman Grodno 2-1 BATE Borisov
+DESCRIPTION:Kupa e Bjellorusi
+LOCATION:Neman Stadium\, Grodno
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20220427-bate-borisov-neman-grodno-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220427
+DTEND;VALUE=DATE:20220428
+SUMMARY:BATE | Kupa e Bjellorusi | Gjysmëfinalet - Ndeshja e kthimit | 
+ 🏟️ | Neman Grodno 🇧🇾
+DESCRIPTION:Fillimi: 18:30 (Europe/Madrid) · Kupa e Bjellorusi\nStadiumi: 
+ Haradski Stadium\, Borisov
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20220427-bate-borisov-neman-grodno@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220427T163000Z
+DTEND:20220427T181500Z
+SUMMARY:BATE Borisov 2-0 Neman Grodno
+DESCRIPTION:Kupa e Bjellorusi
+LOCATION:Haradski Stadium\, Borisov
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20220521-bate-borisov-gomel-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220521
+DTEND;VALUE=DATE:20220522
+SUMMARY:BATE | Kupa e Bjellorusi | Finalja | 🏟️ | Gomel 🇧🇾
+DESCRIPTION:Fillimi: 18:00 (Europe/Madrid) · Kupa e Bjellorusi\nStadiumi: 
+ Dinamo Stadium\, Minsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20220521-bate-borisov-gomel@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220521T160000Z
+DTEND:20220521T174500Z
+SUMMARY:BATE Borisov 1-2 Gomel
+DESCRIPTION:Kupa e Bjellorusi
+LOCATION:Dinamo Stadium\, Minsk
+END:VEVENT
+BEGIN:VEVENT
 UID:premierleagueby-20260321-neman-grodno-bate-borisov-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260321
 DTEND;VALUE=DATE:20260322
 SUMMARY:BATE | Liga Premier e Bjellorusi | J1 | ✈️ | Neman Grodno 🇧
@@ -857,7 +2112,7 @@ DESCRIPTION:Liga Premier e Bjellorusi\nStadiumi: Stadyen FK Minsk\, Minsk
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260321-neman-grodno-bate-borisov@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260321
 DTEND;VALUE=DATE:20260322
 SUMMARY:Neman Grodno 0-0 BATE Borisov
@@ -866,7 +2121,7 @@ LOCATION:Stadyen FK Minsk\, Minsk
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260405-bate-borisov-baranovichi-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260405
 DTEND;VALUE=DATE:20260406
 SUMMARY:BATE | Liga Premier e Bjellorusi | J2 | 🏟️ | Baranovichi 🇧
@@ -875,7 +2130,7 @@ DESCRIPTION:Liga Premier e Bjellorusi\nStadiumi: Haradski Stadium\, Barysaw
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260405-bate-borisov-baranovichi@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260405
 DTEND;VALUE=DATE:20260406
 SUMMARY:BATE Borisov 3-0 Baranovichi
@@ -884,7 +2139,7 @@ LOCATION:Haradski Stadium\, Barysaw
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260411-vitebsk-bate-borisov-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260411
 DTEND;VALUE=DATE:20260412
 SUMMARY:BATE | Liga Premier e Bjellorusi | J3 | ✈️ | Vitebsk 🇧🇾
@@ -892,7 +2147,7 @@ DESCRIPTION:Liga Premier e Bjellorusi
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260411-vitebsk-bate-borisov@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260411
 DTEND;VALUE=DATE:20260412
 SUMMARY:Vitebsk 1-0 BATE Borisov
@@ -900,7 +2155,7 @@ DESCRIPTION:Liga Premier e Bjellorusi
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260419-bate-borisov-maxline-vitebsk-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260419
 DTEND;VALUE=DATE:20260420
 SUMMARY:BATE | Liga Premier e Bjellorusi | J4 | 🏟️ | Maxline Vitebsk 
@@ -909,7 +2164,7 @@ DESCRIPTION:Liga Premier e Bjellorusi\nStadiumi: Haradski Stadium\, Barysaw
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260419-bate-borisov-maxline-vitebsk@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260419
 DTEND;VALUE=DATE:20260420
 SUMMARY:BATE Borisov 1-2 Maxline Vitebsk
@@ -918,7 +2173,7 @@ LOCATION:Haradski Stadium\, Barysaw
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260424-minsk-bate-borisov-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260424
 DTEND;VALUE=DATE:20260425
 SUMMARY:BATE | Liga Premier e Bjellorusi | J5 | ✈️ | Minsk 🇧🇾
@@ -926,7 +2181,7 @@ DESCRIPTION:Liga Premier e Bjellorusi
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260424-minsk-bate-borisov@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260424
 DTEND;VALUE=DATE:20260425
 SUMMARY:Minsk 1-0 BATE Borisov
@@ -934,7 +2189,7 @@ DESCRIPTION:Liga Premier e Bjellorusi
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260503-bate-borisov-dynamo-brest-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260503
 DTEND;VALUE=DATE:20260504
 SUMMARY:BATE | Liga Premier e Bjellorusi | J6 | 🏟️ | Dynamo Brest 🇧
@@ -943,7 +2198,7 @@ DESCRIPTION:Liga Premier e Bjellorusi\nStadiumi: Haradski Stadium\, Barysaw
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260503-bate-borisov-dynamo-brest@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260503
 DTEND;VALUE=DATE:20260504
 SUMMARY:BATE Borisov 0-3 Dynamo Brest
@@ -952,7 +2207,7 @@ LOCATION:Haradski Stadium\, Barysaw
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260510-naftan-novopolotsk-bate-borisov-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260510
 DTEND;VALUE=DATE:20260511
 SUMMARY:BATE | Liga Premier e Bjellorusi | J7 | ✈️ | Naftan Novopolotsk
@@ -962,7 +2217,7 @@ DESCRIPTION:Liga Premier e Bjellorusi\nStadiumi: Atlant Stadium\, Vitebsk R
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260510-naftan-novopolotsk-bate-borisov@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260510
 DTEND;VALUE=DATE:20260511
 SUMMARY:Naftan Novopolotsk 0-0 BATE Borisov
@@ -971,7 +2226,7 @@ LOCATION:Atlant Stadium\, Vitebsk Region
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260520-bate-borisov-dinamo-minsk-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260520
 DTEND;VALUE=DATE:20260521
 SUMMARY:BATE | Liga Premier e Bjellorusi | J8 | 🏟️ | Dinamo Minsk 🇧
@@ -980,7 +2235,7 @@ DESCRIPTION:Liga Premier e Bjellorusi\nStadiumi: Haradski Stadium\, Barysaw
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260520-bate-borisov-dinamo-minsk@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260520
 DTEND;VALUE=DATE:20260521
 SUMMARY:BATE Borisov 0-0 Dinamo Minsk
@@ -989,7 +2244,7 @@ LOCATION:Haradski Stadium\, Barysaw
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260524-slavia-mozyr-bate-borisov-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260524
 DTEND;VALUE=DATE:20260525
 SUMMARY:BATE | Liga Premier e Bjellorusi | J9 | ✈️ | Slavia Mozyr 🇧
@@ -998,7 +2253,7 @@ DESCRIPTION:Liga Premier e Bjellorusi\nStadiumi: Yunost Stadium\, Mazyr
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260524-slavia-mozyr-bate-borisov@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260524
 DTEND;VALUE=DATE:20260525
 SUMMARY:Slavia Mozyr 1-1 BATE Borisov
@@ -1007,7 +2262,7 @@ LOCATION:Yunost Stadium\, Mazyr
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260531-bate-borisov-dnepr-mogilev-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260531
 DTEND;VALUE=DATE:20260601
 SUMMARY:BATE | Liga Premier e Bjellorusi | J10 | 🏟️ | Dnepr Mogilev 
@@ -1016,7 +2271,7 @@ DESCRIPTION:Liga Premier e Bjellorusi\nStadiumi: Haradski Stadium\, Barysaw
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260531-bate-borisov-dnepr-mogilev@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260531
 DTEND;VALUE=DATE:20260601
 SUMMARY:BATE Borisov 1-1 Dnepr Mogilev
@@ -1025,7 +2280,7 @@ LOCATION:Haradski Stadium\, Barysaw
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260612-belshina-bobruisk-bate-borisov-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260612
 DTEND;VALUE=DATE:20260613
 SUMMARY:BATE | Liga Premier e Bjellorusi | J11 | ✈️ | Belshina Bobruisk
@@ -1034,7 +2289,7 @@ DESCRIPTION:Liga Premier e Bjellorusi\nStadiumi: Spartak Stadium\, Babruysk
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260612-belshina-bobruisk-bate-borisov@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260612
 DTEND;VALUE=DATE:20260613
 SUMMARY:Belshina Bobruisk 1-1 BATE Borisov
@@ -1043,7 +2298,7 @@ LOCATION:Spartak Stadium\, Babruysk
 END:VEVENT
 BEGIN:VEVENT
 UID:belarusiancup-20260617-molodechno-bate-borisov-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260617
 DTEND;VALUE=DATE:20260618
 SUMMARY:BATE | Kupa e Bjellorusi | 1/16 e finales | ✈️ | Molodechno 
@@ -1053,7 +2308,7 @@ DESCRIPTION:Fillimi: 03:00 (Europe/Madrid) · Kupa e Bjellorusi\nStadiumi:
 END:VEVENT
 BEGIN:VEVENT
 UID:belarusiancup-20260617-molodechno-bate-borisov@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260617T010000Z
 DTEND:20260617T024500Z
 SUMMARY:Molodechno 1-4 BATE Borisov
@@ -1062,7 +2317,7 @@ LOCATION:City Stadium\, Maladzyechna
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260621-bate-borisov-arsenal-dzerzhinsk-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260621
 DTEND;VALUE=DATE:20260622
 SUMMARY:BATE | Liga Premier e Bjellorusi | J12 | 🏟️ | Arsenal Dzerzhin
@@ -1071,7 +2326,7 @@ DESCRIPTION:Liga Premier e Bjellorusi\nStadiumi: Haradski Stadium\, Barysaw
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260621-bate-borisov-arsenal-dzerzhinsk@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260621
 DTEND;VALUE=DATE:20260622
 SUMMARY:BATE Borisov 2-3 Arsenal Dzerzhinsk
@@ -1081,7 +2336,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260627-torpedo-belaz-zhodino-bate-borisov-dia@sportca
  l
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260627
 DTEND;VALUE=DATE:20260628
 SUMMARY:BATE | Liga Premier e Bjellorusi | J13 | ✈️ | Torpedo-BelAZ Zho
@@ -1090,7 +2345,7 @@ DESCRIPTION:Liga Premier e Bjellorusi\nStadiumi: Torpedo Stadium\, Zhodzina
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260627-torpedo-belaz-zhodino-bate-borisov@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260627
 DTEND;VALUE=DATE:20260628
 SUMMARY:Torpedo-BelAZ Zhodino 3-0 BATE Borisov
@@ -1099,7 +2354,7 @@ LOCATION:Torpedo Stadium\, Zhodzina
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260702-bate-borisov-gomel-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260702
 DTEND;VALUE=DATE:20260703
 SUMMARY:BATE | Liga Premier e Bjellorusi | J14 | 🏟️ | Gomel 🇧🇾
@@ -1107,7 +2362,7 @@ DESCRIPTION:Liga Premier e Bjellorusi\nStadiumi: Haradski Stadium\, Barysaw
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260702-bate-borisov-gomel@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260702
 DTEND;VALUE=DATE:20260703
 SUMMARY:BATE Borisov 0-1 Gomel
@@ -1116,7 +2371,7 @@ LOCATION:Haradski Stadium\, Barysaw
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260809-baranovichi-bate-borisov-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260809
 DTEND;VALUE=DATE:20260810
 SUMMARY:BATE | Liga Premier e Bjellorusi | J17 | ✈️ | Baranovichi 🇧
@@ -1125,7 +2380,7 @@ DESCRIPTION:Liga Premier e Bjellorusi
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260809-baranovichi-bate-borisov@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260809
 DTEND;VALUE=DATE:20260810
 SUMMARY:Baranovichi 2-2 BATE Borisov
@@ -1133,7 +2388,7 @@ DESCRIPTION:Liga Premier e Bjellorusi
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260815-bate-borisov-vitebsk-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260815
 DTEND;VALUE=DATE:20260816
 SUMMARY:BATE | Liga Premier e Bjellorusi | J18 | 🏟️ | Vitebsk 🇧🇾
@@ -1141,7 +2396,7 @@ DESCRIPTION:Liga Premier e Bjellorusi\nStadiumi: Haradski Stadium\, Barysaw
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260815-bate-borisov-vitebsk@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260815
 DTEND;VALUE=DATE:20260816
 SUMMARY:BATE Borisov 1-0 Vitebsk
@@ -1150,7 +2405,7 @@ LOCATION:Haradski Stadium\, Barysaw
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260823-maxline-vitebsk-bate-borisov-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260823
 DTEND;VALUE=DATE:20260824
 SUMMARY:BATE | Liga Premier e Bjellorusi | J19 | ✈️ | Maxline Vitebsk 
@@ -1159,7 +2414,7 @@ DESCRIPTION:Liga Premier e Bjellorusi\nStadiumi: Dinamo-Yuni\, Minsk
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260823-maxline-vitebsk-bate-borisov@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260823
 DTEND;VALUE=DATE:20260824
 SUMMARY:Maxline Vitebsk 0-0 BATE Borisov
@@ -1168,7 +2423,7 @@ LOCATION:Dinamo-Yuni\, Minsk
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260830-bate-borisov-minsk-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260830
 DTEND;VALUE=DATE:20260831
 SUMMARY:BATE | Liga Premier e Bjellorusi | J20 | 🏟️ | Minsk 🇧🇾
@@ -1176,7 +2431,7 @@ DESCRIPTION:Liga Premier e Bjellorusi\nStadiumi: Haradski Stadium\, Barysaw
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260830-bate-borisov-minsk@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260830
 DTEND;VALUE=DATE:20260831
 SUMMARY:BATE Borisov 2-1 Minsk
@@ -1185,7 +2440,7 @@ LOCATION:Haradski Stadium\, Barysaw
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260903-isloch-minsk-raion-bate-borisov-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260903
 DTEND;VALUE=DATE:20260904
 SUMMARY:BATE | Liga Premier e Bjellorusi | J15 | ✈️ | Isloch Minsk Raio
@@ -1195,7 +2450,7 @@ DESCRIPTION:Liga Premier e Bjellorusi\nStadiumi: Olympic Sports and Recreat
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260903-isloch-minsk-raion-bate-borisov@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260903
 DTEND;VALUE=DATE:20260904
 SUMMARY:Isloch Minsk Raion 2-0 BATE Borisov
@@ -1204,7 +2459,7 @@ LOCATION:Olympic Sports and Recreation Center\, Minsk
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260907-dynamo-brest-bate-borisov-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260907
 DTEND;VALUE=DATE:20260908
 SUMMARY:BATE | Liga Premier e Bjellorusi | J21 | ✈️ | Dynamo Brest 🇧
@@ -1214,7 +2469,7 @@ DESCRIPTION:Liga Premier e Bjellorusi\nStadiumi: Regional Sport Complex Bre
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260907-dynamo-brest-bate-borisov@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260907
 DTEND;VALUE=DATE:20260908
 SUMMARY:Dynamo Brest 1-0 BATE Borisov
@@ -1223,7 +2478,7 @@ LOCATION:Regional Sport Complex Brestsky
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260913-bate-borisov-naftan-novopolotsk-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260913
 DTEND;VALUE=DATE:20260914
 SUMMARY:BATE | Liga Premier e Bjellorusi | J22 | 🏟️ | Naftan Novopolot
@@ -1232,7 +2487,7 @@ DESCRIPTION:Liga Premier e Bjellorusi\nStadiumi: Haradski Stadium\, Barysaw
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260913-bate-borisov-naftan-novopolotsk@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260913
 DTEND;VALUE=DATE:20260914
 SUMMARY:BATE Borisov 2-2 Naftan Novopolotsk
@@ -1241,7 +2496,7 @@ LOCATION:Haradski Stadium\, Barysaw
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260919-dinamo-minsk-bate-borisov-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260919
 DTEND;VALUE=DATE:20260920
 SUMMARY:BATE | Liga Premier e Bjellorusi | J23 | ✈️ | Dinamo Minsk 🇧
@@ -1250,7 +2505,7 @@ DESCRIPTION:Liga Premier e Bjellorusi\nStadiumi: National Stadium\, Minsk
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20260919-dinamo-minsk-bate-borisov@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260919
 DTEND;VALUE=DATE:20260920
 SUMMARY:Dinamo Minsk 2-0 BATE Borisov
@@ -1259,7 +2514,7 @@ LOCATION:National Stadium\, Minsk
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20261010-bate-borisov-slavia-mozyr-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261010
 DTEND;VALUE=DATE:20261011
 SUMMARY:BATE | Liga Premier e Bjellorusi | J24 | 🏟️ | Slavia Mozyr 
@@ -1268,7 +2523,7 @@ DESCRIPTION:Liga Premier e Bjellorusi\nStadiumi: Haradski Stadium\, Barysaw
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20261010-bate-borisov-slavia-mozyr@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261010
 DTEND;VALUE=DATE:20261011
 SUMMARY:BATE Borisov 2-1 Slavia Mozyr
@@ -1277,7 +2532,7 @@ LOCATION:Haradski Stadium\, Barysaw
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20261014-bate-borisov-neman-grodno-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261014
 DTEND;VALUE=DATE:20261015
 SUMMARY:BATE | Liga Premier e Bjellorusi | J16 | 🏟️ | Neman Grodno 
@@ -1286,7 +2541,7 @@ DESCRIPTION:Liga Premier e Bjellorusi\nStadiumi: Haradski Stadium\, Barysaw
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20261014-bate-borisov-neman-grodno@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261014
 DTEND;VALUE=DATE:20261015
 SUMMARY:BATE Borisov 0-2 Neman Grodno
@@ -1295,7 +2550,7 @@ LOCATION:Haradski Stadium\, Barysaw
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20261018-dnepr-mogilev-bate-borisov-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261018
 DTEND;VALUE=DATE:20261019
 SUMMARY:BATE | Liga Premier e Bjellorusi | J25 | ✈️ | Dnepr Mogilev 
@@ -1305,7 +2560,7 @@ DESCRIPTION:Liga Premier e Bjellorusi\nStadiumi: Spartak Stadium\, Mogilev
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20261018-dnepr-mogilev-bate-borisov@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261018
 DTEND;VALUE=DATE:20261019
 SUMMARY:Dnepr Mogilev 2-1 BATE Borisov
@@ -1314,7 +2569,7 @@ LOCATION:Spartak Stadium\, Mogilev Region
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20261024-bate-borisov-belshina-bobruisk-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261024
 DTEND;VALUE=DATE:20261025
 SUMMARY:BATE | Liga Premier e Bjellorusi | J26 | 🏟️ | Belshina Bobruis
@@ -1323,7 +2578,7 @@ DESCRIPTION:Liga Premier e Bjellorusi\nStadiumi: Haradski Stadium\, Barysaw
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20261024-bate-borisov-belshina-bobruisk@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261024
 DTEND;VALUE=DATE:20261025
 SUMMARY:BATE Borisov 0-1 Belshina Bobruisk
@@ -1332,7 +2587,7 @@ LOCATION:Haradski Stadium\, Barysaw
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20261030-arsenal-dzerzhinsk-bate-borisov-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261030
 DTEND;VALUE=DATE:20261031
 SUMMARY:BATE | Liga Premier e Bjellorusi | J27 | ✈️ | Arsenal Dzerzhins
@@ -1341,7 +2596,7 @@ DESCRIPTION:Liga Premier e Bjellorusi\nStadiumi: Haradski Stadium\, Barysaw
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20261030-arsenal-dzerzhinsk-bate-borisov@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261030
 DTEND;VALUE=DATE:20261031
 SUMMARY:Arsenal Dzerzhinsk 1-0 BATE Borisov
@@ -1351,7 +2606,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20261107-bate-borisov-torpedo-belaz-zhodino-dia@sportca
  l
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261107
 DTEND;VALUE=DATE:20261108
 SUMMARY:BATE | Liga Premier e Bjellorusi | J28 | 🏟️ | Torpedo-BelAZ Zh
@@ -1360,7 +2615,7 @@ DESCRIPTION:Liga Premier e Bjellorusi\nStadiumi: Haradski Stadium\, Barysaw
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20261107-bate-borisov-torpedo-belaz-zhodino@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261107
 DTEND;VALUE=DATE:20261108
 SUMMARY:BATE Borisov 1-0 Torpedo-BelAZ Zhodino
@@ -1369,7 +2624,7 @@ LOCATION:Haradski Stadium\, Barysaw
 END:VEVENT
 BEGIN:VEVENT
 UID:belarusiancup-20261111-orsha-bate-borisov@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261110T233000Z
 DTEND:20261111T011500Z
 SUMMARY:Orsha 2-3 BATE Borisov
@@ -1378,7 +2633,7 @@ LOCATION:City Stadium\, Orsha
 END:VEVENT
 BEGIN:VEVENT
 UID:belarusiancup-20261111-orsha-bate-borisov-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261111
 DTEND;VALUE=DATE:20261112
 SUMMARY:BATE | Kupa e Bjellorusi | 1/8 e finales | ✈️ | Orsha 🇧🇾
@@ -1387,7 +2642,7 @@ DESCRIPTION:Fillimi: 00:30 (Europe/Madrid) · Kupa e Bjellorusi\nStadiumi:
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20261121-gomel-bate-borisov-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261121
 DTEND;VALUE=DATE:20261122
 SUMMARY:BATE | Liga Premier e Bjellorusi | J29 | ✈️ | Gomel 🇧🇾
@@ -1395,7 +2650,7 @@ DESCRIPTION:Liga Premier e Bjellorusi\nStadiumi: Central Stadium\, Gomel
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20261121-gomel-bate-borisov@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261121
 DTEND;VALUE=DATE:20261122
 SUMMARY:Gomel 3-1 BATE Borisov
@@ -1404,7 +2659,7 @@ LOCATION:Central Stadium\, Gomel
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20261128-bate-borisov-isloch-minsk-raion-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
 SUMMARY:BATE | Liga Premier e Bjellorusi | J30 | 🏟️ | Isloch Minsk Rai
@@ -1413,7 +2668,7 @@ DESCRIPTION:Liga Premier e Bjellorusi\nStadiumi: Haradski Stadium\, Barysaw
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueby-20261128-bate-borisov-isloch-minsk-raion@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
 SUMMARY:BATE Borisov 1-1 Isloch Minsk Raion

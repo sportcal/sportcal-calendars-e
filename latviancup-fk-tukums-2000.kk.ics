@@ -3,26 +3,41 @@ VERSION:2.0
 PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:FK Tukums 2000 · Латвия кубогы
+X-WR-CALNAME:FK Tukums-2000 · Латвия кубогы
 X-WR-CALDESC:Fixtures\, dates and times compiled by Momentum (own CC0 compi
  lation)
 BEGIN:VEVENT
-UID:latviancup-20260711-fk-tukums-2000-sk-super-nova-dia@sportcal
-DTSTAMP:20261212T025224Z
-DTSTART;VALUE=DATE:20260711
-DTEND;VALUE=DATE:20260712
-SUMMARY:TUKUMS | Латвия кубогы | 1/8 финал | 🏟️ | SK 
- Super Nova 🇱🇻
-DESCRIPTION:Басталуы: 17:00 (Europe/Madrid) · Латвия куб
- огы\nСтадион: Tukuma pilsētas stadions
+UID:latviancup-20130707-fk-jekabpils-jsc-fk-tukums-2000-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130707
+DTEND;VALUE=DATE:20130708
+SUMMARY:FK TUKUMS-2000 | Латвия кубогы | Екінші кезе
+ ң | ✈️ | FK Jēkabpils/JSC 🇱🇻
+DESCRIPTION:Латвия кубогы
 END:VEVENT
 BEGIN:VEVENT
-UID:latviancup-20260711-fk-tukums-2000-sk-super-nova@sportcal
-DTSTAMP:20261212T025224Z
-DTSTART:20260711T150000Z
-DTEND:20260711T164500Z
-SUMMARY:FK Tukums 2000 1-2 SK Super Nova
+UID:latviancup-20130707-fk-jekabpils-jsc-fk-tukums-2000@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130707
+DTEND;VALUE=DATE:20130708
+SUMMARY:FK Jēkabpils/JSC 0-1 FK Tukums-2000
 DESCRIPTION:Латвия кубогы
-LOCATION:Tukuma pilsētas stadions
+END:VEVENT
+BEGIN:VEVENT
+UID:latviancup-20130720-fk-tukums-2000-fc-jurmala-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130720
+DTEND;VALUE=DATE:20130721
+SUMMARY:FK TUKUMS-2000 | Латвия кубогы | Үшінші кезе
+ ң | 🏟️ | FC Jūrmala 🇱🇻
+DESCRIPTION:Латвия кубогы
+END:VEVENT
+BEGIN:VEVENT
+UID:latviancup-20130720-fk-tukums-2000-fc-jurmala@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130720
+DTEND;VALUE=DATE:20130721
+SUMMARY:FK Tukums-2000 0-5 FC Jūrmala
+DESCRIPTION:Латвия кубогы
 END:VEVENT
 END:VCALENDAR

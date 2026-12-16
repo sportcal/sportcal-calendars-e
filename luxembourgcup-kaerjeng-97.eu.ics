@@ -3,60 +3,42 @@ VERSION:2.0
 PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Käerjeng 97 · Luxenburgo Kopa
+X-WR-CALNAME:Käerjéng 97 · Luxenburgo Kopa
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
-UID:luxembourgcup-20260920-syra-mensdorf-kaerjeng-97-dia@sportcal
-DTSTAMP:20261215T025830Z
-DTSTART;VALUE=DATE:20260920
-DTEND;VALUE=DATE:20260921
-SUMMARY:KÄERJENG 97 | Luxenburgo Kopa | Bigarren kanporaketa | ✈️ | Sy
- ra Mensdorf 🇱🇺
+UID:luxembourgcup-20231001-jeunesse-schieren-kaerjeng-97-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231001
+DTEND;VALUE=DATE:20231002
+SUMMARY:KÄERJÉNG 97 | Luxenburgo Kopa | Bigarren kanporaketa | ✈️ | J
+ eunesse Schieren 🇱🇺
+DESCRIPTION:Luxenburgo Kopa\nEstadioa: Terrain Am Ge'er
+END:VEVENT
+BEGIN:VEVENT
+UID:luxembourgcup-20231001-jeunesse-schieren-kaerjeng-97@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231001
+DTEND;VALUE=DATE:20231002
+SUMMARY:Jeunesse Schieren 0-5 Käerjéng 97
+DESCRIPTION:Luxenburgo Kopa
+LOCATION:Terrain Am Ge'er
+END:VEVENT
+BEGIN:VEVENT
+UID:luxembourgcup-20231108-kaerjeng-97-schifflange-95-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231108
+DTEND;VALUE=DATE:20231109
+SUMMARY:KÄERJÉNG 97 | Luxenburgo Kopa | Final-hamaseirenak | 🏟️ | Sc
+ hifflange 95 🇱🇺
 DESCRIPTION:Luxenburgo Kopa
 END:VEVENT
 BEGIN:VEVENT
-UID:luxembourgcup-20260920-syra-mensdorf-kaerjeng-97@sportcal
-DTSTAMP:20261215T025830Z
-DTSTART;VALUE=DATE:20260920
-DTEND;VALUE=DATE:20260921
-SUMMARY:Syra Mensdorf 1-9 Käerjeng 97
+UID:luxembourgcup-20231108-kaerjeng-97-schifflange-95@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231108
+DTEND;VALUE=DATE:20231109
+SUMMARY:Käerjéng 97 2-3 Schifflange 95
 DESCRIPTION:Luxenburgo Kopa
-END:VEVENT
-BEGIN:VEVENT
-UID:luxembourgcup-20261108-victoria-rosport-kaerjeng-97-dia@sportcal
-DTSTAMP:20261215T025830Z
-DTSTART;VALUE=DATE:20261108
-DTEND;VALUE=DATE:20261109
-SUMMARY:KÄERJENG 97 | Luxenburgo Kopa | Final-hamaseirenak | ✈️ | Vict
- oria Rosport 🇱🇺
-DESCRIPTION:Luxenburgo Kopa\nEstadioa: VictoriArena
-END:VEVENT
-BEGIN:VEVENT
-UID:luxembourgcup-20261108-victoria-rosport-kaerjeng-97@sportcal
-DTSTAMP:20261215T025830Z
-DTSTART;VALUE=DATE:20261108
-DTEND;VALUE=DATE:20261109
-SUMMARY:Victoria Rosport 1-3 Käerjeng 97
-DESCRIPTION:Luxenburgo Kopa
-LOCATION:VictoriArena
-END:VEVENT
-BEGIN:VEVENT
-UID:luxembourgcup-20261213-mondercange-kaerjeng-97-dia@sportcal
-DTSTAMP:20261215T025830Z
-DTSTART;VALUE=DATE:20261213
-DTEND;VALUE=DATE:20261214
-SUMMARY:KÄERJENG 97 | Luxenburgo Kopa | Final-zortzirenak | ✈️ | Monde
- rcange 🇱🇺
-DESCRIPTION:Luxenburgo Kopa\nEstadioa: Stade Communal
-END:VEVENT
-BEGIN:VEVENT
-UID:luxembourgcup-20261213-mondercange-kaerjeng-97@sportcal
-DTSTAMP:20261215T025830Z
-DTSTART;VALUE=DATE:20261213
-DTEND;VALUE=DATE:20261214
-SUMMARY:Mondercange 3-1 Käerjeng 97
-DESCRIPTION:Luxenburgo Kopa
-LOCATION:Stade Communal
 END:VEVENT
 END:VCALENDAR

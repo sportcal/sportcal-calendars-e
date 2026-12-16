@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Galatasaray · Emirates Cup
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:emiratescup-20130803-galatasaray-porto-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130803
+DTEND;VALUE=DATE:20130804
+SUMMARY:GALATASARAY | Emirates Cup | Emirates Cup | 🏟️ | Porto 🇬
+ 🇧
+DESCRIPTION:Başlanğıc: 15:00 (Europe/Madrid) · Emirates Cup\nStadion: E
+ mirates Stadium\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:emiratescup-20130803-galatasaray-porto@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130803T130000Z
+DTEND:20130803T144500Z
+SUMMARY:Galatasaray 1-0 Porto
+DESCRIPTION:Emirates Cup
+LOCATION:Emirates Stadium\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:emiratescup-20130804-arsenal-galatasaray-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130804
+DTEND;VALUE=DATE:20130805
+SUMMARY:GALATASARAY | Emirates Cup | Emirates Cup | ✈️ | Arsenal 🇬
+ 🇧
+DESCRIPTION:Başlanğıc: 17:20 (Europe/Madrid) · Emirates Cup\nStadion: E
+ mirates Stadium\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:emiratescup-20130804-arsenal-galatasaray@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130804T152000Z
+DTEND:20130804T170500Z
+SUMMARY:Arsenal 1-2 Galatasaray
+DESCRIPTION:Emirates Cup
+LOCATION:Emirates Stadium\, London
+END:VEVENT
+END:VCALENDAR

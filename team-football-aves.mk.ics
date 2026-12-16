@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Aves · Totes les competicions
+X-WR-CALDESC:Totes les competicions: Taça da Liga\, Taça de Portugal.
+X-SPORTCAL-COMBINED:tacadaliga,tacadeportugal
+BEGIN:VEVENT
+UID:tacadaliga-20190803-gil-vicente-aves-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190803
+DTEND;VALUE=DATE:20190804
+SUMMARY:AVES | Таса да Лига | Второ коло | ✈️ | Gil 
+ Vicente 🇵🇹
+DESCRIPTION:Почеток: 19:00 (Europe/Madrid) · Таса да Лига
+ \nСтадион: Estádio do Aves\, Vila das Aves
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadaliga-20190803-gil-vicente-aves@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190803T170000Z
+DTEND:20190803T184500Z
+SUMMARY:Gil Vicente 3-2 Aves
+DESCRIPTION:Таса да Лига
+LOCATION:Estádio do Aves\, Vila das Aves
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20191019-farense-aves-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20191019
+DTEND;VALUE=DATE:20191020
+SUMMARY:AVES | Таса де Португал | Трето коло | ✈
+ ️ | Farense 🇵🇹
+DESCRIPTION:Почеток: 18:00 (Europe/Madrid) · Таса де Порт
+ угал\nСтадион: Estádio de São Luís\, Faro
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20191019-farense-aves@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20191019T160000Z
+DTEND:20191019T174500Z
+SUMMARY:Farense 5-2 Aves
+DESCRIPTION:Таса де Португал
+LOCATION:Estádio de São Luís\, Faro
+END:VEVENT
+END:VCALENDAR

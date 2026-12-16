@@ -3,26 +3,109 @@ VERSION:2.0
 PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:BOČ Poljčane · Kupa e Sllovenisë
+X-WR-CALNAME:Boč Poljčane · Kupa e Sllovenisë
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
-UID:sloveniancup-20260902-boc-poljcane-zase-videm-dia@sportcal
-DTSTAMP:20261211T191500Z
-DTSTART;VALUE=DATE:20260902
-DTEND;VALUE=DATE:20260903
-SUMMARY:BOČ POLJČANE | Kupa e Sllovenisë | Raundi i parë | 🏟️ | ZA
- SE Videm 🇸🇮
-DESCRIPTION:Fillimi: 17:00 (Europe/Madrid) · Kupa e Sllovenisë\nStadiumi:
-  Igrišče Boč Poljčane\, Poljčane
+UID:sloveniancup-20230827-stojnci-boc-poljcane-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230827
+DTEND;VALUE=DATE:20230828
+SUMMARY:BOČ POLJČANE | Kupa e Sllovenisë | Raundi paraprak | ✈️ | St
+ ojnci 🇸🇮
+DESCRIPTION:Kupa e Sllovenisë
 END:VEVENT
 BEGIN:VEVENT
-UID:sloveniancup-20260902-boc-poljcane-zase-videm@sportcal
-DTSTAMP:20261211T191500Z
-DTSTART:20260902T150000Z
-DTEND:20260902T164500Z
-SUMMARY:BOČ Poljčane 2-4 ZASE Videm
+UID:sloveniancup-20230827-stojnci-boc-poljcane@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230827
+DTEND;VALUE=DATE:20230828
+SUMMARY:Stojnci 5-3 Boč Poljčane
 DESCRIPTION:Kupa e Sllovenisë
-LOCATION:Igrišče Boč Poljčane\, Poljčane
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20240821-polskava-boc-poljcane-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240821
+DTEND;VALUE=DATE:20240822
+SUMMARY:BOČ POLJČANE | Kupa e Sllovenisë | Raundi paraprak | ✈️ | Po
+ lskava 🇸🇮
+DESCRIPTION:Kupa e Sllovenisë
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20240821-polskava-boc-poljcane@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240821
+DTEND;VALUE=DATE:20240822
+SUMMARY:Polskava 0-6 Boč Poljčane
+DESCRIPTION:Kupa e Sllovenisë
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20240904-gorisnica-boc-poljcane-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240904
+DTEND;VALUE=DATE:20240905
+SUMMARY:BOČ POLJČANE | Kupa e Sllovenisë | Raundi i parë | ✈️ | Gor
+ išnica 🇸🇮
+DESCRIPTION:Kupa e Sllovenisë
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20240904-gorisnica-boc-poljcane@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240904
+DTEND;VALUE=DATE:20240905
+SUMMARY:Gorišnica 4-3 Boč Poljčane
+DESCRIPTION:Kupa e Sllovenisë
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20250819-trzec-boc-poljcane-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250819
+DTEND;VALUE=DATE:20250820
+SUMMARY:BOČ POLJČANE | Kupa e Sllovenisë | MNZ Ptuj | ✈️ | Tržec 
+ 🇸🇮
+DESCRIPTION:Kupa e Sllovenisë
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20250819-trzec-boc-poljcane@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250819
+DTEND;VALUE=DATE:20250820
+SUMMARY:Tržec 2-8 Boč Poljčane
+DESCRIPTION:Kupa e Sllovenisë
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20250902-ormoz-boc-poljcane-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250902
+DTEND;VALUE=DATE:20250903
+SUMMARY:BOČ POLJČANE | Kupa e Sllovenisë | MNZ Ptuj | ✈️ | Ormož 
+ 🇸🇮
+DESCRIPTION:Kupa e Sllovenisë
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20250902-ormoz-boc-poljcane@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250902
+DTEND;VALUE=DATE:20250903
+SUMMARY:Ormož 0-1 Boč Poljčane
+DESCRIPTION:Kupa e Sllovenisë
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20250924-boc-poljcane-zavrc-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250924
+DTEND;VALUE=DATE:20250925
+SUMMARY:BOČ POLJČANE | Kupa e Sllovenisë | MNZ Ptuj | 🏟️ | Zavrč 
+ 🇸🇮
+DESCRIPTION:Kupa e Sllovenisë
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20250924-boc-poljcane-zavrc@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250924
+DTEND;VALUE=DATE:20250925
+SUMMARY:Boč Poljčane 1-2 Zavrč
+DESCRIPTION:Kupa e Sllovenisë
 END:VEVENT
 END:VCALENDAR

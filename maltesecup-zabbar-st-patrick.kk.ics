@@ -3,26 +3,355 @@ VERSION:2.0
 PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Zabbar St.Patrick · Мальта кубогы
+X-WR-CALNAME:Żabbar St. Patrick · Мальта кубогы
 X-WR-CALDESC:Fixtures\, dates\, times and results compiled by Momentum (own
   CC0 compilation)
 BEGIN:VEVENT
-UID:maltesecup-20261219-zabbar-st-patrick-gudja-united-dia@sportcal
-DTSTAMP:20261212T025330Z
-DTSTART;VALUE=DATE:20261219
-DTEND;VALUE=DATE:20261220
-SUMMARY:ZABBAR ST.PATRICK | Мальта кубогы | 1/16 финал | 
- 🏟️ | Gudja United 🇲🇹
-DESCRIPTION:Басталуы: 19:00 (Europe/Madrid) · Мальта куб
- огы\nСтадион: Victor Tedesco Stadium\, Hamrun
+UID:maltesecup-20141025-zabbar-st-patrick-st-lucia-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20141025
+DTEND;VALUE=DATE:20141026
+SUMMARY:ŻABBAR | Мальта кубогы | Екінші кезең | 
+ 🏟️ | St. Lucia 🇲🇹
+DESCRIPTION:Мальта кубогы
 END:VEVENT
 BEGIN:VEVENT
-UID:maltesecup-20261219-zabbar-st-patrick-gudja-united@sportcal
-DTSTAMP:20261212T025330Z
-DTSTART:20261219T180000Z
-DTEND:20261219T194500Z
-SUMMARY:Zabbar St.Patrick - Gudja United
+UID:maltesecup-20141025-zabbar-st-patrick-st-lucia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20141025
+DTEND;VALUE=DATE:20141026
+SUMMARY:Żabbar St. Patrick 2-1 St. Lucia
 DESCRIPTION:Мальта кубогы
-LOCATION:Victor Tedesco Stadium\, Hamrun
+END:VEVENT
+BEGIN:VEVENT
+UID:maltesecup-20141129-msida-st-joseph-zabbar-st-patrick-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20141129
+DTEND;VALUE=DATE:20141130
+SUMMARY:ŻABBAR | Мальта кубогы | Үшінші кезең | ✈
+ ️ | Msida St. Joseph 🇲🇹
+DESCRIPTION:Мальта кубогы
+END:VEVENT
+BEGIN:VEVENT
+UID:maltesecup-20141129-msida-st-joseph-zabbar-st-patrick@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20141129
+DTEND;VALUE=DATE:20141130
+SUMMARY:Msida St. Joseph 1-2 Żabbar St. Patrick
+DESCRIPTION:Мальта кубогы
+END:VEVENT
+BEGIN:VEVENT
+UID:maltesecup-20150121-balzan-zabbar-st-patrick-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150121
+DTEND;VALUE=DATE:20150122
+SUMMARY:ŻABBAR | Мальта кубогы | Төртінші кезең |
+  ✈️ | Balzan 🇲🇹
+DESCRIPTION:Мальта кубогы
+END:VEVENT
+BEGIN:VEVENT
+UID:maltesecup-20150121-balzan-zabbar-st-patrick@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150121
+DTEND;VALUE=DATE:20150122
+SUMMARY:Balzan 6-0 Żabbar St. Patrick
+DESCRIPTION:Мальта кубогы
+END:VEVENT
+BEGIN:VEVENT
+UID:maltesecup-20151025-zabbar-st-patrick-flagicon-gozo-nadur-youngsters-1g
+ -dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20151025
+DTEND;VALUE=DATE:20151026
+SUMMARY:ŻABBAR | Мальта кубогы | Екінші кезең | 
+ 🏟️ | {{flagicon|Gozo}}Nadur Youngsters (1G) 🇲🇹
+DESCRIPTION:Мальта кубогы
+END:VEVENT
+BEGIN:VEVENT
+UID:maltesecup-20151025-zabbar-st-patrick-flagicon-gozo-nadur-youngsters-1g
+ @sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20151025
+DTEND;VALUE=DATE:20151026
+SUMMARY:Żabbar St. Patrick 6-1 {{flagicon|Gozo}}Nadur Youngsters (1G)
+DESCRIPTION:Мальта кубогы
+END:VEVENT
+BEGIN:VEVENT
+UID:maltesecup-20151025-zabbar-st-patrick-nadur-youngsters-1g-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20151025
+DTEND;VALUE=DATE:20151026
+SUMMARY:ŻABBAR | Мальта кубогы | Екінші кезең | 
+ 🏟️ | Nadur Youngsters (1G) 🇲🇹
+DESCRIPTION:Мальта кубогы
+END:VEVENT
+BEGIN:VEVENT
+UID:maltesecup-20151025-zabbar-st-patrick-nadur-youngsters-1g@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20151025
+DTEND;VALUE=DATE:20151026
+SUMMARY:Żabbar St. Patrick 6-1 Nadur Youngsters (1G)
+DESCRIPTION:Мальта кубогы
+END:VEVENT
+BEGIN:VEVENT
+UID:maltesecup-20151202-zabbar-st-patrick-gzira-united-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20151202
+DTEND;VALUE=DATE:20151203
+SUMMARY:ŻABBAR | Мальта кубогы | Үшінші кезең | 
+ 🏟️ | Gżira United 🇲🇹
+DESCRIPTION:Мальта кубогы
+END:VEVENT
+BEGIN:VEVENT
+UID:maltesecup-20151202-zabbar-st-patrick-gzira-united@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20151202
+DTEND;VALUE=DATE:20151203
+SUMMARY:Żabbar St. Patrick 0-3 Gżira United
+DESCRIPTION:Мальта кубогы
+END:VEVENT
+BEGIN:VEVENT
+UID:maltesecup-20161022-mgarr-united-zabbar-st-patrick-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20161022
+DTEND;VALUE=DATE:20161023
+SUMMARY:ŻABBAR | Мальта кубогы | Екінші кезең | ✈
+ ️ | Mġarr United 🇲🇹
+DESCRIPTION:Мальта кубогы
+END:VEVENT
+BEGIN:VEVENT
+UID:maltesecup-20161022-mgarr-united-zabbar-st-patrick@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20161022
+DTEND;VALUE=DATE:20161023
+SUMMARY:Mġarr United 2-1 Żabbar St. Patrick
+DESCRIPTION:Мальта кубогы
+END:VEVENT
+BEGIN:VEVENT
+UID:maltesecup-20171021-marsaxlokk-zabbar-st-patrick-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20171021
+DTEND;VALUE=DATE:20171022
+SUMMARY:ŻABBAR | Мальта кубогы | Екінші кезең | ✈
+ ️ | Marsaxlokk 🇲🇹
+DESCRIPTION:Басталуы: 17:15 (Europe/Madrid) · Мальта куб
+ огы\nСтадион: Luxol Stadium\, Pembroke
+END:VEVENT
+BEGIN:VEVENT
+UID:maltesecup-20171021-marsaxlokk-zabbar-st-patrick@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20171021T151500Z
+DTEND:20171021T170000Z
+SUMMARY:Marsaxlokk 5-0 Żabbar St. Patrick
+DESCRIPTION:Мальта кубогы
+LOCATION:Luxol Stadium\, Pembroke
+END:VEVENT
+BEGIN:VEVENT
+UID:maltesecup-20181028-zabbar-st-patrick-nadur-youngsters-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20181028
+DTEND;VALUE=DATE:20181029
+SUMMARY:ŻABBAR | Мальта кубогы | Екінші кезең | 
+ 🏟️ | Nadur Youngsters 🇲🇹
+DESCRIPTION:Басталуы: 15:00 (Europe/Madrid) · Мальта куб
+ огы\nСтадион: Centenary Stadium\, Ta' Qali
+END:VEVENT
+BEGIN:VEVENT
+UID:maltesecup-20181028-zabbar-st-patrick-nadur-youngsters@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20181028T140000Z
+DTEND:20181028T154500Z
+SUMMARY:Żabbar St. Patrick 0-7 Nadur Youngsters
+DESCRIPTION:Мальта кубогы
+LOCATION:Centenary Stadium\, Ta' Qali
+END:VEVENT
+BEGIN:VEVENT
+UID:maltesecup-20211208-zabbar-st-patrick-mqabba-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20211208
+DTEND;VALUE=DATE:20211209
+SUMMARY:ŻABBAR | Мальта кубогы | Алдын ала кезең 
+ | 🏟️ | Mqabba 🇲🇹
+DESCRIPTION:Басталуы: 18:00 (Europe/Madrid) · Мальта куб
+ огы\nСтадион: Centenary Stadium\, Ta' Qali
+END:VEVENT
+BEGIN:VEVENT
+UID:maltesecup-20211208-zabbar-st-patrick-mqabba@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20211208T170000Z
+DTEND:20211208T184500Z
+SUMMARY:Żabbar St. Patrick 3-0 Mqabba
+DESCRIPTION:Мальта кубогы
+LOCATION:Centenary Stadium\, Ta' Qali
+END:VEVENT
+BEGIN:VEVENT
+UID:maltesecup-20220216-gzira-united-zabbar-st-patrick-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220216
+DTEND;VALUE=DATE:20220217
+SUMMARY:ŻABBAR | Мальта кубогы | 1/16 финал | ✈️ | G
+ żira United 🇲🇹
+DESCRIPTION:Басталуы: 20:30 (Europe/Madrid) · Мальта куб
+ огы\nСтадион: Centenary Stadium\, Ta' Qali
+END:VEVENT
+BEGIN:VEVENT
+UID:maltesecup-20220216-gzira-united-zabbar-st-patrick@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220216T193000Z
+DTEND:20220216T211500Z
+SUMMARY:Gżira United 4-0 Żabbar St. Patrick
+DESCRIPTION:Мальта кубогы
+LOCATION:Centenary Stadium\, Ta' Qali
+END:VEVENT
+BEGIN:VEVENT
+UID:maltesecup-20221116-st-andrews-zabbar-st-patrick-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221116
+DTEND;VALUE=DATE:20221117
+SUMMARY:ŻABBAR | Мальта кубогы | Алдын ала кезең 
+ | ✈️ | St. Andrews 🇲🇹
+DESCRIPTION:Басталуы: 21:00 (Europe/Madrid) · Мальта куб
+ огы\nСтадион: Centenary Stadium\, Ta' Qali
+END:VEVENT
+BEGIN:VEVENT
+UID:maltesecup-20221116-st-andrews-zabbar-st-patrick@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20221116T200000Z
+DTEND:20221116T214500Z
+SUMMARY:St. Andrews 0-4 Żabbar St. Patrick
+DESCRIPTION:Мальта кубогы
+LOCATION:Centenary Stadium\, Ta' Qali
+END:VEVENT
+BEGIN:VEVENT
+UID:maltesecup-20230115-valletta-zabbar-st-patrick-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230115
+DTEND;VALUE=DATE:20230116
+SUMMARY:ŻABBAR | Мальта кубогы | 1/16 финал | ✈️ | Va
+ lletta 🇲🇹
+DESCRIPTION:Басталуы: 11:00 (Europe/Madrid) · Мальта куб
+ огы\nСтадион: Centenary Stadium\, Ta' Qali
+END:VEVENT
+BEGIN:VEVENT
+UID:maltesecup-20230115-valletta-zabbar-st-patrick@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230115T100000Z
+DTEND:20230115T114500Z
+SUMMARY:Valletta 5-1 Żabbar St. Patrick
+DESCRIPTION:Мальта кубогы
+LOCATION:Centenary Stadium\, Ta' Qali
+END:VEVENT
+BEGIN:VEVENT
+UID:maltesecup-20240113-zabbar-st-patrick-zebbug-rangers-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240113
+DTEND;VALUE=DATE:20240114
+SUMMARY:ŻABBAR | Мальта кубогы | 1/16 финал | 🏟️ | 
+ Żebbuġ Rangers 🇲🇹
+DESCRIPTION:Басталуы: 14:00 (Europe/Madrid) · Мальта куб
+ огы\nСтадион: Victor Tedesco Stadium\, Ħamrun
+END:VEVENT
+BEGIN:VEVENT
+UID:maltesecup-20240113-zabbar-st-patrick-zebbug-rangers@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240113T130000Z
+DTEND:20240113T144500Z
+SUMMARY:Żabbar St. Patrick 1-2 Żebbuġ Rangers
+DESCRIPTION:Мальта кубогы
+LOCATION:Victor Tedesco Stadium\, Ħamrun
+END:VEVENT
+BEGIN:VEVENT
+UID:maltesecup-20250112-lija-athletic-zabbar-st-patrick-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250112
+DTEND;VALUE=DATE:20250113
+SUMMARY:ŻABBAR | Мальта кубогы | 1/16 финал | ✈️ | Li
+ ja Athletic 🇲🇹
+DESCRIPTION:Мальта кубогы\nСтадион: Centenary Stadium\, 
+ Ta' Qali
+END:VEVENT
+BEGIN:VEVENT
+UID:maltesecup-20250112-lija-athletic-zabbar-st-patrick@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250112
+DTEND;VALUE=DATE:20250113
+SUMMARY:Lija Athletic 0-5 Żabbar St. Patrick
+DESCRIPTION:Мальта кубогы
+LOCATION:Centenary Stadium\, Ta' Qali
+END:VEVENT
+BEGIN:VEVENT
+UID:maltesecup-20250205-zabbar-st-patrick-hamrun-spartans-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250205
+DTEND;VALUE=DATE:20250206
+SUMMARY:ŻABBAR | Мальта кубогы | 1/8 финал | 🏟️ | Ha
+ mrun Spartans 🇲🇹
+DESCRIPTION:Мальта кубогы
+END:VEVENT
+BEGIN:VEVENT
+UID:maltesecup-20250205-zabbar-st-patrick-hamrun-spartans@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250205
+DTEND;VALUE=DATE:20250206
+SUMMARY:Żabbar St. Patrick 1-2 Hamrun Spartans
+DESCRIPTION:Мальта кубогы
+END:VEVENT
+BEGIN:VEVENT
+UID:maltesecup-20260104-zabbar-st-patrick-xewkija-tigers-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20260104
+DTEND;VALUE=DATE:20260105
+SUMMARY:ŻABBAR | Мальта кубогы | 1/16 финал | 🏟️ | X
+ ewkija Tigers 🇲🇹
+DESCRIPTION:Басталуы: 13:30 (Europe/Madrid) · Мальта куб
+ огы\nСтадион: Centenary Stadium\, Ta' Qali
+END:VEVENT
+BEGIN:VEVENT
+UID:maltesecup-20260104-zabbar-st-patrick-xewkija-tigers@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20260104T123000Z
+DTEND:20260104T141500Z
+SUMMARY:Żabbar St. Patrick 1-0 Xewkija Tigers
+DESCRIPTION:Мальта кубогы
+LOCATION:Centenary Stadium\, Ta' Qali
+END:VEVENT
+BEGIN:VEVENT
+UID:maltesecup-20260128-floriana-zabbar-st-patrick-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20260128
+DTEND;VALUE=DATE:20260129
+SUMMARY:ŻABBAR | Мальта кубогы | 1/8 финал | ✈️ | Flo
+ riana 🇲🇹
+DESCRIPTION:Басталуы: 18:00 (Europe/Madrid) · Мальта куб
+ огы\nСтадион: Tony Bezzina Stadium\, Paola
+END:VEVENT
+BEGIN:VEVENT
+UID:maltesecup-20260128-floriana-zabbar-st-patrick@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20260128T170000Z
+DTEND:20260128T184500Z
+SUMMARY:Floriana 0-0 Żabbar St. Patrick
+DESCRIPTION:Мальта кубогы\nŻabbar St. Patrick won 4–2 on pen
+ alties.
+LOCATION:Tony Bezzina Stadium\, Paola
+END:VEVENT
+BEGIN:VEVENT
+UID:maltesecup-20260304-birkirkara-zabbar-st-patrick-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20260304
+DTEND;VALUE=DATE:20260305
+SUMMARY:ŻABBAR | Мальта кубогы | Ширек финалдар |
+  ✈️ | Birkirkara 🇲🇹
+DESCRIPTION:Мальта кубогы\nСтадион: Centenary Stadium\, 
+ Ta' Qali
+END:VEVENT
+BEGIN:VEVENT
+UID:maltesecup-20260304-birkirkara-zabbar-st-patrick@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20260304
+DTEND;VALUE=DATE:20260305
+SUMMARY:Birkirkara 2-1 Żabbar St. Patrick
+DESCRIPTION:Мальта кубогы
+LOCATION:Centenary Stadium\, Ta' Qali
 END:VEVENT
 END:VCALENDAR

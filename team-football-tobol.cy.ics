@@ -3,32 +3,747 @@ VERSION:2.0
 PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Tobol · Totes les competicions
+X-WR-CALNAME:FC Tobol · Totes les competicions
 X-WR-CALDESC:Totes les competicions: Kazakhstan Cup\, Kazakhstan Super Cup\
  , Premier League.
 X-SPORTCAL-COMBINED:kazcup,kazsupercup,premierleaguekz
 BEGIN:VEVENT
-UID:kazsupercup-20260228-kairat-almaty-tobol-dia@sportcal
-DTSTAMP:20261215T012532Z
-DTSTART;VALUE=DATE:20260228
-DTEND;VALUE=DATE:20260301
-SUMMARY:TOBOL | Uwch Gwpan Kazakhstan | Rownd derfynol | ✈️ | Kairat Al
- maty 🇰🇿
-DESCRIPTION:Cic gyntaf: 14:00 (Europe/Madrid) · Uwch Gwpan Kazakhstan\nSta
- diwm: Astana Arena\, Astana
+UID:kazsupercup-20110302-fc-tobol-fc-astana-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110302
+DTEND;VALUE=DATE:20110303
+SUMMARY:FC TOBOL | Uwch Gwpan Kazakhstan | Rownd derfynol | 🏟️ | FC As
+ tana 🇰🇿
+DESCRIPTION:Uwch Gwpan Kazakhstan\nStadiwm: Astana Arena\, Astana
 END:VEVENT
 BEGIN:VEVENT
-UID:kazsupercup-20260228-kairat-almaty-tobol@sportcal
-DTSTAMP:20261215T012532Z
-DTSTART:20260228T130000Z
-DTEND:20260228T144500Z
-SUMMARY:Kairat Almaty 2-2 Tobol
-DESCRIPTION:Uwch Gwpan Kazakhstan\nTobol won 5–4 on penalties.
+UID:kazsupercup-20110302-fc-tobol-fc-astana@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110302
+DTEND;VALUE=DATE:20110303
+SUMMARY:FC Tobol 1-2 FC Astana
+DESCRIPTION:Uwch Gwpan Kazakhstan
+LOCATION:Astana Arena\, Astana
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20140423-bayterek-tobol-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140423
+DTEND;VALUE=DATE:20140424
+SUMMARY:TOBOL | Cwpan Kazakhstan | Rownd gyntaf | ✈️ | Bayterek 🇰
+ 🇿
+DESCRIPTION:Cic gyntaf: 10:00 (Europe/Madrid) · Cwpan Kazakhstan\nStadiwm:
+  Astana Arena\, Astana
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20140423-bayterek-tobol@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140423T080000Z
+DTEND:20140423T094500Z
+SUMMARY:Bayterek 0-4 Tobol
+DESCRIPTION:Cwpan Kazakhstan
+LOCATION:Astana Arena\, Astana
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20140514-tobol-kyran-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140514
+DTEND;VALUE=DATE:20140515
+SUMMARY:TOBOL | Cwpan Kazakhstan | Rownd ail | 🏟️ | Kyran 🇰🇿
+DESCRIPTION:Cic gyntaf: 14:00 (Europe/Madrid) · Cwpan Kazakhstan\nStadiwm:
+  Kostanay Central Stadium\, Kostanay
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20140514-tobol-kyran@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140514T120000Z
+DTEND:20140514T134500Z
+SUMMARY:Tobol 1-0 Kyran
+DESCRIPTION:Cwpan Kazakhstan
+LOCATION:Kostanay Central Stadium\, Kostanay
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20140618-astana-tobol-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140618
+DTEND;VALUE=DATE:20140619
+SUMMARY:TOBOL | Cwpan Kazakhstan | Rownd yr wyth olaf | ✈️ | Astana 
+ 🇰🇿
+DESCRIPTION:Cic gyntaf: 15:00 (Europe/Madrid) · Cwpan Kazakhstan\nStadiwm:
+  Astana Arena\, Astana
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20140618-astana-tobol@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140618T130000Z
+DTEND:20140618T144500Z
+SUMMARY:Astana 4-0 Tobol
+DESCRIPTION:Cwpan Kazakhstan
+LOCATION:Astana Arena\, Astana
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20150429-tobol-cska-almaty-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150429
+DTEND;VALUE=DATE:20150430
+SUMMARY:TOBOL | Cwpan Kazakhstan | Rownd ail | 🏟️ | CSKA Almaty 🇰
+ 🇿
+DESCRIPTION:Cic gyntaf: 14:00 (Europe/Madrid) · Cwpan Kazakhstan\nStadiwm:
+  Central Stadium\, Kostanay
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20150429-tobol-cska-almaty@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150429T120000Z
+DTEND:20150429T134500Z
+SUMMARY:Tobol 2-1 CSKA Almaty
+DESCRIPTION:Cwpan Kazakhstan
+LOCATION:Central Stadium\, Kostanay
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20150520-tobol-zhetysu-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150520
+DTEND;VALUE=DATE:20150521
+SUMMARY:TOBOL | Cwpan Kazakhstan | Quarter finals | 🏟️ | Zhetysu 🇰
+ 🇿
+DESCRIPTION:Cic gyntaf: 14:00 (Europe/Madrid) · Cwpan Kazakhstan\nStadiwm:
+  Central Stadium\, Kostanay
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20150520-tobol-zhetysu@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150520T120000Z
+DTEND:20150520T134500Z
+SUMMARY:Tobol 2-0 Zhetysu
+DESCRIPTION:Cwpan Kazakhstan
+LOCATION:Central Stadium\, Kostanay
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20150602-tobol-kairat-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150602
+DTEND;VALUE=DATE:20150603
+SUMMARY:TOBOL | Cwpan Kazakhstan | Rowndiau cynderfynol | 🏟️ | Kairat 
+ 🇰🇿
+DESCRIPTION:Cic gyntaf: 16:00 (Europe/Madrid) · Cwpan Kazakhstan\nStadiwm:
+  Central Stadium\, Kostanay
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20150602-tobol-kairat@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150602T140000Z
+DTEND:20150602T154500Z
+SUMMARY:Tobol 0-3 Kairat
+DESCRIPTION:Cwpan Kazakhstan
+LOCATION:Central Stadium\, Kostanay
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20150923-kairat-tobol-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150923
+DTEND;VALUE=DATE:20150924
+SUMMARY:TOBOL | Cwpan Kazakhstan | Rowndiau cynderfynol | ✈️ | Kairat 
+ 🇰🇿
+DESCRIPTION:Cic gyntaf: 16:00 (Europe/Madrid) · Cwpan Kazakhstan\nStadiwm:
+  Central Stadium\, Almaty
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20150923-kairat-tobol@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150923T140000Z
+DTEND:20150923T154500Z
+SUMMARY:Kairat 2-1 Tobol
+DESCRIPTION:Cwpan Kazakhstan
+LOCATION:Central Stadium\, Almaty
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20160427-tobol-kyzylzhar-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160427
+DTEND;VALUE=DATE:20160428
+SUMMARY:TOBOL | Cwpan Kazakhstan | Last 16 | 🏟️ | Kyzylzhar 🇰🇿
+DESCRIPTION:Cic gyntaf: 13:00 (Europe/Madrid) · Cwpan Kazakhstan\nStadiwm:
+  Stadion Zatobolets\, Kostanay
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20160427-tobol-kyzylzhar@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160427T110000Z
+DTEND:20160427T124500Z
+SUMMARY:Tobol 0-0 Kyzylzhar
+DESCRIPTION:Cwpan Kazakhstan\nKyzylzhar won 4–2 on penalties.
+LOCATION:Stadion Zatobolets\, Kostanay
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20170419-tobol-shakhter-karagandy-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170419
+DTEND;VALUE=DATE:20170420
+SUMMARY:TOBOL | Cwpan Kazakhstan | Last 16 | 🏟️ | Shakhter Karagandy 
+ 🇰🇿
+DESCRIPTION:Cic gyntaf: 13:30 (Europe/Madrid) · Cwpan Kazakhstan\nStadiwm:
+  Central Stadium\, Kostanay
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20170419-tobol-shakhter-karagandy@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170419T113000Z
+DTEND:20170419T131500Z
+SUMMARY:Tobol 1-2 Shakhter Karagandy
+DESCRIPTION:Cwpan Kazakhstan
+LOCATION:Central Stadium\, Kostanay
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20180418-tobol-zhetysu-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180418
+DTEND;VALUE=DATE:20180419
+SUMMARY:TOBOL | Cwpan Kazakhstan | Last 16 | 🏟️ | Zhetysu 🇰🇿
+DESCRIPTION:Cic gyntaf: 13:00 (Europe/Madrid) · Cwpan Kazakhstan\nStadiwm:
+  Central Stadium\, Kostanay
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20180418-tobol-zhetysu@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20180418T110000Z
+DTEND:20180418T124500Z
+SUMMARY:Tobol 1-0 Zhetysu
+DESCRIPTION:Cwpan Kazakhstan
+LOCATION:Central Stadium\, Kostanay
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20180523-atyrau-tobol-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180523
+DTEND;VALUE=DATE:20180524
+SUMMARY:TOBOL | Cwpan Kazakhstan | Rownd yr wyth olaf | ✈️ | Atyrau 
+ 🇰🇿
+DESCRIPTION:Cic gyntaf: 15:00 (Europe/Madrid) · Cwpan Kazakhstan\nStadiwm:
+  Munaishy Stadium\, Atyrau
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20180523-atyrau-tobol@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20180523T130000Z
+DTEND:20180523T144500Z
+SUMMARY:Atyrau 2-1 Tobol
+DESCRIPTION:Cwpan Kazakhstan
+LOCATION:Munaishy Stadium\, Atyrau
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20190410-aksu-tobol-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190410
+DTEND;VALUE=DATE:20190411
+SUMMARY:TOBOL | Cwpan Kazakhstan | Last 16 | ✈️ | Aksu 🇰🇿
+DESCRIPTION:Cic gyntaf: 13:00 (Europe/Madrid) · Cwpan Kazakhstan\nStadiwm:
+  Central Stadium\, Pavlodar
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20190410-aksu-tobol@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190410T110000Z
+DTEND:20190410T124500Z
+SUMMARY:Aksu 0-3 Tobol
+DESCRIPTION:Cwpan Kazakhstan
+LOCATION:Central Stadium\, Pavlodar
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20190508-kairat-tobol-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190508
+DTEND;VALUE=DATE:20190509
+SUMMARY:TOBOL | Cwpan Kazakhstan | Rownd yr wyth olaf | ✈️ | Kairat 
+ 🇰🇿
+DESCRIPTION:Cic gyntaf: 15:00 (Europe/Madrid) · Cwpan Kazakhstan\nStadiwm:
+  Central Stadium\, Almaty
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20190508-kairat-tobol@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190508T130000Z
+DTEND:20190508T144500Z
+SUMMARY:Kairat 1-5 Tobol
+DESCRIPTION:Cwpan Kazakhstan
+LOCATION:Central Stadium\, Almaty
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20190522-tobol-kaisar-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190522
+DTEND;VALUE=DATE:20190523
+SUMMARY:TOBOL | Cwpan Kazakhstan | Rowndiau cynderfynol | 🏟️ | Kaisar 
+ 🇰🇿
+DESCRIPTION:Cic gyntaf: 15:00 (Europe/Madrid) · Cwpan Kazakhstan\nStadiwm:
+  Central Stadium\, Kostanay
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20190522-tobol-kaisar@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190522T130000Z
+DTEND:20190522T144500Z
+SUMMARY:Tobol 1-0 Kaisar
+DESCRIPTION:Cwpan Kazakhstan
+LOCATION:Central Stadium\, Kostanay
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20190619-kaisar-tobol-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190619
+DTEND;VALUE=DATE:20190620
+SUMMARY:TOBOL | Cwpan Kazakhstan | Rowndiau cynderfynol | ✈️ | Kaisar 
+ 🇰🇿
+DESCRIPTION:Cic gyntaf: 14:00 (Europe/Madrid) · Cwpan Kazakhstan\nStadiwm:
+  Gani Muratbayev Stadium\, Kyzylorda
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20190619-kaisar-tobol@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190619T120000Z
+DTEND:20190619T134500Z
+SUMMARY:Kaisar 3-1 Tobol
+DESCRIPTION:Cwpan Kazakhstan
+LOCATION:Gani Muratbayev Stadium\, Kyzylorda
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20210710-taraz-tobol-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210710
+DTEND;VALUE=DATE:20210711
+SUMMARY:TOBOL | Cwpan Kazakhstan | Grup stages - Grŵp B | ✈️ | Taraz 
+ 🇰🇿
+DESCRIPTION:Cic gyntaf: 16:00 (Europe/Madrid) · Cwpan Kazakhstan\nStadiwm:
+  Central Stadium\, Taraz
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20210710-taraz-tobol@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210710T140000Z
+DTEND:20210710T154500Z
+SUMMARY:Taraz 1-3 Tobol
+DESCRIPTION:Cwpan Kazakhstan
+LOCATION:Central Stadium\, Taraz
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20210716-tobol-atyrau-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210716
+DTEND;VALUE=DATE:20210717
+SUMMARY:TOBOL | Cwpan Kazakhstan | Grup stages - Grŵp B | 🏟️ | Atyrau
+  🇰🇿
+DESCRIPTION:Cic gyntaf: 17:00 (Europe/Madrid) · Cwpan Kazakhstan\nStadiwm:
+  Central Stadium\, Kostanay
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20210716-tobol-atyrau@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210716T150000Z
+DTEND:20210716T164500Z
+SUMMARY:Tobol 2-0 Atyrau
+DESCRIPTION:Cwpan Kazakhstan
+LOCATION:Central Stadium\, Kostanay
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20210725-tobol-makhtaaral-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210725
+DTEND;VALUE=DATE:20210726
+SUMMARY:TOBOL | Cwpan Kazakhstan | Grup stages - Grŵp B | 🏟️ | Makhta
+ aral 🇰🇿
+DESCRIPTION:Cic gyntaf: 17:00 (Europe/Madrid) · Cwpan Kazakhstan\nStadiwm:
+  Central Stadium\, Kostanay
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20210725-tobol-makhtaaral@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210725T150000Z
+DTEND:20210725T164500Z
+SUMMARY:Tobol 3-4 Makhtaaral
+DESCRIPTION:Cwpan Kazakhstan
+LOCATION:Central Stadium\, Kostanay
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20210801-makhtaaral-tobol-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210801
+DTEND;VALUE=DATE:20210802
+SUMMARY:TOBOL | Cwpan Kazakhstan | Grup stages - Grŵp B | ✈️ | Makhtaa
+ ral 🇰🇿
+DESCRIPTION:Cic gyntaf: 14:00 (Europe/Madrid) · Cwpan Kazakhstan\nStadiwm:
+  Alpamys Batyr Stadium\, Atakent
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20210801-makhtaaral-tobol@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210801T120000Z
+DTEND:20210801T134500Z
+SUMMARY:Makhtaaral 4-0 Tobol
+DESCRIPTION:Cwpan Kazakhstan
+LOCATION:Alpamys Batyr Stadium\, Atakent
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20210808-tobol-taraz-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210808
+DTEND;VALUE=DATE:20210809
+SUMMARY:TOBOL | Cwpan Kazakhstan | Grup stages - Grŵp B | 🏟️ | Taraz 
+ 🇰🇿
+DESCRIPTION:Cic gyntaf: 15:00 (Europe/Madrid) · Cwpan Kazakhstan\nStadiwm:
+  Central Stadium\, Kostanay
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20210808-tobol-taraz@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210808T130000Z
+DTEND:20210808T144500Z
+SUMMARY:Tobol 2-1 Taraz
+DESCRIPTION:Cwpan Kazakhstan
+LOCATION:Central Stadium\, Kostanay
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20210815-atyrau-tobol-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210815
+DTEND;VALUE=DATE:20210816
+SUMMARY:TOBOL | Cwpan Kazakhstan | Grup stages - Grŵp B | ✈️ | Atyrau 
+ 🇰🇿
+DESCRIPTION:Cic gyntaf: 16:00 (Europe/Madrid) · Cwpan Kazakhstan\nStadiwm:
+  Munaishy Stadium\, Atyrau
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20210815-atyrau-tobol@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210815T140000Z
+DTEND:20210815T154500Z
+SUMMARY:Atyrau 1-3 Tobol
+DESCRIPTION:Cwpan Kazakhstan
+LOCATION:Munaishy Stadium\, Atyrau
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20210821-kyzylzhar-tobol-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210821
+DTEND;VALUE=DATE:20210822
+SUMMARY:TOBOL | Cwpan Kazakhstan | Rownd yr wyth olaf | ✈️ | Kyzylzhar 
+ 🇰🇿
+DESCRIPTION:Cic gyntaf: 13:00 (Europe/Madrid) · Cwpan Kazakhstan\nStadiwm:
+  Karasai Stadium\, Petropavl
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20210821-kyzylzhar-tobol@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210821T110000Z
+DTEND:20210821T124500Z
+SUMMARY:Kyzylzhar 0-1 Tobol
+DESCRIPTION:Cwpan Kazakhstan
+LOCATION:Karasai Stadium\, Petropavl
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20210922-tobol-kyzylzhar-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210922
+DTEND;VALUE=DATE:20210923
+SUMMARY:TOBOL | Cwpan Kazakhstan | Rownd yr wyth olaf | 🏟️ | Kyzylzhar
+  🇰🇿
+DESCRIPTION:Cic gyntaf: 16:00 (Europe/Madrid) · Cwpan Kazakhstan\nStadiwm:
+  Central Stadium\, Kostanay
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20210922-tobol-kyzylzhar@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210922T140000Z
+DTEND:20210922T154500Z
+SUMMARY:Tobol 1-0 Kyzylzhar
+DESCRIPTION:Cwpan Kazakhstan
+LOCATION:Central Stadium\, Kostanay
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20211106-shakhter-karagandy-tobol-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20211106
+DTEND;VALUE=DATE:20211107
+SUMMARY:TOBOL | Cwpan Kazakhstan | Rowndiau cynderfynol | ✈️ | Shakhter
+  Karagandy 🇰🇿
+DESCRIPTION:Cic gyntaf: 10:00 (Europe/Madrid) · Cwpan Kazakhstan\nStadiwm:
+  Astana Arena\, Nur-Sultan
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20211106-shakhter-karagandy-tobol@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20211106T090000Z
+DTEND:20211106T104500Z
+SUMMARY:Shakhter Karagandy 5-2 Tobol
+DESCRIPTION:Cwpan Kazakhstan
+LOCATION:Astana Arena\, Nur-Sultan
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20211121-tobol-shakhter-karagandy-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20211121
+DTEND;VALUE=DATE:20211122
+SUMMARY:TOBOL | Cwpan Kazakhstan | Rowndiau cynderfynol | 🏟️ | Shakhte
+ r Karagandy 🇰🇿
+DESCRIPTION:Cic gyntaf: 11:00 (Europe/Madrid) · Cwpan Kazakhstan\nStadiwm:
+  Central Stadium\, Kostanay
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20211121-tobol-shakhter-karagandy@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20211121T100000Z
+DTEND:20211121T114500Z
+SUMMARY:Tobol 0-2 Shakhter Karagandy
+DESCRIPTION:Cwpan Kazakhstan
+LOCATION:Central Stadium\, Kostanay
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20220709-taraz-tobol-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220709
+DTEND;VALUE=DATE:20220710
+SUMMARY:TOBOL | Cwpan Kazakhstan | Cyfnod grwpiau - Grŵp C | ✈️ | Tara
+ z 🇰🇿
+DESCRIPTION:Cic gyntaf: 17:00 (Europe/Madrid) · Cwpan Kazakhstan\nStadiwm:
+  Central Stadium\, Taraz
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20220709-taraz-tobol@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220709T150000Z
+DTEND:20220709T164500Z
+SUMMARY:Taraz 6-1 Tobol
+DESCRIPTION:Cwpan Kazakhstan
+LOCATION:Central Stadium\, Taraz
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20220716-tobol-aktobe-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220716
+DTEND;VALUE=DATE:20220717
+SUMMARY:TOBOL | Cwpan Kazakhstan | Cyfnod grwpiau - Grŵp C | 🏟️ | Akt
+ obe 🇰🇿
+DESCRIPTION:Cic gyntaf: 15:00 (Europe/Madrid) · Cwpan Kazakhstan\nStadiwm:
+  Central Stadium\, Kostanay
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20220716-tobol-aktobe@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220716T130000Z
+DTEND:20220716T144500Z
+SUMMARY:Tobol 2-1 Aktobe
+DESCRIPTION:Cwpan Kazakhstan
+LOCATION:Central Stadium\, Kostanay
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20220724-tobol-maktaaral-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220724
+DTEND;VALUE=DATE:20220725
+SUMMARY:TOBOL | Cwpan Kazakhstan | Cyfnod grwpiau - Grŵp C | 🏟️ | Mak
+ taaral 🇰🇿
+DESCRIPTION:Cic gyntaf: 15:00 (Europe/Madrid) · Cwpan Kazakhstan\nStadiwm:
+  Central Stadium\, Kostanay
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20220724-tobol-maktaaral@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220724T130000Z
+DTEND:20220724T144500Z
+SUMMARY:Tobol 1-4 Maktaaral
+DESCRIPTION:Cwpan Kazakhstan
+LOCATION:Central Stadium\, Kostanay
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20220731-maktaaral-tobol-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220731
+DTEND;VALUE=DATE:20220801
+SUMMARY:TOBOL | Cwpan Kazakhstan | Cyfnod grwpiau - Grŵp C | ✈️ | Makt
+ aaral 🇰🇿
+DESCRIPTION:Cic gyntaf: 17:00 (Europe/Madrid) · Cwpan Kazakhstan\nStadiwm:
+  Turkistan Arena\, Turkistan
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20220731-maktaaral-tobol@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220731T150000Z
+DTEND:20220731T164500Z
+SUMMARY:Maktaaral 1-0 Tobol
+DESCRIPTION:Cwpan Kazakhstan
+LOCATION:Turkistan Arena\, Turkistan
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20220807-tobol-taraz-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220807
+DTEND;VALUE=DATE:20220808
+SUMMARY:TOBOL | Cwpan Kazakhstan | Cyfnod grwpiau - Grŵp C | 🏟️ | Tar
+ az 🇰🇿
+DESCRIPTION:Cic gyntaf: 17:00 (Europe/Madrid) · Cwpan Kazakhstan\nStadiwm:
+  Central Stadium\, Kostanay
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20220807-tobol-taraz@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220807T150000Z
+DTEND:20220807T164500Z
+SUMMARY:Tobol 3-5 Taraz
+DESCRIPTION:Cwpan Kazakhstan
+LOCATION:Central Stadium\, Kostanay
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20220814-aktobe-tobol-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220814
+DTEND;VALUE=DATE:20220815
+SUMMARY:TOBOL | Cwpan Kazakhstan | Cyfnod grwpiau - Grŵp C | ✈️ | Akto
+ be 🇰🇿
+DESCRIPTION:Cic gyntaf: 17:00 (Europe/Madrid) · Cwpan Kazakhstan\nStadiwm:
+  Koblandy Batyr Stadium\, Aktobe
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20220814-aktobe-tobol@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220814T150000Z
+DTEND:20220814T164500Z
+SUMMARY:Aktobe 1-0 Tobol
+DESCRIPTION:Cwpan Kazakhstan
+LOCATION:Koblandy Batyr Stadium\, Aktobe
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20230419-tobol-aksu-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230419
+DTEND;VALUE=DATE:20230420
+SUMMARY:TOBOL | Cwpan Kazakhstan | Rownd o 16 | 🏟️ | Aksu 🇰🇿
+DESCRIPTION:Cic gyntaf: 16:00 (Europe/Madrid) · Cwpan Kazakhstan\nStadiwm:
+  Central Stadium\, Kostanay
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20230419-tobol-aksu@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230419T140000Z
+DTEND:20230419T154500Z
+SUMMARY:Tobol 2-0 Aksu
+DESCRIPTION:Cwpan Kazakhstan
+LOCATION:Central Stadium\, Kostanay
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20230430-aksu-tobol-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230430
+DTEND;VALUE=DATE:20230501
+SUMMARY:TOBOL | Cwpan Kazakhstan | Rownd o 16 | ✈️ | Aksu 🇰🇿
+DESCRIPTION:Cic gyntaf: 10:00 (Europe/Madrid) · Cwpan Kazakhstan\nStadiwm:
+  Central Stadium\, Pavlodar
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20230430-aksu-tobol@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230430T080000Z
+DTEND:20230430T094500Z
+SUMMARY:Aksu 2-1 Tobol
+DESCRIPTION:Cwpan Kazakhstan
+LOCATION:Central Stadium\, Pavlodar
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20230517-tobol-shakhter-karagandy-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230517
+DTEND;VALUE=DATE:20230518
+SUMMARY:TOBOL | Cwpan Kazakhstan | Rownd yr wyth olaf | 🏟️ | Shakhter 
+ Karagandy 🇰🇿
+DESCRIPTION:Cic gyntaf: 15:00 (Europe/Madrid) · Cwpan Kazakhstan\nStadiwm:
+  Central Stadium\, Kostanay
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20230517-tobol-shakhter-karagandy@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230517T130000Z
+DTEND:20230517T144500Z
+SUMMARY:Tobol 2-0 Shakhter Karagandy
+DESCRIPTION:Cwpan Kazakhstan
+LOCATION:Central Stadium\, Kostanay
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20230607-shakhter-karagandy-tobol-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230607
+DTEND;VALUE=DATE:20230608
+SUMMARY:TOBOL | Cwpan Kazakhstan | Rownd yr wyth olaf | ✈️ | Shakhter K
+ aragandy 🇰🇿
+DESCRIPTION:Cic gyntaf: 15:00 (Europe/Madrid) · Cwpan Kazakhstan\nStadiwm:
+  Shakhter Stadium\, Karaganda
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20230607-shakhter-karagandy-tobol@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230607T130000Z
+DTEND:20230607T144500Z
+SUMMARY:Shakhter Karagandy 1-0 Tobol
+DESCRIPTION:Cwpan Kazakhstan
+LOCATION:Shakhter Stadium\, Karaganda
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20230628-tobol-atyrau-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230628
+DTEND;VALUE=DATE:20230629
+SUMMARY:TOBOL | Cwpan Kazakhstan | Rowndiau cynderfynol | 🏟️ | Atyrau 
+ 🇰🇿
+DESCRIPTION:Cic gyntaf: 17:00 (Europe/Madrid) · Cwpan Kazakhstan\nStadiwm:
+  Central Stadium\, Kostanay
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20230628-tobol-atyrau@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230628T150000Z
+DTEND:20230628T164500Z
+SUMMARY:Tobol 1-0 Atyrau
+DESCRIPTION:Cwpan Kazakhstan
+LOCATION:Central Stadium\, Kostanay
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20230708-atyrau-tobol-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230708
+DTEND;VALUE=DATE:20230709
+SUMMARY:TOBOL | Cwpan Kazakhstan | Rowndiau cynderfynol | ✈️ | Atyrau 
+ 🇰🇿
+DESCRIPTION:Cic gyntaf: 15:00 (Europe/Madrid) · Cwpan Kazakhstan\nStadiwm:
+  Munaishy Stadium\, Atyrau
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20230708-atyrau-tobol@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230708T130000Z
+DTEND:20230708T144500Z
+SUMMARY:Atyrau 0-1 Tobol
+DESCRIPTION:Cwpan Kazakhstan
+LOCATION:Munaishy Stadium\, Atyrau
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20231104-ordabasy-tobol-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231104
+DTEND;VALUE=DATE:20231105
+SUMMARY:TOBOL | Cwpan Kazakhstan | Rownd derfynol | ✈️ | Ordabasy 🇰
+ 🇿
+DESCRIPTION:Cic gyntaf: 11:00 (Europe/Madrid) · Cwpan Kazakhstan\nStadiwm:
+  Astana Arena\, Astana
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20231104-ordabasy-tobol@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20231104T100000Z
+DTEND:20231104T114500Z
+SUMMARY:Ordabasy 0-1 Tobol
+DESCRIPTION:Cwpan Kazakhstan
 LOCATION:Astana Arena\, Astana
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260307-aktobe-tobol-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260307
 DTEND;VALUE=DATE:20260308
 SUMMARY:TOBOL | Uwch Gynghrair Lloegr | R1 | ✈️ | Aktobe 🇰🇿
@@ -36,7 +751,7 @@ DESCRIPTION:Uwch Gynghrair Kazakhstan\nStadiwm: Central Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260307-aktobe-tobol@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260307
 DTEND;VALUE=DATE:20260308
 SUMMARY:Aktobe 4-1 Tobol
@@ -45,7 +760,7 @@ LOCATION:Central Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260316-tobol-zhetysu-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260316
 DTEND;VALUE=DATE:20260317
 SUMMARY:TOBOL | Uwch Gynghrair Lloegr | R2 | 🏟️ | Zhetysu 🇰🇿
@@ -53,7 +768,7 @@ DESCRIPTION:Uwch Gynghrair Kazakhstan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260316-tobol-zhetysu@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260316
 DTEND;VALUE=DATE:20260317
 SUMMARY:Tobol 2-2 Zhetysu
@@ -61,7 +776,7 @@ DESCRIPTION:Uwch Gynghrair Kazakhstan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260320-astana-tobol-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260320
 DTEND;VALUE=DATE:20260321
 SUMMARY:TOBOL | Uwch Gynghrair Lloegr | R3 | ✈️ | Astana 🇰🇿
@@ -69,7 +784,7 @@ DESCRIPTION:Uwch Gynghrair Kazakhstan\nStadiwm: Astana Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260320-astana-tobol@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260320
 DTEND;VALUE=DATE:20260321
 SUMMARY:Astana 2-0 Tobol
@@ -78,7 +793,7 @@ LOCATION:Astana Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260404-yelimay-tobol-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260404
 DTEND;VALUE=DATE:20260405
 SUMMARY:TOBOL | Uwch Gynghrair Lloegr | R4 | ✈️ | Yelimay 🇰🇿
@@ -86,7 +801,7 @@ DESCRIPTION:Uwch Gynghrair Kazakhstan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260404-yelimay-tobol@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260404
 DTEND;VALUE=DATE:20260405
 SUMMARY:Yelimay 1-0 Tobol
@@ -94,7 +809,7 @@ DESCRIPTION:Uwch Gynghrair Kazakhstan
 END:VEVENT
 BEGIN:VEVENT
 UID:kazcup-20260408-ansat-tobol-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260408
 DTEND;VALUE=DATE:20260409
 SUMMARY:TOBOL | Cwpan Kazakhstan | Rownd gyntaf | ✈️ | Ansat 🇰🇿
@@ -103,7 +818,7 @@ DESCRIPTION:Cic gyntaf: 11:00 (Europe/Madrid) · Cwpan Kazakhstan\nStadiwm:
 END:VEVENT
 BEGIN:VEVENT
 UID:kazcup-20260408-ansat-tobol@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260408T090000Z
 DTEND:20260408T104500Z
 SUMMARY:Ansat 0-8 Tobol
@@ -112,7 +827,7 @@ LOCATION:Dostyk Stadium\, Aksu
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260411-tobol-kairat-almaty-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260411
 DTEND;VALUE=DATE:20260412
 SUMMARY:TOBOL | Uwch Gynghrair Lloegr | R5 | 🏟️ | Kairat Almaty 🇰
@@ -121,7 +836,7 @@ DESCRIPTION:Uwch Gynghrair Kazakhstan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260411-tobol-kairat-almaty@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260411
 DTEND;VALUE=DATE:20260412
 SUMMARY:Tobol 1-1 Kairat Almaty
@@ -129,7 +844,7 @@ DESCRIPTION:Uwch Gynghrair Kazakhstan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260419-ulytau-tobol-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260419
 DTEND;VALUE=DATE:20260420
 SUMMARY:TOBOL | Uwch Gynghrair Lloegr | R6 | ✈️ | Ulytau 🇰🇿
@@ -137,7 +852,7 @@ DESCRIPTION:Uwch Gynghrair Kazakhstan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260419-ulytau-tobol@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260419
 DTEND;VALUE=DATE:20260420
 SUMMARY:Ulytau 2-1 Tobol
@@ -145,7 +860,7 @@ DESCRIPTION:Uwch Gynghrair Kazakhstan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260426-tobol-kaspiy-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260426
 DTEND;VALUE=DATE:20260427
 SUMMARY:TOBOL | Uwch Gynghrair Lloegr | R7 | 🏟️ | Kaspiy 🇰🇿
@@ -153,7 +868,7 @@ DESCRIPTION:Uwch Gynghrair Kazakhstan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260426-tobol-kaspiy@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260426
 DTEND;VALUE=DATE:20260427
 SUMMARY:Tobol 2-1 Kaspiy
@@ -161,7 +876,7 @@ DESCRIPTION:Uwch Gynghrair Kazakhstan
 END:VEVENT
 BEGIN:VEVENT
 UID:kazcup-20260429-astana-tobol-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260429
 DTEND;VALUE=DATE:20260430
 SUMMARY:TOBOL | Cwpan Kazakhstan | Rownd ail | ✈️ | Astana 🇰🇿
@@ -170,7 +885,7 @@ DESCRIPTION:Cic gyntaf: 15:00 (Europe/Madrid) · Cwpan Kazakhstan\nStadiwm:
 END:VEVENT
 BEGIN:VEVENT
 UID:kazcup-20260429-astana-tobol@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260429T130000Z
 DTEND:20260429T144500Z
 SUMMARY:Astana 1-2 Tobol
@@ -179,7 +894,7 @@ LOCATION:Astana Arena\, Astana
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260503-zhenis-tobol-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260503
 DTEND;VALUE=DATE:20260504
 SUMMARY:TOBOL | Uwch Gynghrair Lloegr | R8 | ✈️ | Zhenis 🇰🇿
@@ -187,7 +902,7 @@ DESCRIPTION:Uwch Gynghrair Kazakhstan\nStadiwm: Astana Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260503-zhenis-tobol@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260503
 DTEND;VALUE=DATE:20260504
 SUMMARY:Zhenis 1-0 Tobol
@@ -196,7 +911,7 @@ LOCATION:Astana Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260509-tobol-irtysh-pavlodar-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260509
 DTEND;VALUE=DATE:20260510
 SUMMARY:TOBOL | Uwch Gynghrair Lloegr | R9 | 🏟️ | Irtysh Pavlodar 🇰
@@ -205,7 +920,7 @@ DESCRIPTION:Uwch Gynghrair Kazakhstan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260509-tobol-irtysh-pavlodar@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260509
 DTEND;VALUE=DATE:20260510
 SUMMARY:Tobol 1-0 Irtysh Pavlodar
@@ -213,7 +928,7 @@ DESCRIPTION:Uwch Gynghrair Kazakhstan
 END:VEVENT
 BEGIN:VEVENT
 UID:kazcup-20260513-kaisar-tobol-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260513
 DTEND;VALUE=DATE:20260514
 SUMMARY:TOBOL | Cwpan Kazakhstan | Rownd yr wyth olaf | ✈️ | Kaisar 
@@ -223,7 +938,7 @@ DESCRIPTION:Cic gyntaf: 17:00 (Europe/Madrid) · Cwpan Kazakhstan\nStadiwm:
 END:VEVENT
 BEGIN:VEVENT
 UID:kazcup-20260513-kaisar-tobol@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260513T150000Z
 DTEND:20260513T164500Z
 SUMMARY:Kaisar 1-1 Tobol
@@ -232,7 +947,7 @@ LOCATION:Gani Muratbayev Stadium\, Kyzylorda
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260517-kaisar-tobol-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260517
 DTEND;VALUE=DATE:20260518
 SUMMARY:TOBOL | Uwch Gynghrair Lloegr | R10 | ✈️ | Kaisar 🇰🇿
@@ -240,7 +955,7 @@ DESCRIPTION:Uwch Gynghrair Kazakhstan\nStadiwm: Gani Muratbayev Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260517-kaisar-tobol@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260517
 DTEND;VALUE=DATE:20260518
 SUMMARY:Kaisar 2-1 Tobol
@@ -249,7 +964,7 @@ LOCATION:Gani Muratbayev Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260523-tobol-ordabasy-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260523
 DTEND;VALUE=DATE:20260524
 SUMMARY:TOBOL | Uwch Gynghrair Lloegr | R11 | 🏟️ | Ordabasy 🇰🇿
@@ -257,7 +972,7 @@ DESCRIPTION:Uwch Gynghrair Kazakhstan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260523-tobol-ordabasy@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260523
 DTEND;VALUE=DATE:20260524
 SUMMARY:Tobol 0-3 Ordabasy
@@ -265,7 +980,7 @@ DESCRIPTION:Uwch Gynghrair Kazakhstan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260528-atyrau-tobol-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260528
 DTEND;VALUE=DATE:20260529
 SUMMARY:TOBOL | Uwch Gynghrair Lloegr | R12 | ✈️ | Atyrau 🇰🇿
@@ -273,7 +988,7 @@ DESCRIPTION:Uwch Gynghrair Kazakhstan\nStadiwm: Munaishy Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260528-atyrau-tobol@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260528
 DTEND;VALUE=DATE:20260529
 SUMMARY:Atyrau 1-1 Tobol
@@ -282,7 +997,7 @@ LOCATION:Munaishy Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260613-tobol-kyzylzhar-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260613
 DTEND;VALUE=DATE:20260614
 SUMMARY:TOBOL | Uwch Gynghrair Lloegr | R13 | 🏟️ | Kyzylzhar 🇰🇿
@@ -290,7 +1005,7 @@ DESCRIPTION:Uwch Gynghrair Kazakhstan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260613-tobol-kyzylzhar@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260613
 DTEND;VALUE=DATE:20260614
 SUMMARY:Tobol 2-0 Kyzylzhar
@@ -298,7 +1013,7 @@ DESCRIPTION:Uwch Gynghrair Kazakhstan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260621-okzhetpes-tobol-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260621
 DTEND;VALUE=DATE:20260622
 SUMMARY:TOBOL | Uwch Gynghrair Lloegr | R14 | ✈️ | Okzhetpes 🇰🇿
@@ -306,7 +1021,7 @@ DESCRIPTION:Uwch Gynghrair Kazakhstan\nStadiwm: Okzhetpes Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260621-okzhetpes-tobol@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260621
 DTEND;VALUE=DATE:20260622
 SUMMARY:Okzhetpes 2-1 Tobol
@@ -315,7 +1030,7 @@ LOCATION:Okzhetpes Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260628-tobol-altai-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260628
 DTEND;VALUE=DATE:20260629
 SUMMARY:TOBOL | Uwch Gynghrair Lloegr | R15 | 🏟️ | Altai 🇰🇿
@@ -323,7 +1038,7 @@ DESCRIPTION:Uwch Gynghrair Kazakhstan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260628-tobol-altai@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260628
 DTEND;VALUE=DATE:20260629
 SUMMARY:Tobol 3-1 Altai
@@ -331,7 +1046,7 @@ DESCRIPTION:Uwch Gynghrair Kazakhstan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260704-altai-tobol-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260704
 DTEND;VALUE=DATE:20260705
 SUMMARY:TOBOL | Uwch Gynghrair Lloegr | R16 | ✈️ | Altai 🇰🇿
@@ -339,7 +1054,7 @@ DESCRIPTION:Uwch Gynghrair Kazakhstan\nStadiwm: Khan Tengri Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260704-altai-tobol@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260704
 DTEND;VALUE=DATE:20260705
 SUMMARY:Altai 1-0 Tobol
@@ -348,7 +1063,7 @@ LOCATION:Khan Tengri Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260712-tobol-okzhetpes-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260712
 DTEND;VALUE=DATE:20260713
 SUMMARY:TOBOL | Uwch Gynghrair Lloegr | R17 | 🏟️ | Okzhetpes 🇰🇿
@@ -356,7 +1071,7 @@ DESCRIPTION:Uwch Gynghrair Kazakhstan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260712-tobol-okzhetpes@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260712
 DTEND;VALUE=DATE:20260713
 SUMMARY:Tobol 3-1 Okzhetpes
@@ -364,7 +1079,7 @@ DESCRIPTION:Uwch Gynghrair Kazakhstan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260718-kyzylzhar-tobol-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260718
 DTEND;VALUE=DATE:20260719
 SUMMARY:TOBOL | Uwch Gynghrair Lloegr | R18 | ✈️ | Kyzylzhar 🇰🇿
@@ -372,7 +1087,7 @@ DESCRIPTION:Uwch Gynghrair Kazakhstan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260718-kyzylzhar-tobol@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260718
 DTEND;VALUE=DATE:20260719
 SUMMARY:Kyzylzhar 1-1 Tobol
@@ -380,7 +1095,7 @@ DESCRIPTION:Uwch Gynghrair Kazakhstan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260726-tobol-atyrau-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260726
 DTEND;VALUE=DATE:20260727
 SUMMARY:TOBOL | Uwch Gynghrair Lloegr | R19 | 🏟️ | Atyrau 🇰🇿
@@ -388,7 +1103,7 @@ DESCRIPTION:Uwch Gynghrair Kazakhstan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260726-tobol-atyrau@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260726
 DTEND;VALUE=DATE:20260727
 SUMMARY:Tobol 1-0 Atyrau
@@ -396,7 +1111,7 @@ DESCRIPTION:Uwch Gynghrair Kazakhstan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260802-ordabasy-tobol-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260802
 DTEND;VALUE=DATE:20260803
 SUMMARY:TOBOL | Uwch Gynghrair Lloegr | R20 | ✈️ | Ordabasy 🇰🇿
@@ -405,7 +1120,7 @@ DESCRIPTION:Uwch Gynghrair Kazakhstan\nStadiwm: Kazhymukan Munaitpasov Stad
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260802-ordabasy-tobol@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260802
 DTEND;VALUE=DATE:20260803
 SUMMARY:Ordabasy 2-0 Tobol
@@ -414,7 +1129,7 @@ LOCATION:Kazhymukan Munaitpasov Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260816-irtysh-pavlodar-tobol-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260816
 DTEND;VALUE=DATE:20260817
 SUMMARY:TOBOL | Uwch Gynghrair Lloegr | R22 | ✈️ | Irtysh Pavlodar 🇰
@@ -423,7 +1138,7 @@ DESCRIPTION:Uwch Gynghrair Kazakhstan\nStadiwm: Central Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260816-irtysh-pavlodar-tobol@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260816
 DTEND;VALUE=DATE:20260817
 SUMMARY:Irtysh Pavlodar 0-2 Tobol
@@ -432,7 +1147,7 @@ LOCATION:Central Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260825-tobol-kaisar-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260825
 DTEND;VALUE=DATE:20260826
 SUMMARY:TOBOL | Uwch Gynghrair Lloegr | R21 | 🏟️ | Kaisar 🇰🇿
@@ -440,7 +1155,7 @@ DESCRIPTION:Uwch Gynghrair Kazakhstan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260825-tobol-kaisar@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260825
 DTEND;VALUE=DATE:20260826
 SUMMARY:Tobol 3-2 Kaisar
@@ -448,7 +1163,7 @@ DESCRIPTION:Uwch Gynghrair Kazakhstan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260830-kaspiy-tobol-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260830
 DTEND;VALUE=DATE:20260831
 SUMMARY:TOBOL | Uwch Gynghrair Lloegr | R24 | ✈️ | Kaspiy 🇰🇿
@@ -456,7 +1171,7 @@ DESCRIPTION:Uwch Gynghrair Kazakhstan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260830-kaspiy-tobol@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260830
 DTEND;VALUE=DATE:20260831
 SUMMARY:Kaspiy 1-0 Tobol
@@ -464,7 +1179,7 @@ DESCRIPTION:Uwch Gynghrair Kazakhstan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260906-tobol-ulytau-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260906
 DTEND;VALUE=DATE:20260907
 SUMMARY:TOBOL | Uwch Gynghrair Lloegr | R25 | 🏟️ | Ulytau 🇰🇿
@@ -472,7 +1187,7 @@ DESCRIPTION:Uwch Gynghrair Kazakhstan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260906-tobol-ulytau@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260906
 DTEND;VALUE=DATE:20260907
 SUMMARY:Tobol 3-1 Ulytau
@@ -480,7 +1195,7 @@ DESCRIPTION:Uwch Gynghrair Kazakhstan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260913-kairat-almaty-tobol-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260913
 DTEND;VALUE=DATE:20260914
 SUMMARY:TOBOL | Uwch Gynghrair Lloegr | R26 | ✈️ | Kairat Almaty 🇰
@@ -489,7 +1204,7 @@ DESCRIPTION:Uwch Gynghrair Kazakhstan\nStadiwm: Almaty Central Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260913-kairat-almaty-tobol@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260913
 DTEND;VALUE=DATE:20260914
 SUMMARY:Kairat Almaty 1-4 Tobol
@@ -498,7 +1213,7 @@ LOCATION:Almaty Central Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260917-tobol-yelimay-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260917
 DTEND;VALUE=DATE:20260918
 SUMMARY:TOBOL | Uwch Gynghrair Lloegr | R27 | 🏟️ | Yelimay 🇰🇿
@@ -506,7 +1221,7 @@ DESCRIPTION:Uwch Gynghrair Kazakhstan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20260917-tobol-yelimay@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260917
 DTEND;VALUE=DATE:20260918
 SUMMARY:Tobol 0-2 Yelimay
@@ -514,7 +1229,7 @@ DESCRIPTION:Uwch Gynghrair Kazakhstan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20261010-tobol-astana-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261010
 DTEND;VALUE=DATE:20261011
 SUMMARY:TOBOL | Uwch Gynghrair Lloegr | R28 | 🏟️ | Astana 🇰🇿
@@ -522,7 +1237,7 @@ DESCRIPTION:Uwch Gynghrair Kazakhstan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20261010-tobol-astana@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261010
 DTEND;VALUE=DATE:20261011
 SUMMARY:Tobol 2-1 Astana
@@ -530,7 +1245,7 @@ DESCRIPTION:Uwch Gynghrair Kazakhstan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20261017-tobol-zhenis-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261017
 DTEND;VALUE=DATE:20261018
 SUMMARY:TOBOL | Uwch Gynghrair Lloegr | R23 | 🏟️ | Zhenis 🇰🇿
@@ -538,7 +1253,7 @@ DESCRIPTION:Uwch Gynghrair Kazakhstan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20261017-tobol-zhenis@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261017
 DTEND;VALUE=DATE:20261018
 SUMMARY:Tobol 4-2 Zhenis
@@ -546,7 +1261,7 @@ DESCRIPTION:Uwch Gynghrair Kazakhstan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20261024-zhetysu-tobol-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261024
 DTEND;VALUE=DATE:20261025
 SUMMARY:TOBOL | Uwch Gynghrair Lloegr | R29 | ✈️ | Zhetysu 🇰🇿
@@ -554,7 +1269,7 @@ DESCRIPTION:Uwch Gynghrair Kazakhstan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20261024-zhetysu-tobol@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261024
 DTEND;VALUE=DATE:20261025
 SUMMARY:Zhetysu 1-1 Tobol
@@ -562,7 +1277,7 @@ DESCRIPTION:Uwch Gynghrair Kazakhstan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20261031-tobol-aktobe-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261031
 DTEND;VALUE=DATE:20261101
 SUMMARY:TOBOL | Uwch Gynghrair Lloegr | R30 | 🏟️ | Aktobe 🇰🇿
@@ -570,7 +1285,7 @@ DESCRIPTION:Uwch Gynghrair Kazakhstan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleaguekz-20261031-tobol-aktobe@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261031
 DTEND;VALUE=DATE:20261101
 SUMMARY:Tobol 2-3 Aktobe

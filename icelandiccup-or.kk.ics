@@ -3,26 +3,41 @@ VERSION:2.0
 PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Þór · Исландия кубогы
+X-WR-CALNAME:Þór Þ. · Исландия кубогы
 X-WR-CALDESC:Fixtures\, dates and times compiled by Momentum (own CC0 compi
  lation)
 BEGIN:VEVENT
-UID:icelandiccup-20260404-or-fh-dia@sportcal
-DTSTAMP:20261212T025218Z
-DTSTART;VALUE=DATE:20260404
-DTEND;VALUE=DATE:20260405
-SUMMARY:ÞÓR | Исландия кубогы | 1/16 финал | 🏟️ |
-  FH 🇮🇸
-DESCRIPTION:Басталуы: 16:00 (Europe/Madrid) · Исландия к
- убогы\nСтадион: Boginn
+UID:icelandiccup-20120508-or-stokkseyri-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120508
+DTEND;VALUE=DATE:20120509
+SUMMARY:ÞÓR Þ. | Исландия кубогы | Бірінші кезе
+ ң | 🏟️ | Stokkseyri 🇮🇸
+DESCRIPTION:Исландия кубогы
 END:VEVENT
 BEGIN:VEVENT
-UID:icelandiccup-20260404-or-fh@sportcal
-DTSTAMP:20261212T025218Z
-DTSTART:20260404T140000Z
-DTEND:20260404T154500Z
-SUMMARY:Þór 2-4 FH
+UID:icelandiccup-20120508-or-stokkseyri@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120508
+DTEND;VALUE=DATE:20120509
+SUMMARY:Þór Þ. 3-1 Stokkseyri
 DESCRIPTION:Исландия кубогы
-LOCATION:Boginn
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20120517-or-fjolnir-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120517
+DTEND;VALUE=DATE:20120518
+SUMMARY:ÞÓR Þ. | Исландия кубогы | Екінші кезең
+  | 🏟️ | Fjölnir 🇮🇸
+DESCRIPTION:Исландия кубогы
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20120517-or-fjolnir@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120517
+DTEND;VALUE=DATE:20120518
+SUMMARY:Þór Þ. 0-6 Fjölnir
+DESCRIPTION:Исландия кубогы
 END:VEVENT
 END:VCALENDAR

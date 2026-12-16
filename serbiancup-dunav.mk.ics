@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Dunav · Српски куп
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:serbiancup-20120905-dunav-banat-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120905
+DTEND;VALUE=DATE:20120906
+SUMMARY:DUNAV | Српски куп | Прелиминарно коло | 
+ 🏟️ | Banat 🇷🇸
+DESCRIPTION:Почеток: 16:00 (Europe/Madrid) · Српски куп\n
+ Стадион: Stadion Pod bairom\, Stari Banovci
+END:VEVENT
+BEGIN:VEVENT
+UID:serbiancup-20120905-dunav-banat@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20120905T140000Z
+DTEND:20120905T154500Z
+SUMMARY:Dunav 3-1 Banat
+DESCRIPTION:Српски куп
+LOCATION:Stadion Pod bairom\, Stari Banovci
+END:VEVENT
+BEGIN:VEVENT
+UID:serbiancup-20120926-dunav-metalac-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120926
+DTEND;VALUE=DATE:20120927
+SUMMARY:DUNAV | Српски куп | 1/16-финале | 🏟️ | Metalac
+  🇷🇸
+DESCRIPTION:Српски куп\nСтадион: Stadion Pod bairom\, Stari
+  Banovci
+END:VEVENT
+BEGIN:VEVENT
+UID:serbiancup-20120926-dunav-metalac@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120926
+DTEND;VALUE=DATE:20120927
+SUMMARY:Dunav 1-4 Metalac
+DESCRIPTION:Српски куп
+LOCATION:Stadion Pod bairom\, Stari Banovci
+END:VEVENT
+END:VCALENDAR

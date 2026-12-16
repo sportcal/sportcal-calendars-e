@@ -3,26 +3,139 @@ VERSION:2.0
 PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:St Michael's · Кубак Ірландыя
+X-WR-CALNAME:St. Michael's · Кубак Ірландыя
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
-UID:faicup-20260516-st-michael-s-janesboro-dia@sportcal
-DTSTAMP:20261212T025212Z
-DTSTART;VALUE=DATE:20260516
-DTEND;VALUE=DATE:20260517
-SUMMARY:ST MICHAEL'S | Кубак Ірландыя | Першы раўнд 
- | 🏟️ | Janesboro 🇮🇪
-DESCRIPTION:Пачатак: 15:00 (Europe/Madrid) · Кубак Ірлан
- дыя\nСтадыён: Cooke Park\, Tipperary\, County Tipperary
+UID:faicup-20110417-st-michael-s-crumlin-united-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110417
+DTEND;VALUE=DATE:20110418
+SUMMARY:ST. MICHAEL'S | Кубак Ірландыя | Другі раўнд
+  | 🏟️ | Crumlin United 🇮🇪
+DESCRIPTION:Кубак Ірландыя\nСтадыён: Frank Cooke Park
 END:VEVENT
 BEGIN:VEVENT
-UID:faicup-20260516-st-michael-s-janesboro@sportcal
-DTSTAMP:20261212T025212Z
-DTSTART:20260516T130000Z
-DTEND:20260516T144500Z
-SUMMARY:St Michael's 1-3 Janesboro
+UID:faicup-20110417-st-michael-s-crumlin-united@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110417
+DTEND;VALUE=DATE:20110418
+SUMMARY:St. Michael's 0-2 Crumlin United
 DESCRIPTION:Кубак Ірландыя
-LOCATION:Cooke Park\, Tipperary\, County Tipperary
+LOCATION:Frank Cooke Park
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20150608-ucc-st-michael-s-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150608
+DTEND;VALUE=DATE:20150609
+SUMMARY:ST. MICHAEL'S | Кубак Ірландыя | Другі раўнд
+  | ✈️ | UCC 🇮🇪
+DESCRIPTION:Пачатак: 16:00 (Europe/Madrid) · Кубак Ірлан
+ дыя\nСтадыён: The Farm
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20150608-ucc-st-michael-s@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150608T140000Z
+DTEND:20150608T154500Z
+SUMMARY:UCC 0-0 St. Michael's
+DESCRIPTION:Кубак Ірландыя
+LOCATION:The Farm
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20150615-st-michael-s-ucc-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150615
+DTEND;VALUE=DATE:20150616
+SUMMARY:ST. MICHAEL'S | Кубак Ірландыя | Replay | 🏟️ | UC
+ C 🇮🇪
+DESCRIPTION:Пачатак: 16:00 (Europe/Madrid) · Кубак Ірлан
+ дыя
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20150615-st-michael-s-ucc@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150615T140000Z
+DTEND:20150615T154500Z
+SUMMARY:St. Michael's 4-2 UCC
+DESCRIPTION:Кубак Ірландыя
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20180421-leeds-st-michael-s-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180421
+DTEND;VALUE=DATE:20180422
+SUMMARY:ST. MICHAEL'S | Кубак Ірландыя | Кваліфікац
+ ыйны раўнд | ✈️ | Leeds 🇮🇪
+DESCRIPTION:Пачатак: 16:00 (Europe/Madrid) · Кубак Ірлан
+ дыя\nСтадыён: Leeds Park\, Ballyvolane
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20180421-leeds-st-michael-s@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20180421T140000Z
+DTEND:20180421T154500Z
+SUMMARY:Leeds 3-1 St. Michael's
+DESCRIPTION:Кубак Ірландыя
+LOCATION:Leeds Park\, Ballyvolane
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20190525-st-michael-s-sheriff-yc-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190525
+DTEND;VALUE=DATE:20190526
+SUMMARY:ST. MICHAEL'S | Кубак Ірландыя | Кваліфікац
+ ыйны раўнд | 🏟️ | Sheriff YC 🇮🇪
+DESCRIPTION:Пачатак: 20:00 (Europe/Madrid) · Кубак Ірлан
+ дыя\nСтадыён: Cooke Park\, Tipperary
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20190525-st-michael-s-sheriff-yc@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190525T180000Z
+DTEND:20190525T194500Z
+SUMMARY:St. Michael's 1-0 Sheriff YC
+DESCRIPTION:Кубак Ірландыя
+LOCATION:Cooke Park\, Tipperary
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20190810-st-michael-s-glengad-united-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190810
+DTEND;VALUE=DATE:20190811
+SUMMARY:ST. MICHAEL'S | Кубак Ірландыя | Першы раўнд
+  | 🏟️ | Glengad United 🇮🇪
+DESCRIPTION:Пачатак: 16:00 (Europe/Madrid) · Кубак Ірлан
+ дыя\nСтадыён: Cooke Park\, Tipperary
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20190810-st-michael-s-glengad-united@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190810T140000Z
+DTEND:20190810T154500Z
+SUMMARY:St. Michael's 0-0 Glengad United
+DESCRIPTION:Кубак Ірландыя\nGlengad United won 8–7 on penalt
+ ies.
+LOCATION:Cooke Park\, Tipperary
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20230409-st-michael-s-ballynanty-rovers-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230409
+DTEND;VALUE=DATE:20230410
+SUMMARY:ST. MICHAEL'S | Кубак Ірландыя | Папярэдні р
+ аўнд | 🏟️ | Ballynanty Rovers 🇮🇪
+DESCRIPTION:Пачатак: 16:00 (Europe/Madrid) · Кубак Ірлан
+ дыя\nСтадыён: Cooke Park\, Tipperary
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20230409-st-michael-s-ballynanty-rovers@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230409T140000Z
+DTEND:20230409T154500Z
+SUMMARY:St. Michael's 2-1 Ballynanty Rovers
+DESCRIPTION:Кубак Ірландыя
+LOCATION:Cooke Park\, Tipperary
 END:VEVENT
 END:VCALENDAR

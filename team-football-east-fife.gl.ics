@@ -4,11 +4,658 @@ PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:East Fife · Totes les competicions
-X-WR-CALDESC:Totes les competicions: League One\, Scottish Cup.
-X-SPORTCAL-COMBINED:scotleague1,scottishcup
+X-WR-CALDESC:Totes les competicions: League One\, League Cup\, Scottish Cup
+ .
+X-SPORTCAL-COMBINED:scotleague1,scotleaguecup,scottishcup
+BEGIN:VEVENT
+UID:scotleaguecup-20110730-east-fife-elgin-city-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110730
+DTEND;VALUE=DATE:20110731
+SUMMARY:EAST FIFE | Copa da Liga | Primeira rolda | 🏟️ | Elgin City 
+ 🇬🇧
+DESCRIPTION:Inicio: 16:00 (Europe/Madrid) · Copa da Liga escocesa\nEstadio
+ : Bayview Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:scotleaguecup-20110730-east-fife-elgin-city@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20110730T140000Z
+DTEND:20110730T154500Z
+SUMMARY:East Fife 2-1 Elgin City
+DESCRIPTION:Copa da Liga escocesa
+LOCATION:Bayview Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:scotleaguecup-20110823-east-fife-dunfermline-athletic-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110823
+DTEND;VALUE=DATE:20110824
+SUMMARY:EAST FIFE | Copa da Liga | Segunda rolda | 🏟️ | Dunfermline At
+ hletic 🇬🇧
+DESCRIPTION:Inicio: 20:45 (Europe/Madrid) · Copa da Liga escocesa\nEstadio
+ : Bayview Stadium\, Methil
+END:VEVENT
+BEGIN:VEVENT
+UID:scotleaguecup-20110823-east-fife-dunfermline-athletic@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20110823T184500Z
+DTEND:20110823T203000Z
+SUMMARY:East Fife 2-1 Dunfermline Athletic
+DESCRIPTION:Copa da Liga escocesa
+LOCATION:Bayview Stadium\, Methil
+END:VEVENT
+BEGIN:VEVENT
+UID:scotleaguecup-20110920-aberdeen-east-fife-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110920
+DTEND;VALUE=DATE:20110921
+SUMMARY:EAST FIFE | Copa da Liga | Terceira rolda | ✈️ | Aberdeen 🇬
+ 🇧
+DESCRIPTION:Inicio: 20:45 (Europe/Madrid) · Copa da Liga escocesa\nEstadio
+ : Pittodrie
+END:VEVENT
+BEGIN:VEVENT
+UID:scotleaguecup-20110920-aberdeen-east-fife@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20110920T184500Z
+DTEND:20110920T203000Z
+SUMMARY:Aberdeen 3-3 East Fife
+DESCRIPTION:Copa da Liga escocesa\nEast Fife won 4–3 on penalties.
+LOCATION:Pittodrie
+END:VEVENT
+BEGIN:VEVENT
+UID:scotleaguecup-20111025-kilmarnock-east-fife-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20111025
+DTEND;VALUE=DATE:20111026
+SUMMARY:EAST FIFE | Copa da Liga | Cuartos de final | ✈️ | Kilmarnock 
+ 🇬🇧
+DESCRIPTION:Inicio: 20:45 (Europe/Madrid) · Copa da Liga escocesa\nEstadio
+ : Rugby Park
+END:VEVENT
+BEGIN:VEVENT
+UID:scotleaguecup-20111025-kilmarnock-east-fife@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20111025T184500Z
+DTEND:20111025T203000Z
+SUMMARY:Kilmarnock 2-0 East Fife
+DESCRIPTION:Copa da Liga escocesa
+LOCATION:Rugby Park
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20111119-east-fife-east-stirlingshire-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20111119
+DTEND;VALUE=DATE:20111120
+SUMMARY:EAST FIFE | Copa de Escocia | Terceira rolda | 🏟️ | East Stirl
+ ingshire 🇬🇧
+DESCRIPTION:Inicio: 16:00 (Europe/Madrid) · Copa de Escocia\nEstadio: Bayv
+ iew Stadium\, Methil
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20111119-east-fife-east-stirlingshire@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20111119T150000Z
+DTEND:20111119T164500Z
+SUMMARY:East Fife 5-0 East Stirlingshire
+DESCRIPTION:Copa de Escocia
+LOCATION:Bayview Stadium\, Methil
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20120107-falkirk-east-fife-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120107
+DTEND;VALUE=DATE:20120108
+SUMMARY:EAST FIFE | Copa de Escocia | Cuarta rolda | ✈️ | Falkirk 🇬
+ 🇧
+DESCRIPTION:Inicio: 16:00 (Europe/Madrid) · Copa de Escocia\nEstadio: Falk
+ irk Stadium\, Falkirk
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20120107-falkirk-east-fife@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20120107T150000Z
+DTEND:20120107T164500Z
+SUMMARY:Falkirk 2-0 East Fife
+DESCRIPTION:Copa de Escocia
+LOCATION:Falkirk Stadium\, Falkirk
+END:VEVENT
+BEGIN:VEVENT
+UID:scotleaguecup-20120807-rangers-east-fife-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120807
+DTEND;VALUE=DATE:20120808
+SUMMARY:EAST FIFE | Copa da Liga | Primeira rolda | ✈️ | Rangers 🇬
+ 🇧
+DESCRIPTION:Inicio: 20:45 (Europe/Madrid) · Copa da Liga escocesa\nEstadio
+ : Ibrox Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:scotleaguecup-20120807-rangers-east-fife@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20120807T184500Z
+DTEND:20120807T203000Z
+SUMMARY:Rangers 4-0 East Fife
+DESCRIPTION:Copa da Liga escocesa
+LOCATION:Ibrox Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20121103-elgin-city-east-fife-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20121103
+DTEND;VALUE=DATE:20121104
+SUMMARY:EAST FIFE | Copa de Escocia | Terceira rolda | ✈️ | Elgin City 
+ 🇬🇧
+DESCRIPTION:Inicio: 16:00 (Europe/Madrid) · Copa de Escocia\nEstadio: Boro
+ ugh Briggs\, Elgin
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20121103-elgin-city-east-fife@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20121103T150000Z
+DTEND:20121103T164500Z
+SUMMARY:Elgin City 5-1 East Fife
+DESCRIPTION:Copa de Escocia
+LOCATION:Borough Briggs\, Elgin
+END:VEVENT
+BEGIN:VEVENT
+UID:scotleaguecup-20130803-east-fife-greenock-morton-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130803
+DTEND;VALUE=DATE:20130804
+SUMMARY:EAST FIFE | Copa da Liga | Primeira rolda | 🏟️ | Greenock Mort
+ on 🇬🇧
+DESCRIPTION:Inicio: 16:00 (Europe/Madrid) · Copa da Liga escocesa\nEstadio
+ : Bayview Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:scotleaguecup-20130803-east-fife-greenock-morton@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130803T140000Z
+DTEND:20130803T154500Z
+SUMMARY:East Fife 2-6 Greenock Morton
+DESCRIPTION:Copa da Liga escocesa
+LOCATION:Bayview Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20131102-forfar-athletic-east-fife-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131102
+DTEND;VALUE=DATE:20131103
+SUMMARY:EAST FIFE | Copa de Escocia | Terceira rolda | ✈️ | Forfar Athl
+ etic 🇬🇧
+DESCRIPTION:Inicio: 16:00 (Europe/Madrid) · Copa de Escocia\nEstadio: Stat
+ ion Park\, Forfar
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20131102-forfar-athletic-east-fife@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20131102T150000Z
+DTEND:20131102T164500Z
+SUMMARY:Forfar Athletic 2-1 East Fife
+DESCRIPTION:Copa de Escocia
+LOCATION:Station Park\, Forfar
+END:VEVENT
+BEGIN:VEVENT
+UID:scotleaguecup-20140802-stranraer-east-fife-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140802
+DTEND;VALUE=DATE:20140803
+SUMMARY:EAST FIFE | Copa da Liga | Primeira rolda | ✈️ | Stranraer 🇬
+ 🇧
+DESCRIPTION:Inicio: 16:00 (Europe/Madrid) · Copa da Liga escocesa\nEstadio
+ : Stair Park\, Stranraer
+END:VEVENT
+BEGIN:VEVENT
+UID:scotleaguecup-20140802-stranraer-east-fife@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140802T140000Z
+DTEND:20140802T154500Z
+SUMMARY:Stranraer 1-0 East Fife
+DESCRIPTION:Copa da Liga escocesa
+LOCATION:Stair Park\, Stranraer
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20141004-east-fife-threave-rovers-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20141004
+DTEND;VALUE=DATE:20141005
+SUMMARY:EAST FIFE | Copa de Escocia | Segunda rolda | 🏟️ | Threave Rov
+ ers 🇬🇧
+DESCRIPTION:Inicio: 16:00 (Europe/Madrid) · Copa de Escocia\nEstadio: Bayv
+ iew Stadium\, Methil
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20141004-east-fife-threave-rovers@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20141004T140000Z
+DTEND:20141004T154500Z
+SUMMARY:East Fife 7-0 Threave Rovers
+DESCRIPTION:Copa de Escocia
+LOCATION:Bayview Stadium\, Methil
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20141101-east-fife-berwick-rangers-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20141101
+DTEND;VALUE=DATE:20141102
+SUMMARY:EAST FIFE | Copa de Escocia | Terceira rolda | 🏟️ | Berwick Ra
+ ngers 🇬🇧
+DESCRIPTION:Inicio: 16:00 (Europe/Madrid) · Copa de Escocia\nEstadio: Bayv
+ iew Stadium\, Methil
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20141101-east-fife-berwick-rangers@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20141101T150000Z
+DTEND:20141101T164500Z
+SUMMARY:East Fife 2-3 Berwick Rangers
+DESCRIPTION:Copa de Escocia
+LOCATION:Bayview Stadium\, Methil
+END:VEVENT
+BEGIN:VEVENT
+UID:scotleaguecup-20150801-east-fife-dumbarton-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150801
+DTEND;VALUE=DATE:20150802
+SUMMARY:EAST FIFE | Copa da Liga | Primeira rolda | 🏟️ | Dumbarton 
+ 🇬🇧
+DESCRIPTION:Inicio: 16:00 (Europe/Madrid) · Copa da Liga escocesa\nEstadio
+ : Bayview Stadium\, Methil
+END:VEVENT
+BEGIN:VEVENT
+UID:scotleaguecup-20150801-east-fife-dumbarton@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150801T140000Z
+DTEND:20150801T154500Z
+SUMMARY:East Fife 1-1 Dumbarton
+DESCRIPTION:Copa da Liga escocesa\nEast Fife won 4–3 on penalties.
+LOCATION:Bayview Stadium\, Methil
+END:VEVENT
+BEGIN:VEVENT
+UID:scotleaguecup-20150825-east-fife-motherwell-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150825
+DTEND;VALUE=DATE:20150826
+SUMMARY:EAST FIFE | Copa da Liga | Segunda rolda | 🏟️ | Motherwell 
+ 🇬🇧
+DESCRIPTION:Inicio: 20:45 (Europe/Madrid) · Copa da Liga escocesa\nEstadio
+ : Bayview Stadium\, Methil
+END:VEVENT
+BEGIN:VEVENT
+UID:scotleaguecup-20150825-east-fife-motherwell@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150825T184500Z
+DTEND:20150825T203000Z
+SUMMARY:East Fife 1-3 Motherwell
+DESCRIPTION:Copa da Liga escocesa
+LOCATION:Bayview Stadium\, Methil
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20151024-east-fife-stirling-albion-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20151024
+DTEND;VALUE=DATE:20151025
+SUMMARY:EAST FIFE | Copa de Escocia | Segunda rolda | 🏟️ | Stirling Al
+ bion 🇬🇧
+DESCRIPTION:Inicio: 16:00 (Europe/Madrid) · Copa de Escocia\nEstadio: Bayv
+ iew Stadium\, Methil
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20151024-east-fife-stirling-albion@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20151024T140000Z
+DTEND:20151024T154500Z
+SUMMARY:East Fife 0-0 Stirling Albion
+DESCRIPTION:Copa de Escocia
+LOCATION:Bayview Stadium\, Methil
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20151103-stirling-albion-east-fife-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20151103
+DTEND;VALUE=DATE:20151104
+SUMMARY:EAST FIFE | Copa de Escocia | Replays | ✈️ | Stirling Albion 
+ 🇬🇧
+DESCRIPTION:Inicio: 20:30 (Europe/Madrid) · Copa de Escocia\nEstadio: Fort
+ hbank Stadium\, Stirling
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20151103-stirling-albion-east-fife@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20151103T193000Z
+DTEND:20151103T211500Z
+SUMMARY:Stirling Albion 1-0 East Fife
+DESCRIPTION:Copa de Escocia
+LOCATION:Forthbank Stadium\, Stirling
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20161129-east-fife-edinburgh-city-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20161129
+DTEND;VALUE=DATE:20161130
+SUMMARY:EAST FIFE | Copa de Escocia | Terceira rolda | 🏟️ | Edinburgh 
+ City 🇬🇧
+DESCRIPTION:Inicio: 20:45 (Europe/Madrid) · Copa de Escocia\nEstadio: Bayv
+ iew Stadium\, Methil
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20161129-east-fife-edinburgh-city@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20161129T194500Z
+DTEND:20161129T213000Z
+SUMMARY:East Fife 1-1 Edinburgh City
+DESCRIPTION:Copa de Escocia
+LOCATION:Bayview Stadium\, Methil
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20161207-edinburgh-city-east-fife-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20161207
+DTEND;VALUE=DATE:20161208
+SUMMARY:EAST FIFE | Copa de Escocia | Replays | ✈️ | Edinburgh City 
+ 🇬🇧
+DESCRIPTION:Inicio: 20:45 (Europe/Madrid) · Copa de Escocia\nEstadio: Mead
+ owbank Stadium\, Edinburgh
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20161207-edinburgh-city-east-fife@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20161207T194500Z
+DTEND:20161207T213000Z
+SUMMARY:Edinburgh City 0-1 East Fife
+DESCRIPTION:Copa de Escocia
+LOCATION:Meadowbank Stadium\, Edinburgh
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20170121-livingston-east-fife-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170121
+DTEND;VALUE=DATE:20170122
+SUMMARY:EAST FIFE | Copa de Escocia | Cuarta rolda | ✈️ | Livingston 
+ 🇬🇧
+DESCRIPTION:Inicio: 16:00 (Europe/Madrid) · Copa de Escocia\nEstadio: Almo
+ ndvale\, Livingston
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20170121-livingston-east-fife@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170121T150000Z
+DTEND:20170121T164500Z
+SUMMARY:Livingston 0-1 East Fife
+DESCRIPTION:Copa de Escocia
+LOCATION:Almondvale\, Livingston
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20170211-east-fife-st-mirren-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170211
+DTEND;VALUE=DATE:20170212
+SUMMARY:EAST FIFE | Copa de Escocia | Quinta rolda | 🏟️ | St Mirren 
+ 🇬🇧
+DESCRIPTION:Inicio: 16:00 (Europe/Madrid) · Copa de Escocia\nEstadio: Bayv
+ iew Stadium\, Methil
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20170211-east-fife-st-mirren@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170211T150000Z
+DTEND:20170211T164500Z
+SUMMARY:East Fife 2-3 St Mirren
+DESCRIPTION:Copa de Escocia
+LOCATION:Bayview Stadium\, Methil
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20171118-clyde-east-fife-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20171118
+DTEND;VALUE=DATE:20171119
+SUMMARY:EAST FIFE | Copa de Escocia | Terceira rolda | ✈️ | Clyde 🇬
+ 🇧
+DESCRIPTION:Inicio: 16:00 (Europe/Madrid) · Copa de Escocia\nEstadio: Broa
+ dwood Stadium\, Cumbernauld
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20171118-clyde-east-fife@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20171118T150000Z
+DTEND:20171118T164500Z
+SUMMARY:Clyde 0-2 East Fife
+DESCRIPTION:Copa de Escocia
+LOCATION:Broadwood Stadium\, Cumbernauld
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20180120-east-fife-brora-rangers-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180120
+DTEND;VALUE=DATE:20180121
+SUMMARY:EAST FIFE | Copa de Escocia | Cuarta rolda | 🏟️ | Brora Ranger
+ s 🇬🇧
+DESCRIPTION:Inicio: 16:00 (Europe/Madrid) · Copa de Escocia\nEstadio: Bayv
+ iew Stadium\, Methil
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20180120-east-fife-brora-rangers@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20180120T150000Z
+DTEND:20180120T164500Z
+SUMMARY:East Fife 0-1 Brora Rangers
+DESCRIPTION:Copa de Escocia
+LOCATION:Bayview Stadium\, Methil
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20181124-berwick-rangers-east-fife-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20181124
+DTEND;VALUE=DATE:20181125
+SUMMARY:EAST FIFE | Copa de Escocia | Terceira rolda | ✈️ | Berwick Ran
+ gers 🇬🇧
+DESCRIPTION:Inicio: 16:00 (Europe/Madrid) · Copa de Escocia\nEstadio: Shie
+ lfield Park\, Berwick-upon-Tweed\, England
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20181124-berwick-rangers-east-fife@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20181124T150000Z
+DTEND:20181124T164500Z
+SUMMARY:Berwick Rangers 1-2 East Fife
+DESCRIPTION:Copa de Escocia
+LOCATION:Shielfield Park\, Berwick-upon-Tweed\, England
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20190119-east-fife-greenock-morton-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190119
+DTEND;VALUE=DATE:20190120
+SUMMARY:EAST FIFE | Copa de Escocia | Cuarta rolda | 🏟️ | Greenock Mor
+ ton 🇬🇧
+DESCRIPTION:Inicio: 16:00 (Europe/Madrid) · Copa de Escocia\nEstadio: Bayv
+ iew Stadium\, Methil
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20190119-east-fife-greenock-morton@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190119T150000Z
+DTEND:20190119T164500Z
+SUMMARY:East Fife 2-1 Greenock Morton
+DESCRIPTION:Copa de Escocia
+LOCATION:Bayview Stadium\, Methil
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20190209-east-fife-partick-thistle-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190209
+DTEND;VALUE=DATE:20190210
+SUMMARY:EAST FIFE | Copa de Escocia | Quinta rolda | 🏟️ | Partick This
+ tle 🇬🇧
+DESCRIPTION:Inicio: 16:00 (Europe/Madrid) · Copa de Escocia\nEstadio: Bayv
+ iew Stadium\, Methil
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20190209-east-fife-partick-thistle@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190209T150000Z
+DTEND:20190209T164500Z
+SUMMARY:East Fife 0-1 Partick Thistle
+DESCRIPTION:Copa de Escocia
+LOCATION:Bayview Stadium\, Methil
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20191123-east-fife-bsc-glasgow-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20191123
+DTEND;VALUE=DATE:20191124
+SUMMARY:EAST FIFE | Copa de Escocia | Terceira rolda | 🏟️ | BSC Glasgo
+ w 🇬🇧
+DESCRIPTION:Inicio: 16:00 (Europe/Madrid) · Copa de Escocia\nEstadio: Bayv
+ iew Stadium\, Methil
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20191123-east-fife-bsc-glasgow@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20191123T150000Z
+DTEND:20191123T164500Z
+SUMMARY:East Fife 3-4 BSC Glasgow
+DESCRIPTION:Copa de Escocia
+LOCATION:Bayview Stadium\, Methil
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20210109-east-fife-tranent-juniors-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210109
+DTEND;VALUE=DATE:20210110
+SUMMARY:EAST FIFE | Copa de Escocia | Segunda rolda | 🏟️ | Tranent Jun
+ iors 🇬🇧
+DESCRIPTION:Inicio: 16:00 (Europe/Madrid) · Copa de Escocia\nEstadio: Bayv
+ iew Stadium\, Methil
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20210109-east-fife-tranent-juniors@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210109T150000Z
+DTEND:20210109T164500Z
+SUMMARY:East Fife 5-1 Tranent Juniors
+DESCRIPTION:Copa de Escocia
+LOCATION:Bayview Stadium\, Methil
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20210403-east-fife-greenock-morton-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210403
+DTEND;VALUE=DATE:20210404
+SUMMARY:EAST FIFE | Copa de Escocia | Terceira rolda | 🏟️ | Greenock M
+ orton 🇬🇧
+DESCRIPTION:Inicio: 16:00 (Europe/Madrid) · Copa de Escocia\nEstadio: Bayv
+ iew Stadium\, Methil
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20210403-east-fife-greenock-morton@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210403T140000Z
+DTEND:20210403T154500Z
+SUMMARY:East Fife 1-2 Greenock Morton
+DESCRIPTION:Copa de Escocia
+LOCATION:Bayview Stadium\, Methil
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20211127-banks-o-dee-east-fife-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20211127
+DTEND;VALUE=DATE:20211128
+SUMMARY:EAST FIFE | Copa de Escocia | Terceira rolda | ✈️ | Banks O' De
+ e 🇬🇧
+DESCRIPTION:Inicio: 16:00 (Europe/Madrid) · Copa de Escocia\nEstadio: Spai
+ n Park\, Aberdeen
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20211127-banks-o-dee-east-fife@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20211127T150000Z
+DTEND:20211127T164500Z
+SUMMARY:Banks O' Dee 2-1 East Fife
+DESCRIPTION:Copa de Escocia
+LOCATION:Spain Park\, Aberdeen
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20221022-stenhousemuir-east-fife-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221022
+DTEND;VALUE=DATE:20221023
+SUMMARY:EAST FIFE | Copa de Escocia | Segunda rolda | ✈️ | Stenhousemui
+ r 🇬🇧
+DESCRIPTION:Inicio: 16:00 (Europe/Madrid) · Copa de Escocia\nEstadio: Ochi
+ lview Park\, Stenhousemuir
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20221022-stenhousemuir-east-fife@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20221022T140000Z
+DTEND:20221022T154500Z
+SUMMARY:Stenhousemuir 2-1 East Fife
+DESCRIPTION:Copa de Escocia
+LOCATION:Ochilview Park\, Stenhousemuir
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20231028-dunbar-united-east-fife-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231028
+DTEND;VALUE=DATE:20231029
+SUMMARY:EAST FIFE | Copa de Escocia | Segunda rolda | ✈️ | Dunbar Unite
+ d 🇬🇧
+DESCRIPTION:Inicio: 16:00 (Europe/Madrid) · Copa de Escocia\nEstadio: New 
+ Countess Park\, Dunbar
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20231028-dunbar-united-east-fife@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20231028T140000Z
+DTEND:20231028T154500Z
+SUMMARY:Dunbar United 1-0 East Fife
+DESCRIPTION:Copa de Escocia
+LOCATION:New Countess Park\, Dunbar
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20241026-east-fife-banks-o-dee-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241026
+DTEND;VALUE=DATE:20241027
+SUMMARY:EAST FIFE | Copa de Escocia | Segunda rolda | 🏟️ | Banks O' De
+ e 🇬🇧
+DESCRIPTION:Inicio: 16:00 (Europe/Madrid) · Copa de Escocia\nEstadio: Bayv
+ iew Stadium\, Methil
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20241026-east-fife-banks-o-dee@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20241026T140000Z
+DTEND:20241026T154500Z
+SUMMARY:East Fife 0-1 Banks O' Dee
+DESCRIPTION:Copa de Escocia
+LOCATION:Bayview Stadium\, Methil
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20251129-east-fife-arbroath-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20251129
+DTEND;VALUE=DATE:20251130
+SUMMARY:EAST FIFE | Copa de Escocia | Terceira rolda | 🏟️ | Arbroath 
+ 🇬🇧
+DESCRIPTION:Inicio: 16:00 (Europe/Madrid) · Copa de Escocia\nEstadio: Bayv
+ iew Stadium\, Methil
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20251129-east-fife-arbroath@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20251129T150000Z
+DTEND:20251129T164500Z
+SUMMARY:East Fife 0-2 Arbroath
+DESCRIPTION:Copa de Escocia
+LOCATION:Bayview Stadium\, Methil
+END:VEVENT
 BEGIN:VEVENT
 UID:scottishcup-20261128-stenhousemuir-east-fife-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
 SUMMARY:EAST FIFE | Copa de Escocia | Terceira rolda | ✈️ | Stenhousemu
@@ -18,7 +665,7 @@ DESCRIPTION:Inicio: 16:00 (Europe/Madrid) · Copa de Escocia\nEstadio: Ochi
 END:VEVENT
 BEGIN:VEVENT
 UID:scottishcup-20261128-stenhousemuir-east-fife@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261128T150000Z
 DTEND:20261128T164500Z
 SUMMARY:Stenhousemuir 2-1 East Fife
@@ -27,7 +674,7 @@ LOCATION:Ochilview Park\, Stenhousemuir
 END:VEVENT
 BEGIN:VEVENT
 UID:scotleague1-20261212-east-kilbride-east-fife-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:EAST FIFE | League One | ✈️ | East Kilbride 🇬🇧
@@ -36,7 +683,7 @@ DESCRIPTION:League One escocesa\nEstadio: K-Park Training Academy\, East Ki
 END:VEVENT
 BEGIN:VEVENT
 UID:scotleague1-20261212-east-kilbride-east-fife@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:East Kilbride 3-0 East Fife
@@ -45,7 +692,7 @@ LOCATION:K-Park Training Academy\, East Kilbride
 END:VEVENT
 BEGIN:VEVENT
 UID:scotleague1-20261219-east-fife-cove-rangers-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:EAST FIFE | League One | 🏟️ | Cove Rangers 🇬🇧
@@ -53,7 +700,7 @@ DESCRIPTION:Hora pendente de confirmación · League One escocesa
 END:VEVENT
 BEGIN:VEVENT
 UID:scotleague1-20261219-east-fife-cove-rangers@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:East Fife - Cove Rangers · TBD
@@ -63,7 +710,7 @@ LOCATION:Bayview Stadium\, Fife
 END:VEVENT
 BEGIN:VEVENT
 UID:scotleague1-20261223-alloa-athletic-east-fife-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
 SUMMARY:EAST FIFE | League One | ✈️ | Alloa Athletic 🇬🇧
@@ -71,7 +718,7 @@ DESCRIPTION:Hora pendente de confirmación · League One escocesa
 END:VEVENT
 BEGIN:VEVENT
 UID:scotleague1-20261223-alloa-athletic-east-fife@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
 SUMMARY:Alloa Athletic - East Fife · TBD
@@ -81,7 +728,7 @@ LOCATION:Recreation Park\, Alloa
 END:VEVENT
 BEGIN:VEVENT
 UID:scotleague1-20270102-east-fife-hamilton-academical-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
 SUMMARY:EAST FIFE | League One | 🏟️ | Hamilton Academical 🇬🇧
@@ -89,7 +736,7 @@ DESCRIPTION:Hora pendente de confirmación · League One escocesa
 END:VEVENT
 BEGIN:VEVENT
 UID:scotleague1-20270102-east-fife-hamilton-academical@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
 SUMMARY:East Fife - Hamilton Academical · TBD
@@ -99,7 +746,7 @@ LOCATION:Bayview Stadium\, Fife
 END:VEVENT
 BEGIN:VEVENT
 UID:scotleague1-20270109-east-fife-montrose-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:EAST FIFE | League One | 🏟️ | Montrose 🇬🇧
@@ -107,7 +754,7 @@ DESCRIPTION:Hora pendente de confirmación · League One escocesa
 END:VEVENT
 BEGIN:VEVENT
 UID:scotleague1-20270109-east-fife-montrose@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:East Fife - Montrose · TBD
@@ -117,7 +764,7 @@ LOCATION:Bayview Stadium\, Fife
 END:VEVENT
 BEGIN:VEVENT
 UID:scotleague1-20270123-peterhead-east-fife-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
 SUMMARY:EAST FIFE | League One | ✈️ | Peterhead 🇬🇧
@@ -125,7 +772,7 @@ DESCRIPTION:Hora pendente de confirmación · League One escocesa
 END:VEVENT
 BEGIN:VEVENT
 UID:scotleague1-20270123-peterhead-east-fife@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
 SUMMARY:Peterhead - East Fife · TBD
@@ -135,7 +782,7 @@ LOCATION:Balmoor Stadium\, Peterhead
 END:VEVENT
 BEGIN:VEVENT
 UID:scotleague1-20270130-east-fife-east-kilbride-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:EAST FIFE | League One | 🏟️ | East Kilbride 🇬🇧
@@ -143,7 +790,7 @@ DESCRIPTION:Hora pendente de confirmación · League One escocesa
 END:VEVENT
 BEGIN:VEVENT
 UID:scotleague1-20270130-east-fife-east-kilbride@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:East Fife - East Kilbride · TBD
@@ -153,7 +800,7 @@ LOCATION:Bayview Stadium\, Fife
 END:VEVENT
 BEGIN:VEVENT
 UID:scotleague1-20270213-airdrieonians-east-fife-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 SUMMARY:EAST FIFE | League One | ✈️ | Airdrieonians 🇬🇧
@@ -161,7 +808,7 @@ DESCRIPTION:Hora pendente de confirmación · League One escocesa
 END:VEVENT
 BEGIN:VEVENT
 UID:scotleague1-20270213-airdrieonians-east-fife@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 SUMMARY:Airdrieonians - East Fife · TBD
@@ -171,7 +818,7 @@ LOCATION:Excelsior Stadium\, North Lanarkshire
 END:VEVENT
 BEGIN:VEVENT
 UID:scotleague1-20270220-east-fife-ross-county-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:EAST FIFE | League One | 🏟️ | Ross County 🇬🇧
@@ -179,7 +826,7 @@ DESCRIPTION:Hora pendente de confirmación · League One escocesa
 END:VEVENT
 BEGIN:VEVENT
 UID:scotleague1-20270220-east-fife-ross-county@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:East Fife - Ross County · TBD
@@ -189,7 +836,7 @@ LOCATION:Bayview Stadium\, Fife
 END:VEVENT
 BEGIN:VEVENT
 UID:scotleague1-20270227-queen-of-the-south-east-fife-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:EAST FIFE | League One | ✈️ | Queen of the South 🇬🇧
@@ -197,7 +844,7 @@ DESCRIPTION:Hora pendente de confirmación · League One escocesa
 END:VEVENT
 BEGIN:VEVENT
 UID:scotleague1-20270227-queen-of-the-south-east-fife@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:Queen of the South - East Fife · TBD
@@ -207,7 +854,7 @@ LOCATION:Palmerston Park\, Dumfries
 END:VEVENT
 BEGIN:VEVENT
 UID:scotleague1-20270306-cove-rangers-east-fife-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20270307
 SUMMARY:EAST FIFE | League One | ✈️ | Cove Rangers 🇬🇧
@@ -215,7 +862,7 @@ DESCRIPTION:Hora pendente de confirmación · League One escocesa
 END:VEVENT
 BEGIN:VEVENT
 UID:scotleague1-20270306-cove-rangers-east-fife@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20270307
 SUMMARY:Cove Rangers - East Fife · TBD
@@ -225,7 +872,7 @@ LOCATION:Allan Park\, Aberdeen\, Aberdeen City
 END:VEVENT
 BEGIN:VEVENT
 UID:scotleague1-20270313-east-fife-alloa-athletic-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
 SUMMARY:EAST FIFE | League One | 🏟️ | Alloa Athletic 🇬🇧
@@ -233,7 +880,7 @@ DESCRIPTION:Hora pendente de confirmación · League One escocesa
 END:VEVENT
 BEGIN:VEVENT
 UID:scotleague1-20270313-east-fife-alloa-athletic@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
 SUMMARY:East Fife - Alloa Athletic · TBD
@@ -243,7 +890,7 @@ LOCATION:Bayview Stadium\, Fife
 END:VEVENT
 BEGIN:VEVENT
 UID:scotleague1-20270320-montrose-east-fife-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 SUMMARY:EAST FIFE | League One | ✈️ | Montrose 🇬🇧
@@ -251,7 +898,7 @@ DESCRIPTION:Hora pendente de confirmación · League One escocesa
 END:VEVENT
 BEGIN:VEVENT
 UID:scotleague1-20270320-montrose-east-fife@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 SUMMARY:Montrose - East Fife · TBD
@@ -261,7 +908,7 @@ LOCATION:Links Park\, Montrose
 END:VEVENT
 BEGIN:VEVENT
 UID:scotleague1-20270327-east-fife-peterhead-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270327
 DTEND;VALUE=DATE:20270328
 SUMMARY:EAST FIFE | League One | 🏟️ | Peterhead 🇬🇧
@@ -269,7 +916,7 @@ DESCRIPTION:Hora pendente de confirmación · League One escocesa
 END:VEVENT
 BEGIN:VEVENT
 UID:scotleague1-20270327-east-fife-peterhead@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270327
 DTEND;VALUE=DATE:20270328
 SUMMARY:East Fife - Peterhead · TBD
@@ -279,7 +926,7 @@ LOCATION:Bayview Stadium\, Fife
 END:VEVENT
 BEGIN:VEVENT
 UID:scotleague1-20270403-east-kilbride-east-fife-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270403
 DTEND;VALUE=DATE:20270404
 SUMMARY:EAST FIFE | League One | ✈️ | East Kilbride 🇬🇧
@@ -287,7 +934,7 @@ DESCRIPTION:Hora pendente de confirmación · League One escocesa
 END:VEVENT
 BEGIN:VEVENT
 UID:scotleague1-20270403-east-kilbride-east-fife@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270403
 DTEND;VALUE=DATE:20270404
 SUMMARY:East Kilbride - East Fife · TBD
@@ -297,7 +944,7 @@ LOCATION:K-Park Training Academy\, East Kilbride
 END:VEVENT
 BEGIN:VEVENT
 UID:scotleague1-20270410-hamilton-academical-east-fife-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
 SUMMARY:EAST FIFE | League One | ✈️ | Hamilton Academical 🇬🇧
@@ -305,7 +952,7 @@ DESCRIPTION:Hora pendente de confirmación · League One escocesa
 END:VEVENT
 BEGIN:VEVENT
 UID:scotleague1-20270410-hamilton-academical-east-fife@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
 SUMMARY:Hamilton Academical - East Fife · TBD
@@ -315,7 +962,7 @@ LOCATION:New Douglas Park\, South Lanarkshire
 END:VEVENT
 BEGIN:VEVENT
 UID:scotleague1-20270417-east-fife-airdrieonians-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270418
 SUMMARY:EAST FIFE | League One | 🏟️ | Airdrieonians 🇬🇧
@@ -323,7 +970,7 @@ DESCRIPTION:Hora pendente de confirmación · League One escocesa
 END:VEVENT
 BEGIN:VEVENT
 UID:scotleague1-20270417-east-fife-airdrieonians@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270418
 SUMMARY:East Fife - Airdrieonians · TBD
@@ -333,7 +980,7 @@ LOCATION:Bayview Stadium\, Fife
 END:VEVENT
 BEGIN:VEVENT
 UID:scotleague1-20270424-east-fife-queen-of-the-south-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270425
 SUMMARY:EAST FIFE | League One | 🏟️ | Queen of the South 🇬🇧
@@ -341,7 +988,7 @@ DESCRIPTION:Hora pendente de confirmación · League One escocesa
 END:VEVENT
 BEGIN:VEVENT
 UID:scotleague1-20270424-east-fife-queen-of-the-south@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270425
 SUMMARY:East Fife - Queen of the South · TBD
@@ -351,7 +998,7 @@ LOCATION:Bayview Stadium\, Fife
 END:VEVENT
 BEGIN:VEVENT
 UID:scotleague1-20270501-ross-county-east-fife-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
 SUMMARY:EAST FIFE | League One | ✈️ | Ross County 🇬🇧
@@ -359,7 +1006,7 @@ DESCRIPTION:Hora pendente de confirmación · League One escocesa
 END:VEVENT
 BEGIN:VEVENT
 UID:scotleague1-20270501-ross-county-east-fife@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
 SUMMARY:Ross County - East Fife · TBD

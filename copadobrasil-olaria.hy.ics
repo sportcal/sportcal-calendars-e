@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Olaria · Կոպա դո Բրազիլ
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:copadobrasil-20250221-olaria-abc-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250221
+DTEND;VALUE=DATE:20250222
+SUMMARY:OLARIA | Կոպա դո Բրազիլ | Առաջին փուլ | 🏟
+ ️ | ABC 🇧🇷
+DESCRIPTION:Սկիզբ: 01:30 (Europe/Madrid) · Կոպա դո Բրազիլ
+ \nՄարզադաշտ: Moça Bonita\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20250221-olaria-abc@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250221T003000Z
+DTEND:20250221T021500Z
+SUMMARY:Olaria 1-0 ABC
+DESCRIPTION:Կոպա դո Բրազիլ
+LOCATION:Moça Bonita\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20250307-olaria-brusque-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250307
+DTEND;VALUE=DATE:20250308
+SUMMARY:OLARIA | Կոպա դո Բրազիլ | Երկրորդ փուլ | 
+ 🏟️ | Brusque 🇧🇷
+DESCRIPTION:Սկիզբ: 01:30 (Europe/Madrid) · Կոպա դո Բրազիլ
+ \nՄարզադաշտ: Luso Brasileiro\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20250307-olaria-brusque@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250307T003000Z
+DTEND:20250307T021500Z
+SUMMARY:Olaria 1-2 Brusque
+DESCRIPTION:Կոպա դո Բրազիլ
+LOCATION:Luso Brasileiro\, Rio de Janeiro
+END:VEVENT
+END:VCALENDAR

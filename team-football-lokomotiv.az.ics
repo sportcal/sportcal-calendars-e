@@ -1,0 +1,65 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Lokomotiv · Totes les competicions
+X-WR-CALDESC:Totes les competicions: Armenian Cup\, Estonian Cup.
+X-SPORTCAL-COMBINED:armeniancup,estoniancup
+BEGIN:VEVENT
+UID:estoniancup-20140416-lokomotiv-emmaste-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140416
+DTEND;VALUE=DATE:20140417
+SUMMARY:LOKOMOTIV | Estoniya Kuboku | 1/4 final | 🏟️ | Emmaste 🇪
+ 🇪
+DESCRIPTION:Estoniya Kuboku\nStadion: Jõhvi linnastaadion\, Jõhvi
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20140416-lokomotiv-emmaste@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140416
+DTEND;VALUE=DATE:20140417
+SUMMARY:Lokomotiv 0-1 Emmaste
+DESCRIPTION:Estoniya Kuboku
+LOCATION:Jõhvi linnastaadion\, Jõhvi
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20180919-lokomotiv-ararat-yerevan-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180919
+DTEND;VALUE=DATE:20180920
+SUMMARY:LOKOMOTIV | Ermənistan Kuboku | Birinci mərhələ | 🏟️ | Ara
+ rat Yerevan 🇦🇲
+DESCRIPTION:Başlanğıc: 13:00 (Europe/Madrid) · Ermənistan Kuboku\nStad
+ ion: Mika Stadium\, Yerevan
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20180919-lokomotiv-ararat-yerevan@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20180919T110000Z
+DTEND:20180919T124500Z
+SUMMARY:Lokomotiv 1-1 Ararat Yerevan
+DESCRIPTION:Ermənistan Kuboku
+LOCATION:Mika Stadium\, Yerevan
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20181003-ararat-yerevan-lokomotiv-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20181003
+DTEND;VALUE=DATE:20181004
+SUMMARY:LOKOMOTIV | Ermənistan Kuboku | Birinci mərhələ | ✈️ | Arar
+ at Yerevan 🇦🇲
+DESCRIPTION:Başlanğıc: 12:00 (Europe/Madrid) · Ermənistan Kuboku\nStad
+ ion: Alashkert Stadium\, Yerevan
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20181003-ararat-yerevan-lokomotiv@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20181003T100000Z
+DTEND:20181003T114500Z
+SUMMARY:Ararat Yerevan 3-1 Lokomotiv
+DESCRIPTION:Ermənistan Kuboku
+LOCATION:Alashkert Stadium\, Yerevan
+END:VEVENT
+END:VCALENDAR
