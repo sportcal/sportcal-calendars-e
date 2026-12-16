@@ -4,11 +4,14 @@ PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:CF La Nucía · Totes les competicions
-X-WR-CALDESC:Totes les competicions: Copa del Rey\, Segunda Federación.
-X-SPORTCAL-COMBINED:copadelrey,segundafederacion-g3
+X-WR-CALDESC:Totes les competicions: Copa del Rey\, Primera Federación\, S
+ egunda Federación\, Segunda Federación\, Segunda Federación\, Segunda F
+ ederación.
+X-SPORTCAL-COMBINED:copadelrey,primerafederaciong2,segundafederacion-g2,seg
+ undafederacion-g3,segundafederacion-g4,segundafederacion-g5
 BEGIN:VEVENT
 UID:copadelrey-20200108-merida-la-nucia-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20200108
 DTEND;VALUE=DATE:20200109
 SUMMARY:LA NUCÍA | Errege Kopa | Lehen kanporaketa | ✈️ | Mérida 🇪
@@ -18,7 +21,7 @@ DESCRIPTION:Hasiera: 20:30 (Europe/Madrid) · Errege Kopa\nEstadioa: Romano
 END:VEVENT
 BEGIN:VEVENT
 UID:copadelrey-20200108-merida-la-nucia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART:20200108T193000Z
 DTEND:20200108T211500Z
 SUMMARY:Mérida 2-2 La Nucía
@@ -27,7 +30,7 @@ LOCATION:Romano\, Mérida
 END:VEVENT
 BEGIN:VEVENT
 UID:copadelrey-20201216-calahorra-la-nucia-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20201216
 DTEND;VALUE=DATE:20201217
 SUMMARY:LA NUCÍA | Errege Kopa | Lehen kanporaketa | ✈️ | Calahorra 
@@ -37,7 +40,7 @@ DESCRIPTION:Hasiera: 20:30 (Europe/Madrid) · Errege Kopa\nEstadioa: La Pla
 END:VEVENT
 BEGIN:VEVENT
 UID:copadelrey-20201216-calahorra-la-nucia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART:20201216T193000Z
 DTEND:20201216T211500Z
 SUMMARY:Calahorra 0-1 La Nucía
@@ -46,7 +49,7 @@ LOCATION:La Planilla\, Calahorra
 END:VEVENT
 BEGIN:VEVENT
 UID:copadelrey-20210106-la-nucia-elche-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20210106
 DTEND;VALUE=DATE:20210107
 SUMMARY:LA NUCÍA | Errege Kopa | Bigarren kanporaketa | 🏟️ | Elche CF
@@ -56,7 +59,7 @@ DESCRIPTION:Hasiera: 12:00 (Europe/Madrid) · Errege Kopa\nEstadioa: Camilo
 END:VEVENT
 BEGIN:VEVENT
 UID:copadelrey-20210106-la-nucia-elche@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART:20210106T110000Z
 DTEND:20210106T124500Z
 SUMMARY:La Nucía 0-1 Elche CF
@@ -64,8 +67,868 @@ DESCRIPTION:Errege Kopa
 LOCATION:Camilo Cano\, La Nucía
 END:VEVENT
 BEGIN:VEVENT
+UID:segundafederacion-g5-20210905-cf-la-nucia-racing-cartagena-mar-menor-fc
+ -dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20210905
+DTEND;VALUE=DATE:20210906
+SUMMARY:LA NUCÍA | Segunda Federación · Grup 5 | J1 | 🏟️ | Racing C
+ artagena Mar Menor FC 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 5
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g5-20210905-cf-la-nucia-racing-cartagena-mar-menor-fc
+ @sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20210905
+DTEND;VALUE=DATE:20210906
+SUMMARY:CF La Nucía 1-0 Racing Cartagena Mar Menor FC
+DESCRIPTION:Segunda Federación · Grup 5
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g5-20210912-ud-alzira-cf-la-nucia-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20210912
+DTEND;VALUE=DATE:20210913
+SUMMARY:LA NUCÍA | Segunda Federación · Grup 5 | J2 | ✈️ | UD Alzira
+  🇪🇸
+DESCRIPTION:Segunda Federación · Grup 5
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g5-20210912-ud-alzira-cf-la-nucia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20210912
+DTEND;VALUE=DATE:20210913
+SUMMARY:UD Alzira 2-2 CF La Nucía
+DESCRIPTION:Segunda Federación · Grup 5
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g5-20210919-cf-la-nucia-ud-socuellamos-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20210919
+DTEND;VALUE=DATE:20210920
+SUMMARY:LA NUCÍA | Segunda Federación · Grup 5 | J3 | 🏟️ | UD Socu
+ éllamos 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 5
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g5-20210919-cf-la-nucia-ud-socuellamos@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20210919
+DTEND;VALUE=DATE:20210920
+SUMMARY:CF La Nucía 0-0 UD Socuéllamos
+DESCRIPTION:Segunda Federación · Grup 5
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g5-20210926-atletico-pulpileno-cf-la-nucia-dia@sportc
+ al
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20210926
+DTEND;VALUE=DATE:20210927
+SUMMARY:LA NUCÍA | Segunda Federación · Grup 5 | J4 | ✈️ | Atlético
+  Pulpileño 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 5
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g5-20210926-atletico-pulpileno-cf-la-nucia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20210926
+DTEND;VALUE=DATE:20210927
+SUMMARY:Atlético Pulpileño 1-4 CF La Nucía
+DESCRIPTION:Segunda Federación · Grup 5
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g5-20211003-cf-la-nucia-atletico-levante-ud-dia@sport
+ cal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20211003
+DTEND;VALUE=DATE:20211004
+SUMMARY:LA NUCÍA | Segunda Federación · Grup 5 | J5 | 🏟️ | Atlétic
+ o Levante UD 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 5
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g5-20211003-cf-la-nucia-atletico-levante-ud@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20211003
+DTEND;VALUE=DATE:20211004
+SUMMARY:CF La Nucía 1-0 Atlético Levante UD
+DESCRIPTION:Segunda Federación · Grup 5
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g5-20211010-cd-el-ejido-2012-cf-la-nucia-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20211010
+DTEND;VALUE=DATE:20211011
+SUMMARY:LA NUCÍA | Segunda Federación · Grup 5 | J6 | ✈️ | CD El Eji
+ do 2012 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 5
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g5-20211010-cd-el-ejido-2012-cf-la-nucia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20211010
+DTEND;VALUE=DATE:20211011
+SUMMARY:CD El Ejido 2012 0-2 CF La Nucía
+DESCRIPTION:Segunda Federación · Grup 5
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g5-20211017-calvo-sotelo-puertollano-cf-cf-la-nucia-d
+ ia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20211017
+DTEND;VALUE=DATE:20211018
+SUMMARY:LA NUCÍA | Segunda Federación · Grup 5 | J7 | ✈️ | Calvo Sot
+ elo Puertollano CF 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 5
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g5-20211017-calvo-sotelo-puertollano-cf-cf-la-nucia@s
+ portcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20211017
+DTEND;VALUE=DATE:20211018
+SUMMARY:Calvo Sotelo Puertollano CF 1-2 CF La Nucía
+DESCRIPTION:Segunda Federación · Grup 5
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g5-20211024-cf-la-nucia-cd-eldense-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20211024
+DTEND;VALUE=DATE:20211025
+SUMMARY:LA NUCÍA | Segunda Federación · Grup 5 | J8 | 🏟️ | CD Elden
+ se 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 5
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g5-20211024-cf-la-nucia-cd-eldense@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20211024
+DTEND;VALUE=DATE:20211025
+SUMMARY:CF La Nucía 1-0 CD Eldense
+DESCRIPTION:Segunda Federación · Grup 5
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g5-20211031-hercules-cf-cf-la-nucia-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20211031
+DTEND;VALUE=DATE:20211101
+SUMMARY:LA NUCÍA | Segunda Federación · Grup 5 | J9 | ✈️ | Hércules
+  CF 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 5
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g5-20211031-hercules-cf-cf-la-nucia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20211031
+DTEND;VALUE=DATE:20211101
+SUMMARY:Hércules CF 0-0 CF La Nucía
+DESCRIPTION:Segunda Federación · Grup 5
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g5-20211107-cf-la-nucia-real-murcia-cf-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20211107
+DTEND;VALUE=DATE:20211108
+SUMMARY:LA NUCÍA | Segunda Federación · Grup 5 | J10 | 🏟️ | Real Mu
+ rcia CF 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 5
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g5-20211107-cf-la-nucia-real-murcia-cf@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20211107
+DTEND;VALUE=DATE:20211108
+SUMMARY:CF La Nucía 1-2 Real Murcia CF
+DESCRIPTION:Segunda Federación · Grup 5
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g5-20211114-ud-melilla-cf-la-nucia-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20211114
+DTEND;VALUE=DATE:20211115
+SUMMARY:LA NUCÍA | Segunda Federación · Grup 5 | J11 | ✈️ | UD Melil
+ la 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 5
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g5-20211114-ud-melilla-cf-la-nucia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20211114
+DTEND;VALUE=DATE:20211115
+SUMMARY:UD Melilla 1-0 CF La Nucía
+DESCRIPTION:Segunda Federación · Grup 5
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g5-20211121-cf-la-nucia-aguilas-fc-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20211121
+DTEND;VALUE=DATE:20211122
+SUMMARY:LA NUCÍA | Segunda Federación · Grup 5 | J12 | 🏟️ | Águila
+ s FC 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 5
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g5-20211121-cf-la-nucia-aguilas-fc@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20211121
+DTEND;VALUE=DATE:20211122
+SUMMARY:CF La Nucía 0-0 Águilas FC
+DESCRIPTION:Segunda Federación · Grup 5
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g5-20211127-atletico-mancha-real-cf-la-nucia-dia@spor
+ tcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20211127
+DTEND;VALUE=DATE:20211128
+SUMMARY:LA NUCÍA | Segunda Federación · Grup 5 | J13 | ✈️ | Atlétic
+ o Mancha Real 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 5
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g5-20211127-atletico-mancha-real-cf-la-nucia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20211127
+DTEND;VALUE=DATE:20211128
+SUMMARY:Atlético Mancha Real 0-3 CF La Nucía
+DESCRIPTION:Segunda Federación · Grup 5
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g5-20211205-cf-la-nucia-cd-toledo-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20211205
+DTEND;VALUE=DATE:20211206
+SUMMARY:LA NUCÍA | Segunda Federación · Grup 5 | J14 | 🏟️ | CD Tole
+ do 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 5
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g5-20211205-cf-la-nucia-cd-toledo@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20211205
+DTEND;VALUE=DATE:20211206
+SUMMARY:CF La Nucía 2-0 CD Toledo
+DESCRIPTION:Segunda Federación · Grup 5
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g5-20211212-cd-marchamalo-cf-la-nucia-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20211212
+DTEND;VALUE=DATE:20211213
+SUMMARY:LA NUCÍA | Segunda Federación · Grup 5 | J15 | ✈️ | CD March
+ amalo 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 5
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g5-20211212-cd-marchamalo-cf-la-nucia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20211212
+DTEND;VALUE=DATE:20211213
+SUMMARY:CD Marchamalo 0-3 CF La Nucía
+DESCRIPTION:Segunda Federación · Grup 5
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g5-20211219-cf-la-nucia-recreativo-granada-dia@sportc
+ al
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20211219
+DTEND;VALUE=DATE:20211220
+SUMMARY:LA NUCÍA | Segunda Federación · Grup 5 | J16 | 🏟️ | Recreat
+ ivo Granada 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 5
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g5-20211219-cf-la-nucia-recreativo-granada@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20211219
+DTEND;VALUE=DATE:20211220
+SUMMARY:CF La Nucía 0-0 Recreativo Granada
+DESCRIPTION:Segunda Federación · Grup 5
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g5-20220109-cf-intercity-cf-la-nucia-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20220109
+DTEND;VALUE=DATE:20220110
+SUMMARY:LA NUCÍA | Segunda Federación · Grup 5 | J17 | ✈️ | CF Inter
+ city 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 5
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g5-20220109-cf-intercity-cf-la-nucia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20220109
+DTEND;VALUE=DATE:20220110
+SUMMARY:CF Intercity 1-1 CF La Nucía
+DESCRIPTION:Segunda Federación · Grup 5
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g5-20220123-racing-cartagena-mar-menor-fc-cf-la-nucia
+ -dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20220123
+DTEND;VALUE=DATE:20220124
+SUMMARY:LA NUCÍA | Segunda Federación · Grup 5 | J18 | ✈️ | Racing C
+ artagena Mar Menor FC 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 5
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g5-20220123-racing-cartagena-mar-menor-fc-cf-la-nucia
+ @sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20220123
+DTEND;VALUE=DATE:20220124
+SUMMARY:Racing Cartagena Mar Menor FC 0-0 CF La Nucía
+DESCRIPTION:Segunda Federación · Grup 5
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g5-20220130-cf-la-nucia-ud-alzira-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20220130
+DTEND;VALUE=DATE:20220131
+SUMMARY:LA NUCÍA | Segunda Federación · Grup 5 | J19 | 🏟️ | UD Alzi
+ ra 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 5
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g5-20220130-cf-la-nucia-ud-alzira@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20220130
+DTEND;VALUE=DATE:20220131
+SUMMARY:CF La Nucía 2-0 UD Alzira
+DESCRIPTION:Segunda Federación · Grup 5
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g5-20220206-ud-socuellamos-cf-la-nucia-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20220206
+DTEND;VALUE=DATE:20220207
+SUMMARY:LA NUCÍA | Segunda Federación · Grup 5 | J20 | ✈️ | UD Socu
+ éllamos 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 5
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g5-20220206-ud-socuellamos-cf-la-nucia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20220206
+DTEND;VALUE=DATE:20220207
+SUMMARY:UD Socuéllamos 1-0 CF La Nucía
+DESCRIPTION:Segunda Federación · Grup 5
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g5-20220213-cf-la-nucia-atletico-pulpileno-dia@sportc
+ al
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20220213
+DTEND;VALUE=DATE:20220214
+SUMMARY:LA NUCÍA | Segunda Federación · Grup 5 | J21 | 🏟️ | Atléti
+ co Pulpileño 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 5
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g5-20220213-cf-la-nucia-atletico-pulpileno@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20220213
+DTEND;VALUE=DATE:20220214
+SUMMARY:CF La Nucía 2-0 Atlético Pulpileño
+DESCRIPTION:Segunda Federación · Grup 5
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g5-20220219-atletico-levante-ud-cf-la-nucia-dia@sport
+ cal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20220219
+DTEND;VALUE=DATE:20220220
+SUMMARY:LA NUCÍA | Segunda Federación · Grup 5 | J22 | ✈️ | Atlétic
+ o Levante UD 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 5
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g5-20220219-atletico-levante-ud-cf-la-nucia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20220219
+DTEND;VALUE=DATE:20220220
+SUMMARY:Atlético Levante UD 0-1 CF La Nucía
+DESCRIPTION:Segunda Federación · Grup 5
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g5-20220227-cf-la-nucia-cd-el-ejido-2012-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20220227
+DTEND;VALUE=DATE:20220228
+SUMMARY:LA NUCÍA | Segunda Federación · Grup 5 | J23 | 🏟️ | CD El E
+ jido 2012 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 5
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g5-20220227-cf-la-nucia-cd-el-ejido-2012@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20220227
+DTEND;VALUE=DATE:20220228
+SUMMARY:CF La Nucía 0-1 CD El Ejido 2012
+DESCRIPTION:Segunda Federación · Grup 5
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g5-20220306-cf-la-nucia-calvo-sotelo-puertollano-cf-d
+ ia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20220306
+DTEND;VALUE=DATE:20220307
+SUMMARY:LA NUCÍA | Segunda Federación · Grup 5 | J24 | 🏟️ | Calvo S
+ otelo Puertollano CF 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 5
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g5-20220306-cf-la-nucia-calvo-sotelo-puertollano-cf@s
+ portcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20220306
+DTEND;VALUE=DATE:20220307
+SUMMARY:CF La Nucía 3-2 Calvo Sotelo Puertollano CF
+DESCRIPTION:Segunda Federación · Grup 5
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g5-20220313-cd-eldense-cf-la-nucia-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20220313
+DTEND;VALUE=DATE:20220314
+SUMMARY:LA NUCÍA | Segunda Federación · Grup 5 | J25 | ✈️ | CD Elden
+ se 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 5
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g5-20220313-cd-eldense-cf-la-nucia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20220313
+DTEND;VALUE=DATE:20220314
+SUMMARY:CD Eldense 1-1 CF La Nucía
+DESCRIPTION:Segunda Federación · Grup 5
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g5-20220320-cf-la-nucia-hercules-cf-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20220320
+DTEND;VALUE=DATE:20220321
+SUMMARY:LA NUCÍA | Segunda Federación · Grup 5 | J26 | 🏟️ | Hércul
+ es CF 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 5
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g5-20220320-cf-la-nucia-hercules-cf@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20220320
+DTEND;VALUE=DATE:20220321
+SUMMARY:CF La Nucía 1-0 Hércules CF
+DESCRIPTION:Segunda Federación · Grup 5
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g5-20220327-real-murcia-cf-cf-la-nucia-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20220327
+DTEND;VALUE=DATE:20220328
+SUMMARY:LA NUCÍA | Segunda Federación · Grup 5 | J27 | ✈️ | Real Mur
+ cia CF 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 5
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g5-20220327-real-murcia-cf-cf-la-nucia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20220327
+DTEND;VALUE=DATE:20220328
+SUMMARY:Real Murcia CF 1-2 CF La Nucía
+DESCRIPTION:Segunda Federación · Grup 5
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g5-20220403-cf-la-nucia-ud-melilla-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20220403
+DTEND;VALUE=DATE:20220404
+SUMMARY:LA NUCÍA | Segunda Federación · Grup 5 | J28 | 🏟️ | UD Meli
+ lla 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 5
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g5-20220403-cf-la-nucia-ud-melilla@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20220403
+DTEND;VALUE=DATE:20220404
+SUMMARY:CF La Nucía 2-0 UD Melilla
+DESCRIPTION:Segunda Federación · Grup 5
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g5-20220410-aguilas-fc-cf-la-nucia-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20220410
+DTEND;VALUE=DATE:20220411
+SUMMARY:LA NUCÍA | Segunda Federación · Grup 5 | J29 | ✈️ | Águilas
+  FC 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 5
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g5-20220410-aguilas-fc-cf-la-nucia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20220410
+DTEND;VALUE=DATE:20220411
+SUMMARY:Águilas FC 2-0 CF La Nucía
+DESCRIPTION:Segunda Federación · Grup 5
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g5-20220417-cf-la-nucia-atletico-mancha-real-dia@spor
+ tcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20220417
+DTEND;VALUE=DATE:20220418
+SUMMARY:LA NUCÍA | Segunda Federación · Grup 5 | J30 | 🏟️ | Atléti
+ co Mancha Real 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 5
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g5-20220417-cf-la-nucia-atletico-mancha-real@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20220417
+DTEND;VALUE=DATE:20220418
+SUMMARY:CF La Nucía 1-1 Atlético Mancha Real
+DESCRIPTION:Segunda Federación · Grup 5
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g5-20220424-cd-toledo-cf-la-nucia-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20220424
+DTEND;VALUE=DATE:20220425
+SUMMARY:LA NUCÍA | Segunda Federación · Grup 5 | J31 | ✈️ | CD Toled
+ o 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 5
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g5-20220424-cd-toledo-cf-la-nucia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20220424
+DTEND;VALUE=DATE:20220425
+SUMMARY:CD Toledo 0-1 CF La Nucía
+DESCRIPTION:Segunda Federación · Grup 5
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g5-20220501-cf-la-nucia-cd-marchamalo-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20220501
+DTEND;VALUE=DATE:20220502
+SUMMARY:LA NUCÍA | Segunda Federación · Grup 5 | J32 | 🏟️ | CD Marc
+ hamalo 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 5
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g5-20220501-cf-la-nucia-cd-marchamalo@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20220501
+DTEND;VALUE=DATE:20220502
+SUMMARY:CF La Nucía 2-0 CD Marchamalo
+DESCRIPTION:Segunda Federación · Grup 5
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g5-20220508-recreativo-granada-cf-la-nucia-dia@sportc
+ al
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20220508
+DTEND;VALUE=DATE:20220509
+SUMMARY:LA NUCÍA | Segunda Federación · Grup 5 | J33 | ✈️ | Recreati
+ vo Granada 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 5
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g5-20220508-recreativo-granada-cf-la-nucia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20220508
+DTEND;VALUE=DATE:20220509
+SUMMARY:Recreativo Granada 1-0 CF La Nucía
+DESCRIPTION:Segunda Federación · Grup 5
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g5-20220515-cf-la-nucia-cf-intercity-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20220515
+DTEND;VALUE=DATE:20220516
+SUMMARY:LA NUCÍA | Segunda Federación · Grup 5 | J34 | 🏟️ | CF Inte
+ rcity 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 5
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g5-20220515-cf-la-nucia-cf-intercity@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20220515
+DTEND;VALUE=DATE:20220516
+SUMMARY:CF La Nucía 0-0 CF Intercity
+DESCRIPTION:Segunda Federación · Grup 5
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g4-20220521-cf-la-nucia-cd-coria-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20220521
+DTEND;VALUE=DATE:20220522
+SUMMARY:LA NUCÍA | Segunda Federación · Grup 4 | Play-offak - Finalaurre
+ koak | 🏟️ | CD Coria 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 4\nEstadioa: Estadio Municipal Guil
+ lermo Amor\, Benidorm
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g4-20220521-cf-la-nucia-cd-coria@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20220521
+DTEND;VALUE=DATE:20220522
+SUMMARY:CF La Nucía 2-0 CD Coria
+DESCRIPTION:Segunda Federación · Grup 4
+LOCATION:Estadio Municipal Guillermo Amor\, Benidorm
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g5-20220521-cf-la-nucia-cd-coria-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20220521
+DTEND;VALUE=DATE:20220522
+SUMMARY:LA NUCÍA | Segunda Federación · Grup 5 | Play-offak - Finalaurre
+ koak | 🏟️ | CD Coria 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 5\nEstadioa: Estadio Municipal Guil
+ lermo Amor\, Benidorm
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g5-20220521-cf-la-nucia-cd-coria@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20220521
+DTEND;VALUE=DATE:20220522
+SUMMARY:CF La Nucía 2-0 CD Coria
+DESCRIPTION:Segunda Federación · Grup 5
+LOCATION:Estadio Municipal Guillermo Amor\, Benidorm
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g2-20220528-cf-la-nucia-arenas-de-getxo-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20220528
+DTEND;VALUE=DATE:20220529
+SUMMARY:LA NUCÍA | Segunda Federación · Grup 2 | Play-offak - Finala | 
+ 🏟️ | Arenas de Getxo 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 2\nEstadioa: Estadio Olímpico Cami
+ lo Cano\, La Nucía
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g2-20220528-cf-la-nucia-arenas-de-getxo@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20220528
+DTEND;VALUE=DATE:20220529
+SUMMARY:CF La Nucía 2-1 Arenas de Getxo
+DESCRIPTION:Segunda Federación · Grup 2
+LOCATION:Estadio Olímpico Camilo Cano\, La Nucía
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g5-20220528-cf-la-nucia-arenas-de-getxo-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20220528
+DTEND;VALUE=DATE:20220529
+SUMMARY:LA NUCÍA | Segunda Federación · Grup 5 | Play-offak - Finala | 
+ 🏟️ | Arenas de Getxo 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 5\nEstadioa: Estadio Olímpico Cami
+ lo Cano\, La Nucía
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g5-20220528-cf-la-nucia-arenas-de-getxo@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20220528
+DTEND;VALUE=DATE:20220529
+SUMMARY:CF La Nucía 2-1 Arenas de Getxo
+DESCRIPTION:Segunda Federación · Grup 5
+LOCATION:Estadio Olímpico Camilo Cano\, La Nucía
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20220828-athletic-club-b-cf-la-nucia-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20220828
+DTEND;VALUE=DATE:20220829
+SUMMARY:LA NUCÍA | Primera Federación · Grup 2 | J1 | ✈️ | Athletic 
+ Club B 🇪🇸
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20220828-athletic-club-b-cf-la-nucia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20220828
+DTEND;VALUE=DATE:20220829
+SUMMARY:Athletic Club B 1-2 CF La Nucía
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20220903-cf-la-nucia-gimnastic-de-tarragona-dia@spo
+ rtcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20220903
+DTEND;VALUE=DATE:20220904
+SUMMARY:LA NUCÍA | Primera Federación · Grup 2 | J2 | 🏟️ | Gimnàst
+ ic de Tarragona 🇪🇸
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20220903-cf-la-nucia-gimnastic-de-tarragona@sportca
+ l
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20220903
+DTEND;VALUE=DATE:20220904
+SUMMARY:CF La Nucía 1-1 Gimnàstic de Tarragona
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20220911-sd-logrones-cf-la-nucia-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20220911
+DTEND;VALUE=DATE:20220912
+SUMMARY:LA NUCÍA | Primera Federación · Grup 2 | J3 | ✈️ | SD Logro
+ ñés 🇪🇸
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20220911-sd-logrones-cf-la-nucia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20220911
+DTEND;VALUE=DATE:20220912
+SUMMARY:SD Logroñés 3-2 CF La Nucía
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20220917-cf-la-nucia-ca-osasuna-b-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20220917
+DTEND;VALUE=DATE:20220918
+SUMMARY:LA NUCÍA | Primera Federación · Grup 2 | J4 | 🏟️ | CA Osasu
+ na B 🇪🇸
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20220917-cf-la-nucia-ca-osasuna-b@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20220917
+DTEND;VALUE=DATE:20220918
+SUMMARY:CF La Nucía 0-0 CA Osasuna B
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20220925-cd-numancia-cf-la-nucia-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20220925
+DTEND;VALUE=DATE:20220926
+SUMMARY:LA NUCÍA | Primera Federación · Grup 2 | J5 | ✈️ | CD Numanc
+ ia 🇪🇸
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20220925-cd-numancia-cf-la-nucia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20220925
+DTEND;VALUE=DATE:20220926
+SUMMARY:CD Numancia 2-0 CF La Nucía
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20221002-cf-la-nucia-real-union-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20221002
+DTEND;VALUE=DATE:20221003
+SUMMARY:LA NUCÍA | Primera Federación · Grup 2 | J6 | 🏟️ | Real Uni
+ ón 🇪🇸
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20221002-cf-la-nucia-real-union@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20221002
+DTEND;VALUE=DATE:20221003
+SUMMARY:CF La Nucía 1-1 Real Unión
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20221008-cd-castellon-cf-la-nucia-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20221008
+DTEND;VALUE=DATE:20221009
+SUMMARY:LA NUCÍA | Primera Federación · Grup 2 | J7 | ✈️ | CD Castel
+ lón 🇪🇸
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20221008-cd-castellon-cf-la-nucia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20221008
+DTEND;VALUE=DATE:20221009
+SUMMARY:CD Castellón 4-1 CF La Nucía
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20221016-cf-la-nucia-cd-atletico-baleares-dia@sport
+ cal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20221016
+DTEND;VALUE=DATE:20221017
+SUMMARY:LA NUCÍA | Primera Federación · Grup 2 | J8 | 🏟️ | CD Atlé
+ tico Baleares 🇪🇸
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20221016-cf-la-nucia-cd-atletico-baleares@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20221016
+DTEND;VALUE=DATE:20221017
+SUMMARY:CF La Nucía 1-1 CD Atlético Baleares
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20221023-ue-cornella-cf-la-nucia-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20221023
+DTEND;VALUE=DATE:20221024
+SUMMARY:LA NUCÍA | Primera Federación · Grup 2 | J9 | ✈️ | UE Cornel
+ là 🇪🇸
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20221023-ue-cornella-cf-la-nucia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20221023
+DTEND;VALUE=DATE:20221024
+SUMMARY:UE Cornellà 0-0 CF La Nucía
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20221030-cf-la-nucia-sabadell-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20221030
+DTEND;VALUE=DATE:20221031
+SUMMARY:LA NUCÍA | Primera Federación · Grup 2 | J10 | 🏟️ | Sabadel
+ l 🇪🇸
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20221030-cf-la-nucia-sabadell@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20221030
+DTEND;VALUE=DATE:20221031
+SUMMARY:CF La Nucía 1-0 Sabadell
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20221106-cf-la-nucia-real-murcia-cf-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20221106
+DTEND;VALUE=DATE:20221107
+SUMMARY:LA NUCÍA | Primera Federación · Grup 2 | J11 | 🏟️ | Real Mu
+ rcia CF 🇪🇸
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20221106-cf-la-nucia-real-murcia-cf@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20221106
+DTEND;VALUE=DATE:20221107
+SUMMARY:CF La Nucía 0-0 Real Murcia CF
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
 UID:copadelrey-20221113-hercules-la-nucia-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20221113
 DTEND;VALUE=DATE:20221114
 SUMMARY:LA NUCÍA | Errege Kopa | Lehen kanporaketa | ✈️ | Hércules 
@@ -75,7 +938,7 @@ DESCRIPTION:Hasiera: 12:00 (Europe/Madrid) · Errege Kopa\nEstadioa: José
 END:VEVENT
 BEGIN:VEVENT
 UID:copadelrey-20221113-hercules-la-nucia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART:20221113T110000Z
 DTEND:20221113T124500Z
 SUMMARY:Hércules 2-4 La Nucía
@@ -83,8 +946,110 @@ DESCRIPTION:Errege Kopa
 LOCATION:José Rico Pérez\, Alicante
 END:VEVENT
 BEGIN:VEVENT
+UID:primerafederaciong2-20221120-sd-amorebieta-cf-la-nucia-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20221120
+DTEND;VALUE=DATE:20221121
+SUMMARY:LA NUCÍA | Primera Federación · Grup 2 | J12 | ✈️ | SD Amore
+ bieta 🇪🇸
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20221120-sd-amorebieta-cf-la-nucia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20221120
+DTEND;VALUE=DATE:20221121
+SUMMARY:SD Amorebieta 2-0 CF La Nucía
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20221127-cf-la-nucia-cd-eldense-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20221127
+DTEND;VALUE=DATE:20221128
+SUMMARY:LA NUCÍA | Primera Federación · Grup 2 | J13 | 🏟️ | CD Elde
+ nse 🇪🇸
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20221127-cf-la-nucia-cd-eldense@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20221127
+DTEND;VALUE=DATE:20221128
+SUMMARY:CF La Nucía 1-0 CD Eldense
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20221203-cd-calahorra-cf-la-nucia-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20221203
+DTEND;VALUE=DATE:20221204
+SUMMARY:LA NUCÍA | Primera Federación · Grup 2 | J14 | ✈️ | CD Calah
+ orra 🇪🇸
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20221203-cd-calahorra-cf-la-nucia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20221203
+DTEND;VALUE=DATE:20221204
+SUMMARY:CD Calahorra 1-3 CF La Nucía
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20221206-cf-la-nucia-cf-intercity-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20221206
+DTEND;VALUE=DATE:20221207
+SUMMARY:LA NUCÍA | Primera Federación · Grup 2 | J15 | 🏟️ | CF Inte
+ rcity 🇪🇸
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20221206-cf-la-nucia-cf-intercity@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20221206
+DTEND;VALUE=DATE:20221207
+SUMMARY:CF La Nucía 0-0 CF Intercity
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20221210-real-sociedad-b-cf-la-nucia-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20221210
+DTEND;VALUE=DATE:20221211
+SUMMARY:LA NUCÍA | Primera Federación · Grup 2 | J16 | ✈️ | Real Soc
+ iedad B 🇪🇸
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20221210-real-sociedad-b-cf-la-nucia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20221210
+DTEND;VALUE=DATE:20221211
+SUMMARY:Real Sociedad B 2-3 CF La Nucía
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20221217-ud-logrones-cf-la-nucia-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20221217
+DTEND;VALUE=DATE:20221218
+SUMMARY:LA NUCÍA | Primera Federación · Grup 2 | J17 | ✈️ | UD Logro
+ ñés 🇪🇸
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20221217-ud-logrones-cf-la-nucia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20221217
+DTEND;VALUE=DATE:20221218
+SUMMARY:UD Logroñés 1-1 CF La Nucía
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
 UID:copadelrey-20221222-la-nucia-las-palmas-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20221222
 DTEND;VALUE=DATE:20221223
 SUMMARY:LA NUCÍA | Errege Kopa | Bigarren kanporaketa | 🏟️ | Las Palm
@@ -94,7 +1059,7 @@ DESCRIPTION:Hasiera: 21:00 (Europe/Madrid) · Errege Kopa\nEstadioa: Camilo
 END:VEVENT
 BEGIN:VEVENT
 UID:copadelrey-20221222-la-nucia-las-palmas@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART:20221222T200000Z
 DTEND:20221222T214500Z
 SUMMARY:La Nucía 0-0 Las Palmas
@@ -103,7 +1068,7 @@ LOCATION:Camilo Cano\, La Nucía
 END:VEVENT
 BEGIN:VEVENT
 UID:copadelrey-20230103-la-nucia-valencia-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20230103
 DTEND;VALUE=DATE:20230104
 SUMMARY:LA NUCÍA | Errege Kopa | Final-hamaseirenak | 🏟️ | Valencia 
@@ -113,7 +1078,7 @@ DESCRIPTION:Hasiera: 19:00 (Europe/Madrid) · Errege Kopa\nEstadioa: Camilo
 END:VEVENT
 BEGIN:VEVENT
 UID:copadelrey-20230103-la-nucia-valencia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART:20230103T180000Z
 DTEND:20230103T194500Z
 SUMMARY:La Nucía 0-3 Valencia
@@ -121,8 +1086,1006 @@ DESCRIPTION:Errege Kopa
 LOCATION:Camilo Cano\, La Nucía
 END:VEVENT
 BEGIN:VEVENT
+UID:primerafederaciong2-20230108-cf-la-nucia-cd-alcoyano-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230108
+DTEND;VALUE=DATE:20230109
+SUMMARY:LA NUCÍA | Primera Federación · Grup 2 | J18 | 🏟️ | CD Alco
+ yano 🇪🇸
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20230108-cf-la-nucia-cd-alcoyano@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230108
+DTEND;VALUE=DATE:20230109
+SUMMARY:CF La Nucía 1-1 CD Alcoyano
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20230115-fc-barcelona-atletic-cf-la-nucia-dia@sport
+ cal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230115
+DTEND;VALUE=DATE:20230116
+SUMMARY:LA NUCÍA | Primera Federación · Grup 2 | J19 | ✈️ | FC Barce
+ lona Atlètic 🇪🇸
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20230115-fc-barcelona-atletic-cf-la-nucia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230115
+DTEND;VALUE=DATE:20230116
+SUMMARY:FC Barcelona Atlètic 2-1 CF La Nucía
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20230122-cf-la-nucia-ue-cornella-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230122
+DTEND;VALUE=DATE:20230123
+SUMMARY:LA NUCÍA | Primera Federación · Grup 2 | J20 | 🏟️ | UE Corn
+ ellà 🇪🇸
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20230122-cf-la-nucia-ue-cornella@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230122
+DTEND;VALUE=DATE:20230123
+SUMMARY:CF La Nucía 1-1 UE Cornellà
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20230129-cd-atletico-baleares-cf-la-nucia-dia@sport
+ cal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230129
+DTEND;VALUE=DATE:20230130
+SUMMARY:LA NUCÍA | Primera Federación · Grup 2 | J21 | ✈️ | CD Atlé
+ tico Baleares 🇪🇸
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20230129-cd-atletico-baleares-cf-la-nucia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230129
+DTEND;VALUE=DATE:20230130
+SUMMARY:CD Atlético Baleares 1-1 CF La Nucía
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20230205-cf-la-nucia-cd-castellon-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230205
+DTEND;VALUE=DATE:20230206
+SUMMARY:LA NUCÍA | Primera Federación · Grup 2 | J22 | 🏟️ | CD Cast
+ ellón 🇪🇸
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20230205-cf-la-nucia-cd-castellon@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230205
+DTEND;VALUE=DATE:20230206
+SUMMARY:CF La Nucía 1-1 CD Castellón
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20230212-ca-osasuna-b-cf-la-nucia-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230212
+DTEND;VALUE=DATE:20230213
+SUMMARY:LA NUCÍA | Primera Federación · Grup 2 | J23 | ✈️ | CA Osasu
+ na B 🇪🇸
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20230212-ca-osasuna-b-cf-la-nucia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230212
+DTEND;VALUE=DATE:20230213
+SUMMARY:CA Osasuna B 1-2 CF La Nucía
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20230219-cf-la-nucia-sd-logrones-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230219
+DTEND;VALUE=DATE:20230220
+SUMMARY:LA NUCÍA | Primera Federación · Grup 2 | J24 | 🏟️ | SD Logr
+ oñés 🇪🇸
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20230219-cf-la-nucia-sd-logrones@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230219
+DTEND;VALUE=DATE:20230220
+SUMMARY:CF La Nucía 2-2 SD Logroñés
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20230226-cf-la-nucia-cd-numancia-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230226
+DTEND;VALUE=DATE:20230227
+SUMMARY:LA NUCÍA | Primera Federación · Grup 2 | J25 | 🏟️ | CD Numa
+ ncia 🇪🇸
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20230226-cf-la-nucia-cd-numancia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230226
+DTEND;VALUE=DATE:20230227
+SUMMARY:CF La Nucía 0-1 CD Numancia
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20230304-cd-eldense-cf-la-nucia-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230304
+DTEND;VALUE=DATE:20230305
+SUMMARY:LA NUCÍA | Primera Federación · Grup 2 | J26 | ✈️ | CD Elden
+ se 🇪🇸
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20230304-cd-eldense-cf-la-nucia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230304
+DTEND;VALUE=DATE:20230305
+SUMMARY:CD Eldense 2-0 CF La Nucía
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20230318-real-murcia-cf-cf-la-nucia-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230318
+DTEND;VALUE=DATE:20230319
+SUMMARY:LA NUCÍA | Primera Federación · Grup 2 | J28 | ✈️ | Real Mur
+ cia CF 🇪🇸
+DESCRIPTION:Primera Federación · Grup 2\nEstadioa: Estadio Nueva Condomin
+ a
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20230318-real-murcia-cf-cf-la-nucia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230318
+DTEND;VALUE=DATE:20230319
+SUMMARY:Real Murcia CF 0-0 CF La Nucía
+DESCRIPTION:Primera Federación · Grup 2
+LOCATION:Estadio Nueva Condomina
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20230326-cf-la-nucia-ud-logrones-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230326
+DTEND;VALUE=DATE:20230327
+SUMMARY:LA NUCÍA | Primera Federación · Grup 2 | J29 | 🏟️ | UD Logr
+ oñés 🇪🇸
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20230326-cf-la-nucia-ud-logrones@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230326
+DTEND;VALUE=DATE:20230327
+SUMMARY:CF La Nucía 2-2 UD Logroñés
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20230401-gimnastic-de-tarragona-cf-la-nucia-dia@spo
+ rtcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230401
+DTEND;VALUE=DATE:20230402
+SUMMARY:LA NUCÍA | Primera Federación · Grup 2 | J30 | ✈️ | Gimnàst
+ ic de Tarragona 🇪🇸
+DESCRIPTION:Primera Federación · Grup 2\nEstadioa: Nou Estadi Costa Daura
+ da
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20230401-gimnastic-de-tarragona-cf-la-nucia@sportca
+ l
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230401
+DTEND;VALUE=DATE:20230402
+SUMMARY:Gimnàstic de Tarragona 0-0 CF La Nucía
+DESCRIPTION:Primera Federación · Grup 2
+LOCATION:Nou Estadi Costa Daurada
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20230409-cf-la-nucia-athletic-club-b-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230409
+DTEND;VALUE=DATE:20230410
+SUMMARY:LA NUCÍA | Primera Federación · Grup 2 | J31 | 🏟️ | Athleti
+ c Club B 🇪🇸
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20230409-cf-la-nucia-athletic-club-b@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230409
+DTEND;VALUE=DATE:20230410
+SUMMARY:CF La Nucía 3-1 Athletic Club B
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20230412-cf-la-nucia-sd-amorebieta-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230412
+DTEND;VALUE=DATE:20230413
+SUMMARY:LA NUCÍA | Primera Federación · Grup 2 | J27 | 🏟️ | SD Amor
+ ebieta 🇪🇸
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20230412-cf-la-nucia-sd-amorebieta@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230412
+DTEND;VALUE=DATE:20230413
+SUMMARY:CF La Nucía 1-2 SD Amorebieta
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20230415-cf-intercity-cf-la-nucia-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230415
+DTEND;VALUE=DATE:20230416
+SUMMARY:LA NUCÍA | Primera Federación · Grup 2 | J32 | ✈️ | CF Inter
+ city 🇪🇸
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20230415-cf-intercity-cf-la-nucia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230415
+DTEND;VALUE=DATE:20230416
+SUMMARY:CF Intercity 2-2 CF La Nucía
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20230423-cf-la-nucia-real-sociedad-b-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230423
+DTEND;VALUE=DATE:20230424
+SUMMARY:LA NUCÍA | Primera Federación · Grup 2 | J33 | 🏟️ | Real So
+ ciedad B 🇪🇸
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20230423-cf-la-nucia-real-sociedad-b@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230423
+DTEND;VALUE=DATE:20230424
+SUMMARY:CF La Nucía 1-1 Real Sociedad B
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20230430-cd-alcoyano-cf-la-nucia-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230430
+DTEND;VALUE=DATE:20230501
+SUMMARY:LA NUCÍA | Primera Federación · Grup 2 | J34 | ✈️ | CD Alcoy
+ ano 🇪🇸
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20230430-cd-alcoyano-cf-la-nucia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230430
+DTEND;VALUE=DATE:20230501
+SUMMARY:CD Alcoyano 1-1 CF La Nucía
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20230507-cf-la-nucia-cd-calahorra-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230507
+DTEND;VALUE=DATE:20230508
+SUMMARY:LA NUCÍA | Primera Federación · Grup 2 | J35 | 🏟️ | CD Cala
+ horra 🇪🇸
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20230507-cf-la-nucia-cd-calahorra@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230507
+DTEND;VALUE=DATE:20230508
+SUMMARY:CF La Nucía 2-1 CD Calahorra
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20230514-sabadell-cf-la-nucia-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230514
+DTEND;VALUE=DATE:20230515
+SUMMARY:LA NUCÍA | Primera Federación · Grup 2 | J36 | ✈️ | Sabadell
+  🇪🇸
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20230514-sabadell-cf-la-nucia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230514
+DTEND;VALUE=DATE:20230515
+SUMMARY:Sabadell 2-0 CF La Nucía
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20230520-cf-la-nucia-fc-barcelona-atletic-dia@sport
+ cal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230520
+DTEND;VALUE=DATE:20230521
+SUMMARY:LA NUCÍA | Primera Federación · Grup 2 | J37 | 🏟️ | FC Barc
+ elona Atlètic 🇪🇸
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20230520-cf-la-nucia-fc-barcelona-atletic@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230520
+DTEND;VALUE=DATE:20230521
+SUMMARY:CF La Nucía 1-0 FC Barcelona Atlètic
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20230527-real-union-cf-la-nucia-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230527
+DTEND;VALUE=DATE:20230528
+SUMMARY:LA NUCÍA | Primera Federación · Grup 2 | J38 | ✈️ | Real Uni
+ ón 🇪🇸
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20230527-real-union-cf-la-nucia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230527
+DTEND;VALUE=DATE:20230528
+SUMMARY:Real Unión 2-0 CF La Nucía
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g3-20230903-cf-la-nucia-lleida-esportiu-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230903
+DTEND;VALUE=DATE:20230904
+SUMMARY:LA NUCÍA | Segunda Federación · Grup 3 | J1 | 🏟️ | Lleida E
+ sportiu 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 3\nEstadioa: Camilo Cano\, La Nucí
+ a
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g3-20230903-cf-la-nucia-lleida-esportiu@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230903
+DTEND;VALUE=DATE:20230904
+SUMMARY:CF La Nucía 0-1 Lleida Esportiu
+DESCRIPTION:Segunda Federación · Grup 3
+LOCATION:Camilo Cano\, La Nucía
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g3-20230910-rcd-espanyol-b-cf-la-nucia-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230910
+DTEND;VALUE=DATE:20230911
+SUMMARY:LA NUCÍA | Segunda Federación · Grup 3 | J2 | ✈️ | RCD Espan
+ yol B 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 3
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g3-20230910-rcd-espanyol-b-cf-la-nucia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230910
+DTEND;VALUE=DATE:20230911
+SUMMARY:RCD Espanyol B 1-2 CF La Nucía
+DESCRIPTION:Segunda Federación · Grup 3
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g3-20230924-torrent-cf-cf-la-nucia-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230924
+DTEND;VALUE=DATE:20230925
+SUMMARY:LA NUCÍA | Segunda Federación · Grup 3 | J4 | ✈️ | Torrent C
+ F 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 3
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g3-20230924-torrent-cf-cf-la-nucia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230924
+DTEND;VALUE=DATE:20230925
+SUMMARY:Torrent CF 0-0 CF La Nucía
+DESCRIPTION:Segunda Federación · Grup 3
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g3-20231001-cf-la-nucia-ue-sant-andreu-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20231001
+DTEND;VALUE=DATE:20231002
+SUMMARY:LA NUCÍA | Segunda Federación · Grup 3 | J5 | 🏟️ | UE Sant 
+ Andreu 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 3\nEstadioa: Camilo Cano\, La Nucí
+ a
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g3-20231001-cf-la-nucia-ue-sant-andreu@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20231001
+DTEND;VALUE=DATE:20231002
+SUMMARY:CF La Nucía 0-2 UE Sant Andreu
+DESCRIPTION:Segunda Federación · Grup 3
+LOCATION:Camilo Cano\, La Nucía
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g3-20231008-andratx-cf-la-nucia-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20231008
+DTEND;VALUE=DATE:20231009
+SUMMARY:LA NUCÍA | Segunda Federación · Grup 3 | J6 | ✈️ | Andratx 
+ 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 3
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g3-20231008-andratx-cf-la-nucia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20231008
+DTEND;VALUE=DATE:20231009
+SUMMARY:Andratx 4-1 CF La Nucía
+DESCRIPTION:Segunda Federación · Grup 3
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g3-20231015-cf-la-nucia-s-e-penya-independent-dia@spo
+ rtcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20231015
+DTEND;VALUE=DATE:20231016
+SUMMARY:LA NUCÍA | Segunda Federación · Grup 3 | J7 | 🏟️ | S. E. Pe
+ nya Independent 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 3\nEstadioa: Camilo Cano\, La Nucí
+ a
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g3-20231015-cf-la-nucia-s-e-penya-independent@sportca
+ l
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20231015
+DTEND;VALUE=DATE:20231016
+SUMMARY:CF La Nucía 0-1 S. E. Penya Independent
+DESCRIPTION:Segunda Federación · Grup 3
+LOCATION:Camilo Cano\, La Nucía
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g3-20231022-cerdanyola-del-valles-fc-cf-la-nucia-dia@
+ sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20231022
+DTEND;VALUE=DATE:20231023
+SUMMARY:LA NUCÍA | Segunda Federación · Grup 3 | J8 | ✈️ | Cerdanyol
+ a del Vallès FC 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 3
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g3-20231022-cerdanyola-del-valles-fc-cf-la-nucia@spor
+ tcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20231022
+DTEND;VALUE=DATE:20231023
+SUMMARY:Cerdanyola del Vallès FC 0-0 CF La Nucía
+DESCRIPTION:Segunda Federación · Grup 3
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g3-20231025-cf-la-nucia-sd-formentera-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20231025
+DTEND;VALUE=DATE:20231026
+SUMMARY:LA NUCÍA | Segunda Federación · Grup 3 | J3 | 🏟️ | SD Forme
+ ntera 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 3\nEstadioa: Camilo Cano\, La Nucí
+ a
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g3-20231025-cf-la-nucia-sd-formentera@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20231025
+DTEND;VALUE=DATE:20231026
+SUMMARY:CF La Nucía 0-2 SD Formentera
+DESCRIPTION:Segunda Federación · Grup 3
+LOCATION:Camilo Cano\, La Nucía
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g3-20231029-cf-la-nucia-ce-europa-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20231029
+DTEND;VALUE=DATE:20231030
+SUMMARY:LA NUCÍA | Segunda Federación · Grup 3 | J9 | 🏟️ | CE Europ
+ a 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 3\nEstadioa: Camilo Cano\, La Nucí
+ a
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g3-20231029-cf-la-nucia-ce-europa@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20231029
+DTEND;VALUE=DATE:20231030
+SUMMARY:CF La Nucía 1-1 CE Europa
+DESCRIPTION:Segunda Federación · Grup 3
+LOCATION:Camilo Cano\, La Nucía
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g3-20231105-hercules-cf-cf-la-nucia-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20231105
+DTEND;VALUE=DATE:20231106
+SUMMARY:LA NUCÍA | Segunda Federación · Grup 3 | J10 | ✈️ | Hércule
+ s CF 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 3
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g3-20231105-hercules-cf-cf-la-nucia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20231105
+DTEND;VALUE=DATE:20231106
+SUMMARY:Hércules CF 1-0 CF La Nucía
+DESCRIPTION:Segunda Federación · Grup 3
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g3-20231112-valencia-cf-mestalla-cf-la-nucia-dia@spor
+ tcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20231112
+DTEND;VALUE=DATE:20231113
+SUMMARY:LA NUCÍA | Segunda Federación · Grup 3 | J11 | ✈️ | Valencia
+  CF Mestalla 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 3\nEstadioa: Ciudad Deportiva de Pa
+ terna\, Paterna
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g3-20231112-valencia-cf-mestalla-cf-la-nucia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20231112
+DTEND;VALUE=DATE:20231113
+SUMMARY:Valencia CF Mestalla 3-2 CF La Nucía
+DESCRIPTION:Segunda Federación · Grup 3
+LOCATION:Ciudad Deportiva de Paterna\, Paterna
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g3-20231119-cf-la-nucia-terrassa-fc-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20231119
+DTEND;VALUE=DATE:20231120
+SUMMARY:LA NUCÍA | Segunda Federación · Grup 3 | J12 | 🏟️ | Terrass
+ a FC 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 3\nEstadioa: Camilo Cano\, La Nucí
+ a
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g3-20231119-cf-la-nucia-terrassa-fc@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20231119
+DTEND;VALUE=DATE:20231120
+SUMMARY:CF La Nucía 2-1 Terrassa FC
+DESCRIPTION:Segunda Federación · Grup 3
+LOCATION:Camilo Cano\, La Nucía
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g3-20231126-ud-alzira-cf-la-nucia-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20231126
+DTEND;VALUE=DATE:20231127
+SUMMARY:LA NUCÍA | Segunda Federación · Grup 3 | J13 | ✈️ | UD Alzir
+ a 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 3
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g3-20231126-ud-alzira-cf-la-nucia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20231126
+DTEND;VALUE=DATE:20231127
+SUMMARY:UD Alzira 3-0 CF La Nucía
+DESCRIPTION:Segunda Federación · Grup 3
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g3-20231203-cf-la-nucia-atletico-saguntino-dia@sportc
+ al
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20231203
+DTEND;VALUE=DATE:20231204
+SUMMARY:LA NUCÍA | Segunda Federación · Grup 3 | J14 | 🏟️ | Atléti
+ co Saguntino 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 3\nEstadioa: Camilo Cano\, La Nucí
+ a
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g3-20231203-cf-la-nucia-atletico-saguntino@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20231203
+DTEND;VALUE=DATE:20231204
+SUMMARY:CF La Nucía 2-2 Atlético Saguntino
+DESCRIPTION:Segunda Federación · Grup 3
+LOCATION:Camilo Cano\, La Nucía
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g3-20231210-ce-manresa-cf-la-nucia-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20231210
+DTEND;VALUE=DATE:20231211
+SUMMARY:LA NUCÍA | Segunda Federación · Grup 3 | J15 | ✈️ | CE Manre
+ sa 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 3
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g3-20231210-ce-manresa-cf-la-nucia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20231210
+DTEND;VALUE=DATE:20231211
+SUMMARY:CE Manresa 2-0 CF La Nucía
+DESCRIPTION:Segunda Federación · Grup 3
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g3-20231217-cf-la-nucia-scr-pena-deportiva-dia@sportc
+ al
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20231217
+DTEND;VALUE=DATE:20231218
+SUMMARY:LA NUCÍA | Segunda Federación · Grup 3 | J16 | 🏟️ | SCR Pe
+ ña Deportiva 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 3\nEstadioa: Camilo Cano\, La Nucí
+ a
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g3-20231217-cf-la-nucia-scr-pena-deportiva@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20231217
+DTEND;VALUE=DATE:20231218
+SUMMARY:CF La Nucía 0-2 SCR Peña Deportiva
+DESCRIPTION:Segunda Federación · Grup 3
+LOCATION:Camilo Cano\, La Nucía
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g3-20240107-cf-badalona-futur-cf-la-nucia-dia@sportca
+ l
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20240107
+DTEND;VALUE=DATE:20240108
+SUMMARY:LA NUCÍA | Segunda Federación · Grup 3 | J17 | ✈️ | CF Badal
+ ona Futur 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 3
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g3-20240107-cf-badalona-futur-cf-la-nucia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20240107
+DTEND;VALUE=DATE:20240108
+SUMMARY:CF Badalona Futur 1-0 CF La Nucía
+DESCRIPTION:Segunda Federación · Grup 3
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g3-20240114-lleida-esportiu-cf-la-nucia-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20240114
+DTEND;VALUE=DATE:20240115
+SUMMARY:LA NUCÍA | Segunda Federación · Grup 3 | J18 | ✈️ | Lleida E
+ sportiu 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 3
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g3-20240114-lleida-esportiu-cf-la-nucia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20240114
+DTEND;VALUE=DATE:20240115
+SUMMARY:Lleida Esportiu 0-0 CF La Nucía
+DESCRIPTION:Segunda Federación · Grup 3
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g3-20240121-cf-la-nucia-rcd-espanyol-b-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20240121
+DTEND;VALUE=DATE:20240122
+SUMMARY:LA NUCÍA | Segunda Federación · Grup 3 | J19 | 🏟️ | RCD Esp
+ anyol B 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 3\nEstadioa: Camilo Cano\, La Nucí
+ a
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g3-20240121-cf-la-nucia-rcd-espanyol-b@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20240121
+DTEND;VALUE=DATE:20240122
+SUMMARY:CF La Nucía 0-0 RCD Espanyol B
+DESCRIPTION:Segunda Federación · Grup 3
+LOCATION:Camilo Cano\, La Nucía
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g3-20240128-sd-formentera-cf-la-nucia-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20240128
+DTEND;VALUE=DATE:20240129
+SUMMARY:LA NUCÍA | Segunda Federación · Grup 3 | J20 | ✈️ | SD Forme
+ ntera 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 3
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g3-20240128-sd-formentera-cf-la-nucia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20240128
+DTEND;VALUE=DATE:20240129
+SUMMARY:SD Formentera 2-2 CF La Nucía
+DESCRIPTION:Segunda Federación · Grup 3
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g3-20240204-cf-la-nucia-torrent-cf-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20240204
+DTEND;VALUE=DATE:20240205
+SUMMARY:LA NUCÍA | Segunda Federación · Grup 3 | J21 | 🏟️ | Torrent
+  CF 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 3\nEstadioa: Camilo Cano\, La Nucí
+ a
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g3-20240204-cf-la-nucia-torrent-cf@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20240204
+DTEND;VALUE=DATE:20240205
+SUMMARY:CF La Nucía 1-0 Torrent CF
+DESCRIPTION:Segunda Federación · Grup 3
+LOCATION:Camilo Cano\, La Nucía
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g3-20240211-ue-sant-andreu-cf-la-nucia-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20240211
+DTEND;VALUE=DATE:20240212
+SUMMARY:LA NUCÍA | Segunda Federación · Grup 3 | J22 | ✈️ | UE Sant 
+ Andreu 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 3
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g3-20240211-ue-sant-andreu-cf-la-nucia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20240211
+DTEND;VALUE=DATE:20240212
+SUMMARY:UE Sant Andreu 4-1 CF La Nucía
+DESCRIPTION:Segunda Federación · Grup 3
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g3-20240218-cf-la-nucia-andratx-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20240218
+DTEND;VALUE=DATE:20240219
+SUMMARY:LA NUCÍA | Segunda Federación · Grup 3 | J23 | 🏟️ | Andratx
+  🇪🇸
+DESCRIPTION:Segunda Federación · Grup 3\nEstadioa: Camilo Cano\, La Nucí
+ a
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g3-20240218-cf-la-nucia-andratx@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20240218
+DTEND;VALUE=DATE:20240219
+SUMMARY:CF La Nucía 2-3 Andratx
+DESCRIPTION:Segunda Federación · Grup 3
+LOCATION:Camilo Cano\, La Nucía
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g3-20240224-s-e-penya-independent-cf-la-nucia-dia@spo
+ rtcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20240224
+DTEND;VALUE=DATE:20240225
+SUMMARY:LA NUCÍA | Segunda Federación · Grup 3 | J24 | ✈️ | S. E. Pe
+ nya Independent 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 3
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g3-20240224-s-e-penya-independent-cf-la-nucia@sportca
+ l
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20240224
+DTEND;VALUE=DATE:20240225
+SUMMARY:S. E. Penya Independent 3-0 CF La Nucía
+DESCRIPTION:Segunda Federación · Grup 3
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g3-20240303-cf-la-nucia-cerdanyola-del-valles-fc-dia@
+ sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20240303
+DTEND;VALUE=DATE:20240304
+SUMMARY:LA NUCÍA | Segunda Federación · Grup 3 | J25 | 🏟️ | Cerdany
+ ola del Vallès FC 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 3\nEstadioa: Camilo Cano\, La Nucí
+ a
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g3-20240303-cf-la-nucia-cerdanyola-del-valles-fc@spor
+ tcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20240303
+DTEND;VALUE=DATE:20240304
+SUMMARY:CF La Nucía 0-2 Cerdanyola del Vallès FC
+DESCRIPTION:Segunda Federación · Grup 3
+LOCATION:Camilo Cano\, La Nucía
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g3-20240309-ce-europa-cf-la-nucia-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20240309
+DTEND;VALUE=DATE:20240310
+SUMMARY:LA NUCÍA | Segunda Federación · Grup 3 | J26 | ✈️ | CE Europ
+ a 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 3
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g3-20240309-ce-europa-cf-la-nucia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20240309
+DTEND;VALUE=DATE:20240310
+SUMMARY:CE Europa 4-2 CF La Nucía
+DESCRIPTION:Segunda Federación · Grup 3
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g3-20240316-cf-la-nucia-hercules-cf-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20240316
+DTEND;VALUE=DATE:20240317
+SUMMARY:LA NUCÍA | Segunda Federación · Grup 3 | J27 | 🏟️ | Hércul
+ es CF 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 3\nEstadioa: Camilo Cano\, La Nucí
+ a
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g3-20240316-cf-la-nucia-hercules-cf@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20240316
+DTEND;VALUE=DATE:20240317
+SUMMARY:CF La Nucía 0-0 Hércules CF
+DESCRIPTION:Segunda Federación · Grup 3
+LOCATION:Camilo Cano\, La Nucía
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g3-20240324-cf-la-nucia-valencia-cf-mestalla-dia@spor
+ tcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20240324
+DTEND;VALUE=DATE:20240325
+SUMMARY:LA NUCÍA | Segunda Federación · Grup 3 | J28 | 🏟️ | Valenci
+ a CF Mestalla 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 3\nEstadioa: Camilo Cano\, La Nucí
+ a
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g3-20240324-cf-la-nucia-valencia-cf-mestalla@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20240324
+DTEND;VALUE=DATE:20240325
+SUMMARY:CF La Nucía 0-6 Valencia CF Mestalla
+DESCRIPTION:Segunda Federación · Grup 3
+LOCATION:Camilo Cano\, La Nucía
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g3-20240331-terrassa-fc-cf-la-nucia-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20240331
+DTEND;VALUE=DATE:20240401
+SUMMARY:LA NUCÍA | Segunda Federación · Grup 3 | J29 | ✈️ | Terrassa
+  FC 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 3
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g3-20240331-terrassa-fc-cf-la-nucia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20240331
+DTEND;VALUE=DATE:20240401
+SUMMARY:Terrassa FC 3-1 CF La Nucía
+DESCRIPTION:Segunda Federación · Grup 3
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g3-20240406-cf-la-nucia-ud-alzira-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20240406
+DTEND;VALUE=DATE:20240407
+SUMMARY:LA NUCÍA | Segunda Federación · Grup 3 | J30 | 🏟️ | UD Alzi
+ ra 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 3\nEstadioa: Camilo Cano\, La Nucí
+ a
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g3-20240406-cf-la-nucia-ud-alzira@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20240406
+DTEND;VALUE=DATE:20240407
+SUMMARY:CF La Nucía 1-2 UD Alzira
+DESCRIPTION:Segunda Federación · Grup 3
+LOCATION:Camilo Cano\, La Nucía
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g3-20240414-atletico-saguntino-cf-la-nucia-dia@sportc
+ al
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20240414
+DTEND;VALUE=DATE:20240415
+SUMMARY:LA NUCÍA | Segunda Federación · Grup 3 | J31 | ✈️ | Atlétic
+ o Saguntino 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 3
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g3-20240414-atletico-saguntino-cf-la-nucia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20240414
+DTEND;VALUE=DATE:20240415
+SUMMARY:Atlético Saguntino 0-0 CF La Nucía
+DESCRIPTION:Segunda Federación · Grup 3
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g3-20240420-cf-la-nucia-ce-manresa-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20240420
+DTEND;VALUE=DATE:20240421
+SUMMARY:LA NUCÍA | Segunda Federación · Grup 3 | J32 | 🏟️ | CE Manr
+ esa 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 3\nEstadioa: Camilo Cano\, La Nucí
+ a
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g3-20240420-cf-la-nucia-ce-manresa@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20240420
+DTEND;VALUE=DATE:20240421
+SUMMARY:CF La Nucía 2-0 CE Manresa
+DESCRIPTION:Segunda Federación · Grup 3
+LOCATION:Camilo Cano\, La Nucía
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g3-20240428-scr-pena-deportiva-cf-la-nucia-dia@sportc
+ al
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20240428
+DTEND;VALUE=DATE:20240429
+SUMMARY:LA NUCÍA | Segunda Federación · Grup 3 | J33 | ✈️ | SCR Peñ
+ a Deportiva 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 3\nEstadioa: Estadio Municipal\, Sa
+ nta Eulària
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g3-20240428-scr-pena-deportiva-cf-la-nucia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20240428
+DTEND;VALUE=DATE:20240429
+SUMMARY:SCR Peña Deportiva 4-1 CF La Nucía
+DESCRIPTION:Segunda Federación · Grup 3
+LOCATION:Estadio Municipal\, Santa Eulària
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g3-20240505-cf-la-nucia-cf-badalona-futur-dia@sportca
+ l
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20240505
+DTEND;VALUE=DATE:20240506
+SUMMARY:LA NUCÍA | Segunda Federación · Grup 3 | J34 | 🏟️ | CF Bada
+ lona Futur 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 3\nEstadioa: Camilo Cano\, La Nucí
+ a
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g3-20240505-cf-la-nucia-cf-badalona-futur@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20240505
+DTEND;VALUE=DATE:20240506
+SUMMARY:CF La Nucía 0-3 CF Badalona Futur
+DESCRIPTION:Segunda Federación · Grup 3
+LOCATION:Camilo Cano\, La Nucía
+END:VEVENT
+BEGIN:VEVENT
 UID:segundafederacion-g3-20260906-cf-la-nucia-ud-poblense-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20260906
 DTEND;VALUE=DATE:20260907
 SUMMARY:LA NUCÍA | Segunda Federación · Grup 3 | J1 | 🏟️ | UD Poble
@@ -132,7 +2095,7 @@ DESCRIPTION:Segunda Federación · Grup 3\nEstadioa: Camilo Cano\, La Nucí
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g3-20260906-cf-la-nucia-ud-poblense@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20260906
 DTEND;VALUE=DATE:20260907
 SUMMARY:CF La Nucía 1-0 UD Poblense
@@ -142,7 +2105,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g3-20260913-cf-la-nucia-real-murcia-imperial-dia@spor
  tcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20260913
 DTEND;VALUE=DATE:20260914
 SUMMARY:LA NUCÍA | Segunda Federación · Grup 3 | J2 | 🏟️ | Real Mur
@@ -152,7 +2115,7 @@ DESCRIPTION:Segunda Federación · Grup 3\nEstadioa: Camilo Cano\, La Nucí
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g3-20260913-cf-la-nucia-real-murcia-imperial@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20260913
 DTEND;VALUE=DATE:20260914
 SUMMARY:CF La Nucía 5-1 Real Murcia Imperial
@@ -162,7 +2125,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g3-20260920-yeclano-deportivo-cf-la-nucia-dia@sportca
  l
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20260921
 SUMMARY:LA NUCÍA | Segunda Federación · Grup 3 | J3 | ✈️ | Yeclano D
@@ -172,7 +2135,7 @@ DESCRIPTION:Segunda Federación · Grup 3\nEstadioa: La Constitución\, Yec
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g3-20260920-yeclano-deportivo-cf-la-nucia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20260921
 SUMMARY:Yeclano Deportivo 0-1 CF La Nucía
@@ -181,7 +2144,7 @@ LOCATION:La Constitución\, Yecla
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g3-20260927-cf-la-nucia-rcd-mallorca-b-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20260927
 DTEND;VALUE=DATE:20260928
 SUMMARY:LA NUCÍA | Segunda Federación · Grup 3 | J4 | 🏟️ | RCD Mall
@@ -191,7 +2154,7 @@ DESCRIPTION:Segunda Federación · Grup 3\nEstadioa: Camilo Cano\, La Nucí
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g3-20260927-cf-la-nucia-rcd-mallorca-b@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20260927
 DTEND;VALUE=DATE:20260928
 SUMMARY:CF La Nucía 2-0 RCD Mallorca B
@@ -200,7 +2163,7 @@ LOCATION:Camilo Cano\, La Nucía
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g3-20261004-cd-minera-cf-la-nucia-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261004
 DTEND;VALUE=DATE:20261005
 SUMMARY:LA NUCÍA | Segunda Federación · Grup 3 | J5 | ✈️ | CD Minera
@@ -210,7 +2173,7 @@ DESCRIPTION:Segunda Federación · Grup 3\nEstadioa: Ángel Celdrán\, Llan
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g3-20261004-cd-minera-cf-la-nucia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261004
 DTEND;VALUE=DATE:20261005
 SUMMARY:CD Minera 2-0 CF La Nucía
@@ -220,7 +2183,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g3-20261011-cf-la-nucia-cf-lorca-deportiva-dia@sportc
  al
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261011
 DTEND;VALUE=DATE:20261012
 SUMMARY:LA NUCÍA | Segunda Federación · Grup 3 | J6 | 🏟️ | CF Lorca
@@ -230,7 +2193,7 @@ DESCRIPTION:Segunda Federación · Grup 3\nEstadioa: Camilo Cano\, La Nucí
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g3-20261011-cf-la-nucia-cf-lorca-deportiva@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261011
 DTEND;VALUE=DATE:20261012
 SUMMARY:CF La Nucía 1-3 CF Lorca Deportiva
@@ -239,7 +2202,7 @@ LOCATION:Camilo Cano\, La Nucía
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g3-20261025-cd-castellon-b-cf-la-nucia-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261025
 DTEND;VALUE=DATE:20261026
 SUMMARY:LA NUCÍA | Segunda Federación · Grup 3 | J8 | ✈️ | CD Castel
@@ -249,7 +2212,7 @@ DESCRIPTION:Segunda Federación · Grup 3\nEstadioa: Ciudad Deportiva Caste
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g3-20261025-cd-castellon-b-cf-la-nucia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261025
 DTEND;VALUE=DATE:20261026
 SUMMARY:CD Castellón B 2-1 CF La Nucía
@@ -258,7 +2221,7 @@ LOCATION:Ciudad Deportiva Castellón\, Valencian Community
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g3-20261101-cf-la-nucia-cf-intercity-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261101
 DTEND;VALUE=DATE:20261102
 SUMMARY:LA NUCÍA | Segunda Federación · Grup 3 | J9 | 🏟️ | CF Inter
@@ -268,7 +2231,7 @@ DESCRIPTION:Segunda Federación · Grup 3\nEstadioa: Camilo Cano\, La Nucí
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g3-20261101-cf-la-nucia-cf-intercity@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261101
 DTEND;VALUE=DATE:20261102
 SUMMARY:CF La Nucía 1-4 CF Intercity
@@ -278,7 +2241,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g3-20261108-cd-atletico-baleares-cf-la-nucia-dia@spor
  tcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261108
 DTEND;VALUE=DATE:20261109
 SUMMARY:LA NUCÍA | Segunda Federación · Grup 3 | J10 | ✈️ | CD Atlé
@@ -288,7 +2251,7 @@ DESCRIPTION:Segunda Federación · Grup 3\nEstadioa: Estadi Balear\, Palma
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g3-20261108-cd-atletico-baleares-cf-la-nucia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261108
 DTEND;VALUE=DATE:20261109
 SUMMARY:CD Atlético Baleares 1-2 CF La Nucía
@@ -297,7 +2260,7 @@ LOCATION:Estadi Balear\, Palma de Mallorca
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g3-20261111-ud-castellonense-cf-la-nucia-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261111
 DTEND;VALUE=DATE:20261112
 SUMMARY:LA NUCÍA | Segunda Federación · Grup 3 | J7 | ✈️ | UD Castel
@@ -307,7 +2270,7 @@ DESCRIPTION:Segunda Federación · Grup 3\nEstadioa: Antonio Escuriet\, [[C
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g3-20261111-ud-castellonense-cf-la-nucia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261111
 DTEND;VALUE=DATE:20261112
 SUMMARY:UD Castellonense 2-2 CF La Nucía
@@ -317,7 +2280,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g3-20261115-cf-la-nucia-valencia-cf-mestalla-dia@spor
  tcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261115
 DTEND;VALUE=DATE:20261116
 SUMMARY:LA NUCÍA | Segunda Federación · Grup 3 | J11 | 🏟️ | Valenci
@@ -327,7 +2290,7 @@ DESCRIPTION:Segunda Federación · Grup 3\nEstadioa: Camilo Cano\, La Nucí
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g3-20261115-cf-la-nucia-valencia-cf-mestalla@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261115
 DTEND;VALUE=DATE:20261116
 SUMMARY:CF La Nucía 1-1 Valencia CF Mestalla
@@ -336,7 +2299,7 @@ LOCATION:Camilo Cano\, La Nucía
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g3-20261122-orihuela-cf-cf-la-nucia-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261122
 DTEND;VALUE=DATE:20261123
 SUMMARY:LA NUCÍA | Segunda Federación · Grup 3 | J12 | ✈️ | Orihuela
@@ -346,7 +2309,7 @@ DESCRIPTION:Segunda Federación · Grup 3\nEstadioa: Estadio Municipal Los
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g3-20261122-orihuela-cf-cf-la-nucia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261122
 DTEND;VALUE=DATE:20261123
 SUMMARY:Orihuela CF 0-1 CF La Nucía
@@ -355,7 +2318,7 @@ LOCATION:Estadio Municipal Los Arcos\, Orihuela
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g3-20261128-cf-la-nucia-ucam-murcia-cf-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
 SUMMARY:LA NUCÍA | Segunda Federación · Grup 3 | J13 | 🏟️ | UCAM Mu
@@ -365,7 +2328,7 @@ DESCRIPTION:Segunda Federación · Grup 3\nEstadioa: Camilo Cano\, La Nucí
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g3-20261128-cf-la-nucia-ucam-murcia-cf@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
 SUMMARY:CF La Nucía 3-2 UCAM Murcia CF
@@ -375,7 +2338,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g3-20261206-scr-pena-deportiva-cf-la-nucia-dia@sportc
  al
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:LA NUCÍA | Segunda Federación · Grup 3 | J14 | ✈️ | SCR Peñ
@@ -385,7 +2348,7 @@ DESCRIPTION:Segunda Federación · Grup 3\nEstadioa: Estadio Municipal\, Sa
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g3-20261206-scr-pena-deportiva-cf-la-nucia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:SCR Peña Deportiva 0-1 CF La Nucía
@@ -394,7 +2357,7 @@ LOCATION:Estadio Municipal\, Santa Eulària
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g3-20261213-cf-la-nucia-cd-cieza-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:LA NUCÍA | Segunda Federación · Grup 3 | J15 | 🏟️ | CD Ciez
@@ -404,7 +2367,7 @@ DESCRIPTION:Segunda Federación · Grup 3\nEstadioa: Camilo Cano\, La Nucí
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g3-20261213-cf-la-nucia-cd-cieza@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:CF La Nucía 3-2 CD Cieza
@@ -413,7 +2376,7 @@ LOCATION:Camilo Cano\, La Nucía
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g3-20261219-elche-ilicitano-cf-la-nucia-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:LA NUCÍA | Segunda Federación · Grup 3 | J16 | ✈️ | Elche Il
@@ -422,7 +2385,7 @@ DESCRIPTION:Ordua berrespenaren zain · Segunda Federación · Grup 3
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g3-20261219-elche-ilicitano-cf-la-nucia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:Elche Ilicitano - CF La Nucía · TBD
@@ -432,7 +2395,7 @@ LOCATION:Estadio José Díez IborraElche\, Valencian Community
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g3-20270110-cf-la-nucia-cd-alcoyano-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:LA NUCÍA | Segunda Federación · Grup 3 | J17 | 🏟️ | CD Alco
@@ -441,7 +2404,7 @@ DESCRIPTION:Ordua berrespenaren zain · Segunda Federación · Grup 3
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g3-20270110-cf-la-nucia-cd-alcoyano@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:CF La Nucía - CD Alcoyano · TBD
@@ -451,7 +2414,7 @@ LOCATION:Camilo Cano\, La Nucía
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g3-20270116-ud-poblense-cf-la-nucia-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:LA NUCÍA | Segunda Federación · Grup 3 | J18 | ✈️ | UD Poble
@@ -460,7 +2423,7 @@ DESCRIPTION:Ordua berrespenaren zain · Segunda Federación · Grup 3
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g3-20270116-ud-poblense-cf-la-nucia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:UD Poblense - CF La Nucía · TBD
@@ -471,7 +2434,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g3-20270124-valencia-cf-mestalla-cf-la-nucia-dia@spor
  tcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
 SUMMARY:LA NUCÍA | Segunda Federación · Grup 3 | J19 | ✈️ | Valencia
@@ -480,7 +2443,7 @@ DESCRIPTION:Ordua berrespenaren zain · Segunda Federación · Grup 3
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g3-20270124-valencia-cf-mestalla-cf-la-nucia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
 SUMMARY:Valencia CF Mestalla - CF La Nucía · TBD
@@ -490,7 +2453,7 @@ LOCATION:Ciudad Deportiva de Paterna\, Paterna
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g3-20270131-cf-la-nucia-ud-castellonense-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:LA NUCÍA | Segunda Federación · Grup 3 | J20 | 🏟️ | UD Cast
@@ -499,7 +2462,7 @@ DESCRIPTION:Ordua berrespenaren zain · Segunda Federación · Grup 3
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g3-20270131-cf-la-nucia-ud-castellonense@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:CF La Nucía - UD Castellonense · TBD
@@ -510,7 +2473,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g3-20270206-real-murcia-imperial-cf-la-nucia-dia@spor
  tcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:LA NUCÍA | Segunda Federación · Grup 3 | J21 | ✈️ | Real Mur
@@ -519,7 +2482,7 @@ DESCRIPTION:Ordua berrespenaren zain · Segunda Federación · Grup 3
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g3-20270206-real-murcia-imperial-cf-la-nucia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:Real Murcia Imperial - CF La Nucía · TBD
@@ -530,7 +2493,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g3-20270214-cf-la-nucia-scr-pena-deportiva-dia@sportc
  al
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
 SUMMARY:LA NUCÍA | Segunda Federación · Grup 3 | J22 | 🏟️ | SCR Pe
@@ -539,7 +2502,7 @@ DESCRIPTION:Ordua berrespenaren zain · Segunda Federación · Grup 3
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g3-20270214-cf-la-nucia-scr-pena-deportiva@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
 SUMMARY:CF La Nucía - SCR Peña Deportiva · TBD
@@ -549,7 +2512,7 @@ LOCATION:Camilo Cano\, La Nucía
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g3-20270221-rcd-mallorca-b-cf-la-nucia-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270221
 DTEND;VALUE=DATE:20270222
 SUMMARY:LA NUCÍA | Segunda Federación · Grup 3 | J23 | ✈️ | RCD Mall
@@ -558,7 +2521,7 @@ DESCRIPTION:Ordua berrespenaren zain · Segunda Federación · Grup 3
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g3-20270221-rcd-mallorca-b-cf-la-nucia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270221
 DTEND;VALUE=DATE:20270222
 SUMMARY:RCD Mallorca B - CF La Nucía · TBD
@@ -569,7 +2532,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g3-20270228-cf-la-nucia-yeclano-deportivo-dia@sportca
  l
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:LA NUCÍA | Segunda Federación · Grup 3 | J24 | 🏟️ | Yeclano
@@ -578,7 +2541,7 @@ DESCRIPTION:Ordua berrespenaren zain · Segunda Federación · Grup 3
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g3-20270228-cf-la-nucia-yeclano-deportivo@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:CF La Nucía - Yeclano Deportivo · TBD
@@ -588,7 +2551,7 @@ LOCATION:Camilo Cano\, La Nucía
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g3-20270307-cd-alcoyano-cf-la-nucia-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270308
 SUMMARY:LA NUCÍA | Segunda Federación · Grup 3 | J25 | ✈️ | CD Alcoy
@@ -597,7 +2560,7 @@ DESCRIPTION:Ordua berrespenaren zain · Segunda Federación · Grup 3
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g3-20270307-cd-alcoyano-cf-la-nucia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270308
 SUMMARY:CD Alcoyano - CF La Nucía · TBD
@@ -608,7 +2571,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g3-20270314-cf-la-nucia-cd-atletico-baleares-dia@spor
  tcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
 SUMMARY:LA NUCÍA | Segunda Federación · Grup 3 | J26 | 🏟️ | CD Atl
@@ -617,7 +2580,7 @@ DESCRIPTION:Ordua berrespenaren zain · Segunda Federación · Grup 3
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g3-20270314-cf-la-nucia-cd-atletico-baleares@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
 SUMMARY:CF La Nucía - CD Atlético Baleares · TBD
@@ -627,7 +2590,7 @@ LOCATION:Camilo Cano\, La Nucía
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g3-20270321-cf-intercity-cf-la-nucia-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270321
 DTEND;VALUE=DATE:20270322
 SUMMARY:LA NUCÍA | Segunda Federación · Grup 3 | J27 | ✈️ | CF Inter
@@ -636,7 +2599,7 @@ DESCRIPTION:Ordua berrespenaren zain · Segunda Federación · Grup 3
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g3-20270321-cf-intercity-cf-la-nucia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270321
 DTEND;VALUE=DATE:20270322
 SUMMARY:CF Intercity - CF La Nucía · TBD
@@ -646,7 +2609,7 @@ LOCATION:Estadio Antonio Solana\, Alicante
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g3-20270328-cf-la-nucia-orihuela-cf-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270328
 DTEND;VALUE=DATE:20270329
 SUMMARY:LA NUCÍA | Segunda Federación · Grup 3 | J28 | 🏟️ | Orihuel
@@ -655,7 +2618,7 @@ DESCRIPTION:Ordua berrespenaren zain · Segunda Federación · Grup 3
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g3-20270328-cf-la-nucia-orihuela-cf@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270328
 DTEND;VALUE=DATE:20270329
 SUMMARY:CF La Nucía - Orihuela CF · TBD
@@ -665,7 +2628,7 @@ LOCATION:Camilo Cano\, La Nucía
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g3-20270404-cd-cieza-cf-la-nucia-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270404
 DTEND;VALUE=DATE:20270405
 SUMMARY:LA NUCÍA | Segunda Federación · Grup 3 | J29 | ✈️ | CD Cieza
@@ -674,7 +2637,7 @@ DESCRIPTION:Ordua berrespenaren zain · Segunda Federación · Grup 3
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g3-20270404-cd-cieza-cf-la-nucia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270404
 DTEND;VALUE=DATE:20270405
 SUMMARY:CD Cieza - CF La Nucía · TBD
@@ -684,7 +2647,7 @@ LOCATION:La Arboleja\, [[Cieza
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g3-20270411-cf-la-nucia-elche-ilicitano-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270411
 DTEND;VALUE=DATE:20270412
 SUMMARY:LA NUCÍA | Segunda Federación · Grup 3 | J30 | 🏟️ | Elche I
@@ -693,7 +2656,7 @@ DESCRIPTION:Ordua berrespenaren zain · Segunda Federación · Grup 3
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g3-20270411-cf-la-nucia-elche-ilicitano@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270411
 DTEND;VALUE=DATE:20270412
 SUMMARY:CF La Nucía - Elche Ilicitano · TBD
@@ -703,7 +2666,7 @@ LOCATION:Camilo Cano\, La Nucía
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g3-20270418-cf-la-nucia-cd-minera-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270418
 DTEND;VALUE=DATE:20270419
 SUMMARY:LA NUCÍA | Segunda Federación · Grup 3 | J31 | 🏟️ | CD Mine
@@ -712,7 +2675,7 @@ DESCRIPTION:Ordua berrespenaren zain · Segunda Federación · Grup 3
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g3-20270418-cf-la-nucia-cd-minera@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270418
 DTEND;VALUE=DATE:20270419
 SUMMARY:CF La Nucía - CD Minera · TBD
@@ -722,7 +2685,7 @@ LOCATION:Camilo Cano\, La Nucía
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g3-20270425-ucam-murcia-cf-cf-la-nucia-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270425
 DTEND;VALUE=DATE:20270426
 SUMMARY:LA NUCÍA | Segunda Federación · Grup 3 | J32 | ✈️ | UCAM Mur
@@ -731,7 +2694,7 @@ DESCRIPTION:Ordua berrespenaren zain · Segunda Federación · Grup 3
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g3-20270425-ucam-murcia-cf-cf-la-nucia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270425
 DTEND;VALUE=DATE:20270426
 SUMMARY:UCAM Murcia CF - CF La Nucía · TBD
@@ -741,7 +2704,7 @@ LOCATION:La Condomina\, Murcia
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g3-20270502-cf-la-nucia-cd-castellon-b-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270502
 DTEND;VALUE=DATE:20270503
 SUMMARY:LA NUCÍA | Segunda Federación · Grup 3 | J33 | 🏟️ | CD Cast
@@ -750,7 +2713,7 @@ DESCRIPTION:Ordua berrespenaren zain · Segunda Federación · Grup 3
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g3-20270502-cf-la-nucia-cd-castellon-b@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270502
 DTEND;VALUE=DATE:20270503
 SUMMARY:CF La Nucía - CD Castellón B · TBD
@@ -761,7 +2724,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g3-20270509-cf-lorca-deportiva-cf-la-nucia-dia@sportc
  al
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270509
 DTEND;VALUE=DATE:20270510
 SUMMARY:LA NUCÍA | Segunda Federación · Grup 3 | J34 | ✈️ | CF Lorca
@@ -770,7 +2733,7 @@ DESCRIPTION:Ordua berrespenaren zain · Segunda Federación · Grup 3
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g3-20270509-cf-lorca-deportiva-cf-la-nucia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270509
 DTEND;VALUE=DATE:20270510
 SUMMARY:CF Lorca Deportiva - CF La Nucía · TBD

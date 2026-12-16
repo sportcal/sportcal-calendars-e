@@ -1,0 +1,66 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Royal Antwerp · Totes les competicions
+X-WR-CALDESC:Totes les competicions: Belgian Cup\, Champions.
+X-SPORTCAL-COMBINED:bekervanbelgie,champions
+BEGIN:VEVENT
+UID:champions-19571031-royal-antwerp-real-madrid-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:19571031
+DTEND;VALUE=DATE:19571101
+SUMMARY:ROYAL ANTWERP | Лига на шампиони | Прво коло 
+ | 🏟️ | Real Madrid 🇪🇸
+DESCRIPTION:Почеток: 15:30 (Europe/Madrid) · Лига на шамп
+ иони на УЕФА\nСтадион: Bosuilstadion\, Antwerp
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19571031-royal-antwerp-real-madrid@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART:19571031T143000Z
+DTEND:19571031T161500Z
+SUMMARY:Royal Antwerp 1-2 Real Madrid
+DESCRIPTION:Лига на шампиони на УЕФА
+LOCATION:Bosuilstadion\, Antwerp
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19571128-real-madrid-royal-antwerp-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:19571128
+DTEND;VALUE=DATE:19571129
+SUMMARY:ROYAL ANTWERP | Лига на шампиони | Прво коло 
+ | ✈️ | Real Madrid 🇪🇸
+DESCRIPTION:Почеток: 20:15 (Europe/Madrid) · Лига на шамп
+ иони на УЕФА\nСтадион: Santiago Bernabéu\, Madrid
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19571128-real-madrid-royal-antwerp@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART:19571128T191500Z
+DTEND:19571128T210000Z
+SUMMARY:Real Madrid 6-0 Royal Antwerp
+DESCRIPTION:Лига на шампиони на УЕФА
+LOCATION:Santiago Bernabéu\, Madrid
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20101027-standard-liege-royal-antwerp-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20101027
+DTEND;VALUE=DATE:20101028
+SUMMARY:ROYAL ANTWERP | Белгиски куп | Коло 6 | ✈️ | Sta
+ ndard Liège 🇧🇪
+DESCRIPTION:Почеток: 21:30 (Europe/Madrid) · Белгиски ку
+ п\nСтадион: Stade Maurice Dufrasne\, Liège
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20101027-standard-liege-royal-antwerp@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART:20101027T193000Z
+DTEND:20101027T211500Z
+SUMMARY:Standard Liège 2-1 Royal Antwerp
+DESCRIPTION:Белгиски куп
+LOCATION:Stade Maurice Dufrasne\, Liège
+END:VEVENT
+END:VCALENDAR

@@ -4,12 +4,91 @@ PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Apollon Limassol · Totes les competicions
-X-WR-CALDESC:Totes les competicions: Conference League\, First Division\, C
- ypriot Cup\, Europa League.
-X-SPORTCAL-COMBINED:conference,cyfirstdiv,cypriotcup,europa
+X-WR-CALDESC:Totes les competicions: Champions\, Conference League\, First 
+ Division\, Cypriot Cup\, Europa League.
+X-SPORTCAL-COMBINED:champions,conference,cyfirstdiv,cypriotcup,europa
+BEGIN:VEVENT
+UID:champions-19910918-cs-universitatea-craiova-apollon-limassol-dia@sportc
+ al
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:19910918
+DTEND;VALUE=DATE:19910919
+SUMMARY:APOLLON LIMASSOL | Лига на шампиони | Прво кол
+ о | ✈️ | CS Universitatea Craiova 🇷🇴
+DESCRIPTION:Почеток: 16:00 (Europe/Madrid) · Лига на шамп
+ иони на УЕФА\nСтадион: Stadionul Central\, Craiova
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19910918-cs-universitatea-craiova-apollon-limassol@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART:19910918T140000Z
+DTEND:19910918T154500Z
+SUMMARY:CS Universitatea Craiova 2-0 Apollon Limassol
+DESCRIPTION:Лига на шампиони на УЕФА
+LOCATION:Stadionul Central\, Craiova
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19911002-apollon-limassol-cs-universitatea-craiova-dia@sportc
+ al
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:19911002
+DTEND;VALUE=DATE:19911003
+SUMMARY:APOLLON LIMASSOL | Лига на шампиони | Прво кол
+ о | 🏟️ | CS Universitatea Craiova 🇷🇴
+DESCRIPTION:Почеток: 13:00 (Europe/Madrid) · Лига на шамп
+ иони на УЕФА\nСтадион: Tsirio Stadium\, Limassol
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19911002-apollon-limassol-cs-universitatea-craiova@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART:19911002T120000Z
+DTEND:19911002T134500Z
+SUMMARY:Apollon Limassol 3-0 CS Universitatea Craiova
+DESCRIPTION:Лига на шампиони на УЕФА
+LOCATION:Tsirio Stadium\, Limassol
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19911023-red-star-belgrade-apollon-limassol-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:19911023
+DTEND;VALUE=DATE:19911024
+SUMMARY:APOLLON LIMASSOL | Лига на шампиони | Второ ко
+ ло | ✈️ | Red Star Belgrade 🇷🇸
+DESCRIPTION:Почеток: 17:00 (Europe/Madrid) · Лига на шамп
+ иони на УЕФА\nСтадион: Felső Tisza-parti Stadion\, Szege
+ d\, Hungary
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19911023-red-star-belgrade-apollon-limassol@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART:19911023T160000Z
+DTEND:19911023T174500Z
+SUMMARY:Red Star Belgrade 3-1 Apollon Limassol
+DESCRIPTION:Лига на шампиони на УЕФА
+LOCATION:Felső Tisza-parti Stadion\, Szeged\, Hungary
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19911106-apollon-limassol-red-star-belgrade-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:19911106
+DTEND;VALUE=DATE:19911107
+SUMMARY:APOLLON LIMASSOL | Лига на шампиони | Второ ко
+ ло | 🏟️ | Red Star Belgrade 🇷🇸
+DESCRIPTION:Почеток: 18:05 (Europe/Madrid) · Лига на шамп
+ иони на УЕФА\nСтадион: Tsirio Stadium\, Limassol
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19911106-apollon-limassol-red-star-belgrade@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART:19911106T170500Z
+DTEND:19911106T185000Z
+SUMMARY:Apollon Limassol 0-2 Red Star Belgrade
+DESCRIPTION:Лига на шампиони на УЕФА
+LOCATION:Tsirio Stadium\, Limassol
+END:VEVENT
 BEGIN:VEVENT
 UID:europa-20130919-apollon-limassol-trabzonspor-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20130919
 DTEND;VALUE=DATE:20130920
 SUMMARY:APOLLON LIMASSOL | Лига Европа | К1 | 🏟️ | Trabzons
@@ -19,7 +98,7 @@ DESCRIPTION:Почеток: 21:05 (Europe/Madrid) · Лига Европа
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20130919-apollon-limassol-trabzonspor@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART:20130919T190500Z
 DTEND:20130919T205000Z
 SUMMARY:Apollon Limassol 1-2 Trabzonspor
@@ -28,7 +107,7 @@ LOCATION:GSP Stadium\, Nicosia
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20131003-legia-warszawa-apollon-limassol-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20131003
 DTEND;VALUE=DATE:20131004
 SUMMARY:APOLLON LIMASSOL | Лига Европа | К2 | ✈️ | Legia War
@@ -38,7 +117,7 @@ DESCRIPTION:Почеток: 19:00 (Europe/Madrid) · Лига Европа
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20131003-legia-warszawa-apollon-limassol@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART:20131003T170000Z
 DTEND:20131003T184500Z
 SUMMARY:Legia Warszawa 0-1 Apollon Limassol
@@ -47,7 +126,7 @@ LOCATION:Pepsi Arena\, Warsaw
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20131024-apollon-limassol-s-s-lazio-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20131024
 DTEND;VALUE=DATE:20131025
 SUMMARY:APOLLON LIMASSOL | Лига Европа | К3 | 🏟️ | S.S. Laz
@@ -57,7 +136,7 @@ DESCRIPTION:Почеток: 19:00 (Europe/Madrid) · Лига Европа
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20131024-apollon-limassol-s-s-lazio@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART:20131024T170000Z
 DTEND:20131024T184500Z
 SUMMARY:Apollon Limassol 0-0 S.S. Lazio
@@ -66,7 +145,7 @@ LOCATION:GSP Stadium\, Nicosia
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20131107-s-s-lazio-apollon-limassol-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20131107
 DTEND;VALUE=DATE:20131108
 SUMMARY:APOLLON LIMASSOL | Лига Европа | К4 | ✈️ | S.S. Lazi
@@ -76,7 +155,7 @@ DESCRIPTION:Почеток: 21:05 (Europe/Madrid) · Лига Европа
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20131107-s-s-lazio-apollon-limassol@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART:20131107T200500Z
 DTEND:20131107T215000Z
 SUMMARY:S.S. Lazio 2-1 Apollon Limassol
@@ -85,7 +164,7 @@ LOCATION:Stadio Olimpico\, Rome
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20131128-trabzonspor-apollon-limassol-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20131128
 DTEND;VALUE=DATE:20131129
 SUMMARY:APOLLON LIMASSOL | Лига Европа | К5 | ✈️ | Trabzonsp
@@ -95,7 +174,7 @@ DESCRIPTION:Почеток: 19:00 (Europe/Madrid) · Лига Европа
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20131128-trabzonspor-apollon-limassol@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART:20131128T180000Z
 DTEND:20131128T194500Z
 SUMMARY:Trabzonspor 4-2 Apollon Limassol
@@ -104,7 +183,7 @@ LOCATION:Hüseyin Avni Aker Stadium\, Trabzon
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20131212-apollon-limassol-legia-warszawa-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20131212
 DTEND;VALUE=DATE:20131213
 SUMMARY:APOLLON LIMASSOL | Лига Европа | К6 | 🏟️ | Legia Wa
@@ -114,7 +193,7 @@ DESCRIPTION:Почеток: 21:05 (Europe/Madrid) · Лига Европа
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20131212-apollon-limassol-legia-warszawa@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART:20131212T200500Z
 DTEND:20131212T215000Z
 SUMMARY:Apollon Limassol 0-2 Legia Warszawa
@@ -122,8 +201,122 @@ DESCRIPTION:Лига Европа на УЕФА
 LOCATION:GSP Stadium\, Nicosia
 END:VEVENT
 BEGIN:VEVENT
+UID:cypriotcup-20140108-apollon-limassol-nea-salamina-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20140108
+DTEND;VALUE=DATE:20140109
+SUMMARY:APOLLON LIMASSOL | Кипарски куп | Второ коло - 
+ Прв натпревар | 🏟️ | Nea Salamina 🇨🇾
+DESCRIPTION:Почеток: 17:00 (Europe/Madrid) · Кипарски ку
+ п\nСтадион: Tsirion Stadium\, Limassol
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20140108-apollon-limassol-nea-salamina@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART:20140108T160000Z
+DTEND:20140108T174500Z
+SUMMARY:Apollon Limassol 1-0 Nea Salamina
+DESCRIPTION:Кипарски куп
+LOCATION:Tsirion Stadium\, Limassol
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20140122-nea-salamina-apollon-limassol-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20140122
+DTEND;VALUE=DATE:20140123
+SUMMARY:APOLLON LIMASSOL | Кипарски куп | Второ коло - 
+ Реванш | ✈️ | Nea Salamina 🇨🇾
+DESCRIPTION:Почеток: 16:00 (Europe/Madrid) · Кипарски ку
+ п\nСтадион: Ammochostos Stadium\, Larnaca
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20140122-nea-salamina-apollon-limassol@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART:20140122T150000Z
+DTEND:20140122T164500Z
+SUMMARY:Nea Salamina 1-3 Apollon Limassol
+DESCRIPTION:Кипарски куп
+LOCATION:Ammochostos Stadium\, Larnaca
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20140212-omonia-nicosia-apollon-limassol-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20140212
+DTEND;VALUE=DATE:20140213
+SUMMARY:APOLLON LIMASSOL | Кипарски куп | Четвртфинал
+ иња - Прв натпревар | ✈️ | Omonia Nicosia 🇨🇾
+DESCRIPTION:Почеток: 17:00 (Europe/Madrid) · Кипарски ку
+ п\nСтадион: GSP Stadium\, Nicosia
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20140212-omonia-nicosia-apollon-limassol@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART:20140212T160000Z
+DTEND:20140212T174500Z
+SUMMARY:Omonia Nicosia 2-1 Apollon Limassol
+DESCRIPTION:Кипарски куп
+LOCATION:GSP Stadium\, Nicosia
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20140219-apollon-limassol-omonia-nicosia-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20140219
+DTEND;VALUE=DATE:20140220
+SUMMARY:APOLLON LIMASSOL | Кипарски куп | Четвртфинал
+ иња - Реванш | 🏟️ | Omonia Nicosia 🇨🇾
+DESCRIPTION:Почеток: 15:00 (Europe/Madrid) · Кипарски ку
+ п\nСтадион: Tsirion Stadium\, Limassol
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20140219-apollon-limassol-omonia-nicosia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART:20140219T140000Z
+DTEND:20140219T154500Z
+SUMMARY:Apollon Limassol 1-0 Omonia Nicosia
+DESCRIPTION:Кипарски куп
+LOCATION:Tsirion Stadium\, Limassol
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20140402-apollon-limassol-ermis-aradippou-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20140402
+DTEND;VALUE=DATE:20140403
+SUMMARY:APOLLON LIMASSOL | Кипарски куп | Полуфиналињ
+ а - Прв натпревар | 🏟️ | Ermis Aradippou 🇨🇾
+DESCRIPTION:Почеток: 17:00 (Europe/Madrid) · Кипарски ку
+ п\nСтадион: Tsirion Stadium\, Limassol
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20140402-apollon-limassol-ermis-aradippou@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART:20140402T150000Z
+DTEND:20140402T164500Z
+SUMMARY:Apollon Limassol 2-1 Ermis Aradippou
+DESCRIPTION:Кипарски куп
+LOCATION:Tsirion Stadium\, Limassol
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20140409-ermis-aradippou-apollon-limassol-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20140409
+DTEND;VALUE=DATE:20140410
+SUMMARY:APOLLON LIMASSOL | Кипарски куп | Полуфиналињ
+ а - Реванш | ✈️ | Ermis Aradippou 🇨🇾
+DESCRIPTION:Почеток: 18:00 (Europe/Madrid) · Кипарски ку
+ п\nСтадион: Ammochostos Stadium\, Larnaca
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20140409-ermis-aradippou-apollon-limassol@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART:20140409T160000Z
+DTEND:20140409T174500Z
+SUMMARY:Ermis Aradippou 4-1 Apollon Limassol
+DESCRIPTION:Кипарски куп
+LOCATION:Ammochostos Stadium\, Larnaca
+END:VEVENT
+BEGIN:VEVENT
 UID:europa-20140918-apollon-limassol-fc-zurich-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20140918
 DTEND;VALUE=DATE:20140919
 SUMMARY:APOLLON LIMASSOL | Лига Европа | К1 | 🏟️ | FC Zuric
@@ -133,7 +326,7 @@ DESCRIPTION:Почеток: 19:00 (Europe/Madrid) · Лига Европа
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20140918-apollon-limassol-fc-zurich@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART:20140918T170000Z
 DTEND:20140918T184500Z
 SUMMARY:Apollon Limassol 3-2 FC Zurich
@@ -142,7 +335,7 @@ LOCATION:GSP Stadium\, Nicosia
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20141002-villarreal-apollon-limassol-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20141002
 DTEND;VALUE=DATE:20141003
 SUMMARY:APOLLON LIMASSOL | Лига Европа | К2 | ✈️ | Villarrea
@@ -152,7 +345,7 @@ DESCRIPTION:Почеток: 21:05 (Europe/Madrid) · Лига Европа
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20141002-villarreal-apollon-limassol@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART:20141002T190500Z
 DTEND:20141002T205000Z
 SUMMARY:Villarreal 4-0 Apollon Limassol
@@ -161,7 +354,7 @@ LOCATION:El Madrigal\, Villarreal
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20141023-borussia-monchengladbach-apollon-limassol-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20141023
 DTEND;VALUE=DATE:20141024
 SUMMARY:APOLLON LIMASSOL | Лига Европа | К3 | ✈️ | Borussia 
@@ -171,7 +364,7 @@ DESCRIPTION:Почеток: 21:05 (Europe/Madrid) · Лига Европа
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20141023-borussia-monchengladbach-apollon-limassol@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART:20141023T190500Z
 DTEND:20141023T205000Z
 SUMMARY:Borussia Mönchengladbach 5-0 Apollon Limassol
@@ -180,7 +373,7 @@ LOCATION:Stadion im Borussia-Park\, Mönchengladbach
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20141106-apollon-limassol-borussia-monchengladbach-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20141106
 DTEND;VALUE=DATE:20141107
 SUMMARY:APOLLON LIMASSOL | Лига Европа | К4 | 🏟️ | Borussia
@@ -190,7 +383,7 @@ DESCRIPTION:Почеток: 19:00 (Europe/Madrid) · Лига Европа
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20141106-apollon-limassol-borussia-monchengladbach@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART:20141106T180000Z
 DTEND:20141106T194500Z
 SUMMARY:Apollon Limassol 0-2 Borussia Mönchengladbach
@@ -199,7 +392,7 @@ LOCATION:GSP Stadium\, Nicosia
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20141127-fc-zurich-apollon-limassol-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20141127
 DTEND;VALUE=DATE:20141128
 SUMMARY:APOLLON LIMASSOL | Лига Европа | К5 | ✈️ | FC Zurich
@@ -208,7 +401,7 @@ DESCRIPTION:Почеток: 21:05 (Europe/Madrid) · Лига Европа
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20141127-fc-zurich-apollon-limassol@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART:20141127T200500Z
 DTEND:20141127T215000Z
 SUMMARY:FC Zurich 3-1 Apollon Limassol
@@ -217,7 +410,7 @@ LOCATION:Letzigrund\, Zürich
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20141211-apollon-limassol-villarreal-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20141211
 DTEND;VALUE=DATE:20141212
 SUMMARY:APOLLON LIMASSOL | Лига Европа | К6 | 🏟️ | Villarre
@@ -227,7 +420,7 @@ DESCRIPTION:Почеток: 19:00 (Europe/Madrid) · Лига Европа
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20141211-apollon-limassol-villarreal@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART:20141211T180000Z
 DTEND:20141211T194500Z
 SUMMARY:Apollon Limassol 0-2 Villarreal
@@ -235,8 +428,294 @@ DESCRIPTION:Лига Европа на УЕФА
 LOCATION:GSP Stadium\, Nicosia
 END:VEVENT
 BEGIN:VEVENT
+UID:cypriotcup-20151028-thoi-lakatamia-apollon-limassol-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20151028
+DTEND;VALUE=DATE:20151029
+SUMMARY:APOLLON LIMASSOL | Кипарски куп | Прво коло | 
+ ✈️ | THOI Lakatamia 🇨🇾
+DESCRIPTION:Почеток: 13:00 (Europe/Madrid) · Кипарски ку
+ п\nСтадион: Makario Stadium\, Nicosia
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20151028-thoi-lakatamia-apollon-limassol@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART:20151028T120000Z
+DTEND:20151028T134500Z
+SUMMARY:THOI Lakatamia 1-6 Apollon Limassol
+DESCRIPTION:Кипарски куп
+LOCATION:Makario Stadium\, Nicosia
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20160120-apollon-limassol-ermis-aradippou-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20160120
+DTEND;VALUE=DATE:20160121
+SUMMARY:APOLLON LIMASSOL | Кипарски куп | Второ коло - 
+ Прв натпревар | 🏟️ | Ermis Aradippou 🇨🇾
+DESCRIPTION:Почеток: 15:00 (Europe/Madrid) · Кипарски ку
+ п\nСтадион: Tsirion Stadium\, Limassol
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20160120-apollon-limassol-ermis-aradippou@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART:20160120T140000Z
+DTEND:20160120T154500Z
+SUMMARY:Apollon Limassol 3-1 Ermis Aradippou
+DESCRIPTION:Кипарски куп
+LOCATION:Tsirion Stadium\, Limassol
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20160127-ermis-aradippou-apollon-limassol-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20160127
+DTEND;VALUE=DATE:20160128
+SUMMARY:APOLLON LIMASSOL | Кипарски куп | Второ коло - 
+ Реванш | ✈️ | Ermis Aradippou 🇨🇾
+DESCRIPTION:Почеток: 18:00 (Europe/Madrid) · Кипарски ку
+ п\nСтадион: Ammochostos Stadium\, Larnaca
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20160127-ermis-aradippou-apollon-limassol@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART:20160127T170000Z
+DTEND:20160127T184500Z
+SUMMARY:Ermis Aradippou 0-1 Apollon Limassol
+DESCRIPTION:Кипарски куп
+LOCATION:Ammochostos Stadium\, Larnaca
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20160210-apollon-limassol-ael-limassol-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20160210
+DTEND;VALUE=DATE:20160211
+SUMMARY:APOLLON LIMASSOL | Кипарски куп | Четвртфинал
+ иња - Прв натпревар | 🏟️ | AEL Limassol 🇨🇾
+DESCRIPTION:Почеток: 15:00 (Europe/Madrid) · Кипарски ку
+ п\nСтадион: Tsirion Stadium\, Limassol
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20160210-apollon-limassol-ael-limassol@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART:20160210T140000Z
+DTEND:20160210T154500Z
+SUMMARY:Apollon Limassol 2-0 AEL Limassol
+DESCRIPTION:Кипарски куп
+LOCATION:Tsirion Stadium\, Limassol
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20160224-ael-limassol-apollon-limassol-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20160224
+DTEND;VALUE=DATE:20160225
+SUMMARY:APOLLON LIMASSOL | Кипарски куп | Четвртфинал
+ иња - Реванш | ✈️ | AEL Limassol 🇨🇾
+DESCRIPTION:Почеток: 15:00 (Europe/Madrid) · Кипарски ку
+ п\nСтадион: Tsirion Stadium\, Limassol
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20160224-ael-limassol-apollon-limassol@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART:20160224T140000Z
+DTEND:20160224T154500Z
+SUMMARY:AEL Limassol 0-1 Apollon Limassol
+DESCRIPTION:Кипарски куп
+LOCATION:Tsirion Stadium\, Limassol
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20160406-apoel-apollon-limassol-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20160406
+DTEND;VALUE=DATE:20160407
+SUMMARY:APOLLON LIMASSOL | Кипарски куп | Полуфиналињ
+ а - Прв натпревар | ✈️ | APOEL 🇨🇾
+DESCRIPTION:Почеток: 17:00 (Europe/Madrid) · Кипарски ку
+ п\nСтадион: GSP Stadium\, Nicosia
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20160406-apoel-apollon-limassol@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART:20160406T150000Z
+DTEND:20160406T164500Z
+SUMMARY:APOEL 1-1 Apollon Limassol
+DESCRIPTION:Кипарски куп
+LOCATION:GSP Stadium\, Nicosia
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20160420-apollon-limassol-apoel-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20160420
+DTEND;VALUE=DATE:20160421
+SUMMARY:APOLLON LIMASSOL | Кипарски куп | Полуфиналињ
+ а - Реванш | 🏟️ | APOEL 🇨🇾
+DESCRIPTION:Почеток: 17:00 (Europe/Madrid) · Кипарски ку
+ п\nСтадион: Tsirion Stadium\, Limassol
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20160420-apollon-limassol-apoel@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART:20160420T150000Z
+DTEND:20160420T164500Z
+SUMMARY:Apollon Limassol 1-1 APOEL
+DESCRIPTION:Кипарски куп\nApollon Limassol won 5–4 on penaltie
+ s.
+LOCATION:Tsirion Stadium\, Limassol
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20160518-apollon-limassol-omonia-nicosia-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20160518
+DTEND;VALUE=DATE:20160519
+SUMMARY:APOLLON LIMASSOL | Кипарски куп | Финале | 🏟️
+  | Omonia Nicosia 🇨🇾
+DESCRIPTION:Почеток: 17:30 (Europe/Madrid) · Кипарски ку
+ п\nСтадион: Tsirion Stadium\, Limassol
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20160518-apollon-limassol-omonia-nicosia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART:20160518T153000Z
+DTEND:20160518T171500Z
+SUMMARY:Apollon Limassol 2-1 Omonia Nicosia
+DESCRIPTION:Кипарски куп
+LOCATION:Tsirion Stadium\, Limassol
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20170201-apollon-limassol-aez-zakakiou-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20170201
+DTEND;VALUE=DATE:20170202
+SUMMARY:APOLLON LIMASSOL | Кипарски куп | Второ коло - 
+ Прв натпревар | 🏟️ | AEZ Zakakiou 🇨🇾
+DESCRIPTION:Почеток: 16:00 (Europe/Madrid) · Кипарски ку
+ п\nСтадион: Tsirion Stadium\, Limassol
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20170201-apollon-limassol-aez-zakakiou@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART:20170201T150000Z
+DTEND:20170201T164500Z
+SUMMARY:Apollon Limassol 2-0 AEZ Zakakiou
+DESCRIPTION:Кипарски куп
+LOCATION:Tsirion Stadium\, Limassol
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20170208-aez-zakakiou-apollon-limassol-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20170208
+DTEND;VALUE=DATE:20170209
+SUMMARY:APOLLON LIMASSOL | Кипарски куп | Второ коло - 
+ Реванш | ✈️ | AEZ Zakakiou 🇨🇾
+DESCRIPTION:Почеток: 16:00 (Europe/Madrid) · Кипарски ку
+ п\nСтадион: Pafiako Stadium\, Paphos
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20170208-aez-zakakiou-apollon-limassol@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART:20170208T150000Z
+DTEND:20170208T164500Z
+SUMMARY:AEZ Zakakiou 0-2 Apollon Limassol
+DESCRIPTION:Кипарски куп
+LOCATION:Pafiako Stadium\, Paphos
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20170215-omonia-nicosia-apollon-limassol-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20170215
+DTEND;VALUE=DATE:20170216
+SUMMARY:APOLLON LIMASSOL | Кипарски куп | Четвртфинал
+ иња - Прв натпревар | ✈️ | Omonia Nicosia 🇨🇾
+DESCRIPTION:Почеток: 15:00 (Europe/Madrid) · Кипарски ку
+ п\nСтадион: GSP Stadium\, Nicosia
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20170215-omonia-nicosia-apollon-limassol@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART:20170215T140000Z
+DTEND:20170215T154500Z
+SUMMARY:Omonia Nicosia 2-2 Apollon Limassol
+DESCRIPTION:Кипарски куп
+LOCATION:GSP Stadium\, Nicosia
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20170222-apollon-limassol-omonia-nicosia-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20170222
+DTEND;VALUE=DATE:20170223
+SUMMARY:APOLLON LIMASSOL | Кипарски куп | Четвртфинал
+ иња - Реванш | 🏟️ | Omonia Nicosia 🇨🇾
+DESCRIPTION:Почеток: 14:00 (Europe/Madrid) · Кипарски ку
+ п\nСтадион: Tsirion Stadium\, Limassol
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20170222-apollon-limassol-omonia-nicosia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART:20170222T130000Z
+DTEND:20170222T144500Z
+SUMMARY:Apollon Limassol 3-0 Omonia Nicosia
+DESCRIPTION:Кипарски куп
+LOCATION:Tsirion Stadium\, Limassol
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20170426-apollon-limassol-anorthosis-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20170426
+DTEND;VALUE=DATE:20170427
+SUMMARY:APOLLON LIMASSOL | Кипарски куп | Полуфиналињ
+ а - Прв натпревар | 🏟️ | Anorthosis 🇨🇾
+DESCRIPTION:Почеток: 17:00 (Europe/Madrid) · Кипарски ку
+ п\nСтадион: Tsirion Stadium\, Limassol
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20170426-apollon-limassol-anorthosis@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART:20170426T150000Z
+DTEND:20170426T164500Z
+SUMMARY:Apollon Limassol 6-0 Anorthosis
+DESCRIPTION:Кипарски куп
+LOCATION:Tsirion Stadium\, Limassol
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20170503-anorthosis-apollon-limassol-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20170503
+DTEND;VALUE=DATE:20170504
+SUMMARY:APOLLON LIMASSOL | Кипарски куп | Полуфиналињ
+ а - Реванш | ✈️ | Anorthosis 🇨🇾
+DESCRIPTION:Почеток: 16:00 (Europe/Madrid) · Кипарски ку
+ п\nСтадион: Antonis Papadopoulos\, Larnaca
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20170503-anorthosis-apollon-limassol@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART:20170503T140000Z
+DTEND:20170503T154500Z
+SUMMARY:Anorthosis 1-0 Apollon Limassol
+DESCRIPTION:Кипарски куп
+LOCATION:Antonis Papadopoulos\, Larnaca
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20170524-apoel-apollon-limassol-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20170524
+DTEND;VALUE=DATE:20170525
+SUMMARY:APOLLON LIMASSOL | Кипарски куп | Финале | ✈️ 
+ | APOEL 🇨🇾
+DESCRIPTION:Почеток: 17:30 (Europe/Madrid) · Кипарски ку
+ п\nСтадион: GSP Stadium\, Nicosia
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20170524-apoel-apollon-limassol@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART:20170524T153000Z
+DTEND:20170524T171500Z
+SUMMARY:APOEL 0-1 Apollon Limassol
+DESCRIPTION:Кипарски куп
+LOCATION:GSP Stadium\, Nicosia
+END:VEVENT
+BEGIN:VEVENT
 UID:europa-20170914-apollon-limassol-olympique-lyonnais-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20170914
 DTEND;VALUE=DATE:20170915
 SUMMARY:APOLLON LIMASSOL | Лига Европа | К1 | 🏟️ | Olympiqu
@@ -246,7 +725,7 @@ DESCRIPTION:Почеток: 19:00 (Europe/Madrid) · Лига Европа
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20170914-apollon-limassol-olympique-lyonnais@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART:20170914T170000Z
 DTEND:20170914T184500Z
 SUMMARY:Apollon Limassol 1-1 Olympique Lyonnais
@@ -255,7 +734,7 @@ LOCATION:GSP Stadium\, Nicosia
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20170928-everton-apollon-limassol-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20170928
 DTEND;VALUE=DATE:20170929
 SUMMARY:APOLLON LIMASSOL | Лига Европа | К2 | ✈️ | Everton
@@ -264,7 +743,7 @@ DESCRIPTION:Почеток: 21:05 (Europe/Madrid) · Лига Европа
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20170928-everton-apollon-limassol@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART:20170928T190500Z
 DTEND:20170928T205000Z
 SUMMARY:Everton 2-2 Apollon Limassol
@@ -273,7 +752,7 @@ LOCATION:Goodison Park\, Liverpool
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20171019-atalanta-apollon-limassol-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20171019
 DTEND;VALUE=DATE:20171020
 SUMMARY:APOLLON LIMASSOL | Лига Европа | К3 | ✈️ | Atalanta 
@@ -284,7 +763,7 @@ DESCRIPTION:Почеток: 21:05 (Europe/Madrid) · Лига Европа
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20171019-atalanta-apollon-limassol@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART:20171019T190500Z
 DTEND:20171019T205000Z
 SUMMARY:Atalanta 3-1 Apollon Limassol
@@ -293,7 +772,7 @@ LOCATION:Mapei Stadium – Città del Tricolore\, Reggio Emilia
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20171102-apollon-limassol-atalanta-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20171102
 DTEND;VALUE=DATE:20171103
 SUMMARY:APOLLON LIMASSOL | Лига Европа | К4 | 🏟️ | Atalanta
@@ -303,7 +782,7 @@ DESCRIPTION:Почеток: 19:00 (Europe/Madrid) · Лига Европа
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20171102-apollon-limassol-atalanta@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART:20171102T180000Z
 DTEND:20171102T194500Z
 SUMMARY:Apollon Limassol 1-1 Atalanta
@@ -312,7 +791,7 @@ LOCATION:GSP Stadium\, Nicosia
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20171123-olympique-lyonnais-apollon-limassol-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20171123
 DTEND;VALUE=DATE:20171124
 SUMMARY:APOLLON LIMASSOL | Лига Европа | К5 | ✈️ | Olympique
@@ -322,7 +801,7 @@ DESCRIPTION:Почеток: 21:05 (Europe/Madrid) · Лига Европа
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20171123-olympique-lyonnais-apollon-limassol@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART:20171123T200500Z
 DTEND:20171123T215000Z
 SUMMARY:Olympique Lyonnais 4-0 Apollon Limassol
@@ -331,7 +810,7 @@ LOCATION:Groupama Stadium\, Décines-Charpieu
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20171207-apollon-limassol-everton-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20171207
 DTEND;VALUE=DATE:20171208
 SUMMARY:APOLLON LIMASSOL | Лига Европа | К6 | 🏟️ | Everton
@@ -340,7 +819,7 @@ DESCRIPTION:Почеток: 19:00 (Europe/Madrid) · Лига Европа
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20171207-apollon-limassol-everton@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART:20171207T180000Z
 DTEND:20171207T194500Z
 SUMMARY:Apollon Limassol 0-3 Everton
@@ -348,8 +827,141 @@ DESCRIPTION:Лига Европа на УЕФА
 LOCATION:GSP Stadium\, Nicosia
 END:VEVENT
 BEGIN:VEVENT
+UID:cypriotcup-20180214-othellos-athienou-apollon-limassol-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20180214
+DTEND;VALUE=DATE:20180215
+SUMMARY:APOLLON LIMASSOL | Кипарски куп | Второ коло - 
+ Прв натпревар | ✈️ | Othellos Athienou 🇨🇾
+DESCRIPTION:Почеток: 17:00 (Europe/Madrid) · Кипарски ку
+ п\nСтадион: Antonis Papadopoulos\, Larnaca
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20180214-othellos-athienou-apollon-limassol@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART:20180214T160000Z
+DTEND:20180214T174500Z
+SUMMARY:Othellos Athienou 1-0 Apollon Limassol
+DESCRIPTION:Кипарски куп
+LOCATION:Antonis Papadopoulos\, Larnaca
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20180228-apollon-limassol-othellos-athienou-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20180228
+DTEND;VALUE=DATE:20180301
+SUMMARY:APOLLON LIMASSOL | Кипарски куп | Второ коло - 
+ Реванш | 🏟️ | Othellos Athienou 🇨🇾
+DESCRIPTION:Почеток: 16:00 (Europe/Madrid) · Кипарски ку
+ п\nСтадион: Tsirio Stadium\, Limassol
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20180228-apollon-limassol-othellos-athienou@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART:20180228T150000Z
+DTEND:20180228T164500Z
+SUMMARY:Apollon Limassol 2-0 Othellos Athienou
+DESCRIPTION:Кипарски куп
+LOCATION:Tsirio Stadium\, Limassol
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20180314-anorthosis-apollon-limassol-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20180314
+DTEND;VALUE=DATE:20180315
+SUMMARY:APOLLON LIMASSOL | Кипарски куп | Четвртфинал
+ иња - Прв натпревар | ✈️ | Anorthosis 🇨🇾
+DESCRIPTION:Почеток: 14:00 (Europe/Madrid) · Кипарски ку
+ п\nСтадион: Antonis Papadopoulos\, Larnaca
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20180314-anorthosis-apollon-limassol@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART:20180314T130000Z
+DTEND:20180314T144500Z
+SUMMARY:Anorthosis 1-1 Apollon Limassol
+DESCRIPTION:Кипарски куп
+LOCATION:Antonis Papadopoulos\, Larnaca
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20180411-apollon-limassol-anorthosis-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20180411
+DTEND;VALUE=DATE:20180412
+SUMMARY:APOLLON LIMASSOL | Кипарски куп | Четвртфинал
+ иња - Реванш | 🏟️ | Anorthosis 🇨🇾
+DESCRIPTION:Почеток: 18:00 (Europe/Madrid) · Кипарски ку
+ п\nСтадион: Tsirio Stadium\, Limassol
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20180411-apollon-limassol-anorthosis@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART:20180411T160000Z
+DTEND:20180411T174500Z
+SUMMARY:Apollon Limassol 2-1 Anorthosis
+DESCRIPTION:Кипарски куп
+LOCATION:Tsirio Stadium\, Limassol
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20180418-apollon-limassol-pafos-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20180418
+DTEND;VALUE=DATE:20180419
+SUMMARY:APOLLON LIMASSOL | Кипарски куп | Полуфиналињ
+ а - Прв натпревар | 🏟️ | Pafos 🇨🇾
+DESCRIPTION:Почеток: 17:00 (Europe/Madrid) · Кипарски ку
+ п\nСтадион: Tsirio Stadium\, Limassol
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20180418-apollon-limassol-pafos@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART:20180418T150000Z
+DTEND:20180418T164500Z
+SUMMARY:Apollon Limassol 4-0 Pafos
+DESCRIPTION:Кипарски куп
+LOCATION:Tsirio Stadium\, Limassol
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20180425-pafos-apollon-limassol-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20180425
+DTEND;VALUE=DATE:20180426
+SUMMARY:APOLLON LIMASSOL | Кипарски куп | Полуфиналињ
+ а - Реванш | ✈️ | Pafos 🇨🇾
+DESCRIPTION:Почеток: 17:00 (Europe/Madrid) · Кипарски ку
+ п\nСтадион: Stelios Kyriakides\, Paphos
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20180425-pafos-apollon-limassol@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART:20180425T150000Z
+DTEND:20180425T164500Z
+SUMMARY:Pafos 1-4 Apollon Limassol
+DESCRIPTION:Кипарски куп
+LOCATION:Stelios Kyriakides\, Paphos
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20180516-aek-larnaca-apollon-limassol-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20180516
+DTEND;VALUE=DATE:20180517
+SUMMARY:APOLLON LIMASSOL | Кипарски куп | Финале | ✈️ 
+ | AEK Larnaca 🇨🇾
+DESCRIPTION:Почеток: 17:30 (Europe/Madrid) · Кипарски ку
+ п\nСтадион: GSP Stadium\, Nicosia
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20180516-aek-larnaca-apollon-limassol@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART:20180516T153000Z
+DTEND:20180516T171500Z
+SUMMARY:AEK Larnaca 2-1 Apollon Limassol
+DESCRIPTION:Кипарски куп
+LOCATION:GSP Stadium\, Nicosia
+END:VEVENT
+BEGIN:VEVENT
 UID:europa-20180920-s-s-lazio-apollon-limassol-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20180920
 DTEND;VALUE=DATE:20180921
 SUMMARY:APOLLON LIMASSOL | Лига Европа | К1 | ✈️ | S.S. Lazi
@@ -359,7 +971,7 @@ DESCRIPTION:Почеток: 18:55 (Europe/Madrid) · Лига Европа
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20180920-s-s-lazio-apollon-limassol@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART:20180920T165500Z
 DTEND:20180920T184000Z
 SUMMARY:S.S. Lazio 2-1 Apollon Limassol
@@ -368,7 +980,7 @@ LOCATION:Stadio Olimpico\, Rome
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20181004-apollon-limassol-olympique-marseille-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20181004
 DTEND;VALUE=DATE:20181005
 SUMMARY:APOLLON LIMASSOL | Лига Европа | К2 | 🏟️ | Olympiqu
@@ -378,7 +990,7 @@ DESCRIPTION:Почеток: 20:00 (Europe/Madrid) · Лига Европа
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20181004-apollon-limassol-olympique-marseille@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART:20181004T180000Z
 DTEND:20181004T194500Z
 SUMMARY:Apollon Limassol 2-2 Olympique Marseille
@@ -387,7 +999,7 @@ LOCATION:GSP Stadium\, Nicosia
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20181025-eintracht-frankfurt-apollon-limassol-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20181025
 DTEND;VALUE=DATE:20181026
 SUMMARY:APOLLON LIMASSOL | Лига Европа | К3 | ✈️ | Eintracht
@@ -397,7 +1009,7 @@ DESCRIPTION:Почеток: 21:00 (Europe/Madrid) · Лига Европа
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20181025-eintracht-frankfurt-apollon-limassol@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART:20181025T190000Z
 DTEND:20181025T204500Z
 SUMMARY:Eintracht Frankfurt 2-0 Apollon Limassol
@@ -406,7 +1018,7 @@ LOCATION:Waldstadion\, Frankfurt
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20181108-apollon-limassol-eintracht-frankfurt-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20181108
 DTEND;VALUE=DATE:20181109
 SUMMARY:APOLLON LIMASSOL | Лига Европа | К4 | 🏟️ | Eintrach
@@ -416,7 +1028,7 @@ DESCRIPTION:Почеток: 17:55 (Europe/Madrid) · Лига Европа
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20181108-apollon-limassol-eintracht-frankfurt@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART:20181108T165500Z
 DTEND:20181108T184000Z
 SUMMARY:Apollon Limassol 2-3 Eintracht Frankfurt
@@ -425,7 +1037,7 @@ LOCATION:GSP Stadium\, Nicosia
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20181129-apollon-limassol-s-s-lazio-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20181129
 DTEND;VALUE=DATE:20181130
 SUMMARY:APOLLON LIMASSOL | Лига Европа | К5 | 🏟️ | S.S. Laz
@@ -435,7 +1047,7 @@ DESCRIPTION:Почеток: 20:00 (Europe/Madrid) · Лига Европа
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20181129-apollon-limassol-s-s-lazio@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART:20181129T190000Z
 DTEND:20181129T204500Z
 SUMMARY:Apollon Limassol 2-0 S.S. Lazio
@@ -444,7 +1056,7 @@ LOCATION:GSP Stadium\, Nicosia
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20181213-olympique-marseille-apollon-limassol-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20181213
 DTEND;VALUE=DATE:20181214
 SUMMARY:APOLLON LIMASSOL | Лига Европа | К6 | ✈️ | Olympique
@@ -454,7 +1066,7 @@ DESCRIPTION:Почеток: 18:55 (Europe/Madrid) · Лига Европа
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20181213-olympique-marseille-apollon-limassol@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART:20181213T175500Z
 DTEND:20181213T194000Z
 SUMMARY:Olympique Marseille 1-3 Apollon Limassol
@@ -462,8 +1074,122 @@ DESCRIPTION:Лига Европа на УЕФА
 LOCATION:Stade Vélodrome\, Marseille
 END:VEVENT
 BEGIN:VEVENT
+UID:cypriotcup-20190102-apollon-limassol-omonia-nicosia-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20190102
+DTEND;VALUE=DATE:20190103
+SUMMARY:APOLLON LIMASSOL | Кипарски куп | Второ коло - 
+ Прв натпревар | 🏟️ | Omonia Nicosia 🇨🇾
+DESCRIPTION:Почеток: 17:00 (Europe/Madrid) · Кипарски ку
+ п\nСтадион: Tsirio Stadium\, Limassol
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20190102-apollon-limassol-omonia-nicosia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART:20190102T160000Z
+DTEND:20190102T174500Z
+SUMMARY:Apollon Limassol 1-0 Omonia Nicosia
+DESCRIPTION:Кипарски куп
+LOCATION:Tsirio Stadium\, Limassol
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20190116-omonia-nicosia-apollon-limassol-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20190116
+DTEND;VALUE=DATE:20190117
+SUMMARY:APOLLON LIMASSOL | Кипарски куп | Второ коло - 
+ Реванш | ✈️ | Omonia Nicosia 🇨🇾
+DESCRIPTION:Почеток: 17:00 (Europe/Madrid) · Кипарски ку
+ п\nСтадион: GSP Stadium\, Nicosia
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20190116-omonia-nicosia-apollon-limassol@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART:20190116T160000Z
+DTEND:20190116T174500Z
+SUMMARY:Omonia Nicosia 1-1 Apollon Limassol
+DESCRIPTION:Кипарски куп
+LOCATION:GSP Stadium\, Nicosia
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20190227-karmiotissa-apollon-limassol-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20190227
+DTEND;VALUE=DATE:20190228
+SUMMARY:APOLLON LIMASSOL | Кипарски куп | Четвртфинал
+ иња - Прв натпревар | ✈️ | Karmiotissa 🇨🇾
+DESCRIPTION:Почеток: 16:00 (Europe/Madrid) · Кипарски ку
+ п\nСтадион: GSZ Stadium\, Larnaca
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20190227-karmiotissa-apollon-limassol@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART:20190227T150000Z
+DTEND:20190227T164500Z
+SUMMARY:Karmiotissa 1-5 Apollon Limassol
+DESCRIPTION:Кипарски куп
+LOCATION:GSZ Stadium\, Larnaca
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20190306-apollon-limassol-karmiotissa-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20190306
+DTEND;VALUE=DATE:20190307
+SUMMARY:APOLLON LIMASSOL | Кипарски куп | Четвртфинал
+ иња - Реванш | 🏟️ | Karmiotissa 🇨🇾
+DESCRIPTION:Почеток: 14:02 (Europe/Madrid) · Кипарски ку
+ п\nСтадион: Tsirio Stadium\, Limassol
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20190306-apollon-limassol-karmiotissa@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART:20190306T130200Z
+DTEND:20190306T144700Z
+SUMMARY:Apollon Limassol 2-1 Karmiotissa
+DESCRIPTION:Кипарски куп
+LOCATION:Tsirio Stadium\, Limassol
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20190403-apollon-limassol-ael-limassol-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20190403
+DTEND;VALUE=DATE:20190404
+SUMMARY:APOLLON LIMASSOL | Кипарски куп | Полуфиналињ
+ а - Прв натпревар | 🏟️ | AEL Limassol 🇨🇾
+DESCRIPTION:Почеток: 15:00 (Europe/Madrid) · Кипарски ку
+ п\nСтадион: Tsirio Stadium\, Limassol
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20190403-apollon-limassol-ael-limassol@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART:20190403T130000Z
+DTEND:20190403T144500Z
+SUMMARY:Apollon Limassol 1-2 AEL Limassol
+DESCRIPTION:Кипарски куп
+LOCATION:Tsirio Stadium\, Limassol
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20190417-ael-limassol-apollon-limassol-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20190417
+DTEND;VALUE=DATE:20190418
+SUMMARY:APOLLON LIMASSOL | Кипарски куп | Полуфиналињ
+ а - Реванш | ✈️ | AEL Limassol 🇨🇾
+DESCRIPTION:Почеток: 17:00 (Europe/Madrid) · Кипарски ку
+ п\nСтадион: Tsirio Stadium\, Limassol
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20190417-ael-limassol-apollon-limassol@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART:20190417T150000Z
+DTEND:20190417T164500Z
+SUMMARY:AEL Limassol 0-0 Apollon Limassol
+DESCRIPTION:Кипарски куп
+LOCATION:Tsirio Stadium\, Limassol
+END:VEVENT
+BEGIN:VEVENT
 UID:conference-20220908-vaduz-apollon-limassol-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20220908
 DTEND;VALUE=DATE:20220909
 SUMMARY:APOLLON LIMASSOL | Конференциска лига | К1 | ✈
@@ -473,7 +1199,7 @@ DESCRIPTION:Почеток: 21:00 (Europe/Madrid) · Конференцис
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20220908-vaduz-apollon-limassol@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART:20220908T190000Z
 DTEND:20220908T204500Z
 SUMMARY:Vaduz 0-0 Apollon Limassol
@@ -481,7 +1207,7 @@ DESCRIPTION:Конференциска лига на УЕФА
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20220915-apollon-limassol-dnipro-1-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20220915
 DTEND;VALUE=DATE:20220916
 SUMMARY:APOLLON LIMASSOL | Конференциска лига | К2 | 🏟
@@ -491,7 +1217,7 @@ DESCRIPTION:Почеток: 18:45 (Europe/Madrid) · Конференцис
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20220915-apollon-limassol-dnipro-1@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART:20220915T164500Z
 DTEND:20220915T183000Z
 SUMMARY:Apollon Limassol 1-3 Dnipro-1
@@ -499,7 +1225,7 @@ DESCRIPTION:Конференциска лига на УЕФА
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20221006-az-apollon-limassol-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20221006
 DTEND;VALUE=DATE:20221007
 SUMMARY:APOLLON LIMASSOL | Конференциска лига | К3 | ✈
@@ -509,7 +1235,7 @@ DESCRIPTION:Почеток: 21:00 (Europe/Madrid) · Конференцис
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20221006-az-apollon-limassol@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART:20221006T190000Z
 DTEND:20221006T204500Z
 SUMMARY:AZ 3-2 Apollon Limassol
@@ -517,7 +1243,7 @@ DESCRIPTION:Конференциска лига на УЕФА
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20221013-apollon-limassol-az-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20221013
 DTEND;VALUE=DATE:20221014
 SUMMARY:APOLLON LIMASSOL | Конференциска лига | К4 | 🏟
@@ -527,7 +1253,7 @@ DESCRIPTION:Почеток: 18:45 (Europe/Madrid) · Конференцис
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20221013-apollon-limassol-az@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART:20221013T164500Z
 DTEND:20221013T183000Z
 SUMMARY:Apollon Limassol 1-0 AZ
@@ -535,7 +1261,7 @@ DESCRIPTION:Конференциска лига на УЕФА
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20221027-dnipro-1-apollon-limassol-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20221027
 DTEND;VALUE=DATE:20221028
 SUMMARY:APOLLON LIMASSOL | Конференциска лига | К5 | ✈
@@ -545,7 +1271,7 @@ DESCRIPTION:Почеток: 21:00 (Europe/Madrid) · Конференцис
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20221027-dnipro-1-apollon-limassol@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART:20221027T190000Z
 DTEND:20221027T204500Z
 SUMMARY:Dnipro-1 1-0 Apollon Limassol
@@ -553,7 +1279,7 @@ DESCRIPTION:Конференциска лига на УЕФА
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20221103-apollon-limassol-vaduz-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20221103
 DTEND;VALUE=DATE:20221104
 SUMMARY:APOLLON LIMASSOL | Конференциска лига | К6 | 🏟
@@ -563,7 +1289,7 @@ DESCRIPTION:Почеток: 18:45 (Europe/Madrid) · Конференцис
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20221103-apollon-limassol-vaduz@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART:20221103T174500Z
 DTEND:20221103T193000Z
 SUMMARY:Apollon Limassol 1-0 Vaduz
@@ -571,7 +1297,7 @@ DESCRIPTION:Конференциска лига на УЕФА
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20260829-aris-limassol-apollon-limassol-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20260829
 DTEND;VALUE=DATE:20260830
 SUMMARY:APOLLON LIMASSOL | Прва дивизија | К1 | ✈️ | Aris 
@@ -581,7 +1307,7 @@ DESCRIPTION:Кипарска Прва дивизија\nСтадион: GSO
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20260829-aris-limassol-apollon-limassol@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20260829
 DTEND;VALUE=DATE:20260830
 SUMMARY:Aris Limassol 2-2 Apollon Limassol
@@ -590,7 +1316,7 @@ LOCATION:GSO Stadium\, Limassol
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20260905-apollon-limassol-anorthosis-famagusta-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20260905
 DTEND;VALUE=DATE:20260906
 SUMMARY:APOLLON LIMASSOL | Прва дивизија | К2 | 🏟️ | Anor
@@ -600,7 +1326,7 @@ DESCRIPTION:Кипарска Прва дивизија\nСтадион: GSO
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20260905-apollon-limassol-anorthosis-famagusta@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20260905
 DTEND;VALUE=DATE:20260906
 SUMMARY:Apollon Limassol 3-1 Anorthosis Famagusta
@@ -609,7 +1335,7 @@ LOCATION:GSO Stadium\, Limassol
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20260912-omonia-nicosia-apollon-limassol-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20260912
 DTEND;VALUE=DATE:20260913
 SUMMARY:APOLLON LIMASSOL | Прва дивизија | К3 | ✈️ | Omoni
@@ -619,7 +1345,7 @@ DESCRIPTION:Кипарска Прва дивизија\nСтадион: GSP
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20260912-omonia-nicosia-apollon-limassol@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20260912
 DTEND;VALUE=DATE:20260913
 SUMMARY:Omonia Nicosia 0-0 Apollon Limassol
@@ -628,7 +1354,7 @@ LOCATION:GSP Stadium\, Nicosia
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20260919-apollon-limassol-apoel-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20260919
 DTEND;VALUE=DATE:20260920
 SUMMARY:APOLLON LIMASSOL | Прва дивизија | К4 | 🏟️ | APOE
@@ -638,7 +1364,7 @@ DESCRIPTION:Кипарска Прва дивизија\nСтадион: GSO
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20260919-apollon-limassol-apoel@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20260919
 DTEND;VALUE=DATE:20260920
 SUMMARY:Apollon Limassol 2-2 APOEL
@@ -647,7 +1373,7 @@ LOCATION:GSO Stadium\, Limassol
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20261010-krasava-eny-ypsonas-apollon-limassol-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261010
 DTEND;VALUE=DATE:20261011
 SUMMARY:APOLLON LIMASSOL | Прва дивизија | К5 | ✈️ | Krasa
@@ -657,7 +1383,7 @@ DESCRIPTION:Кипарска Прва дивизија\nСтадион: Ste
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20261010-krasava-eny-ypsonas-apollon-limassol@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261010
 DTEND;VALUE=DATE:20261011
 SUMMARY:Krasava ENY Ypsonas 1-3 Apollon Limassol
@@ -666,7 +1392,7 @@ LOCATION:Stelios Chari Stadium\, Ypsonas
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20261017-apollon-limassol-nea-salamis-famagusta-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261017
 DTEND;VALUE=DATE:20261018
 SUMMARY:APOLLON LIMASSOL | Прва дивизија | К6 | 🏟️ | Nea 
@@ -676,7 +1402,7 @@ DESCRIPTION:Кипарска Прва дивизија\nСтадион: GSO
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20261017-apollon-limassol-nea-salamis-famagusta@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261017
 DTEND;VALUE=DATE:20261018
 SUMMARY:Apollon Limassol 4-2 Nea Salamis Famagusta
@@ -686,7 +1412,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20261025-karmiotissa-pano-polemidia-apollon-limassol-dia@spo
  rtcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261025
 DTEND;VALUE=DATE:20261026
 SUMMARY:APOLLON LIMASSOL | Прва дивизија | К7 | ✈️ | Karmi
@@ -697,7 +1423,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20261025-karmiotissa-pano-polemidia-apollon-limassol@sportca
  l
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261025
 DTEND;VALUE=DATE:20261026
 SUMMARY:Karmiotissa Pano Polemidia 0-5 Apollon Limassol
@@ -706,7 +1432,7 @@ LOCATION:Ammochostos Epistrofi Stadium\, Larnaca
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20261031-apollon-limassol-pafos-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261031
 DTEND;VALUE=DATE:20261101
 SUMMARY:APOLLON LIMASSOL | Прва дивизија | К8 | 🏟️ | Pafo
@@ -716,7 +1442,7 @@ DESCRIPTION:Кипарска Прва дивизија\nСтадион: GSO
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20261031-apollon-limassol-pafos@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261031
 DTEND;VALUE=DATE:20261101
 SUMMARY:Apollon Limassol 2-2 Pafos
@@ -725,7 +1451,7 @@ LOCATION:GSO Stadium\, Limassol
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20261107-olympiakos-nicosia-apollon-limassol-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261107
 DTEND;VALUE=DATE:20261108
 SUMMARY:APOLLON LIMASSOL | Прва дивизија | К9 | ✈️ | Olymp
@@ -735,7 +1461,7 @@ DESCRIPTION:Кипарска Прва дивизија\nСтадион: GSP
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20261107-olympiakos-nicosia-apollon-limassol@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261107
 DTEND;VALUE=DATE:20261108
 SUMMARY:Olympiakos Nicosia 1-0 Apollon Limassol
@@ -744,7 +1470,7 @@ LOCATION:GSP Stadium\, Nicosia
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20261122-apollon-limassol-omonia-29m-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261122
 DTEND;VALUE=DATE:20261123
 SUMMARY:APOLLON LIMASSOL | Прва дивизија | К10 | 🏟️ | Omo
@@ -754,7 +1480,7 @@ DESCRIPTION:Кипарска Прва дивизија\nСтадион: GSO
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20261122-apollon-limassol-omonia-29m@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261122
 DTEND;VALUE=DATE:20261123
 SUMMARY:Apollon Limassol 1-0 Omonia 29M
@@ -763,7 +1489,7 @@ LOCATION:GSO Stadium\, Limassol
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20261127-aek-larnaca-apollon-limassol-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261127
 DTEND;VALUE=DATE:20261128
 SUMMARY:APOLLON LIMASSOL | Прва дивизија | К11 | ✈️ | AEK 
@@ -773,7 +1499,7 @@ DESCRIPTION:Кипарска Прва дивизија\nСтадион: GSZ
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20261127-aek-larnaca-apollon-limassol@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261127
 DTEND;VALUE=DATE:20261128
 SUMMARY:AEK Larnaca 2-0 Apollon Limassol
@@ -782,7 +1508,7 @@ LOCATION:GSZ Stadium\, Larnaca
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20261202-apollon-limassol-omonia-aradippou-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261203
 SUMMARY:APOLLON LIMASSOL | Прва дивизија | К12 | 🏟️ | Omo
@@ -792,7 +1518,7 @@ DESCRIPTION:Кипарска Прва дивизија\nСтадион: GSO
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20261202-apollon-limassol-omonia-aradippou@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261203
 SUMMARY:Apollon Limassol 4-0 Omonia Aradippou
@@ -801,7 +1527,7 @@ LOCATION:GSO Stadium\, Limassol
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20261206-ael-limassol-apollon-limassol-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:APOLLON LIMASSOL | Прва дивизија | К13 | ✈️ | AEL 
@@ -811,7 +1537,7 @@ DESCRIPTION:Кипарска Прва дивизија\nСтадион: GSO
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20261206-ael-limassol-apollon-limassol@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:AEL Limassol 1-0 Apollon Limassol
@@ -820,7 +1546,7 @@ LOCATION:GSO Stadium\, Limassol
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20261213-apollon-limassol-aris-limassol-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:APOLLON LIMASSOL | Прва дивизија | К14 | 🏟️ | Ari
@@ -830,7 +1556,7 @@ DESCRIPTION:Почеток: 18:00 (Europe/Madrid) · Кипарска Пр
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20261213-apollon-limassol-aris-limassol@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART:20261213T170000Z
 DTEND:20261213T184500Z
 SUMMARY:Apollon Limassol 1-2 Aris Limassol
@@ -839,7 +1565,7 @@ LOCATION:GSO Stadium\, Limassol
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20261219-anorthosis-famagusta-apollon-limassol-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:APOLLON LIMASSOL | Прва дивизија | К15 | ✈️ | Anor
@@ -849,7 +1575,7 @@ DESCRIPTION:Почеток: 18:00 (Europe/Madrid) · Кипарска Пр
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20261219-anorthosis-famagusta-apollon-limassol@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART:20261219T170000Z
 DTEND:20261219T184500Z
 SUMMARY:Anorthosis Famagusta - Apollon Limassol
@@ -858,7 +1584,7 @@ LOCATION:GSE Stadium\, Agios Ioannis
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20270103-apollon-limassol-omonia-nicosia-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
 SUMMARY:APOLLON LIMASSOL | Прва дивизија | К16 | 🏟️ | Omo
@@ -868,7 +1594,7 @@ DESCRIPTION:Почеток: 18:00 (Europe/Madrid) · Кипарска Пр
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20270103-apollon-limassol-omonia-nicosia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART:20270103T170000Z
 DTEND:20270103T184500Z
 SUMMARY:Apollon Limassol - Omonia Nicosia
@@ -877,7 +1603,7 @@ LOCATION:GSO Stadium\, Limassol
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20270109-apoel-apollon-limassol-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:APOLLON LIMASSOL | Прва дивизија | К17 | ✈️ | APOE
@@ -887,7 +1613,7 @@ DESCRIPTION:Почеток: 18:00 (Europe/Madrid) · Кипарска Пр
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20270109-apoel-apollon-limassol@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART:20270109T170000Z
 DTEND:20270109T184500Z
 SUMMARY:APOEL - Apollon Limassol
@@ -896,7 +1622,7 @@ LOCATION:GSP Stadium\, Nicosia
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20270114-apollon-limassol-krasava-eny-ypsonas-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
 SUMMARY:APOLLON LIMASSOL | Прва дивизија | К18 | 🏟️ | Kra
@@ -906,7 +1632,7 @@ DESCRIPTION:Почеток: 17:00 (Europe/Madrid) · Кипарска Пр
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20270114-apollon-limassol-krasava-eny-ypsonas@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART:20270114T160000Z
 DTEND:20270114T174500Z
 SUMMARY:Apollon Limassol - Krasava ENY Ypsonas
@@ -915,7 +1641,7 @@ LOCATION:GSO Stadium\, Limassol
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20270118-nea-salamis-famagusta-apollon-limassol-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270118
 DTEND;VALUE=DATE:20270119
 SUMMARY:APOLLON LIMASSOL | Прва дивизија | К19 | ✈️ | Nea 
@@ -925,7 +1651,7 @@ DESCRIPTION:Почеток: 18:00 (Europe/Madrid) · Кипарска Пр
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20270118-nea-salamis-famagusta-apollon-limassol@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART:20270118T170000Z
 DTEND:20270118T184500Z
 SUMMARY:Nea Salamis Famagusta - Apollon Limassol
@@ -935,7 +1661,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20270123-apollon-limassol-karmiotissa-pano-polemidia-dia@spo
  rtcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
 SUMMARY:APOLLON LIMASSOL | Прва дивизија | К20 | 🏟️ | Kar
@@ -946,7 +1672,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20270123-apollon-limassol-karmiotissa-pano-polemidia@sportca
  l
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART:20270123T170000Z
 DTEND:20270123T184500Z
 SUMMARY:Apollon Limassol - Karmiotissa Pano Polemidia
@@ -956,7 +1682,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:cypriotcup-20270127-karmiotissa-pano-polemidia-apollon-limassol-dia@spo
  rtcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270128
 SUMMARY:APOLLON LIMASSOL | Кипарски куп | Второ коло | 
@@ -967,7 +1693,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:cypriotcup-20270127-karmiotissa-pano-polemidia-apollon-limassol@sportca
  l
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270128
 SUMMARY:Karmiotissa Pano Polemidia - Apollon Limassol · TBD
@@ -977,7 +1703,7 @@ LOCATION:Ammochostos Epistrofi Stadium\, Larnaca
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20270131-pafos-apollon-limassol-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:APOLLON LIMASSOL | Прва дивизија | К21 | ✈️ | Pafo
@@ -987,7 +1713,7 @@ DESCRIPTION:Почеток: 18:00 (Europe/Madrid) · Кипарска Пр
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20270131-pafos-apollon-limassol@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART:20270131T170000Z
 DTEND:20270131T184500Z
 SUMMARY:Pafos - Apollon Limassol
@@ -996,7 +1722,7 @@ LOCATION:Stelios Kyriakides Stadium\, Paphos
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20270205-apollon-limassol-olympiakos-nicosia-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:APOLLON LIMASSOL | Прва дивизија | К22 | 🏟️ | Oly
@@ -1006,7 +1732,7 @@ DESCRIPTION:Време што чека потврда · Кипарска
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20270205-apollon-limassol-olympiakos-nicosia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:Apollon Limassol - Olympiakos Nicosia · TBD
@@ -1017,7 +1743,7 @@ LOCATION:GSO Stadium\, Limassol
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20270212-omonia-29m-apollon-limassol-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:APOLLON LIMASSOL | Прва дивизија | К23 | ✈️ | Omon
@@ -1027,7 +1753,7 @@ DESCRIPTION:Време што чека потврда · Кипарска
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20270212-omonia-29m-apollon-limassol@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:Omonia 29M - Apollon Limassol · TBD
@@ -1038,7 +1764,7 @@ LOCATION:Katokopia Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20270219-apollon-limassol-aek-larnaca-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270219
 DTEND;VALUE=DATE:20270220
 SUMMARY:APOLLON LIMASSOL | Прва дивизија | К24 | 🏟️ | AEK
@@ -1048,7 +1774,7 @@ DESCRIPTION:Време што чека потврда · Кипарска
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20270219-apollon-limassol-aek-larnaca@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270219
 DTEND;VALUE=DATE:20270220
 SUMMARY:Apollon Limassol - AEK Larnaca · TBD
@@ -1059,7 +1785,7 @@ LOCATION:GSO Stadium\, Limassol
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20270226-omonia-aradippou-apollon-limassol-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270226
 DTEND;VALUE=DATE:20270227
 SUMMARY:APOLLON LIMASSOL | Прва дивизија | К25 | ✈️ | Omon
@@ -1069,7 +1795,7 @@ DESCRIPTION:Време што чека потврда · Кипарска
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20270226-omonia-aradippou-apollon-limassol@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270226
 DTEND;VALUE=DATE:20270227
 SUMMARY:Omonia Aradippou - Apollon Limassol · TBD
@@ -1080,7 +1806,7 @@ LOCATION:Aradippou Municipal Stadium\, Aradhippou
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20270305-apollon-limassol-ael-limassol-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270305
 DTEND;VALUE=DATE:20270306
 SUMMARY:APOLLON LIMASSOL | Прва дивизија | К26 | 🏟️ | AEL
@@ -1090,7 +1816,7 @@ DESCRIPTION:Време што чека потврда · Кипарска
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20270305-apollon-limassol-ael-limassol@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270305
 DTEND;VALUE=DATE:20270306
 SUMMARY:Apollon Limassol - AEL Limassol · TBD

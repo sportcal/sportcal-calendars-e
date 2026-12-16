@@ -4,11 +4,13 @@ PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:SD Logroñés · Totes les competicions
-X-WR-CALDESC:Totes les competicions: Copa del Rey\, Segunda Federación.
-X-SPORTCAL-COMBINED:copadelrey,segundafederacion-g2
+X-WR-CALDESC:Totes les competicions: Copa del Rey\, Primera Federación\, P
+ rimera Federación\, Segunda Federación\, Segunda Federación.
+X-SPORTCAL-COMBINED:copadelrey,primerafederaciong1,primerafederaciong2,segu
+ ndafederacion-g2,segundafederacion-g4
 BEGIN:VEVENT
 UID:copadelrey-20120829-sd-logrones-ud-logrones-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20120829
 DTEND;VALUE=DATE:20120830
 SUMMARY:SD LOGROÑÉS | Copa del Rey | Raundi i parë | 🏟️ | UD Logro
@@ -18,7 +20,7 @@ DESCRIPTION:Fillimi: 20:00 (Europe/Madrid) · Copa del Rey\nStadiumi: Nuevo
 END:VEVENT
 BEGIN:VEVENT
 UID:copadelrey-20120829-sd-logrones-ud-logrones@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART:20120829T180000Z
 DTEND:20120829T194500Z
 SUMMARY:SD Logroñés 2-1 UD Logroñés
@@ -27,7 +29,7 @@ LOCATION:Nuevo Las Gaunas\, Logroño
 END:VEVENT
 BEGIN:VEVENT
 UID:copadelrey-20120912-lucena-sd-logrones-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20120912
 DTEND;VALUE=DATE:20120913
 SUMMARY:SD LOGROÑÉS | Copa del Rey | Raundi i dytë | ✈️ | Lucena 
@@ -37,7 +39,7 @@ DESCRIPTION:Fillimi: 21:00 (Europe/Madrid) · Copa del Rey\nStadiumi: Ciuda
 END:VEVENT
 BEGIN:VEVENT
 UID:copadelrey-20120912-lucena-sd-logrones@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART:20120912T190000Z
 DTEND:20120912T204500Z
 SUMMARY:Lucena 4-1 SD Logroñés
@@ -46,7 +48,7 @@ LOCATION:Ciudad Deportiva\, Lucena (Córdoba)
 END:VEVENT
 BEGIN:VEVENT
 UID:copadelrey-20191217-sd-logrones-eibar-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20191217
 DTEND;VALUE=DATE:20191218
 SUMMARY:SD LOGROÑÉS | Copa del Rey | Raundi i parë | 🏟️ | SD Eibar 
@@ -56,7 +58,7 @@ DESCRIPTION:Fillimi: 19:00 (Europe/Madrid) · Copa del Rey\nStadiumi: Las G
 END:VEVENT
 BEGIN:VEVENT
 UID:copadelrey-20191217-sd-logrones-eibar@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART:20191217T180000Z
 DTEND:20191217T194500Z
 SUMMARY:SD Logroñés 0-5 SD Eibar
@@ -65,7 +67,7 @@ LOCATION:Las Gaunas\, Logroño
 END:VEVENT
 BEGIN:VEVENT
 UID:copadelrey-20201223-zamora-sd-logrones-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20201223
 DTEND;VALUE=DATE:20201224
 SUMMARY:SD LOGROÑÉS | Copa del Rey | Raundi i parë | ✈️ | Zamora CF 
@@ -75,7 +77,7 @@ DESCRIPTION:Fillimi: 19:00 (Europe/Madrid) · Copa del Rey\nStadiumi: Ruta
 END:VEVENT
 BEGIN:VEVENT
 UID:copadelrey-20201223-zamora-sd-logrones@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART:20201223T180000Z
 DTEND:20201223T194500Z
 SUMMARY:Zamora CF 2-1 SD Logroñés
@@ -83,8 +85,259 @@ DESCRIPTION:Copa del Rey
 LOCATION:Ruta de la Plata\, Zamora
 END:VEVENT
 BEGIN:VEVENT
+UID:primerafederaciong1-20210828-sd-logrones-real-valladolid-promesas-dia@s
+ portcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20210828
+DTEND;VALUE=DATE:20210829
+SUMMARY:SD LOGROÑÉS | Primera Federación · Grup 1 | J1 | 🏟️ | Real
+  Valladolid Promesas 🇪🇸
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20210828-sd-logrones-real-valladolid-promesas@sport
+ cal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20210828
+DTEND;VALUE=DATE:20210829
+SUMMARY:SD Logroñés 1-1 Real Valladolid Promesas
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20210904-extremadura-ud-sd-logrones-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20210904
+DTEND;VALUE=DATE:20210905
+SUMMARY:SD LOGROÑÉS | Primera Federación · Grup 1 | J2 | ✈️ | Extre
+ madura UD 🇪🇸
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20210904-extremadura-ud-sd-logrones@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20210904
+DTEND;VALUE=DATE:20210905
+SUMMARY:Extremadura UD 0-0 SD Logroñés
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20210912-sd-logrones-cd-tudelano-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20210912
+DTEND;VALUE=DATE:20210913
+SUMMARY:SD LOGROÑÉS | Primera Federación · Grup 1 | J3 | 🏟️ | CD T
+ udelano 🇪🇸
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20210912-sd-logrones-cd-tudelano@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20210912
+DTEND;VALUE=DATE:20210913
+SUMMARY:SD Logroñés 3-0 CD Tudelano
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20210918-cf-rayo-majadahonda-sd-logrones-dia@sportc
+ al
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20210918
+DTEND;VALUE=DATE:20210919
+SUMMARY:SD LOGROÑÉS | Primera Federación · Grup 1 | J4 | ✈️ | CF Ra
+ yo Majadahonda 🇪🇸
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20210918-cf-rayo-majadahonda-sd-logrones@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20210918
+DTEND;VALUE=DATE:20210919
+SUMMARY:CF Rayo Majadahonda 1-0 SD Logroñés
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20210926-sd-logrones-cf-talavera-de-la-reina-dia@sp
+ ortcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20210926
+DTEND;VALUE=DATE:20210927
+SUMMARY:SD LOGROÑÉS | Primera Federación · Grup 1 | J5 | 🏟️ | CF T
+ alavera de la Reina 🇪🇸
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20210926-sd-logrones-cf-talavera-de-la-reina@sportc
+ al
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20210926
+DTEND;VALUE=DATE:20210927
+SUMMARY:SD Logroñés 3-2 CF Talavera de la Reina
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20211001-deportivo-la-coruna-sd-logrones-dia@sportc
+ al
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20211001
+DTEND;VALUE=DATE:20211002
+SUMMARY:SD LOGROÑÉS | Primera Federación · Grup 1 | J6 | ✈️ | Depor
+ tivo La Coruña 🇪🇸
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20211001-deportivo-la-coruna-sd-logrones@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20211001
+DTEND;VALUE=DATE:20211002
+SUMMARY:Deportivo La Coruña 1-1 SD Logroñés
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20211010-ud-logrones-sd-logrones-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20211010
+DTEND;VALUE=DATE:20211011
+SUMMARY:SD LOGROÑÉS | Primera Federación · Grup 1 | J7 | ✈️ | UD Lo
+ groñés 🇪🇸
+DESCRIPTION:Primera Federación · Grup 1\nStadiumi: Estadio Las Gaunas
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20211010-ud-logrones-sd-logrones@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20211010
+DTEND;VALUE=DATE:20211011
+SUMMARY:UD Logroñés 0-1 SD Logroñés
+DESCRIPTION:Primera Federación · Grup 1
+LOCATION:Estadio Las Gaunas
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20211016-sd-logrones-zamora-cf-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20211016
+DTEND;VALUE=DATE:20211017
+SUMMARY:SD LOGROÑÉS | Primera Federación · Grup 1 | J8 | 🏟️ | Zamo
+ ra CF 🇪🇸
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20211016-sd-logrones-zamora-cf@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20211016
+DTEND;VALUE=DATE:20211017
+SUMMARY:SD Logroñés 2-0 Zamora CF
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20211023-unionistas-de-salamanca-sd-logrones-dia@sp
+ ortcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20211023
+DTEND;VALUE=DATE:20211024
+SUMMARY:SD LOGROÑÉS | Primera Federación · Grup 1 | J9 | ✈️ | Union
+ istas de Salamanca 🇪🇸
+DESCRIPTION:Primera Federación · Grup 1\nStadiumi: Estadio Municipal Rein
+ a Sofía
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20211023-unionistas-de-salamanca-sd-logrones@sportc
+ al
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20211023
+DTEND;VALUE=DATE:20211024
+SUMMARY:Unionistas de Salamanca 3-3 SD Logroñés
+DESCRIPTION:Primera Federación · Grup 1
+LOCATION:Estadio Municipal Reina Sofía
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20211031-sd-logrones-athletic-club-b-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20211031
+DTEND;VALUE=DATE:20211101
+SUMMARY:SD LOGROÑÉS | Primera Federación · Grup 1 | J10 | 🏟️ | Ath
+ letic Club B 🇪🇸
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20211031-sd-logrones-athletic-club-b@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20211031
+DTEND;VALUE=DATE:20211101
+SUMMARY:SD Logroñés 1-1 Athletic Club B
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20211106-racing-de-ferrol-sd-logrones-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20211106
+DTEND;VALUE=DATE:20211107
+SUMMARY:SD LOGROÑÉS | Primera Federación · Grup 1 | J11 | ✈️ | Raci
+ ng de Ferrol 🇪🇸
+DESCRIPTION:Primera Federación · Grup 1\nStadiumi: Municipal Stadium of A
+  Malata
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20211106-racing-de-ferrol-sd-logrones@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20211106
+DTEND;VALUE=DATE:20211107
+SUMMARY:Racing de Ferrol 0-2 SD Logroñés
+DESCRIPTION:Primera Federación · Grup 1
+LOCATION:Municipal Stadium of A Malata
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20211112-sd-logrones-cultural-leonesa-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20211112
+DTEND;VALUE=DATE:20211113
+SUMMARY:SD LOGROÑÉS | Primera Federación · Grup 1 | J12 | 🏟️ | Cul
+ tural Leonesa 🇪🇸
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20211112-sd-logrones-cultural-leonesa@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20211112
+DTEND;VALUE=DATE:20211113
+SUMMARY:SD Logroñés 1-1 Cultural Leonesa
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20211121-sd-logrones-real-union-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20211121
+DTEND;VALUE=DATE:20211122
+SUMMARY:SD LOGROÑÉS | Primera Federación · Grup 1 | J13 | 🏟️ | Rea
+ l Unión 🇪🇸
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20211121-sd-logrones-real-union@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20211121
+DTEND;VALUE=DATE:20211122
+SUMMARY:SD Logroñés 0-2 Real Unión
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20211127-cd-badajoz-sd-logrones-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20211127
+DTEND;VALUE=DATE:20211128
+SUMMARY:SD LOGROÑÉS | Primera Federación · Grup 1 | J14 | ✈️ | CD B
+ adajoz 🇪🇸
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20211127-cd-badajoz-sd-logrones@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20211127
+DTEND;VALUE=DATE:20211128
+SUMMARY:CD Badajoz 2-2 SD Logroñés
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
 UID:copadelrey-20211201-arenteiro-sd-logrones-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20211201
 DTEND;VALUE=DATE:20211202
 SUMMARY:SD LOGROÑÉS | Copa del Rey | Raundi i parë | ✈️ | Arenteiro 
@@ -94,7 +347,7 @@ DESCRIPTION:Fillimi: 20:30 (Europe/Madrid) · Copa del Rey\nStadiumi: Espi
 END:VEVENT
 BEGIN:VEVENT
 UID:copadelrey-20211201-arenteiro-sd-logrones@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART:20211201T193000Z
 DTEND:20211201T211500Z
 SUMMARY:Arenteiro 2-1 SD Logroñés
@@ -102,8 +355,2583 @@ DESCRIPTION:Copa del Rey
 LOCATION:Espiñedo\, O Carballiño
 END:VEVENT
 BEGIN:VEVENT
+UID:primerafederaciong1-20211204-sd-logrones-cd-calahorra-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20211204
+DTEND;VALUE=DATE:20211205
+SUMMARY:SD LOGROÑÉS | Primera Federación · Grup 1 | J15 | 🏟️ | CD 
+ Calahorra 🇪🇸
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20211204-sd-logrones-cd-calahorra@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20211204
+DTEND;VALUE=DATE:20211205
+SUMMARY:SD Logroñés 0-0 CD Calahorra
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20211211-ud-san-sebastian-de-los-reyes-sd-logrones-
+ dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20211211
+DTEND;VALUE=DATE:20211212
+SUMMARY:SD LOGROÑÉS | Primera Federación · Grup 1 | J16 | ✈️ | UD S
+ an Sebastián de los Reyes 🇪🇸
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20211211-ud-san-sebastian-de-los-reyes-sd-logrones@
+ sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20211211
+DTEND;VALUE=DATE:20211212
+SUMMARY:UD San Sebastián de los Reyes 3-1 SD Logroñés
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20211218-sd-logrones-internacional-de-madrid-dia@sp
+ ortcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20211218
+DTEND;VALUE=DATE:20211219
+SUMMARY:SD LOGROÑÉS | Primera Federación · Grup 1 | J17 | 🏟️ | Int
+ ernacional de Madrid 🇪🇸
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20211218-sd-logrones-internacional-de-madrid@sportc
+ al
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20211218
+DTEND;VALUE=DATE:20211219
+SUMMARY:SD Logroñés 0-1 Internacional de Madrid
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20220109-celta-fortuna-sd-logrones-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20220109
+DTEND;VALUE=DATE:20220110
+SUMMARY:SD LOGROÑÉS | Primera Federación · Grup 1 | J18 | ✈️ | Celt
+ a Fortuna 🇪🇸
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20220109-celta-fortuna-sd-logrones@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20220109
+DTEND;VALUE=DATE:20220110
+SUMMARY:Celta Fortuna 3-2 SD Logroñés
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20220122-sd-logrones-racing-de-santander-dia@sportc
+ al
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20220122
+DTEND;VALUE=DATE:20220123
+SUMMARY:SD LOGROÑÉS | Primera Federación · Grup 1 | J19 | 🏟️ | Rac
+ ing de Santander 🇪🇸
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20220122-sd-logrones-racing-de-santander@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20220122
+DTEND;VALUE=DATE:20220123
+SUMMARY:SD Logroñés 0-1 Racing de Santander
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20220125-cd-tudelano-sd-logrones-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20220125
+DTEND;VALUE=DATE:20220126
+SUMMARY:SD LOGROÑÉS | Primera Federación · Grup 1 | J20 | ✈️ | CD T
+ udelano 🇪🇸
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20220125-cd-tudelano-sd-logrones@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20220125
+DTEND;VALUE=DATE:20220126
+SUMMARY:CD Tudelano 0-2 SD Logroñés
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20220129-sd-logrones-unionistas-de-salamanca-dia@sp
+ ortcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20220129
+DTEND;VALUE=DATE:20220130
+SUMMARY:SD LOGROÑÉS | Primera Federación · Grup 1 | J21 | 🏟️ | Uni
+ onistas de Salamanca 🇪🇸
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20220129-sd-logrones-unionistas-de-salamanca@sportc
+ al
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20220129
+DTEND;VALUE=DATE:20220130
+SUMMARY:SD Logroñés 1-0 Unionistas de Salamanca
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20220205-zamora-cf-sd-logrones-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20220205
+DTEND;VALUE=DATE:20220206
+SUMMARY:SD LOGROÑÉS | Primera Federación · Grup 1 | J22 | ✈️ | Zamo
+ ra CF 🇪🇸
+DESCRIPTION:Primera Federación · Grup 1\nStadiumi: Estadio Ruta de la Pla
+ ta
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20220205-zamora-cf-sd-logrones@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20220205
+DTEND;VALUE=DATE:20220206
+SUMMARY:Zamora CF 0-0 SD Logroñés
+DESCRIPTION:Primera Federación · Grup 1
+LOCATION:Estadio Ruta de la Plata
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20220213-sd-logrones-deportivo-la-coruna-dia@sportc
+ al
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20220213
+DTEND;VALUE=DATE:20220214
+SUMMARY:SD LOGROÑÉS | Primera Federación · Grup 1 | J23 | 🏟️ | Dep
+ ortivo La Coruña 🇪🇸
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20220213-sd-logrones-deportivo-la-coruna@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20220213
+DTEND;VALUE=DATE:20220214
+SUMMARY:SD Logroñés 1-0 Deportivo La Coruña
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20220219-real-union-sd-logrones-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20220219
+DTEND;VALUE=DATE:20220220
+SUMMARY:SD LOGROÑÉS | Primera Federación · Grup 1 | J24 | ✈️ | Real
+  Unión 🇪🇸
+DESCRIPTION:Primera Federación · Grup 1\nStadiumi: Stadium Gal
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20220219-real-union-sd-logrones@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20220219
+DTEND;VALUE=DATE:20220220
+SUMMARY:Real Unión 2-1 SD Logroñés
+DESCRIPTION:Primera Federación · Grup 1
+LOCATION:Stadium Gal
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20220227-cd-calahorra-sd-logrones-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20220227
+DTEND;VALUE=DATE:20220228
+SUMMARY:SD LOGROÑÉS | Primera Federación · Grup 1 | J25 | ✈️ | CD C
+ alahorra 🇪🇸
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20220227-cd-calahorra-sd-logrones@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20220227
+DTEND;VALUE=DATE:20220228
+SUMMARY:CD Calahorra 2-1 SD Logroñés
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20220305-sd-logrones-ud-san-sebastian-de-los-reyes-
+ dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20220305
+DTEND;VALUE=DATE:20220306
+SUMMARY:SD LOGROÑÉS | Primera Federación · Grup 1 | J26 | 🏟️ | UD 
+ San Sebastián de los Reyes 🇪🇸
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20220305-sd-logrones-ud-san-sebastian-de-los-reyes@
+ sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20220305
+DTEND;VALUE=DATE:20220306
+SUMMARY:SD Logroñés 1-0 UD San Sebastián de los Reyes
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20220313-cultural-leonesa-sd-logrones-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20220313
+DTEND;VALUE=DATE:20220314
+SUMMARY:SD LOGROÑÉS | Primera Federación · Grup 1 | J27 | ✈️ | Cult
+ ural Leonesa 🇪🇸
+DESCRIPTION:Primera Federación · Grup 1\nStadiumi: Estadio Reino de León
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20220313-cultural-leonesa-sd-logrones@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20220313
+DTEND;VALUE=DATE:20220314
+SUMMARY:Cultural Leonesa 2-2 SD Logroñés
+DESCRIPTION:Primera Federación · Grup 1
+LOCATION:Estadio Reino de León
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20220319-sd-logrones-racing-de-ferrol-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20220319
+DTEND;VALUE=DATE:20220320
+SUMMARY:SD LOGROÑÉS | Primera Federación · Grup 1 | J28 | 🏟️ | Rac
+ ing de Ferrol 🇪🇸
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20220319-sd-logrones-racing-de-ferrol@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20220319
+DTEND;VALUE=DATE:20220320
+SUMMARY:SD Logroñés 0-2 Racing de Ferrol
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20220327-racing-de-santander-sd-logrones-dia@sportc
+ al
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20220327
+DTEND;VALUE=DATE:20220328
+SUMMARY:SD LOGROÑÉS | Primera Federación · Grup 1 | J29 | ✈️ | Raci
+ ng de Santander 🇪🇸
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20220327-racing-de-santander-sd-logrones@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20220327
+DTEND;VALUE=DATE:20220328
+SUMMARY:Racing de Santander 1-0 SD Logroñés
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20220403-sd-logrones-cd-badajoz-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20220403
+DTEND;VALUE=DATE:20220404
+SUMMARY:SD LOGROÑÉS | Primera Federación · Grup 1 | J30 | 🏟️ | CD 
+ Badajoz 🇪🇸
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20220403-sd-logrones-cd-badajoz@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20220403
+DTEND;VALUE=DATE:20220404
+SUMMARY:SD Logroñés 1-1 CD Badajoz
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20220410-real-valladolid-promesas-sd-logrones-dia@s
+ portcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20220410
+DTEND;VALUE=DATE:20220411
+SUMMARY:SD LOGROÑÉS | Primera Federación · Grup 1 | J31 | ✈️ | Real
+  Valladolid Promesas 🇪🇸
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20220410-real-valladolid-promesas-sd-logrones@sport
+ cal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20220410
+DTEND;VALUE=DATE:20220411
+SUMMARY:Real Valladolid Promesas 2-0 SD Logroñés
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20220417-sd-logrones-cf-rayo-majadahonda-dia@sportc
+ al
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20220417
+DTEND;VALUE=DATE:20220418
+SUMMARY:SD LOGROÑÉS | Primera Federación · Grup 1 | J32 | 🏟️ | CF 
+ Rayo Majadahonda 🇪🇸
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20220417-sd-logrones-cf-rayo-majadahonda@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20220417
+DTEND;VALUE=DATE:20220418
+SUMMARY:SD Logroñés 3-1 CF Rayo Majadahonda
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20220424-athletic-club-b-sd-logrones-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20220424
+DTEND;VALUE=DATE:20220425
+SUMMARY:SD LOGROÑÉS | Primera Federación · Grup 1 | J33 | ✈️ | Athl
+ etic Club B 🇪🇸
+DESCRIPTION:Primera Federación · Grup 1\nStadiumi: Estadio Municipal de L
+ a Pintana
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20220424-athletic-club-b-sd-logrones@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20220424
+DTEND;VALUE=DATE:20220425
+SUMMARY:Athletic Club B 1-0 SD Logroñés
+DESCRIPTION:Primera Federación · Grup 1
+LOCATION:Estadio Municipal de La Pintana
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20220501-sd-logrones-extremadura-ud-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20220501
+DTEND;VALUE=DATE:20220502
+SUMMARY:SD LOGROÑÉS | Primera Federación · Grup 1 | J34 | 🏟️ | Ext
+ remadura UD 🇪🇸
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20220501-sd-logrones-extremadura-ud@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20220501
+DTEND;VALUE=DATE:20220502
+SUMMARY:SD Logroñés 2-0 Extremadura UD
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20220508-cf-talavera-de-la-reina-sd-logrones-dia@sp
+ ortcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20220508
+DTEND;VALUE=DATE:20220509
+SUMMARY:SD LOGROÑÉS | Primera Federación · Grup 1 | J35 | ✈️ | CF T
+ alavera de la Reina 🇪🇸
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20220508-cf-talavera-de-la-reina-sd-logrones@sportc
+ al
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20220508
+DTEND;VALUE=DATE:20220509
+SUMMARY:CF Talavera de la Reina 1-0 SD Logroñés
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20220514-sd-logrones-ud-logrones-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20220514
+DTEND;VALUE=DATE:20220515
+SUMMARY:SD LOGROÑÉS | Primera Federación · Grup 1 | J36 | 🏟️ | UD 
+ Logroñés 🇪🇸
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20220514-sd-logrones-ud-logrones@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20220514
+DTEND;VALUE=DATE:20220515
+SUMMARY:SD Logroñés 3-2 UD Logroñés
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20220521-internacional-de-madrid-sd-logrones-dia@sp
+ ortcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20220521
+DTEND;VALUE=DATE:20220522
+SUMMARY:SD LOGROÑÉS | Primera Federación · Grup 1 | J37 | ✈️ | Inte
+ rnacional de Madrid 🇪🇸
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20220521-internacional-de-madrid-sd-logrones@sportc
+ al
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20220521
+DTEND;VALUE=DATE:20220522
+SUMMARY:Internacional de Madrid 3-1 SD Logroñés
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20220528-sd-logrones-celta-fortuna-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20220528
+DTEND;VALUE=DATE:20220529
+SUMMARY:SD LOGROÑÉS | Primera Federación · Grup 1 | J38 | 🏟️ | Cel
+ ta Fortuna 🇪🇸
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20220528-sd-logrones-celta-fortuna@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20220528
+DTEND;VALUE=DATE:20220529
+SUMMARY:SD Logroñés 1-1 Celta Fortuna
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20220828-sd-logrones-cd-alcoyano-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20220828
+DTEND;VALUE=DATE:20220829
+SUMMARY:SD LOGROÑÉS | Primera Federación · Grup 2 | J1 | 🏟️ | CD A
+ lcoyano 🇪🇸
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20220828-sd-logrones-cd-alcoyano@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20220828
+DTEND;VALUE=DATE:20220829
+SUMMARY:SD Logroñés 0-1 CD Alcoyano
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20220904-sd-amorebieta-sd-logrones-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20220904
+DTEND;VALUE=DATE:20220905
+SUMMARY:SD LOGROÑÉS | Primera Federación · Grup 2 | J2 | ✈️ | SD Am
+ orebieta 🇪🇸
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20220904-sd-amorebieta-sd-logrones@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20220904
+DTEND;VALUE=DATE:20220905
+SUMMARY:SD Amorebieta 4-2 SD Logroñés
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20220911-sd-logrones-cf-la-nucia-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20220911
+DTEND;VALUE=DATE:20220912
+SUMMARY:SD LOGROÑÉS | Primera Federación · Grup 2 | J3 | 🏟️ | CF L
+ a Nucía 🇪🇸
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20220911-sd-logrones-cf-la-nucia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20220911
+DTEND;VALUE=DATE:20220912
+SUMMARY:SD Logroñés 3-2 CF La Nucía
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20220918-ud-logrones-sd-logrones-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20220918
+DTEND;VALUE=DATE:20220919
+SUMMARY:SD LOGROÑÉS | Primera Federación · Grup 2 | J4 | ✈️ | UD Lo
+ groñés 🇪🇸
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20220918-ud-logrones-sd-logrones@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20220918
+DTEND;VALUE=DATE:20220919
+SUMMARY:UD Logroñés 1-3 SD Logroñés
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20220925-sd-logrones-cf-intercity-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20220925
+DTEND;VALUE=DATE:20220926
+SUMMARY:SD LOGROÑÉS | Primera Federación · Grup 2 | J5 | 🏟️ | CF I
+ ntercity 🇪🇸
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20220925-sd-logrones-cf-intercity@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20220925
+DTEND;VALUE=DATE:20220926
+SUMMARY:SD Logroñés 1-0 CF Intercity
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20221001-real-murcia-cf-sd-logrones-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20221001
+DTEND;VALUE=DATE:20221002
+SUMMARY:SD LOGROÑÉS | Primera Federación · Grup 2 | J6 | ✈️ | Real 
+ Murcia CF 🇪🇸
+DESCRIPTION:Primera Federación · Grup 2\nStadiumi: Estadio Nueva Condomin
+ a
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20221001-real-murcia-cf-sd-logrones@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20221001
+DTEND;VALUE=DATE:20221002
+SUMMARY:Real Murcia CF 4-2 SD Logroñés
+DESCRIPTION:Primera Federación · Grup 2
+LOCATION:Estadio Nueva Condomina
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20221009-sd-logrones-cd-calahorra-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20221009
+DTEND;VALUE=DATE:20221010
+SUMMARY:SD LOGROÑÉS | Primera Federación · Grup 2 | J7 | 🏟️ | CD C
+ alahorra 🇪🇸
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20221009-sd-logrones-cd-calahorra@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20221009
+DTEND;VALUE=DATE:20221010
+SUMMARY:SD Logroñés 0-2 CD Calahorra
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20221016-cd-eldense-sd-logrones-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20221016
+DTEND;VALUE=DATE:20221017
+SUMMARY:SD LOGROÑÉS | Primera Federación · Grup 2 | J8 | ✈️ | CD El
+ dense 🇪🇸
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20221016-cd-eldense-sd-logrones@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20221016
+DTEND;VALUE=DATE:20221017
+SUMMARY:CD Eldense 3-1 SD Logroñés
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20221023-sd-logrones-fc-barcelona-atletic-dia@sport
+ cal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20221023
+DTEND;VALUE=DATE:20221024
+SUMMARY:SD LOGROÑÉS | Primera Federación · Grup 2 | J9 | 🏟️ | FC B
+ arcelona Atlètic 🇪🇸
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20221023-sd-logrones-fc-barcelona-atletic@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20221023
+DTEND;VALUE=DATE:20221024
+SUMMARY:SD Logroñés 4-0 FC Barcelona Atlètic
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20221029-sd-logrones-gimnastic-de-tarragona-dia@spo
+ rtcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20221029
+DTEND;VALUE=DATE:20221030
+SUMMARY:SD LOGROÑÉS | Primera Federación · Grup 2 | J10 | 🏟️ | Gim
+ nàstic de Tarragona 🇪🇸
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20221029-sd-logrones-gimnastic-de-tarragona@sportca
+ l
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20221029
+DTEND;VALUE=DATE:20221030
+SUMMARY:SD Logroñés 1-2 Gimnàstic de Tarragona
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20221106-real-union-sd-logrones-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20221106
+DTEND;VALUE=DATE:20221107
+SUMMARY:SD LOGROÑÉS | Primera Federación · Grup 2 | J11 | ✈️ | Real
+  Unión 🇪🇸
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20221106-real-union-sd-logrones@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20221106
+DTEND;VALUE=DATE:20221107
+SUMMARY:Real Unión 1-1 SD Logroñés
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20221120-sd-logrones-ca-osasuna-b-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20221120
+DTEND;VALUE=DATE:20221121
+SUMMARY:SD LOGROÑÉS | Primera Federación · Grup 2 | J12 | 🏟️ | CA 
+ Osasuna B 🇪🇸
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20221120-sd-logrones-ca-osasuna-b@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20221120
+DTEND;VALUE=DATE:20221121
+SUMMARY:SD Logroñés 1-1 CA Osasuna B
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20221126-sabadell-sd-logrones-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20221126
+DTEND;VALUE=DATE:20221127
+SUMMARY:SD LOGROÑÉS | Primera Federación · Grup 2 | J13 | ✈️ | Saba
+ dell 🇪🇸
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20221126-sabadell-sd-logrones@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20221126
+DTEND;VALUE=DATE:20221127
+SUMMARY:Sabadell 0-0 SD Logroñés
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20221203-sd-logrones-cd-castellon-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20221203
+DTEND;VALUE=DATE:20221204
+SUMMARY:SD LOGROÑÉS | Primera Federación · Grup 2 | J14 | 🏟️ | CD 
+ Castellón 🇪🇸
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20221203-sd-logrones-cd-castellon@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20221203
+DTEND;VALUE=DATE:20221204
+SUMMARY:SD Logroñés 2-1 CD Castellón
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20221208-cd-atletico-baleares-sd-logrones-dia@sport
+ cal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20221208
+DTEND;VALUE=DATE:20221209
+SUMMARY:SD LOGROÑÉS | Primera Federación · Grup 2 | J15 | ✈️ | CD A
+ tlético Baleares 🇪🇸
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20221208-cd-atletico-baleares-sd-logrones@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20221208
+DTEND;VALUE=DATE:20221209
+SUMMARY:CD Atlético Baleares 0-0 SD Logroñés
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20221211-sd-logrones-ue-cornella-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20221211
+DTEND;VALUE=DATE:20221212
+SUMMARY:SD LOGROÑÉS | Primera Federación · Grup 2 | J16 | 🏟️ | UE 
+ Cornellà 🇪🇸
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20221211-sd-logrones-ue-cornella@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20221211
+DTEND;VALUE=DATE:20221212
+SUMMARY:SD Logroñés 1-0 UE Cornellà
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20221218-athletic-club-b-sd-logrones-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20221218
+DTEND;VALUE=DATE:20221219
+SUMMARY:SD LOGROÑÉS | Primera Federación · Grup 2 | J17 | ✈️ | Athl
+ etic Club B 🇪🇸
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20221218-athletic-club-b-sd-logrones@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20221218
+DTEND;VALUE=DATE:20221219
+SUMMARY:Athletic Club B 0-2 SD Logroñés
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20230108-real-sociedad-b-sd-logrones-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230108
+DTEND;VALUE=DATE:20230109
+SUMMARY:SD LOGROÑÉS | Primera Federación · Grup 2 | J18 | ✈️ | Real
+  Sociedad B 🇪🇸
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20230108-real-sociedad-b-sd-logrones@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230108
+DTEND;VALUE=DATE:20230109
+SUMMARY:Real Sociedad B 3-0 SD Logroñés
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20230115-sd-logrones-cd-numancia-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230115
+DTEND;VALUE=DATE:20230116
+SUMMARY:SD LOGROÑÉS | Primera Federación · Grup 2 | J19 | 🏟️ | CD 
+ Numancia 🇪🇸
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20230115-sd-logrones-cd-numancia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230115
+DTEND;VALUE=DATE:20230116
+SUMMARY:SD Logroñés 1-1 CD Numancia
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20230122-gimnastic-de-tarragona-sd-logrones-dia@spo
+ rtcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230122
+DTEND;VALUE=DATE:20230123
+SUMMARY:SD LOGROÑÉS | Primera Federación · Grup 2 | J20 | ✈️ | Gimn
+ àstic de Tarragona 🇪🇸
+DESCRIPTION:Primera Federación · Grup 2\nStadiumi: Nou Estadi Costa Daura
+ da
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20230122-gimnastic-de-tarragona-sd-logrones@sportca
+ l
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230122
+DTEND;VALUE=DATE:20230123
+SUMMARY:Gimnàstic de Tarragona 0-0 SD Logroñés
+DESCRIPTION:Primera Federación · Grup 2
+LOCATION:Nou Estadi Costa Daurada
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20230128-sd-logrones-real-murcia-cf-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230128
+DTEND;VALUE=DATE:20230129
+SUMMARY:SD LOGROÑÉS | Primera Federación · Grup 2 | J21 | 🏟️ | Rea
+ l Murcia CF 🇪🇸
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20230128-sd-logrones-real-murcia-cf@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230128
+DTEND;VALUE=DATE:20230129
+SUMMARY:SD Logroñés 1-0 Real Murcia CF
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20230205-ca-osasuna-b-sd-logrones-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230205
+DTEND;VALUE=DATE:20230206
+SUMMARY:SD LOGROÑÉS | Primera Federación · Grup 2 | J22 | ✈️ | CA O
+ sasuna B 🇪🇸
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20230205-ca-osasuna-b-sd-logrones@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230205
+DTEND;VALUE=DATE:20230206
+SUMMARY:CA Osasuna B 0-1 SD Logroñés
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20230212-sd-logrones-ud-logrones-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230212
+DTEND;VALUE=DATE:20230213
+SUMMARY:SD LOGROÑÉS | Primera Federación · Grup 2 | J23 | 🏟️ | UD 
+ Logroñés 🇪🇸
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20230212-sd-logrones-ud-logrones@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230212
+DTEND;VALUE=DATE:20230213
+SUMMARY:SD Logroñés 0-0 UD Logroñés
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20230219-cf-la-nucia-sd-logrones-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230219
+DTEND;VALUE=DATE:20230220
+SUMMARY:SD LOGROÑÉS | Primera Federación · Grup 2 | J24 | ✈️ | CF L
+ a Nucía 🇪🇸
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20230219-cf-la-nucia-sd-logrones@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230219
+DTEND;VALUE=DATE:20230220
+SUMMARY:CF La Nucía 2-2 SD Logroñés
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20230226-sd-logrones-real-union-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230226
+DTEND;VALUE=DATE:20230227
+SUMMARY:SD LOGROÑÉS | Primera Federación · Grup 2 | J25 | 🏟️ | Rea
+ l Unión 🇪🇸
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20230226-sd-logrones-real-union@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230226
+DTEND;VALUE=DATE:20230227
+SUMMARY:SD Logroñés 1-0 Real Unión
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20230304-ue-cornella-sd-logrones-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230304
+DTEND;VALUE=DATE:20230305
+SUMMARY:SD LOGROÑÉS | Primera Federación · Grup 2 | J26 | ✈️ | UE C
+ ornellà 🇪🇸
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20230304-ue-cornella-sd-logrones@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230304
+DTEND;VALUE=DATE:20230305
+SUMMARY:UE Cornellà 1-1 SD Logroñés
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20230312-sd-logrones-athletic-club-b-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230312
+DTEND;VALUE=DATE:20230313
+SUMMARY:SD LOGROÑÉS | Primera Federación · Grup 2 | J27 | 🏟️ | Ath
+ letic Club B 🇪🇸
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20230312-sd-logrones-athletic-club-b@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230312
+DTEND;VALUE=DATE:20230313
+SUMMARY:SD Logroñés 1-1 Athletic Club B
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20230319-cd-alcoyano-sd-logrones-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230319
+DTEND;VALUE=DATE:20230320
+SUMMARY:SD LOGROÑÉS | Primera Federación · Grup 2 | J28 | ✈️ | CD A
+ lcoyano 🇪🇸
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20230319-cd-alcoyano-sd-logrones@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230319
+DTEND;VALUE=DATE:20230320
+SUMMARY:CD Alcoyano 2-0 SD Logroñés
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20230325-sd-logrones-cd-eldense-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230325
+DTEND;VALUE=DATE:20230326
+SUMMARY:SD LOGROÑÉS | Primera Federación · Grup 2 | J29 | 🏟️ | CD 
+ Eldense 🇪🇸
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20230325-sd-logrones-cd-eldense@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230325
+DTEND;VALUE=DATE:20230326
+SUMMARY:SD Logroñés 2-1 CD Eldense
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20230402-cd-calahorra-sd-logrones-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230402
+DTEND;VALUE=DATE:20230403
+SUMMARY:SD LOGROÑÉS | Primera Federación · Grup 2 | J30 | ✈️ | CD C
+ alahorra 🇪🇸
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20230402-cd-calahorra-sd-logrones@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230402
+DTEND;VALUE=DATE:20230403
+SUMMARY:CD Calahorra 0-1 SD Logroñés
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20230409-sd-logrones-real-sociedad-b-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230409
+DTEND;VALUE=DATE:20230410
+SUMMARY:SD LOGROÑÉS | Primera Federación · Grup 2 | J31 | 🏟️ | Rea
+ l Sociedad B 🇪🇸
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20230409-sd-logrones-real-sociedad-b@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230409
+DTEND;VALUE=DATE:20230410
+SUMMARY:SD Logroñés 0-0 Real Sociedad B
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20230415-fc-barcelona-atletic-sd-logrones-dia@sport
+ cal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230415
+DTEND;VALUE=DATE:20230416
+SUMMARY:SD LOGROÑÉS | Primera Federación · Grup 2 | J32 | ✈️ | FC B
+ arcelona Atlètic 🇪🇸
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20230415-fc-barcelona-atletic-sd-logrones@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230415
+DTEND;VALUE=DATE:20230416
+SUMMARY:FC Barcelona Atlètic 3-0 SD Logroñés
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20230423-sd-logrones-sabadell-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230423
+DTEND;VALUE=DATE:20230424
+SUMMARY:SD LOGROÑÉS | Primera Federación · Grup 2 | J33 | 🏟️ | Sab
+ adell 🇪🇸
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20230423-sd-logrones-sabadell@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230423
+DTEND;VALUE=DATE:20230424
+SUMMARY:SD Logroñés 0-1 Sabadell
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20230430-cd-numancia-sd-logrones-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230430
+DTEND;VALUE=DATE:20230501
+SUMMARY:SD LOGROÑÉS | Primera Federación · Grup 2 | J34 | ✈️ | CD N
+ umancia 🇪🇸
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20230430-cd-numancia-sd-logrones@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230430
+DTEND;VALUE=DATE:20230501
+SUMMARY:CD Numancia 1-3 SD Logroñés
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20230507-cd-castellon-sd-logrones-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230507
+DTEND;VALUE=DATE:20230508
+SUMMARY:SD LOGROÑÉS | Primera Federación · Grup 2 | J35 | ✈️ | CD C
+ astellón 🇪🇸
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20230507-cd-castellon-sd-logrones@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230507
+DTEND;VALUE=DATE:20230508
+SUMMARY:CD Castellón 1-0 SD Logroñés
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20230514-sd-logrones-sd-amorebieta-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230514
+DTEND;VALUE=DATE:20230515
+SUMMARY:SD LOGROÑÉS | Primera Federación · Grup 2 | J36 | 🏟️ | SD 
+ Amorebieta 🇪🇸
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20230514-sd-logrones-sd-amorebieta@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230514
+DTEND;VALUE=DATE:20230515
+SUMMARY:SD Logroñés 1-1 SD Amorebieta
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20230520-cf-intercity-sd-logrones-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230520
+DTEND;VALUE=DATE:20230521
+SUMMARY:SD LOGROÑÉS | Primera Federación · Grup 2 | J37 | ✈️ | CF I
+ ntercity 🇪🇸
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20230520-cf-intercity-sd-logrones@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230520
+DTEND;VALUE=DATE:20230521
+SUMMARY:CF Intercity 1-0 SD Logroñés
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20230527-sd-logrones-cd-atletico-baleares-dia@sport
+ cal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230527
+DTEND;VALUE=DATE:20230528
+SUMMARY:SD LOGROÑÉS | Primera Federación · Grup 2 | J38 | 🏟️ | CD 
+ Atlético Baleares 🇪🇸
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20230527-sd-logrones-cd-atletico-baleares@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230527
+DTEND;VALUE=DATE:20230528
+SUMMARY:SD Logroñés 1-2 CD Atlético Baleares
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20230827-sd-logrones-fc-barcelona-atletic-dia@sport
+ cal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230827
+DTEND;VALUE=DATE:20230828
+SUMMARY:SD LOGROÑÉS | Primera Federación · Grup 1 | J1 | 🏟️ | FC B
+ arcelona Atlètic 🇪🇸
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20230827-sd-logrones-fc-barcelona-atletic@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230827
+DTEND;VALUE=DATE:20230828
+SUMMARY:SD Logroñés 1-0 FC Barcelona Atlètic
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20230903-cd-arenteiro-sd-logrones-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230903
+DTEND;VALUE=DATE:20230904
+SUMMARY:SD LOGROÑÉS | Primera Federación · Grup 1 | J2 | ✈️ | CD Ar
+ enteiro 🇪🇸
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20230903-cd-arenteiro-sd-logrones@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230903
+DTEND;VALUE=DATE:20230904
+SUMMARY:CD Arenteiro 3-0 SD Logroñés
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20230910-sd-logrones-sestao-river-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230910
+DTEND;VALUE=DATE:20230911
+SUMMARY:SD LOGROÑÉS | Primera Federación · Grup 1 | J3 | 🏟️ | Sest
+ ao River 🇪🇸
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20230910-sd-logrones-sestao-river@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230910
+DTEND;VALUE=DATE:20230911
+SUMMARY:SD Logroñés 3-0 Sestao River
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20230916-sabadell-sd-logrones-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230916
+DTEND;VALUE=DATE:20230917
+SUMMARY:SD LOGROÑÉS | Primera Federación · Grup 1 | J4 | ✈️ | Sabad
+ ell 🇪🇸
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20230916-sabadell-sd-logrones@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230916
+DTEND;VALUE=DATE:20230917
+SUMMARY:Sabadell 1-2 SD Logroñés
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20230924-sd-logrones-cf-rayo-majadahonda-dia@sportc
+ al
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230924
+DTEND;VALUE=DATE:20230925
+SUMMARY:SD LOGROÑÉS | Primera Federación · Grup 1 | J5 | 🏟️ | CF R
+ ayo Majadahonda 🇪🇸
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20230924-sd-logrones-cf-rayo-majadahonda@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230924
+DTEND;VALUE=DATE:20230925
+SUMMARY:SD Logroñés 0-1 CF Rayo Majadahonda
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20230930-cultural-leonesa-sd-logrones-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230930
+DTEND;VALUE=DATE:20231001
+SUMMARY:SD LOGROÑÉS | Primera Federación · Grup 1 | J6 | ✈️ | Cultu
+ ral Leonesa 🇪🇸
+DESCRIPTION:Primera Federación · Grup 1\nStadiumi: Estadio Reino de León
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20230930-cultural-leonesa-sd-logrones@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230930
+DTEND;VALUE=DATE:20231001
+SUMMARY:Cultural Leonesa 1-0 SD Logroñés
+DESCRIPTION:Primera Federación · Grup 1
+LOCATION:Estadio Reino de León
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20231007-sd-logrones-unionistas-de-salamanca-dia@sp
+ ortcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20231007
+DTEND;VALUE=DATE:20231008
+SUMMARY:SD LOGROÑÉS | Primera Federación · Grup 1 | J7 | 🏟️ | Unio
+ nistas de Salamanca 🇪🇸
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20231007-sd-logrones-unionistas-de-salamanca@sportc
+ al
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20231007
+DTEND;VALUE=DATE:20231008
+SUMMARY:SD Logroñés 0-1 Unionistas de Salamanca
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20231015-cd-lugo-sd-logrones-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20231015
+DTEND;VALUE=DATE:20231016
+SUMMARY:SD LOGROÑÉS | Primera Federación · Grup 1 | J8 | ✈️ | CD Lu
+ go 🇪🇸
+DESCRIPTION:Primera Federación · Grup 1\nStadiumi: Estadio Anxo Carro
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20231015-cd-lugo-sd-logrones@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20231015
+DTEND;VALUE=DATE:20231016
+SUMMARY:CD Lugo 2-1 SD Logroñés
+DESCRIPTION:Primera Federación · Grup 1
+LOCATION:Estadio Anxo Carro
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20231022-sd-logrones-ue-cornella-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20231022
+DTEND;VALUE=DATE:20231023
+SUMMARY:SD LOGROÑÉS | Primera Federación · Grup 1 | J9 | 🏟️ | UE C
+ ornellà 🇪🇸
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20231022-sd-logrones-ue-cornella@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20231022
+DTEND;VALUE=DATE:20231023
+SUMMARY:SD Logroñés 2-2 UE Cornellà
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20231028-cf-fuenlabrada-sd-logrones-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20231028
+DTEND;VALUE=DATE:20231029
+SUMMARY:SD LOGROÑÉS | Primera Federación · Grup 1 | J10 | ✈️ | CF F
+ uenlabrada 🇪🇸
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20231028-cf-fuenlabrada-sd-logrones@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20231028
+DTEND;VALUE=DATE:20231029
+SUMMARY:CF Fuenlabrada 2-1 SD Logroñés
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20231105-sd-logrones-sd-tarazona-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20231105
+DTEND;VALUE=DATE:20231106
+SUMMARY:SD LOGROÑÉS | Primera Federación · Grup 1 | J11 | 🏟️ | SD 
+ Tarazona 🇪🇸
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20231105-sd-logrones-sd-tarazona@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20231105
+DTEND;VALUE=DATE:20231106
+SUMMARY:SD Logroñés 2-1 SD Tarazona
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20231111-deportivo-la-coruna-sd-logrones-dia@sportc
+ al
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20231111
+DTEND;VALUE=DATE:20231112
+SUMMARY:SD LOGROÑÉS | Primera Federación · Grup 1 | J12 | ✈️ | Depo
+ rtivo La Coruña 🇪🇸
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20231111-deportivo-la-coruna-sd-logrones@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20231111
+DTEND;VALUE=DATE:20231112
+SUMMARY:Deportivo La Coruña 2-0 SD Logroñés
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20231119-sd-logrones-real-sociedad-b-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20231119
+DTEND;VALUE=DATE:20231120
+SUMMARY:SD LOGROÑÉS | Primera Federación · Grup 1 | J13 | 🏟️ | Rea
+ l Sociedad B 🇪🇸
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20231119-sd-logrones-real-sociedad-b@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20231119
+DTEND;VALUE=DATE:20231120
+SUMMARY:SD Logroñés 0-2 Real Sociedad B
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20231126-real-union-sd-logrones-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20231126
+DTEND;VALUE=DATE:20231127
+SUMMARY:SD LOGROÑÉS | Primera Federación · Grup 1 | J14 | ✈️ | Real
+  Unión 🇪🇸
+DESCRIPTION:Primera Federación · Grup 1\nStadiumi: Stadium Gal
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20231126-real-union-sd-logrones@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20231126
+DTEND;VALUE=DATE:20231127
+SUMMARY:Real Unión 0-1 SD Logroñés
+DESCRIPTION:Primera Federación · Grup 1
+LOCATION:Stadium Gal
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20231203-sd-logrones-celta-fortuna-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20231203
+DTEND;VALUE=DATE:20231204
+SUMMARY:SD LOGROÑÉS | Primera Federación · Grup 1 | J15 | 🏟️ | Cel
+ ta Fortuna 🇪🇸
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20231203-sd-logrones-celta-fortuna@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20231203
+DTEND;VALUE=DATE:20231204
+SUMMARY:SD Logroñés 2-3 Celta Fortuna
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20231210-cd-teruel-sd-logrones-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20231210
+DTEND;VALUE=DATE:20231211
+SUMMARY:SD LOGROÑÉS | Primera Federación · Grup 1 | J16 | ✈️ | CD T
+ eruel 🇪🇸
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20231210-cd-teruel-sd-logrones@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20231210
+DTEND;VALUE=DATE:20231211
+SUMMARY:CD Teruel 0-2 SD Logroñés
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20231217-sd-logrones-gimnastic-de-tarragona-dia@spo
+ rtcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20231217
+DTEND;VALUE=DATE:20231218
+SUMMARY:SD LOGROÑÉS | Primera Federación · Grup 1 | J17 | 🏟️ | Gim
+ nàstic de Tarragona 🇪🇸
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20231217-sd-logrones-gimnastic-de-tarragona@sportca
+ l
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20231217
+DTEND;VALUE=DATE:20231218
+SUMMARY:SD Logroñés 0-2 Gimnàstic de Tarragona
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20240104-ca-osasuna-b-sd-logrones-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20240104
+DTEND;VALUE=DATE:20240105
+SUMMARY:SD LOGROÑÉS | Primera Federación · Grup 1 | J18 | ✈️ | CA O
+ sasuna B 🇪🇸
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20240104-ca-osasuna-b-sd-logrones@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20240104
+DTEND;VALUE=DATE:20240105
+SUMMARY:CA Osasuna B 3-0 SD Logroñés
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20240114-sd-logrones-sd-ponferradina-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20240114
+DTEND;VALUE=DATE:20240115
+SUMMARY:SD LOGROÑÉS | Primera Federación · Grup 1 | J19 | 🏟️ | SD 
+ Ponferradina 🇪🇸
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20240114-sd-logrones-sd-ponferradina@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20240114
+DTEND;VALUE=DATE:20240115
+SUMMARY:SD Logroñés 0-3 SD Ponferradina
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20240121-cf-rayo-majadahonda-sd-logrones-dia@sportc
+ al
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20240121
+DTEND;VALUE=DATE:20240122
+SUMMARY:SD LOGROÑÉS | Primera Federación · Grup 1 | J20 | ✈️ | CF R
+ ayo Majadahonda 🇪🇸
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20240121-cf-rayo-majadahonda-sd-logrones@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20240121
+DTEND;VALUE=DATE:20240122
+SUMMARY:CF Rayo Majadahonda 1-0 SD Logroñés
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20240127-sd-logrones-sabadell-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20240127
+DTEND;VALUE=DATE:20240128
+SUMMARY:SD LOGROÑÉS | Primera Federación · Grup 1 | J21 | 🏟️ | Sab
+ adell 🇪🇸
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20240127-sd-logrones-sabadell@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20240127
+DTEND;VALUE=DATE:20240128
+SUMMARY:SD Logroñés 1-1 Sabadell
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20240204-fc-barcelona-atletic-sd-logrones-dia@sport
+ cal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20240204
+DTEND;VALUE=DATE:20240205
+SUMMARY:SD LOGROÑÉS | Primera Federación · Grup 1 | J22 | ✈️ | FC B
+ arcelona Atlètic 🇪🇸
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20240204-fc-barcelona-atletic-sd-logrones@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20240204
+DTEND;VALUE=DATE:20240205
+SUMMARY:FC Barcelona Atlètic 1-1 SD Logroñés
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20240210-sd-logrones-deportivo-la-coruna-dia@sportc
+ al
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20240210
+DTEND;VALUE=DATE:20240211
+SUMMARY:SD LOGROÑÉS | Primera Federación · Grup 1 | J23 | 🏟️ | Dep
+ ortivo La Coruña 🇪🇸
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20240210-sd-logrones-deportivo-la-coruna@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20240210
+DTEND;VALUE=DATE:20240211
+SUMMARY:SD Logroñés 0-5 Deportivo La Coruña
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20240217-ue-cornella-sd-logrones-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20240217
+DTEND;VALUE=DATE:20240218
+SUMMARY:SD LOGROÑÉS | Primera Federación · Grup 1 | J24 | ✈️ | UE C
+ ornellà 🇪🇸
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20240217-ue-cornella-sd-logrones@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20240217
+DTEND;VALUE=DATE:20240218
+SUMMARY:UE Cornellà 0-0 SD Logroñés
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20240224-sd-logrones-cd-arenteiro-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20240224
+DTEND;VALUE=DATE:20240225
+SUMMARY:SD LOGROÑÉS | Primera Federación · Grup 1 | J25 | 🏟️ | CD 
+ Arenteiro 🇪🇸
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20240224-sd-logrones-cd-arenteiro@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20240224
+DTEND;VALUE=DATE:20240225
+SUMMARY:SD Logroñés 1-0 CD Arenteiro
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20240302-real-sociedad-b-sd-logrones-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20240302
+DTEND;VALUE=DATE:20240303
+SUMMARY:SD LOGROÑÉS | Primera Federación · Grup 1 | J26 | ✈️ | Real
+  Sociedad B 🇪🇸
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20240302-real-sociedad-b-sd-logrones@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20240302
+DTEND;VALUE=DATE:20240303
+SUMMARY:Real Sociedad B 1-0 SD Logroñés
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20240309-sd-logrones-cd-teruel-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20240309
+DTEND;VALUE=DATE:20240310
+SUMMARY:SD LOGROÑÉS | Primera Federación · Grup 1 | J27 | 🏟️ | CD 
+ Teruel 🇪🇸
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20240309-sd-logrones-cd-teruel@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20240309
+DTEND;VALUE=DATE:20240310
+SUMMARY:SD Logroñés 0-2 CD Teruel
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20240316-sestao-river-sd-logrones-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20240316
+DTEND;VALUE=DATE:20240317
+SUMMARY:SD LOGROÑÉS | Primera Federación · Grup 1 | J28 | ✈️ | Sest
+ ao River 🇪🇸
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20240316-sestao-river-sd-logrones@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20240316
+DTEND;VALUE=DATE:20240317
+SUMMARY:Sestao River 2-0 SD Logroñés
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20240323-sd-logrones-real-union-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20240323
+DTEND;VALUE=DATE:20240324
+SUMMARY:SD LOGROÑÉS | Primera Federación · Grup 1 | J29 | 🏟️ | Rea
+ l Unión 🇪🇸
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20240323-sd-logrones-real-union@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20240323
+DTEND;VALUE=DATE:20240324
+SUMMARY:SD Logroñés 1-1 Real Unión
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20240330-unionistas-de-salamanca-sd-logrones-dia@sp
+ ortcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20240330
+DTEND;VALUE=DATE:20240331
+SUMMARY:SD LOGROÑÉS | Primera Federación · Grup 1 | J30 | ✈️ | Unio
+ nistas de Salamanca 🇪🇸
+DESCRIPTION:Primera Federación · Grup 1\nStadiumi: Estadio Municipal Rein
+ a Sofía
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20240330-unionistas-de-salamanca-sd-logrones@sportc
+ al
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20240330
+DTEND;VALUE=DATE:20240331
+SUMMARY:Unionistas de Salamanca 1-0 SD Logroñés
+DESCRIPTION:Primera Federación · Grup 1
+LOCATION:Estadio Municipal Reina Sofía
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20240407-sd-logrones-cultural-leonesa-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20240407
+DTEND;VALUE=DATE:20240408
+SUMMARY:SD LOGROÑÉS | Primera Federación · Grup 1 | J31 | 🏟️ | Cul
+ tural Leonesa 🇪🇸
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20240407-sd-logrones-cultural-leonesa@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20240407
+DTEND;VALUE=DATE:20240408
+SUMMARY:SD Logroñés 0-0 Cultural Leonesa
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20240414-sd-ponferradina-sd-logrones-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20240414
+DTEND;VALUE=DATE:20240415
+SUMMARY:SD LOGROÑÉS | Primera Federación · Grup 1 | J32 | ✈️ | SD P
+ onferradina 🇪🇸
+DESCRIPTION:Primera Federación · Grup 1\nStadiumi: Estadio El Toralín
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20240414-sd-ponferradina-sd-logrones@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20240414
+DTEND;VALUE=DATE:20240415
+SUMMARY:SD Ponferradina 3-0 SD Logroñés
+DESCRIPTION:Primera Federación · Grup 1
+LOCATION:Estadio El Toralín
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20240421-sd-logrones-ca-osasuna-b-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20240421
+DTEND;VALUE=DATE:20240422
+SUMMARY:SD LOGROÑÉS | Primera Federación · Grup 1 | J33 | 🏟️ | CA 
+ Osasuna B 🇪🇸
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20240421-sd-logrones-ca-osasuna-b@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20240421
+DTEND;VALUE=DATE:20240422
+SUMMARY:SD Logroñés 1-1 CA Osasuna B
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20240427-celta-fortuna-sd-logrones-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20240427
+DTEND;VALUE=DATE:20240428
+SUMMARY:SD LOGROÑÉS | Primera Federación · Grup 1 | J34 | ✈️ | Celt
+ a Fortuna 🇪🇸
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20240427-celta-fortuna-sd-logrones@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20240427
+DTEND;VALUE=DATE:20240428
+SUMMARY:Celta Fortuna 4-0 SD Logroñés
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20240504-sd-logrones-cf-fuenlabrada-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20240504
+DTEND;VALUE=DATE:20240505
+SUMMARY:SD LOGROÑÉS | Primera Federación · Grup 1 | J35 | 🏟️ | CF 
+ Fuenlabrada 🇪🇸
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20240504-sd-logrones-cf-fuenlabrada@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20240504
+DTEND;VALUE=DATE:20240505
+SUMMARY:SD Logroñés 0-0 CF Fuenlabrada
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20240511-gimnastic-de-tarragona-sd-logrones-dia@spo
+ rtcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20240511
+DTEND;VALUE=DATE:20240512
+SUMMARY:SD LOGROÑÉS | Primera Federación · Grup 1 | J36 | ✈️ | Gimn
+ àstic de Tarragona 🇪🇸
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20240511-gimnastic-de-tarragona-sd-logrones@sportca
+ l
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20240511
+DTEND;VALUE=DATE:20240512
+SUMMARY:Gimnàstic de Tarragona 2-1 SD Logroñés
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20240518-sd-logrones-cd-lugo-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20240518
+DTEND;VALUE=DATE:20240519
+SUMMARY:SD LOGROÑÉS | Primera Federación · Grup 1 | J37 | 🏟️ | CD 
+ Lugo 🇪🇸
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20240518-sd-logrones-cd-lugo@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20240518
+DTEND;VALUE=DATE:20240519
+SUMMARY:SD Logroñés 2-1 CD Lugo
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20240525-sd-tarazona-sd-logrones-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20240525
+DTEND;VALUE=DATE:20240526
+SUMMARY:SD LOGROÑÉS | Primera Federación · Grup 1 | J38 | ✈️ | SD T
+ arazona 🇪🇸
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20240525-sd-tarazona-sd-logrones@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20240525
+DTEND;VALUE=DATE:20240526
+SUMMARY:SD Tarazona 0-2 SD Logroñés
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g2-20240901-cd-calahorra-sd-logrones-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20240901
+DTEND;VALUE=DATE:20240902
+SUMMARY:SD LOGROÑÉS | Segunda Federación · Grup 2 | J1 | ✈️ | CD Ca
+ lahorra 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g2-20240901-cd-calahorra-sd-logrones@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20240901
+DTEND;VALUE=DATE:20240902
+SUMMARY:CD Calahorra 1-4 SD Logroñés
+DESCRIPTION:Segunda Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g2-20240908-sd-logrones-cd-teruel-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20240908
+DTEND;VALUE=DATE:20240909
+SUMMARY:SD LOGROÑÉS | Segunda Federación · Grup 2 | J2 | 🏟️ | CD T
+ eruel 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 2\nStadiumi: Estadio Las Gaunas
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g2-20240908-sd-logrones-cd-teruel@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20240908
+DTEND;VALUE=DATE:20240909
+SUMMARY:SD Logroñés 1-1 CD Teruel
+DESCRIPTION:Segunda Federación · Grup 2
+LOCATION:Estadio Las Gaunas
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g2-20240915-sd-logrones-arenas-de-getxo-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20240915
+DTEND;VALUE=DATE:20240916
+SUMMARY:SD LOGROÑÉS | Segunda Federación · Grup 2 | J3 | 🏟️ | Aren
+ as de Getxo 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 2\nStadiumi: Estadio Las Gaunas
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g2-20240915-sd-logrones-arenas-de-getxo@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20240915
+DTEND;VALUE=DATE:20240916
+SUMMARY:SD Logroñés 2-1 Arenas de Getxo
+DESCRIPTION:Segunda Federación · Grup 2
+LOCATION:Estadio Las Gaunas
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g2-20240922-cd-anguiano-sd-logrones-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20240922
+DTEND;VALUE=DATE:20240923
+SUMMARY:SD LOGROÑÉS | Segunda Federación · Grup 2 | J4 | ✈️ | CD An
+ guiano 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g2-20240922-cd-anguiano-sd-logrones@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20240922
+DTEND;VALUE=DATE:20240923
+SUMMARY:CD Anguiano 0-1 SD Logroñés
+DESCRIPTION:Segunda Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g2-20240929-sd-logrones-ud-barbastro-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20240929
+DTEND;VALUE=DATE:20240930
+SUMMARY:SD LOGROÑÉS | Segunda Federación · Grup 2 | J5 | 🏟️ | UD B
+ arbastro 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 2\nStadiumi: Estadio Las Gaunas
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g2-20240929-sd-logrones-ud-barbastro@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20240929
+DTEND;VALUE=DATE:20240930
+SUMMARY:SD Logroñés 0-0 UD Barbastro
+DESCRIPTION:Segunda Federación · Grup 2
+LOCATION:Estadio Las Gaunas
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g2-20241005-cd-subiza-sd-logrones-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20241005
+DTEND;VALUE=DATE:20241006
+SUMMARY:SD LOGROÑÉS | Segunda Federación · Grup 2 | J6 | ✈️ | CD Su
+ biza 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g2-20241005-cd-subiza-sd-logrones@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20241005
+DTEND;VALUE=DATE:20241006
+SUMMARY:CD Subiza 2-3 SD Logroñés
+DESCRIPTION:Segunda Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g2-20241013-sd-logrones-real-sociedad-c-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20241013
+DTEND;VALUE=DATE:20241014
+SUMMARY:SD LOGROÑÉS | Segunda Federación · Grup 2 | J7 | 🏟️ | Real
+  Sociedad C 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 2\nStadiumi: Estadio Las Gaunas
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g2-20241013-sd-logrones-real-sociedad-c@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20241013
+DTEND;VALUE=DATE:20241014
+SUMMARY:SD Logroñés 0-0 Real Sociedad C
+DESCRIPTION:Segunda Federación · Grup 2
+LOCATION:Estadio Las Gaunas
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g2-20241020-cd-alfaro-sd-logrones-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20241020
+DTEND;VALUE=DATE:20241021
+SUMMARY:SD LOGROÑÉS | Segunda Federación · Grup 2 | J8 | ✈️ | CD Al
+ faro 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g2-20241020-cd-alfaro-sd-logrones@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20241020
+DTEND;VALUE=DATE:20241021
+SUMMARY:CD Alfaro 1-4 SD Logroñés
+DESCRIPTION:Segunda Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g2-20241027-sd-logrones-deportivo-aragon-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20241027
+DTEND;VALUE=DATE:20241028
+SUMMARY:SD LOGROÑÉS | Segunda Federación · Grup 2 | J9 | 🏟️ | Depo
+ rtivo Aragón 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 2\nStadiumi: Estadio Las Gaunas
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g2-20241027-sd-logrones-deportivo-aragon@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20241027
+DTEND;VALUE=DATE:20241028
+SUMMARY:SD Logroñés 1-1 Deportivo Aragón
+DESCRIPTION:Segunda Federación · Grup 2
+LOCATION:Estadio Las Gaunas
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g2-20241103-deportivo-alaves-b-sd-logrones-dia@sportc
+ al
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20241103
+DTEND;VALUE=DATE:20241104
+SUMMARY:SD LOGROÑÉS | Segunda Federación · Grup 2 | J10 | ✈️ | Depo
+ rtivo Alavés B 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g2-20241103-deportivo-alaves-b-sd-logrones@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20241103
+DTEND;VALUE=DATE:20241104
+SUMMARY:Deportivo Alavés B 0-3 SD Logroñés
+DESCRIPTION:Segunda Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g2-20241110-sd-logrones-ud-logrones-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20241110
+DTEND;VALUE=DATE:20241111
+SUMMARY:SD LOGROÑÉS | Segunda Federación · Grup 2 | J11 | 🏟️ | UD 
+ Logroñés 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 2\nStadiumi: Estadio Las Gaunas
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g2-20241110-sd-logrones-ud-logrones@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20241110
+DTEND;VALUE=DATE:20241111
+SUMMARY:SD Logroñés 0-0 UD Logroñés
+DESCRIPTION:Segunda Federación · Grup 2
+LOCATION:Estadio Las Gaunas
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g2-20241117-sd-gernika-sd-logrones-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20241117
+DTEND;VALUE=DATE:20241118
+SUMMARY:SD LOGROÑÉS | Segunda Federación · Grup 2 | J12 | ✈️ | SD G
+ ernika 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g2-20241117-sd-gernika-sd-logrones@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20241117
+DTEND;VALUE=DATE:20241118
+SUMMARY:SD Gernika 1-0 SD Logroñés
+DESCRIPTION:Segunda Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g2-20241124-sd-logrones-cd-izarra-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20241124
+DTEND;VALUE=DATE:20241125
+SUMMARY:SD LOGROÑÉS | Segunda Federación · Grup 2 | J13 | 🏟️ | CD 
+ Izarra 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 2\nStadiumi: Estadio Las Gaunas
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g2-20241124-sd-logrones-cd-izarra@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20241124
+DTEND;VALUE=DATE:20241125
+SUMMARY:SD Logroñés 2-3 CD Izarra
+DESCRIPTION:Segunda Federación · Grup 2
+LOCATION:Estadio Las Gaunas
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g2-20241208-sd-logrones-cd-tudelano-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20241208
+DTEND;VALUE=DATE:20241209
+SUMMARY:SD LOGROÑÉS | Segunda Federación · Grup 2 | J15 | 🏟️ | CD 
+ Tudelano 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 2\nStadiumi: Estadio Las Gaunas
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g2-20241208-sd-logrones-cd-tudelano@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20241208
+DTEND;VALUE=DATE:20241209
+SUMMARY:SD Logroñés 1-1 CD Tudelano
+DESCRIPTION:Segunda Federación · Grup 2
+LOCATION:Estadio Las Gaunas
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g2-20241214-sd-eibar-b-sd-logrones-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20241214
+DTEND;VALUE=DATE:20241215
+SUMMARY:SD LOGROÑÉS | Segunda Federación · Grup 2 | J16 | ✈️ | SD E
+ ibar B 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g2-20241214-sd-eibar-b-sd-logrones@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20241214
+DTEND;VALUE=DATE:20241215
+SUMMARY:SD Eibar B 1-1 SD Logroñés
+DESCRIPTION:Segunda Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g2-20241222-sd-logrones-utebo-fc-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20241222
+DTEND;VALUE=DATE:20241223
+SUMMARY:SD LOGROÑÉS | Segunda Federación · Grup 2 | J17 | 🏟️ | Ute
+ bo FC 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 2\nStadiumi: Estadio Las Gaunas
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g2-20241222-sd-logrones-utebo-fc@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20241222
+DTEND;VALUE=DATE:20241223
+SUMMARY:SD Logroñés 0-1 Utebo FC
+DESCRIPTION:Segunda Federación · Grup 2
+LOCATION:Estadio Las Gaunas
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g2-20250105-sd-ejea-sd-logrones-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20250105
+DTEND;VALUE=DATE:20250106
+SUMMARY:SD LOGROÑÉS | Segunda Federación · Grup 2 | J14 | ✈️ | SD E
+ jea 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g2-20250105-sd-ejea-sd-logrones@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20250105
+DTEND;VALUE=DATE:20250106
+SUMMARY:SD Ejea 0-1 SD Logroñés
+DESCRIPTION:Segunda Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g2-20250112-sd-logrones-cd-calahorra-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20250112
+DTEND;VALUE=DATE:20250113
+SUMMARY:SD LOGROÑÉS | Segunda Federación · Grup 2 | J18 | 🏟️ | CD 
+ Calahorra 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 2\nStadiumi: Estadio Las Gaunas
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g2-20250112-sd-logrones-cd-calahorra@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20250112
+DTEND;VALUE=DATE:20250113
+SUMMARY:SD Logroñés 1-0 CD Calahorra
+DESCRIPTION:Segunda Federación · Grup 2
+LOCATION:Estadio Las Gaunas
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g2-20250119-cd-teruel-sd-logrones-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20250119
+DTEND;VALUE=DATE:20250120
+SUMMARY:SD LOGROÑÉS | Segunda Federación · Grup 2 | J19 | ✈️ | CD T
+ eruel 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g2-20250119-cd-teruel-sd-logrones@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20250119
+DTEND;VALUE=DATE:20250120
+SUMMARY:CD Teruel 2-1 SD Logroñés
+DESCRIPTION:Segunda Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g2-20250125-arenas-de-getxo-sd-logrones-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20250125
+DTEND;VALUE=DATE:20250126
+SUMMARY:SD LOGROÑÉS | Segunda Federación · Grup 2 | J20 | ✈️ | Aren
+ as de Getxo 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g2-20250125-arenas-de-getxo-sd-logrones@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20250125
+DTEND;VALUE=DATE:20250126
+SUMMARY:Arenas de Getxo 2-3 SD Logroñés
+DESCRIPTION:Segunda Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g2-20250202-sd-logrones-cd-anguiano-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20250202
+DTEND;VALUE=DATE:20250203
+SUMMARY:SD LOGROÑÉS | Segunda Federación · Grup 2 | J21 | 🏟️ | CD 
+ Anguiano 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 2\nStadiumi: Estadio Las Gaunas
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g2-20250202-sd-logrones-cd-anguiano@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20250202
+DTEND;VALUE=DATE:20250203
+SUMMARY:SD Logroñés 0-1 CD Anguiano
+DESCRIPTION:Segunda Federación · Grup 2
+LOCATION:Estadio Las Gaunas
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g2-20250209-ud-barbastro-sd-logrones-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20250209
+DTEND;VALUE=DATE:20250210
+SUMMARY:SD LOGROÑÉS | Segunda Federación · Grup 2 | J22 | ✈️ | UD B
+ arbastro 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 2\nStadiumi: Municipal de Deportes
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g2-20250209-ud-barbastro-sd-logrones@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20250209
+DTEND;VALUE=DATE:20250210
+SUMMARY:UD Barbastro 2-3 SD Logroñés
+DESCRIPTION:Segunda Federación · Grup 2
+LOCATION:Municipal de Deportes
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g2-20250216-sd-logrones-cd-subiza-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20250216
+DTEND;VALUE=DATE:20250217
+SUMMARY:SD LOGROÑÉS | Segunda Federación · Grup 2 | J23 | 🏟️ | CD 
+ Subiza 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 2\nStadiumi: Estadio Las Gaunas
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g2-20250216-sd-logrones-cd-subiza@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20250216
+DTEND;VALUE=DATE:20250217
+SUMMARY:SD Logroñés 3-0 CD Subiza
+DESCRIPTION:Segunda Federación · Grup 2
+LOCATION:Estadio Las Gaunas
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g2-20250223-real-sociedad-c-sd-logrones-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20250223
+DTEND;VALUE=DATE:20250224
+SUMMARY:SD LOGROÑÉS | Segunda Federación · Grup 2 | J24 | ✈️ | Real
+  Sociedad C 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g2-20250223-real-sociedad-c-sd-logrones@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20250223
+DTEND;VALUE=DATE:20250224
+SUMMARY:Real Sociedad C 0-1 SD Logroñés
+DESCRIPTION:Segunda Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g2-20250302-sd-logrones-cd-alfaro-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20250302
+DTEND;VALUE=DATE:20250303
+SUMMARY:SD LOGROÑÉS | Segunda Federación · Grup 2 | J25 | 🏟️ | CD 
+ Alfaro 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 2\nStadiumi: Estadio Las Gaunas
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g2-20250302-sd-logrones-cd-alfaro@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20250302
+DTEND;VALUE=DATE:20250303
+SUMMARY:SD Logroñés 4-1 CD Alfaro
+DESCRIPTION:Segunda Federación · Grup 2
+LOCATION:Estadio Las Gaunas
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g2-20250309-deportivo-aragon-sd-logrones-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20250309
+DTEND;VALUE=DATE:20250310
+SUMMARY:SD LOGROÑÉS | Segunda Federación · Grup 2 | J26 | ✈️ | Depo
+ rtivo Aragón 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g2-20250309-deportivo-aragon-sd-logrones@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20250309
+DTEND;VALUE=DATE:20250310
+SUMMARY:Deportivo Aragón 1-2 SD Logroñés
+DESCRIPTION:Segunda Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g2-20250316-sd-logrones-deportivo-alaves-b-dia@sportc
+ al
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20250316
+DTEND;VALUE=DATE:20250317
+SUMMARY:SD LOGROÑÉS | Segunda Federación · Grup 2 | J27 | 🏟️ | Dep
+ ortivo Alavés B 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 2\nStadiumi: Estadio Las Gaunas
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g2-20250316-sd-logrones-deportivo-alaves-b@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20250316
+DTEND;VALUE=DATE:20250317
+SUMMARY:SD Logroñés 0-0 Deportivo Alavés B
+DESCRIPTION:Segunda Federación · Grup 2
+LOCATION:Estadio Las Gaunas
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g2-20250323-ud-logrones-sd-logrones-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20250323
+DTEND;VALUE=DATE:20250324
+SUMMARY:SD LOGROÑÉS | Segunda Federación · Grup 2 | J28 | ✈️ | UD L
+ ogroñés 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g2-20250323-ud-logrones-sd-logrones@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20250323
+DTEND;VALUE=DATE:20250324
+SUMMARY:UD Logroñés 1-1 SD Logroñés
+DESCRIPTION:Segunda Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g2-20250330-sd-logrones-sd-gernika-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20250330
+DTEND;VALUE=DATE:20250331
+SUMMARY:SD LOGROÑÉS | Segunda Federación · Grup 2 | J29 | 🏟️ | SD 
+ Gernika 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 2\nStadiumi: Estadio Las Gaunas
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g2-20250330-sd-logrones-sd-gernika@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20250330
+DTEND;VALUE=DATE:20250331
+SUMMARY:SD Logroñés 3-1 SD Gernika
+DESCRIPTION:Segunda Federación · Grup 2
+LOCATION:Estadio Las Gaunas
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g2-20250406-cd-izarra-sd-logrones-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20250406
+DTEND;VALUE=DATE:20250407
+SUMMARY:SD LOGROÑÉS | Segunda Federación · Grup 2 | J30 | ✈️ | CD I
+ zarra 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g2-20250406-cd-izarra-sd-logrones@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20250406
+DTEND;VALUE=DATE:20250407
+SUMMARY:CD Izarra 1-2 SD Logroñés
+DESCRIPTION:Segunda Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g2-20250413-sd-logrones-sd-ejea-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20250413
+DTEND;VALUE=DATE:20250414
+SUMMARY:SD LOGROÑÉS | Segunda Federación · Grup 2 | J31 | 🏟️ | SD 
+ Ejea 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 2\nStadiumi: Estadio Las Gaunas
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g2-20250413-sd-logrones-sd-ejea@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20250413
+DTEND;VALUE=DATE:20250414
+SUMMARY:SD Logroñés 2-1 SD Ejea
+DESCRIPTION:Segunda Federación · Grup 2
+LOCATION:Estadio Las Gaunas
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g2-20250419-cd-tudelano-sd-logrones-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20250419
+DTEND;VALUE=DATE:20250420
+SUMMARY:SD LOGROÑÉS | Segunda Federación · Grup 2 | J32 | ✈️ | CD T
+ udelano 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 2\nStadiumi: Estadio Ciudad de Tude
+ la
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g2-20250419-cd-tudelano-sd-logrones@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20250419
+DTEND;VALUE=DATE:20250420
+SUMMARY:CD Tudelano 0-1 SD Logroñés
+DESCRIPTION:Segunda Federación · Grup 2
+LOCATION:Estadio Ciudad de Tudela
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g2-20250427-sd-logrones-sd-eibar-b-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20250427
+DTEND;VALUE=DATE:20250428
+SUMMARY:SD LOGROÑÉS | Segunda Federación · Grup 2 | J33 | 🏟️ | SD 
+ Eibar B 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 2\nStadiumi: Estadio Las Gaunas
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g2-20250427-sd-logrones-sd-eibar-b@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20250427
+DTEND;VALUE=DATE:20250428
+SUMMARY:SD Logroñés 2-0 SD Eibar B
+DESCRIPTION:Segunda Federación · Grup 2
+LOCATION:Estadio Las Gaunas
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g2-20250504-utebo-fc-sd-logrones-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20250504
+DTEND;VALUE=DATE:20250505
+SUMMARY:SD LOGROÑÉS | Segunda Federación · Grup 2 | J34 | ✈️ | Uteb
+ o FC 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 2\nStadiumi: Santa Ana
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g2-20250504-utebo-fc-sd-logrones@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20250504
+DTEND;VALUE=DATE:20250505
+SUMMARY:Utebo FC 2-1 SD Logroñés
+DESCRIPTION:Segunda Federación · Grup 2
+LOCATION:Santa Ana
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g2-20250510-cd-estepona-sd-logrones-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20250510
+DTEND;VALUE=DATE:20250511
+SUMMARY:SD LOGROÑÉS | Segunda Federación · Grup 2 | Play-off - Gjysmëf
+ inalet | ✈️ | CD Estepona 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 2\nStadiumi: Estadio Francisco Muñ
+ oz Pérez\, Estepona
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g2-20250510-cd-estepona-sd-logrones@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20250510
+DTEND;VALUE=DATE:20250511
+SUMMARY:CD Estepona 1-1 SD Logroñés
+DESCRIPTION:Segunda Federación · Grup 2
+LOCATION:Estadio Francisco Muñoz Pérez\, Estepona
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g4-20250510-cd-estepona-sd-logrones-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20250510
+DTEND;VALUE=DATE:20250511
+SUMMARY:SD LOGROÑÉS | Segunda Federación · Grup 4 | Play-off - Gjysmëf
+ inalet | ✈️ | CD Estepona 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 4\nStadiumi: Estadio Francisco Muñ
+ oz Pérez\, Estepona
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g4-20250510-cd-estepona-sd-logrones@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20250510
+DTEND;VALUE=DATE:20250511
+SUMMARY:CD Estepona 1-1 SD Logroñés
+DESCRIPTION:Segunda Federación · Grup 4
+LOCATION:Estadio Francisco Muñoz Pérez\, Estepona
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g2-20250518-sd-logrones-cd-estepona-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20250518
+DTEND;VALUE=DATE:20250519
+SUMMARY:SD LOGROÑÉS | Segunda Federación · Grup 2 | Play-off - Gjysmëf
+ inalet | 🏟️ | CD Estepona 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 2\nStadiumi: Estadio Las Gaunas\, L
+ ogroño
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g2-20250518-sd-logrones-cd-estepona@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20250518
+DTEND;VALUE=DATE:20250519
+SUMMARY:SD Logroñés 1-2 CD Estepona
+DESCRIPTION:Segunda Federación · Grup 2
+LOCATION:Estadio Las Gaunas\, Logroño
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g4-20250518-sd-logrones-cd-estepona-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20250518
+DTEND;VALUE=DATE:20250519
+SUMMARY:SD LOGROÑÉS | Segunda Federación · Grup 4 | Play-off - Gjysmëf
+ inalet | 🏟️ | CD Estepona 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 4\nStadiumi: Estadio Las Gaunas\, L
+ ogroño
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g4-20250518-sd-logrones-cd-estepona@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20250518
+DTEND;VALUE=DATE:20250519
+SUMMARY:SD Logroñés 1-2 CD Estepona
+DESCRIPTION:Segunda Federación · Grup 4
+LOCATION:Estadio Las Gaunas\, Logroño
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g2-20250907-sd-logrones-sd-eibar-b-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20250907
+DTEND;VALUE=DATE:20250908
+SUMMARY:SD LOGROÑÉS | Segunda Federación · Grup 2 | J1 | 🏟️ | SD E
+ ibar B 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 2\nStadiumi: Estadio Las Gaunas
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g2-20250907-sd-logrones-sd-eibar-b@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20250907
+DTEND;VALUE=DATE:20250908
+SUMMARY:SD Logroñés 2-0 SD Eibar B
+DESCRIPTION:Segunda Federación · Grup 2
+LOCATION:Estadio Las Gaunas
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g2-20250913-cd-basconia-sd-logrones-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20250913
+DTEND;VALUE=DATE:20250914
+SUMMARY:SD LOGROÑÉS | Segunda Federación · Grup 2 | J2 | ✈️ | CD Ba
+ sconia 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g2-20250913-cd-basconia-sd-logrones@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20250913
+DTEND;VALUE=DATE:20250914
+SUMMARY:CD Basconia 0-0 SD Logroñés
+DESCRIPTION:Segunda Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g2-20250921-deportivo-alaves-b-sd-logrones-dia@sportc
+ al
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20250921
+DTEND;VALUE=DATE:20250922
+SUMMARY:SD LOGROÑÉS | Segunda Federación · Grup 2 | J3 | ✈️ | Depor
+ tivo Alavés B 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g2-20250921-deportivo-alaves-b-sd-logrones@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20250921
+DTEND;VALUE=DATE:20250922
+SUMMARY:Deportivo Alavés B 0-1 SD Logroñés
+DESCRIPTION:Segunda Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g2-20250928-sd-logrones-sd-amorebieta-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20250928
+DTEND;VALUE=DATE:20250929
+SUMMARY:SD LOGROÑÉS | Segunda Federación · Grup 2 | J4 | 🏟️ | SD A
+ morebieta 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 2\nStadiumi: Estadio Las Gaunas
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g2-20250928-sd-logrones-sd-amorebieta@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20250928
+DTEND;VALUE=DATE:20250929
+SUMMARY:SD Logroñés 1-1 SD Amorebieta
+DESCRIPTION:Segunda Federación · Grup 2
+LOCATION:Estadio Las Gaunas
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g2-20251004-sd-logrones-sd-gernika-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20251004
+DTEND;VALUE=DATE:20251005
+SUMMARY:SD LOGROÑÉS | Segunda Federación · Grup 2 | J5 | 🏟️ | SD G
+ ernika 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 2\nStadiumi: Estadio Las Gaunas
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g2-20251004-sd-logrones-sd-gernika@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20251004
+DTEND;VALUE=DATE:20251005
+SUMMARY:SD Logroñés 1-1 SD Gernika
+DESCRIPTION:Segunda Federación · Grup 2
+LOCATION:Estadio Las Gaunas
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g2-20251011-utebo-fc-sd-logrones-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20251011
+DTEND;VALUE=DATE:20251012
+SUMMARY:SD LOGROÑÉS | Segunda Federación · Grup 2 | J6 | ✈️ | Utebo
+  FC 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 2\nStadiumi: Santa Ana
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g2-20251011-utebo-fc-sd-logrones@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20251011
+DTEND;VALUE=DATE:20251012
+SUMMARY:Utebo FC 3-2 SD Logroñés
+DESCRIPTION:Segunda Federación · Grup 2
+LOCATION:Santa Ana
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g2-20251019-sd-logrones-cd-alfaro-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20251019
+DTEND;VALUE=DATE:20251020
+SUMMARY:SD LOGROÑÉS | Segunda Federación · Grup 2 | J7 | 🏟️ | CD A
+ lfaro 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 2\nStadiumi: Estadio Las Gaunas
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g2-20251019-sd-logrones-cd-alfaro@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20251019
+DTEND;VALUE=DATE:20251020
+SUMMARY:SD Logroñés 1-0 CD Alfaro
+DESCRIPTION:Segunda Federación · Grup 2
+LOCATION:Estadio Las Gaunas
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g2-20251025-deportivo-aragon-sd-logrones-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20251025
+DTEND;VALUE=DATE:20251026
+SUMMARY:SD LOGROÑÉS | Segunda Federación · Grup 2 | J8 | ✈️ | Depor
+ tivo Aragón 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g2-20251025-deportivo-aragon-sd-logrones@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20251025
+DTEND;VALUE=DATE:20251026
+SUMMARY:Deportivo Aragón 0-1 SD Logroñés
+DESCRIPTION:Segunda Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
 UID:copadelrey-20251028-sd-logrones-racing-santander-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20251028
 DTEND;VALUE=DATE:20251029
 SUMMARY:SD LOGROÑÉS | Copa del Rey | Raundi i parë - Grup 1 | 🏟️ | 
@@ -113,7 +2941,7 @@ DESCRIPTION:Fillimi: 19:30 (Europe/Madrid) · Copa del Rey\nStadiumi: Estad
 END:VEVENT
 BEGIN:VEVENT
 UID:copadelrey-20251028-sd-logrones-racing-santander@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART:20251028T183000Z
 DTEND:20251028T201500Z
 SUMMARY:SD Logroñés 0-4 Racing de Santander
@@ -121,8 +2949,506 @@ DESCRIPTION:Copa del Rey
 LOCATION:Estadio Las Gaunas\, Logroño
 END:VEVENT
 BEGIN:VEVENT
+UID:segundafederacion-g2-20251101-cd-tudelano-sd-logrones-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20251101
+DTEND;VALUE=DATE:20251102
+SUMMARY:SD LOGROÑÉS | Segunda Federación · Grup 2 | J9 | ✈️ | CD Tu
+ delano 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 2\nStadiumi: Estadio Ciudad de Tude
+ la
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g2-20251101-cd-tudelano-sd-logrones@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20251101
+DTEND;VALUE=DATE:20251102
+SUMMARY:CD Tudelano 3-0 SD Logroñés
+DESCRIPTION:Segunda Federación · Grup 2
+LOCATION:Estadio Ciudad de Tudela
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g2-20251108-sd-logrones-naxara-cd-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20251108
+DTEND;VALUE=DATE:20251109
+SUMMARY:SD LOGROÑÉS | Segunda Federación · Grup 2 | J10 | 🏟️ | Ná
+ xara CD 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 2\nStadiumi: Estadio Las Gaunas
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g2-20251108-sd-logrones-naxara-cd@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20251108
+DTEND;VALUE=DATE:20251109
+SUMMARY:SD Logroñés 2-0 Náxara CD
+DESCRIPTION:Segunda Federación · Grup 2
+LOCATION:Estadio Las Gaunas
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g2-20251116-real-union-sd-logrones-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20251116
+DTEND;VALUE=DATE:20251117
+SUMMARY:SD LOGROÑÉS | Segunda Federación · Grup 2 | J11 | ✈️ | Real
+  Unión 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g2-20251116-real-union-sd-logrones@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20251116
+DTEND;VALUE=DATE:20251117
+SUMMARY:Real Unión 2-1 SD Logroñés
+DESCRIPTION:Segunda Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g2-20251123-sd-logrones-sd-ejea-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20251123
+DTEND;VALUE=DATE:20251124
+SUMMARY:SD LOGROÑÉS | Segunda Federación · Grup 2 | J12 | 🏟️ | SD 
+ Ejea 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 2\nStadiumi: Estadio Las Gaunas
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g2-20251123-sd-logrones-sd-ejea@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20251123
+DTEND;VALUE=DATE:20251124
+SUMMARY:SD Logroñés 0-0 SD Ejea
+DESCRIPTION:Segunda Federación · Grup 2
+LOCATION:Estadio Las Gaunas
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g2-20251130-sestao-river-sd-logrones-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20251130
+DTEND;VALUE=DATE:20251201
+SUMMARY:SD LOGROÑÉS | Segunda Federación · Grup 2 | J13 | ✈️ | Sest
+ ao River 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g2-20251130-sestao-river-sd-logrones@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20251130
+DTEND;VALUE=DATE:20251201
+SUMMARY:Sestao River 1-1 SD Logroñés
+DESCRIPTION:Segunda Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g2-20251206-sd-logrones-cd-ebro-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20251206
+DTEND;VALUE=DATE:20251207
+SUMMARY:SD LOGROÑÉS | Segunda Federación · Grup 2 | J14 | 🏟️ | CD 
+ Ebro 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 2\nStadiumi: Estadio Las Gaunas
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g2-20251206-sd-logrones-cd-ebro@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20251206
+DTEND;VALUE=DATE:20251207
+SUMMARY:SD Logroñés 2-1 CD Ebro
+DESCRIPTION:Segunda Federación · Grup 2
+LOCATION:Estadio Las Gaunas
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g2-20251213-sd-beasain-sd-logrones-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20251213
+DTEND;VALUE=DATE:20251214
+SUMMARY:SD LOGROÑÉS | Segunda Federación · Grup 2 | J15 | ✈️ | SD B
+ easain 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g2-20251213-sd-beasain-sd-logrones@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20251213
+DTEND;VALUE=DATE:20251214
+SUMMARY:SD Beasain 2-0 SD Logroñés
+DESCRIPTION:Segunda Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g2-20251221-sd-logrones-ud-logrones-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20251221
+DTEND;VALUE=DATE:20251222
+SUMMARY:SD LOGROÑÉS | Segunda Federación · Grup 2 | J16 | 🏟️ | UD 
+ Logroñés 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 2\nStadiumi: Estadio Las Gaunas
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g2-20251221-sd-logrones-ud-logrones@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20251221
+DTEND;VALUE=DATE:20251222
+SUMMARY:SD Logroñés 0-4 UD Logroñés
+DESCRIPTION:Segunda Federación · Grup 2
+LOCATION:Estadio Las Gaunas
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g2-20260104-ud-mutilvera-sd-logrones-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20260104
+DTEND;VALUE=DATE:20260105
+SUMMARY:SD LOGROÑÉS | Segunda Federación · Grup 2 | J17 | ✈️ | UD M
+ utilvera 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g2-20260104-ud-mutilvera-sd-logrones@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20260104
+DTEND;VALUE=DATE:20260105
+SUMMARY:UD Mutilvera 1-1 SD Logroñés
+DESCRIPTION:Segunda Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g2-20260110-sd-logrones-deportivo-alaves-b-dia@sportc
+ al
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20260110
+DTEND;VALUE=DATE:20260111
+SUMMARY:SD LOGROÑÉS | Segunda Federación · Grup 2 | J18 | 🏟️ | Dep
+ ortivo Alavés B 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 2\nStadiumi: Estadio Las Gaunas
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g2-20260110-sd-logrones-deportivo-alaves-b@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20260110
+DTEND;VALUE=DATE:20260111
+SUMMARY:SD Logroñés 0-0 Deportivo Alavés B
+DESCRIPTION:Segunda Federación · Grup 2
+LOCATION:Estadio Las Gaunas
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g2-20260117-sd-eibar-b-sd-logrones-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20260117
+DTEND;VALUE=DATE:20260118
+SUMMARY:SD LOGROÑÉS | Segunda Federación · Grup 2 | J19 | ✈️ | SD E
+ ibar B 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g2-20260117-sd-eibar-b-sd-logrones@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20260117
+DTEND;VALUE=DATE:20260118
+SUMMARY:SD Eibar B 0-0 SD Logroñés
+DESCRIPTION:Segunda Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g2-20260124-sd-logrones-real-union-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20260124
+DTEND;VALUE=DATE:20260125
+SUMMARY:SD LOGROÑÉS | Segunda Federación · Grup 2 | J20 | 🏟️ | Rea
+ l Unión 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 2\nStadiumi: Estadio Las Gaunas
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g2-20260124-sd-logrones-real-union@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20260124
+DTEND;VALUE=DATE:20260125
+SUMMARY:SD Logroñés 0-0 Real Unión
+DESCRIPTION:Segunda Federación · Grup 2
+LOCATION:Estadio Las Gaunas
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g2-20260131-sd-gernika-sd-logrones-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20260131
+DTEND;VALUE=DATE:20260201
+SUMMARY:SD LOGROÑÉS | Segunda Federación · Grup 2 | J21 | ✈️ | SD G
+ ernika 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g2-20260131-sd-gernika-sd-logrones@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20260131
+DTEND;VALUE=DATE:20260201
+SUMMARY:SD Gernika 2-0 SD Logroñés
+DESCRIPTION:Segunda Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g2-20260207-sd-logrones-sestao-river-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20260207
+DTEND;VALUE=DATE:20260208
+SUMMARY:SD LOGROÑÉS | Segunda Federación · Grup 2 | J22 | 🏟️ | Ses
+ tao River 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 2\nStadiumi: Estadio Las Gaunas
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g2-20260207-sd-logrones-sestao-river@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20260207
+DTEND;VALUE=DATE:20260208
+SUMMARY:SD Logroñés 0-0 Sestao River
+DESCRIPTION:Segunda Federación · Grup 2
+LOCATION:Estadio Las Gaunas
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g2-20260215-cd-ebro-sd-logrones-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20260215
+DTEND;VALUE=DATE:20260216
+SUMMARY:SD LOGROÑÉS | Segunda Federación · Grup 2 | J23 | ✈️ | CD E
+ bro 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 2\nStadiumi: Campo Municipal de Fú
+ tbol La Almozara
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g2-20260215-cd-ebro-sd-logrones@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20260215
+DTEND;VALUE=DATE:20260216
+SUMMARY:CD Ebro 1-1 SD Logroñés
+DESCRIPTION:Segunda Federación · Grup 2
+LOCATION:Campo Municipal de Fútbol La Almozara
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g2-20260222-sd-logrones-sd-beasain-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20260222
+DTEND;VALUE=DATE:20260223
+SUMMARY:SD LOGROÑÉS | Segunda Federación · Grup 2 | J24 | 🏟️ | SD 
+ Beasain 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 2\nStadiumi: Estadio Las Gaunas
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g2-20260222-sd-logrones-sd-beasain@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20260222
+DTEND;VALUE=DATE:20260223
+SUMMARY:SD Logroñés 1-1 SD Beasain
+DESCRIPTION:Segunda Federación · Grup 2
+LOCATION:Estadio Las Gaunas
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g2-20260301-ud-logrones-sd-logrones-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20260301
+DTEND;VALUE=DATE:20260302
+SUMMARY:SD LOGROÑÉS | Segunda Federación · Grup 2 | J25 | ✈️ | UD L
+ ogroñés 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g2-20260301-ud-logrones-sd-logrones@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20260301
+DTEND;VALUE=DATE:20260302
+SUMMARY:UD Logroñés 5-0 SD Logroñés
+DESCRIPTION:Segunda Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g2-20260308-sd-logrones-ud-mutilvera-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20260308
+DTEND;VALUE=DATE:20260309
+SUMMARY:SD LOGROÑÉS | Segunda Federación · Grup 2 | J26 | 🏟️ | UD 
+ Mutilvera 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 2\nStadiumi: Estadio Las Gaunas
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g2-20260308-sd-logrones-ud-mutilvera@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20260308
+DTEND;VALUE=DATE:20260309
+SUMMARY:SD Logroñés 1-3 UD Mutilvera
+DESCRIPTION:Segunda Federación · Grup 2
+LOCATION:Estadio Las Gaunas
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g2-20260314-sd-amorebieta-sd-logrones-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20260314
+DTEND;VALUE=DATE:20260315
+SUMMARY:SD LOGROÑÉS | Segunda Federación · Grup 2 | J27 | ✈️ | SD A
+ morebieta 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g2-20260314-sd-amorebieta-sd-logrones@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20260314
+DTEND;VALUE=DATE:20260315
+SUMMARY:SD Amorebieta 1-0 SD Logroñés
+DESCRIPTION:Segunda Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g2-20260321-sd-logrones-utebo-fc-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20260321
+DTEND;VALUE=DATE:20260322
+SUMMARY:SD LOGROÑÉS | Segunda Federación · Grup 2 | J28 | 🏟️ | Ute
+ bo FC 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 2\nStadiumi: Estadio Las Gaunas
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g2-20260321-sd-logrones-utebo-fc@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20260321
+DTEND;VALUE=DATE:20260322
+SUMMARY:SD Logroñés 1-2 Utebo FC
+DESCRIPTION:Segunda Federación · Grup 2
+LOCATION:Estadio Las Gaunas
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g2-20260328-sd-ejea-sd-logrones-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20260328
+DTEND;VALUE=DATE:20260329
+SUMMARY:SD LOGROÑÉS | Segunda Federación · Grup 2 | J29 | ✈️ | SD E
+ jea 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g2-20260328-sd-ejea-sd-logrones@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20260328
+DTEND;VALUE=DATE:20260329
+SUMMARY:SD Ejea 0-0 SD Logroñés
+DESCRIPTION:Segunda Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g2-20260405-sd-logrones-cd-basconia-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20260405
+DTEND;VALUE=DATE:20260406
+SUMMARY:SD LOGROÑÉS | Segunda Federación · Grup 2 | J30 | 🏟️ | CD 
+ Basconia 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 2\nStadiumi: Estadio Las Gaunas
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g2-20260405-sd-logrones-cd-basconia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20260405
+DTEND;VALUE=DATE:20260406
+SUMMARY:SD Logroñés 0-3 CD Basconia
+DESCRIPTION:Segunda Federación · Grup 2
+LOCATION:Estadio Las Gaunas
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g2-20260412-naxara-cd-sd-logrones-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20260412
+DTEND;VALUE=DATE:20260413
+SUMMARY:SD LOGROÑÉS | Segunda Federación · Grup 2 | J31 | ✈️ | Náx
+ ara CD 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 2\nStadiumi: La Salera
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g2-20260412-naxara-cd-sd-logrones@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20260412
+DTEND;VALUE=DATE:20260413
+SUMMARY:Náxara CD 2-0 SD Logroñés
+DESCRIPTION:Segunda Federación · Grup 2
+LOCATION:La Salera
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g2-20260419-sd-logrones-deportivo-aragon-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20260419
+DTEND;VALUE=DATE:20260420
+SUMMARY:SD LOGROÑÉS | Segunda Federación · Grup 2 | J32 | 🏟️ | Dep
+ ortivo Aragón 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 2\nStadiumi: Estadio Las Gaunas
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g2-20260419-sd-logrones-deportivo-aragon@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20260419
+DTEND;VALUE=DATE:20260420
+SUMMARY:SD Logroñés 1-0 Deportivo Aragón
+DESCRIPTION:Segunda Federación · Grup 2
+LOCATION:Estadio Las Gaunas
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g2-20260426-cd-alfaro-sd-logrones-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20260426
+DTEND;VALUE=DATE:20260427
+SUMMARY:SD LOGROÑÉS | Segunda Federación · Grup 2 | J33 | ✈️ | CD A
+ lfaro 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g2-20260426-cd-alfaro-sd-logrones@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20260426
+DTEND;VALUE=DATE:20260427
+SUMMARY:CD Alfaro 0-1 SD Logroñés
+DESCRIPTION:Segunda Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g2-20260503-sd-logrones-cd-tudelano-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20260503
+DTEND;VALUE=DATE:20260504
+SUMMARY:SD LOGROÑÉS | Segunda Federación · Grup 2 | J34 | 🏟️ | CD 
+ Tudelano 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 2\nStadiumi: Estadio Las Gaunas
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g2-20260503-sd-logrones-cd-tudelano@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20260503
+DTEND;VALUE=DATE:20260504
+SUMMARY:SD Logroñés 0-1 CD Tudelano
+DESCRIPTION:Segunda Federación · Grup 2
+LOCATION:Estadio Las Gaunas
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g2-20260510-cd-castellon-b-sd-logrones-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20260510
+DTEND;VALUE=DATE:20260511
+SUMMARY:SD LOGROÑÉS | Segunda Federación · Grup 2 | Play-outs - Finalja
+  | ✈️ | CD Castellón B 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 2\nStadiumi: Skyfi Castalia\, Caste
+ llón de la Plana
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g2-20260510-cd-castellon-b-sd-logrones@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20260510
+DTEND;VALUE=DATE:20260511
+SUMMARY:CD Castellón B 2-3 SD Logroñés
+DESCRIPTION:Segunda Federación · Grup 2
+LOCATION:Skyfi Castalia\, Castellón de la Plana
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g2-20260517-sd-logrones-cd-castellon-b-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20260517
+DTEND;VALUE=DATE:20260518
+SUMMARY:SD LOGROÑÉS | Segunda Federación · Grup 2 | Play-outs - Finalja
+  | 🏟️ | CD Castellón B 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 2\nStadiumi: Las Gaunas\, Logroño
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g2-20260517-sd-logrones-cd-castellon-b@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20260517
+DTEND;VALUE=DATE:20260518
+SUMMARY:SD Logroñés 1-0 CD Castellón B
+DESCRIPTION:Segunda Federación · Grup 2
+LOCATION:Las Gaunas\, Logroño
+END:VEVENT
+BEGIN:VEVENT
 UID:segundafederacion-g2-20260906-sd-logrones-rcd-espanyol-b-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20260906
 DTEND;VALUE=DATE:20260907
 SUMMARY:SD LOGROÑÉS | Segunda Federación · Grup 2 | J1 | 🏟️ | RCD 
@@ -131,7 +3457,7 @@ DESCRIPTION:Segunda Federación · Grup 2\nStadiumi: Estadio Las Gaunas
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g2-20260906-sd-logrones-rcd-espanyol-b@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20260906
 DTEND;VALUE=DATE:20260907
 SUMMARY:SD Logroñés 1-2 RCD Espanyol B
@@ -140,7 +3466,7 @@ LOCATION:Estadio Las Gaunas
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g2-20260913-utebo-fc-sd-logrones-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20260913
 DTEND;VALUE=DATE:20260914
 SUMMARY:SD LOGROÑÉS | Segunda Federación · Grup 2 | J2 | ✈️ | Utebo
@@ -149,7 +3475,7 @@ DESCRIPTION:Segunda Federación · Grup 2\nStadiumi: Santa Ana
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g2-20260913-utebo-fc-sd-logrones@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20260913
 DTEND;VALUE=DATE:20260914
 SUMMARY:Utebo FC 1-1 SD Logroñés
@@ -158,7 +3484,7 @@ LOCATION:Santa Ana
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g2-20260920-sd-logrones-girona-fc-b-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20260921
 SUMMARY:SD LOGROÑÉS | Segunda Federación · Grup 2 | J3 | 🏟️ | Giro
@@ -167,7 +3493,7 @@ DESCRIPTION:Segunda Federación · Grup 2\nStadiumi: Estadio Las Gaunas
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g2-20260920-sd-logrones-girona-fc-b@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20260921
 SUMMARY:SD Logroñés 2-2 Girona FC B
@@ -176,7 +3502,7 @@ LOCATION:Estadio Las Gaunas
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g2-20260927-sd-logrones-ue-olot-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20260927
 DTEND;VALUE=DATE:20260928
 SUMMARY:SD LOGROÑÉS | Segunda Federación · Grup 2 | J4 | 🏟️ | UE O
@@ -185,7 +3511,7 @@ DESCRIPTION:Segunda Federación · Grup 2\nStadiumi: Estadio Las Gaunas
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g2-20260927-sd-logrones-ue-olot@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20260927
 DTEND;VALUE=DATE:20260928
 SUMMARY:SD Logroñés 0-2 UE Olot
@@ -194,7 +3520,7 @@ LOCATION:Estadio Las Gaunas
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g2-20261003-pena-sport-fc-sd-logrones-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261003
 DTEND;VALUE=DATE:20261004
 SUMMARY:SD LOGROÑÉS | Segunda Federación · Grup 2 | J5 | ✈️ | Peña
@@ -203,7 +3529,7 @@ DESCRIPTION:Segunda Federación · Grup 2\nStadiumi: Campo de San Francisco
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g2-20261003-pena-sport-fc-sd-logrones@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261003
 DTEND;VALUE=DATE:20261004
 SUMMARY:Peña Sport FC 4-0 SD Logroñés
@@ -213,7 +3539,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g2-20261010-fc-barcelona-atletic-sd-logrones-dia@spor
  tcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261010
 DTEND;VALUE=DATE:20261011
 SUMMARY:SD LOGROÑÉS | Segunda Federación · Grup 2 | J6 | ✈️ | FC Ba
@@ -222,7 +3548,7 @@ DESCRIPTION:Segunda Federación · Grup 2\nStadiumi: Miniestadi
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g2-20261010-fc-barcelona-atletic-sd-logrones@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261010
 DTEND;VALUE=DATE:20261011
 SUMMARY:FC Barcelona Atlètic 1-0 SD Logroñés
@@ -231,7 +3557,7 @@ LOCATION:Miniestadi
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g2-20261018-sd-logrones-naxara-cd-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261018
 DTEND;VALUE=DATE:20261019
 SUMMARY:SD LOGROÑÉS | Segunda Federación · Grup 2 | J7 | 🏟️ | Náx
@@ -240,7 +3566,7 @@ DESCRIPTION:Segunda Federación · Grup 2\nStadiumi: Estadio Las Gaunas
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g2-20261018-sd-logrones-naxara-cd@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261018
 DTEND;VALUE=DATE:20261019
 SUMMARY:SD Logroñés 1-1 Náxara CD
@@ -249,7 +3575,7 @@ LOCATION:Estadio Las Gaunas
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g2-20261025-sd-logrones-terrassa-fc-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261025
 DTEND;VALUE=DATE:20261026
 SUMMARY:SD LOGROÑÉS | Segunda Federación · Grup 2 | J8 | 🏟️ | Terr
@@ -258,7 +3584,7 @@ DESCRIPTION:Segunda Federación · Grup 2\nStadiumi: Estadio Las Gaunas
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g2-20261025-sd-logrones-terrassa-fc@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261025
 DTEND;VALUE=DATE:20261026
 SUMMARY:SD Logroñés 0-0 Terrassa FC
@@ -267,7 +3593,7 @@ LOCATION:Estadio Las Gaunas
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g2-20261031-cd-ebro-sd-logrones-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261031
 DTEND;VALUE=DATE:20261101
 SUMMARY:SD LOGROÑÉS | Segunda Federación · Grup 2 | J9 | ✈️ | CD Eb
@@ -277,7 +3603,7 @@ DESCRIPTION:Segunda Federación · Grup 2\nStadiumi: Campo Municipal de Fú
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g2-20261031-cd-ebro-sd-logrones@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261031
 DTEND;VALUE=DATE:20261101
 SUMMARY:CD Ebro 2-2 SD Logroñés
@@ -286,7 +3612,7 @@ LOCATION:Campo Municipal de Fútbol La Almozara
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g2-20261108-sd-logrones-cf-calamocha-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261108
 DTEND;VALUE=DATE:20261109
 SUMMARY:SD LOGROÑÉS | Segunda Federación · Grup 2 | J10 | 🏟️ | CF 
@@ -295,7 +3621,7 @@ DESCRIPTION:Segunda Federación · Grup 2\nStadiumi: Estadio Las Gaunas
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g2-20261108-sd-logrones-cf-calamocha@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261108
 DTEND;VALUE=DATE:20261109
 SUMMARY:SD Logroñés 1-0 CF Calamocha
@@ -304,7 +3630,7 @@ LOCATION:Estadio Las Gaunas
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g2-20261114-ca-osasuna-b-sd-logrones-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261114
 DTEND;VALUE=DATE:20261115
 SUMMARY:SD LOGROÑÉS | Segunda Federación · Grup 2 | J11 | ✈️ | CA O
@@ -313,7 +3639,7 @@ DESCRIPTION:Segunda Federación · Grup 2\nStadiumi: Tajonar Facilities
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g2-20261114-ca-osasuna-b-sd-logrones@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261114
 DTEND;VALUE=DATE:20261115
 SUMMARY:CA Osasuna B 2-0 SD Logroñés
@@ -322,7 +3648,7 @@ LOCATION:Tajonar Facilities
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g2-20261122-sd-logrones-cd-arnedo-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261122
 DTEND;VALUE=DATE:20261123
 SUMMARY:SD LOGROÑÉS | Segunda Federación · Grup 2 | J12 | 🏟️ | CD 
@@ -331,7 +3657,7 @@ DESCRIPTION:Segunda Federación · Grup 2\nStadiumi: Estadio Las Gaunas
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g2-20261122-sd-logrones-cd-arnedo@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261122
 DTEND;VALUE=DATE:20261123
 SUMMARY:SD Logroñés 3-0 CD Arnedo
@@ -340,7 +3666,7 @@ LOCATION:Estadio Las Gaunas
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g2-20261129-ud-barbastro-sd-logrones-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261129
 DTEND;VALUE=DATE:20261130
 SUMMARY:SD LOGROÑÉS | Segunda Federación · Grup 2 | J13 | ✈️ | UD B
@@ -349,7 +3675,7 @@ DESCRIPTION:Segunda Federación · Grup 2\nStadiumi: Municipal de Deportes
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g2-20261129-ud-barbastro-sd-logrones@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261129
 DTEND;VALUE=DATE:20261130
 SUMMARY:UD Barbastro 0-0 SD Logroñés
@@ -358,7 +3684,7 @@ LOCATION:Municipal de Deportes
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g2-20261206-sd-logrones-ud-logrones-b-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:SD LOGROÑÉS | Segunda Federación · Grup 2 | J14 | 🏟️ | UD 
@@ -367,7 +3693,7 @@ DESCRIPTION:Segunda Federación · Grup 2\nStadiumi: Estadio Las Gaunas
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g2-20261206-sd-logrones-ud-logrones-b@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:SD Logroñés 0-0 UD Logroñés B
@@ -376,7 +3702,7 @@ LOCATION:Estadio Las Gaunas
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g2-20261212-ce-manresa-sd-logrones-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:SD LOGROÑÉS | Segunda Federación · Grup 2 | J15 | ✈️ | CE M
@@ -385,7 +3711,7 @@ DESCRIPTION:Segunda Federación · Grup 2\nStadiumi: Nou Estadi Municipal
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g2-20261212-ce-manresa-sd-logrones@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:CE Manresa 3-1 SD Logroñés
@@ -394,7 +3720,7 @@ LOCATION:Nou Estadi Municipal
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g2-20261220-sd-logrones-cd-tudelano-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:SD LOGROÑÉS | Segunda Federación · Grup 2 | J16 | 🏟️ | CD 
@@ -403,7 +3729,7 @@ DESCRIPTION:Ora në pritje të konfirmimit · Segunda Federación · Grup 2
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g2-20261220-sd-logrones-cd-tudelano@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:SD Logroñés - CD Tudelano · TBD
@@ -413,7 +3739,7 @@ LOCATION:Estadio Las Gaunas
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g2-20270110-reus-fc-reddis-sd-logrones-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:SD LOGROÑÉS | Segunda Federación · Grup 2 | J17 | ✈️ | Reus
@@ -422,7 +3748,7 @@ DESCRIPTION:Ora në pritje të konfirmimit · Segunda Federación · Grup 2
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g2-20270110-reus-fc-reddis-sd-logrones@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:Reus FC Reddis - SD Logroñés · TBD
@@ -433,7 +3759,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g2-20270117-sd-logrones-fc-barcelona-atletic-dia@spor
  tcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 SUMMARY:SD LOGROÑÉS | Segunda Federación · Grup 2 | J18 | 🏟️ | FC 
@@ -442,7 +3768,7 @@ DESCRIPTION:Ora në pritje të konfirmimit · Segunda Federación · Grup 2
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g2-20270117-sd-logrones-fc-barcelona-atletic@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 SUMMARY:SD Logroñés - FC Barcelona Atlètic · TBD
@@ -452,7 +3778,7 @@ LOCATION:Estadio Las Gaunas
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g2-20270124-girona-fc-b-sd-logrones-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
 SUMMARY:SD LOGROÑÉS | Segunda Federación · Grup 2 | J19 | ✈️ | Giro
@@ -461,7 +3787,7 @@ DESCRIPTION:Ora në pritje të konfirmimit · Segunda Federación · Grup 2
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g2-20270124-girona-fc-b-sd-logrones@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
 SUMMARY:Girona FC B - SD Logroñés · TBD
@@ -471,7 +3797,7 @@ LOCATION:Palau Girona-Fontajau
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g2-20270131-cf-calamocha-sd-logrones-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:SD LOGROÑÉS | Segunda Federación · Grup 2 | J20 | ✈️ | CF C
@@ -480,7 +3806,7 @@ DESCRIPTION:Ora në pritje të konfirmimit · Segunda Federación · Grup 2
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g2-20270131-cf-calamocha-sd-logrones@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:CF Calamocha - SD Logroñés · TBD
@@ -490,7 +3816,7 @@ LOCATION:Polideportivo Jumaya
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g2-20270206-sd-logrones-pena-sport-fc-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:SD LOGROÑÉS | Segunda Federación · Grup 2 | J21 | 🏟️ | Pe
@@ -499,7 +3825,7 @@ DESCRIPTION:Ora në pritje të konfirmimit · Segunda Federación · Grup 2
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g2-20270206-sd-logrones-pena-sport-fc@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:SD Logroñés - Peña Sport FC · TBD
@@ -509,7 +3835,7 @@ LOCATION:Estadio Las Gaunas
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g2-20270214-terrassa-fc-sd-logrones-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
 SUMMARY:SD LOGROÑÉS | Segunda Federación · Grup 2 | J22 | ✈️ | Terr
@@ -518,7 +3844,7 @@ DESCRIPTION:Ora në pritje të konfirmimit · Segunda Federación · Grup 2
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g2-20270214-terrassa-fc-sd-logrones@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
 SUMMARY:Terrassa FC - SD Logroñés · TBD
@@ -528,7 +3854,7 @@ LOCATION:Estadi Olímpic de Terrassa
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g2-20270221-sd-logrones-cd-ebro-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270221
 DTEND;VALUE=DATE:20270222
 SUMMARY:SD LOGROÑÉS | Segunda Federación · Grup 2 | J23 | 🏟️ | CD 
@@ -537,7 +3863,7 @@ DESCRIPTION:Ora në pritje të konfirmimit · Segunda Federación · Grup 2
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g2-20270221-sd-logrones-cd-ebro@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270221
 DTEND;VALUE=DATE:20270222
 SUMMARY:SD Logroñés - CD Ebro · TBD
@@ -547,7 +3873,7 @@ LOCATION:Estadio Las Gaunas
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g2-20270228-cd-arnedo-sd-logrones-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:SD LOGROÑÉS | Segunda Federación · Grup 2 | J24 | ✈️ | CD A
@@ -556,7 +3882,7 @@ DESCRIPTION:Ora në pritje të konfirmimit · Segunda Federación · Grup 2
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g2-20270228-cd-arnedo-sd-logrones@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:CD Arnedo - SD Logroñés · TBD
@@ -566,7 +3892,7 @@ LOCATION:Sendero
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g2-20270307-sd-logrones-ca-osasuna-b-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270308
 SUMMARY:SD LOGROÑÉS | Segunda Federación · Grup 2 | J25 | 🏟️ | CA 
@@ -575,7 +3901,7 @@ DESCRIPTION:Ora në pritje të konfirmimit · Segunda Federación · Grup 2
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g2-20270307-sd-logrones-ca-osasuna-b@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270308
 SUMMARY:SD Logroñés - CA Osasuna B · TBD
@@ -585,7 +3911,7 @@ LOCATION:Estadio Las Gaunas
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g2-20270314-naxara-cd-sd-logrones-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
 SUMMARY:SD LOGROÑÉS | Segunda Federación · Grup 2 | J26 | ✈️ | Náx
@@ -594,7 +3920,7 @@ DESCRIPTION:Ora në pritje të konfirmimit · Segunda Federación · Grup 2
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g2-20270314-naxara-cd-sd-logrones@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
 SUMMARY:Náxara CD - SD Logroñés · TBD
@@ -604,7 +3930,7 @@ LOCATION:La Salera
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g2-20270321-sd-logrones-ud-barbastro-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270321
 DTEND;VALUE=DATE:20270322
 SUMMARY:SD LOGROÑÉS | Segunda Federación · Grup 2 | J27 | 🏟️ | UD 
@@ -613,7 +3939,7 @@ DESCRIPTION:Ora në pritje të konfirmimit · Segunda Federación · Grup 2
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g2-20270321-sd-logrones-ud-barbastro@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270321
 DTEND;VALUE=DATE:20270322
 SUMMARY:SD Logroñés - UD Barbastro · TBD
@@ -623,7 +3949,7 @@ LOCATION:Estadio Las Gaunas
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g2-20270328-ud-logrones-b-sd-logrones-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270328
 DTEND;VALUE=DATE:20270329
 SUMMARY:SD LOGROÑÉS | Segunda Federación · Grup 2 | J28 | ✈️ | UD L
@@ -632,7 +3958,7 @@ DESCRIPTION:Ora në pritje të konfirmimit · Segunda Federación · Grup 2
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g2-20270328-ud-logrones-b-sd-logrones@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270328
 DTEND;VALUE=DATE:20270329
 SUMMARY:UD Logroñés B - SD Logroñés · TBD
@@ -642,7 +3968,7 @@ LOCATION:Ciudad Deportiva UD Logroñés
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g2-20270404-sd-logrones-ce-manresa-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270404
 DTEND;VALUE=DATE:20270405
 SUMMARY:SD LOGROÑÉS | Segunda Federación · Grup 2 | J29 | 🏟️ | CE 
@@ -651,7 +3977,7 @@ DESCRIPTION:Ora në pritje të konfirmimit · Segunda Federación · Grup 2
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g2-20270404-sd-logrones-ce-manresa@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270404
 DTEND;VALUE=DATE:20270405
 SUMMARY:SD Logroñés - CE Manresa · TBD
@@ -661,7 +3987,7 @@ LOCATION:Estadio Las Gaunas
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g2-20270411-cd-tudelano-sd-logrones-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270411
 DTEND;VALUE=DATE:20270412
 SUMMARY:SD LOGROÑÉS | Segunda Federación · Grup 2 | J30 | ✈️ | CD T
@@ -670,7 +3996,7 @@ DESCRIPTION:Ora në pritje të konfirmimit · Segunda Federación · Grup 2
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g2-20270411-cd-tudelano-sd-logrones@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270411
 DTEND;VALUE=DATE:20270412
 SUMMARY:CD Tudelano - SD Logroñés · TBD
@@ -680,7 +4006,7 @@ LOCATION:Estadio Ciudad de Tudela
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g2-20270418-sd-logrones-utebo-fc-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270418
 DTEND;VALUE=DATE:20270419
 SUMMARY:SD LOGROÑÉS | Segunda Federación · Grup 2 | J31 | 🏟️ | Ute
@@ -689,7 +4015,7 @@ DESCRIPTION:Ora në pritje të konfirmimit · Segunda Federación · Grup 2
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g2-20270418-sd-logrones-utebo-fc@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270418
 DTEND;VALUE=DATE:20270419
 SUMMARY:SD Logroñés - Utebo FC · TBD
@@ -699,7 +4025,7 @@ LOCATION:Estadio Las Gaunas
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g2-20270425-rcd-espanyol-b-sd-logrones-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270425
 DTEND;VALUE=DATE:20270426
 SUMMARY:SD LOGROÑÉS | Segunda Federación · Grup 2 | J32 | ✈️ | RCD 
@@ -708,7 +4034,7 @@ DESCRIPTION:Ora në pritje të konfirmimit · Segunda Federación · Grup 2
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g2-20270425-rcd-espanyol-b-sd-logrones@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270425
 DTEND;VALUE=DATE:20270426
 SUMMARY:RCD Espanyol B - SD Logroñés · TBD
@@ -718,7 +4044,7 @@ LOCATION:Ciutat Esportiva Dani Jarque
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g2-20270502-sd-logrones-reus-fc-reddis-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270502
 DTEND;VALUE=DATE:20270503
 SUMMARY:SD LOGROÑÉS | Segunda Federación · Grup 2 | J33 | 🏟️ | Reu
@@ -727,7 +4053,7 @@ DESCRIPTION:Ora në pritje të konfirmimit · Segunda Federación · Grup 2
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g2-20270502-sd-logrones-reus-fc-reddis@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270502
 DTEND;VALUE=DATE:20270503
 SUMMARY:SD Logroñés - Reus FC Reddis · TBD
@@ -737,7 +4063,7 @@ LOCATION:Estadio Las Gaunas
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g2-20270509-ue-olot-sd-logrones-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270509
 DTEND;VALUE=DATE:20270510
 SUMMARY:SD LOGROÑÉS | Segunda Federación · Grup 2 | J34 | ✈️ | UE O
@@ -746,7 +4072,7 @@ DESCRIPTION:Ora në pritje të konfirmimit · Segunda Federación · Grup 2
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g2-20270509-ue-olot-sd-logrones@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270509
 DTEND;VALUE=DATE:20270510
 SUMMARY:UE Olot - SD Logroñés · TBD

@@ -4,11 +4,49 @@ PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Beroe · Totes les competicions
-X-WR-CALDESC:Totes les competicions: Bulgarian Cup\, Bulgarian Super Cup.
-X-SPORTCAL-COMBINED:bulgariancup,bulgariansupercup
+X-WR-CALDESC:Totes les competicions: Bulgarian Cup\, Bulgarian Super Cup\, 
+ Champions.
+X-SPORTCAL-COMBINED:bulgariancup,bulgariansupercup,champions
+BEGIN:VEVENT
+UID:champions-19860917-beroe-dynamo-kyiv-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:19860917
+DTEND;VALUE=DATE:19860918
+SUMMARY:BEROE | Txapeldunen Liga | Lehen kanporaketa | 🏟️ | Dynamo Kyi
+ v
+DESCRIPTION:Hasiera: 18:30 (Europe/Madrid) · UEFA Txapeldunen Liga\nEstadi
+ oa: Beroe Stadium\, Stara Zagora
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19860917-beroe-dynamo-kyiv@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART:19860917T163000Z
+DTEND:19860917T181500Z
+SUMMARY:Beroe 1-1 Dynamo Kyiv
+DESCRIPTION:UEFA Txapeldunen Liga
+LOCATION:Beroe Stadium\, Stara Zagora
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19861001-dynamo-kyiv-beroe-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:19861001
+DTEND;VALUE=DATE:19861002
+SUMMARY:BEROE | Txapeldunen Liga | Lehen kanporaketa | ✈️ | Dynamo Kyiv
+DESCRIPTION:Hasiera: 18:00 (Europe/Madrid) · UEFA Txapeldunen Liga\nEstadi
+ oa: Republican Stadium\, Kyiv
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19861001-dynamo-kyiv-beroe@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART:19861001T170000Z
+DTEND:19861001T184500Z
+SUMMARY:Dynamo Kyiv 2-0 Beroe
+DESCRIPTION:UEFA Txapeldunen Liga
+LOCATION:Republican Stadium\, Kyiv
+END:VEVENT
 BEGIN:VEVENT
 UID:bulgariansupercup-20100811-litex-lovech-beroe-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20100811
 DTEND;VALUE=DATE:20100812
 SUMMARY:BEROE | Bulgariako Superkopa | Finala | ✈️ | Litex Lovech 🇧
@@ -18,7 +56,7 @@ DESCRIPTION:Hasiera: 20:00 (Europe/Madrid) · Bulgariako Superkopa\nEstadio
 END:VEVENT
 BEGIN:VEVENT
 UID:bulgariansupercup-20100811-litex-lovech-beroe@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20100811T180000Z
 DTEND:20100811T194500Z
 SUMMARY:Litex Lovech 2-1 Beroe
@@ -27,7 +65,7 @@ LOCATION:Vasil Levski National Stadium\, Sofia
 END:VEVENT
 BEGIN:VEVENT
 UID:bulgariancup-20130515-beroe-pfc-levski-sofia-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20130515
 DTEND;VALUE=DATE:20130516
 SUMMARY:BEROE | Bulgariako Kopa | Finala | 🏟️ | PFC Levski Sofia 🇧
@@ -37,7 +75,7 @@ DESCRIPTION:Hasiera: 17:30 (Europe/Madrid) · Bulgariako Kopa\nEstadioa: Gr
 END:VEVENT
 BEGIN:VEVENT
 UID:bulgariancup-20130515-beroe-pfc-levski-sofia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20130515T153000Z
 DTEND:20130515T171500Z
 SUMMARY:Beroe 3-3 PFC Levski Sofia
@@ -46,7 +84,7 @@ LOCATION:Gradski\, Lovech
 END:VEVENT
 BEGIN:VEVENT
 UID:bulgariansupercup-20130710-ludogorets-razgrad-beroe-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20130710
 DTEND;VALUE=DATE:20130711
 SUMMARY:BEROE | Bulgariako Superkopa | Finala | ✈️ | Ludogorets Razgrad
@@ -56,7 +94,7 @@ DESCRIPTION:Hasiera: 20:30 (Europe/Madrid) · Bulgariako Superkopa\nEstadio
 END:VEVENT
 BEGIN:VEVENT
 UID:bulgariansupercup-20130710-ludogorets-razgrad-beroe@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20130710T183000Z
 DTEND:20130710T201500Z
 SUMMARY:Ludogorets Razgrad 1-1 Beroe
@@ -65,7 +103,7 @@ LOCATION:Vasil Levski National Stadium\, Sofia
 END:VEVENT
 BEGIN:VEVENT
 UID:bulgariancup-20241114-fratria-varna-beroe-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20241114
 DTEND;VALUE=DATE:20241115
 SUMMARY:BEROE | Bulgariako Kopa | Final-hamaseirenak | ✈️ | Fratria Var
@@ -75,7 +113,7 @@ DESCRIPTION:Hasiera: 12:30 (Europe/Madrid) · Bulgariako Kopa\nEstadioa: St
 END:VEVENT
 BEGIN:VEVENT
 UID:bulgariancup-20241114-fratria-varna-beroe@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20241114T113000Z
 DTEND:20241114T131500Z
 SUMMARY:Fratria Varna 3-3 Beroe
@@ -84,7 +122,7 @@ LOCATION:Stadion Albena 1\, Albena
 END:VEVENT
 BEGIN:VEVENT
 UID:bulgariancup-20241213-beroe-lokomotiv-plovdiv-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20241213
 DTEND;VALUE=DATE:20241214
 SUMMARY:BEROE | Bulgariako Kopa | Final-zortzirenak | 🏟️ | Lokomotiv P
@@ -94,7 +132,7 @@ DESCRIPTION:Hasiera: 15:00 (Europe/Madrid) · Bulgariako Kopa\nEstadioa: St
 END:VEVENT
 BEGIN:VEVENT
 UID:bulgariancup-20241213-beroe-lokomotiv-plovdiv@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20241213T140000Z
 DTEND:20241213T154500Z
 SUMMARY:Beroe 2-0 Lokomotiv Plovdiv
@@ -103,7 +141,7 @@ LOCATION:Stadion Beroe\, Stara Zagora
 END:VEVENT
 BEGIN:VEVENT
 UID:bulgariancup-20250225-botev-vratsa-beroe-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20250225
 DTEND;VALUE=DATE:20250226
 SUMMARY:BEROE | Bulgariako Kopa | Final-laurdenak | ✈️ | Botev Vratsa 
@@ -113,7 +151,7 @@ DESCRIPTION:Hasiera: 17:00 (Europe/Madrid) · Bulgariako Kopa\nEstadioa: St
 END:VEVENT
 BEGIN:VEVENT
 UID:bulgariancup-20250225-botev-vratsa-beroe@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20250225T160000Z
 DTEND:20250225T174500Z
 SUMMARY:Botev Vratsa 0-0 Beroe
@@ -122,7 +160,7 @@ LOCATION:Stadion Hristo Botev\, Vratsa
 END:VEVENT
 BEGIN:VEVENT
 UID:bulgariancup-20251029-vitosha-bistritsa-beroe-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20251029
 DTEND;VALUE=DATE:20251030
 SUMMARY:BEROE | Bulgariako Kopa | Final-hamaseirenak | ✈️ | Vitosha Bis
@@ -132,7 +170,7 @@ DESCRIPTION:Hasiera: 12:30 (Europe/Madrid) · Bulgariako Kopa\nEstadioa: St
 END:VEVENT
 BEGIN:VEVENT
 UID:bulgariancup-20251029-vitosha-bistritsa-beroe@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20251029T113000Z
 DTEND:20251029T131500Z
 SUMMARY:Vitosha Bistritsa 0-0 Beroe
@@ -141,7 +179,7 @@ LOCATION:Stadion Bistritsa\, Bistritsa
 END:VEVENT
 BEGIN:VEVENT
 UID:bulgariancup-20261004-minyor-pernik-beroe-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261004
 DTEND;VALUE=DATE:20261005
 SUMMARY:BEROE | Bulgariako Kopa | Aurre-kanporaketa | ✈️ | Minyor Perni
@@ -151,7 +189,7 @@ DESCRIPTION:Hasiera: 13:00 (Europe/Madrid) · Bulgariako Kopa\nEstadioa: St
 END:VEVENT
 BEGIN:VEVENT
 UID:bulgariancup-20261004-minyor-pernik-beroe@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20261004T110000Z
 DTEND:20261004T124500Z
 SUMMARY:Minyor Pernik 1-2 Beroe
@@ -160,7 +198,7 @@ LOCATION:Stadion Minyor\, Pernik
 END:VEVENT
 BEGIN:VEVENT
 UID:bulgariancup-20261017-beroe-ludogorets-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261017
 DTEND;VALUE=DATE:20261018
 SUMMARY:BEROE | Bulgariako Kopa | Final-hamaseirenak | 🏟️ | Ludogorets
@@ -170,7 +208,7 @@ DESCRIPTION:Hasiera: 17:00 (Europe/Madrid) · Bulgariako Kopa\nEstadioa: St
 END:VEVENT
 BEGIN:VEVENT
 UID:bulgariancup-20261017-beroe-ludogorets@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20261017T150000Z
 DTEND:20261017T164500Z
 SUMMARY:Beroe 0-3 Ludogorets

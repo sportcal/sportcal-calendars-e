@@ -4,11 +4,13 @@ PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Atlético Sanluqueño · Totes les competicions
-X-WR-CALDESC:Totes les competicions: Copa del Rey\, Segunda Federación.
-X-SPORTCAL-COMBINED:copadelrey,segundafederacion-g4
+X-WR-CALDESC:Totes les competicions: Copa del Rey\, Primera Federación\, S
+ egunda Federación\, Segunda Federación\, Segunda Federación.
+X-SPORTCAL-COMBINED:copadelrey,primerafederaciong2,segundafederacion-g1,seg
+ undafederacion-g2,segundafederacion-g4
 BEGIN:VEVENT
 UID:copadelrey-20120830-atletico-sanluqueno-cartagena-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20120830
 DTEND;VALUE=DATE:20120831
 SUMMARY:SANLUQUEÑO | Errege Kopa | Lehen kanporaketa | 🏟️ | FC Cartag
@@ -18,7 +20,7 @@ DESCRIPTION:Hasiera: 21:30 (Europe/Madrid) · Errege Kopa\nEstadioa: El Pal
 END:VEVENT
 BEGIN:VEVENT
 UID:copadelrey-20120830-atletico-sanluqueno-cartagena@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART:20120830T193000Z
 DTEND:20120830T211500Z
 SUMMARY:Atlético Sanluqueño 1-0 FC Cartagena
@@ -27,7 +29,7 @@ LOCATION:El Palmar\, Sanlúcar de Barrameda (Cádiz)
 END:VEVENT
 BEGIN:VEVENT
 UID:copadelrey-20120912-alaves-atletico-sanluqueno-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20120912
 DTEND;VALUE=DATE:20120913
 SUMMARY:SANLUQUEÑO | Errege Kopa | Bigarren kanporaketa | ✈️ | Deporti
@@ -37,7 +39,7 @@ DESCRIPTION:Hasiera: 20:00 (Europe/Madrid) · Errege Kopa\nEstadioa: Mendiz
 END:VEVENT
 BEGIN:VEVENT
 UID:copadelrey-20120912-alaves-atletico-sanluqueno@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART:20120912T180000Z
 DTEND:20120912T194500Z
 SUMMARY:Deportivo Alavés 2-1 Atlético Sanluqueño
@@ -46,7 +48,7 @@ LOCATION:Mendizorroza\, Vitoria-Gasteiz
 END:VEVENT
 BEGIN:VEVENT
 UID:copadelrey-20160831-atletico-sanluqueno-murcia-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20160831
 DTEND;VALUE=DATE:20160901
 SUMMARY:SANLUQUEÑO | Errege Kopa | Lehen kanporaketa | 🏟️ | Murcia 
@@ -56,7 +58,7 @@ DESCRIPTION:Hasiera: 21:30 (Europe/Madrid) · Errege Kopa\nEstadioa: El Pal
 END:VEVENT
 BEGIN:VEVENT
 UID:copadelrey-20160831-atletico-sanluqueno-murcia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART:20160831T193000Z
 DTEND:20160831T211500Z
 SUMMARY:Atlético Sanluqueño 1-0 Murcia
@@ -65,7 +67,7 @@ LOCATION:El Palmar\, Sanlúcar de Barrameda
 END:VEVENT
 BEGIN:VEVENT
 UID:copadelrey-20160907-tudelano-atletico-sanluqueno-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20160907
 DTEND;VALUE=DATE:20160908
 SUMMARY:SANLUQUEÑO | Errege Kopa | Bigarren kanporaketa | ✈️ | Tudelan
@@ -75,7 +77,7 @@ DESCRIPTION:Hasiera: 17:00 (Europe/Madrid) · Errege Kopa\nEstadioa: Ciudad
 END:VEVENT
 BEGIN:VEVENT
 UID:copadelrey-20160907-tudelano-atletico-sanluqueno@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART:20160907T150000Z
 DTEND:20160907T164500Z
 SUMMARY:Tudelano 1-0 Atlético Sanluqueño
@@ -83,8 +85,268 @@ DESCRIPTION:Errege Kopa
 LOCATION:Ciudad de Tudela\, Tudela
 END:VEVENT
 BEGIN:VEVENT
+UID:primerafederaciong2-20210829-atletico-sanluqueno-gimnastic-de-tarragona
+ -dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20210829
+DTEND;VALUE=DATE:20210830
+SUMMARY:SANLUQUEÑO | Primera Federación · Grup 2 | J1 | 🏟️ | Gimnà
+ stic de Tarragona 🇪🇸
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20210829-atletico-sanluqueno-gimnastic-de-tarragona
+ @sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20210829
+DTEND;VALUE=DATE:20210830
+SUMMARY:Atlético Sanluqueño 0-0 Gimnàstic de Tarragona
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20210904-cf-badalona-futur-atletico-sanluqueno-dia@
+ sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20210904
+DTEND;VALUE=DATE:20210905
+SUMMARY:SANLUQUEÑO | Primera Federación · Grup 2 | J2 | ✈️ | CF Bada
+ lona Futur 🇪🇸
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20210904-cf-badalona-futur-atletico-sanluqueno@spor
+ tcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20210904
+DTEND;VALUE=DATE:20210905
+SUMMARY:CF Badalona Futur 0-0 Atlético Sanluqueño
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20210912-atletico-sanluqueno-sevilla-atletico-dia@s
+ portcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20210912
+DTEND;VALUE=DATE:20210913
+SUMMARY:SANLUQUEÑO | Primera Federación · Grup 2 | J3 | 🏟️ | Sevill
+ a Atlético 🇪🇸
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20210912-atletico-sanluqueno-sevilla-atletico@sport
+ cal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20210912
+DTEND;VALUE=DATE:20210913
+SUMMARY:Atlético Sanluqueño 1-0 Sevilla Atlético
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20210917-cd-castellon-atletico-sanluqueno-dia@sport
+ cal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20210917
+DTEND;VALUE=DATE:20210918
+SUMMARY:SANLUQUEÑO | Primera Federación · Grup 2 | J4 | ✈️ | CD Cast
+ ellón 🇪🇸
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20210917-cd-castellon-atletico-sanluqueno@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20210917
+DTEND;VALUE=DATE:20210918
+SUMMARY:CD Castellón 0-1 Atlético Sanluqueño
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20210926-atletico-sanluqueno-cd-linares-dia@sportca
+ l
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20210926
+DTEND;VALUE=DATE:20210927
+SUMMARY:SANLUQUEÑO | Primera Federación · Grup 2 | J5 | 🏟️ | CD Lin
+ ares 🇪🇸
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20210926-atletico-sanluqueno-cd-linares@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20210926
+DTEND;VALUE=DATE:20210927
+SUMMARY:Atlético Sanluqueño 0-2 CD Linares
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20211003-betis-deportivo-atletico-sanluqueno-dia@sp
+ ortcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20211003
+DTEND;VALUE=DATE:20211004
+SUMMARY:SANLUQUEÑO | Primera Federación · Grup 2 | J6 | ✈️ | Betis D
+ eportivo 🇪🇸
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20211003-betis-deportivo-atletico-sanluqueno@sportc
+ al
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20211003
+DTEND;VALUE=DATE:20211004
+SUMMARY:Betis Deportivo 0-3 Atlético Sanluqueño
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20211010-atletico-sanluqueno-cd-alcoyano-dia@sportc
+ al
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20211010
+DTEND;VALUE=DATE:20211011
+SUMMARY:SANLUQUEÑO | Primera Federación · Grup 2 | J7 | 🏟️ | CD Alc
+ oyano 🇪🇸
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20211010-atletico-sanluqueno-cd-alcoyano@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20211010
+DTEND;VALUE=DATE:20211011
+SUMMARY:Atlético Sanluqueño 2-2 CD Alcoyano
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20211015-sabadell-atletico-sanluqueno-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20211015
+DTEND;VALUE=DATE:20211016
+SUMMARY:SANLUQUEÑO | Primera Federación · Grup 2 | J8 | ✈️ | Sabadel
+ l 🇪🇸
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20211015-sabadell-atletico-sanluqueno@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20211015
+DTEND;VALUE=DATE:20211016
+SUMMARY:Sabadell 1-0 Atlético Sanluqueño
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20211024-atletico-sanluqueno-real-madrid-castilla-d
+ ia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20211024
+DTEND;VALUE=DATE:20211025
+SUMMARY:SANLUQUEÑO | Primera Federación · Grup 2 | J9 | 🏟️ | Real M
+ adrid Castilla 🇪🇸
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20211024-atletico-sanluqueno-real-madrid-castilla@s
+ portcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20211024
+DTEND;VALUE=DATE:20211025
+SUMMARY:Atlético Sanluqueño 3-1 Real Madrid Castilla
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20211031-rb-linense-atletico-sanluqueno-dia@sportca
+ l
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20211031
+DTEND;VALUE=DATE:20211101
+SUMMARY:SANLUQUEÑO | Primera Federación · Grup 2 | J10 | ✈️ | RB Lin
+ ense 🇪🇸
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20211031-rb-linense-atletico-sanluqueno@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20211031
+DTEND;VALUE=DATE:20211101
+SUMMARY:RB Linense 1-0 Atlético Sanluqueño
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20211105-ucam-murcia-cf-atletico-sanluqueno-dia@spo
+ rtcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20211105
+DTEND;VALUE=DATE:20211106
+SUMMARY:SANLUQUEÑO | Primera Federación · Grup 2 | J11 | ✈️ | UCAM M
+ urcia CF 🇪🇸
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20211105-ucam-murcia-cf-atletico-sanluqueno@sportca
+ l
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20211105
+DTEND;VALUE=DATE:20211106
+SUMMARY:UCAM Murcia CF 1-2 Atlético Sanluqueño
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20211113-atletico-sanluqueno-fc-barcelona-atletic-d
+ ia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20211113
+DTEND;VALUE=DATE:20211114
+SUMMARY:SANLUQUEÑO | Primera Federación · Grup 2 | J12 | 🏟️ | FC Ba
+ rcelona Atlètic 🇪🇸
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20211113-atletico-sanluqueno-fc-barcelona-atletic@s
+ portcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20211113
+DTEND;VALUE=DATE:20211114
+SUMMARY:Atlético Sanluqueño 0-2 FC Barcelona Atlètic
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20211120-san-fernando-cd-atletico-sanluqueno-dia@sp
+ ortcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20211120
+DTEND;VALUE=DATE:20211121
+SUMMARY:SANLUQUEÑO | Primera Federación · Grup 2 | J13 | ✈️ | San Fe
+ rnando CD 🇪🇸
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20211120-san-fernando-cd-atletico-sanluqueno@sportc
+ al
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20211120
+DTEND;VALUE=DATE:20211121
+SUMMARY:San Fernando CD 3-1 Atlético Sanluqueño
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20211126-atletico-sanluqueno-albacete-balompie-dia@
+ sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20211126
+DTEND;VALUE=DATE:20211127
+SUMMARY:SANLUQUEÑO | Primera Federación · Grup 2 | J14 | 🏟️ | Albac
+ ete Balompié 🇪🇸
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20211126-atletico-sanluqueno-albacete-balompie@spor
+ tcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20211126
+DTEND;VALUE=DATE:20211127
+SUMMARY:Atlético Sanluqueño 2-2 Albacete Balompié
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
 UID:copadelrey-20211130-atletico-sanluqueno-sabadell-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20211130
 DTEND;VALUE=DATE:20211201
 SUMMARY:SANLUQUEÑO | Errege Kopa | Lehen kanporaketa | 🏟️ | Sabadell 
@@ -94,7 +356,7 @@ DESCRIPTION:Hasiera: 20:30 (Europe/Madrid) · Errege Kopa\nEstadioa: El Pal
 END:VEVENT
 BEGIN:VEVENT
 UID:copadelrey-20211130-atletico-sanluqueno-sabadell@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART:20211130T193000Z
 DTEND:20211130T211500Z
 SUMMARY:Atlético Sanluqueño 2-0 Sabadell
@@ -102,8 +364,45 @@ DESCRIPTION:Errege Kopa
 LOCATION:El Palmar\, Sanlúcar de Barrameda
 END:VEVENT
 BEGIN:VEVENT
+UID:primerafederaciong2-20211205-cf-algeciras-atletico-sanluqueno-dia@sport
+ cal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20211205
+DTEND;VALUE=DATE:20211206
+SUMMARY:SANLUQUEÑO | Primera Federación · Grup 2 | J15 | ✈️ | CF Alg
+ eciras 🇪🇸
+DESCRIPTION:Primera Federación · Grup 2\nEstadioa: Nuevo Mirador
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20211205-cf-algeciras-atletico-sanluqueno@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20211205
+DTEND;VALUE=DATE:20211206
+SUMMARY:CF Algeciras 1-3 Atlético Sanluqueño
+DESCRIPTION:Primera Federación · Grup 2
+LOCATION:Nuevo Mirador
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20211212-atletico-sanluqueno-ue-cornella-dia@sportc
+ al
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20211212
+DTEND;VALUE=DATE:20211213
+SUMMARY:SANLUQUEÑO | Primera Federación · Grup 2 | J16 | 🏟️ | UE Co
+ rnellà 🇪🇸
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20211212-atletico-sanluqueno-ue-cornella@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20211212
+DTEND;VALUE=DATE:20211213
+SUMMARY:Atlético Sanluqueño 4-0 UE Cornellà
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
 UID:copadelrey-20211215-atletico-sanluqueno-villarreal-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20211215
 DTEND;VALUE=DATE:20211216
 SUMMARY:SANLUQUEÑO | Errege Kopa | Bigarren kanporaketa | 🏟️ | Villar
@@ -113,7 +412,7 @@ DESCRIPTION:Hasiera: 21:00 (Europe/Madrid) · Errege Kopa\nEstadioa: El Pal
 END:VEVENT
 BEGIN:VEVENT
 UID:copadelrey-20211215-atletico-sanluqueno-villarreal@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART:20211215T200000Z
 DTEND:20211215T214500Z
 SUMMARY:Atlético Sanluqueño 1-7 Villarreal
@@ -121,8 +420,1420 @@ DESCRIPTION:Errege Kopa
 LOCATION:El Palmar\, Sanlúcar de Barrameda
 END:VEVENT
 BEGIN:VEVENT
+UID:primerafederaciong2-20211218-fc-andorra-atletico-sanluqueno-dia@sportca
+ l
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20211218
+DTEND;VALUE=DATE:20211219
+SUMMARY:SANLUQUEÑO | Primera Federación · Grup 2 | J17 | ✈️ | FC And
+ orra 🇪🇸
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20211218-fc-andorra-atletico-sanluqueno@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20211218
+DTEND;VALUE=DATE:20211219
+SUMMARY:FC Andorra 2-0 Atlético Sanluqueño
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20220123-villarreal-cf-b-atletico-sanluqueno-dia@sp
+ ortcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20220123
+DTEND;VALUE=DATE:20220124
+SUMMARY:SANLUQUEÑO | Primera Federación · Grup 2 | J19 | ✈️ | Villar
+ real CF B 🇪🇸
+DESCRIPTION:Primera Federación · Grup 2\nEstadioa: Ciudad Deportiva Villa
+ rreal CF
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20220123-villarreal-cf-b-atletico-sanluqueno@sportc
+ al
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20220123
+DTEND;VALUE=DATE:20220124
+SUMMARY:Villarreal CF B 4-1 Atlético Sanluqueño
+DESCRIPTION:Primera Federación · Grup 2
+LOCATION:Ciudad Deportiva Villarreal CF
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20220126-atletico-sanluqueno-cd-castellon-dia@sport
+ cal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20220126
+DTEND;VALUE=DATE:20220127
+SUMMARY:SANLUQUEÑO | Primera Federación · Grup 2 | J20 | 🏟️ | CD Ca
+ stellón 🇪🇸
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20220126-atletico-sanluqueno-cd-castellon@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20220126
+DTEND;VALUE=DATE:20220127
+SUMMARY:Atlético Sanluqueño 0-1 CD Castellón
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20220130-cd-alcoyano-atletico-sanluqueno-dia@sportc
+ al
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20220130
+DTEND;VALUE=DATE:20220131
+SUMMARY:SANLUQUEÑO | Primera Federación · Grup 2 | J21 | ✈️ | CD Alc
+ oyano 🇪🇸
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20220130-cd-alcoyano-atletico-sanluqueno@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20220130
+DTEND;VALUE=DATE:20220131
+SUMMARY:CD Alcoyano 3-0 Atlético Sanluqueño
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20220206-atletico-sanluqueno-rb-linense-dia@sportca
+ l
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20220206
+DTEND;VALUE=DATE:20220207
+SUMMARY:SANLUQUEÑO | Primera Federación · Grup 2 | J22 | 🏟️ | RB Li
+ nense 🇪🇸
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20220206-atletico-sanluqueno-rb-linense@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20220206
+DTEND;VALUE=DATE:20220207
+SUMMARY:Atlético Sanluqueño 0-0 RB Linense
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20220212-atletico-sanluqueno-sabadell-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20220212
+DTEND;VALUE=DATE:20220213
+SUMMARY:SANLUQUEÑO | Primera Federación · Grup 2 | J23 | 🏟️ | Sabad
+ ell 🇪🇸
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20220212-atletico-sanluqueno-sabadell@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20220212
+DTEND;VALUE=DATE:20220213
+SUMMARY:Atlético Sanluqueño 0-3 Sabadell
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20220219-sevilla-atletico-atletico-sanluqueno-dia@s
+ portcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20220219
+DTEND;VALUE=DATE:20220220
+SUMMARY:SANLUQUEÑO | Primera Federación · Grup 2 | J24 | ✈️ | Sevill
+ a Atlético 🇪🇸
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20220219-sevilla-atletico-atletico-sanluqueno@sport
+ cal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20220219
+DTEND;VALUE=DATE:20220220
+SUMMARY:Sevilla Atlético 1-2 Atlético Sanluqueño
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20220223-atletico-sanluqueno-cd-atletico-baleares-d
+ ia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20220223
+DTEND;VALUE=DATE:20220224
+SUMMARY:SANLUQUEÑO | Primera Federación · Grup 2 | J18 | 🏟️ | CD At
+ lético Baleares 🇪🇸
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20220223-atletico-sanluqueno-cd-atletico-baleares@s
+ portcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20220223
+DTEND;VALUE=DATE:20220224
+SUMMARY:Atlético Sanluqueño 1-0 CD Atlético Baleares
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20220227-atletico-sanluqueno-cf-algeciras-dia@sport
+ cal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20220227
+DTEND;VALUE=DATE:20220228
+SUMMARY:SANLUQUEÑO | Primera Federación · Grup 2 | J25 | 🏟️ | CF Al
+ geciras 🇪🇸
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20220227-atletico-sanluqueno-cf-algeciras@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20220227
+DTEND;VALUE=DATE:20220228
+SUMMARY:Atlético Sanluqueño 0-2 CF Algeciras
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20220313-real-madrid-castilla-atletico-sanluqueno-d
+ ia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20220313
+DTEND;VALUE=DATE:20220314
+SUMMARY:SANLUQUEÑO | Primera Federación · Grup 2 | J27 | ✈️ | Real M
+ adrid Castilla 🇪🇸
+DESCRIPTION:Primera Federación · Grup 2\nEstadioa: Alfredo di Stéfano St
+ adium
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20220313-real-madrid-castilla-atletico-sanluqueno@s
+ portcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20220313
+DTEND;VALUE=DATE:20220314
+SUMMARY:Real Madrid Castilla 5-2 Atlético Sanluqueño
+DESCRIPTION:Primera Federación · Grup 2
+LOCATION:Alfredo di Stéfano Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20220319-atletico-sanluqueno-ucam-murcia-cf-dia@spo
+ rtcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20220319
+DTEND;VALUE=DATE:20220320
+SUMMARY:SANLUQUEÑO | Primera Federación · Grup 2 | J28 | 🏟️ | UCAM 
+ Murcia CF 🇪🇸
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20220319-atletico-sanluqueno-ucam-murcia-cf@sportca
+ l
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20220319
+DTEND;VALUE=DATE:20220320
+SUMMARY:Atlético Sanluqueño 1-1 UCAM Murcia CF
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20220326-gimnastic-de-tarragona-atletico-sanluqueno
+ -dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20220326
+DTEND;VALUE=DATE:20220327
+SUMMARY:SANLUQUEÑO | Primera Federación · Grup 2 | J29 | ✈️ | Gimnà
+ stic de Tarragona 🇪🇸
+DESCRIPTION:Primera Federación · Grup 2\nEstadioa: Nou Estadi Costa Daura
+ da
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20220326-gimnastic-de-tarragona-atletico-sanluqueno
+ @sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20220326
+DTEND;VALUE=DATE:20220327
+SUMMARY:Gimnàstic de Tarragona 3-3 Atlético Sanluqueño
+DESCRIPTION:Primera Federación · Grup 2
+LOCATION:Nou Estadi Costa Daurada
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20220330-cd-linares-atletico-sanluqueno-dia@sportca
+ l
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20220330
+DTEND;VALUE=DATE:20220331
+SUMMARY:SANLUQUEÑO | Primera Federación · Grup 2 | J26 | ✈️ | CD Lin
+ ares 🇪🇸
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20220330-cd-linares-atletico-sanluqueno@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20220330
+DTEND;VALUE=DATE:20220331
+SUMMARY:CD Linares 1-1 Atlético Sanluqueño
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20220403-atletico-sanluqueno-san-fernando-cd-dia@sp
+ ortcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20220403
+DTEND;VALUE=DATE:20220404
+SUMMARY:SANLUQUEÑO | Primera Federación · Grup 2 | J30 | 🏟️ | San F
+ ernando CD 🇪🇸
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20220403-atletico-sanluqueno-san-fernando-cd@sportc
+ al
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20220403
+DTEND;VALUE=DATE:20220404
+SUMMARY:Atlético Sanluqueño 1-0 San Fernando CD
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20220410-albacete-balompie-atletico-sanluqueno-dia@
+ sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20220410
+DTEND;VALUE=DATE:20220411
+SUMMARY:SANLUQUEÑO | Primera Federación · Grup 2 | J31 | ✈️ | Albace
+ te Balompié 🇪🇸
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20220410-albacete-balompie-atletico-sanluqueno@spor
+ tcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20220410
+DTEND;VALUE=DATE:20220411
+SUMMARY:Albacete Balompié 4-0 Atlético Sanluqueño
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20220417-atletico-sanluqueno-fc-andorra-dia@sportca
+ l
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20220417
+DTEND;VALUE=DATE:20220418
+SUMMARY:SANLUQUEÑO | Primera Federación · Grup 2 | J32 | 🏟️ | FC An
+ dorra 🇪🇸
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20220417-atletico-sanluqueno-fc-andorra@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20220417
+DTEND;VALUE=DATE:20220418
+SUMMARY:Atlético Sanluqueño 1-2 FC Andorra
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20220423-fc-barcelona-atletic-atletico-sanluqueno-d
+ ia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20220423
+DTEND;VALUE=DATE:20220424
+SUMMARY:SANLUQUEÑO | Primera Federación · Grup 2 | J33 | ✈️ | FC Bar
+ celona Atlètic 🇪🇸
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20220423-fc-barcelona-atletic-atletico-sanluqueno@s
+ portcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20220423
+DTEND;VALUE=DATE:20220424
+SUMMARY:FC Barcelona Atlètic 5-0 Atlético Sanluqueño
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20220501-atletico-sanluqueno-cf-badalona-futur-dia@
+ sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20220501
+DTEND;VALUE=DATE:20220502
+SUMMARY:SANLUQUEÑO | Primera Federación · Grup 2 | J34 | 🏟️ | CF Ba
+ dalona Futur 🇪🇸
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20220501-atletico-sanluqueno-cf-badalona-futur@spor
+ tcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20220501
+DTEND;VALUE=DATE:20220502
+SUMMARY:Atlético Sanluqueño 1-1 CF Badalona Futur
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20220507-ue-cornella-atletico-sanluqueno-dia@sportc
+ al
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20220507
+DTEND;VALUE=DATE:20220508
+SUMMARY:SANLUQUEÑO | Primera Federación · Grup 2 | J35 | ✈️ | UE Cor
+ nellà 🇪🇸
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20220507-ue-cornella-atletico-sanluqueno@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20220507
+DTEND;VALUE=DATE:20220508
+SUMMARY:UE Cornellà 1-0 Atlético Sanluqueño
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20220514-atletico-sanluqueno-betis-deportivo-dia@sp
+ ortcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20220514
+DTEND;VALUE=DATE:20220515
+SUMMARY:SANLUQUEÑO | Primera Federación · Grup 2 | J36 | 🏟️ | Betis
+  Deportivo 🇪🇸
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20220514-atletico-sanluqueno-betis-deportivo@sportc
+ al
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20220514
+DTEND;VALUE=DATE:20220515
+SUMMARY:Atlético Sanluqueño 1-0 Betis Deportivo
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20220521-cd-atletico-baleares-atletico-sanluqueno-d
+ ia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20220521
+DTEND;VALUE=DATE:20220522
+SUMMARY:SANLUQUEÑO | Primera Federación · Grup 2 | J37 | ✈️ | CD Atl
+ ético Baleares 🇪🇸
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20220521-cd-atletico-baleares-atletico-sanluqueno@s
+ portcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20220521
+DTEND;VALUE=DATE:20220522
+SUMMARY:CD Atlético Baleares 0-0 Atlético Sanluqueño
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20220528-atletico-sanluqueno-villarreal-cf-b-dia@sp
+ ortcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20220528
+DTEND;VALUE=DATE:20220529
+SUMMARY:SANLUQUEÑO | Primera Federación · Grup 2 | J38 | 🏟️ | Villa
+ rreal CF B 🇪🇸
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20220528-atletico-sanluqueno-villarreal-cf-b@sportc
+ al
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20220528
+DTEND;VALUE=DATE:20220529
+SUMMARY:Atlético Sanluqueño 2-1 Villarreal CF B
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g4-20220903-recreativo-granada-atletico-sanluqueno-di
+ a@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20220903
+DTEND;VALUE=DATE:20220904
+SUMMARY:SANLUQUEÑO | Segunda Federación · Grup 4 | J1 | ✈️ | Recreat
+ ivo Granada 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 4
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g4-20220903-recreativo-granada-atletico-sanluqueno@sp
+ ortcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20220903
+DTEND;VALUE=DATE:20220904
+SUMMARY:Recreativo Granada 1-1 Atlético Sanluqueño
+DESCRIPTION:Segunda Federación · Grup 4
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g4-20220911-atletico-sanluqueno-fc-cartagena-b-dia@sp
+ ortcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20220911
+DTEND;VALUE=DATE:20220912
+SUMMARY:SANLUQUEÑO | Segunda Federación · Grup 4 | J2 | 🏟️ | FC Car
+ tagena B 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 4\nEstadioa: El Palmar
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g4-20220911-atletico-sanluqueno-fc-cartagena-b@sportc
+ al
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20220911
+DTEND;VALUE=DATE:20220912
+SUMMARY:Atlético Sanluqueño 1-0 FC Cartagena B
+DESCRIPTION:Segunda Federación · Grup 4
+LOCATION:El Palmar
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g4-20220918-racing-cartagena-mar-menor-fc-atletico-sa
+ nluqueno-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20220918
+DTEND;VALUE=DATE:20220919
+SUMMARY:SANLUQUEÑO | Segunda Federación · Grup 4 | J3 | ✈️ | Racing 
+ Cartagena Mar Menor FC 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 4
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g4-20220918-racing-cartagena-mar-menor-fc-atletico-sa
+ nluqueno@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20220918
+DTEND;VALUE=DATE:20220919
+SUMMARY:Racing Cartagena Mar Menor FC 1-0 Atlético Sanluqueño
+DESCRIPTION:Segunda Federación · Grup 4
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g4-20220925-atletico-sanluqueno-rc-recreativo-de-huel
+ va-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20220925
+DTEND;VALUE=DATE:20220926
+SUMMARY:SANLUQUEÑO | Segunda Federación · Grup 4 | J4 | 🏟️ | RC Rec
+ reativo de Huelva 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 4\nEstadioa: El Palmar
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g4-20220925-atletico-sanluqueno-rc-recreativo-de-huel
+ va@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20220925
+DTEND;VALUE=DATE:20220926
+SUMMARY:Atlético Sanluqueño 1-1 RC Recreativo de Huelva
+DESCRIPTION:Segunda Federación · Grup 4
+LOCATION:El Palmar
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g4-20221002-sevilla-atletico-atletico-sanluqueno-dia@
+ sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20221002
+DTEND;VALUE=DATE:20221003
+SUMMARY:SANLUQUEÑO | Segunda Federación · Grup 4 | J5 | ✈️ | Sevilla
+  Atlético 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 4\nEstadioa: Estadio Jesús NavasSe
+ ville
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g4-20221002-sevilla-atletico-atletico-sanluqueno@spor
+ tcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20221002
+DTEND;VALUE=DATE:20221003
+SUMMARY:Sevilla Atlético 2-3 Atlético Sanluqueño
+DESCRIPTION:Segunda Federación · Grup 4
+LOCATION:Estadio Jesús NavasSeville
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g4-20221009-atletico-sanluqueno-xerez-deportivo-fc-di
+ a@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20221009
+DTEND;VALUE=DATE:20221010
+SUMMARY:SANLUQUEÑO | Segunda Federación · Grup 4 | J6 | 🏟️ | Xerez 
+ Deportivo FC 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 4\nEstadioa: El Palmar
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g4-20221009-atletico-sanluqueno-xerez-deportivo-fc@sp
+ ortcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20221009
+DTEND;VALUE=DATE:20221010
+SUMMARY:Atlético Sanluqueño 1-2 Xerez Deportivo FC
+DESCRIPTION:Segunda Federación · Grup 4
+LOCATION:El Palmar
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g4-20221016-velez-cf-atletico-sanluqueno-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20221016
+DTEND;VALUE=DATE:20221017
+SUMMARY:SANLUQUEÑO | Segunda Federación · Grup 4 | J7 | ✈️ | Vélez 
+ CF 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 4
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g4-20221016-velez-cf-atletico-sanluqueno@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20221016
+DTEND;VALUE=DATE:20221017
+SUMMARY:Vélez CF 0-1 Atlético Sanluqueño
+DESCRIPTION:Segunda Federación · Grup 4
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g4-20221022-atletico-sanluqueno-juventud-torremolinos
+ -cf-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20221022
+DTEND;VALUE=DATE:20221023
+SUMMARY:SANLUQUEÑO | Segunda Federación · Grup 4 | J8 | 🏟️ | Juvent
+ ud Torremolinos CF 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 4\nEstadioa: El Palmar
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g4-20221022-atletico-sanluqueno-juventud-torremolinos
+ -cf@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20221022
+DTEND;VALUE=DATE:20221023
+SUMMARY:Atlético Sanluqueño 0-0 Juventud Torremolinos CF
+DESCRIPTION:Segunda Federación · Grup 4
+LOCATION:El Palmar
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g4-20221030-atletico-mancha-real-atletico-sanluqueno-
+ dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20221030
+DTEND;VALUE=DATE:20221031
+SUMMARY:SANLUQUEÑO | Segunda Federación · Grup 4 | J9 | ✈️ | Atléti
+ co Mancha Real 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 4
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g4-20221030-atletico-mancha-real-atletico-sanluqueno@
+ sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20221030
+DTEND;VALUE=DATE:20221031
+SUMMARY:Atlético Mancha Real 1-1 Atlético Sanluqueño
+DESCRIPTION:Segunda Federación · Grup 4
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g4-20221105-atletico-sanluqueno-ucam-murcia-cf-dia@sp
+ ortcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20221105
+DTEND;VALUE=DATE:20221106
+SUMMARY:SANLUQUEÑO | Segunda Federación · Grup 4 | J10 | 🏟️ | UCAM 
+ Murcia CF 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 4\nEstadioa: El Palmar
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g4-20221105-atletico-sanluqueno-ucam-murcia-cf@sportc
+ al
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20221105
+DTEND;VALUE=DATE:20221106
+SUMMARY:Atlético Sanluqueño 1-0 UCAM Murcia CF
+DESCRIPTION:Segunda Federación · Grup 4
+LOCATION:El Palmar
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g4-20221120-yeclano-deportivo-atletico-sanluqueno-dia
+ @sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20221120
+DTEND;VALUE=DATE:20221121
+SUMMARY:SANLUQUEÑO | Segunda Federación · Grup 4 | J11 | ✈️ | Yeclan
+ o Deportivo 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 4
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g4-20221120-yeclano-deportivo-atletico-sanluqueno@spo
+ rtcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20221120
+DTEND;VALUE=DATE:20221121
+SUMMARY:Yeclano Deportivo 3-1 Atlético Sanluqueño
+DESCRIPTION:Segunda Federación · Grup 4
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g4-20221127-atletico-sanluqueno-cd-san-roque-de-lepe-
+ dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20221127
+DTEND;VALUE=DATE:20221128
+SUMMARY:SANLUQUEÑO | Segunda Federación · Grup 4 | J12 | 🏟️ | CD Sa
+ n Roque de Lepe 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 4\nEstadioa: El Palmar
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g4-20221127-atletico-sanluqueno-cd-san-roque-de-lepe@
+ sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20221127
+DTEND;VALUE=DATE:20221128
+SUMMARY:Atlético Sanluqueño 4-3 CD San Roque de Lepe
+DESCRIPTION:Segunda Federación · Grup 4
+LOCATION:El Palmar
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g4-20221204-betis-deportivo-atletico-sanluqueno-dia@s
+ portcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20221204
+DTEND;VALUE=DATE:20221205
+SUMMARY:SANLUQUEÑO | Segunda Federación · Grup 4 | J13 | ✈️ | Betis 
+ Deportivo 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 4\nEstadioa: Ciudad Deportiva Luis 
+ Del Sol
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g4-20221204-betis-deportivo-atletico-sanluqueno@sport
+ cal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20221204
+DTEND;VALUE=DATE:20221205
+SUMMARY:Betis Deportivo 0-0 Atlético Sanluqueño
+DESCRIPTION:Segunda Federación · Grup 4
+LOCATION:Ciudad Deportiva Luis Del Sol
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g4-20221211-atletico-sanluqueno-cd-utrera-dia@sportca
+ l
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20221211
+DTEND;VALUE=DATE:20221212
+SUMMARY:SANLUQUEÑO | Segunda Federación · Grup 4 | J14 | 🏟️ | CD Ut
+ rera 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 4\nEstadioa: El Palmar
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g4-20221211-atletico-sanluqueno-cd-utrera@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20221211
+DTEND;VALUE=DATE:20221212
+SUMMARY:Atlético Sanluqueño 4-0 CD Utrera
+DESCRIPTION:Segunda Federación · Grup 4
+LOCATION:El Palmar
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g4-20221218-atletico-sanluqueno-cadiz-cf-mirandilla-d
+ ia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20221218
+DTEND;VALUE=DATE:20221219
+SUMMARY:SANLUQUEÑO | Segunda Federación · Grup 4 | J15 | 🏟️ | Cádi
+ z CF Mirandilla 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 4\nEstadioa: El Palmar
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g4-20221218-atletico-sanluqueno-cadiz-cf-mirandilla@s
+ portcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20221218
+DTEND;VALUE=DATE:20221219
+SUMMARY:Atlético Sanluqueño 2-0 Cádiz CF Mirandilla
+DESCRIPTION:Segunda Federación · Grup 4
+LOCATION:El Palmar
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g4-20230108-antequera-cf-atletico-sanluqueno-dia@spor
+ tcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230108
+DTEND;VALUE=DATE:20230109
+SUMMARY:SANLUQUEÑO | Segunda Federación · Grup 4 | J16 | ✈️ | Antequ
+ era CF 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 4
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g4-20230108-antequera-cf-atletico-sanluqueno@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230108
+DTEND;VALUE=DATE:20230109
+SUMMARY:Antequera CF 2-0 Atlético Sanluqueño
+DESCRIPTION:Segunda Federación · Grup 4
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g4-20230115-atletico-sanluqueno-cd-el-ejido-2012-dia@
+ sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230115
+DTEND;VALUE=DATE:20230116
+SUMMARY:SANLUQUEÑO | Segunda Federación · Grup 4 | J17 | 🏟️ | CD El
+  Ejido 2012 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 4\nEstadioa: El Palmar
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g4-20230115-atletico-sanluqueno-cd-el-ejido-2012@spor
+ tcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230115
+DTEND;VALUE=DATE:20230116
+SUMMARY:Atlético Sanluqueño 3-2 CD El Ejido 2012
+DESCRIPTION:Segunda Federación · Grup 4
+LOCATION:El Palmar
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g4-20230122-atletico-sanluqueno-recreativo-granada-di
+ a@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230122
+DTEND;VALUE=DATE:20230123
+SUMMARY:SANLUQUEÑO | Segunda Federación · Grup 4 | J18 | 🏟️ | Recre
+ ativo Granada 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 4\nEstadioa: El Palmar
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g4-20230122-atletico-sanluqueno-recreativo-granada@sp
+ ortcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230122
+DTEND;VALUE=DATE:20230123
+SUMMARY:Atlético Sanluqueño 0-0 Recreativo Granada
+DESCRIPTION:Segunda Federación · Grup 4
+LOCATION:El Palmar
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g4-20230129-fc-cartagena-b-atletico-sanluqueno-dia@sp
+ ortcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230129
+DTEND;VALUE=DATE:20230130
+SUMMARY:SANLUQUEÑO | Segunda Federación · Grup 4 | J19 | ✈️ | FC Car
+ tagena B 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 4
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g4-20230129-fc-cartagena-b-atletico-sanluqueno@sportc
+ al
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230129
+DTEND;VALUE=DATE:20230130
+SUMMARY:FC Cartagena B 2-1 Atlético Sanluqueño
+DESCRIPTION:Segunda Federación · Grup 4
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g4-20230205-atletico-sanluqueno-racing-cartagena-mar-
+ menor-fc-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230205
+DTEND;VALUE=DATE:20230206
+SUMMARY:SANLUQUEÑO | Segunda Federación · Grup 4 | J20 | 🏟️ | Racin
+ g Cartagena Mar Menor FC 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 4\nEstadioa: El Palmar
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g4-20230205-atletico-sanluqueno-racing-cartagena-mar-
+ menor-fc@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230205
+DTEND;VALUE=DATE:20230206
+SUMMARY:Atlético Sanluqueño 1-1 Racing Cartagena Mar Menor FC
+DESCRIPTION:Segunda Federación · Grup 4
+LOCATION:El Palmar
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g4-20230212-rc-recreativo-de-huelva-atletico-sanluque
+ no-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230212
+DTEND;VALUE=DATE:20230213
+SUMMARY:SANLUQUEÑO | Segunda Federación · Grup 4 | J21 | ✈️ | RC Rec
+ reativo de Huelva 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 4\nEstadioa: Estadio Nuevo Colombin
+ o
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g4-20230212-rc-recreativo-de-huelva-atletico-sanluque
+ no@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230212
+DTEND;VALUE=DATE:20230213
+SUMMARY:RC Recreativo de Huelva 1-0 Atlético Sanluqueño
+DESCRIPTION:Segunda Federación · Grup 4
+LOCATION:Estadio Nuevo Colombino
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g4-20230218-atletico-sanluqueno-sevilla-atletico-dia@
+ sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230218
+DTEND;VALUE=DATE:20230219
+SUMMARY:SANLUQUEÑO | Segunda Federación · Grup 4 | J22 | 🏟️ | Sevil
+ la Atlético 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 4\nEstadioa: El Palmar
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g4-20230218-atletico-sanluqueno-sevilla-atletico@spor
+ tcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230218
+DTEND;VALUE=DATE:20230219
+SUMMARY:Atlético Sanluqueño 1-0 Sevilla Atlético
+DESCRIPTION:Segunda Federación · Grup 4
+LOCATION:El Palmar
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g4-20230226-xerez-deportivo-fc-atletico-sanluqueno-di
+ a@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230226
+DTEND;VALUE=DATE:20230227
+SUMMARY:SANLUQUEÑO | Segunda Federación · Grup 4 | J23 | ✈️ | Xerez 
+ Deportivo FC 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 4
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g4-20230226-xerez-deportivo-fc-atletico-sanluqueno@sp
+ ortcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230226
+DTEND;VALUE=DATE:20230227
+SUMMARY:Xerez Deportivo FC 3-2 Atlético Sanluqueño
+DESCRIPTION:Segunda Federación · Grup 4
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g4-20230305-atletico-sanluqueno-velez-cf-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230305
+DTEND;VALUE=DATE:20230306
+SUMMARY:SANLUQUEÑO | Segunda Federación · Grup 4 | J24 | 🏟️ | Véle
+ z CF 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 4\nEstadioa: El Palmar
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g4-20230305-atletico-sanluqueno-velez-cf@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230305
+DTEND;VALUE=DATE:20230306
+SUMMARY:Atlético Sanluqueño 2-0 Vélez CF
+DESCRIPTION:Segunda Federación · Grup 4
+LOCATION:El Palmar
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g4-20230311-juventud-torremolinos-cf-atletico-sanluqu
+ eno-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230311
+DTEND;VALUE=DATE:20230312
+SUMMARY:SANLUQUEÑO | Segunda Federación · Grup 4 | J25 | ✈️ | Juvent
+ ud Torremolinos CF 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 4
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g4-20230311-juventud-torremolinos-cf-atletico-sanluqu
+ eno@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230311
+DTEND;VALUE=DATE:20230312
+SUMMARY:Juventud Torremolinos CF 1-1 Atlético Sanluqueño
+DESCRIPTION:Segunda Federación · Grup 4
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g4-20230319-atletico-sanluqueno-atletico-mancha-real-
+ dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230319
+DTEND;VALUE=DATE:20230320
+SUMMARY:SANLUQUEÑO | Segunda Federación · Grup 4 | J26 | 🏟️ | Atlé
+ tico Mancha Real 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 4\nEstadioa: El Palmar
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g4-20230319-atletico-sanluqueno-atletico-mancha-real@
+ sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230319
+DTEND;VALUE=DATE:20230320
+SUMMARY:Atlético Sanluqueño 2-1 Atlético Mancha Real
+DESCRIPTION:Segunda Federación · Grup 4
+LOCATION:El Palmar
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g4-20230326-ucam-murcia-cf-atletico-sanluqueno-dia@sp
+ ortcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230326
+DTEND;VALUE=DATE:20230327
+SUMMARY:SANLUQUEÑO | Segunda Federación · Grup 4 | J27 | ✈️ | UCAM M
+ urcia CF 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 4
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g4-20230326-ucam-murcia-cf-atletico-sanluqueno@sportc
+ al
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230326
+DTEND;VALUE=DATE:20230327
+SUMMARY:UCAM Murcia CF 1-1 Atlético Sanluqueño
+DESCRIPTION:Segunda Federación · Grup 4
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g4-20230401-atletico-sanluqueno-yeclano-deportivo-dia
+ @sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230401
+DTEND;VALUE=DATE:20230402
+SUMMARY:SANLUQUEÑO | Segunda Federación · Grup 4 | J28 | 🏟️ | Yecla
+ no Deportivo 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 4\nEstadioa: El Palmar
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g4-20230401-atletico-sanluqueno-yeclano-deportivo@spo
+ rtcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230401
+DTEND;VALUE=DATE:20230402
+SUMMARY:Atlético Sanluqueño 2-0 Yeclano Deportivo
+DESCRIPTION:Segunda Federación · Grup 4
+LOCATION:El Palmar
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g4-20230408-cd-san-roque-de-lepe-atletico-sanluqueno-
+ dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230408
+DTEND;VALUE=DATE:20230409
+SUMMARY:SANLUQUEÑO | Segunda Federación · Grup 4 | J29 | ✈️ | CD San
+  Roque de Lepe 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 4
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g4-20230408-cd-san-roque-de-lepe-atletico-sanluqueno@
+ sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230408
+DTEND;VALUE=DATE:20230409
+SUMMARY:CD San Roque de Lepe 0-0 Atlético Sanluqueño
+DESCRIPTION:Segunda Federación · Grup 4
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g4-20230416-atletico-sanluqueno-betis-deportivo-dia@s
+ portcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230416
+DTEND;VALUE=DATE:20230417
+SUMMARY:SANLUQUEÑO | Segunda Federación · Grup 4 | J30 | 🏟️ | Betis
+  Deportivo 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 4\nEstadioa: El Palmar
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g4-20230416-atletico-sanluqueno-betis-deportivo@sport
+ cal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230416
+DTEND;VALUE=DATE:20230417
+SUMMARY:Atlético Sanluqueño 2-0 Betis Deportivo
+DESCRIPTION:Segunda Federación · Grup 4
+LOCATION:El Palmar
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g4-20230423-cd-utrera-atletico-sanluqueno-dia@sportca
+ l
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230423
+DTEND;VALUE=DATE:20230424
+SUMMARY:SANLUQUEÑO | Segunda Federación · Grup 4 | J31 | ✈️ | CD Utr
+ era 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 4
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g4-20230423-cd-utrera-atletico-sanluqueno@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230423
+DTEND;VALUE=DATE:20230424
+SUMMARY:CD Utrera 1-2 Atlético Sanluqueño
+DESCRIPTION:Segunda Federación · Grup 4
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g4-20230429-cadiz-cf-mirandilla-atletico-sanluqueno-d
+ ia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230429
+DTEND;VALUE=DATE:20230430
+SUMMARY:SANLUQUEÑO | Segunda Federación · Grup 4 | J32 | ✈️ | Cádiz
+  CF Mirandilla 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 4
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g4-20230429-cadiz-cf-mirandilla-atletico-sanluqueno@s
+ portcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230429
+DTEND;VALUE=DATE:20230430
+SUMMARY:Cádiz CF Mirandilla 1-0 Atlético Sanluqueño
+DESCRIPTION:Segunda Federación · Grup 4
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g4-20230507-atletico-sanluqueno-antequera-cf-dia@spor
+ tcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230507
+DTEND;VALUE=DATE:20230508
+SUMMARY:SANLUQUEÑO | Segunda Federación · Grup 4 | J33 | 🏟️ | Anteq
+ uera CF 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 4\nEstadioa: El Palmar
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g4-20230507-atletico-sanluqueno-antequera-cf@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230507
+DTEND;VALUE=DATE:20230508
+SUMMARY:Atlético Sanluqueño 4-2 Antequera CF
+DESCRIPTION:Segunda Federación · Grup 4
+LOCATION:El Palmar
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g4-20230514-cd-el-ejido-2012-atletico-sanluqueno-dia@
+ sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230514
+DTEND;VALUE=DATE:20230515
+SUMMARY:SANLUQUEÑO | Segunda Federación · Grup 4 | J34 | ✈️ | CD El 
+ Ejido 2012 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 4
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g4-20230514-cd-el-ejido-2012-atletico-sanluqueno@spor
+ tcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230514
+DTEND;VALUE=DATE:20230515
+SUMMARY:CD El Ejido 2012 1-2 Atlético Sanluqueño
+DESCRIPTION:Segunda Federación · Grup 4
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20230521-atletico-sanluqueno-real-valladolid-prome
+ sas-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230521
+DTEND;VALUE=DATE:20230522
+SUMMARY:SANLUQUEÑO | Segunda Federación · Grup 1 | Play-offak - Finalaur
+ rekoak | 🏟️ | Real Valladolid Promesas 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 1\nEstadioa: Estadio El Palmar\, Sa
+ nlúcar de Barrameda
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20230521-atletico-sanluqueno-real-valladolid-prome
+ sas@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230521
+DTEND;VALUE=DATE:20230522
+SUMMARY:Atlético Sanluqueño 2-1 Real Valladolid Promesas
+DESCRIPTION:Segunda Federación · Grup 1
+LOCATION:Estadio El Palmar\, Sanlúcar de Barrameda
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g4-20230521-atletico-sanluqueno-real-valladolid-prome
+ sas-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230521
+DTEND;VALUE=DATE:20230522
+SUMMARY:SANLUQUEÑO | Segunda Federación · Grup 4 | Play-offak - Finalaur
+ rekoak | 🏟️ | Real Valladolid Promesas 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 4\nEstadioa: Estadio El Palmar\, Sa
+ nlúcar de Barrameda
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g4-20230521-atletico-sanluqueno-real-valladolid-prome
+ sas@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230521
+DTEND;VALUE=DATE:20230522
+SUMMARY:Atlético Sanluqueño 2-1 Real Valladolid Promesas
+DESCRIPTION:Segunda Federación · Grup 4
+LOCATION:Estadio El Palmar\, Sanlúcar de Barrameda
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20230528-real-valladolid-promesas-atletico-sanluqu
+ eno-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230528
+DTEND;VALUE=DATE:20230529
+SUMMARY:SANLUQUEÑO | Segunda Federación · Grup 1 | Play-offak - Finalaur
+ rekoak | ✈️ | Real Valladolid Promesas 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 1\nEstadioa: Anexos al Estadio Jos
+ é Zorrilla\, Valladolid
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20230528-real-valladolid-promesas-atletico-sanluqu
+ eno@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230528
+DTEND;VALUE=DATE:20230529
+SUMMARY:Real Valladolid Promesas 1-2 Atlético Sanluqueño
+DESCRIPTION:Segunda Federación · Grup 1
+LOCATION:Anexos al Estadio José Zorrilla\, Valladolid
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g4-20230528-real-valladolid-promesas-atletico-sanluqu
+ eno-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230528
+DTEND;VALUE=DATE:20230529
+SUMMARY:SANLUQUEÑO | Segunda Federación · Grup 4 | Play-offak - Finalaur
+ rekoak | ✈️ | Real Valladolid Promesas 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 4\nEstadioa: Anexos al Estadio Jos
+ é Zorrilla\, Valladolid
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g4-20230528-real-valladolid-promesas-atletico-sanluqu
+ eno@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230528
+DTEND;VALUE=DATE:20230529
+SUMMARY:Real Valladolid Promesas 1-2 Atlético Sanluqueño
+DESCRIPTION:Segunda Federación · Grup 4
+LOCATION:Anexos al Estadio José Zorrilla\, Valladolid
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g2-20230603-atletico-sanluqueno-deportivo-alaves-b-di
+ a@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230603
+DTEND;VALUE=DATE:20230604
+SUMMARY:SANLUQUEÑO | Segunda Federación · Grup 2 | Play-offak - Finala |
+  🏟️ | Deportivo Alavés B 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 2\nEstadioa: Estadio El Palmar\, Sa
+ nlúcar de Barrameda
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g2-20230603-atletico-sanluqueno-deportivo-alaves-b@sp
+ ortcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230603
+DTEND;VALUE=DATE:20230604
+SUMMARY:Atlético Sanluqueño 2-0 Deportivo Alavés B
+DESCRIPTION:Segunda Federación · Grup 2
+LOCATION:Estadio El Palmar\, Sanlúcar de Barrameda
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g4-20230603-atletico-sanluqueno-deportivo-alaves-b-di
+ a@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230603
+DTEND;VALUE=DATE:20230604
+SUMMARY:SANLUQUEÑO | Segunda Federación · Grup 4 | Play-offak - Finala |
+  🏟️ | Deportivo Alavés B 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 4\nEstadioa: Estadio El Palmar\, Sa
+ nlúcar de Barrameda
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g4-20230603-atletico-sanluqueno-deportivo-alaves-b@sp
+ ortcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230603
+DTEND;VALUE=DATE:20230604
+SUMMARY:Atlético Sanluqueño 2-0 Deportivo Alavés B
+DESCRIPTION:Segunda Federación · Grup 4
+LOCATION:Estadio El Palmar\, Sanlúcar de Barrameda
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g2-20230611-deportivo-alaves-b-atletico-sanluqueno-di
+ a@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230611
+DTEND;VALUE=DATE:20230612
+SUMMARY:SANLUQUEÑO | Segunda Federación · Grup 2 | Play-offak - Finala |
+  ✈️ | Deportivo Alavés B 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 2\nEstadioa: Ciudad deportiva José
+  Luis Compañón\, Vitoria
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g2-20230611-deportivo-alaves-b-atletico-sanluqueno@sp
+ ortcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230611
+DTEND;VALUE=DATE:20230612
+SUMMARY:Deportivo Alavés B 0-1 Atlético Sanluqueño
+DESCRIPTION:Segunda Federación · Grup 2
+LOCATION:Ciudad deportiva José Luis Compañón\, Vitoria
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g4-20230611-deportivo-alaves-b-atletico-sanluqueno-di
+ a@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230611
+DTEND;VALUE=DATE:20230612
+SUMMARY:SANLUQUEÑO | Segunda Federación · Grup 4 | Play-offak - Finala |
+  ✈️ | Deportivo Alavés B 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 4\nEstadioa: Ciudad deportiva José
+  Luis Compañón\, Vitoria
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g4-20230611-deportivo-alaves-b-atletico-sanluqueno@sp
+ ortcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230611
+DTEND;VALUE=DATE:20230612
+SUMMARY:Deportivo Alavés B 0-1 Atlético Sanluqueño
+DESCRIPTION:Segunda Federación · Grup 4
+LOCATION:Ciudad deportiva José Luis Compañón\, Vitoria
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20230827-cd-alcoyano-atletico-sanluqueno-dia@sportc
+ al
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230827
+DTEND;VALUE=DATE:20230828
+SUMMARY:SANLUQUEÑO | Primera Federación · Grup 2 | J1 | ✈️ | CD Alco
+ yano 🇪🇸
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20230827-cd-alcoyano-atletico-sanluqueno@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230827
+DTEND;VALUE=DATE:20230828
+SUMMARY:CD Alcoyano 3-1 Atlético Sanluqueño
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20230902-atletico-sanluqueno-ad-merida-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230902
+DTEND;VALUE=DATE:20230903
+SUMMARY:SANLUQUEÑO | Primera Federación · Grup 2 | J2 | 🏟️ | AD Mé
+ rida 🇪🇸
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20230902-atletico-sanluqueno-ad-merida@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230902
+DTEND;VALUE=DATE:20230903
+SUMMARY:Atlético Sanluqueño 2-2 AD Mérida
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20230909-real-murcia-cf-atletico-sanluqueno-dia@spo
+ rtcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230909
+DTEND;VALUE=DATE:20230910
+SUMMARY:SANLUQUEÑO | Primera Federación · Grup 2 | J3 | ✈️ | Real Mu
+ rcia CF 🇪🇸
+DESCRIPTION:Primera Federación · Grup 2\nEstadioa: Estadio Nueva Condomin
+ a
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20230909-real-murcia-cf-atletico-sanluqueno@sportca
+ l
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230909
+DTEND;VALUE=DATE:20230910
+SUMMARY:Real Murcia CF 2-3 Atlético Sanluqueño
+DESCRIPTION:Primera Federación · Grup 2
+LOCATION:Estadio Nueva Condomina
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20230917-atletico-sanluqueno-cd-atletico-baleares-d
+ ia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230917
+DTEND;VALUE=DATE:20230918
+SUMMARY:SANLUQUEÑO | Primera Federación · Grup 2 | J4 | 🏟️ | CD Atl
+ ético Baleares 🇪🇸
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20230917-atletico-sanluqueno-cd-atletico-baleares@s
+ portcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230917
+DTEND;VALUE=DATE:20230918
+SUMMARY:Atlético Sanluqueño 5-0 CD Atlético Baleares
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20230924-atletico-sanluqueno-antequera-cf-dia@sport
+ cal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230924
+DTEND;VALUE=DATE:20230925
+SUMMARY:SANLUQUEÑO | Primera Federación · Grup 2 | J5 | 🏟️ | Antequ
+ era CF 🇪🇸
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20230924-atletico-sanluqueno-antequera-cf@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230924
+DTEND;VALUE=DATE:20230925
+SUMMARY:Atlético Sanluqueño 0-3 Antequera CF
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20231001-cf-algeciras-atletico-sanluqueno-dia@sport
+ cal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20231001
+DTEND;VALUE=DATE:20231002
+SUMMARY:SANLUQUEÑO | Primera Federación · Grup 2 | J6 | ✈️ | CF Alge
+ ciras 🇪🇸
+DESCRIPTION:Primera Federación · Grup 2\nEstadioa: Nuevo Mirador
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20231001-cf-algeciras-atletico-sanluqueno@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20231001
+DTEND;VALUE=DATE:20231002
+SUMMARY:CF Algeciras 1-1 Atlético Sanluqueño
+DESCRIPTION:Primera Federación · Grup 2
+LOCATION:Nuevo Mirador
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20231007-atletico-sanluqueno-ud-ibiza-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20231007
+DTEND;VALUE=DATE:20231008
+SUMMARY:SANLUQUEÑO | Primera Federación · Grup 2 | J7 | 🏟️ | UD Ibi
+ za 🇪🇸
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20231007-atletico-sanluqueno-ud-ibiza@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20231007
+DTEND;VALUE=DATE:20231008
+SUMMARY:Atlético Sanluqueño 1-1 UD Ibiza
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20231015-real-madrid-castilla-atletico-sanluqueno-d
+ ia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20231015
+DTEND;VALUE=DATE:20231016
+SUMMARY:SANLUQUEÑO | Primera Federación · Grup 2 | J8 | ✈️ | Real Ma
+ drid Castilla 🇪🇸
+DESCRIPTION:Primera Federación · Grup 2\nEstadioa: Alfredo di Stéfano St
+ adium
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20231015-real-madrid-castilla-atletico-sanluqueno@s
+ portcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20231015
+DTEND;VALUE=DATE:20231016
+SUMMARY:Real Madrid Castilla 1-0 Atlético Sanluqueño
+DESCRIPTION:Primera Federación · Grup 2
+LOCATION:Alfredo di Stéfano Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20231028-recreativo-granada-atletico-sanluqueno-dia
+ @sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20231028
+DTEND;VALUE=DATE:20231029
+SUMMARY:SANLUQUEÑO | Primera Federación · Grup 2 | J10 | ✈️ | Recrea
+ tivo Granada 🇪🇸
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20231028-recreativo-granada-atletico-sanluqueno@spo
+ rtcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20231028
+DTEND;VALUE=DATE:20231029
+SUMMARY:Recreativo Granada 2-1 Atlético Sanluqueño
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
 UID:copadelrey-20231101-yeclano-atletico-sanluqueno-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20231101
 DTEND;VALUE=DATE:20231102
 SUMMARY:SANLUQUEÑO | Errege Kopa | Lehen kanporaketa | ✈️ | Yeclano 
@@ -132,7 +1843,7 @@ DESCRIPTION:Hasiera: 18:00 (Europe/Madrid) · Errege Kopa\nEstadioa: La Con
 END:VEVENT
 BEGIN:VEVENT
 UID:copadelrey-20231101-yeclano-atletico-sanluqueno@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART:20231101T170000Z
 DTEND:20231101T184500Z
 SUMMARY:Yeclano 2-0 Atlético Sanluqueño
@@ -140,9 +1851,1964 @@ DESCRIPTION:Errege Kopa
 LOCATION:La Constitución\, Yecla
 END:VEVENT
 BEGIN:VEVENT
+UID:primerafederaciong2-20231104-cf-intercity-atletico-sanluqueno-dia@sport
+ cal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20231104
+DTEND;VALUE=DATE:20231105
+SUMMARY:SANLUQUEÑO | Primera Federación · Grup 2 | J11 | ✈️ | CF Int
+ ercity 🇪🇸
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20231104-cf-intercity-atletico-sanluqueno@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20231104
+DTEND;VALUE=DATE:20231105
+SUMMARY:CF Intercity 1-0 Atlético Sanluqueño
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20231112-atletico-sanluqueno-cd-linares-dia@sportca
+ l
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20231112
+DTEND;VALUE=DATE:20231113
+SUMMARY:SANLUQUEÑO | Primera Federación · Grup 2 | J12 | 🏟️ | CD Li
+ nares 🇪🇸
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20231112-atletico-sanluqueno-cd-linares@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20231112
+DTEND;VALUE=DATE:20231113
+SUMMARY:Atlético Sanluqueño 3-2 CD Linares
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20231119-rc-recreativo-de-huelva-atletico-sanluquen
+ o-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20231119
+DTEND;VALUE=DATE:20231120
+SUMMARY:SANLUQUEÑO | Primera Federación · Grup 2 | J13 | ✈️ | RC Rec
+ reativo de Huelva 🇪🇸
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20231119-rc-recreativo-de-huelva-atletico-sanluquen
+ o@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20231119
+DTEND;VALUE=DATE:20231120
+SUMMARY:RC Recreativo de Huelva 1-0 Atlético Sanluqueño
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20231122-atletico-sanluqueno-cordoba-cf-dia@sportca
+ l
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20231122
+DTEND;VALUE=DATE:20231123
+SUMMARY:SANLUQUEÑO | Primera Federación · Grup 2 | J9 | 🏟️ | Córdo
+ ba CF 🇪🇸
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20231122-atletico-sanluqueno-cordoba-cf@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20231122
+DTEND;VALUE=DATE:20231123
+SUMMARY:Atlético Sanluqueño 1-2 Córdoba CF
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20231125-atletico-sanluqueno-ad-ceuta-fc-dia@sportc
+ al
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20231125
+DTEND;VALUE=DATE:20231126
+SUMMARY:SANLUQUEÑO | Primera Federación · Grup 2 | J14 | 🏟️ | AD Ce
+ uta FC 🇪🇸
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20231125-atletico-sanluqueno-ad-ceuta-fc@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20231125
+DTEND;VALUE=DATE:20231126
+SUMMARY:Atlético Sanluqueño 1-1 AD Ceuta FC
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20231202-malaga-cf-atletico-sanluqueno-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20231202
+DTEND;VALUE=DATE:20231203
+SUMMARY:SANLUQUEÑO | Primera Federación · Grup 2 | J15 | ✈️ | Málag
+ a CF 🇪🇸
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20231202-malaga-cf-atletico-sanluqueno@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20231202
+DTEND;VALUE=DATE:20231203
+SUMMARY:Málaga CF 0-0 Atlético Sanluqueño
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20231210-atletico-sanluqueno-ud-melilla-dia@sportca
+ l
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20231210
+DTEND;VALUE=DATE:20231211
+SUMMARY:SANLUQUEÑO | Primera Federación · Grup 2 | J16 | 🏟️ | UD Me
+ lilla 🇪🇸
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20231210-atletico-sanluqueno-ud-melilla@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20231210
+DTEND;VALUE=DATE:20231211
+SUMMARY:Atlético Sanluqueño 2-0 UD Melilla
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20231217-atletico-madrid-b-atletico-sanluqueno-dia@
+ sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20231217
+DTEND;VALUE=DATE:20231218
+SUMMARY:SANLUQUEÑO | Primera Federación · Grup 2 | J17 | ✈️ | Atlét
+ ico Madrid B 🇪🇸
+DESCRIPTION:Primera Federación · Grup 2\nEstadioa: Estadio Cerro del Espi
+ no
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20231217-atletico-madrid-b-atletico-sanluqueno@spor
+ tcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20231217
+DTEND;VALUE=DATE:20231218
+SUMMARY:Atlético Madrid B 0-0 Atlético Sanluqueño
+DESCRIPTION:Primera Federación · Grup 2
+LOCATION:Estadio Cerro del Espino
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20240103-atletico-sanluqueno-cd-castellon-dia@sport
+ cal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20240103
+DTEND;VALUE=DATE:20240104
+SUMMARY:SANLUQUEÑO | Primera Federación · Grup 2 | J18 | 🏟️ | CD Ca
+ stellón 🇪🇸
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20240103-atletico-sanluqueno-cd-castellon@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20240103
+DTEND;VALUE=DATE:20240104
+SUMMARY:Atlético Sanluqueño 0-2 CD Castellón
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20240113-san-fernando-cd-atletico-sanluqueno-dia@sp
+ ortcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20240113
+DTEND;VALUE=DATE:20240114
+SUMMARY:SANLUQUEÑO | Primera Federación · Grup 2 | J19 | ✈️ | San Fe
+ rnando CD 🇪🇸
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20240113-san-fernando-cd-atletico-sanluqueno@sportc
+ al
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20240113
+DTEND;VALUE=DATE:20240114
+SUMMARY:San Fernando CD 1-0 Atlético Sanluqueño
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20240120-atletico-sanluqueno-real-madrid-castilla-d
+ ia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20240120
+DTEND;VALUE=DATE:20240121
+SUMMARY:SANLUQUEÑO | Primera Federación · Grup 2 | J20 | 🏟️ | Real 
+ Madrid Castilla 🇪🇸
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20240120-atletico-sanluqueno-real-madrid-castilla@s
+ portcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20240120
+DTEND;VALUE=DATE:20240121
+SUMMARY:Atlético Sanluqueño 2-1 Real Madrid Castilla
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20240128-cd-atletico-baleares-atletico-sanluqueno-d
+ ia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20240128
+DTEND;VALUE=DATE:20240129
+SUMMARY:SANLUQUEÑO | Primera Federación · Grup 2 | J21 | ✈️ | CD Atl
+ ético Baleares 🇪🇸
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20240128-cd-atletico-baleares-atletico-sanluqueno@s
+ portcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20240128
+DTEND;VALUE=DATE:20240129
+SUMMARY:CD Atlético Baleares 0-0 Atlético Sanluqueño
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20240204-atletico-sanluqueno-cf-intercity-dia@sport
+ cal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20240204
+DTEND;VALUE=DATE:20240205
+SUMMARY:SANLUQUEÑO | Primera Federación · Grup 2 | J22 | 🏟️ | CF In
+ tercity 🇪🇸
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20240204-atletico-sanluqueno-cf-intercity@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20240204
+DTEND;VALUE=DATE:20240205
+SUMMARY:Atlético Sanluqueño 3-0 CF Intercity
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20240211-ud-ibiza-atletico-sanluqueno-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20240211
+DTEND;VALUE=DATE:20240212
+SUMMARY:SANLUQUEÑO | Primera Federación · Grup 2 | J23 | ✈️ | UD Ibi
+ za 🇪🇸
+DESCRIPTION:Primera Federación · Grup 2\nEstadioa: Estadi Municipal de Ca
+ n Misses
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20240211-ud-ibiza-atletico-sanluqueno@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20240211
+DTEND;VALUE=DATE:20240212
+SUMMARY:UD Ibiza 0-0 Atlético Sanluqueño
+DESCRIPTION:Primera Federación · Grup 2
+LOCATION:Estadi Municipal de Can Misses
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20240218-atletico-sanluqueno-recreativo-granada-dia
+ @sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20240218
+DTEND;VALUE=DATE:20240219
+SUMMARY:SANLUQUEÑO | Primera Federación · Grup 2 | J24 | 🏟️ | Recre
+ ativo Granada 🇪🇸
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20240218-atletico-sanluqueno-recreativo-granada@spo
+ rtcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20240218
+DTEND;VALUE=DATE:20240219
+SUMMARY:Atlético Sanluqueño 1-0 Recreativo Granada
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20240225-atletico-sanluqueno-cf-algeciras-dia@sport
+ cal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20240225
+DTEND;VALUE=DATE:20240226
+SUMMARY:SANLUQUEÑO | Primera Federación · Grup 2 | J25 | 🏟️ | CF Al
+ geciras 🇪🇸
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20240225-atletico-sanluqueno-cf-algeciras@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20240225
+DTEND;VALUE=DATE:20240226
+SUMMARY:Atlético Sanluqueño 0-0 CF Algeciras
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20240303-cd-linares-atletico-sanluqueno-dia@sportca
+ l
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20240303
+DTEND;VALUE=DATE:20240304
+SUMMARY:SANLUQUEÑO | Primera Federación · Grup 2 | J26 | ✈️ | CD Lin
+ ares 🇪🇸
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20240303-cd-linares-atletico-sanluqueno@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20240303
+DTEND;VALUE=DATE:20240304
+SUMMARY:CD Linares 1-2 Atlético Sanluqueño
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20240310-atletico-sanluqueno-malaga-cf-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20240310
+DTEND;VALUE=DATE:20240311
+SUMMARY:SANLUQUEÑO | Primera Federación · Grup 2 | J27 | 🏟️ | Mála
+ ga CF 🇪🇸
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20240310-atletico-sanluqueno-malaga-cf@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20240310
+DTEND;VALUE=DATE:20240311
+SUMMARY:Atlético Sanluqueño 0-0 Málaga CF
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20240317-ad-ceuta-fc-atletico-sanluqueno-dia@sportc
+ al
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20240317
+DTEND;VALUE=DATE:20240318
+SUMMARY:SANLUQUEÑO | Primera Federación · Grup 2 | J28 | ✈️ | AD Ceu
+ ta FC 🇪🇸
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20240317-ad-ceuta-fc-atletico-sanluqueno@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20240317
+DTEND;VALUE=DATE:20240318
+SUMMARY:AD Ceuta FC 3-0 Atlético Sanluqueño
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20240323-atletico-sanluqueno-real-murcia-cf-dia@spo
+ rtcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20240323
+DTEND;VALUE=DATE:20240324
+SUMMARY:SANLUQUEÑO | Primera Federación · Grup 2 | J29 | 🏟️ | Real 
+ Murcia CF 🇪🇸
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20240323-atletico-sanluqueno-real-murcia-cf@sportca
+ l
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20240323
+DTEND;VALUE=DATE:20240324
+SUMMARY:Atlético Sanluqueño 0-1 Real Murcia CF
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20240331-ud-melilla-atletico-sanluqueno-dia@sportca
+ l
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20240331
+DTEND;VALUE=DATE:20240401
+SUMMARY:SANLUQUEÑO | Primera Federación · Grup 2 | J30 | ✈️ | UD Mel
+ illa 🇪🇸
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20240331-ud-melilla-atletico-sanluqueno@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20240331
+DTEND;VALUE=DATE:20240401
+SUMMARY:UD Melilla 1-1 Atlético Sanluqueño
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20240407-atletico-sanluqueno-atletico-madrid-b-dia@
+ sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20240407
+DTEND;VALUE=DATE:20240408
+SUMMARY:SANLUQUEÑO | Primera Federación · Grup 2 | J31 | 🏟️ | Atlé
+ tico Madrid B 🇪🇸
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20240407-atletico-sanluqueno-atletico-madrid-b@spor
+ tcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20240407
+DTEND;VALUE=DATE:20240408
+SUMMARY:Atlético Sanluqueño 0-3 Atlético Madrid B
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20240414-antequera-cf-atletico-sanluqueno-dia@sport
+ cal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20240414
+DTEND;VALUE=DATE:20240415
+SUMMARY:SANLUQUEÑO | Primera Federación · Grup 2 | J32 | ✈️ | Antequ
+ era CF 🇪🇸
+DESCRIPTION:Primera Federación · Grup 2\nEstadioa: El Maulí
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20240414-antequera-cf-atletico-sanluqueno@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20240414
+DTEND;VALUE=DATE:20240415
+SUMMARY:Antequera CF 2-1 Atlético Sanluqueño
+DESCRIPTION:Primera Federación · Grup 2
+LOCATION:El Maulí
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20240420-atletico-sanluqueno-rc-recreativo-de-huelv
+ a-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20240420
+DTEND;VALUE=DATE:20240421
+SUMMARY:SANLUQUEÑO | Primera Federación · Grup 2 | J33 | 🏟️ | RC Re
+ creativo de Huelva 🇪🇸
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20240420-atletico-sanluqueno-rc-recreativo-de-huelv
+ a@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20240420
+DTEND;VALUE=DATE:20240421
+SUMMARY:Atlético Sanluqueño 1-0 RC Recreativo de Huelva
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20240428-ad-merida-atletico-sanluqueno-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20240428
+DTEND;VALUE=DATE:20240429
+SUMMARY:SANLUQUEÑO | Primera Federación · Grup 2 | J34 | ✈️ | AD Mé
+ rida 🇪🇸
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20240428-ad-merida-atletico-sanluqueno@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20240428
+DTEND;VALUE=DATE:20240429
+SUMMARY:AD Mérida 0-0 Atlético Sanluqueño
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20240504-atletico-sanluqueno-cd-alcoyano-dia@sportc
+ al
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20240504
+DTEND;VALUE=DATE:20240505
+SUMMARY:SANLUQUEÑO | Primera Federación · Grup 2 | J35 | 🏟️ | CD Al
+ coyano 🇪🇸
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20240504-atletico-sanluqueno-cd-alcoyano@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20240504
+DTEND;VALUE=DATE:20240505
+SUMMARY:Atlético Sanluqueño 1-0 CD Alcoyano
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20240511-cordoba-cf-atletico-sanluqueno-dia@sportca
+ l
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20240511
+DTEND;VALUE=DATE:20240512
+SUMMARY:SANLUQUEÑO | Primera Federación · Grup 2 | J36 | ✈️ | Córdo
+ ba CF 🇪🇸
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20240511-cordoba-cf-atletico-sanluqueno@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20240511
+DTEND;VALUE=DATE:20240512
+SUMMARY:Córdoba CF 3-0 Atlético Sanluqueño
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20240518-atletico-sanluqueno-san-fernando-cd-dia@sp
+ ortcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20240518
+DTEND;VALUE=DATE:20240519
+SUMMARY:SANLUQUEÑO | Primera Federación · Grup 2 | J37 | 🏟️ | San F
+ ernando CD 🇪🇸
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20240518-atletico-sanluqueno-san-fernando-cd@sportc
+ al
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20240518
+DTEND;VALUE=DATE:20240519
+SUMMARY:Atlético Sanluqueño 0-1 San Fernando CD
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20240525-cd-castellon-atletico-sanluqueno-dia@sport
+ cal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20240525
+DTEND;VALUE=DATE:20240526
+SUMMARY:SANLUQUEÑO | Primera Federación · Grup 2 | J38 | ✈️ | CD Cas
+ tellón 🇪🇸
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20240525-cd-castellon-atletico-sanluqueno@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20240525
+DTEND;VALUE=DATE:20240526
+SUMMARY:CD Castellón 0-1 Atlético Sanluqueño
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20240824-atletico-madrid-b-atletico-sanluqueno-dia@
+ sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20240824
+DTEND;VALUE=DATE:20240825
+SUMMARY:SANLUQUEÑO | Primera Federación · Grup 2 | J1 | ✈️ | Atléti
+ co Madrid B 🇪🇸
+DESCRIPTION:Primera Federación · Grup 2\nEstadioa: Estadio Cerro del Espi
+ no
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20240824-atletico-madrid-b-atletico-sanluqueno@spor
+ tcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20240824
+DTEND;VALUE=DATE:20240825
+SUMMARY:Atlético Madrid B 0-1 Atlético Sanluqueño
+DESCRIPTION:Primera Federación · Grup 2
+LOCATION:Estadio Cerro del Espino
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20240901-atletico-sanluqueno-ad-merida-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20240901
+DTEND;VALUE=DATE:20240902
+SUMMARY:SANLUQUEÑO | Primera Federación · Grup 2 | J2 | 🏟️ | AD Mé
+ rida 🇪🇸
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20240901-atletico-sanluqueno-ad-merida@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20240901
+DTEND;VALUE=DATE:20240902
+SUMMARY:Atlético Sanluqueño 0-3 AD Mérida
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20240908-sevilla-atletico-atletico-sanluqueno-dia@s
+ portcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20240908
+DTEND;VALUE=DATE:20240909
+SUMMARY:SANLUQUEÑO | Primera Federación · Grup 2 | J3 | ✈️ | Sevilla
+  Atlético 🇪🇸
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20240908-sevilla-atletico-atletico-sanluqueno@sport
+ cal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20240908
+DTEND;VALUE=DATE:20240909
+SUMMARY:Sevilla Atlético 5-2 Atlético Sanluqueño
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20240915-ad-ceuta-fc-atletico-sanluqueno-dia@sportc
+ al
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20240915
+DTEND;VALUE=DATE:20240916
+SUMMARY:SANLUQUEÑO | Primera Federación · Grup 2 | J4 | ✈️ | AD Ceut
+ a FC 🇪🇸
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20240915-ad-ceuta-fc-atletico-sanluqueno@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20240915
+DTEND;VALUE=DATE:20240916
+SUMMARY:AD Ceuta FC 2-2 Atlético Sanluqueño
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20240920-atletico-sanluqueno-real-madrid-castilla-d
+ ia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20240920
+DTEND;VALUE=DATE:20240921
+SUMMARY:SANLUQUEÑO | Primera Federación · Grup 2 | J5 | 🏟️ | Real M
+ adrid Castilla 🇪🇸
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20240920-atletico-sanluqueno-real-madrid-castilla@s
+ portcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20240920
+DTEND;VALUE=DATE:20240921
+SUMMARY:Atlético Sanluqueño 2-2 Real Madrid Castilla
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20240927-yeclano-deportivo-atletico-sanluqueno-dia@
+ sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20240927
+DTEND;VALUE=DATE:20240928
+SUMMARY:SANLUQUEÑO | Primera Federación · Grup 2 | J6 | ✈️ | Yeclano
+  Deportivo 🇪🇸
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20240927-yeclano-deportivo-atletico-sanluqueno@spor
+ tcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20240927
+DTEND;VALUE=DATE:20240928
+SUMMARY:Yeclano Deportivo 2-0 Atlético Sanluqueño
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20241006-atletico-sanluqueno-ud-ibiza-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20241006
+DTEND;VALUE=DATE:20241007
+SUMMARY:SANLUQUEÑO | Primera Federación · Grup 2 | J7 | 🏟️ | UD Ibi
+ za 🇪🇸
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20241006-atletico-sanluqueno-ud-ibiza@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20241006
+DTEND;VALUE=DATE:20241007
+SUMMARY:Atlético Sanluqueño 0-0 UD Ibiza
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20241013-villarreal-cf-b-atletico-sanluqueno-dia@sp
+ ortcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20241013
+DTEND;VALUE=DATE:20241014
+SUMMARY:SANLUQUEÑO | Primera Federación · Grup 2 | J8 | ✈️ | Villarr
+ eal CF B 🇪🇸
+DESCRIPTION:Primera Federación · Grup 2\nEstadioa: Ciudad Deportiva Villa
+ rreal CF
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20241013-villarreal-cf-b-atletico-sanluqueno@sportc
+ al
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20241013
+DTEND;VALUE=DATE:20241014
+SUMMARY:Villarreal CF B 1-1 Atlético Sanluqueño
+DESCRIPTION:Primera Federación · Grup 2
+LOCATION:Ciudad Deportiva Villarreal CF
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20241020-atletico-sanluqueno-cf-fuenlabrada-dia@spo
+ rtcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20241020
+DTEND;VALUE=DATE:20241021
+SUMMARY:SANLUQUEÑO | Primera Federación · Grup 2 | J9 | 🏟️ | CF Fue
+ nlabrada 🇪🇸
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20241020-atletico-sanluqueno-cf-fuenlabrada@sportca
+ l
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20241020
+DTEND;VALUE=DATE:20241021
+SUMMARY:Atlético Sanluqueño 2-1 CF Fuenlabrada
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20241027-antequera-cf-atletico-sanluqueno-dia@sport
+ cal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20241027
+DTEND;VALUE=DATE:20241028
+SUMMARY:SANLUQUEÑO | Primera Federación · Grup 2 | J10 | ✈️ | Antequ
+ era CF 🇪🇸
+DESCRIPTION:Primera Federación · Grup 2\nEstadioa: El Maulí
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20241027-antequera-cf-atletico-sanluqueno@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20241027
+DTEND;VALUE=DATE:20241028
+SUMMARY:Antequera CF 1-0 Atlético Sanluqueño
+DESCRIPTION:Primera Federación · Grup 2
+LOCATION:El Maulí
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20241103-atletico-sanluqueno-rc-recreativo-de-huelv
+ a-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20241103
+DTEND;VALUE=DATE:20241104
+SUMMARY:SANLUQUEÑO | Primera Federación · Grup 2 | J11 | 🏟️ | RC Re
+ creativo de Huelva 🇪🇸
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20241103-atletico-sanluqueno-rc-recreativo-de-huelv
+ a@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20241103
+DTEND;VALUE=DATE:20241104
+SUMMARY:Atlético Sanluqueño 1-1 RC Recreativo de Huelva
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20241110-marbella-fc-atletico-sanluqueno-dia@sportc
+ al
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20241110
+DTEND;VALUE=DATE:20241111
+SUMMARY:SANLUQUEÑO | Primera Federación · Grup 2 | J12 | ✈️ | Marbel
+ la FC 🇪🇸
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20241110-marbella-fc-atletico-sanluqueno@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20241110
+DTEND;VALUE=DATE:20241111
+SUMMARY:Marbella FC 0-0 Atlético Sanluqueño
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20241115-atletico-sanluqueno-betis-deportivo-dia@sp
+ ortcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20241115
+DTEND;VALUE=DATE:20241116
+SUMMARY:SANLUQUEÑO | Primera Federación · Grup 2 | J13 | 🏟️ | Betis
+  Deportivo 🇪🇸
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20241115-atletico-sanluqueno-betis-deportivo@sportc
+ al
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20241115
+DTEND;VALUE=DATE:20241116
+SUMMARY:Atlético Sanluqueño 0-2 Betis Deportivo
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20241124-real-murcia-cf-atletico-sanluqueno-dia@spo
+ rtcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20241124
+DTEND;VALUE=DATE:20241125
+SUMMARY:SANLUQUEÑO | Primera Federación · Grup 2 | J14 | ✈️ | Real M
+ urcia CF 🇪🇸
+DESCRIPTION:Primera Federación · Grup 2\nEstadioa: Estadio Nueva Condomin
+ a
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20241124-real-murcia-cf-atletico-sanluqueno@sportca
+ l
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20241124
+DTEND;VALUE=DATE:20241125
+SUMMARY:Real Murcia CF 0-0 Atlético Sanluqueño
+DESCRIPTION:Primera Federación · Grup 2
+LOCATION:Estadio Nueva Condomina
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20241130-atletico-sanluqueno-cf-algeciras-dia@sport
+ cal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20241130
+DTEND;VALUE=DATE:20241201
+SUMMARY:SANLUQUEÑO | Primera Federación · Grup 2 | J15 | 🏟️ | CF Al
+ geciras 🇪🇸
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20241130-atletico-sanluqueno-cf-algeciras@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20241130
+DTEND;VALUE=DATE:20241201
+SUMMARY:Atlético Sanluqueño 2-2 CF Algeciras
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20241207-cd-alcoyano-atletico-sanluqueno-dia@sportc
+ al
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20241207
+DTEND;VALUE=DATE:20241208
+SUMMARY:SANLUQUEÑO | Primera Federación · Grup 2 | J16 | ✈️ | CD Alc
+ oyano 🇪🇸
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20241207-cd-alcoyano-atletico-sanluqueno@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20241207
+DTEND;VALUE=DATE:20241208
+SUMMARY:CD Alcoyano 0-2 Atlético Sanluqueño
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20241214-atletico-sanluqueno-ad-alcorcon-dia@sportc
+ al
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20241214
+DTEND;VALUE=DATE:20241215
+SUMMARY:SANLUQUEÑO | Primera Federación · Grup 2 | J17 | 🏟️ | AD Al
+ corcón 🇪🇸
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20241214-atletico-sanluqueno-ad-alcorcon@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20241214
+DTEND;VALUE=DATE:20241215
+SUMMARY:Atlético Sanluqueño 1-2 AD Alcorcón
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20241222-atletico-sanluqueno-hercules-cf-dia@sportc
+ al
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20241222
+DTEND;VALUE=DATE:20241223
+SUMMARY:SANLUQUEÑO | Primera Federación · Grup 2 | J18 | 🏟️ | Hérc
+ ules CF 🇪🇸
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20241222-atletico-sanluqueno-hercules-cf@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20241222
+DTEND;VALUE=DATE:20241223
+SUMMARY:Atlético Sanluqueño 1-1 Hércules CF
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20250111-cf-intercity-atletico-sanluqueno-dia@sport
+ cal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20250111
+DTEND;VALUE=DATE:20250112
+SUMMARY:SANLUQUEÑO | Primera Federación · Grup 2 | J19 | ✈️ | CF Int
+ ercity 🇪🇸
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20250111-cf-intercity-atletico-sanluqueno@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20250111
+DTEND;VALUE=DATE:20250112
+SUMMARY:CF Intercity 1-2 Atlético Sanluqueño
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20250118-atletico-sanluqueno-yeclano-deportivo-dia@
+ sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20250118
+DTEND;VALUE=DATE:20250119
+SUMMARY:SANLUQUEÑO | Primera Federación · Grup 2 | J20 | 🏟️ | Yecla
+ no Deportivo 🇪🇸
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20250118-atletico-sanluqueno-yeclano-deportivo@spor
+ tcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20250118
+DTEND;VALUE=DATE:20250119
+SUMMARY:Atlético Sanluqueño 1-0 Yeclano Deportivo
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20250125-cf-fuenlabrada-atletico-sanluqueno-dia@spo
+ rtcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20250125
+DTEND;VALUE=DATE:20250126
+SUMMARY:SANLUQUEÑO | Primera Federación · Grup 2 | J21 | ✈️ | CF Fue
+ nlabrada 🇪🇸
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20250125-cf-fuenlabrada-atletico-sanluqueno@sportca
+ l
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20250125
+DTEND;VALUE=DATE:20250126
+SUMMARY:CF Fuenlabrada 2-2 Atlético Sanluqueño
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20250202-atletico-sanluqueno-sevilla-atletico-dia@s
+ portcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20250202
+DTEND;VALUE=DATE:20250203
+SUMMARY:SANLUQUEÑO | Primera Federación · Grup 2 | J22 | 🏟️ | Sevil
+ la Atlético 🇪🇸
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20250202-atletico-sanluqueno-sevilla-atletico@sport
+ cal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20250202
+DTEND;VALUE=DATE:20250203
+SUMMARY:Atlético Sanluqueño 0-1 Sevilla Atlético
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20250209-real-madrid-castilla-atletico-sanluqueno-d
+ ia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20250209
+DTEND;VALUE=DATE:20250210
+SUMMARY:SANLUQUEÑO | Primera Federación · Grup 2 | J23 | ✈️ | Real M
+ adrid Castilla 🇪🇸
+DESCRIPTION:Primera Federación · Grup 2\nEstadioa: Alfredo di Stéfano St
+ adium
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20250209-real-madrid-castilla-atletico-sanluqueno@s
+ portcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20250209
+DTEND;VALUE=DATE:20250210
+SUMMARY:Real Madrid Castilla 2-0 Atlético Sanluqueño
+DESCRIPTION:Primera Federación · Grup 2
+LOCATION:Alfredo di Stéfano Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20250216-atletico-sanluqueno-atletico-madrid-b-dia@
+ sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20250216
+DTEND;VALUE=DATE:20250217
+SUMMARY:SANLUQUEÑO | Primera Federación · Grup 2 | J24 | 🏟️ | Atlé
+ tico Madrid B 🇪🇸
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20250216-atletico-sanluqueno-atletico-madrid-b@spor
+ tcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20250216
+DTEND;VALUE=DATE:20250217
+SUMMARY:Atlético Sanluqueño 1-0 Atlético Madrid B
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20250223-ud-ibiza-atletico-sanluqueno-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20250223
+DTEND;VALUE=DATE:20250224
+SUMMARY:SANLUQUEÑO | Primera Federación · Grup 2 | J25 | ✈️ | UD Ibi
+ za 🇪🇸
+DESCRIPTION:Primera Federación · Grup 2\nEstadioa: Estadi Municipal de Ca
+ n Misses
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20250223-ud-ibiza-atletico-sanluqueno@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20250223
+DTEND;VALUE=DATE:20250224
+SUMMARY:UD Ibiza 4-2 Atlético Sanluqueño
+DESCRIPTION:Primera Federación · Grup 2
+LOCATION:Estadi Municipal de Can Misses
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20250301-atletico-sanluqueno-marbella-fc-dia@sportc
+ al
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20250301
+DTEND;VALUE=DATE:20250302
+SUMMARY:SANLUQUEÑO | Primera Federación · Grup 2 | J26 | 🏟️ | Marbe
+ lla FC 🇪🇸
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20250301-atletico-sanluqueno-marbella-fc@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20250301
+DTEND;VALUE=DATE:20250302
+SUMMARY:Atlético Sanluqueño 1-1 Marbella FC
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20250308-ad-merida-atletico-sanluqueno-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20250308
+DTEND;VALUE=DATE:20250309
+SUMMARY:SANLUQUEÑO | Primera Federación · Grup 2 | J27 | ✈️ | AD Mé
+ rida 🇪🇸
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20250308-ad-merida-atletico-sanluqueno@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20250308
+DTEND;VALUE=DATE:20250309
+SUMMARY:AD Mérida 3-2 Atlético Sanluqueño
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20250316-atletico-sanluqueno-ad-ceuta-fc-dia@sportc
+ al
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20250316
+DTEND;VALUE=DATE:20250317
+SUMMARY:SANLUQUEÑO | Primera Federación · Grup 2 | J28 | 🏟️ | AD Ce
+ uta FC 🇪🇸
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20250316-atletico-sanluqueno-ad-ceuta-fc@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20250316
+DTEND;VALUE=DATE:20250317
+SUMMARY:Atlético Sanluqueño 0-0 AD Ceuta FC
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20250322-rc-recreativo-de-huelva-atletico-sanluquen
+ o-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20250322
+DTEND;VALUE=DATE:20250323
+SUMMARY:SANLUQUEÑO | Primera Federación · Grup 2 | J29 | ✈️ | RC Rec
+ reativo de Huelva 🇪🇸
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20250322-rc-recreativo-de-huelva-atletico-sanluquen
+ o@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20250322
+DTEND;VALUE=DATE:20250323
+SUMMARY:RC Recreativo de Huelva 0-0 Atlético Sanluqueño
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20250330-atletico-sanluqueno-antequera-cf-dia@sport
+ cal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20250330
+DTEND;VALUE=DATE:20250331
+SUMMARY:SANLUQUEÑO | Primera Federación · Grup 2 | J30 | 🏟️ | Anteq
+ uera CF 🇪🇸
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20250330-atletico-sanluqueno-antequera-cf@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20250330
+DTEND;VALUE=DATE:20250331
+SUMMARY:Atlético Sanluqueño 4-2 Antequera CF
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20250406-ad-alcorcon-atletico-sanluqueno-dia@sportc
+ al
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20250406
+DTEND;VALUE=DATE:20250407
+SUMMARY:SANLUQUEÑO | Primera Federación · Grup 2 | J31 | ✈️ | AD Alc
+ orcón 🇪🇸
+DESCRIPTION:Primera Federación · Grup 2\nEstadioa: Estadio Municipal de S
+ anto Domingo
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20250406-ad-alcorcon-atletico-sanluqueno@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20250406
+DTEND;VALUE=DATE:20250407
+SUMMARY:AD Alcorcón 3-1 Atlético Sanluqueño
+DESCRIPTION:Primera Federación · Grup 2
+LOCATION:Estadio Municipal de Santo Domingo
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20250413-atletico-sanluqueno-villarreal-cf-b-dia@sp
+ ortcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20250413
+DTEND;VALUE=DATE:20250414
+SUMMARY:SANLUQUEÑO | Primera Federación · Grup 2 | J32 | 🏟️ | Villa
+ rreal CF B 🇪🇸
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20250413-atletico-sanluqueno-villarreal-cf-b@sportc
+ al
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20250413
+DTEND;VALUE=DATE:20250414
+SUMMARY:Atlético Sanluqueño 1-1 Villarreal CF B
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20250420-cf-algeciras-atletico-sanluqueno-dia@sport
+ cal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20250420
+DTEND;VALUE=DATE:20250421
+SUMMARY:SANLUQUEÑO | Primera Federación · Grup 2 | J33 | ✈️ | CF Alg
+ eciras 🇪🇸
+DESCRIPTION:Primera Federación · Grup 2\nEstadioa: Nuevo Mirador
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20250420-cf-algeciras-atletico-sanluqueno@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20250420
+DTEND;VALUE=DATE:20250421
+SUMMARY:CF Algeciras 1-1 Atlético Sanluqueño
+DESCRIPTION:Primera Federación · Grup 2
+LOCATION:Nuevo Mirador
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20250425-atletico-sanluqueno-cf-intercity-dia@sport
+ cal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20250425
+DTEND;VALUE=DATE:20250426
+SUMMARY:SANLUQUEÑO | Primera Federación · Grup 2 | J34 | 🏟️ | CF In
+ tercity 🇪🇸
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20250425-atletico-sanluqueno-cf-intercity@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20250425
+DTEND;VALUE=DATE:20250426
+SUMMARY:Atlético Sanluqueño 1-0 CF Intercity
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20250503-atletico-sanluqueno-cd-alcoyano-dia@sportc
+ al
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20250503
+DTEND;VALUE=DATE:20250504
+SUMMARY:SANLUQUEÑO | Primera Federación · Grup 2 | J35 | 🏟️ | CD Al
+ coyano 🇪🇸
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20250503-atletico-sanluqueno-cd-alcoyano@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20250503
+DTEND;VALUE=DATE:20250504
+SUMMARY:Atlético Sanluqueño 0-3 CD Alcoyano
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20250510-betis-deportivo-atletico-sanluqueno-dia@sp
+ ortcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20250510
+DTEND;VALUE=DATE:20250511
+SUMMARY:SANLUQUEÑO | Primera Federación · Grup 2 | J36 | ✈️ | Betis 
+ Deportivo 🇪🇸
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20250510-betis-deportivo-atletico-sanluqueno@sportc
+ al
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20250510
+DTEND;VALUE=DATE:20250511
+SUMMARY:Betis Deportivo 0-2 Atlético Sanluqueño
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20250517-atletico-sanluqueno-real-murcia-cf-dia@spo
+ rtcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20250517
+DTEND;VALUE=DATE:20250518
+SUMMARY:SANLUQUEÑO | Primera Federación · Grup 2 | J37 | 🏟️ | Real 
+ Murcia CF 🇪🇸
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20250517-atletico-sanluqueno-real-murcia-cf@sportca
+ l
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20250517
+DTEND;VALUE=DATE:20250518
+SUMMARY:Atlético Sanluqueño 0-0 Real Murcia CF
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20250524-hercules-cf-atletico-sanluqueno-dia@sportc
+ al
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20250524
+DTEND;VALUE=DATE:20250525
+SUMMARY:SANLUQUEÑO | Primera Federación · Grup 2 | J38 | ✈️ | Hércu
+ les CF 🇪🇸
+DESCRIPTION:Primera Federación · Grup 2\nEstadioa: José Rico Pérez
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20250524-hercules-cf-atletico-sanluqueno@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20250524
+DTEND;VALUE=DATE:20250525
+SUMMARY:Hércules CF 2-3 Atlético Sanluqueño
+DESCRIPTION:Primera Federación · Grup 2
+LOCATION:José Rico Pérez
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20250901-atletico-madrid-b-atletico-sanluqueno-dia@
+ sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20250901
+DTEND;VALUE=DATE:20250902
+SUMMARY:SANLUQUEÑO | Primera Federación · Grup 2 | J1 | ✈️ | Atléti
+ co Madrid B 🇪🇸
+DESCRIPTION:Primera Federación · Grup 2\nEstadioa: Estadio Cerro del Espi
+ no
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20250901-atletico-madrid-b-atletico-sanluqueno@spor
+ tcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20250901
+DTEND;VALUE=DATE:20250902
+SUMMARY:Atlético Madrid B 0-0 Atlético Sanluqueño
+DESCRIPTION:Primera Federación · Grup 2
+LOCATION:Estadio Cerro del Espino
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20250907-atletico-sanluqueno-sabadell-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20250907
+DTEND;VALUE=DATE:20250908
+SUMMARY:SANLUQUEÑO | Primera Federación · Grup 2 | J2 | 🏟️ | Sabade
+ ll 🇪🇸
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20250907-atletico-sanluqueno-sabadell@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20250907
+DTEND;VALUE=DATE:20250908
+SUMMARY:Atlético Sanluqueño 2-2 Sabadell
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20250913-gimnastic-de-tarragona-atletico-sanluqueno
+ -dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20250913
+DTEND;VALUE=DATE:20250914
+SUMMARY:SANLUQUEÑO | Primera Federación · Grup 2 | J3 | ✈️ | Gimnàs
+ tic de Tarragona 🇪🇸
+DESCRIPTION:Primera Federación · Grup 2\nEstadioa: Nou Estadi Costa Daura
+ da
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20250913-gimnastic-de-tarragona-atletico-sanluqueno
+ @sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20250913
+DTEND;VALUE=DATE:20250914
+SUMMARY:Gimnàstic de Tarragona 1-3 Atlético Sanluqueño
+DESCRIPTION:Primera Federación · Grup 2
+LOCATION:Nou Estadi Costa Daurada
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20250921-atletico-sanluqueno-cd-teruel-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20250921
+DTEND;VALUE=DATE:20250922
+SUMMARY:SANLUQUEÑO | Primera Federación · Grup 2 | J4 | 🏟️ | CD Ter
+ uel 🇪🇸
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20250921-atletico-sanluqueno-cd-teruel@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20250921
+DTEND;VALUE=DATE:20250922
+SUMMARY:Atlético Sanluqueño 1-1 CD Teruel
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20250928-atletico-sanluqueno-fc-cartagena-dia@sport
+ cal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20250928
+DTEND;VALUE=DATE:20250929
+SUMMARY:SANLUQUEÑO | Primera Federación · Grup 2 | J5 | 🏟️ | FC Car
+ tagena 🇪🇸
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20250928-atletico-sanluqueno-fc-cartagena@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20250928
+DTEND;VALUE=DATE:20250929
+SUMMARY:Atlético Sanluqueño 3-0 FC Cartagena
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20251004-ad-alcorcon-atletico-sanluqueno-dia@sportc
+ al
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20251004
+DTEND;VALUE=DATE:20251005
+SUMMARY:SANLUQUEÑO | Primera Federación · Grup 2 | J6 | ✈️ | AD Alco
+ rcón 🇪🇸
+DESCRIPTION:Primera Federación · Grup 2\nEstadioa: Estadio Municipal de S
+ anto Domingo
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20251004-ad-alcorcon-atletico-sanluqueno@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20251004
+DTEND;VALUE=DATE:20251005
+SUMMARY:AD Alcorcón 0-0 Atlético Sanluqueño
+DESCRIPTION:Primera Federación · Grup 2
+LOCATION:Estadio Municipal de Santo Domingo
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20251012-atletico-sanluqueno-antequera-cf-dia@sport
+ cal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20251012
+DTEND;VALUE=DATE:20251013
+SUMMARY:SANLUQUEÑO | Primera Federación · Grup 2 | J7 | 🏟️ | Antequ
+ era CF 🇪🇸
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20251012-atletico-sanluqueno-antequera-cf@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20251012
+DTEND;VALUE=DATE:20251013
+SUMMARY:Atlético Sanluqueño 1-3 Antequera CF
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20251019-betis-deportivo-atletico-sanluqueno-dia@sp
+ ortcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20251019
+DTEND;VALUE=DATE:20251020
+SUMMARY:SANLUQUEÑO | Primera Federación · Grup 2 | J8 | ✈️ | Betis D
+ eportivo 🇪🇸
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20251019-betis-deportivo-atletico-sanluqueno@sportc
+ al
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20251019
+DTEND;VALUE=DATE:20251020
+SUMMARY:Betis Deportivo 1-0 Atlético Sanluqueño
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20251025-atletico-sanluqueno-juventud-torremolinos-
+ cf-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20251025
+DTEND;VALUE=DATE:20251026
+SUMMARY:SANLUQUEÑO | Primera Federación · Grup 2 | J9 | 🏟️ | Juvent
+ ud Torremolinos CF 🇪🇸
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20251025-atletico-sanluqueno-juventud-torremolinos-
+ cf@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20251025
+DTEND;VALUE=DATE:20251026
+SUMMARY:Atlético Sanluqueño 0-2 Juventud Torremolinos CF
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20251101-ce-europa-atletico-sanluqueno-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20251101
+DTEND;VALUE=DATE:20251102
+SUMMARY:SANLUQUEÑO | Primera Federación · Grup 2 | J10 | ✈️ | CE Eur
+ opa 🇪🇸
+DESCRIPTION:Primera Federación · Grup 2\nEstadioa: Nou Sardenya
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20251101-ce-europa-atletico-sanluqueno@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20251101
+DTEND;VALUE=DATE:20251102
+SUMMARY:CE Europa 2-1 Atlético Sanluqueño
+DESCRIPTION:Primera Federación · Grup 2
+LOCATION:Nou Sardenya
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20251109-villarreal-cf-b-atletico-sanluqueno-dia@sp
+ ortcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20251109
+DTEND;VALUE=DATE:20251110
+SUMMARY:SANLUQUEÑO | Primera Federación · Grup 2 | J11 | ✈️ | Villar
+ real CF B 🇪🇸
+DESCRIPTION:Primera Federación · Grup 2\nEstadioa: Ciudad Deportiva Villa
+ rreal CF
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20251109-villarreal-cf-b-atletico-sanluqueno@sportc
+ al
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20251109
+DTEND;VALUE=DATE:20251110
+SUMMARY:Villarreal CF B 2-0 Atlético Sanluqueño
+DESCRIPTION:Primera Federación · Grup 2
+LOCATION:Ciudad Deportiva Villarreal CF
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20251115-atletico-sanluqueno-ud-ibiza-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20251115
+DTEND;VALUE=DATE:20251116
+SUMMARY:SANLUQUEÑO | Primera Federación · Grup 2 | J12 | 🏟️ | UD Ib
+ iza 🇪🇸
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20251115-atletico-sanluqueno-ud-ibiza@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20251115
+DTEND;VALUE=DATE:20251116
+SUMMARY:Atlético Sanluqueño 0-0 UD Ibiza
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20251123-cf-algeciras-atletico-sanluqueno-dia@sport
+ cal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20251123
+DTEND;VALUE=DATE:20251124
+SUMMARY:SANLUQUEÑO | Primera Federación · Grup 2 | J13 | ✈️ | CF Alg
+ eciras 🇪🇸
+DESCRIPTION:Primera Federación · Grup 2\nEstadioa: Nuevo Mirador
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20251123-cf-algeciras-atletico-sanluqueno@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20251123
+DTEND;VALUE=DATE:20251124
+SUMMARY:CF Algeciras 3-0 Atlético Sanluqueño
+DESCRIPTION:Primera Federación · Grup 2
+LOCATION:Nuevo Mirador
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20251129-atletico-sanluqueno-sd-tarazona-dia@sportc
+ al
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20251129
+DTEND;VALUE=DATE:20251130
+SUMMARY:SANLUQUEÑO | Primera Federación · Grup 2 | J14 | 🏟️ | SD Ta
+ razona 🇪🇸
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20251129-atletico-sanluqueno-sd-tarazona@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20251129
+DTEND;VALUE=DATE:20251130
+SUMMARY:Atlético Sanluqueño 2-1 SD Tarazona
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20251206-marbella-fc-atletico-sanluqueno-dia@sportc
+ al
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20251206
+DTEND;VALUE=DATE:20251207
+SUMMARY:SANLUQUEÑO | Primera Federación · Grup 2 | J15 | ✈️ | Marbel
+ la FC 🇪🇸
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20251206-marbella-fc-atletico-sanluqueno@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20251206
+DTEND;VALUE=DATE:20251207
+SUMMARY:Marbella FC 1-0 Atlético Sanluqueño
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20251214-atletico-sanluqueno-hercules-cf-dia@sportc
+ al
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20251214
+DTEND;VALUE=DATE:20251215
+SUMMARY:SANLUQUEÑO | Primera Federación · Grup 2 | J16 | 🏟️ | Hérc
+ ules CF 🇪🇸
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20251214-atletico-sanluqueno-hercules-cf@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20251214
+DTEND;VALUE=DATE:20251215
+SUMMARY:Atlético Sanluqueño 1-1 Hércules CF
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20251221-sevilla-atletico-atletico-sanluqueno-dia@s
+ portcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20251221
+DTEND;VALUE=DATE:20251222
+SUMMARY:SANLUQUEÑO | Primera Federación · Grup 2 | J17 | ✈️ | Sevill
+ a Atlético 🇪🇸
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20251221-sevilla-atletico-atletico-sanluqueno@sport
+ cal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20251221
+DTEND;VALUE=DATE:20251222
+SUMMARY:Sevilla Atlético 2-1 Atlético Sanluqueño
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20260104-atletico-sanluqueno-real-murcia-cf-dia@spo
+ rtcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20260104
+DTEND;VALUE=DATE:20260105
+SUMMARY:SANLUQUEÑO | Primera Federación · Grup 2 | J18 | 🏟️ | Real 
+ Murcia CF 🇪🇸
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20260104-atletico-sanluqueno-real-murcia-cf@sportca
+ l
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20260104
+DTEND;VALUE=DATE:20260105
+SUMMARY:Atlético Sanluqueño 0-2 Real Murcia CF
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20260111-cd-eldense-atletico-sanluqueno-dia@sportca
+ l
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20260111
+DTEND;VALUE=DATE:20260112
+SUMMARY:SANLUQUEÑO | Primera Federación · Grup 2 | J19 | ✈️ | CD Eld
+ ense 🇪🇸
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20260111-cd-eldense-atletico-sanluqueno@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20260111
+DTEND;VALUE=DATE:20260112
+SUMMARY:CD Eldense 1-0 Atlético Sanluqueño
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20260118-atletico-sanluqueno-gimnastic-de-tarragona
+ -dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20260118
+DTEND;VALUE=DATE:20260119
+SUMMARY:SANLUQUEÑO | Primera Federación · Grup 2 | J20 | 🏟️ | Gimn
+ àstic de Tarragona 🇪🇸
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20260118-atletico-sanluqueno-gimnastic-de-tarragona
+ @sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20260118
+DTEND;VALUE=DATE:20260119
+SUMMARY:Atlético Sanluqueño 1-0 Gimnàstic de Tarragona
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20260124-antequera-cf-atletico-sanluqueno-dia@sport
+ cal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20260124
+DTEND;VALUE=DATE:20260125
+SUMMARY:SANLUQUEÑO | Primera Federación · Grup 2 | J21 | ✈️ | Antequ
+ era CF 🇪🇸
+DESCRIPTION:Primera Federación · Grup 2\nEstadioa: El Maulí
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20260124-antequera-cf-atletico-sanluqueno@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20260124
+DTEND;VALUE=DATE:20260125
+SUMMARY:Antequera CF 2-0 Atlético Sanluqueño
+DESCRIPTION:Primera Federación · Grup 2
+LOCATION:El Maulí
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20260131-atletico-sanluqueno-betis-deportivo-dia@sp
+ ortcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20260131
+DTEND;VALUE=DATE:20260201
+SUMMARY:SANLUQUEÑO | Primera Federación · Grup 2 | J22 | 🏟️ | Betis
+  Deportivo 🇪🇸
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20260131-atletico-sanluqueno-betis-deportivo@sportc
+ al
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20260131
+DTEND;VALUE=DATE:20260201
+SUMMARY:Atlético Sanluqueño 1-4 Betis Deportivo
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20260207-sd-tarazona-atletico-sanluqueno-dia@sportc
+ al
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20260207
+DTEND;VALUE=DATE:20260208
+SUMMARY:SANLUQUEÑO | Primera Federación · Grup 2 | J23 | ✈️ | SD Tar
+ azona 🇪🇸
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20260207-sd-tarazona-atletico-sanluqueno@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20260207
+DTEND;VALUE=DATE:20260208
+SUMMARY:SD Tarazona 0-2 Atlético Sanluqueño
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20260213-atletico-sanluqueno-atletico-madrid-b-dia@
+ sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20260213
+DTEND;VALUE=DATE:20260214
+SUMMARY:SANLUQUEÑO | Primera Federación · Grup 2 | J24 | 🏟️ | Atlé
+ tico Madrid B 🇪🇸
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20260213-atletico-sanluqueno-atletico-madrid-b@spor
+ tcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20260213
+DTEND;VALUE=DATE:20260214
+SUMMARY:Atlético Sanluqueño 1-2 Atlético Madrid B
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20260222-sabadell-atletico-sanluqueno-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20260222
+DTEND;VALUE=DATE:20260223
+SUMMARY:SANLUQUEÑO | Primera Federación · Grup 2 | J25 | ✈️ | Sabade
+ ll 🇪🇸
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20260222-sabadell-atletico-sanluqueno@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20260222
+DTEND;VALUE=DATE:20260223
+SUMMARY:Sabadell 2-0 Atlético Sanluqueño
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20260228-atletico-sanluqueno-marbella-fc-dia@sportc
+ al
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20260228
+DTEND;VALUE=DATE:20260301
+SUMMARY:SANLUQUEÑO | Primera Federación · Grup 2 | J26 | 🏟️ | Marbe
+ lla FC 🇪🇸
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20260228-atletico-sanluqueno-marbella-fc@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20260228
+DTEND;VALUE=DATE:20260301
+SUMMARY:Atlético Sanluqueño 3-2 Marbella FC
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20260306-real-murcia-cf-atletico-sanluqueno-dia@spo
+ rtcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20260306
+DTEND;VALUE=DATE:20260307
+SUMMARY:SANLUQUEÑO | Primera Federación · Grup 2 | J27 | ✈️ | Real M
+ urcia CF 🇪🇸
+DESCRIPTION:Primera Federación · Grup 2\nEstadioa: Estadio Nueva Condomin
+ a
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20260306-real-murcia-cf-atletico-sanluqueno@sportca
+ l
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20260306
+DTEND;VALUE=DATE:20260307
+SUMMARY:Real Murcia CF 0-1 Atlético Sanluqueño
+DESCRIPTION:Primera Federación · Grup 2
+LOCATION:Estadio Nueva Condomina
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20260314-atletico-sanluqueno-cd-eldense-dia@sportca
+ l
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20260314
+DTEND;VALUE=DATE:20260315
+SUMMARY:SANLUQUEÑO | Primera Federación · Grup 2 | J28 | 🏟️ | CD El
+ dense 🇪🇸
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20260314-atletico-sanluqueno-cd-eldense@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20260314
+DTEND;VALUE=DATE:20260315
+SUMMARY:Atlético Sanluqueño 1-4 CD Eldense
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20260321-juventud-torremolinos-cf-atletico-sanluque
+ no-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20260321
+DTEND;VALUE=DATE:20260322
+SUMMARY:SANLUQUEÑO | Primera Federación · Grup 2 | J29 | ✈️ | Juvent
+ ud Torremolinos CF 🇪🇸
+DESCRIPTION:Primera Federación · Grup 2\nEstadioa: El Pozuelo
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20260321-juventud-torremolinos-cf-atletico-sanluque
+ no@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20260321
+DTEND;VALUE=DATE:20260322
+SUMMARY:Juventud Torremolinos CF 1-0 Atlético Sanluqueño
+DESCRIPTION:Primera Federación · Grup 2
+LOCATION:El Pozuelo
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20260328-fc-cartagena-atletico-sanluqueno-dia@sport
+ cal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20260328
+DTEND;VALUE=DATE:20260329
+SUMMARY:SANLUQUEÑO | Primera Federación · Grup 2 | J30 | ✈️ | FC Car
+ tagena 🇪🇸
+DESCRIPTION:Primera Federación · Grup 2\nEstadioa: Estadio Cartagonova
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20260328-fc-cartagena-atletico-sanluqueno@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20260328
+DTEND;VALUE=DATE:20260329
+SUMMARY:FC Cartagena 1-0 Atlético Sanluqueño
+DESCRIPTION:Primera Federación · Grup 2
+LOCATION:Estadio Cartagonova
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20260404-atletico-sanluqueno-sevilla-atletico-dia@s
+ portcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20260404
+DTEND;VALUE=DATE:20260405
+SUMMARY:SANLUQUEÑO | Primera Federación · Grup 2 | J31 | 🏟️ | Sevil
+ la Atlético 🇪🇸
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20260404-atletico-sanluqueno-sevilla-atletico@sport
+ cal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20260404
+DTEND;VALUE=DATE:20260405
+SUMMARY:Atlético Sanluqueño 0-0 Sevilla Atlético
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20260412-hercules-cf-atletico-sanluqueno-dia@sportc
+ al
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20260412
+DTEND;VALUE=DATE:20260413
+SUMMARY:SANLUQUEÑO | Primera Federación · Grup 2 | J32 | ✈️ | Hércu
+ les CF 🇪🇸
+DESCRIPTION:Primera Federación · Grup 2\nEstadioa: José Rico Pérez
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20260412-hercules-cf-atletico-sanluqueno@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20260412
+DTEND;VALUE=DATE:20260413
+SUMMARY:Hércules CF 0-0 Atlético Sanluqueño
+DESCRIPTION:Primera Federación · Grup 2
+LOCATION:José Rico Pérez
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20260418-atletico-sanluqueno-ce-europa-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20260418
+DTEND;VALUE=DATE:20260419
+SUMMARY:SANLUQUEÑO | Primera Federación · Grup 2 | J33 | 🏟️ | CE Eu
+ ropa 🇪🇸
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20260418-atletico-sanluqueno-ce-europa@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20260418
+DTEND;VALUE=DATE:20260419
+SUMMARY:Atlético Sanluqueño 1-3 CE Europa
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20260425-atletico-sanluqueno-ad-alcorcon-dia@sportc
+ al
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20260425
+DTEND;VALUE=DATE:20260426
+SUMMARY:SANLUQUEÑO | Primera Federación · Grup 2 | J34 | 🏟️ | AD Al
+ corcón 🇪🇸
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20260425-atletico-sanluqueno-ad-alcorcon@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20260425
+DTEND;VALUE=DATE:20260426
+SUMMARY:Atlético Sanluqueño 0-1 AD Alcorcón
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20260503-ud-ibiza-atletico-sanluqueno-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20260503
+DTEND;VALUE=DATE:20260504
+SUMMARY:SANLUQUEÑO | Primera Federación · Grup 2 | J35 | ✈️ | UD Ibi
+ za 🇪🇸
+DESCRIPTION:Primera Federación · Grup 2\nEstadioa: Estadi Municipal de Ca
+ n Misses
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20260503-ud-ibiza-atletico-sanluqueno@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20260503
+DTEND;VALUE=DATE:20260504
+SUMMARY:UD Ibiza 4-0 Atlético Sanluqueño
+DESCRIPTION:Primera Federación · Grup 2
+LOCATION:Estadi Municipal de Can Misses
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20260509-atletico-sanluqueno-cf-algeciras-dia@sport
+ cal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20260509
+DTEND;VALUE=DATE:20260510
+SUMMARY:SANLUQUEÑO | Primera Federación · Grup 2 | J36 | 🏟️ | CF Al
+ geciras 🇪🇸
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20260509-atletico-sanluqueno-cf-algeciras@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20260509
+DTEND;VALUE=DATE:20260510
+SUMMARY:Atlético Sanluqueño 0-1 CF Algeciras
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20260516-cd-teruel-atletico-sanluqueno-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20260516
+DTEND;VALUE=DATE:20260517
+SUMMARY:SANLUQUEÑO | Primera Federación · Grup 2 | J37 | ✈️ | CD Ter
+ uel 🇪🇸
+DESCRIPTION:Primera Federación · Grup 2\nEstadioa: Estadio de Pinilla
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20260516-cd-teruel-atletico-sanluqueno@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20260516
+DTEND;VALUE=DATE:20260517
+SUMMARY:CD Teruel 0-0 Atlético Sanluqueño
+DESCRIPTION:Primera Federación · Grup 2
+LOCATION:Estadio de Pinilla
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20260523-atletico-sanluqueno-villarreal-cf-b-dia@sp
+ ortcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20260523
+DTEND;VALUE=DATE:20260524
+SUMMARY:SANLUQUEÑO | Primera Federación · Grup 2 | J38 | 🏟️ | Villa
+ rreal CF B 🇪🇸
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong2-20260523-atletico-sanluqueno-villarreal-cf-b@sportc
+ al
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20260523
+DTEND;VALUE=DATE:20260524
+SUMMARY:Atlético Sanluqueño 1-1 Villarreal CF B
+DESCRIPTION:Primera Federación · Grup 2
+END:VEVENT
+BEGIN:VEVENT
 UID:segundafederacion-g4-20260906-marbella-fc-atletico-sanluqueno-dia@sport
  cal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20260906
 DTEND;VALUE=DATE:20260907
 SUMMARY:SANLUQUEÑO | Segunda Federación · Grup 4 | J1 | ✈️ | Marbell
@@ -152,7 +3818,7 @@ DESCRIPTION:Segunda Federación · Grup 4\nEstadioa: Estadio Municipal de M
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g4-20260906-marbella-fc-atletico-sanluqueno@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20260906
 DTEND;VALUE=DATE:20260907
 SUMMARY:Marbella FC 2-2 Atlético Sanluqueño
@@ -162,7 +3828,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g4-20260913-atletico-sanluqueno-ud-tamaraceite-dia@sp
  ortcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20260913
 DTEND;VALUE=DATE:20260914
 SUMMARY:SANLUQUEÑO | Segunda Federación · Grup 4 | J2 | 🏟️ | UD Tam
@@ -172,7 +3838,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g4-20260913-atletico-sanluqueno-ud-tamaraceite@sportc
  al
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20260913
 DTEND;VALUE=DATE:20260914
 SUMMARY:Atlético Sanluqueño 1-0 UD Tamaraceite
@@ -182,7 +3848,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g4-20260920-sevilla-atletico-atletico-sanluqueno-dia@
  sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20260921
 SUMMARY:SANLUQUEÑO | Segunda Federación · Grup 4 | J3 | ✈️ | Sevilla
@@ -193,7 +3859,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g4-20260920-sevilla-atletico-atletico-sanluqueno@spor
  tcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20260921
 SUMMARY:Sevilla Atlético 2-2 Atlético Sanluqueño
@@ -203,7 +3869,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g4-20260926-cd-don-benito-atletico-sanluqueno-dia@spo
  rtcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20260926
 DTEND;VALUE=DATE:20260927
 SUMMARY:SANLUQUEÑO | Segunda Federación · Grup 4 | J4 | ✈️ | CD Don 
@@ -213,7 +3879,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g4-20260926-cd-don-benito-atletico-sanluqueno@sportca
  l
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20260926
 DTEND;VALUE=DATE:20260927
 SUMMARY:CD Don Benito 1-0 Atlético Sanluqueño
@@ -223,7 +3889,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g4-20261004-atletico-sanluqueno-cp-mijas-las-lagunas-
  dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261004
 DTEND;VALUE=DATE:20261005
 SUMMARY:SANLUQUEÑO | Segunda Federación · Grup 4 | J5 | 🏟️ | CP Mij
@@ -233,7 +3899,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g4-20261004-atletico-sanluqueno-cp-mijas-las-lagunas@
  sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261004
 DTEND;VALUE=DATE:20261005
 SUMMARY:Atlético Sanluqueño 2-2 CP Mijas-Las Lagunas
@@ -243,7 +3909,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g4-20261011-atletico-sanluqueno-rc-recreativo-de-huel
  va-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261011
 DTEND;VALUE=DATE:20261012
 SUMMARY:SANLUQUEÑO | Segunda Federación · Grup 4 | J6 | 🏟️ | RC Rec
@@ -253,7 +3919,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g4-20261011-atletico-sanluqueno-rc-recreativo-de-huel
  va@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261011
 DTEND;VALUE=DATE:20261012
 SUMMARY:Atlético Sanluqueño 3-3 RC Recreativo de Huelva
@@ -263,7 +3929,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g4-20261018-cd-badajoz-atletico-sanluqueno-dia@sportc
  al
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261018
 DTEND;VALUE=DATE:20261019
 SUMMARY:SANLUQUEÑO | Segunda Federación · Grup 4 | J7 | ✈️ | CD Bada
@@ -272,7 +3938,7 @@ DESCRIPTION:Segunda Federación · Grup 4\nEstadioa: Estadio Nuevo Vivero
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g4-20261018-cd-badajoz-atletico-sanluqueno@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261018
 DTEND;VALUE=DATE:20261019
 SUMMARY:CD Badajoz 1-0 Atlético Sanluqueño
@@ -282,7 +3948,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g4-20261025-atletico-sanluqueno-ud-las-palmas-atletic
  o-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261025
 DTEND;VALUE=DATE:20261026
 SUMMARY:SANLUQUEÑO | Segunda Federación · Grup 4 | J8 | 🏟️ | UD Las
@@ -292,7 +3958,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g4-20261025-atletico-sanluqueno-ud-las-palmas-atletic
  o@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261025
 DTEND;VALUE=DATE:20261026
 SUMMARY:Atlético Sanluqueño 4-1 UD Las Palmas Atlético
@@ -302,7 +3968,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g4-20261101-cd-ciudad-de-lucena-atletico-sanluqueno-d
  ia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261101
 DTEND;VALUE=DATE:20261102
 SUMMARY:SANLUQUEÑO | Segunda Federación · Grup 4 | J9 | ✈️ | CD Ciud
@@ -313,7 +3979,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g4-20261101-cd-ciudad-de-lucena-atletico-sanluqueno@s
  portcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261101
 DTEND;VALUE=DATE:20261102
 SUMMARY:CD Ciudad de Lucena 2-1 Atlético Sanluqueño
@@ -322,7 +3988,7 @@ LOCATION:Ciudad de Lucena[[Lucena
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g4-20261108-atletico-sanluqueno-xerez-cd-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261108
 DTEND;VALUE=DATE:20261109
 SUMMARY:SANLUQUEÑO | Segunda Federación · Grup 4 | J10 | 🏟️ | Xerez
@@ -331,7 +3997,7 @@ DESCRIPTION:Segunda Federación · Grup 4\nEstadioa: El Palmar
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g4-20261108-atletico-sanluqueno-xerez-cd@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261108
 DTEND;VALUE=DATE:20261109
 SUMMARY:Atlético Sanluqueño 0-4 Xerez CD
@@ -341,7 +4007,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g4-20261114-atletico-sanluqueno-betis-deportivo-dia@s
  portcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261114
 DTEND;VALUE=DATE:20261115
 SUMMARY:SANLUQUEÑO | Segunda Federación · Grup 4 | J11 | 🏟️ | Betis
@@ -351,7 +4017,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g4-20261114-atletico-sanluqueno-betis-deportivo@sport
  cal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261114
 DTEND;VALUE=DATE:20261115
 SUMMARY:Atlético Sanluqueño 0-1 Betis Deportivo
@@ -361,7 +4027,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g4-20261122-cd-linares-atletico-sanluqueno-dia@sportc
  al
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261122
 DTEND;VALUE=DATE:20261123
 SUMMARY:SANLUQUEÑO | Segunda Federación · Grup 4 | J12 | ✈️ | CD Lin
@@ -371,7 +4037,7 @@ DESCRIPTION:Segunda Federación · Grup 4\nEstadioa: Estadio Municipal de L
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g4-20261122-cd-linares-atletico-sanluqueno@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261122
 DTEND;VALUE=DATE:20261123
 SUMMARY:CD Linares 3-0 Atlético Sanluqueño
@@ -381,7 +4047,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g4-20261128-atletico-sanluqueno-ca-antoniano-dia@spor
  tcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
 SUMMARY:SANLUQUEÑO | Segunda Federación · Grup 4 | J13 | 🏟️ | CA An
@@ -390,7 +4056,7 @@ DESCRIPTION:Segunda Federación · Grup 4\nEstadioa: El Palmar
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g4-20261128-atletico-sanluqueno-ca-antoniano@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
 SUMMARY:Atlético Sanluqueño 2-1 CA Antoniano
@@ -400,7 +4066,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g4-20261206-cd-tenerife-b-atletico-sanluqueno-dia@spo
  rtcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:SANLUQUEÑO | Segunda Federación · Grup 4 | J14 | ✈️ | CD Ten
@@ -411,7 +4077,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g4-20261206-cd-tenerife-b-atletico-sanluqueno@sportca
  l
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:CD Tenerife B 2-2 Atlético Sanluqueño
@@ -421,7 +4087,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g4-20261213-atletico-sanluqueno-cd-estepona-dia@sport
  cal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:SANLUQUEÑO | Segunda Federación · Grup 4 | J15 | 🏟️ | CD Es
@@ -430,7 +4096,7 @@ DESCRIPTION:Segunda Federación · Grup 4\nEstadioa: El Palmar
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g4-20261213-atletico-sanluqueno-cd-estepona@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:Atlético Sanluqueño 1-2 CD Estepona
@@ -440,7 +4106,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g4-20261219-puente-genil-fc-atletico-sanluqueno-dia@s
  portcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:SANLUQUEÑO | Segunda Federación · Grup 4 | J16 | ✈️ | Puente
@@ -450,7 +4116,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g4-20261219-puente-genil-fc-atletico-sanluqueno@sport
  cal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:Puente Genil FC - Atlético Sanluqueño · TBD
@@ -461,7 +4127,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g4-20270110-club-atletico-central-atletico-sanluqueno
  -dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:SANLUQUEÑO | Segunda Federación · Grup 4 | J17 | ✈️ | Club A
@@ -471,7 +4137,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g4-20270110-club-atletico-central-atletico-sanluqueno
  @sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:Club Atlético Central - Atlético Sanluqueño · TBD
@@ -482,7 +4148,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g4-20270117-atletico-sanluqueno-cd-ciudad-de-lucena-d
  ia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 SUMMARY:SANLUQUEÑO | Segunda Federación · Grup 4 | J18 | 🏟️ | CD Ci
@@ -492,7 +4158,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g4-20270117-atletico-sanluqueno-cd-ciudad-de-lucena@s
  portcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 SUMMARY:Atlético Sanluqueño - CD Ciudad de Lucena · TBD
@@ -503,7 +4169,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g4-20270124-atletico-sanluqueno-cd-don-benito-dia@spo
  rtcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
 SUMMARY:SANLUQUEÑO | Segunda Federación · Grup 4 | J19 | 🏟️ | CD Do
@@ -513,7 +4179,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g4-20270124-atletico-sanluqueno-cd-don-benito@sportca
  l
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
 SUMMARY:Atlético Sanluqueño - CD Don Benito · TBD
@@ -523,7 +4189,7 @@ LOCATION:El Palmar
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g4-20270131-xerez-cd-atletico-sanluqueno-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:SANLUQUEÑO | Segunda Federación · Grup 4 | J20 | ✈️ | Xerez 
@@ -532,7 +4198,7 @@ DESCRIPTION:Ordua berrespenaren zain · Segunda Federación · Grup 4
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g4-20270131-xerez-cd-atletico-sanluqueno@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:Xerez CD - Atlético Sanluqueño · TBD
@@ -543,7 +4209,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g4-20270206-atletico-sanluqueno-marbella-fc-dia@sport
  cal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:SANLUQUEÑO | Segunda Federación · Grup 4 | J21 | 🏟️ | Marbe
@@ -552,7 +4218,7 @@ DESCRIPTION:Ordua berrespenaren zain · Segunda Federación · Grup 4
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g4-20270206-atletico-sanluqueno-marbella-fc@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:Atlético Sanluqueño - Marbella FC · TBD
@@ -563,7 +4229,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g4-20270214-betis-deportivo-atletico-sanluqueno-dia@s
  portcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
 SUMMARY:SANLUQUEÑO | Segunda Federación · Grup 4 | J22 | ✈️ | Betis 
@@ -573,7 +4239,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g4-20270214-betis-deportivo-atletico-sanluqueno@sport
  cal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
 SUMMARY:Betis Deportivo - Atlético Sanluqueño · TBD
@@ -584,7 +4250,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g4-20270221-atletico-sanluqueno-sevilla-atletico-dia@
  sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270221
 DTEND;VALUE=DATE:20270222
 SUMMARY:SANLUQUEÑO | Segunda Federación · Grup 4 | J23 | 🏟️ | Sevil
@@ -594,7 +4260,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g4-20270221-atletico-sanluqueno-sevilla-atletico@spor
  tcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270221
 DTEND;VALUE=DATE:20270222
 SUMMARY:Atlético Sanluqueño - Sevilla Atlético · TBD
@@ -605,7 +4271,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g4-20270228-cp-mijas-las-lagunas-atletico-sanluqueno-
  dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:SANLUQUEÑO | Segunda Federación · Grup 4 | J24 | ✈️ | CP Mij
@@ -615,7 +4281,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g4-20270228-cp-mijas-las-lagunas-atletico-sanluqueno@
  sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:CP Mijas-Las Lagunas - Atlético Sanluqueño · TBD
@@ -626,7 +4292,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g4-20270307-atletico-sanluqueno-cd-tenerife-b-dia@spo
  rtcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270308
 SUMMARY:SANLUQUEÑO | Segunda Federación · Grup 4 | J25 | 🏟️ | CD Te
@@ -636,7 +4302,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g4-20270307-atletico-sanluqueno-cd-tenerife-b@sportca
  l
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270308
 SUMMARY:Atlético Sanluqueño - CD Tenerife B · TBD
@@ -647,7 +4313,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g4-20270314-ud-las-palmas-atletico-atletico-sanluquen
  o-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
 SUMMARY:SANLUQUEÑO | Segunda Federación · Grup 4 | J26 | ✈️ | UD Las
@@ -657,7 +4323,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g4-20270314-ud-las-palmas-atletico-atletico-sanluquen
  o@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
 SUMMARY:UD Las Palmas Atlético - Atlético Sanluqueño · TBD
@@ -668,7 +4334,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g4-20270321-atletico-sanluqueno-club-atletico-central
  -dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270321
 DTEND;VALUE=DATE:20270322
 SUMMARY:SANLUQUEÑO | Segunda Federación · Grup 4 | J27 | 🏟️ | Club 
@@ -678,7 +4344,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g4-20270321-atletico-sanluqueno-club-atletico-central
  @sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270321
 DTEND;VALUE=DATE:20270322
 SUMMARY:Atlético Sanluqueño - Club Atlético Central · TBD
@@ -689,7 +4355,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g4-20270328-rc-recreativo-de-huelva-atletico-sanluque
  no-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270328
 DTEND;VALUE=DATE:20270329
 SUMMARY:SANLUQUEÑO | Segunda Federación · Grup 4 | J28 | ✈️ | RC Rec
@@ -699,7 +4365,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g4-20270328-rc-recreativo-de-huelva-atletico-sanluque
  no@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270328
 DTEND;VALUE=DATE:20270329
 SUMMARY:RC Recreativo de Huelva - Atlético Sanluqueño · TBD
@@ -710,7 +4376,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g4-20270404-atletico-sanluqueno-cd-badajoz-dia@sportc
  al
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270404
 DTEND;VALUE=DATE:20270405
 SUMMARY:SANLUQUEÑO | Segunda Federación · Grup 4 | J29 | 🏟️ | CD Ba
@@ -719,7 +4385,7 @@ DESCRIPTION:Ordua berrespenaren zain · Segunda Federación · Grup 4
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g4-20270404-atletico-sanluqueno-cd-badajoz@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270404
 DTEND;VALUE=DATE:20270405
 SUMMARY:Atlético Sanluqueño - CD Badajoz · TBD
@@ -730,7 +4396,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g4-20270411-ca-antoniano-atletico-sanluqueno-dia@spor
  tcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270411
 DTEND;VALUE=DATE:20270412
 SUMMARY:SANLUQUEÑO | Segunda Federación · Grup 4 | J30 | ✈️ | CA Ant
@@ -739,7 +4405,7 @@ DESCRIPTION:Ordua berrespenaren zain · Segunda Federación · Grup 4
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g4-20270411-ca-antoniano-atletico-sanluqueno@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270411
 DTEND;VALUE=DATE:20270412
 SUMMARY:CA Antoniano - Atlético Sanluqueño · TBD
@@ -750,7 +4416,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g4-20270418-atletico-sanluqueno-cd-linares-dia@sportc
  al
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270418
 DTEND;VALUE=DATE:20270419
 SUMMARY:SANLUQUEÑO | Segunda Federación · Grup 4 | J31 | 🏟️ | CD Li
@@ -759,7 +4425,7 @@ DESCRIPTION:Ordua berrespenaren zain · Segunda Federación · Grup 4
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g4-20270418-atletico-sanluqueno-cd-linares@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270418
 DTEND;VALUE=DATE:20270419
 SUMMARY:Atlético Sanluqueño - CD Linares · TBD
@@ -770,7 +4436,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g4-20270425-cd-estepona-atletico-sanluqueno-dia@sport
  cal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270425
 DTEND;VALUE=DATE:20270426
 SUMMARY:SANLUQUEÑO | Segunda Federación · Grup 4 | J32 | ✈️ | CD Est
@@ -779,7 +4445,7 @@ DESCRIPTION:Ordua berrespenaren zain · Segunda Federación · Grup 4
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g4-20270425-cd-estepona-atletico-sanluqueno@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270425
 DTEND;VALUE=DATE:20270426
 SUMMARY:CD Estepona - Atlético Sanluqueño · TBD
@@ -790,7 +4456,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g4-20270502-atletico-sanluqueno-puente-genil-fc-dia@s
  portcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270502
 DTEND;VALUE=DATE:20270503
 SUMMARY:SANLUQUEÑO | Segunda Federación · Grup 4 | J33 | 🏟️ | Puent
@@ -800,7 +4466,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g4-20270502-atletico-sanluqueno-puente-genil-fc@sport
  cal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270502
 DTEND;VALUE=DATE:20270503
 SUMMARY:Atlético Sanluqueño - Puente Genil FC · TBD
@@ -811,7 +4477,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g4-20270509-ud-tamaraceite-atletico-sanluqueno-dia@sp
  ortcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270509
 DTEND;VALUE=DATE:20270510
 SUMMARY:SANLUQUEÑO | Segunda Federación · Grup 4 | J34 | ✈️ | UD Tam
@@ -821,7 +4487,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g4-20270509-ud-tamaraceite-atletico-sanluqueno@sportc
  al
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270509
 DTEND;VALUE=DATE:20270510
 SUMMARY:UD Tamaraceite - Atlético Sanluqueño · TBD

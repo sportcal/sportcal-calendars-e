@@ -4,12 +4,89 @@ PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Heart of Midlothian · Totes les competicions
-X-WR-CALDESC:Totes les competicions: Conference League\, League Cup\, Premi
- ership\, Scottish Cup.
-X-SPORTCAL-COMBINED:conference,scotleaguecup,scotprem,scottishcup
+X-WR-CALDESC:Totes les competicions: Champions\, Conference League\, Champi
+ onship\, League Cup\, Premiership\, Scottish Cup.
+X-SPORTCAL-COMBINED:champions,conference,scotchamp,scotleaguecup,scotprem,s
+ cottishcup
+BEGIN:VEVENT
+UID:champions-19580903-standard-liege-heart-of-midlothian-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:19580903
+DTEND;VALUE=DATE:19580904
+SUMMARY:HEARTS | Чемпиондар лигасы | Алдын ала ке
+ зең | ✈️ | Standard Liège
+DESCRIPTION:Басталуы: 21:00 (Europe/Madrid) · УЕФА Чемпи
+ ондар лигасы\nСтадион: Stade de Sclessin\, Liège
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19580903-standard-liege-heart-of-midlothian@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART:19580903T200000Z
+DTEND:19580903T214500Z
+SUMMARY:Standard Liège 5-1 Heart of Midlothian
+DESCRIPTION:УЕФА Чемпиондар лигасы
+LOCATION:Stade de Sclessin\, Liège
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19580909-heart-of-midlothian-standard-liege-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:19580909
+DTEND;VALUE=DATE:19580910
+SUMMARY:HEARTS | Чемпиондар лигасы | Алдын ала ке
+ зең | 🏟️ | Standard Liège
+DESCRIPTION:Басталуы: 22:00 (Europe/Madrid) · УЕФА Чемпи
+ ондар лигасы\nСтадион: Tynecastle Park\, Edinburgh
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19580909-heart-of-midlothian-standard-liege@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART:19580909T210000Z
+DTEND:19580909T224500Z
+SUMMARY:Heart of Midlothian 2-1 Standard Liège
+DESCRIPTION:УЕФА Чемпиондар лигасы
+LOCATION:Tynecastle Park\, Edinburgh
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19600929-heart-of-midlothian-benfica-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:19600929
+DTEND;VALUE=DATE:19600930
+SUMMARY:HEARTS | Чемпиондар лигасы | Алдын ала ке
+ зең | 🏟️ | Benfica 🇵🇹
+DESCRIPTION:Басталуы: 21:30 (Europe/Madrid) · УЕФА Чемпи
+ ондар лигасы\nСтадион: Tynecastle Park\, Edinburgh
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19600929-heart-of-midlothian-benfica@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART:19600929T203000Z
+DTEND:19600929T221500Z
+SUMMARY:Heart of Midlothian 1-2 Benfica
+DESCRIPTION:УЕФА Чемпиондар лигасы
+LOCATION:Tynecastle Park\, Edinburgh
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19601005-benfica-heart-of-midlothian-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:19601005
+DTEND;VALUE=DATE:19601006
+SUMMARY:HEARTS | Чемпиондар лигасы | Алдын ала ке
+ зең | ✈️ | Benfica 🇵🇹
+DESCRIPTION:УЕФА Чемпиондар лигасы\nСтадион: Est
+ ádio da Luz\, Lisbon
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19601005-benfica-heart-of-midlothian@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:19601005
+DTEND;VALUE=DATE:19601006
+SUMMARY:Benfica 3-0 Heart of Midlothian
+DESCRIPTION:УЕФА Чемпиондар лигасы
+LOCATION:Estádio da Luz\, Lisbon
+END:VEVENT
 BEGIN:VEVENT
 UID:scotleaguecup-20110921-ayr-united-heart-of-midlothian-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20110921
 DTEND;VALUE=DATE:20110922
 SUMMARY:HEARTS | Лига кубогы | Үшінші кезең | ✈️ |
@@ -19,7 +96,7 @@ DESCRIPTION:Басталуы: 20:45 (Europe/Madrid) · Шотландия
 END:VEVENT
 BEGIN:VEVENT
 UID:scotleaguecup-20110921-ayr-united-heart-of-midlothian@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20110921T184500Z
 DTEND:20110921T203000Z
 SUMMARY:Ayr United 1-1 Heart of Midlothian
@@ -29,7 +106,7 @@ LOCATION:Somerset Park
 END:VEVENT
 BEGIN:VEVENT
 UID:scottishcup-20120107-heart-of-midlothian-auchinleck-talbot-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20120107
 DTEND;VALUE=DATE:20120108
 SUMMARY:HEARTS | Шотландия кубогы | Төртінші кез
@@ -39,7 +116,7 @@ DESCRIPTION:Басталуы: 16:00 (Europe/Madrid) · Шотландия
 END:VEVENT
 BEGIN:VEVENT
 UID:scottishcup-20120107-heart-of-midlothian-auchinleck-talbot@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20120107T150000Z
 DTEND:20120107T164500Z
 SUMMARY:Heart of Midlothian 1-0 Auchinleck Talbot
@@ -48,7 +125,7 @@ LOCATION:Tynecastle Stadium\, Edinburgh
 END:VEVENT
 BEGIN:VEVENT
 UID:scottishcup-20120205-heart-of-midlothian-st-johnstone-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20120205
 DTEND;VALUE=DATE:20120206
 SUMMARY:HEARTS | Шотландия кубогы | Бесінші кезе
@@ -58,7 +135,7 @@ DESCRIPTION:Басталуы: 15:15 (Europe/Madrid) · Шотландия
 END:VEVENT
 BEGIN:VEVENT
 UID:scottishcup-20120205-heart-of-midlothian-st-johnstone@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20120205T141500Z
 DTEND:20120205T160000Z
 SUMMARY:Heart of Midlothian 1-1 St Johnstone
@@ -67,7 +144,7 @@ LOCATION:Tynecastle Stadium\, Edinburgh
 END:VEVENT
 BEGIN:VEVENT
 UID:scottishcup-20120214-st-johnstone-heart-of-midlothian-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20120214
 DTEND;VALUE=DATE:20120215
 SUMMARY:HEARTS | Шотландия кубогы | Fifth round replays | 
@@ -77,7 +154,7 @@ DESCRIPTION:Басталуы: 20:45 (Europe/Madrid) · Шотландия
 END:VEVENT
 BEGIN:VEVENT
 UID:scottishcup-20120214-st-johnstone-heart-of-midlothian@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20120214T194500Z
 DTEND:20120214T213000Z
 SUMMARY:St Johnstone 1-2 Heart of Midlothian
@@ -86,7 +163,7 @@ LOCATION:McDiarmid Park\, Perth
 END:VEVENT
 BEGIN:VEVENT
 UID:scottishcup-20120310-heart-of-midlothian-st-mirren-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20120310
 DTEND;VALUE=DATE:20120311
 SUMMARY:HEARTS | Шотландия кубогы | Ширек финалд
@@ -96,7 +173,7 @@ DESCRIPTION:Басталуы: 13:30 (Europe/Madrid) · Шотландия
 END:VEVENT
 BEGIN:VEVENT
 UID:scottishcup-20120310-heart-of-midlothian-st-mirren@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20120310T123000Z
 DTEND:20120310T141500Z
 SUMMARY:Heart of Midlothian 2-2 St Mirren
@@ -105,7 +182,7 @@ LOCATION:Tynecastle Stadium\, Edinburgh
 END:VEVENT
 BEGIN:VEVENT
 UID:scottishcup-20120321-st-mirren-heart-of-midlothian-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20120321
 DTEND;VALUE=DATE:20120322
 SUMMARY:HEARTS | Шотландия кубогы | Quarter-final replay | 
@@ -115,7 +192,7 @@ DESCRIPTION:Басталуы: 20:45 (Europe/Madrid) · Шотландия
 END:VEVENT
 BEGIN:VEVENT
 UID:scottishcup-20120321-st-mirren-heart-of-midlothian@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20120321T194500Z
 DTEND:20120321T213000Z
 SUMMARY:St Mirren 0-2 Heart of Midlothian
@@ -124,7 +201,7 @@ LOCATION:St Mirren Park\, Paisley
 END:VEVENT
 BEGIN:VEVENT
 UID:scottishcup-20120415-celtic-heart-of-midlothian-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20120415
 DTEND;VALUE=DATE:20120416
 SUMMARY:HEARTS | Шотландия кубогы | Жартылай фин
@@ -134,7 +211,7 @@ DESCRIPTION:Басталуы: 13:45 (Europe/Madrid) · Шотландия
 END:VEVENT
 BEGIN:VEVENT
 UID:scottishcup-20120415-celtic-heart-of-midlothian@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20120415T114500Z
 DTEND:20120415T133000Z
 SUMMARY:Celtic 1-2 Heart of Midlothian
@@ -143,7 +220,7 @@ LOCATION:Hampden Park\, Glasgow
 END:VEVENT
 BEGIN:VEVENT
 UID:scottishcup-20120519-hibernian-heart-of-midlothian-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20120519
 DTEND;VALUE=DATE:20120520
 SUMMARY:HEARTS | Шотландия кубогы | Финал | ✈️ | Hi
@@ -153,7 +230,7 @@ DESCRIPTION:Басталуы: 16:00 (Europe/Madrid) · Шотландия
 END:VEVENT
 BEGIN:VEVENT
 UID:scottishcup-20120519-hibernian-heart-of-midlothian@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20120519T140000Z
 DTEND:20120519T154500Z
 SUMMARY:Hibernian 1-5 Heart of Midlothian
@@ -162,7 +239,7 @@ LOCATION:Hampden Park\, Glasgow
 END:VEVENT
 BEGIN:VEVENT
 UID:scotleaguecup-20120925-heart-of-midlothian-livingston-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20120925
 DTEND;VALUE=DATE:20120926
 SUMMARY:HEARTS | Лига кубогы | Үшінші кезең | 🏟️ 
@@ -172,7 +249,7 @@ DESCRIPTION:Басталуы: 20:45 (Europe/Madrid) · Шотландия
 END:VEVENT
 BEGIN:VEVENT
 UID:scotleaguecup-20120925-heart-of-midlothian-livingston@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20120925T184500Z
 DTEND:20120925T203000Z
 SUMMARY:Heart of Midlothian 3-1 Livingston
@@ -181,7 +258,7 @@ LOCATION:Tynecastle Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:scotleaguecup-20121031-dundee-united-heart-of-midlothian-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20121031
 DTEND;VALUE=DATE:20121101
 SUMMARY:HEARTS | Лига кубогы | Ширек финалдар | ✈
@@ -191,7 +268,7 @@ DESCRIPTION:Басталуы: 20:15 (Europe/Madrid) · Шотландия
 END:VEVENT
 BEGIN:VEVENT
 UID:scotleaguecup-20121031-dundee-united-heart-of-midlothian@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20121031T191500Z
 DTEND:20121031T210000Z
 SUMMARY:Dundee United 1-1 Heart of Midlothian
@@ -201,7 +278,7 @@ LOCATION:Tannadice Park
 END:VEVENT
 BEGIN:VEVENT
 UID:scottishcup-20121202-hibernian-heart-of-midlothian-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20121202
 DTEND;VALUE=DATE:20121203
 SUMMARY:HEARTS | Шотландия кубогы | Төртінші кез
@@ -211,7 +288,7 @@ DESCRIPTION:Басталуы: 16:30 (Europe/Madrid) · Шотландия
 END:VEVENT
 BEGIN:VEVENT
 UID:scottishcup-20121202-hibernian-heart-of-midlothian@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20121202T153000Z
 DTEND:20121202T171500Z
 SUMMARY:Hibernian 1-0 Heart of Midlothian
@@ -221,7 +298,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:scotleaguecup-20130126-inverness-caledonian-thistle-heart-of-midlothian
  -dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20130126
 DTEND;VALUE=DATE:20130127
 SUMMARY:HEARTS | Лига кубогы | Жартылай финалдар 
@@ -232,7 +309,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:scotleaguecup-20130126-inverness-caledonian-thistle-heart-of-midlothian
  @sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20130126T150000Z
 DTEND:20130126T164500Z
 SUMMARY:Inverness Caledonian Thistle 1-1 Heart of Midlothian
@@ -242,7 +319,7 @@ LOCATION:Easter Road
 END:VEVENT
 BEGIN:VEVENT
 UID:scotleaguecup-20130317-st-mirren-heart-of-midlothian-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20130317
 DTEND;VALUE=DATE:20130318
 SUMMARY:HEARTS | Лига кубогы | Финал | ✈️ | St Mirren 
@@ -252,7 +329,7 @@ DESCRIPTION:Басталуы: 16:00 (Europe/Madrid) · Шотландия
 END:VEVENT
 BEGIN:VEVENT
 UID:scotleaguecup-20130317-st-mirren-heart-of-midlothian@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20130317T150000Z
 DTEND:20130317T164500Z
 SUMMARY:St Mirren 3-2 Heart of Midlothian
@@ -261,7 +338,7 @@ LOCATION:Hampden Park
 END:VEVENT
 BEGIN:VEVENT
 UID:scotleaguecup-20130827-raith-rovers-heart-of-midlothian-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20130827
 DTEND;VALUE=DATE:20130828
 SUMMARY:HEARTS | Лига кубогы | Екінші кезең | ✈️ |
@@ -271,7 +348,7 @@ DESCRIPTION:Басталуы: 20:45 (Europe/Madrid) · Шотландия
 END:VEVENT
 BEGIN:VEVENT
 UID:scotleaguecup-20130827-raith-rovers-heart-of-midlothian@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20130827T184500Z
 DTEND:20130827T203000Z
 SUMMARY:Raith Rovers 1-1 Heart of Midlothian
@@ -282,7 +359,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:scotleaguecup-20130925-heart-of-midlothian-queen-of-the-south-dia@sport
  cal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20130925
 DTEND;VALUE=DATE:20130926
 SUMMARY:HEARTS | Лига кубогы | Үшінші кезең | 🏟️ 
@@ -292,7 +369,7 @@ DESCRIPTION:Басталуы: 20:45 (Europe/Madrid) · Шотландия
 END:VEVENT
 BEGIN:VEVENT
 UID:scotleaguecup-20130925-heart-of-midlothian-queen-of-the-south@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20130925T184500Z
 DTEND:20130925T203000Z
 SUMMARY:Heart of Midlothian 3-3 Queen of the South
@@ -302,7 +379,7 @@ LOCATION:Tynecastle Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:scotleaguecup-20131030-hibernian-heart-of-midlothian-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20131030
 DTEND;VALUE=DATE:20131031
 SUMMARY:HEARTS | Лига кубогы | Ширек финалдар | ✈
@@ -312,7 +389,7 @@ DESCRIPTION:Басталуы: 20:00 (Europe/Madrid) · Шотландия
 END:VEVENT
 BEGIN:VEVENT
 UID:scotleaguecup-20131030-hibernian-heart-of-midlothian@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20131030T190000Z
 DTEND:20131030T204500Z
 SUMMARY:Hibernian 0-1 Heart of Midlothian
@@ -321,7 +398,7 @@ LOCATION:Easter Road
 END:VEVENT
 BEGIN:VEVENT
 UID:scottishcup-20131201-heart-of-midlothian-celtic-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20131201
 DTEND;VALUE=DATE:20131202
 SUMMARY:HEARTS | Шотландия кубогы | Төртінші кез
@@ -331,7 +408,7 @@ DESCRIPTION:Басталуы: 16:00 (Europe/Madrid) · Шотландия
 END:VEVENT
 BEGIN:VEVENT
 UID:scottishcup-20131201-heart-of-midlothian-celtic@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20131201T150000Z
 DTEND:20131201T164500Z
 SUMMARY:Heart of Midlothian 0-7 Celtic
@@ -341,7 +418,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:scotleaguecup-20140202-heart-of-midlothian-inverness-caledonian-thistle
  -dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20140202
 DTEND;VALUE=DATE:20140203
 SUMMARY:HEARTS | Лига кубогы | Жартылай финалдар 
@@ -352,7 +429,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:scotleaguecup-20140202-heart-of-midlothian-inverness-caledonian-thistle
  @sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20140202T121500Z
 DTEND:20140202T140000Z
 SUMMARY:Heart of Midlothian 2-2 Inverness Caledonian Thistle
@@ -361,8 +438,60 @@ DESCRIPTION:Шотландия Лига кубогы\nInverness Caledonian
 LOCATION:Easter Road
 END:VEVENT
 BEGIN:VEVENT
+UID:scotchamp-20140810-rangers-heart-of-midlothian-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20140810
+DTEND;VALUE=DATE:20140811
+SUMMARY:HEARTS | Чемпионшип | 2014-15 | ✈️ | Rangers 🇬🇧
+DESCRIPTION:Шотландия Чемпионшипі
+END:VEVENT
+BEGIN:VEVENT
+UID:scotchamp-20140810-rangers-heart-of-midlothian@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20140810
+DTEND;VALUE=DATE:20140811
+SUMMARY:Rangers 1-2 Heart of Midlothian
+DESCRIPTION:Шотландия Чемпионшипі
+END:VEVENT
+BEGIN:VEVENT
+UID:scotchamp-20140817-heart-of-midlothian-hibernian-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20140817
+DTEND;VALUE=DATE:20140818
+SUMMARY:HEARTS | Чемпионшип | 2014-15 | 🏟️ | Hibernian 🇬
+ 🇧
+DESCRIPTION:Шотландия Чемпионшипі
+END:VEVENT
+BEGIN:VEVENT
+UID:scotchamp-20140817-heart-of-midlothian-hibernian@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20140817
+DTEND;VALUE=DATE:20140818
+SUMMARY:Heart of Midlothian 2-1 Hibernian
+DESCRIPTION:Шотландия Чемпионшипі
+END:VEVENT
+BEGIN:VEVENT
+UID:scotchamp-20140823-raith-rovers-heart-of-midlothian-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20140823
+DTEND;VALUE=DATE:20140824
+SUMMARY:HEARTS | Чемпионшип | 2014-15 | ✈️ | Raith Rovers 
+ 🇬🇧
+DESCRIPTION:Шотландия Чемпионшипі\nСтадион: Star
+ k's Park
+END:VEVENT
+BEGIN:VEVENT
+UID:scotchamp-20140823-raith-rovers-heart-of-midlothian@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20140823
+DTEND;VALUE=DATE:20140824
+SUMMARY:Raith Rovers 0-4 Heart of Midlothian
+DESCRIPTION:Шотландия Чемпионшипі
+LOCATION:Stark's Park
+END:VEVENT
+BEGIN:VEVENT
 UID:scotleaguecup-20140826-stenhousemuir-heart-of-midlothian-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20140826
 DTEND;VALUE=DATE:20140827
 SUMMARY:HEARTS | Лига кубогы | Екінші кезең | ✈️ |
@@ -372,7 +501,7 @@ DESCRIPTION:Басталуы: 20:30 (Europe/Madrid) · Шотландия
 END:VEVENT
 BEGIN:VEVENT
 UID:scotleaguecup-20140826-stenhousemuir-heart-of-midlothian@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20140826T183000Z
 DTEND:20140826T201500Z
 SUMMARY:Stenhousemuir 1-2 Heart of Midlothian
@@ -380,8 +509,59 @@ DESCRIPTION:Шотландия Лига кубогы
 LOCATION:Ochilview Park\, Stenhousemuir
 END:VEVENT
 BEGIN:VEVENT
+UID:scotchamp-20140830-heart-of-midlothian-falkirk-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20140830
+DTEND;VALUE=DATE:20140831
+SUMMARY:HEARTS | Чемпионшип | 2014-15 | 🏟️ | Falkirk 🇬
+ 🇧
+DESCRIPTION:Шотландия Чемпионшипі
+END:VEVENT
+BEGIN:VEVENT
+UID:scotchamp-20140830-heart-of-midlothian-falkirk@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20140830
+DTEND;VALUE=DATE:20140831
+SUMMARY:Heart of Midlothian 4-1 Falkirk
+DESCRIPTION:Шотландия Чемпионшипі
+END:VEVENT
+BEGIN:VEVENT
+UID:scotchamp-20140913-dumbarton-heart-of-midlothian-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20140913
+DTEND;VALUE=DATE:20140914
+SUMMARY:HEARTS | Чемпионшип | 2014-15 | ✈️ | Dumbarton 🇬
+ 🇧
+DESCRIPTION:Шотландия Чемпионшипі
+END:VEVENT
+BEGIN:VEVENT
+UID:scotchamp-20140913-dumbarton-heart-of-midlothian@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20140913
+DTEND;VALUE=DATE:20140914
+SUMMARY:Dumbarton 0-0 Heart of Midlothian
+DESCRIPTION:Шотландия Чемпионшипі
+END:VEVENT
+BEGIN:VEVENT
+UID:scotchamp-20140920-heart-of-midlothian-cowdenbeath-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20140920
+DTEND;VALUE=DATE:20140921
+SUMMARY:HEARTS | Чемпионшип | 2014-15 | 🏟️ | Cowdenbeath 
+ 🇬🇧
+DESCRIPTION:Шотландия Чемпионшипі
+END:VEVENT
+BEGIN:VEVENT
+UID:scotchamp-20140920-heart-of-midlothian-cowdenbeath@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20140920
+DTEND;VALUE=DATE:20140921
+SUMMARY:Heart of Midlothian 5-1 Cowdenbeath
+DESCRIPTION:Шотландия Чемпионшипі
+END:VEVENT
+BEGIN:VEVENT
 UID:scotleaguecup-20140924-celtic-heart-of-midlothian-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20140924
 DTEND;VALUE=DATE:20140925
 SUMMARY:HEARTS | Лига кубогы | Үшінші кезең | ✈️ |
@@ -391,7 +571,7 @@ DESCRIPTION:Басталуы: 20:15 (Europe/Madrid) · Шотландия
 END:VEVENT
 BEGIN:VEVENT
 UID:scotleaguecup-20140924-celtic-heart-of-midlothian@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20140924T181500Z
 DTEND:20140924T200000Z
 SUMMARY:Celtic 3-0 Heart of Midlothian
@@ -399,8 +579,143 @@ DESCRIPTION:Шотландия Лига кубогы
 LOCATION:Celtic Park\, Glasgow
 END:VEVENT
 BEGIN:VEVENT
+UID:scotchamp-20140928-heart-of-midlothian-livingston-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20140928
+DTEND;VALUE=DATE:20140929
+SUMMARY:HEARTS | Чемпионшип | 2014-15 | 🏟️ | Livingston 🇬
+ 🇧
+DESCRIPTION:Шотландия Чемпионшипі
+END:VEVENT
+BEGIN:VEVENT
+UID:scotchamp-20140928-heart-of-midlothian-livingston@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20140928
+DTEND;VALUE=DATE:20140929
+SUMMARY:Heart of Midlothian 5-0 Livingston
+DESCRIPTION:Шотландия Чемпионшипі
+END:VEVENT
+BEGIN:VEVENT
+UID:scotchamp-20141004-queen-of-the-south-heart-of-midlothian-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20141004
+DTEND;VALUE=DATE:20141005
+SUMMARY:HEARTS | Чемпионшип | 2014-15 | ✈️ | Queen of the Sou
+ th 🇬🇧
+DESCRIPTION:Шотландия Чемпионшипі
+END:VEVENT
+BEGIN:VEVENT
+UID:scotchamp-20141004-queen-of-the-south-heart-of-midlothian@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20141004
+DTEND;VALUE=DATE:20141005
+SUMMARY:Queen of the South 0-3 Heart of Midlothian
+DESCRIPTION:Шотландия Чемпионшипі
+END:VEVENT
+BEGIN:VEVENT
+UID:scotchamp-20141011-alloa-athletic-heart-of-midlothian-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20141011
+DTEND;VALUE=DATE:20141012
+SUMMARY:HEARTS | Чемпионшип | 2014-15 | ✈️ | Alloa Athletic 
+ 🇬🇧
+DESCRIPTION:Шотландия Чемпионшипі
+END:VEVENT
+BEGIN:VEVENT
+UID:scotchamp-20141011-alloa-athletic-heart-of-midlothian@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20141011
+DTEND;VALUE=DATE:20141012
+SUMMARY:Alloa Athletic 0-1 Heart of Midlothian
+DESCRIPTION:Шотландия Чемпионшипі
+END:VEVENT
+BEGIN:VEVENT
+UID:scotchamp-20141018-heart-of-midlothian-dumbarton-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20141018
+DTEND;VALUE=DATE:20141019
+SUMMARY:HEARTS | Чемпионшип | 2014-15 | 🏟️ | Dumbarton 🇬
+ 🇧
+DESCRIPTION:Шотландия Чемпионшипі
+END:VEVENT
+BEGIN:VEVENT
+UID:scotchamp-20141018-heart-of-midlothian-dumbarton@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20141018
+DTEND;VALUE=DATE:20141019
+SUMMARY:Heart of Midlothian 5-1 Dumbarton
+DESCRIPTION:Шотландия Чемпионшипі
+END:VEVENT
+BEGIN:VEVENT
+UID:scotchamp-20141026-hibernian-heart-of-midlothian-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20141026
+DTEND;VALUE=DATE:20141027
+SUMMARY:HEARTS | Чемпионшип | 2014-15 | ✈️ | Hibernian 🇬
+ 🇧
+DESCRIPTION:Шотландия Чемпионшипі
+END:VEVENT
+BEGIN:VEVENT
+UID:scotchamp-20141026-hibernian-heart-of-midlothian@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20141026
+DTEND;VALUE=DATE:20141027
+SUMMARY:Hibernian 1-1 Heart of Midlothian
+DESCRIPTION:Шотландия Чемпионшипі
+END:VEVENT
+BEGIN:VEVENT
+UID:scotchamp-20141108-heart-of-midlothian-raith-rovers-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20141108
+DTEND;VALUE=DATE:20141109
+SUMMARY:HEARTS | Чемпионшип | 2014-15 | 🏟️ | Raith Rovers 
+ 🇬🇧
+DESCRIPTION:Шотландия Чемпионшипі
+END:VEVENT
+BEGIN:VEVENT
+UID:scotchamp-20141108-heart-of-midlothian-raith-rovers@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20141108
+DTEND;VALUE=DATE:20141109
+SUMMARY:Heart of Midlothian 1-0 Raith Rovers
+DESCRIPTION:Шотландия Чемпионшипі
+END:VEVENT
+BEGIN:VEVENT
+UID:scotchamp-20141115-falkirk-heart-of-midlothian-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20141115
+DTEND;VALUE=DATE:20141116
+SUMMARY:HEARTS | Чемпионшип | 2014-15 | ✈️ | Falkirk 🇬🇧
+DESCRIPTION:Шотландия Чемпионшипі
+END:VEVENT
+BEGIN:VEVENT
+UID:scotchamp-20141115-falkirk-heart-of-midlothian@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20141115
+DTEND;VALUE=DATE:20141116
+SUMMARY:Falkirk 1-2 Heart of Midlothian
+DESCRIPTION:Шотландия Чемпионшипі
+END:VEVENT
+BEGIN:VEVENT
+UID:scotchamp-20141122-heart-of-midlothian-rangers-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20141122
+DTEND;VALUE=DATE:20141123
+SUMMARY:HEARTS | Чемпионшип | 2014-15 | 🏟️ | Rangers 🇬
+ 🇧
+DESCRIPTION:Шотландия Чемпионшипі
+END:VEVENT
+BEGIN:VEVENT
+UID:scotchamp-20141122-heart-of-midlothian-rangers@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20141122
+DTEND;VALUE=DATE:20141123
+SUMMARY:Heart of Midlothian 2-0 Rangers
+DESCRIPTION:Шотландия Чемпионшипі
+END:VEVENT
+BEGIN:VEVENT
 UID:scottishcup-20141130-heart-of-midlothian-celtic-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20141130
 DTEND;VALUE=DATE:20141201
 SUMMARY:HEARTS | Шотландия кубогы | Төртінші кез
@@ -410,7 +725,7 @@ DESCRIPTION:Басталуы: 16:15 (Europe/Madrid) · Шотландия
 END:VEVENT
 BEGIN:VEVENT
 UID:scottishcup-20141130-heart-of-midlothian-celtic@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20141130T151500Z
 DTEND:20141130T170000Z
 SUMMARY:Heart of Midlothian 0-4 Celtic
@@ -418,8 +733,386 @@ DESCRIPTION:Шотландия кубогы
 LOCATION:Tynecastle Stadium\, Gorgie\, Edinburgh
 END:VEVENT
 BEGIN:VEVENT
+UID:scotchamp-20141206-heart-of-midlothian-queen-of-the-south-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20141206
+DTEND;VALUE=DATE:20141207
+SUMMARY:HEARTS | Чемпионшип | 2014-15 | 🏟️ | Queen of the So
+ uth 🇬🇧
+DESCRIPTION:Шотландия Чемпионшипі
+END:VEVENT
+BEGIN:VEVENT
+UID:scotchamp-20141206-heart-of-midlothian-queen-of-the-south@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20141206
+DTEND;VALUE=DATE:20141207
+SUMMARY:Heart of Midlothian 4-1 Queen of the South
+DESCRIPTION:Шотландия Чемпионшипі
+END:VEVENT
+BEGIN:VEVENT
+UID:scotchamp-20141220-heart-of-midlothian-alloa-athletic-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20141220
+DTEND;VALUE=DATE:20141221
+SUMMARY:HEARTS | Чемпионшип | 2014-15 | 🏟️ | Alloa Athletic 
+ 🇬🇧
+DESCRIPTION:Шотландия Чемпионшипі
+END:VEVENT
+BEGIN:VEVENT
+UID:scotchamp-20141220-heart-of-midlothian-alloa-athletic@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20141220
+DTEND;VALUE=DATE:20141221
+SUMMARY:Heart of Midlothian 2-0 Alloa Athletic
+DESCRIPTION:Шотландия Чемпионшипі
+END:VEVENT
+BEGIN:VEVENT
+UID:scotchamp-20141223-cowdenbeath-heart-of-midlothian-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20141223
+DTEND;VALUE=DATE:20141224
+SUMMARY:HEARTS | Чемпионшип | 2014-15 | ✈️ | Cowdenbeath 🇬
+ 🇧
+DESCRIPTION:Шотландия Чемпионшипі
+END:VEVENT
+BEGIN:VEVENT
+UID:scotchamp-20141223-cowdenbeath-heart-of-midlothian@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20141223
+DTEND;VALUE=DATE:20141224
+SUMMARY:Cowdenbeath 0-2 Heart of Midlothian
+DESCRIPTION:Шотландия Чемпионшипі
+END:VEVENT
+BEGIN:VEVENT
+UID:scotchamp-20141227-livingston-heart-of-midlothian-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20141227
+DTEND;VALUE=DATE:20141228
+SUMMARY:HEARTS | Чемпионшип | 2014-15 | ✈️ | Livingston 🇬
+ 🇧
+DESCRIPTION:Шотландия Чемпионшипі\nСтадион: Almo
+ ndvale Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:scotchamp-20141227-livingston-heart-of-midlothian@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20141227
+DTEND;VALUE=DATE:20141228
+SUMMARY:Livingston 0-1 Heart of Midlothian
+DESCRIPTION:Шотландия Чемпионшипі
+LOCATION:Almondvale Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:scotchamp-20150103-heart-of-midlothian-hibernian-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20150103
+DTEND;VALUE=DATE:20150104
+SUMMARY:HEARTS | Чемпионшип | 2014-15 | 🏟️ | Hibernian 🇬
+ 🇧
+DESCRIPTION:Шотландия Чемпионшипі
+END:VEVENT
+BEGIN:VEVENT
+UID:scotchamp-20150103-heart-of-midlothian-hibernian@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20150103
+DTEND;VALUE=DATE:20150104
+SUMMARY:Heart of Midlothian 1-1 Hibernian
+DESCRIPTION:Шотландия Чемпионшипі
+END:VEVENT
+BEGIN:VEVENT
+UID:scotchamp-20150110-dumbarton-heart-of-midlothian-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20150110
+DTEND;VALUE=DATE:20150111
+SUMMARY:HEARTS | Чемпионшип | 2014-15 | ✈️ | Dumbarton 🇬
+ 🇧
+DESCRIPTION:Шотландия Чемпионшипі
+END:VEVENT
+BEGIN:VEVENT
+UID:scotchamp-20150110-dumbarton-heart-of-midlothian@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20150110
+DTEND;VALUE=DATE:20150111
+SUMMARY:Dumbarton 1-5 Heart of Midlothian
+DESCRIPTION:Шотландия Чемпионшипі
+END:VEVENT
+BEGIN:VEVENT
+UID:scotchamp-20150124-heart-of-midlothian-falkirk-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20150124
+DTEND;VALUE=DATE:20150125
+SUMMARY:HEARTS | Чемпионшип | 2014-15 | 🏟️ | Falkirk 🇬
+ 🇧
+DESCRIPTION:Шотландия Чемпионшипі
+END:VEVENT
+BEGIN:VEVENT
+UID:scotchamp-20150124-heart-of-midlothian-falkirk@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20150124
+DTEND;VALUE=DATE:20150125
+SUMMARY:Heart of Midlothian 2-3 Falkirk
+DESCRIPTION:Шотландия Чемпионшипі
+END:VEVENT
+BEGIN:VEVENT
+UID:scotchamp-20150131-alloa-athletic-heart-of-midlothian-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20150131
+DTEND;VALUE=DATE:20150201
+SUMMARY:HEARTS | Чемпионшип | 2014-15 | ✈️ | Alloa Athletic 
+ 🇬🇧
+DESCRIPTION:Шотландия Чемпионшипі
+END:VEVENT
+BEGIN:VEVENT
+UID:scotchamp-20150131-alloa-athletic-heart-of-midlothian@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20150131
+DTEND;VALUE=DATE:20150201
+SUMMARY:Alloa Athletic 1-4 Heart of Midlothian
+DESCRIPTION:Шотландия Чемпионшипі
+END:VEVENT
+BEGIN:VEVENT
+UID:scotchamp-20150207-livingston-heart-of-midlothian-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20150207
+DTEND;VALUE=DATE:20150208
+SUMMARY:HEARTS | Чемпионшип | 2014-15 | ✈️ | Livingston 🇬
+ 🇧
+DESCRIPTION:Шотландия Чемпионшипі\nСтадион: Almo
+ ndvale Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:scotchamp-20150207-livingston-heart-of-midlothian@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20150207
+DTEND;VALUE=DATE:20150208
+SUMMARY:Livingston 2-3 Heart of Midlothian
+DESCRIPTION:Шотландия Чемпионшипі
+LOCATION:Almondvale Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:scotchamp-20150214-heart-of-midlothian-livingston-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20150214
+DTEND;VALUE=DATE:20150215
+SUMMARY:HEARTS | Чемпионшип | 2014-15 | 🏟️ | Livingston 🇬
+ 🇧
+DESCRIPTION:Шотландия Чемпионшипі
+END:VEVENT
+BEGIN:VEVENT
+UID:scotchamp-20150214-heart-of-midlothian-livingston@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20150214
+DTEND;VALUE=DATE:20150215
+SUMMARY:Heart of Midlothian 1-0 Livingston
+DESCRIPTION:Шотландия Чемпионшипі
+END:VEVENT
+BEGIN:VEVENT
+UID:scotchamp-20150221-queen-of-the-south-heart-of-midlothian-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20150221
+DTEND;VALUE=DATE:20150222
+SUMMARY:HEARTS | Чемпионшип | 2014-15 | ✈️ | Queen of the Sou
+ th 🇬🇧
+DESCRIPTION:Шотландия Чемпионшипі
+END:VEVENT
+BEGIN:VEVENT
+UID:scotchamp-20150221-queen-of-the-south-heart-of-midlothian@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20150221
+DTEND;VALUE=DATE:20150222
+SUMMARY:Queen of the South 1-2 Heart of Midlothian
+DESCRIPTION:Шотландия Чемпионшипі
+END:VEVENT
+BEGIN:VEVENT
+UID:scotchamp-20150228-heart-of-midlothian-cowdenbeath-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20150228
+DTEND;VALUE=DATE:20150301
+SUMMARY:HEARTS | Чемпионшип | 2014-15 | 🏟️ | Cowdenbeath 
+ 🇬🇧
+DESCRIPTION:Шотландия Чемпионшипі
+END:VEVENT
+BEGIN:VEVENT
+UID:scotchamp-20150228-heart-of-midlothian-cowdenbeath@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20150228
+DTEND;VALUE=DATE:20150301
+SUMMARY:Heart of Midlothian 10-0 Cowdenbeath
+DESCRIPTION:Шотландия Чемпионшипі
+END:VEVENT
+BEGIN:VEVENT
+UID:scotchamp-20150314-heart-of-midlothian-dumbarton-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20150314
+DTEND;VALUE=DATE:20150315
+SUMMARY:HEARTS | Чемпионшип | 2014-15 | 🏟️ | Dumbarton 🇬
+ 🇧
+DESCRIPTION:Шотландия Чемпионшипі
+END:VEVENT
+BEGIN:VEVENT
+UID:scotchamp-20150314-heart-of-midlothian-dumbarton@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20150314
+DTEND;VALUE=DATE:20150315
+SUMMARY:Heart of Midlothian 4-0 Dumbarton
+DESCRIPTION:Шотландия Чемпионшипі
+END:VEVENT
+BEGIN:VEVENT
+UID:scotchamp-20150317-raith-rovers-heart-of-midlothian-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20150317
+DTEND;VALUE=DATE:20150318
+SUMMARY:HEARTS | Чемпионшип | 2014-15 | ✈️ | Raith Rovers 
+ 🇬🇧
+DESCRIPTION:Шотландия Чемпионшипі\nСтадион: Star
+ k's Park
+END:VEVENT
+BEGIN:VEVENT
+UID:scotchamp-20150317-raith-rovers-heart-of-midlothian@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20150317
+DTEND;VALUE=DATE:20150318
+SUMMARY:Raith Rovers 1-3 Heart of Midlothian
+DESCRIPTION:Шотландия Чемпионшипі
+LOCATION:Stark's Park
+END:VEVENT
+BEGIN:VEVENT
+UID:scotchamp-20150321-falkirk-heart-of-midlothian-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20150321
+DTEND;VALUE=DATE:20150322
+SUMMARY:HEARTS | Чемпионшип | 2014-15 | ✈️ | Falkirk 🇬🇧
+DESCRIPTION:Шотландия Чемпионшипі
+END:VEVENT
+BEGIN:VEVENT
+UID:scotchamp-20150321-falkirk-heart-of-midlothian@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20150321
+DTEND;VALUE=DATE:20150322
+SUMMARY:Falkirk 0-3 Heart of Midlothian
+DESCRIPTION:Шотландия Чемпионшипі
+END:VEVENT
+BEGIN:VEVENT
+UID:scotchamp-20150328-heart-of-midlothian-queen-of-the-south-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20150328
+DTEND;VALUE=DATE:20150329
+SUMMARY:HEARTS | Чемпионшип | 2014-15 | 🏟️ | Queen of the So
+ uth 🇬🇧
+DESCRIPTION:Шотландия Чемпионшипі
+END:VEVENT
+BEGIN:VEVENT
+UID:scotchamp-20150328-heart-of-midlothian-queen-of-the-south@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20150328
+DTEND;VALUE=DATE:20150329
+SUMMARY:Heart of Midlothian 2-0 Queen of the South
+DESCRIPTION:Шотландия Чемпионшипі
+END:VEVENT
+BEGIN:VEVENT
+UID:scotchamp-20150405-rangers-heart-of-midlothian-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20150405
+DTEND;VALUE=DATE:20150406
+SUMMARY:HEARTS | Чемпионшип | 2014-15 | ✈️ | Rangers 🇬🇧
+DESCRIPTION:Шотландия Чемпионшипі
+END:VEVENT
+BEGIN:VEVENT
+UID:scotchamp-20150405-rangers-heart-of-midlothian@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20150405
+DTEND;VALUE=DATE:20150406
+SUMMARY:Rangers 2-1 Heart of Midlothian
+DESCRIPTION:Шотландия Чемпионшипі
+END:VEVENT
+BEGIN:VEVENT
+UID:scotchamp-20150408-heart-of-midlothian-alloa-athletic-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20150408
+DTEND;VALUE=DATE:20150409
+SUMMARY:HEARTS | Чемпионшип | 2014-15 | 🏟️ | Alloa Athletic 
+ 🇬🇧
+DESCRIPTION:Шотландия Чемпионшипі
+END:VEVENT
+BEGIN:VEVENT
+UID:scotchamp-20150408-heart-of-midlothian-alloa-athletic@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20150408
+DTEND;VALUE=DATE:20150409
+SUMMARY:Heart of Midlothian 3-0 Alloa Athletic
+DESCRIPTION:Шотландия Чемпионшипі
+END:VEVENT
+BEGIN:VEVENT
+UID:scotchamp-20150412-hibernian-heart-of-midlothian-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20150412
+DTEND;VALUE=DATE:20150413
+SUMMARY:HEARTS | Чемпионшип | 2014-15 | ✈️ | Hibernian 🇬
+ 🇧
+DESCRIPTION:Шотландия Чемпионшипі
+END:VEVENT
+BEGIN:VEVENT
+UID:scotchamp-20150412-hibernian-heart-of-midlothian@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20150412
+DTEND;VALUE=DATE:20150413
+SUMMARY:Hibernian 2-0 Heart of Midlothian
+DESCRIPTION:Шотландия Чемпионшипі
+END:VEVENT
+BEGIN:VEVENT
+UID:scotchamp-20150418-heart-of-midlothian-raith-rovers-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20150418
+DTEND;VALUE=DATE:20150419
+SUMMARY:HEARTS | Чемпионшип | 2014-15 | 🏟️ | Raith Rovers 
+ 🇬🇧
+DESCRIPTION:Шотландия Чемпионшипі
+END:VEVENT
+BEGIN:VEVENT
+UID:scotchamp-20150418-heart-of-midlothian-raith-rovers@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20150418
+DTEND;VALUE=DATE:20150419
+SUMMARY:Heart of Midlothian 2-1 Raith Rovers
+DESCRIPTION:Шотландия Чемпионшипі
+END:VEVENT
+BEGIN:VEVENT
+UID:scotchamp-20150425-cowdenbeath-heart-of-midlothian-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20150425
+DTEND;VALUE=DATE:20150426
+SUMMARY:HEARTS | Чемпионшип | 2014-15 | ✈️ | Cowdenbeath 🇬
+ 🇧
+DESCRIPTION:Шотландия Чемпионшипі
+END:VEVENT
+BEGIN:VEVENT
+UID:scotchamp-20150425-cowdenbeath-heart-of-midlothian@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20150425
+DTEND;VALUE=DATE:20150426
+SUMMARY:Cowdenbeath 1-2 Heart of Midlothian
+DESCRIPTION:Шотландия Чемпионшипі
+END:VEVENT
+BEGIN:VEVENT
+UID:scotchamp-20150502-heart-of-midlothian-rangers-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20150502
+DTEND;VALUE=DATE:20150503
+SUMMARY:HEARTS | Чемпионшип | 2014-15 | 🏟️ | Rangers 🇬
+ 🇧
+DESCRIPTION:Шотландия Чемпионшипі
+END:VEVENT
+BEGIN:VEVENT
+UID:scotchamp-20150502-heart-of-midlothian-rangers@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20150502
+DTEND;VALUE=DATE:20150503
+SUMMARY:Heart of Midlothian 2-2 Rangers
+DESCRIPTION:Шотландия Чемпионшипі
+END:VEVENT
+BEGIN:VEVENT
 UID:scotleaguecup-20150730-heart-of-midlothian-arbroath-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20150730
 DTEND;VALUE=DATE:20150731
 SUMMARY:HEARTS | Лига кубогы | Бірінші кезең | 🏟
@@ -429,7 +1122,7 @@ DESCRIPTION:Басталуы: 20:45 (Europe/Madrid) · Шотландия
 END:VEVENT
 BEGIN:VEVENT
 UID:scotleaguecup-20150730-heart-of-midlothian-arbroath@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20150730T184500Z
 DTEND:20150730T203000Z
 SUMMARY:Heart of Midlothian 4-2 Arbroath
@@ -438,7 +1131,7 @@ LOCATION:Tynecastle Stadium\, Edinburgh
 END:VEVENT
 BEGIN:VEVENT
 UID:scotleaguecup-20150825-forfar-athletic-heart-of-midlothian-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20150825
 DTEND;VALUE=DATE:20150826
 SUMMARY:HEARTS | Лига кубогы | Екінші кезең | ✈️ |
@@ -448,7 +1141,7 @@ DESCRIPTION:Басталуы: 20:45 (Europe/Madrid) · Шотландия
 END:VEVENT
 BEGIN:VEVENT
 UID:scotleaguecup-20150825-forfar-athletic-heart-of-midlothian@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20150825T184500Z
 DTEND:20150825T203000Z
 SUMMARY:Forfar Athletic 1-2 Heart of Midlothian
@@ -457,7 +1150,7 @@ LOCATION:Station Park\, Forfar
 END:VEVENT
 BEGIN:VEVENT
 UID:scotleaguecup-20150923-kilmarnock-heart-of-midlothian-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20150923
 DTEND;VALUE=DATE:20150924
 SUMMARY:HEARTS | Лига кубогы | Үшінші кезең | ✈️ |
@@ -467,7 +1160,7 @@ DESCRIPTION:Басталуы: 20:45 (Europe/Madrid) · Шотландия
 END:VEVENT
 BEGIN:VEVENT
 UID:scotleaguecup-20150923-kilmarnock-heart-of-midlothian@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20150923T184500Z
 DTEND:20150923T203000Z
 SUMMARY:Kilmarnock 2-3 Heart of Midlothian
@@ -476,7 +1169,7 @@ LOCATION:Rugby Park\, Kilmarnock
 END:VEVENT
 BEGIN:VEVENT
 UID:scotleaguecup-20151028-heart-of-midlothian-celtic-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20151028
 DTEND;VALUE=DATE:20151029
 SUMMARY:HEARTS | Лига кубогы | Ширек финалдар | 🏟
@@ -486,7 +1179,7 @@ DESCRIPTION:Басталуы: 20:45 (Europe/Madrid) · Шотландия
 END:VEVENT
 BEGIN:VEVENT
 UID:scotleaguecup-20151028-heart-of-midlothian-celtic@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20151028T194500Z
 DTEND:20151028T213000Z
 SUMMARY:Heart of Midlothian 1-2 Celtic
@@ -495,7 +1188,7 @@ LOCATION:Tynecastle Stadium\, Edinburgh
 END:VEVENT
 BEGIN:VEVENT
 UID:scottishcup-20160109-heart-of-midlothian-aberdeen-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20160109
 DTEND;VALUE=DATE:20160110
 SUMMARY:HEARTS | Шотландия кубогы | Төртінші кез
@@ -505,7 +1198,7 @@ DESCRIPTION:Басталуы: 18:30 (Europe/Madrid) · Шотландия
 END:VEVENT
 BEGIN:VEVENT
 UID:scottishcup-20160109-heart-of-midlothian-aberdeen@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20160109T173000Z
 DTEND:20160109T191500Z
 SUMMARY:Heart of Midlothian 1-0 Aberdeen
@@ -514,7 +1207,7 @@ LOCATION:Tynecastle Stadium\, Edinburgh
 END:VEVENT
 BEGIN:VEVENT
 UID:scottishcup-20160207-heart-of-midlothian-hibernian-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20160207
 DTEND;VALUE=DATE:20160208
 SUMMARY:HEARTS | Шотландия кубогы | Бесінші кезе
@@ -524,7 +1217,7 @@ DESCRIPTION:Басталуы: 13:30 (Europe/Madrid) · Шотландия
 END:VEVENT
 BEGIN:VEVENT
 UID:scottishcup-20160207-heart-of-midlothian-hibernian@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20160207T123000Z
 DTEND:20160207T141500Z
 SUMMARY:Heart of Midlothian 2-2 Hibernian
@@ -533,7 +1226,7 @@ LOCATION:Tynecastle Stadium\, Edinburgh
 END:VEVENT
 BEGIN:VEVENT
 UID:scottishcup-20170122-raith-rovers-heart-of-midlothian-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20170122
 DTEND;VALUE=DATE:20170123
 SUMMARY:HEARTS | Шотландия кубогы | Төртінші кез
@@ -543,7 +1236,7 @@ DESCRIPTION:Басталуы: 14:05 (Europe/Madrid) · Шотландия
 END:VEVENT
 BEGIN:VEVENT
 UID:scottishcup-20170122-raith-rovers-heart-of-midlothian@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20170122T130500Z
 DTEND:20170122T145000Z
 SUMMARY:Raith Rovers 1-1 Heart of Midlothian
@@ -552,7 +1245,7 @@ LOCATION:Stark's Park\, Kirkcaldy
 END:VEVENT
 BEGIN:VEVENT
 UID:scottishcup-20170125-heart-of-midlothian-raith-rovers-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20170125
 DTEND;VALUE=DATE:20170126
 SUMMARY:HEARTS | Шотландия кубогы | Replays | 🏟️ | Rait
@@ -562,7 +1255,7 @@ DESCRIPTION:Басталуы: 20:45 (Europe/Madrid) · Шотландия
 END:VEVENT
 BEGIN:VEVENT
 UID:scottishcup-20170125-heart-of-midlothian-raith-rovers@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20170125T194500Z
 DTEND:20170125T213000Z
 SUMMARY:Heart of Midlothian 4-2 Raith Rovers
@@ -571,7 +1264,7 @@ LOCATION:Tynecastle Stadium\, Edinburgh
 END:VEVENT
 BEGIN:VEVENT
 UID:scottishcup-20170212-heart-of-midlothian-hibernian-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20170212
 DTEND;VALUE=DATE:20170213
 SUMMARY:HEARTS | Шотландия кубогы | Бесінші кезе
@@ -581,7 +1274,7 @@ DESCRIPTION:Басталуы: 13:30 (Europe/Madrid) · Шотландия
 END:VEVENT
 BEGIN:VEVENT
 UID:scottishcup-20170212-heart-of-midlothian-hibernian@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20170212T123000Z
 DTEND:20170212T141500Z
 SUMMARY:Heart of Midlothian 0-0 Hibernian
@@ -590,7 +1283,7 @@ LOCATION:Tynecastle Stadium\, Edinburgh
 END:VEVENT
 BEGIN:VEVENT
 UID:scottishcup-20170222-hibernian-heart-of-midlothian-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20170222
 DTEND;VALUE=DATE:20170223
 SUMMARY:HEARTS | Шотландия кубогы | Replays | ✈️ | Hiber
@@ -600,7 +1293,7 @@ DESCRIPTION:Басталуы: 20:45 (Europe/Madrid) · Шотландия
 END:VEVENT
 BEGIN:VEVENT
 UID:scottishcup-20170222-hibernian-heart-of-midlothian@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20170222T194500Z
 DTEND:20170222T213000Z
 SUMMARY:Hibernian 3-1 Heart of Midlothian
@@ -609,7 +1302,7 @@ LOCATION:Easter Road Stadium\, Edinburgh
 END:VEVENT
 BEGIN:VEVENT
 UID:scottishcup-20180121-heart-of-midlothian-hibernian-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20180121
 DTEND;VALUE=DATE:20180122
 SUMMARY:HEARTS | Шотландия кубогы | Төртінші кез
@@ -619,7 +1312,7 @@ DESCRIPTION:Басталуы: 15:05 (Europe/Madrid) · Шотландия
 END:VEVENT
 BEGIN:VEVENT
 UID:scottishcup-20180121-heart-of-midlothian-hibernian@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20180121T140500Z
 DTEND:20180121T155000Z
 SUMMARY:Heart of Midlothian 1-0 Hibernian
@@ -628,7 +1321,7 @@ LOCATION:Tynecastle Park\, Edinburgh
 END:VEVENT
 BEGIN:VEVENT
 UID:scottishcup-20180210-heart-of-midlothian-st-johnstone-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20180210
 DTEND;VALUE=DATE:20180211
 SUMMARY:HEARTS | Шотландия кубогы | Бесінші кезе
@@ -638,7 +1331,7 @@ DESCRIPTION:Басталуы: 16:00 (Europe/Madrid) · Шотландия
 END:VEVENT
 BEGIN:VEVENT
 UID:scottishcup-20180210-heart-of-midlothian-st-johnstone@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20180210T150000Z
 DTEND:20180210T164500Z
 SUMMARY:Heart of Midlothian 3-0 St Johnstone
@@ -647,7 +1340,7 @@ LOCATION:Tynecastle Park\, Edinburgh
 END:VEVENT
 BEGIN:VEVENT
 UID:scottishcup-20180304-motherwell-heart-of-midlothian-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20180304
 DTEND;VALUE=DATE:20180305
 SUMMARY:HEARTS | Шотландия кубогы | Ширек финалд
@@ -657,7 +1350,7 @@ DESCRIPTION:Басталуы: 15:15 (Europe/Madrid) · Шотландия
 END:VEVENT
 BEGIN:VEVENT
 UID:scottishcup-20180304-motherwell-heart-of-midlothian@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20180304T141500Z
 DTEND:20180304T160000Z
 SUMMARY:Motherwell 2-1 Heart of Midlothian
@@ -666,7 +1359,7 @@ LOCATION:Fir Park\, Motherwell
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20180804-hamilton-academical-heart-of-midlothian-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20180804
 DTEND;VALUE=DATE:20180805
 SUMMARY:HEARTS | Премьершип | Т1 | ✈️ | Hamilton Academical 
@@ -676,7 +1369,7 @@ DESCRIPTION:Басталуы: 16:00 (Europe/Madrid) · Шотландия
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20180804-hamilton-academical-heart-of-midlothian@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20180804T140000Z
 DTEND:20180804T154500Z
 SUMMARY:Hamilton Academical 1-4 Heart of Midlothian
@@ -684,7 +1377,7 @@ DESCRIPTION:Шотландия Премьершипі
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20180811-heart-of-midlothian-celtic-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20180811
 DTEND;VALUE=DATE:20180812
 SUMMARY:HEARTS | Премьершип | Т2 | 🏟️ | Celtic 🇬🇧
@@ -693,7 +1386,7 @@ DESCRIPTION:Басталуы: 13:30 (Europe/Madrid) · Шотландия
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20180811-heart-of-midlothian-celtic@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20180811T113000Z
 DTEND:20180811T131500Z
 SUMMARY:Heart of Midlothian 1-0 Celtic
@@ -702,7 +1395,7 @@ LOCATION:Tynecastle Park\, Edinburgh
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20180825-kilmarnock-heart-of-midlothian-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20180825
 DTEND;VALUE=DATE:20180826
 SUMMARY:HEARTS | Премьершип | Т3 | ✈️ | Kilmarnock 🇬🇧
@@ -711,7 +1404,7 @@ DESCRIPTION:Басталуы: 16:00 (Europe/Madrid) · Шотландия
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20180825-kilmarnock-heart-of-midlothian@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20180825T140000Z
 DTEND:20180825T154500Z
 SUMMARY:Kilmarnock 0-1 Heart of Midlothian
@@ -720,7 +1413,7 @@ LOCATION:Rugby Park\, Kilmarnock
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20180901-heart-of-midlothian-st-mirren-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20180901
 DTEND;VALUE=DATE:20180902
 SUMMARY:HEARTS | Премьершип | Т4 | 🏟️ | St Mirren 🇬🇧
@@ -729,7 +1422,7 @@ DESCRIPTION:Басталуы: 16:00 (Europe/Madrid) · Шотландия
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20180901-heart-of-midlothian-st-mirren@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20180901T140000Z
 DTEND:20180901T154500Z
 SUMMARY:Heart of Midlothian 4-1 St Mirren
@@ -738,7 +1431,7 @@ LOCATION:Tynecastle Park\, Edinburgh
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20180915-motherwell-heart-of-midlothian-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20180915
 DTEND;VALUE=DATE:20180916
 SUMMARY:HEARTS | Премьершип | Т5 | ✈️ | Motherwell 🇬🇧
@@ -747,7 +1440,7 @@ DESCRIPTION:Басталуы: 16:00 (Europe/Madrid) · Шотландия
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20180915-motherwell-heart-of-midlothian@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20180915T140000Z
 DTEND:20180915T154500Z
 SUMMARY:Motherwell 0-1 Heart of Midlothian
@@ -756,7 +1449,7 @@ LOCATION:Fir Park\, Motherwell
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20180922-heart-of-midlothian-livingston-fc-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20180922
 DTEND;VALUE=DATE:20180923
 SUMMARY:HEARTS | Премьершип | Т6 | 🏟️ | Livingston FC 🇬
@@ -766,7 +1459,7 @@ DESCRIPTION:Басталуы: 16:00 (Europe/Madrid) · Шотландия
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20180922-heart-of-midlothian-livingston-fc@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20180922T140000Z
 DTEND:20180922T154500Z
 SUMMARY:Heart of Midlothian 0-0 Livingston FC
@@ -775,7 +1468,7 @@ LOCATION:Tynecastle Park\, Edinburgh
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20180929-heart-of-midlothian-st-johnstone-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20180929
 DTEND;VALUE=DATE:20180930
 SUMMARY:HEARTS | Премьершип | Т7 | 🏟️ | St Johnstone 🇬
@@ -785,7 +1478,7 @@ DESCRIPTION:Басталуы: 16:00 (Europe/Madrid) · Шотландия
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20180929-heart-of-midlothian-st-johnstone@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20180929T140000Z
 DTEND:20180929T154500Z
 SUMMARY:Heart of Midlothian 2-1 St Johnstone
@@ -794,7 +1487,7 @@ LOCATION:Tynecastle Park\, Edinburgh
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20181007-rangers-heart-of-midlothian-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20181007
 DTEND;VALUE=DATE:20181008
 SUMMARY:HEARTS | Премьершип | Т8 | ✈️ | Rangers 🇬🇧
@@ -803,7 +1496,7 @@ DESCRIPTION:Басталуы: 16:00 (Europe/Madrid) · Шотландия
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20181007-rangers-heart-of-midlothian@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20181007T140000Z
 DTEND:20181007T154500Z
 SUMMARY:Rangers 3-1 Heart of Midlothian
@@ -812,7 +1505,7 @@ LOCATION:Ibrox Stadium\, Glasgow
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20181020-heart-of-midlothian-aberdeen-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20181020
 DTEND;VALUE=DATE:20181021
 SUMMARY:HEARTS | Премьершип | Т9 | 🏟️ | Aberdeen 🇬🇧
@@ -821,7 +1514,7 @@ DESCRIPTION:Басталуы: 16:00 (Europe/Madrid) · Шотландия
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20181020-heart-of-midlothian-aberdeen@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20181020T140000Z
 DTEND:20181020T154500Z
 SUMMARY:Heart of Midlothian 2-1 Aberdeen
@@ -830,7 +1523,7 @@ LOCATION:Tynecastle Park\, Edinburgh
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20181023-dundee-heart-of-midlothian-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20181023
 DTEND;VALUE=DATE:20181024
 SUMMARY:HEARTS | Премьершип | Т10 | ✈️ | Dundee 🇬🇧
@@ -839,7 +1532,7 @@ DESCRIPTION:Басталуы: 20:45 (Europe/Madrid) · Шотландия
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20181023-dundee-heart-of-midlothian@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20181023T184500Z
 DTEND:20181023T203000Z
 SUMMARY:Dundee 0-3 Heart of Midlothian
@@ -848,7 +1541,7 @@ LOCATION:Tannadice Park
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20181031-heart-of-midlothian-hibernian-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20181031
 DTEND;VALUE=DATE:20181101
 SUMMARY:HEARTS | Премьершип | Т11 | 🏟️ | Hibernian 🇬🇧
@@ -857,7 +1550,7 @@ DESCRIPTION:Басталуы: 20:45 (Europe/Madrid) · Шотландия
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20181031-heart-of-midlothian-hibernian@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20181031T194500Z
 DTEND:20181031T213000Z
 SUMMARY:Heart of Midlothian 0-0 Hibernian
@@ -866,7 +1559,7 @@ LOCATION:Tynecastle Park\, Edinburgh
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20181103-celtic-heart-of-midlothian-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20181103
 DTEND;VALUE=DATE:20181104
 SUMMARY:HEARTS | Премьершип | Т12 | ✈️ | Celtic 🇬🇧
@@ -875,7 +1568,7 @@ DESCRIPTION:Басталуы: 16:00 (Europe/Madrid) · Шотландия
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20181103-celtic-heart-of-midlothian@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20181103T150000Z
 DTEND:20181103T164500Z
 SUMMARY:Celtic 5-0 Heart of Midlothian
@@ -884,7 +1577,7 @@ LOCATION:Celtic Park\, Glasgow
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20181110-heart-of-midlothian-kilmarnock-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20181110
 DTEND;VALUE=DATE:20181111
 SUMMARY:HEARTS | Премьершип | Т13 | 🏟️ | Kilmarnock 🇬
@@ -894,7 +1587,7 @@ DESCRIPTION:Басталуы: 16:00 (Europe/Madrid) · Шотландия
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20181110-heart-of-midlothian-kilmarnock@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20181110T150000Z
 DTEND:20181110T164500Z
 SUMMARY:Heart of Midlothian 0-1 Kilmarnock
@@ -903,7 +1596,7 @@ LOCATION:Tynecastle Park\, Edinburgh
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20181124-st-mirren-heart-of-midlothian-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20181124
 DTEND;VALUE=DATE:20181125
 SUMMARY:HEARTS | Премьершип | Т14 | ✈️ | St Mirren 🇬🇧
@@ -912,7 +1605,7 @@ DESCRIPTION:Басталуы: 16:00 (Europe/Madrid) · Шотландия
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20181124-st-mirren-heart-of-midlothian@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20181124T150000Z
 DTEND:20181124T164500Z
 SUMMARY:St Mirren 2-0 Heart of Midlothian
@@ -921,7 +1614,7 @@ LOCATION:St. Mirren Park\, Renfrewshire
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20181202-heart-of-midlothian-rangers-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20181202
 DTEND;VALUE=DATE:20181203
 SUMMARY:HEARTS | Премьершип | Т15 | 🏟️ | Rangers 🇬🇧
@@ -930,7 +1623,7 @@ DESCRIPTION:Басталуы: 13:00 (Europe/Madrid) · Шотландия
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20181202-heart-of-midlothian-rangers@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20181202T120000Z
 DTEND:20181202T134500Z
 SUMMARY:Heart of Midlothian 1-2 Rangers
@@ -939,7 +1632,7 @@ LOCATION:Tynecastle Park\, Edinburgh
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20181205-st-johnstone-heart-of-midlothian-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20181205
 DTEND;VALUE=DATE:20181206
 SUMMARY:HEARTS | Премьершип | Т16 | ✈️ | St Johnstone 🇬
@@ -949,7 +1642,7 @@ DESCRIPTION:Басталуы: 20:45 (Europe/Madrid) · Шотландия
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20181205-st-johnstone-heart-of-midlothian@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20181205T194500Z
 DTEND:20181205T213000Z
 SUMMARY:St Johnstone 2-2 Heart of Midlothian
@@ -958,7 +1651,7 @@ LOCATION:McDiarmid Park\, Perth and Kinross
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20181208-heart-of-midlothian-motherwell-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20181208
 DTEND;VALUE=DATE:20181209
 SUMMARY:HEARTS | Премьершип | Т17 | 🏟️ | Motherwell 🇬
@@ -968,7 +1661,7 @@ DESCRIPTION:Басталуы: 16:00 (Europe/Madrid) · Шотландия
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20181208-heart-of-midlothian-motherwell@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20181208T150000Z
 DTEND:20181208T164500Z
 SUMMARY:Heart of Midlothian 1-0 Motherwell
@@ -977,7 +1670,7 @@ LOCATION:Tynecastle Park\, Edinburgh
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20181214-livingston-fc-heart-of-midlothian-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20181214
 DTEND;VALUE=DATE:20181215
 SUMMARY:HEARTS | Премьершип | Т18 | ✈️ | Livingston FC 🇬
@@ -987,7 +1680,7 @@ DESCRIPTION:Басталуы: 20:45 (Europe/Madrid) · Шотландия
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20181214-livingston-fc-heart-of-midlothian@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20181214T194500Z
 DTEND:20181214T213000Z
 SUMMARY:Livingston FC 5-0 Heart of Midlothian
@@ -995,7 +1688,7 @@ DESCRIPTION:Шотландия Премьершипі
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20181222-aberdeen-heart-of-midlothian-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20181222
 DTEND;VALUE=DATE:20181223
 SUMMARY:HEARTS | Премьершип | Т19 | ✈️ | Aberdeen 🇬🇧
@@ -1004,7 +1697,7 @@ DESCRIPTION:Басталуы: 16:00 (Europe/Madrid) · Шотландия
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20181222-aberdeen-heart-of-midlothian@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20181222T150000Z
 DTEND:20181222T164500Z
 SUMMARY:Aberdeen 2-0 Heart of Midlothian
@@ -1013,7 +1706,7 @@ LOCATION:Pittodrie Stadium\, Aberdeen
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20181226-heart-of-midlothian-hamilton-academical-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20181226
 DTEND;VALUE=DATE:20181227
 SUMMARY:HEARTS | Премьершип | Т20 | 🏟️ | Hamilton Academica
@@ -1023,7 +1716,7 @@ DESCRIPTION:Басталуы: 16:00 (Europe/Madrid) · Шотландия
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20181226-heart-of-midlothian-hamilton-academical@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20181226T150000Z
 DTEND:20181226T164500Z
 SUMMARY:Heart of Midlothian 2-0 Hamilton Academical
@@ -1032,7 +1725,7 @@ LOCATION:Tynecastle Park\, Edinburgh
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20181229-hibernian-heart-of-midlothian-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20181229
 DTEND;VALUE=DATE:20181230
 SUMMARY:HEARTS | Премьершип | Т21 | ✈️ | Hibernian 🇬🇧
@@ -1041,7 +1734,7 @@ DESCRIPTION:Басталуы: 18:30 (Europe/Madrid) · Шотландия
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20181229-hibernian-heart-of-midlothian@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20181229T173000Z
 DTEND:20181229T191500Z
 SUMMARY:Hibernian 0-1 Heart of Midlothian
@@ -1050,7 +1743,7 @@ LOCATION:Easter Road\, Edinburgh
 END:VEVENT
 BEGIN:VEVENT
 UID:scottishcup-20190120-heart-of-midlothian-livingston-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20190120
 DTEND;VALUE=DATE:20190121
 SUMMARY:HEARTS | Шотландия кубогы | Төртінші кез
@@ -1060,7 +1753,7 @@ DESCRIPTION:Басталуы: 15:30 (Europe/Madrid) · Шотландия
 END:VEVENT
 BEGIN:VEVENT
 UID:scottishcup-20190120-heart-of-midlothian-livingston@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20190120T143000Z
 DTEND:20190120T161500Z
 SUMMARY:Heart of Midlothian 1-0 Livingston
@@ -1069,7 +1762,7 @@ LOCATION:Tynecastle Park\, Edinburgh
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20190123-heart-of-midlothian-dundee-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20190123
 DTEND;VALUE=DATE:20190124
 SUMMARY:HEARTS | Премьершип | Т22 | 🏟️ | Dundee 🇬🇧
@@ -1078,7 +1771,7 @@ DESCRIPTION:Басталуы: 20:45 (Europe/Madrid) · Шотландия
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20190123-heart-of-midlothian-dundee@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20190123T194500Z
 DTEND:20190123T213000Z
 SUMMARY:Heart of Midlothian 1-2 Dundee
@@ -1087,7 +1780,7 @@ LOCATION:Tynecastle Park\, Edinburgh
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20190126-heart-of-midlothian-st-johnstone-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20190126
 DTEND;VALUE=DATE:20190127
 SUMMARY:HEARTS | Премьершип | Т23 | 🏟️ | St Johnstone 🇬
@@ -1097,7 +1790,7 @@ DESCRIPTION:Басталуы: 16:00 (Europe/Madrid) · Шотландия
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20190126-heart-of-midlothian-st-johnstone@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20190126T150000Z
 DTEND:20190126T164500Z
 SUMMARY:Heart of Midlothian 2-0 St Johnstone
@@ -1106,7 +1799,7 @@ LOCATION:Tynecastle Park\, Edinburgh
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20190201-kilmarnock-heart-of-midlothian-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20190201
 DTEND;VALUE=DATE:20190202
 SUMMARY:HEARTS | Премьершип | Т24 | ✈️ | Kilmarnock 🇬🇧
@@ -1115,7 +1808,7 @@ DESCRIPTION:Басталуы: 20:45 (Europe/Madrid) · Шотландия
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20190201-kilmarnock-heart-of-midlothian@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20190201T194500Z
 DTEND:20190201T213000Z
 SUMMARY:Kilmarnock 1-2 Heart of Midlothian
@@ -1124,7 +1817,7 @@ LOCATION:Rugby Park\, Kilmarnock
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20190206-heart-of-midlothian-livingston-fc-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20190206
 DTEND;VALUE=DATE:20190207
 SUMMARY:HEARTS | Премьершип | Т25 | 🏟️ | Livingston FC 🇬
@@ -1134,7 +1827,7 @@ DESCRIPTION:Басталуы: 20:45 (Europe/Madrid) · Шотландия
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20190206-heart-of-midlothian-livingston-fc@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20190206T194500Z
 DTEND:20190206T213000Z
 SUMMARY:Heart of Midlothian 0-0 Livingston FC
@@ -1143,7 +1836,7 @@ LOCATION:Tynecastle Park\, Edinburgh
 END:VEVENT
 BEGIN:VEVENT
 UID:scottishcup-20190210-heart-of-midlothian-auchinleck-talbot-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20190210
 DTEND;VALUE=DATE:20190211
 SUMMARY:HEARTS | Шотландия кубогы | Бесінші кезе
@@ -1153,7 +1846,7 @@ DESCRIPTION:Басталуы: 16:00 (Europe/Madrid) · Шотландия
 END:VEVENT
 BEGIN:VEVENT
 UID:scottishcup-20190210-heart-of-midlothian-auchinleck-talbot@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20190210T150000Z
 DTEND:20190210T164500Z
 SUMMARY:Heart of Midlothian 4-0 Auchinleck Talbot
@@ -1162,7 +1855,7 @@ LOCATION:Tynecastle Park\, Edinburgh
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20190217-motherwell-heart-of-midlothian-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20190217
 DTEND;VALUE=DATE:20190218
 SUMMARY:HEARTS | Премьершип | Т26 | ✈️ | Motherwell 🇬🇧
@@ -1171,7 +1864,7 @@ DESCRIPTION:Басталуы: 13:15 (Europe/Madrid) · Шотландия
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20190217-motherwell-heart-of-midlothian@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20190217T121500Z
 DTEND:20190217T140000Z
 SUMMARY:Motherwell 2-1 Heart of Midlothian
@@ -1180,7 +1873,7 @@ LOCATION:Fir Park\, Motherwell
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20190223-heart-of-midlothian-st-mirren-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20190223
 DTEND;VALUE=DATE:20190224
 SUMMARY:HEARTS | Премьершип | Т27 | 🏟️ | St Mirren 🇬🇧
@@ -1189,7 +1882,7 @@ DESCRIPTION:Басталуы: 16:00 (Europe/Madrid) · Шотландия
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20190223-heart-of-midlothian-st-mirren@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20190223T150000Z
 DTEND:20190223T164500Z
 SUMMARY:Heart of Midlothian 1-1 St Mirren
@@ -1198,7 +1891,7 @@ LOCATION:Tynecastle Park\, Edinburgh
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20190227-heart-of-midlothian-celtic-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20190227
 DTEND;VALUE=DATE:20190228
 SUMMARY:HEARTS | Премьершип | Т28 | 🏟️ | Celtic 🇬🇧
@@ -1207,7 +1900,7 @@ DESCRIPTION:Басталуы: 20:45 (Europe/Madrid) · Шотландия
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20190227-heart-of-midlothian-celtic@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20190227T194500Z
 DTEND:20190227T213000Z
 SUMMARY:Heart of Midlothian 1-2 Celtic
@@ -1216,7 +1909,7 @@ LOCATION:Tynecastle Park\, Edinburgh
 END:VEVENT
 BEGIN:VEVENT
 UID:scottishcup-20190304-partick-thistle-heart-of-midlothian-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20190304
 DTEND;VALUE=DATE:20190305
 SUMMARY:HEARTS | Шотландия кубогы | Ширек финалд
@@ -1226,7 +1919,7 @@ DESCRIPTION:Басталуы: 20:05 (Europe/Madrid) · Шотландия
 END:VEVENT
 BEGIN:VEVENT
 UID:scottishcup-20190304-partick-thistle-heart-of-midlothian@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20190304T190500Z
 DTEND:20190304T205000Z
 SUMMARY:Partick Thistle 1-1 Heart of Midlothian
@@ -1235,7 +1928,7 @@ LOCATION:Firhill Stadium\, Glasgow
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20190309-dundee-heart-of-midlothian-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20190309
 DTEND;VALUE=DATE:20190310
 SUMMARY:HEARTS | Премьершип | Т29 | ✈️ | Dundee 🇬🇧
@@ -1244,7 +1937,7 @@ DESCRIPTION:Басталуы: 16:00 (Europe/Madrid) · Шотландия
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20190309-dundee-heart-of-midlothian@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20190309T150000Z
 DTEND:20190309T164500Z
 SUMMARY:Dundee 0-1 Heart of Midlothian
@@ -1253,7 +1946,7 @@ LOCATION:Tannadice Park
 END:VEVENT
 BEGIN:VEVENT
 UID:scottishcup-20190312-heart-of-midlothian-partick-thistle-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20190312
 DTEND;VALUE=DATE:20190313
 SUMMARY:HEARTS | Шотландия кубогы | Replays | 🏟️ | Part
@@ -1263,7 +1956,7 @@ DESCRIPTION:Басталуы: 20:45 (Europe/Madrid) · Шотландия
 END:VEVENT
 BEGIN:VEVENT
 UID:scottishcup-20190312-heart-of-midlothian-partick-thistle@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20190312T194500Z
 DTEND:20190312T213000Z
 SUMMARY:Heart of Midlothian 2-1 Partick Thistle
@@ -1272,7 +1965,7 @@ LOCATION:Tynecastle Park\, Edinburgh
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20190316-hamilton-academical-heart-of-midlothian-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20190316
 DTEND;VALUE=DATE:20190317
 SUMMARY:HEARTS | Премьершип | Т30 | ✈️ | Hamilton Academical
@@ -1282,7 +1975,7 @@ DESCRIPTION:Басталуы: 16:00 (Europe/Madrid) · Шотландия
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20190316-hamilton-academical-heart-of-midlothian@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20190316T150000Z
 DTEND:20190316T164500Z
 SUMMARY:Hamilton Academical 1-0 Heart of Midlothian
@@ -1290,7 +1983,7 @@ DESCRIPTION:Шотландия Премьершипі
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20190330-heart-of-midlothian-aberdeen-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20190330
 DTEND;VALUE=DATE:20190331
 SUMMARY:HEARTS | Премьершип | Т31 | 🏟️ | Aberdeen 🇬🇧
@@ -1299,7 +1992,7 @@ DESCRIPTION:Басталуы: 16:00 (Europe/Madrid) · Шотландия
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20190330-heart-of-midlothian-aberdeen@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20190330T150000Z
 DTEND:20190330T164500Z
 SUMMARY:Heart of Midlothian 2-1 Aberdeen
@@ -1308,7 +2001,7 @@ LOCATION:Tynecastle Park\, Edinburgh
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20190403-rangers-heart-of-midlothian-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20190403
 DTEND;VALUE=DATE:20190404
 SUMMARY:HEARTS | Премьершип | Т32 | ✈️ | Rangers 🇬🇧
@@ -1317,7 +2010,7 @@ DESCRIPTION:Басталуы: 20:45 (Europe/Madrid) · Шотландия
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20190403-rangers-heart-of-midlothian@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20190403T184500Z
 DTEND:20190403T203000Z
 SUMMARY:Rangers 3-0 Heart of Midlothian
@@ -1326,7 +2019,7 @@ LOCATION:Ibrox Stadium\, Glasgow
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20190406-heart-of-midlothian-hibernian-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20190406
 DTEND;VALUE=DATE:20190407
 SUMMARY:HEARTS | Премьершип | Т33 | 🏟️ | Hibernian 🇬🇧
@@ -1335,7 +2028,7 @@ DESCRIPTION:Басталуы: 13:30 (Europe/Madrid) · Шотландия
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20190406-heart-of-midlothian-hibernian@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20190406T113000Z
 DTEND:20190406T131500Z
 SUMMARY:Heart of Midlothian 1-2 Hibernian
@@ -1345,7 +2038,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:scottishcup-20190413-heart-of-midlothian-inverness-caledonian-thistle-d
  ia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20190413
 DTEND;VALUE=DATE:20190414
 SUMMARY:HEARTS | Шотландия кубогы | Жартылай фин
@@ -1356,7 +2049,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:scottishcup-20190413-heart-of-midlothian-inverness-caledonian-thistle@s
  portcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20190413T111500Z
 DTEND:20190413T130000Z
 SUMMARY:Heart of Midlothian 3-0 Inverness Caledonian Thistle
@@ -1365,7 +2058,7 @@ LOCATION:Hampden Park\, Glasgow
 END:VEVENT
 BEGIN:VEVENT
 UID:scottishcup-20190525-heart-of-midlothian-celtic-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20190525
 DTEND;VALUE=DATE:20190526
 SUMMARY:HEARTS | Шотландия кубогы | Финал | 🏟️ | C
@@ -1375,7 +2068,7 @@ DESCRIPTION:Басталуы: 16:00 (Europe/Madrid) · Шотландия
 END:VEVENT
 BEGIN:VEVENT
 UID:scottishcup-20190525-heart-of-midlothian-celtic@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20190525T140000Z
 DTEND:20190525T154500Z
 SUMMARY:Heart of Midlothian 1-2 Celtic
@@ -1384,7 +2077,7 @@ LOCATION:Hampden Park\, Glasgow
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20190804-aberdeen-heart-of-midlothian-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20190804
 DTEND;VALUE=DATE:20190805
 SUMMARY:HEARTS | Премьершип | Т1 | ✈️ | Aberdeen 🇬🇧
@@ -1393,7 +2086,7 @@ DESCRIPTION:Басталуы: 16:00 (Europe/Madrid) · Шотландия
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20190804-aberdeen-heart-of-midlothian@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20190804T140000Z
 DTEND:20190804T154500Z
 SUMMARY:Aberdeen 3-2 Heart of Midlothian
@@ -1402,7 +2095,7 @@ LOCATION:Pittodrie Stadium\, Aberdeen
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20190810-heart-of-midlothian-ross-county-fc-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20190810
 DTEND;VALUE=DATE:20190811
 SUMMARY:HEARTS | Премьершип | Т2 | 🏟️ | Ross County FC 🇬
@@ -1412,7 +2105,7 @@ DESCRIPTION:Басталуы: 16:00 (Europe/Madrid) · Шотландия
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20190810-heart-of-midlothian-ross-county-fc@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20190810T140000Z
 DTEND:20190810T154500Z
 SUMMARY:Heart of Midlothian 0-0 Ross County FC
@@ -1421,7 +2114,7 @@ LOCATION:Tynecastle Park\, Edinburgh
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20190825-celtic-heart-of-midlothian-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20190825
 DTEND;VALUE=DATE:20190826
 SUMMARY:HEARTS | Премьершип | Т3 | ✈️ | Celtic 🇬🇧
@@ -1430,7 +2123,7 @@ DESCRIPTION:Басталуы: 16:00 (Europe/Madrid) · Шотландия
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20190825-celtic-heart-of-midlothian@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20190825T140000Z
 DTEND:20190825T154500Z
 SUMMARY:Celtic 3-1 Heart of Midlothian
@@ -1439,7 +2132,7 @@ LOCATION:Celtic Park\, Glasgow
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20190831-heart-of-midlothian-hamilton-academical-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20190831
 DTEND;VALUE=DATE:20190901
 SUMMARY:HEARTS | Премьершип | Т4 | 🏟️ | Hamilton Academical
@@ -1449,7 +2142,7 @@ DESCRIPTION:Басталуы: 16:00 (Europe/Madrid) · Шотландия
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20190831-heart-of-midlothian-hamilton-academical@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20190831T140000Z
 DTEND:20190831T154500Z
 SUMMARY:Heart of Midlothian 2-2 Hamilton Academical
@@ -1458,7 +2151,7 @@ LOCATION:Tynecastle Park\, Edinburgh
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20190914-heart-of-midlothian-motherwell-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20190914
 DTEND;VALUE=DATE:20190915
 SUMMARY:HEARTS | Премьершип | Т5 | 🏟️ | Motherwell 🇬🇧
@@ -1467,7 +2160,7 @@ DESCRIPTION:Басталуы: 16:00 (Europe/Madrid) · Шотландия
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20190914-heart-of-midlothian-motherwell@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20190914T140000Z
 DTEND:20190914T154500Z
 SUMMARY:Heart of Midlothian 2-3 Motherwell
@@ -1476,7 +2169,7 @@ LOCATION:Tynecastle Park\, Edinburgh
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20190922-hibernian-heart-of-midlothian-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20190922
 DTEND;VALUE=DATE:20190923
 SUMMARY:HEARTS | Премьершип | Т6 | ✈️ | Hibernian 🇬🇧
@@ -1485,7 +2178,7 @@ DESCRIPTION:Басталуы: 16:00 (Europe/Madrid) · Шотландия
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20190922-hibernian-heart-of-midlothian@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20190922T140000Z
 DTEND:20190922T154500Z
 SUMMARY:Hibernian 1-2 Heart of Midlothian
@@ -1494,7 +2187,7 @@ LOCATION:Easter Road\, Edinburgh
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20190928-st-mirren-heart-of-midlothian-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20190928
 DTEND;VALUE=DATE:20190929
 SUMMARY:HEARTS | Премьершип | Т7 | ✈️ | St Mirren 🇬🇧
@@ -1503,7 +2196,7 @@ DESCRIPTION:Басталуы: 16:00 (Europe/Madrid) · Шотландия
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20190928-st-mirren-heart-of-midlothian@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20190928T140000Z
 DTEND:20190928T154500Z
 SUMMARY:St Mirren 0-0 Heart of Midlothian
@@ -1512,7 +2205,7 @@ LOCATION:St. Mirren Park\, Renfrewshire
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20191005-heart-of-midlothian-kilmarnock-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20191005
 DTEND;VALUE=DATE:20191006
 SUMMARY:HEARTS | Премьершип | Т8 | 🏟️ | Kilmarnock 🇬🇧
@@ -1521,7 +2214,7 @@ DESCRIPTION:Басталуы: 16:00 (Europe/Madrid) · Шотландия
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20191005-heart-of-midlothian-kilmarnock@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20191005T140000Z
 DTEND:20191005T154500Z
 SUMMARY:Heart of Midlothian 0-1 Kilmarnock
@@ -1530,7 +2223,7 @@ LOCATION:Tynecastle Park\, Edinburgh
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20191020-heart-of-midlothian-rangers-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20191020
 DTEND;VALUE=DATE:20191021
 SUMMARY:HEARTS | Премьершип | Т9 | 🏟️ | Rangers 🇬🇧
@@ -1539,7 +2232,7 @@ DESCRIPTION:Басталуы: 13:15 (Europe/Madrid) · Шотландия
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20191020-heart-of-midlothian-rangers@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20191020T111500Z
 DTEND:20191020T130000Z
 SUMMARY:Heart of Midlothian 1-1 Rangers
@@ -1548,7 +2241,7 @@ LOCATION:Tynecastle Park\, Edinburgh
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20191026-livingston-fc-heart-of-midlothian-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20191026
 DTEND;VALUE=DATE:20191027
 SUMMARY:HEARTS | Премьершип | Т10 | ✈️ | Livingston FC 🇬
@@ -1558,7 +2251,7 @@ DESCRIPTION:Басталуы: 16:00 (Europe/Madrid) · Шотландия
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20191026-livingston-fc-heart-of-midlothian@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20191026T140000Z
 DTEND:20191026T154500Z
 SUMMARY:Livingston FC 0-0 Heart of Midlothian
@@ -1566,7 +2259,7 @@ DESCRIPTION:Шотландия Премьершипі
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20191030-st-johnstone-heart-of-midlothian-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20191030
 DTEND;VALUE=DATE:20191031
 SUMMARY:HEARTS | Премьершип | Т11 | ✈️ | St Johnstone 🇬
@@ -1576,7 +2269,7 @@ DESCRIPTION:Басталуы: 20:45 (Europe/Madrid) · Шотландия
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20191030-st-johnstone-heart-of-midlothian@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20191030T194500Z
 DTEND:20191030T213000Z
 SUMMARY:St Johnstone 1-0 Heart of Midlothian
@@ -1585,7 +2278,7 @@ LOCATION:McDiarmid Park\, Perth and Kinross
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20191109-heart-of-midlothian-st-mirren-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20191109
 DTEND;VALUE=DATE:20191110
 SUMMARY:HEARTS | Премьершип | Т13 | 🏟️ | St Mirren 🇬🇧
@@ -1594,7 +2287,7 @@ DESCRIPTION:Басталуы: 16:00 (Europe/Madrid) · Шотландия
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20191109-heart-of-midlothian-st-mirren@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20191109T150000Z
 DTEND:20191109T164500Z
 SUMMARY:Heart of Midlothian 5-2 St Mirren
@@ -1603,7 +2296,7 @@ LOCATION:Tynecastle Park\, Edinburgh
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20191123-kilmarnock-heart-of-midlothian-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20191123
 DTEND;VALUE=DATE:20191124
 SUMMARY:HEARTS | Премьершип | Т14 | ✈️ | Kilmarnock 🇬🇧
@@ -1612,7 +2305,7 @@ DESCRIPTION:Басталуы: 16:00 (Europe/Madrid) · Шотландия
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20191123-kilmarnock-heart-of-midlothian@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20191123T150000Z
 DTEND:20191123T164500Z
 SUMMARY:Kilmarnock 3-0 Heart of Midlothian
@@ -1621,7 +2314,7 @@ LOCATION:Rugby Park\, Kilmarnock
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20191201-rangers-heart-of-midlothian-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20191201
 DTEND;VALUE=DATE:20191202
 SUMMARY:HEARTS | Премьершип | Т15 | ✈️ | Rangers 🇬🇧
@@ -1630,7 +2323,7 @@ DESCRIPTION:Басталуы: 16:00 (Europe/Madrid) · Шотландия
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20191201-rangers-heart-of-midlothian@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20191201T150000Z
 DTEND:20191201T164500Z
 SUMMARY:Rangers 5-0 Heart of Midlothian
@@ -1639,7 +2332,7 @@ LOCATION:Ibrox Stadium\, Glasgow
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20191204-heart-of-midlothian-livingston-fc-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20191204
 DTEND;VALUE=DATE:20191205
 SUMMARY:HEARTS | Премьершип | Т16 | 🏟️ | Livingston FC 🇬
@@ -1649,7 +2342,7 @@ DESCRIPTION:Басталуы: 20:45 (Europe/Madrid) · Шотландия
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20191204-heart-of-midlothian-livingston-fc@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20191204T194500Z
 DTEND:20191204T213000Z
 SUMMARY:Heart of Midlothian 1-1 Livingston FC
@@ -1658,7 +2351,7 @@ LOCATION:Tynecastle Park\, Edinburgh
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20191207-motherwell-heart-of-midlothian-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20191207
 DTEND;VALUE=DATE:20191208
 SUMMARY:HEARTS | Премьершип | Т17 | ✈️ | Motherwell 🇬🇧
@@ -1667,7 +2360,7 @@ DESCRIPTION:Басталуы: 16:00 (Europe/Madrid) · Шотландия
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20191207-motherwell-heart-of-midlothian@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20191207T150000Z
 DTEND:20191207T164500Z
 SUMMARY:Motherwell 1-0 Heart of Midlothian
@@ -1676,7 +2369,7 @@ LOCATION:Fir Park\, Motherwell
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20191214-heart-of-midlothian-st-johnstone-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20191214
 DTEND;VALUE=DATE:20191215
 SUMMARY:HEARTS | Премьершип | Т18 | 🏟️ | St Johnstone 🇬
@@ -1686,7 +2379,7 @@ DESCRIPTION:Басталуы: 16:00 (Europe/Madrid) · Шотландия
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20191214-heart-of-midlothian-st-johnstone@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20191214T150000Z
 DTEND:20191214T164500Z
 SUMMARY:Heart of Midlothian 0-1 St Johnstone
@@ -1695,7 +2388,7 @@ LOCATION:Tynecastle Park\, Edinburgh
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20191218-heart-of-midlothian-celtic-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20191218
 DTEND;VALUE=DATE:20191219
 SUMMARY:HEARTS | Премьершип | Т12 | 🏟️ | Celtic 🇬🇧
@@ -1704,7 +2397,7 @@ DESCRIPTION:Басталуы: 20:45 (Europe/Madrid) · Шотландия
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20191218-heart-of-midlothian-celtic@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20191218T194500Z
 DTEND:20191218T213000Z
 SUMMARY:Heart of Midlothian 0-2 Celtic
@@ -1713,7 +2406,7 @@ LOCATION:Tynecastle Park\, Edinburgh
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20191221-hamilton-academical-heart-of-midlothian-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20191221
 DTEND;VALUE=DATE:20191222
 SUMMARY:HEARTS | Премьершип | Т19 | ✈️ | Hamilton Academical
@@ -1723,7 +2416,7 @@ DESCRIPTION:Басталуы: 16:00 (Europe/Madrid) · Шотландия
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20191221-hamilton-academical-heart-of-midlothian@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20191221T150000Z
 DTEND:20191221T164500Z
 SUMMARY:Hamilton Academical 2-1 Heart of Midlothian
@@ -1731,7 +2424,7 @@ DESCRIPTION:Шотландия Премьершипі
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20191226-heart-of-midlothian-hibernian-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20191226
 DTEND;VALUE=DATE:20191227
 SUMMARY:HEARTS | Премьершип | Т20 | 🏟️ | Hibernian 🇬🇧
@@ -1740,7 +2433,7 @@ DESCRIPTION:Басталуы: 13:30 (Europe/Madrid) · Шотландия
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20191226-heart-of-midlothian-hibernian@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20191226T123000Z
 DTEND:20191226T141500Z
 SUMMARY:Heart of Midlothian 0-2 Hibernian
@@ -1749,7 +2442,7 @@ LOCATION:Tynecastle Park\, Edinburgh
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20191229-heart-of-midlothian-aberdeen-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20191229
 DTEND;VALUE=DATE:20191230
 SUMMARY:HEARTS | Премьершип | Т21 | 🏟️ | Aberdeen 🇬🇧
@@ -1758,7 +2451,7 @@ DESCRIPTION:Басталуы: 15:00 (Europe/Madrid) · Шотландия
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20191229-heart-of-midlothian-aberdeen@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20191229T140000Z
 DTEND:20191229T154500Z
 SUMMARY:Heart of Midlothian 1-1 Aberdeen
@@ -1767,7 +2460,7 @@ LOCATION:Tynecastle Park\, Edinburgh
 END:VEVENT
 BEGIN:VEVENT
 UID:scottishcup-20200118-heart-of-midlothian-airdrieonians-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20200118
 DTEND;VALUE=DATE:20200119
 SUMMARY:HEARTS | Шотландия кубогы | Төртінші кез
@@ -1777,7 +2470,7 @@ DESCRIPTION:Басталуы: 16:00 (Europe/Madrid) · Шотландия
 END:VEVENT
 BEGIN:VEVENT
 UID:scottishcup-20200118-heart-of-midlothian-airdrieonians@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20200118T150000Z
 DTEND:20200118T164500Z
 SUMMARY:Heart of Midlothian 5-0 Airdrieonians
@@ -1786,7 +2479,7 @@ LOCATION:Tynecastle Park\, Edinburgh
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20200122-ross-county-fc-heart-of-midlothian-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20200122
 DTEND;VALUE=DATE:20200123
 SUMMARY:HEARTS | Премьершип | Т22 | ✈️ | Ross County FC 🇬
@@ -1796,7 +2489,7 @@ DESCRIPTION:Басталуы: 20:45 (Europe/Madrid) · Шотландия
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20200122-ross-county-fc-heart-of-midlothian@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20200122T194500Z
 DTEND:20200122T213000Z
 SUMMARY:Ross County FC 0-0 Heart of Midlothian
@@ -1804,7 +2497,7 @@ DESCRIPTION:Шотландия Премьершипі
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20200126-heart-of-midlothian-rangers-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20200126
 DTEND;VALUE=DATE:20200127
 SUMMARY:HEARTS | Премьершип | Т23 | 🏟️ | Rangers 🇬🇧
@@ -1813,7 +2506,7 @@ DESCRIPTION:Басталуы: 16:00 (Europe/Madrid) · Шотландия
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20200126-heart-of-midlothian-rangers@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20200126T150000Z
 DTEND:20200126T164500Z
 SUMMARY:Heart of Midlothian 2-1 Rangers
@@ -1822,7 +2515,7 @@ LOCATION:Tynecastle Park\, Edinburgh
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20200201-st-johnstone-heart-of-midlothian-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20200201
 DTEND;VALUE=DATE:20200202
 SUMMARY:HEARTS | Премьершип | Т24 | ✈️ | St Johnstone 🇬
@@ -1832,7 +2525,7 @@ DESCRIPTION:Басталуы: 16:00 (Europe/Madrid) · Шотландия
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20200201-st-johnstone-heart-of-midlothian@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20200201T150000Z
 DTEND:20200201T164500Z
 SUMMARY:St Johnstone 3-3 Heart of Midlothian
@@ -1841,7 +2534,7 @@ LOCATION:McDiarmid Park\, Perth and Kinross
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20200205-heart-of-midlothian-kilmarnock-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20200205
 DTEND;VALUE=DATE:20200206
 SUMMARY:HEARTS | Премьершип | Т25 | 🏟️ | Kilmarnock 🇬
@@ -1851,7 +2544,7 @@ DESCRIPTION:Басталуы: 20:45 (Europe/Madrid) · Шотландия
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20200205-heart-of-midlothian-kilmarnock@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20200205T194500Z
 DTEND:20200205T213000Z
 SUMMARY:Heart of Midlothian 2-3 Kilmarnock
@@ -1860,7 +2553,7 @@ LOCATION:Tynecastle Park\, Edinburgh
 END:VEVENT
 BEGIN:VEVENT
 UID:scottishcup-20200208-falkirk-heart-of-midlothian-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20200208
 DTEND;VALUE=DATE:20200209
 SUMMARY:HEARTS | Шотландия кубогы | Бесінші кезе
@@ -1870,7 +2563,7 @@ DESCRIPTION:Басталуы: 20:21 (Europe/Madrid) · Шотландия
 END:VEVENT
 BEGIN:VEVENT
 UID:scottishcup-20200208-falkirk-heart-of-midlothian@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20200208T192100Z
 DTEND:20200208T210600Z
 SUMMARY:Falkirk 0-1 Heart of Midlothian
@@ -1879,7 +2572,7 @@ LOCATION:Falkirk Stadium\, Falkirk
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20200212-celtic-heart-of-midlothian-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20200212
 DTEND;VALUE=DATE:20200213
 SUMMARY:HEARTS | Премьершип | Т26 | ✈️ | Celtic 🇬🇧
@@ -1888,7 +2581,7 @@ DESCRIPTION:Басталуы: 20:45 (Europe/Madrid) · Шотландия
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20200212-celtic-heart-of-midlothian@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20200212T194500Z
 DTEND:20200212T213000Z
 SUMMARY:Celtic 5-0 Heart of Midlothian
@@ -1897,7 +2590,7 @@ LOCATION:Celtic Park\, Glasgow
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20200215-heart-of-midlothian-hamilton-academical-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20200215
 DTEND;VALUE=DATE:20200216
 SUMMARY:HEARTS | Премьершип | Т27 | 🏟️ | Hamilton Academica
@@ -1907,7 +2600,7 @@ DESCRIPTION:Басталуы: 16:00 (Europe/Madrid) · Шотландия
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20200215-heart-of-midlothian-hamilton-academical@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20200215T150000Z
 DTEND:20200215T164500Z
 SUMMARY:Heart of Midlothian 2-2 Hamilton Academical
@@ -1916,7 +2609,7 @@ LOCATION:Tynecastle Park\, Edinburgh
 END:VEVENT
 BEGIN:VEVENT
 UID:scottishcup-20200229-heart-of-midlothian-rangers-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20200229
 DTEND;VALUE=DATE:20200301
 SUMMARY:HEARTS | Шотландия кубогы | Ширек финалд
@@ -1926,7 +2619,7 @@ DESCRIPTION:Басталуы: 18:30 (Europe/Madrid) · Шотландия
 END:VEVENT
 BEGIN:VEVENT
 UID:scottishcup-20200229-heart-of-midlothian-rangers@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20200229T173000Z
 DTEND:20200229T191500Z
 SUMMARY:Heart of Midlothian 1-0 Rangers
@@ -1935,7 +2628,7 @@ LOCATION:Tynecastle Park\, Edinburgh
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20200303-hibernian-heart-of-midlothian-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20200303
 DTEND;VALUE=DATE:20200304
 SUMMARY:HEARTS | Премьершип | Т29 | ✈️ | Hibernian 🇬🇧
@@ -1944,7 +2637,7 @@ DESCRIPTION:Басталуы: 20:45 (Europe/Madrid) · Шотландия
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20200303-hibernian-heart-of-midlothian@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20200303T194500Z
 DTEND:20200303T213000Z
 SUMMARY:Hibernian 1-3 Heart of Midlothian
@@ -1953,7 +2646,7 @@ LOCATION:Easter Road\, Edinburgh
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20200307-heart-of-midlothian-motherwell-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20200307
 DTEND;VALUE=DATE:20200308
 SUMMARY:HEARTS | Премьершип | Т30 | 🏟️ | Motherwell 🇬
@@ -1963,7 +2656,7 @@ DESCRIPTION:Басталуы: 16:00 (Europe/Madrid) · Шотландия
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20200307-heart-of-midlothian-motherwell@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20200307T150000Z
 DTEND:20200307T164500Z
 SUMMARY:Heart of Midlothian 1-1 Motherwell
@@ -1972,7 +2665,7 @@ LOCATION:Tynecastle Park\, Edinburgh
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20200311-st-mirren-heart-of-midlothian-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20200311
 DTEND;VALUE=DATE:20200312
 SUMMARY:HEARTS | Премьершип | Т28 | ✈️ | St Mirren 🇬🇧
@@ -1981,7 +2674,7 @@ DESCRIPTION:Басталуы: 20:45 (Europe/Madrid) · Шотландия
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20200311-st-mirren-heart-of-midlothian@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20200311T194500Z
 DTEND:20200311T213000Z
 SUMMARY:St Mirren 1-0 Heart of Midlothian
@@ -1989,8 +2682,43 @@ DESCRIPTION:Шотландия Премьершипі
 LOCATION:St. Mirren Park\, Renfrewshire
 END:VEVENT
 BEGIN:VEVENT
+UID:scotchamp-20201016-heart-of-midlothian-dundee-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20201016
+DTEND;VALUE=DATE:20201017
+SUMMARY:HEARTS | Чемпионшип | 2020-21 | 🏟️ | Dundee 🇬🇧
+DESCRIPTION:Шотландия Чемпионшипі
+END:VEVENT
+BEGIN:VEVENT
+UID:scotchamp-20201016-heart-of-midlothian-dundee@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20201016
+DTEND;VALUE=DATE:20201017
+SUMMARY:Heart of Midlothian 6-2 Dundee
+DESCRIPTION:Шотландия Чемпионшипі
+END:VEVENT
+BEGIN:VEVENT
+UID:scotchamp-20201023-arbroath-heart-of-midlothian-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20201023
+DTEND;VALUE=DATE:20201024
+SUMMARY:HEARTS | Чемпионшип | 2020-21 | ✈️ | Arbroath 🇬
+ 🇧
+DESCRIPTION:Шотландия Чемпионшипі\nСтадион: Gayf
+ ield Park
+END:VEVENT
+BEGIN:VEVENT
+UID:scotchamp-20201023-arbroath-heart-of-midlothian@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20201023
+DTEND;VALUE=DATE:20201024
+SUMMARY:Arbroath 0-1 Heart of Midlothian
+DESCRIPTION:Шотландия Чемпионшипі
+LOCATION:Gayfield Park
+END:VEVENT
+BEGIN:VEVENT
 UID:scottishcup-20201031-heart-of-midlothian-hibernian-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20201031
 DTEND;VALUE=DATE:20201101
 SUMMARY:HEARTS | Шотландия кубогы | Жартылай фин
@@ -2000,7 +2728,7 @@ DESCRIPTION:Басталуы: 18:00 (Europe/Madrid) · Шотландия
 END:VEVENT
 BEGIN:VEVENT
 UID:scottishcup-20201031-heart-of-midlothian-hibernian@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20201031T170000Z
 DTEND:20201031T184500Z
 SUMMARY:Heart of Midlothian 2-1 Hibernian
@@ -2008,8 +2736,100 @@ DESCRIPTION:Шотландия кубогы
 LOCATION:Hampden Park\, Glasgow
 END:VEVENT
 BEGIN:VEVENT
+UID:scotchamp-20201107-heart-of-midlothian-inverness-caledonian-thistle-dia
+ @sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20201107
+DTEND;VALUE=DATE:20201108
+SUMMARY:HEARTS | Чемпионшип | 2020-21 | 🏟️ | Inverness Caled
+ onian Thistle 🇬🇧
+DESCRIPTION:Шотландия Чемпионшипі
+END:VEVENT
+BEGIN:VEVENT
+UID:scotchamp-20201107-heart-of-midlothian-inverness-caledonian-thistle@spo
+ rtcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20201107
+DTEND;VALUE=DATE:20201108
+SUMMARY:Heart of Midlothian 2-1 Inverness Caledonian Thistle
+DESCRIPTION:Шотландия Чемпионшипі
+END:VEVENT
+BEGIN:VEVENT
+UID:scotchamp-20201120-dunfermline-athletic-heart-of-midlothian-dia@sportca
+ l
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20201120
+DTEND;VALUE=DATE:20201121
+SUMMARY:HEARTS | Чемпионшип | 2020-21 | ✈️ | Dunfermline Athl
+ etic 🇬🇧
+DESCRIPTION:Шотландия Чемпионшипі\nСтадион: East
+  End Park
+END:VEVENT
+BEGIN:VEVENT
+UID:scotchamp-20201120-dunfermline-athletic-heart-of-midlothian@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20201120
+DTEND;VALUE=DATE:20201121
+SUMMARY:Dunfermline Athletic 2-1 Heart of Midlothian
+DESCRIPTION:Шотландия Чемпионшипі
+LOCATION:East End Park
+END:VEVENT
+BEGIN:VEVENT
+UID:scotchamp-20201124-heart-of-midlothian-alloa-athletic-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20201124
+DTEND;VALUE=DATE:20201125
+SUMMARY:HEARTS | Чемпионшип | 2020-21 | 🏟️ | Alloa Athletic 
+ 🇬🇧
+DESCRIPTION:Шотландия Чемпионшипі
+END:VEVENT
+BEGIN:VEVENT
+UID:scotchamp-20201124-heart-of-midlothian-alloa-athletic@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20201124
+DTEND;VALUE=DATE:20201125
+SUMMARY:Heart of Midlothian 3-0 Alloa Athletic
+DESCRIPTION:Шотландия Чемпионшипі
+END:VEVENT
+BEGIN:VEVENT
+UID:scotchamp-20201205-greenock-morton-heart-of-midlothian-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20201205
+DTEND;VALUE=DATE:20201206
+SUMMARY:HEARTS | Чемпионшип | 2020-21 | ✈️ | Greenock Morton 
+ 🇬🇧
+DESCRIPTION:Шотландия Чемпионшипі\nСтадион: Capp
+ ielow
+END:VEVENT
+BEGIN:VEVENT
+UID:scotchamp-20201205-greenock-morton-heart-of-midlothian@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20201205
+DTEND;VALUE=DATE:20201206
+SUMMARY:Greenock Morton 0-2 Heart of Midlothian
+DESCRIPTION:Шотландия Чемпионшипі
+LOCATION:Cappielow
+END:VEVENT
+BEGIN:VEVENT
+UID:scotchamp-20201212-heart-of-midlothian-queen-of-the-south-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20201212
+DTEND;VALUE=DATE:20201213
+SUMMARY:HEARTS | Чемпионшип | 2020-21 | 🏟️ | Queen of the So
+ uth 🇬🇧
+DESCRIPTION:Шотландия Чемпионшипі
+END:VEVENT
+BEGIN:VEVENT
+UID:scotchamp-20201212-heart-of-midlothian-queen-of-the-south@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20201212
+DTEND;VALUE=DATE:20201213
+SUMMARY:Heart of Midlothian 6-1 Queen of the South
+DESCRIPTION:Шотландия Чемпионшипі
+END:VEVENT
+BEGIN:VEVENT
 UID:scottishcup-20201220-celtic-heart-of-midlothian-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20201220
 DTEND;VALUE=DATE:20201221
 SUMMARY:HEARTS | Шотландия кубогы | Финал | ✈️ | Ce
@@ -2019,7 +2839,7 @@ DESCRIPTION:Басталуы: 15:15 (Europe/Madrid) · Шотландия
 END:VEVENT
 BEGIN:VEVENT
 UID:scottishcup-20201220-celtic-heart-of-midlothian@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20201220T141500Z
 DTEND:20201220T160000Z
 SUMMARY:Celtic 3-3 Heart of Midlothian
@@ -2027,8 +2847,255 @@ DESCRIPTION:Шотландия кубогы\nCeltic won 4–3 on penalties.
 LOCATION:Hampden Park\, Glasgow
 END:VEVENT
 BEGIN:VEVENT
+UID:scotchamp-20201226-heart-of-midlothian-ayr-united-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20201226
+DTEND;VALUE=DATE:20201227
+SUMMARY:HEARTS | Чемпионшип | 2020-21 | 🏟️ | Ayr United 🇬
+ 🇧
+DESCRIPTION:Шотландия Чемпионшипі
+END:VEVENT
+BEGIN:VEVENT
+UID:scotchamp-20201226-heart-of-midlothian-ayr-united@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20201226
+DTEND;VALUE=DATE:20201227
+SUMMARY:Heart of Midlothian 5-3 Ayr United
+DESCRIPTION:Шотландия Чемпионшипі
+END:VEVENT
+BEGIN:VEVENT
+UID:scotchamp-20201229-heart-of-midlothian-arbroath-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20201229
+DTEND;VALUE=DATE:20201230
+SUMMARY:HEARTS | Чемпионшип | 2020-21 | 🏟️ | Arbroath 🇬
+ 🇧
+DESCRIPTION:Шотландия Чемпионшипі
+END:VEVENT
+BEGIN:VEVENT
+UID:scotchamp-20201229-heart-of-midlothian-arbroath@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20201229
+DTEND;VALUE=DATE:20201230
+SUMMARY:Heart of Midlothian 3-1 Arbroath
+DESCRIPTION:Шотландия Чемпионшипі
+END:VEVENT
+BEGIN:VEVENT
+UID:scotchamp-20210102-dundee-heart-of-midlothian-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20210102
+DTEND;VALUE=DATE:20210103
+SUMMARY:HEARTS | Чемпионшип | 2020-21 | ✈️ | Dundee 🇬🇧
+DESCRIPTION:Шотландия Чемпионшипі
+END:VEVENT
+BEGIN:VEVENT
+UID:scotchamp-20210102-dundee-heart-of-midlothian@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20210102
+DTEND;VALUE=DATE:20210103
+SUMMARY:Dundee 3-1 Heart of Midlothian
+DESCRIPTION:Шотландия Чемпионшипі
+END:VEVENT
+BEGIN:VEVENT
+UID:scotchamp-20210116-alloa-athletic-heart-of-midlothian-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20210116
+DTEND;VALUE=DATE:20210117
+SUMMARY:HEARTS | Чемпионшип | 2020-21 | ✈️ | Alloa Athletic 
+ 🇬🇧
+DESCRIPTION:Шотландия Чемпионшипі
+END:VEVENT
+BEGIN:VEVENT
+UID:scotchamp-20210116-alloa-athletic-heart-of-midlothian@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20210116
+DTEND;VALUE=DATE:20210117
+SUMMARY:Alloa Athletic 1-3 Heart of Midlothian
+DESCRIPTION:Шотландия Чемпионшипі
+END:VEVENT
+BEGIN:VEVENT
+UID:scotchamp-20210123-heart-of-midlothian-raith-rovers-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20210123
+DTEND;VALUE=DATE:20210124
+SUMMARY:HEARTS | Чемпионшип | 2020-21 | 🏟️ | Raith Rovers 
+ 🇬🇧
+DESCRIPTION:Шотландия Чемпионшипі
+END:VEVENT
+BEGIN:VEVENT
+UID:scotchamp-20210123-heart-of-midlothian-raith-rovers@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20210123
+DTEND;VALUE=DATE:20210124
+SUMMARY:Heart of Midlothian 2-3 Raith Rovers
+DESCRIPTION:Шотландия Чемпионшипі
+END:VEVENT
+BEGIN:VEVENT
+UID:scotchamp-20210126-raith-rovers-heart-of-midlothian-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20210126
+DTEND;VALUE=DATE:20210127
+SUMMARY:HEARTS | Чемпионшип | 2020-21 | ✈️ | Raith Rovers 
+ 🇬🇧
+DESCRIPTION:Шотландия Чемпионшипі\nСтадион: Star
+ k's Park
+END:VEVENT
+BEGIN:VEVENT
+UID:scotchamp-20210126-raith-rovers-heart-of-midlothian@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20210126
+DTEND;VALUE=DATE:20210127
+SUMMARY:Raith Rovers 0-4 Heart of Midlothian
+DESCRIPTION:Шотландия Чемпионшипі
+LOCATION:Stark's Park
+END:VEVENT
+BEGIN:VEVENT
+UID:scotchamp-20210130-heart-of-midlothian-dunfermline-athletic-dia@sportca
+ l
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20210130
+DTEND;VALUE=DATE:20210131
+SUMMARY:HEARTS | Чемпионшип | 2020-21 | 🏟️ | Dunfermline Ath
+ letic 🇬🇧
+DESCRIPTION:Шотландия Чемпионшипі
+END:VEVENT
+BEGIN:VEVENT
+UID:scotchamp-20210130-heart-of-midlothian-dunfermline-athletic@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20210130
+DTEND;VALUE=DATE:20210131
+SUMMARY:Heart of Midlothian 1-0 Dunfermline Athletic
+DESCRIPTION:Шотландия Чемпионшипі
+END:VEVENT
+BEGIN:VEVENT
+UID:scotchamp-20210205-ayr-united-heart-of-midlothian-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20210205
+DTEND;VALUE=DATE:20210206
+SUMMARY:HEARTS | Чемпионшип | 2020-21 | ✈️ | Ayr United 🇬
+ 🇧
+DESCRIPTION:Шотландия Чемпионшипі\nСтадион: Some
+ rset Park
+END:VEVENT
+BEGIN:VEVENT
+UID:scotchamp-20210205-ayr-united-heart-of-midlothian@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20210205
+DTEND;VALUE=DATE:20210206
+SUMMARY:Ayr United 0-1 Heart of Midlothian
+DESCRIPTION:Шотландия Чемпионшипі
+LOCATION:Somerset Park
+END:VEVENT
+BEGIN:VEVENT
+UID:scotchamp-20210212-queen-of-the-south-heart-of-midlothian-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20210212
+DTEND;VALUE=DATE:20210213
+SUMMARY:HEARTS | Чемпионшип | 2020-21 | ✈️ | Queen of the Sou
+ th 🇬🇧
+DESCRIPTION:Шотландия Чемпионшипі
+END:VEVENT
+BEGIN:VEVENT
+UID:scotchamp-20210212-queen-of-the-south-heart-of-midlothian@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20210212
+DTEND;VALUE=DATE:20210213
+SUMMARY:Queen of the South 1-1 Heart of Midlothian
+DESCRIPTION:Шотландия Чемпионшипі
+END:VEVENT
+BEGIN:VEVENT
+UID:scotchamp-20210220-heart-of-midlothian-greenock-morton-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20210220
+DTEND;VALUE=DATE:20210221
+SUMMARY:HEARTS | Чемпионшип | 2020-21 | 🏟️ | Greenock Morton
+  🇬🇧
+DESCRIPTION:Шотландия Чемпионшипі
+END:VEVENT
+BEGIN:VEVENT
+UID:scotchamp-20210220-heart-of-midlothian-greenock-morton@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20210220
+DTEND;VALUE=DATE:20210221
+SUMMARY:Heart of Midlothian 1-1 Greenock Morton
+DESCRIPTION:Шотландия Чемпионшипі
+END:VEVENT
+BEGIN:VEVENT
+UID:scotchamp-20210226-inverness-caledonian-thistle-heart-of-midlothian-dia
+ @sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20210226
+DTEND;VALUE=DATE:20210227
+SUMMARY:HEARTS | Чемпионшип | 2020-21 | ✈️ | Inverness Caledo
+ nian Thistle 🇬🇧
+DESCRIPTION:Шотландия Чемпионшипі\nСтадион: Cale
+ donian Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:scotchamp-20210226-inverness-caledonian-thistle-heart-of-midlothian@spo
+ rtcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20210226
+DTEND;VALUE=DATE:20210227
+SUMMARY:Inverness Caledonian Thistle 1-1 Heart of Midlothian
+DESCRIPTION:Шотландия Чемпионшипі
+LOCATION:Caledonian Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:scotchamp-20210306-heart-of-midlothian-dundee-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20210306
+DTEND;VALUE=DATE:20210307
+SUMMARY:HEARTS | Чемпионшип | 2020-21 | 🏟️ | Dundee 🇬🇧
+DESCRIPTION:Шотландия Чемпионшипі
+END:VEVENT
+BEGIN:VEVENT
+UID:scotchamp-20210306-heart-of-midlothian-dundee@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20210306
+DTEND;VALUE=DATE:20210307
+SUMMARY:Heart of Midlothian 2-1 Dundee
+DESCRIPTION:Шотландия Чемпионшипі
+END:VEVENT
+BEGIN:VEVENT
+UID:scotchamp-20210313-heart-of-midlothian-ayr-united-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20210313
+DTEND;VALUE=DATE:20210314
+SUMMARY:HEARTS | Чемпионшип | 2020-21 | 🏟️ | Ayr United 🇬
+ 🇧
+DESCRIPTION:Шотландия Чемпионшипі
+END:VEVENT
+BEGIN:VEVENT
+UID:scotchamp-20210313-heart-of-midlothian-ayr-united@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20210313
+DTEND;VALUE=DATE:20210314
+SUMMARY:Heart of Midlothian 2-0 Ayr United
+DESCRIPTION:Шотландия Чемпионшипі
+END:VEVENT
+BEGIN:VEVENT
+UID:scotchamp-20210320-arbroath-heart-of-midlothian-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20210320
+DTEND;VALUE=DATE:20210321
+SUMMARY:HEARTS | Чемпионшип | 2020-21 | ✈️ | Arbroath 🇬
+ 🇧
+DESCRIPTION:Шотландия Чемпионшипі\nСтадион: Gayf
+ ield Park
+END:VEVENT
+BEGIN:VEVENT
+UID:scotchamp-20210320-arbroath-heart-of-midlothian@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20210320
+DTEND;VALUE=DATE:20210321
+SUMMARY:Arbroath 0-0 Heart of Midlothian
+DESCRIPTION:Шотландия Чемпионшипі
+LOCATION:Gayfield Park
+END:VEVENT
+BEGIN:VEVENT
 UID:scottishcup-20210323-brora-rangers-heart-of-midlothian-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20210323
 DTEND;VALUE=DATE:20210324
 SUMMARY:HEARTS | Шотландия кубогы | Postponed ties | ✈️ 
@@ -2038,7 +3105,7 @@ DESCRIPTION:Басталуы: 20:45 (Europe/Madrid) · Шотландия
 END:VEVENT
 BEGIN:VEVENT
 UID:scottishcup-20210323-brora-rangers-heart-of-midlothian@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20210323T194500Z
 DTEND:20210323T213000Z
 SUMMARY:Brora Rangers 2-1 Heart of Midlothian
@@ -2046,8 +3113,119 @@ DESCRIPTION:Шотландия кубогы
 LOCATION:Dudgeon Park\, Brora
 END:VEVENT
 BEGIN:VEVENT
+UID:scotchamp-20210327-heart-of-midlothian-queen-of-the-south-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20210327
+DTEND;VALUE=DATE:20210328
+SUMMARY:HEARTS | Чемпионшип | 2020-21 | 🏟️ | Queen of the So
+ uth 🇬🇧
+DESCRIPTION:Шотландия Чемпионшипі
+END:VEVENT
+BEGIN:VEVENT
+UID:scotchamp-20210327-heart-of-midlothian-queen-of-the-south@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20210327
+DTEND;VALUE=DATE:20210328
+SUMMARY:Heart of Midlothian 2-3 Queen of the South
+DESCRIPTION:Шотландия Чемпионшипі
+END:VEVENT
+BEGIN:VEVENT
+UID:scotchamp-20210403-dunfermline-athletic-heart-of-midlothian-dia@sportca
+ l
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20210403
+DTEND;VALUE=DATE:20210404
+SUMMARY:HEARTS | Чемпионшип | 2020-21 | ✈️ | Dunfermline Athl
+ etic 🇬🇧
+DESCRIPTION:Шотландия Чемпионшипі\nСтадион: East
+  End Park
+END:VEVENT
+BEGIN:VEVENT
+UID:scotchamp-20210403-dunfermline-athletic-heart-of-midlothian@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20210403
+DTEND;VALUE=DATE:20210404
+SUMMARY:Dunfermline Athletic 0-0 Heart of Midlothian
+DESCRIPTION:Шотландия Чемпионшипі
+LOCATION:East End Park
+END:VEVENT
+BEGIN:VEVENT
+UID:scotchamp-20210409-heart-of-midlothian-alloa-athletic-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20210409
+DTEND;VALUE=DATE:20210410
+SUMMARY:HEARTS | Чемпионшип | 2020-21 | 🏟️ | Alloa Athletic 
+ 🇬🇧
+DESCRIPTION:Шотландия Чемпионшипі
+END:VEVENT
+BEGIN:VEVENT
+UID:scotchamp-20210409-heart-of-midlothian-alloa-athletic@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20210409
+DTEND;VALUE=DATE:20210410
+SUMMARY:Heart of Midlothian 6-0 Alloa Athletic
+DESCRIPTION:Шотландия Чемпионшипі
+END:VEVENT
+BEGIN:VEVENT
+UID:scotchamp-20210420-greenock-morton-heart-of-midlothian-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20210420
+DTEND;VALUE=DATE:20210421
+SUMMARY:HEARTS | Чемпионшип | 2020-21 | ✈️ | Greenock Morton 
+ 🇬🇧
+DESCRIPTION:Шотландия Чемпионшипі\nСтадион: Capp
+ ielow
+END:VEVENT
+BEGIN:VEVENT
+UID:scotchamp-20210420-greenock-morton-heart-of-midlothian@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20210420
+DTEND;VALUE=DATE:20210421
+SUMMARY:Greenock Morton 0-0 Heart of Midlothian
+DESCRIPTION:Шотландия Чемпионшипі
+LOCATION:Cappielow
+END:VEVENT
+BEGIN:VEVENT
+UID:scotchamp-20210424-heart-of-midlothian-inverness-caledonian-thistle-dia
+ @sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20210424
+DTEND;VALUE=DATE:20210425
+SUMMARY:HEARTS | Чемпионшип | 2020-21 | 🏟️ | Inverness Caled
+ onian Thistle 🇬🇧
+DESCRIPTION:Шотландия Чемпионшипі
+END:VEVENT
+BEGIN:VEVENT
+UID:scotchamp-20210424-heart-of-midlothian-inverness-caledonian-thistle@spo
+ rtcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20210424
+DTEND;VALUE=DATE:20210425
+SUMMARY:Heart of Midlothian 3-0 Inverness Caledonian Thistle
+DESCRIPTION:Шотландия Чемпионшипі
+END:VEVENT
+BEGIN:VEVENT
+UID:scotchamp-20210430-raith-rovers-heart-of-midlothian-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20210430
+DTEND;VALUE=DATE:20210501
+SUMMARY:HEARTS | Чемпионшип | 2020-21 | ✈️ | Raith Rovers 
+ 🇬🇧
+DESCRIPTION:Шотландия Чемпионшипі\nСтадион: Star
+ k's Park
+END:VEVENT
+BEGIN:VEVENT
+UID:scotchamp-20210430-raith-rovers-heart-of-midlothian@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20210430
+DTEND;VALUE=DATE:20210501
+SUMMARY:Raith Rovers 0-4 Heart of Midlothian
+DESCRIPTION:Шотландия Чемпионшипі
+LOCATION:Stark's Park
+END:VEVENT
+BEGIN:VEVENT
 UID:scottishcup-20220122-auchinleck-talbot-heart-of-midlothian-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20220122
 DTEND;VALUE=DATE:20220123
 SUMMARY:HEARTS | Шотландия кубогы | Төртінші кез
@@ -2057,7 +3235,7 @@ DESCRIPTION:Басталуы: 13:30 (Europe/Madrid) · Шотландия
 END:VEVENT
 BEGIN:VEVENT
 UID:scottishcup-20220122-auchinleck-talbot-heart-of-midlothian@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20220122T123000Z
 DTEND:20220122T141500Z
 SUMMARY:Auchinleck Talbot 0-5 Heart of Midlothian
@@ -2066,7 +3244,7 @@ LOCATION:Beechwood Park\, Auchinleck
 END:VEVENT
 BEGIN:VEVENT
 UID:scottishcup-20220212-heart-of-midlothian-livingston-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20220212
 DTEND;VALUE=DATE:20220213
 SUMMARY:HEARTS | Шотландия кубогы | Бесінші кезе
@@ -2076,7 +3254,7 @@ DESCRIPTION:Басталуы: 16:00 (Europe/Madrid) · Шотландия
 END:VEVENT
 BEGIN:VEVENT
 UID:scottishcup-20220212-heart-of-midlothian-livingston@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20220212T150000Z
 DTEND:20220212T164500Z
 SUMMARY:Heart of Midlothian 0-0 Livingston
@@ -2086,7 +3264,7 @@ LOCATION:Tynecastle Park\, Edinburgh
 END:VEVENT
 BEGIN:VEVENT
 UID:scottishcup-20220312-heart-of-midlothian-st-mirren-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20220312
 DTEND;VALUE=DATE:20220313
 SUMMARY:HEARTS | Шотландия кубогы | Ширек финалд
@@ -2096,7 +3274,7 @@ DESCRIPTION:Басталуы: 20:45 (Europe/Madrid) · Шотландия
 END:VEVENT
 BEGIN:VEVENT
 UID:scottishcup-20220312-heart-of-midlothian-st-mirren@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20220312T194500Z
 DTEND:20220312T213000Z
 SUMMARY:Heart of Midlothian 4-2 St Mirren
@@ -2105,7 +3283,7 @@ LOCATION:Tynecastle Park\, Edinburgh
 END:VEVENT
 BEGIN:VEVENT
 UID:scottishcup-20220416-heart-of-midlothian-hibernian-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20220416
 DTEND;VALUE=DATE:20220417
 SUMMARY:HEARTS | Шотландия кубогы | Жартылай фин
@@ -2115,7 +3293,7 @@ DESCRIPTION:Басталуы: 13:15 (Europe/Madrid) · Шотландия
 END:VEVENT
 BEGIN:VEVENT
 UID:scottishcup-20220416-heart-of-midlothian-hibernian@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20220416T111500Z
 DTEND:20220416T130000Z
 SUMMARY:Heart of Midlothian 2-1 Hibernian
@@ -2124,7 +3302,7 @@ LOCATION:Hampden Park\, Glasgow
 END:VEVENT
 BEGIN:VEVENT
 UID:scottishcup-20220521-rangers-heart-of-midlothian-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20220521
 DTEND;VALUE=DATE:20220522
 SUMMARY:HEARTS | Шотландия кубогы | Финал | ✈️ | Ra
@@ -2134,7 +3312,7 @@ DESCRIPTION:Басталуы: 16:00 (Europe/Madrid) · Шотландия
 END:VEVENT
 BEGIN:VEVENT
 UID:scottishcup-20220521-rangers-heart-of-midlothian@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20220521T140000Z
 DTEND:20220521T154500Z
 SUMMARY:Rangers 2-0 Heart of Midlothian
@@ -2144,7 +3322,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:conference-20220908-heart-of-midlothian-istanbul-basaksehir-dia@sportca
  l
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20220908
 DTEND;VALUE=DATE:20220909
 SUMMARY:HEARTS | Конференция лигасы | Т1 | 🏟️ | İst
@@ -2154,7 +3332,7 @@ DESCRIPTION:Басталуы: 18:45 (Europe/Madrid) · УЕФА Конфе
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20220908-heart-of-midlothian-istanbul-basaksehir@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20220908T164500Z
 DTEND:20220908T183000Z
 SUMMARY:Heart of Midlothian 0-4 İstanbul Başakşehir
@@ -2163,7 +3341,7 @@ LOCATION:Tynecastle Park\, Edinburgh
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20220915-fk-rfs-heart-of-midlothian-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20220915
 DTEND;VALUE=DATE:20220916
 SUMMARY:HEARTS | Конференция лигасы | Т2 | ✈️ | FK RF
@@ -2173,7 +3351,7 @@ DESCRIPTION:Басталуы: 21:00 (Europe/Madrid) · УЕФА Конфе
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20220915-fk-rfs-heart-of-midlothian@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20220915T190000Z
 DTEND:20220915T204500Z
 SUMMARY:FK RFS 0-2 Heart of Midlothian
@@ -2181,7 +3359,7 @@ DESCRIPTION:УЕФА Конференция лигасы
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20221006-heart-of-midlothian-acf-fiorentina-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20221006
 DTEND;VALUE=DATE:20221007
 SUMMARY:HEARTS | Конференция лигасы | Т3 | 🏟️ | ACF 
@@ -2191,7 +3369,7 @@ DESCRIPTION:Басталуы: 21:00 (Europe/Madrid) · УЕФА Конфе
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20221006-heart-of-midlothian-acf-fiorentina@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20221006T190000Z
 DTEND:20221006T204500Z
 SUMMARY:Heart of Midlothian 0-3 ACF Fiorentina
@@ -2200,7 +3378,7 @@ LOCATION:Tynecastle Park\, Edinburgh
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20221013-acf-fiorentina-heart-of-midlothian-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20221013
 DTEND;VALUE=DATE:20221014
 SUMMARY:HEARTS | Конференция лигасы | Т4 | ✈️ | ACF F
@@ -2210,7 +3388,7 @@ DESCRIPTION:Басталуы: 18:45 (Europe/Madrid) · УЕФА Конфе
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20221013-acf-fiorentina-heart-of-midlothian@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20221013T164500Z
 DTEND:20221013T183000Z
 SUMMARY:ACF Fiorentina 5-1 Heart of Midlothian
@@ -2218,7 +3396,7 @@ DESCRIPTION:УЕФА Конференция лигасы
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20221027-heart-of-midlothian-fk-rfs-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20221027
 DTEND;VALUE=DATE:20221028
 SUMMARY:HEARTS | Конференция лигасы | Т5 | 🏟️ | FK R
@@ -2228,7 +3406,7 @@ DESCRIPTION:Басталуы: 21:00 (Europe/Madrid) · УЕФА Конфе
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20221027-heart-of-midlothian-fk-rfs@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20221027T190000Z
 DTEND:20221027T204500Z
 SUMMARY:Heart of Midlothian 2-1 FK RFS
@@ -2238,7 +3416,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:conference-20221103-istanbul-basaksehir-heart-of-midlothian-dia@sportca
  l
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20221103
 DTEND;VALUE=DATE:20221104
 SUMMARY:HEARTS | Конференция лигасы | Т6 | ✈️ | İsta
@@ -2248,7 +3426,7 @@ DESCRIPTION:Басталуы: 16:30 (Europe/Madrid) · УЕФА Конфе
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20221103-istanbul-basaksehir-heart-of-midlothian@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20221103T153000Z
 DTEND:20221103T171500Z
 SUMMARY:İstanbul Başakşehir 3-1 Heart of Midlothian
@@ -2256,7 +3434,7 @@ DESCRIPTION:УЕФА Конференция лигасы
 END:VEVENT
 BEGIN:VEVENT
 UID:scottishcup-20230122-hibernian-heart-of-midlothian-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20230122
 DTEND;VALUE=DATE:20230123
 SUMMARY:HEARTS | Шотландия кубогы | Төртінші кез
@@ -2266,7 +3444,7 @@ DESCRIPTION:Басталуы: 15:00 (Europe/Madrid) · Шотландия
 END:VEVENT
 BEGIN:VEVENT
 UID:scottishcup-20230122-hibernian-heart-of-midlothian@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20230122T140000Z
 DTEND:20230122T154500Z
 SUMMARY:Hibernian 0-3 Heart of Midlothian
@@ -2276,7 +3454,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:scottishcup-20230210-hamilton-academical-heart-of-midlothian-dia@sportc
  al
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20230210
 DTEND;VALUE=DATE:20230211
 SUMMARY:HEARTS | Шотландия кубогы | Бесінші кезе
@@ -2286,7 +3464,7 @@ DESCRIPTION:Басталуы: 20:45 (Europe/Madrid) · Шотландия
 END:VEVENT
 BEGIN:VEVENT
 UID:scottishcup-20230210-hamilton-academical-heart-of-midlothian@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20230210T194500Z
 DTEND:20230210T213000Z
 SUMMARY:Hamilton Academical 0-2 Heart of Midlothian
@@ -2295,7 +3473,7 @@ LOCATION:New Douglas Park\, Hamilton
 END:VEVENT
 BEGIN:VEVENT
 UID:scottishcup-20230311-heart-of-midlothian-celtic-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20230311
 DTEND;VALUE=DATE:20230312
 SUMMARY:HEARTS | Шотландия кубогы | Ширек финалд
@@ -2305,7 +3483,7 @@ DESCRIPTION:Басталуы: 13:15 (Europe/Madrid) · Шотландия
 END:VEVENT
 BEGIN:VEVENT
 UID:scottishcup-20230311-heart-of-midlothian-celtic@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20230311T121500Z
 DTEND:20230311T140000Z
 SUMMARY:Heart of Midlothian 0-3 Celtic
@@ -2314,7 +3492,7 @@ LOCATION:Tynecastle Park\, Edinburgh
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20230805-st-johnstone-heart-of-midlothian-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20230805
 DTEND;VALUE=DATE:20230806
 SUMMARY:HEARTS | Премьершип | Т1 | ✈️ | St Johnstone 🇬
@@ -2324,7 +3502,7 @@ DESCRIPTION:Басталуы: 16:00 (Europe/Madrid) · Шотландия
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20230805-st-johnstone-heart-of-midlothian@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20230805T140000Z
 DTEND:20230805T154500Z
 SUMMARY:St Johnstone 0-2 Heart of Midlothian
@@ -2333,7 +3511,7 @@ LOCATION:McDiarmid Park\, Perth and Kinross
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20230813-heart-of-midlothian-kilmarnock-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20230813
 DTEND;VALUE=DATE:20230814
 SUMMARY:HEARTS | Премьершип | Т2 | 🏟️ | Kilmarnock 🇬🇧
@@ -2342,7 +3520,7 @@ DESCRIPTION:Басталуы: 16:00 (Europe/Madrid) · Шотландия
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20230813-heart-of-midlothian-kilmarnock@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20230813T140000Z
 DTEND:20230813T154500Z
 SUMMARY:Heart of Midlothian 0-0 Kilmarnock
@@ -2351,7 +3529,7 @@ LOCATION:Tynecastle Park\, Edinburgh
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20230827-dundee-heart-of-midlothian-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20230827
 DTEND;VALUE=DATE:20230828
 SUMMARY:HEARTS | Премьершип | Т3 | ✈️ | Dundee 🇬🇧
@@ -2360,7 +3538,7 @@ DESCRIPTION:Басталуы: 16:00 (Europe/Madrid) · Шотландия
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20230827-dundee-heart-of-midlothian@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20230827T140000Z
 DTEND:20230827T154500Z
 SUMMARY:Dundee 1-0 Heart of Midlothian
@@ -2369,7 +3547,7 @@ LOCATION:Tannadice Park
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20230903-heart-of-midlothian-motherwell-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20230903
 DTEND;VALUE=DATE:20230904
 SUMMARY:HEARTS | Премьершип | Т4 | 🏟️ | Motherwell 🇬🇧
@@ -2378,7 +3556,7 @@ DESCRIPTION:Басталуы: 16:00 (Europe/Madrid) · Шотландия
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20230903-heart-of-midlothian-motherwell@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20230903T140000Z
 DTEND:20230903T154500Z
 SUMMARY:Heart of Midlothian 0-1 Motherwell
@@ -2387,7 +3565,7 @@ LOCATION:Tynecastle Park\, Edinburgh
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20230916-heart-of-midlothian-aberdeen-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20230916
 DTEND;VALUE=DATE:20230917
 SUMMARY:HEARTS | Премьершип | Т5 | 🏟️ | Aberdeen 🇬🇧
@@ -2396,7 +3574,7 @@ DESCRIPTION:Басталуы: 16:00 (Europe/Madrid) · Шотландия
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20230916-heart-of-midlothian-aberdeen@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20230916T140000Z
 DTEND:20230916T154500Z
 SUMMARY:Heart of Midlothian 2-0 Aberdeen
@@ -2405,7 +3583,7 @@ LOCATION:Tynecastle Park\, Edinburgh
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20230923-st-mirren-heart-of-midlothian-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20230923
 DTEND;VALUE=DATE:20230924
 SUMMARY:HEARTS | Премьершип | Т6 | ✈️ | St Mirren 🇬🇧
@@ -2414,7 +3592,7 @@ DESCRIPTION:Басталуы: 16:00 (Europe/Madrid) · Шотландия
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20230923-st-mirren-heart-of-midlothian@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20230923T140000Z
 DTEND:20230923T154500Z
 SUMMARY:St Mirren 1-0 Heart of Midlothian
@@ -2423,7 +3601,7 @@ LOCATION:St. Mirren Park\, Renfrewshire
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20230930-ross-county-fc-heart-of-midlothian-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20230930
 DTEND;VALUE=DATE:20231001
 SUMMARY:HEARTS | Премьершип | Т7 | ✈️ | Ross County FC 🇬
@@ -2433,7 +3611,7 @@ DESCRIPTION:Басталуы: 16:00 (Europe/Madrid) · Шотландия
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20230930-ross-county-fc-heart-of-midlothian@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20230930T140000Z
 DTEND:20230930T154500Z
 SUMMARY:Ross County FC 0-1 Heart of Midlothian
@@ -2441,7 +3619,7 @@ DESCRIPTION:Шотландия Премьершипі
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20231007-heart-of-midlothian-hibernian-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20231007
 DTEND;VALUE=DATE:20231008
 SUMMARY:HEARTS | Премьершип | Т8 | 🏟️ | Hibernian 🇬🇧
@@ -2450,7 +3628,7 @@ DESCRIPTION:Басталуы: 16:00 (Europe/Madrid) · Шотландия
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20231007-heart-of-midlothian-hibernian@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20231007T140000Z
 DTEND:20231007T154500Z
 SUMMARY:Heart of Midlothian 2-2 Hibernian
@@ -2459,7 +3637,7 @@ LOCATION:Tynecastle Park\, Edinburgh
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20231022-heart-of-midlothian-celtic-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20231022
 DTEND;VALUE=DATE:20231023
 SUMMARY:HEARTS | Премьершип | Т9 | 🏟️ | Celtic 🇬🇧
@@ -2468,7 +3646,7 @@ DESCRIPTION:Басталуы: 15:15 (Europe/Madrid) · Шотландия
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20231022-heart-of-midlothian-celtic@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20231022T131500Z
 DTEND:20231022T150000Z
 SUMMARY:Heart of Midlothian 1-4 Celtic
@@ -2477,7 +3655,7 @@ LOCATION:Tynecastle Park\, Edinburgh
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20231029-rangers-heart-of-midlothian-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20231029
 DTEND;VALUE=DATE:20231030
 SUMMARY:HEARTS | Премьершип | Т10 | ✈️ | Rangers 🇬🇧
@@ -2486,7 +3664,7 @@ DESCRIPTION:Басталуы: 16:00 (Europe/Madrid) · Шотландия
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20231029-rangers-heart-of-midlothian@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20231029T150000Z
 DTEND:20231029T164500Z
 SUMMARY:Rangers 2-1 Heart of Midlothian
@@ -2495,7 +3673,7 @@ LOCATION:Ibrox Stadium\, Glasgow
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20231101-heart-of-midlothian-livingston-fc-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20231101
 DTEND;VALUE=DATE:20231102
 SUMMARY:HEARTS | Премьершип | Т11 | 🏟️ | Livingston FC 🇬
@@ -2505,7 +3683,7 @@ DESCRIPTION:Басталуы: 20:45 (Europe/Madrid) · Шотландия
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20231101-heart-of-midlothian-livingston-fc@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20231101T194500Z
 DTEND:20231101T213000Z
 SUMMARY:Heart of Midlothian 1-0 Livingston FC
@@ -2514,7 +3692,7 @@ LOCATION:Tynecastle Park\, Edinburgh
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20231111-motherwell-heart-of-midlothian-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20231111
 DTEND;VALUE=DATE:20231112
 SUMMARY:HEARTS | Премьершип | Т13 | ✈️ | Motherwell 🇬🇧
@@ -2523,7 +3701,7 @@ DESCRIPTION:Басталуы: 16:00 (Europe/Madrid) · Шотландия
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20231111-motherwell-heart-of-midlothian@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20231111T150000Z
 DTEND:20231111T164500Z
 SUMMARY:Motherwell 1-2 Heart of Midlothian
@@ -2532,7 +3710,7 @@ LOCATION:Fir Park\, Motherwell
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20231125-heart-of-midlothian-st-johnstone-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20231125
 DTEND;VALUE=DATE:20231126
 SUMMARY:HEARTS | Премьершип | Т14 | 🏟️ | St Johnstone 🇬
@@ -2542,7 +3720,7 @@ DESCRIPTION:Басталуы: 16:00 (Europe/Madrid) · Шотландия
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20231125-heart-of-midlothian-st-johnstone@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20231125T150000Z
 DTEND:20231125T164500Z
 SUMMARY:Heart of Midlothian 1-0 St Johnstone
@@ -2551,7 +3729,7 @@ LOCATION:Tynecastle Park\, Edinburgh
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20231202-kilmarnock-heart-of-midlothian-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20231202
 DTEND;VALUE=DATE:20231203
 SUMMARY:HEARTS | Премьершип | Т15 | ✈️ | Kilmarnock 🇬🇧
@@ -2560,7 +3738,7 @@ DESCRIPTION:Басталуы: 16:00 (Europe/Madrid) · Шотландия
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20231202-kilmarnock-heart-of-midlothian@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20231202T150000Z
 DTEND:20231202T164500Z
 SUMMARY:Kilmarnock 0-1 Heart of Midlothian
@@ -2569,7 +3747,7 @@ LOCATION:Rugby Park\, Kilmarnock
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20231206-heart-of-midlothian-rangers-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20231206
 DTEND;VALUE=DATE:20231207
 SUMMARY:HEARTS | Премьершип | Т16 | 🏟️ | Rangers 🇬🇧
@@ -2578,7 +3756,7 @@ DESCRIPTION:Басталуы: 21:00 (Europe/Madrid) · Шотландия
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20231206-heart-of-midlothian-rangers@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20231206T200000Z
 DTEND:20231206T214500Z
 SUMMARY:Heart of Midlothian 0-1 Rangers
@@ -2587,7 +3765,7 @@ LOCATION:Tynecastle Park\, Edinburgh
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20231209-aberdeen-heart-of-midlothian-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20231209
 DTEND;VALUE=DATE:20231210
 SUMMARY:HEARTS | Премьершип | Т17 | ✈️ | Aberdeen 🇬🇧
@@ -2596,7 +3774,7 @@ DESCRIPTION:Басталуы: 16:00 (Europe/Madrid) · Шотландия
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20231209-aberdeen-heart-of-midlothian@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20231209T150000Z
 DTEND:20231209T164500Z
 SUMMARY:Aberdeen 2-1 Heart of Midlothian
@@ -2605,7 +3783,7 @@ LOCATION:Pittodrie Stadium\, Aberdeen
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20231216-celtic-heart-of-midlothian-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20231216
 DTEND;VALUE=DATE:20231217
 SUMMARY:HEARTS | Премьершип | Т18 | ✈️ | Celtic 🇬🇧
@@ -2614,7 +3792,7 @@ DESCRIPTION:Басталуы: 16:00 (Europe/Madrid) · Шотландия
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20231216-celtic-heart-of-midlothian@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20231216T150000Z
 DTEND:20231216T164500Z
 SUMMARY:Celtic 0-2 Heart of Midlothian
@@ -2623,7 +3801,7 @@ LOCATION:Celtic Park\, Glasgow
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20231223-heart-of-midlothian-st-mirren-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20231223
 DTEND;VALUE=DATE:20231224
 SUMMARY:HEARTS | Премьершип | Т19 | 🏟️ | St Mirren 🇬🇧
@@ -2632,7 +3810,7 @@ DESCRIPTION:Басталуы: 16:00 (Europe/Madrid) · Шотландия
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20231223-heart-of-midlothian-st-mirren@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20231223T150000Z
 DTEND:20231223T164500Z
 SUMMARY:Heart of Midlothian 2-0 St Mirren
@@ -2641,7 +3819,7 @@ LOCATION:Tynecastle Park\, Edinburgh
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20231227-hibernian-heart-of-midlothian-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20231227
 DTEND;VALUE=DATE:20231228
 SUMMARY:HEARTS | Премьершип | Т20 | ✈️ | Hibernian 🇬🇧
@@ -2650,7 +3828,7 @@ DESCRIPTION:Басталуы: 21:00 (Europe/Madrid) · Шотландия
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20231227-hibernian-heart-of-midlothian@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20231227T200000Z
 DTEND:20231227T214500Z
 SUMMARY:Hibernian 0-1 Heart of Midlothian
@@ -2659,7 +3837,7 @@ LOCATION:Easter Road\, Edinburgh
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20231230-heart-of-midlothian-ross-county-fc-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20231230
 DTEND;VALUE=DATE:20231231
 SUMMARY:HEARTS | Премьершип | Т21 | 🏟️ | Ross County FC 
@@ -2669,7 +3847,7 @@ DESCRIPTION:Басталуы: 16:00 (Europe/Madrid) · Шотландия
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20231230-heart-of-midlothian-ross-county-fc@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20231230T150000Z
 DTEND:20231230T164500Z
 SUMMARY:Heart of Midlothian 2-2 Ross County FC
@@ -2678,7 +3856,7 @@ LOCATION:Tynecastle Park\, Edinburgh
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20240102-livingston-fc-heart-of-midlothian-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20240102
 DTEND;VALUE=DATE:20240103
 SUMMARY:HEARTS | Премьершип | Т22 | ✈️ | Livingston FC 🇬
@@ -2688,7 +3866,7 @@ DESCRIPTION:Басталуы: 16:00 (Europe/Madrid) · Шотландия
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20240102-livingston-fc-heart-of-midlothian@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20240102T150000Z
 DTEND:20240102T164500Z
 SUMMARY:Livingston FC 1-2 Heart of Midlothian
@@ -2696,7 +3874,7 @@ DESCRIPTION:Шотландия Премьершипі
 END:VEVENT
 BEGIN:VEVENT
 UID:scottishcup-20240120-the-spartans-heart-of-midlothian-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20240120
 DTEND;VALUE=DATE:20240121
 SUMMARY:HEARTS | Шотландия кубогы | Төртінші кез
@@ -2706,7 +3884,7 @@ DESCRIPTION:Басталуы: 13:15 (Europe/Madrid) · Шотландия
 END:VEVENT
 BEGIN:VEVENT
 UID:scottishcup-20240120-the-spartans-heart-of-midlothian@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20240120T121500Z
 DTEND:20240120T140000Z
 SUMMARY:The Spartans 1-2 Heart of Midlothian
@@ -2715,7 +3893,7 @@ LOCATION:Ainslie Park\, Edinburgh
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20240123-heart-of-midlothian-dundee-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20240123
 DTEND;VALUE=DATE:20240124
 SUMMARY:HEARTS | Премьершип | Т12 | 🏟️ | Dundee 🇬🇧
@@ -2724,7 +3902,7 @@ DESCRIPTION:Басталуы: 20:45 (Europe/Madrid) · Шотландия
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20240123-heart-of-midlothian-dundee@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20240123T194500Z
 DTEND:20240123T213000Z
 SUMMARY:Heart of Midlothian 3-2 Dundee
@@ -2733,7 +3911,7 @@ LOCATION:Tynecastle Park\, Edinburgh
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20240127-heart-of-midlothian-aberdeen-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20240127
 DTEND;VALUE=DATE:20240128
 SUMMARY:HEARTS | Премьершип | Т23 | 🏟️ | Aberdeen 🇬🇧
@@ -2742,7 +3920,7 @@ DESCRIPTION:Басталуы: 16:00 (Europe/Madrid) · Шотландия
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20240127-heart-of-midlothian-aberdeen@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20240127T150000Z
 DTEND:20240127T164500Z
 SUMMARY:Heart of Midlothian 2-0 Aberdeen
@@ -2751,7 +3929,7 @@ LOCATION:Tynecastle Park\, Edinburgh
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20240203-dundee-heart-of-midlothian-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20240203
 DTEND;VALUE=DATE:20240204
 SUMMARY:HEARTS | Премьершип | Т24 | ✈️ | Dundee 🇬🇧
@@ -2760,7 +3938,7 @@ DESCRIPTION:Басталуы: 16:00 (Europe/Madrid) · Шотландия
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20240203-dundee-heart-of-midlothian@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20240203T150000Z
 DTEND:20240203T164500Z
 SUMMARY:Dundee 2-3 Heart of Midlothian
@@ -2769,7 +3947,7 @@ LOCATION:Tannadice Park
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20240207-st-johnstone-heart-of-midlothian-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20240207
 DTEND;VALUE=DATE:20240208
 SUMMARY:HEARTS | Премьершип | Т25 | ✈️ | St Johnstone 🇬
@@ -2779,7 +3957,7 @@ DESCRIPTION:Басталуы: 20:45 (Europe/Madrid) · Шотландия
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20240207-st-johnstone-heart-of-midlothian@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20240207T194500Z
 DTEND:20240207T213000Z
 SUMMARY:St Johnstone 0-1 Heart of Midlothian
@@ -2788,7 +3966,7 @@ LOCATION:McDiarmid Park\, Perth and Kinross
 END:VEVENT
 BEGIN:VEVENT
 UID:scottishcup-20240211-airdrieonians-heart-of-midlothian-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20240211
 DTEND;VALUE=DATE:20240212
 SUMMARY:HEARTS | Шотландия кубогы | Бесінші кезе
@@ -2798,7 +3976,7 @@ DESCRIPTION:Басталуы: 18:00 (Europe/Madrid) · Шотландия
 END:VEVENT
 BEGIN:VEVENT
 UID:scottishcup-20240211-airdrieonians-heart-of-midlothian@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20240211T170000Z
 DTEND:20240211T184500Z
 SUMMARY:Airdrieonians 1-4 Heart of Midlothian
@@ -2807,7 +3985,7 @@ LOCATION:Excelsior Stadium\, Airdrie
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20240217-heart-of-midlothian-motherwell-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20240217
 DTEND;VALUE=DATE:20240218
 SUMMARY:HEARTS | Премьершип | Т26 | 🏟️ | Motherwell 🇬
@@ -2817,7 +3995,7 @@ DESCRIPTION:Басталуы: 16:00 (Europe/Madrid) · Шотландия
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20240217-heart-of-midlothian-motherwell@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20240217T150000Z
 DTEND:20240217T164500Z
 SUMMARY:Heart of Midlothian 2-0 Motherwell
@@ -2826,7 +4004,7 @@ LOCATION:Tynecastle Park\, Edinburgh
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20240224-rangers-heart-of-midlothian-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20240224
 DTEND;VALUE=DATE:20240225
 SUMMARY:HEARTS | Премьершип | Т27 | ✈️ | Rangers 🇬🇧
@@ -2835,7 +4013,7 @@ DESCRIPTION:Басталуы: 16:00 (Europe/Madrid) · Шотландия
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20240224-rangers-heart-of-midlothian@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20240224T150000Z
 DTEND:20240224T164500Z
 SUMMARY:Rangers 5-0 Heart of Midlothian
@@ -2844,7 +4022,7 @@ LOCATION:Ibrox Stadium\, Glasgow
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20240228-heart-of-midlothian-hibernian-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20240228
 DTEND;VALUE=DATE:20240229
 SUMMARY:HEARTS | Премьершип | Т28 | 🏟️ | Hibernian 🇬🇧
@@ -2853,7 +4031,7 @@ DESCRIPTION:Басталуы: 20:45 (Europe/Madrid) · Шотландия
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20240228-heart-of-midlothian-hibernian@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20240228T194500Z
 DTEND:20240228T213000Z
 SUMMARY:Heart of Midlothian 1-1 Hibernian
@@ -2862,7 +4040,7 @@ LOCATION:Tynecastle Park\, Edinburgh
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20240303-heart-of-midlothian-celtic-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20240303
 DTEND;VALUE=DATE:20240304
 SUMMARY:HEARTS | Премьершип | Т29 | 🏟️ | Celtic 🇬🇧
@@ -2871,7 +4049,7 @@ DESCRIPTION:Басталуы: 13:00 (Europe/Madrid) · Шотландия
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20240303-heart-of-midlothian-celtic@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20240303T120000Z
 DTEND:20240303T134500Z
 SUMMARY:Heart of Midlothian 2-0 Celtic
@@ -2880,7 +4058,7 @@ LOCATION:Tynecastle Park\, Edinburgh
 END:VEVENT
 BEGIN:VEVENT
 UID:scottishcup-20240311-greenock-morton-heart-of-midlothian-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20240311
 DTEND;VALUE=DATE:20240312
 SUMMARY:HEARTS | Шотландия кубогы | Ширек финалд
@@ -2890,7 +4068,7 @@ DESCRIPTION:Басталуы: 20:45 (Europe/Madrid) · Шотландия
 END:VEVENT
 BEGIN:VEVENT
 UID:scottishcup-20240311-greenock-morton-heart-of-midlothian@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20240311T194500Z
 DTEND:20240311T213000Z
 SUMMARY:Greenock Morton 0-1 Heart of Midlothian
@@ -2899,7 +4077,7 @@ LOCATION:Cappielow\, Greenock
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20240316-ross-county-fc-heart-of-midlothian-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20240316
 DTEND;VALUE=DATE:20240317
 SUMMARY:HEARTS | Премьершип | Т30 | ✈️ | Ross County FC 🇬
@@ -2909,7 +4087,7 @@ DESCRIPTION:Басталуы: 16:00 (Europe/Madrid) · Шотландия
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20240316-ross-county-fc-heart-of-midlothian@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20240316T150000Z
 DTEND:20240316T164500Z
 SUMMARY:Ross County FC 2-1 Heart of Midlothian
@@ -2917,7 +4095,7 @@ DESCRIPTION:Шотландия Премьершипі
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20240330-heart-of-midlothian-kilmarnock-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20240330
 DTEND;VALUE=DATE:20240331
 SUMMARY:HEARTS | Премьершип | Т31 | 🏟️ | Kilmarnock 🇬
@@ -2927,7 +4105,7 @@ DESCRIPTION:Басталуы: 16:00 (Europe/Madrid) · Шотландия
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20240330-heart-of-midlothian-kilmarnock@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20240330T150000Z
 DTEND:20240330T164500Z
 SUMMARY:Heart of Midlothian 1-1 Kilmarnock
@@ -2936,7 +4114,7 @@ LOCATION:Tynecastle Park\, Edinburgh
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20240406-st-mirren-heart-of-midlothian-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20240406
 DTEND;VALUE=DATE:20240407
 SUMMARY:HEARTS | Премьершип | Т32 | ✈️ | St Mirren 🇬🇧
@@ -2945,7 +4123,7 @@ DESCRIPTION:Басталуы: 16:00 (Europe/Madrid) · Шотландия
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20240406-st-mirren-heart-of-midlothian@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20240406T140000Z
 DTEND:20240406T154500Z
 SUMMARY:St Mirren 1-2 Heart of Midlothian
@@ -2954,7 +4132,7 @@ LOCATION:St. Mirren Park\, Renfrewshire
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20240413-heart-of-midlothian-livingston-fc-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20240413
 DTEND;VALUE=DATE:20240414
 SUMMARY:HEARTS | Премьершип | Т33 | 🏟️ | Livingston FC 🇬
@@ -2964,7 +4142,7 @@ DESCRIPTION:Басталуы: 16:00 (Europe/Madrid) · Шотландия
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20240413-heart-of-midlothian-livingston-fc@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20240413T140000Z
 DTEND:20240413T154500Z
 SUMMARY:Heart of Midlothian 4-2 Livingston FC
@@ -2973,7 +4151,7 @@ LOCATION:Tynecastle Park\, Edinburgh
 END:VEVENT
 BEGIN:VEVENT
 UID:scottishcup-20240421-rangers-heart-of-midlothian-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20240421
 DTEND;VALUE=DATE:20240422
 SUMMARY:HEARTS | Шотландия кубогы | Жартылай фин
@@ -2983,7 +4161,7 @@ DESCRIPTION:Басталуы: 16:00 (Europe/Madrid) · Шотландия
 END:VEVENT
 BEGIN:VEVENT
 UID:scottishcup-20240421-rangers-heart-of-midlothian@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20240421T140000Z
 DTEND:20240421T154500Z
 SUMMARY:Rangers 2-0 Heart of Midlothian
@@ -2992,7 +4170,7 @@ LOCATION:Hampden Park\, Glasgow
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20240427-kilmarnock-heart-of-midlothian-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20240427
 DTEND;VALUE=DATE:20240428
 SUMMARY:HEARTS | Премьершип | Т34 | ✈️ | Kilmarnock 🇬🇧
@@ -3001,7 +4179,7 @@ DESCRIPTION:Басталуы: 16:00 (Europe/Madrid) · Шотландия
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20240427-kilmarnock-heart-of-midlothian@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20240427T140000Z
 DTEND:20240427T154500Z
 SUMMARY:Kilmarnock 0-0 Heart of Midlothian
@@ -3010,7 +4188,7 @@ LOCATION:Rugby Park\, Kilmarnock
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20240504-celtic-heart-of-midlothian-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20240504
 DTEND;VALUE=DATE:20240505
 SUMMARY:HEARTS | Премьершип | Т35 | ✈️ | Celtic 🇬🇧
@@ -3019,7 +4197,7 @@ DESCRIPTION:Басталуы: 16:00 (Europe/Madrid) · Шотландия
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20240504-celtic-heart-of-midlothian@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20240504T140000Z
 DTEND:20240504T154500Z
 SUMMARY:Celtic 3-0 Heart of Midlothian
@@ -3028,7 +4206,7 @@ LOCATION:Celtic Park\, Glasgow
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20240511-heart-of-midlothian-dundee-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20240511
 DTEND;VALUE=DATE:20240512
 SUMMARY:HEARTS | Премьершип | Т36 | 🏟️ | Dundee 🇬🇧
@@ -3037,7 +4215,7 @@ DESCRIPTION:Басталуы: 16:00 (Europe/Madrid) · Шотландия
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20240511-heart-of-midlothian-dundee@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20240511T140000Z
 DTEND:20240511T154500Z
 SUMMARY:Heart of Midlothian 3-0 Dundee
@@ -3046,7 +4224,7 @@ LOCATION:Tynecastle Park\, Edinburgh
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20240515-st-mirren-heart-of-midlothian-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20240515
 DTEND;VALUE=DATE:20240516
 SUMMARY:HEARTS | Премьершип | Т37 | ✈️ | St Mirren 🇬🇧
@@ -3055,7 +4233,7 @@ DESCRIPTION:Басталуы: 20:45 (Europe/Madrid) · Шотландия
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20240515-st-mirren-heart-of-midlothian@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20240515T184500Z
 DTEND:20240515T203000Z
 SUMMARY:St Mirren 2-2 Heart of Midlothian
@@ -3064,7 +4242,7 @@ LOCATION:St. Mirren Park\, Renfrewshire
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20240518-heart-of-midlothian-rangers-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20240518
 DTEND;VALUE=DATE:20240519
 SUMMARY:HEARTS | Премьершип | Т38 | 🏟️ | Rangers 🇬🇧
@@ -3073,7 +4251,7 @@ DESCRIPTION:Басталуы: 13:30 (Europe/Madrid) · Шотландия
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20240518-heart-of-midlothian-rangers@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20240518T113000Z
 DTEND:20240518T131500Z
 SUMMARY:Heart of Midlothian 3-3 Rangers
@@ -3082,7 +4260,7 @@ LOCATION:Tynecastle Park\, Edinburgh
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20240803-heart-of-midlothian-rangers-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20240803
 DTEND;VALUE=DATE:20240804
 SUMMARY:HEARTS | Премьершип | Т1 | 🏟️ | Rangers 🇬🇧
@@ -3091,7 +4269,7 @@ DESCRIPTION:Басталуы: 13:30 (Europe/Madrid) · Шотландия
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20240803-heart-of-midlothian-rangers@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20240803T113000Z
 DTEND:20240803T131500Z
 SUMMARY:Heart of Midlothian 0-0 Rangers
@@ -3100,7 +4278,7 @@ LOCATION:Tynecastle Park\, Edinburgh
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20240810-dundee-heart-of-midlothian-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20240810
 DTEND;VALUE=DATE:20240811
 SUMMARY:HEARTS | Премьершип | Т2 | ✈️ | Dundee 🇬🇧
@@ -3109,7 +4287,7 @@ DESCRIPTION:Басталуы: 18:30 (Europe/Madrid) · Шотландия
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20240810-dundee-heart-of-midlothian@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20240810T163000Z
 DTEND:20240810T181500Z
 SUMMARY:Dundee 3-1 Heart of Midlothian
@@ -3118,7 +4296,7 @@ LOCATION:Tannadice Park
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20240825-motherwell-heart-of-midlothian-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20240825
 DTEND;VALUE=DATE:20240826
 SUMMARY:HEARTS | Премьершип | Т3 | ✈️ | Motherwell 🇬🇧
@@ -3127,7 +4305,7 @@ DESCRIPTION:Басталуы: 16:00 (Europe/Madrid) · Шотландия
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20240825-motherwell-heart-of-midlothian@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20240825T140000Z
 DTEND:20240825T154500Z
 SUMMARY:Motherwell 3-1 Heart of Midlothian
@@ -3136,7 +4314,7 @@ LOCATION:Fir Park\, Motherwell
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20240901-heart-of-midlothian-dundee-united-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20240901
 DTEND;VALUE=DATE:20240902
 SUMMARY:HEARTS | Премьершип | Т4 | 🏟️ | Dundee United 🇬
@@ -3146,7 +4324,7 @@ DESCRIPTION:Басталуы: 16:00 (Europe/Madrid) · Шотландия
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20240901-heart-of-midlothian-dundee-united@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20240901T140000Z
 DTEND:20240901T154500Z
 SUMMARY:Heart of Midlothian 0-1 Dundee United
@@ -3155,7 +4333,7 @@ LOCATION:Tynecastle Park\, Edinburgh
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20240914-celtic-heart-of-midlothian-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20240914
 DTEND;VALUE=DATE:20240915
 SUMMARY:HEARTS | Премьершип | Т5 | ✈️ | Celtic 🇬🇧
@@ -3164,7 +4342,7 @@ DESCRIPTION:Басталуы: 16:00 (Europe/Madrid) · Шотландия
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20240914-celtic-heart-of-midlothian@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20240914T140000Z
 DTEND:20240914T154500Z
 SUMMARY:Celtic 2-0 Heart of Midlothian
@@ -3173,7 +4351,7 @@ LOCATION:Celtic Park\, Glasgow
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20240921-st-mirren-heart-of-midlothian-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20240921
 DTEND;VALUE=DATE:20240922
 SUMMARY:HEARTS | Премьершип | Т15 | ✈️ | St Mirren 🇬🇧
@@ -3182,7 +4360,7 @@ DESCRIPTION:Басталуы: 16:00 (Europe/Madrid) · Шотландия
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20240921-st-mirren-heart-of-midlothian@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20240921T140000Z
 DTEND:20240921T154500Z
 SUMMARY:St Mirren 2-1 Heart of Midlothian
@@ -3191,7 +4369,7 @@ LOCATION:St. Mirren Park\, Renfrewshire
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20240928-heart-of-midlothian-ross-county-fc-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20240928
 DTEND;VALUE=DATE:20240929
 SUMMARY:HEARTS | Премьершип | Т6 | 🏟️ | Ross County FC 🇬
@@ -3201,7 +4379,7 @@ DESCRIPTION:Басталуы: 16:00 (Europe/Madrid) · Шотландия
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20240928-heart-of-midlothian-ross-county-fc@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20240928T140000Z
 DTEND:20240928T154500Z
 SUMMARY:Heart of Midlothian 1-1 Ross County FC
@@ -3210,7 +4388,7 @@ LOCATION:Tynecastle Park\, Edinburgh
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20241003-dinamo-minsk-heart-of-midlothian-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20241003
 DTEND;VALUE=DATE:20241004
 SUMMARY:HEARTS | Конференция лигасы | Т1 | ✈️ | Dinam
@@ -3220,7 +4398,7 @@ DESCRIPTION:Басталуы: 18:45 (Europe/Madrid) · УЕФА Конфе
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20241003-dinamo-minsk-heart-of-midlothian@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20241003T164500Z
 DTEND:20241003T183000Z
 SUMMARY:Dinamo Minsk 1-2 Heart of Midlothian
@@ -3228,7 +4406,7 @@ DESCRIPTION:УЕФА Конференция лигасы
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20241006-aberdeen-heart-of-midlothian-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20241006
 DTEND;VALUE=DATE:20241007
 SUMMARY:HEARTS | Премьершип | Т7 | ✈️ | Aberdeen 🇬🇧
@@ -3237,7 +4415,7 @@ DESCRIPTION:Басталуы: 16:00 (Europe/Madrid) · Шотландия
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20241006-aberdeen-heart-of-midlothian@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20241006T140000Z
 DTEND:20241006T154500Z
 SUMMARY:Aberdeen 3-2 Heart of Midlothian
@@ -3246,7 +4424,7 @@ LOCATION:Pittodrie Stadium\, Aberdeen
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20241019-heart-of-midlothian-st-mirren-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20241019
 DTEND;VALUE=DATE:20241020
 SUMMARY:HEARTS | Премьершип | Т8 | 🏟️ | St Mirren 🇬🇧
@@ -3255,7 +4433,7 @@ DESCRIPTION:Басталуы: 16:00 (Europe/Madrid) · Шотландия
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20241019-heart-of-midlothian-st-mirren@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20241019T140000Z
 DTEND:20241019T154500Z
 SUMMARY:Heart of Midlothian 4-0 St Mirren
@@ -3264,7 +4442,7 @@ LOCATION:Tynecastle Park\, Edinburgh
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20241024-heart-of-midlothian-omonia-nicosia-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20241024
 DTEND;VALUE=DATE:20241025
 SUMMARY:HEARTS | Конференция лигасы | Т2 | 🏟️ | Omon
@@ -3274,7 +4452,7 @@ DESCRIPTION:Басталуы: 18:45 (Europe/Madrid) · УЕФА Конфе
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20241024-heart-of-midlothian-omonia-nicosia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20241024T164500Z
 DTEND:20241024T183000Z
 SUMMARY:Heart of Midlothian 2-0 Omonia Nicosia
@@ -3283,7 +4461,7 @@ LOCATION:Tynecastle Park\, Edinburgh
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20241027-hibernian-heart-of-midlothian-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20241027
 DTEND;VALUE=DATE:20241028
 SUMMARY:HEARTS | Премьершип | Т9 | ✈️ | Hibernian 🇬🇧
@@ -3292,7 +4470,7 @@ DESCRIPTION:Басталуы: 13:00 (Europe/Madrid) · Шотландия
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20241027-hibernian-heart-of-midlothian@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20241027T120000Z
 DTEND:20241027T134500Z
 SUMMARY:Hibernian 1-1 Heart of Midlothian
@@ -3301,7 +4479,7 @@ LOCATION:Easter Road\, Edinburgh
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20241030-heart-of-midlothian-kilmarnock-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20241030
 DTEND;VALUE=DATE:20241031
 SUMMARY:HEARTS | Премьершип | Т10 | 🏟️ | Kilmarnock 🇬
@@ -3311,7 +4489,7 @@ DESCRIPTION:Басталуы: 20:45 (Europe/Madrid) · Шотландия
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20241030-heart-of-midlothian-kilmarnock@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20241030T194500Z
 DTEND:20241030T213000Z
 SUMMARY:Heart of Midlothian 1-2 Kilmarnock
@@ -3320,7 +4498,7 @@ LOCATION:Tynecastle Park\, Edinburgh
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20241102-st-johnstone-heart-of-midlothian-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20241102
 DTEND;VALUE=DATE:20241103
 SUMMARY:HEARTS | Премьершип | Т11 | ✈️ | St Johnstone 🇬
@@ -3330,7 +4508,7 @@ DESCRIPTION:Басталуы: 16:00 (Europe/Madrid) · Шотландия
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20241102-st-johnstone-heart-of-midlothian@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20241102T150000Z
 DTEND:20241102T164500Z
 SUMMARY:St Johnstone 1-2 Heart of Midlothian
@@ -3339,7 +4517,7 @@ LOCATION:McDiarmid Park\, Perth and Kinross
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20241107-heart-of-midlothian-1-fc-heidenheim-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20241107
 DTEND;VALUE=DATE:20241108
 SUMMARY:HEARTS | Конференция лигасы | Т3 | 🏟️ | 1. F
@@ -3349,7 +4527,7 @@ DESCRIPTION:Басталуы: 21:00 (Europe/Madrid) · УЕФА Конфе
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20241107-heart-of-midlothian-1-fc-heidenheim@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20241107T200000Z
 DTEND:20241107T214500Z
 SUMMARY:Heart of Midlothian 0-2 1. FC Heidenheim
@@ -3358,7 +4536,7 @@ LOCATION:Tynecastle Park\, Edinburgh
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20241110-rangers-heart-of-midlothian-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20241110
 DTEND;VALUE=DATE:20241111
 SUMMARY:HEARTS | Премьершип | Т12 | ✈️ | Rangers 🇬🇧
@@ -3367,7 +4545,7 @@ DESCRIPTION:Басталуы: 18:00 (Europe/Madrid) · Шотландия
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20241110-rangers-heart-of-midlothian@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20241110T170000Z
 DTEND:20241110T184500Z
 SUMMARY:Rangers 1-0 Heart of Midlothian
@@ -3376,7 +4554,7 @@ LOCATION:Ibrox Stadium\, Glasgow
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20241123-heart-of-midlothian-celtic-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20241123
 DTEND;VALUE=DATE:20241124
 SUMMARY:HEARTS | Премьершип | Т13 | 🏟️ | Celtic 🇬🇧
@@ -3385,7 +4563,7 @@ DESCRIPTION:Басталуы: 20:45 (Europe/Madrid) · Шотландия
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20241123-heart-of-midlothian-celtic@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20241123T194500Z
 DTEND:20241123T213000Z
 SUMMARY:Heart of Midlothian 1-4 Celtic
@@ -3394,7 +4572,7 @@ LOCATION:Tynecastle Park\, Edinburgh
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20241128-cercle-brugge-heart-of-midlothian-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20241128
 DTEND;VALUE=DATE:20241129
 SUMMARY:HEARTS | Конференция лигасы | Т4 | ✈️ | Cercl
@@ -3404,7 +4582,7 @@ DESCRIPTION:Басталуы: 18:45 (Europe/Madrid) · УЕФА Конфе
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20241128-cercle-brugge-heart-of-midlothian@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20241128T174500Z
 DTEND:20241128T193000Z
 SUMMARY:Cercle Brugge 2-0 Heart of Midlothian
@@ -3412,7 +4590,7 @@ DESCRIPTION:УЕФА Конференция лигасы
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20241201-heart-of-midlothian-aberdeen-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20241201
 DTEND;VALUE=DATE:20241202
 SUMMARY:HEARTS | Премьершип | Т14 | 🏟️ | Aberdeen 🇬🇧
@@ -3421,7 +4599,7 @@ DESCRIPTION:Басталуы: 16:00 (Europe/Madrid) · Шотландия
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20241201-heart-of-midlothian-aberdeen@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20241201T150000Z
 DTEND:20241201T164500Z
 SUMMARY:Heart of Midlothian 1-1 Aberdeen
@@ -3430,7 +4608,7 @@ LOCATION:Tynecastle Park\, Edinburgh
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20241207-heart-of-midlothian-dundee-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20241207
 DTEND;VALUE=DATE:20241208
 SUMMARY:HEARTS | Премьершип | Т16 | 🏟️ | Dundee 🇬🇧
@@ -3439,7 +4617,7 @@ DESCRIPTION:Басталуы: 16:00 (Europe/Madrid) · Шотландия
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20241207-heart-of-midlothian-dundee@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20241207T150000Z
 DTEND:20241207T164500Z
 SUMMARY:Heart of Midlothian 2-0 Dundee
@@ -3448,7 +4626,7 @@ LOCATION:Tynecastle Park\, Edinburgh
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20241212-fc-kopenhagen-heart-of-midlothian-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20241212
 DTEND;VALUE=DATE:20241213
 SUMMARY:HEARTS | Конференция лигасы | Т5 | ✈️ | FC Ko
@@ -3458,7 +4636,7 @@ DESCRIPTION:Басталуы: 18:45 (Europe/Madrid) · УЕФА Конфе
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20241212-fc-kopenhagen-heart-of-midlothian@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20241212T174500Z
 DTEND:20241212T193000Z
 SUMMARY:FC Kopenhagen 2-0 Heart of Midlothian
@@ -3467,7 +4645,7 @@ LOCATION:Parken Stadium\, Copenhagen
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20241215-kilmarnock-heart-of-midlothian-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20241215
 DTEND;VALUE=DATE:20241216
 SUMMARY:HEARTS | Премьершип | Т17 | ✈️ | Kilmarnock 🇬🇧
@@ -3476,7 +4654,7 @@ DESCRIPTION:Басталуы: 16:00 (Europe/Madrid) · Шотландия
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20241215-kilmarnock-heart-of-midlothian@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20241215T150000Z
 DTEND:20241215T164500Z
 SUMMARY:Kilmarnock 1-0 Heart of Midlothian
@@ -3485,7 +4663,7 @@ LOCATION:Rugby Park\, Kilmarnock
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20241219-heart-of-midlothian-petrocub-hincesti-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20241219
 DTEND;VALUE=DATE:20241220
 SUMMARY:HEARTS | Конференция лигасы | Т6 | 🏟️ | Petr
@@ -3495,7 +4673,7 @@ DESCRIPTION:Басталуы: 21:00 (Europe/Madrid) · УЕФА Конфе
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20241219-heart-of-midlothian-petrocub-hincesti@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20241219T200000Z
 DTEND:20241219T214500Z
 SUMMARY:Heart of Midlothian 2-2 Petrocub Hîncești
@@ -3504,7 +4682,7 @@ LOCATION:Tynecastle Park\, Edinburgh
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20241222-heart-of-midlothian-st-johnstone-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20241222
 DTEND;VALUE=DATE:20241223
 SUMMARY:HEARTS | Премьершип | Т18 | 🏟️ | St Johnstone 🇬
@@ -3514,7 +4692,7 @@ DESCRIPTION:Басталуы: 16:00 (Europe/Madrid) · Шотландия
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20241222-heart-of-midlothian-st-johnstone@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20241222T150000Z
 DTEND:20241222T164500Z
 SUMMARY:Heart of Midlothian 2-1 St Johnstone
@@ -3523,7 +4701,7 @@ LOCATION:Tynecastle Park\, Edinburgh
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20241226-heart-of-midlothian-hibernian-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20241226
 DTEND;VALUE=DATE:20241227
 SUMMARY:HEARTS | Премьершип | Т19 | 🏟️ | Hibernian 🇬🇧
@@ -3532,7 +4710,7 @@ DESCRIPTION:Басталуы: 13:30 (Europe/Madrid) · Шотландия
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20241226-heart-of-midlothian-hibernian@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20241226T123000Z
 DTEND:20241226T141500Z
 SUMMARY:Heart of Midlothian 1-2 Hibernian
@@ -3541,7 +4719,7 @@ LOCATION:Tynecastle Park\, Edinburgh
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20241229-ross-county-fc-heart-of-midlothian-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20241229
 DTEND;VALUE=DATE:20241230
 SUMMARY:HEARTS | Премьершип | Т20 | ✈️ | Ross County FC 🇬
@@ -3551,7 +4729,7 @@ DESCRIPTION:Басталуы: 16:00 (Europe/Madrid) · Шотландия
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20241229-ross-county-fc-heart-of-midlothian@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20241229T150000Z
 DTEND:20241229T164500Z
 SUMMARY:Ross County FC 2-2 Heart of Midlothian
@@ -3559,7 +4737,7 @@ DESCRIPTION:Шотландия Премьершипі
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20250102-heart-of-midlothian-motherwell-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20250102
 DTEND;VALUE=DATE:20250103
 SUMMARY:HEARTS | Премьершип | Т21 | 🏟️ | Motherwell 🇬
@@ -3569,7 +4747,7 @@ DESCRIPTION:Басталуы: 16:00 (Europe/Madrid) · Шотландия
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20250102-heart-of-midlothian-motherwell@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20250102T150000Z
 DTEND:20250102T164500Z
 SUMMARY:Heart of Midlothian 1-0 Motherwell
@@ -3578,7 +4756,7 @@ LOCATION:Tynecastle Park\, Edinburgh
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20250105-dundee-united-heart-of-midlothian-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20250105
 DTEND;VALUE=DATE:20250106
 SUMMARY:HEARTS | Премьершип | Т22 | ✈️ | Dundee United 🇬
@@ -3588,7 +4766,7 @@ DESCRIPTION:Басталуы: 16:00 (Europe/Madrid) · Шотландия
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20250105-dundee-united-heart-of-midlothian@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20250105T150000Z
 DTEND:20250105T164500Z
 SUMMARY:Dundee United 0-1 Heart of Midlothian
@@ -3597,7 +4775,7 @@ LOCATION:Tannadice Park\, Dundee
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20250112-aberdeen-heart-of-midlothian-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20250112
 DTEND;VALUE=DATE:20250113
 SUMMARY:HEARTS | Премьершип | Т23 | ✈️ | Aberdeen 🇬🇧
@@ -3606,7 +4784,7 @@ DESCRIPTION:Басталуы: 16:00 (Europe/Madrid) · Шотландия
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20250112-aberdeen-heart-of-midlothian@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20250112T150000Z
 DTEND:20250112T164500Z
 SUMMARY:Aberdeen 0-0 Heart of Midlothian
@@ -3615,7 +4793,7 @@ LOCATION:Pittodrie Stadium\, Aberdeen
 END:VEVENT
 BEGIN:VEVENT
 UID:scottishcup-20250117-brechin-city-heart-of-midlothian-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20250117
 DTEND;VALUE=DATE:20250118
 SUMMARY:HEARTS | Шотландия кубогы | Төртінші кез
@@ -3625,7 +4803,7 @@ DESCRIPTION:Басталуы: 20:45 (Europe/Madrid) · Шотландия
 END:VEVENT
 BEGIN:VEVENT
 UID:scottishcup-20250117-brechin-city-heart-of-midlothian@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20250117T194500Z
 DTEND:20250117T213000Z
 SUMMARY:Brechin City 1-4 Heart of Midlothian
@@ -3634,7 +4812,7 @@ LOCATION:Glebe Park\, Brechin
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20250125-heart-of-midlothian-kilmarnock-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20250125
 DTEND;VALUE=DATE:20250126
 SUMMARY:HEARTS | Премьершип | Т24 | 🏟️ | Kilmarnock 🇬
@@ -3644,7 +4822,7 @@ DESCRIPTION:Басталуы: 16:00 (Europe/Madrid) · Шотландия
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20250125-heart-of-midlothian-kilmarnock@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20250125T150000Z
 DTEND:20250125T164500Z
 SUMMARY:Heart of Midlothian 3-2 Kilmarnock
@@ -3653,7 +4831,7 @@ LOCATION:Tynecastle Park\, Edinburgh
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20250201-dundee-heart-of-midlothian-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20250201
 DTEND;VALUE=DATE:20250202
 SUMMARY:HEARTS | Премьершип | Т25 | ✈️ | Dundee 🇬🇧
@@ -3662,7 +4840,7 @@ DESCRIPTION:Басталуы: 16:00 (Europe/Madrid) · Шотландия
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20250201-dundee-heart-of-midlothian@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20250201T150000Z
 DTEND:20250201T164500Z
 SUMMARY:Dundee 0-6 Heart of Midlothian
@@ -3671,7 +4849,7 @@ LOCATION:Tannadice Park
 END:VEVENT
 BEGIN:VEVENT
 UID:scottishcup-20250210-st-mirren-heart-of-midlothian-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20250210
 DTEND;VALUE=DATE:20250211
 SUMMARY:HEARTS | Шотландия кубогы | Бесінші кезе
@@ -3681,7 +4859,7 @@ DESCRIPTION:Басталуы: 20:45 (Europe/Madrid) · Шотландия
 END:VEVENT
 BEGIN:VEVENT
 UID:scottishcup-20250210-st-mirren-heart-of-midlothian@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20250210T194500Z
 DTEND:20250210T213000Z
 SUMMARY:St Mirren 1-1 Heart of Midlothian
@@ -3691,7 +4869,7 @@ LOCATION:St Mirren Park\, Paisley
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20250216-heart-of-midlothian-rangers-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20250216
 DTEND;VALUE=DATE:20250217
 SUMMARY:HEARTS | Премьершип | Т26 | 🏟️ | Rangers 🇬🇧
@@ -3700,7 +4878,7 @@ DESCRIPTION:Басталуы: 13:00 (Europe/Madrid) · Шотландия
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20250216-heart-of-midlothian-rangers@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20250216T120000Z
 DTEND:20250216T134500Z
 SUMMARY:Heart of Midlothian 1-3 Rangers
@@ -3709,7 +4887,7 @@ LOCATION:Tynecastle Park\, Edinburgh
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20250223-st-johnstone-heart-of-midlothian-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20250223
 DTEND;VALUE=DATE:20250224
 SUMMARY:HEARTS | Премьершип | Т27 | ✈️ | St Johnstone 🇬
@@ -3719,7 +4897,7 @@ DESCRIPTION:Басталуы: 13:00 (Europe/Madrid) · Шотландия
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20250223-st-johnstone-heart-of-midlothian@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20250223T120000Z
 DTEND:20250223T134500Z
 SUMMARY:St Johnstone 1-2 Heart of Midlothian
@@ -3728,7 +4906,7 @@ LOCATION:McDiarmid Park\, Perth and Kinross
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20250226-heart-of-midlothian-st-mirren-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20250226
 DTEND;VALUE=DATE:20250227
 SUMMARY:HEARTS | Премьершип | Т28 | 🏟️ | St Mirren 🇬🇧
@@ -3737,7 +4915,7 @@ DESCRIPTION:Басталуы: 20:45 (Europe/Madrid) · Шотландия
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20250226-heart-of-midlothian-st-mirren@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20250226T194500Z
 DTEND:20250226T213000Z
 SUMMARY:Heart of Midlothian 3-1 St Mirren
@@ -3746,7 +4924,7 @@ LOCATION:Tynecastle Park\, Edinburgh
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20250302-hibernian-heart-of-midlothian-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20250302
 DTEND;VALUE=DATE:20250303
 SUMMARY:HEARTS | Премьершип | Т29 | ✈️ | Hibernian 🇬🇧
@@ -3755,7 +4933,7 @@ DESCRIPTION:Басталуы: 13:30 (Europe/Madrid) · Шотландия
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20250302-hibernian-heart-of-midlothian@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20250302T123000Z
 DTEND:20250302T141500Z
 SUMMARY:Hibernian 2-1 Heart of Midlothian
@@ -3764,7 +4942,7 @@ LOCATION:Easter Road\, Edinburgh
 END:VEVENT
 BEGIN:VEVENT
 UID:scottishcup-20250307-heart-of-midlothian-dundee-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20250307
 DTEND;VALUE=DATE:20250308
 SUMMARY:HEARTS | Шотландия кубогы | Ширек финалд
@@ -3774,7 +4952,7 @@ DESCRIPTION:Басталуы: 20:45 (Europe/Madrid) · Шотландия
 END:VEVENT
 BEGIN:VEVENT
 UID:scottishcup-20250307-heart-of-midlothian-dundee@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20250307T194500Z
 DTEND:20250307T213000Z
 SUMMARY:Heart of Midlothian 3-1 Dundee
@@ -3783,7 +4961,7 @@ LOCATION:Tynecastle Park\, Edinburgh
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20250315-heart-of-midlothian-ross-county-fc-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20250315
 DTEND;VALUE=DATE:20250316
 SUMMARY:HEARTS | Премьершип | Т30 | 🏟️ | Ross County FC 
@@ -3793,7 +4971,7 @@ DESCRIPTION:Басталуы: 16:00 (Europe/Madrid) · Шотландия
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20250315-heart-of-midlothian-ross-county-fc@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20250315T150000Z
 DTEND:20250315T164500Z
 SUMMARY:Heart of Midlothian 2-0 Ross County FC
@@ -3802,7 +4980,7 @@ LOCATION:Tynecastle Park\, Edinburgh
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20250329-celtic-heart-of-midlothian-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20250329
 DTEND;VALUE=DATE:20250330
 SUMMARY:HEARTS | Премьершип | Т31 | ✈️ | Celtic 🇬🇧
@@ -3811,7 +4989,7 @@ DESCRIPTION:Басталуы: 16:00 (Europe/Madrid) · Шотландия
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20250329-celtic-heart-of-midlothian@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20250329T150000Z
 DTEND:20250329T164500Z
 SUMMARY:Celtic 3-0 Heart of Midlothian
@@ -3820,7 +4998,7 @@ LOCATION:Celtic Park\, Glasgow
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20250406-heart-of-midlothian-dundee-united-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20250406
 DTEND;VALUE=DATE:20250407
 SUMMARY:HEARTS | Премьершип | Т32 | 🏟️ | Dundee United 🇬
@@ -3830,7 +5008,7 @@ DESCRIPTION:Басталуы: 15:30 (Europe/Madrid) · Шотландия
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20250406-heart-of-midlothian-dundee-united@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20250406T133000Z
 DTEND:20250406T151500Z
 SUMMARY:Heart of Midlothian 0-1 Dundee United
@@ -3839,7 +5017,7 @@ LOCATION:Tynecastle Park\, Edinburgh
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20250412-motherwell-heart-of-midlothian-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20250412
 DTEND;VALUE=DATE:20250413
 SUMMARY:HEARTS | Премьершип | Т33 | ✈️ | Motherwell 🇬🇧
@@ -3848,7 +5026,7 @@ DESCRIPTION:Басталуы: 16:00 (Europe/Madrid) · Шотландия
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20250412-motherwell-heart-of-midlothian@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20250412T140000Z
 DTEND:20250412T154500Z
 SUMMARY:Motherwell 0-0 Heart of Midlothian
@@ -3857,7 +5035,7 @@ LOCATION:Fir Park\, Motherwell
 END:VEVENT
 BEGIN:VEVENT
 UID:scottishcup-20250419-heart-of-midlothian-aberdeen-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20250419
 DTEND;VALUE=DATE:20250420
 SUMMARY:HEARTS | Шотландия кубогы | Жартылай фин
@@ -3867,7 +5045,7 @@ DESCRIPTION:Басталуы: 13:30 (Europe/Madrid) · Шотландия
 END:VEVENT
 BEGIN:VEVENT
 UID:scottishcup-20250419-heart-of-midlothian-aberdeen@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20250419T113000Z
 DTEND:20250419T131500Z
 SUMMARY:Heart of Midlothian 1-2 Aberdeen
@@ -3876,7 +5054,7 @@ LOCATION:Hampden Park\, Glasgow
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20250426-heart-of-midlothian-dundee-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20250426
 DTEND;VALUE=DATE:20250427
 SUMMARY:HEARTS | Премьершип | Т34 | 🏟️ | Dundee 🇬🇧
@@ -3885,7 +5063,7 @@ DESCRIPTION:Басталуы: 16:00 (Europe/Madrid) · Шотландия
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20250426-heart-of-midlothian-dundee@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20250426T140000Z
 DTEND:20250426T154500Z
 SUMMARY:Heart of Midlothian 0-1 Dundee
@@ -3894,7 +5072,7 @@ LOCATION:Tynecastle Park\, Edinburgh
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20250503-ross-county-fc-heart-of-midlothian-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20250503
 DTEND;VALUE=DATE:20250504
 SUMMARY:HEARTS | Премьершип | Т35 | ✈️ | Ross County FC 🇬
@@ -3904,7 +5082,7 @@ DESCRIPTION:Басталуы: 16:00 (Europe/Madrid) · Шотландия
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20250503-ross-county-fc-heart-of-midlothian@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20250503T140000Z
 DTEND:20250503T154500Z
 SUMMARY:Ross County FC 1-3 Heart of Midlothian
@@ -3912,7 +5090,7 @@ DESCRIPTION:Шотландия Премьершипі
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20250510-heart-of-midlothian-motherwell-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20250510
 DTEND;VALUE=DATE:20250511
 SUMMARY:HEARTS | Премьершип | Т36 | 🏟️ | Motherwell 🇬
@@ -3922,7 +5100,7 @@ DESCRIPTION:Басталуы: 16:00 (Europe/Madrid) · Шотландия
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20250510-heart-of-midlothian-motherwell@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20250510T140000Z
 DTEND:20250510T154500Z
 SUMMARY:Heart of Midlothian 3-0 Motherwell
@@ -3931,7 +5109,7 @@ LOCATION:Tynecastle Park\, Edinburgh
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20250514-heart-of-midlothian-st-johnstone-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20250514
 DTEND;VALUE=DATE:20250515
 SUMMARY:HEARTS | Премьершип | Т37 | 🏟️ | St Johnstone 🇬
@@ -3941,7 +5119,7 @@ DESCRIPTION:Басталуы: 20:45 (Europe/Madrid) · Шотландия
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20250514-heart-of-midlothian-st-johnstone@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20250514T184500Z
 DTEND:20250514T203000Z
 SUMMARY:Heart of Midlothian 2-1 St Johnstone
@@ -3950,7 +5128,7 @@ LOCATION:Tynecastle Park\, Edinburgh
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20250518-kilmarnock-heart-of-midlothian-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20250518
 DTEND;VALUE=DATE:20250519
 SUMMARY:HEARTS | Премьершип | Т38 | ✈️ | Kilmarnock 🇬🇧
@@ -3959,7 +5137,7 @@ DESCRIPTION:Басталуы: 16:00 (Europe/Madrid) · Шотландия
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20250518-kilmarnock-heart-of-midlothian@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20250518T140000Z
 DTEND:20250518T154500Z
 SUMMARY:Kilmarnock 0-1 Heart of Midlothian
@@ -3968,7 +5146,7 @@ LOCATION:Rugby Park\, Kilmarnock
 END:VEVENT
 BEGIN:VEVENT
 UID:scottishcup-20260117-heart-of-midlothian-falkirk-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20260117
 DTEND;VALUE=DATE:20260118
 SUMMARY:HEARTS | Шотландия кубогы | Төртінші кез
@@ -3978,7 +5156,7 @@ DESCRIPTION:Басталуы: 21:00 (Europe/Madrid) · Шотландия
 END:VEVENT
 BEGIN:VEVENT
 UID:scottishcup-20260117-heart-of-midlothian-falkirk@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20260117T200000Z
 DTEND:20260117T214500Z
 SUMMARY:Heart of Midlothian 1-1 Falkirk
@@ -3988,7 +5166,7 @@ LOCATION:Tynecastle Park\, Edinburgh
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20260801-aberdeen-heart-of-midlothian-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20260801
 DTEND;VALUE=DATE:20260802
 SUMMARY:HEARTS | Премьершип | Т1 | ✈️ | Aberdeen 🇬🇧
@@ -3997,7 +5175,7 @@ DESCRIPTION:Басталуы: 18:30 (Europe/Madrid) · Шотландия
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20260801-aberdeen-heart-of-midlothian@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20260801T163000Z
 DTEND:20260801T181500Z
 SUMMARY:Aberdeen 2-1 Heart of Midlothian
@@ -4006,7 +5184,7 @@ LOCATION:Pittodrie Stadium\, Aberdeen
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20260809-heart-of-midlothian-dundee-united-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20260809
 DTEND;VALUE=DATE:20260810
 SUMMARY:HEARTS | Премьершип | Т2 | 🏟️ | Dundee United 🇬
@@ -4016,7 +5194,7 @@ DESCRIPTION:Басталуы: 16:00 (Europe/Madrid) · Шотландия
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20260809-heart-of-midlothian-dundee-united@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20260809T140000Z
 DTEND:20260809T154500Z
 SUMMARY:Heart of Midlothian 4-0 Dundee United
@@ -4026,7 +5204,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:scotleaguecup-20260816-heart-of-midlothian-inverness-caledonian-thistle
  -dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20260816
 DTEND;VALUE=DATE:20260817
 SUMMARY:HEARTS | Лига кубогы | Екінші кезең | 🏟️ 
@@ -4037,7 +5215,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:scotleaguecup-20260816-heart-of-midlothian-inverness-caledonian-thistle
  @sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20260816T130000Z
 DTEND:20260816T144500Z
 SUMMARY:Heart of Midlothian 6-2 Inverness Caledonian Thistle
@@ -4046,7 +5224,7 @@ LOCATION:Tynecastle Park\, Edinburgh
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20260829-heart-of-midlothian-st-johnstone-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20260829
 DTEND;VALUE=DATE:20260830
 SUMMARY:HEARTS | Премьершип | Т4 | 🏟️ | St Johnstone 🇬
@@ -4056,7 +5234,7 @@ DESCRIPTION:Басталуы: 16:00 (Europe/Madrid) · Шотландия
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20260829-heart-of-midlothian-st-johnstone@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20260829T140000Z
 DTEND:20260829T154500Z
 SUMMARY:Heart of Midlothian 2-1 St Johnstone
@@ -4065,7 +5243,7 @@ LOCATION:Tynecastle Park\, Edinburgh
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20260903-hibernian-heart-of-midlothian-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20260903
 DTEND;VALUE=DATE:20260904
 SUMMARY:HEARTS | Премьершип | Т5 | ✈️ | Hibernian 🇬🇧
@@ -4074,7 +5252,7 @@ DESCRIPTION:Басталуы: 20:45 (Europe/Madrid) · Шотландия
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20260903-hibernian-heart-of-midlothian@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20260903T184500Z
 DTEND:20260903T203000Z
 SUMMARY:Hibernian 1-3 Heart of Midlothian
@@ -4083,7 +5261,7 @@ LOCATION:Easter Road\, Edinburgh
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20260906-heart-of-midlothian-dundee-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20260906
 DTEND;VALUE=DATE:20260907
 SUMMARY:HEARTS | Премьершип | Т6 | 🏟️ | Dundee 🇬🇧
@@ -4092,7 +5270,7 @@ DESCRIPTION:Басталуы: 16:00 (Europe/Madrid) · Шотландия
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20260906-heart-of-midlothian-dundee@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20260906T140000Z
 DTEND:20260906T154500Z
 SUMMARY:Heart of Midlothian 2-1 Dundee
@@ -4101,7 +5279,7 @@ LOCATION:Tynecastle Park\, Edinburgh
 END:VEVENT
 BEGIN:VEVENT
 UID:scotleaguecup-20260911-stenhousemuir-heart-of-midlothian-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20260911
 DTEND;VALUE=DATE:20260912
 SUMMARY:HEARTS | Лига кубогы | Ширек финалдар | ✈
@@ -4111,7 +5289,7 @@ DESCRIPTION:Басталуы: 20:45 (Europe/Madrid) · Шотландия
 END:VEVENT
 BEGIN:VEVENT
 UID:scotleaguecup-20260911-stenhousemuir-heart-of-midlothian@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20260911T184500Z
 DTEND:20260911T203000Z
 SUMMARY:Stenhousemuir 0-3 Heart of Midlothian
@@ -4120,7 +5298,7 @@ LOCATION:Ochilview Park\, Stenhousemuir
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20260915-falkirk-heart-of-midlothian-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20260915
 DTEND;VALUE=DATE:20260916
 SUMMARY:HEARTS | Премьершип | Т3 | ✈️ | Falkirk 🇬🇧
@@ -4129,7 +5307,7 @@ DESCRIPTION:Басталуы: 20:45 (Europe/Madrid) · Шотландия
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20260915-falkirk-heart-of-midlothian@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20260915T184500Z
 DTEND:20260915T203000Z
 SUMMARY:Falkirk 2-1 Heart of Midlothian
@@ -4138,7 +5316,7 @@ LOCATION:Falkirk Stadium\, Falkirk
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20260919-kilmarnock-heart-of-midlothian-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20260919
 DTEND;VALUE=DATE:20260920
 SUMMARY:HEARTS | Премьершип | Т7 | ✈️ | Kilmarnock 🇬🇧
@@ -4147,7 +5325,7 @@ DESCRIPTION:Басталуы: 18:45 (Europe/Madrid) · Шотландия
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20260919-kilmarnock-heart-of-midlothian@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20260919T164500Z
 DTEND:20260919T183000Z
 SUMMARY:Kilmarnock 1-1 Heart of Midlothian
@@ -4156,7 +5334,7 @@ LOCATION:Rugby Park\, Kilmarnock
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20261010-heart-of-midlothian-st-mirren-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261010
 DTEND;VALUE=DATE:20261011
 SUMMARY:HEARTS | Премьершип | Т8 | 🏟️ | St Mirren 🇬🇧
@@ -4165,7 +5343,7 @@ DESCRIPTION:Басталуы: 16:00 (Europe/Madrid) · Шотландия
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20261010-heart-of-midlothian-st-mirren@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20261010T140000Z
 DTEND:20261010T154500Z
 SUMMARY:Heart of Midlothian 5-0 St Mirren
@@ -4174,7 +5352,7 @@ LOCATION:Tynecastle Park\, Edinburgh
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20261015-heart-of-midlothian-fc-nordsjealland-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261015
 DTEND;VALUE=DATE:20261016
 SUMMARY:HEARTS | Конференция лигасы | Т1 | 🏟️ | FC N
@@ -4184,7 +5362,7 @@ DESCRIPTION:Басталуы: 21:00 (Europe/Madrid) · УЕФА Конфе
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20261015-heart-of-midlothian-fc-nordsjealland@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20261015T190000Z
 DTEND:20261015T204500Z
 SUMMARY:Heart of Midlothian 1-1 FC Nordsjealland
@@ -4193,7 +5371,7 @@ LOCATION:Tynecastle Park\, Edinburgh
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20261018-celtic-heart-of-midlothian-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261018
 DTEND;VALUE=DATE:20261019
 SUMMARY:HEARTS | Премьершип | Т9 | ✈️ | Celtic 🇬🇧
@@ -4202,7 +5380,7 @@ DESCRIPTION:Басталуы: 16:00 (Europe/Madrid) · Шотландия
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20261018-celtic-heart-of-midlothian@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20261018T140000Z
 DTEND:20261018T154500Z
 SUMMARY:Celtic 7-1 Heart of Midlothian
@@ -4211,7 +5389,7 @@ LOCATION:Celtic Park\, Glasgow
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20261022-trabzonspor-heart-of-midlothian-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261022
 DTEND;VALUE=DATE:20261023
 SUMMARY:HEARTS | Конференция лигасы | Т2 | ✈️ | Trabz
@@ -4221,7 +5399,7 @@ DESCRIPTION:Басталуы: 18:45 (Europe/Madrid) · УЕФА Конфе
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20261022-trabzonspor-heart-of-midlothian@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20261022T164500Z
 DTEND:20261022T183000Z
 SUMMARY:Trabzonspor 2-0 Heart of Midlothian
@@ -4230,7 +5408,7 @@ LOCATION:Papara Park\, Trabzon
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20261025-motherwell-heart-of-midlothian-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261025
 DTEND;VALUE=DATE:20261026
 SUMMARY:HEARTS | Премьершип | Т10 | ✈️ | Motherwell 🇬🇧
@@ -4239,7 +5417,7 @@ DESCRIPTION:Басталуы: 15:00 (Europe/Madrid) · Шотландия
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20261025-motherwell-heart-of-midlothian@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20261025T140000Z
 DTEND:20261025T154500Z
 SUMMARY:Motherwell 0-2 Heart of Midlothian
@@ -4248,7 +5426,7 @@ LOCATION:Fir Park\, Motherwell
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20261028-heart-of-midlothian-rangers-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261028
 DTEND;VALUE=DATE:20261029
 SUMMARY:HEARTS | Премьершип | Т11 | 🏟️ | Rangers 🇬🇧
@@ -4257,7 +5435,7 @@ DESCRIPTION:Басталуы: 21:00 (Europe/Madrid) · Шотландия
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20261028-heart-of-midlothian-rangers@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20261028T200000Z
 DTEND:20261028T214500Z
 SUMMARY:Heart of Midlothian 2-2 Rangers
@@ -4266,7 +5444,7 @@ LOCATION:Tynecastle Park\, Edinburgh
 END:VEVENT
 BEGIN:VEVENT
 UID:scotleaguecup-20261101-heart-of-midlothian-hibernian-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261101
 DTEND;VALUE=DATE:20261102
 SUMMARY:HEARTS | Лига кубогы | Жартылай финалдар 
@@ -4276,7 +5454,7 @@ DESCRIPTION:Басталуы: 16:00 (Europe/Madrid) · Шотландия
 END:VEVENT
 BEGIN:VEVENT
 UID:scotleaguecup-20261101-heart-of-midlothian-hibernian@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20261101T150000Z
 DTEND:20261101T164500Z
 SUMMARY:Heart of Midlothian 1-2 Hibernian
@@ -4285,7 +5463,7 @@ LOCATION:Hampden Park\, Glasgow
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20261105-fc-thun-heart-of-midlothian-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261105
 DTEND;VALUE=DATE:20261106
 SUMMARY:HEARTS | Конференция лигасы | Т3 | ✈️ | FC Th
@@ -4295,7 +5473,7 @@ DESCRIPTION:Басталуы: 18:45 (Europe/Madrid) · УЕФА Конфе
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20261105-fc-thun-heart-of-midlothian@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20261105T174500Z
 DTEND:20261105T193000Z
 SUMMARY:FC Thun 3-1 Heart of Midlothian
@@ -4304,7 +5482,7 @@ LOCATION:Visana Stadion\, Thun
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20261108-heart-of-midlothian-falkirk-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261108
 DTEND;VALUE=DATE:20261109
 SUMMARY:HEARTS | Премьершип | Т13 | 🏟️ | Falkirk 🇬🇧
@@ -4313,7 +5491,7 @@ DESCRIPTION:Басталуы: 16:00 (Europe/Madrid) · Шотландия
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20261108-heart-of-midlothian-falkirk@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20261108T150000Z
 DTEND:20261108T164500Z
 SUMMARY:Heart of Midlothian 2-5 Falkirk
@@ -4322,7 +5500,7 @@ LOCATION:Tynecastle Park\, Edinburgh
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20261121-dundee-heart-of-midlothian-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261121
 DTEND;VALUE=DATE:20261122
 SUMMARY:HEARTS | Премьершип | Т14 | ✈️ | Dundee 🇬🇧
@@ -4331,7 +5509,7 @@ DESCRIPTION:Басталуы: 18:45 (Europe/Madrid) · Шотландия
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20261121-dundee-heart-of-midlothian@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20261121T174500Z
 DTEND:20261121T193000Z
 SUMMARY:Dundee 0-8 Heart of Midlothian
@@ -4340,7 +5518,7 @@ LOCATION:Tannadice Park
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20261126-heart-of-midlothian-as-monaco-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261126
 DTEND;VALUE=DATE:20261127
 SUMMARY:HEARTS | Конференция лигасы | Т4 | 🏟️ | AS M
@@ -4350,7 +5528,7 @@ DESCRIPTION:Басталуы: 18:45 (Europe/Madrid) · УЕФА Конфе
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20261126-heart-of-midlothian-as-monaco@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20261126T174500Z
 DTEND:20261126T193000Z
 SUMMARY:Heart of Midlothian 2-3 AS Monaco
@@ -4359,7 +5537,7 @@ LOCATION:Tynecastle Park\, Edinburgh
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20261129-heart-of-midlothian-celtic-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261129
 DTEND;VALUE=DATE:20261130
 SUMMARY:HEARTS | Премьершип | Т15 | 🏟️ | Celtic 🇬🇧
@@ -4368,7 +5546,7 @@ DESCRIPTION:Басталуы: 16:00 (Europe/Madrid) · Шотландия
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20261129-heart-of-midlothian-celtic@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20261129T150000Z
 DTEND:20261129T164500Z
 SUMMARY:Heart of Midlothian 3-1 Celtic
@@ -4377,7 +5555,7 @@ LOCATION:Tynecastle Park\, Edinburgh
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20261202-heart-of-midlothian-aberdeen-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261203
 SUMMARY:HEARTS | Премьершип | Т16 | 🏟️ | Aberdeen 🇬🇧
@@ -4386,7 +5564,7 @@ DESCRIPTION:Басталуы: 20:45 (Europe/Madrid) · Шотландия
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20261202-heart-of-midlothian-aberdeen@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20261202T194500Z
 DTEND:20261202T213000Z
 SUMMARY:Heart of Midlothian 4-1 Aberdeen
@@ -4395,7 +5573,7 @@ LOCATION:Tynecastle Park\, Edinburgh
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20261205-st-mirren-heart-of-midlothian-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:HEARTS | Премьершип | Т17 | ✈️ | St Mirren 🇬🇧
@@ -4404,7 +5582,7 @@ DESCRIPTION:Басталуы: 16:00 (Europe/Madrid) · Шотландия
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20261205-st-mirren-heart-of-midlothian@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20261205T150000Z
 DTEND:20261205T164500Z
 SUMMARY:St Mirren 0-5 Heart of Midlothian
@@ -4413,7 +5591,7 @@ LOCATION:St. Mirren Park\, Renfrewshire
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20261210-heart-of-midlothian-borac-banja-luka-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:HEARTS | Конференция лигасы | Т5 | 🏟️ | Bora
@@ -4423,7 +5601,7 @@ DESCRIPTION:Басталуы: 21:00 (Europe/Madrid) · УЕФА Конфе
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20261210-heart-of-midlothian-borac-banja-luka@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20261210T200000Z
 DTEND:20261210T214500Z
 SUMMARY:Heart of Midlothian 1-0 Borac Banja Luka
@@ -4432,7 +5610,7 @@ LOCATION:Tynecastle Park\, Edinburgh
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20261213-heart-of-midlothian-motherwell-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:HEARTS | Премьершип | Т18 | 🏟️ | Motherwell 🇬
@@ -4442,7 +5620,7 @@ DESCRIPTION:Басталуы: 16:00 (Europe/Madrid) · Шотландия
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20261213-heart-of-midlothian-motherwell@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20261213T150000Z
 DTEND:20261213T164500Z
 SUMMARY:Heart of Midlothian 3-0 Motherwell
@@ -4451,7 +5629,7 @@ LOCATION:Tynecastle Park\, Edinburgh
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20261217-pafos-heart-of-midlothian-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:HEARTS | Конференция лигасы | Т6 | ✈️ | Pafos
@@ -4462,7 +5640,7 @@ DESCRIPTION:Басталуы: 21:00 (Europe/Madrid) · УЕФА Конфе
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20261217-pafos-heart-of-midlothian@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20261217T200000Z
 DTEND:20261217T214500Z
 SUMMARY:Pafos - Heart of Midlothian
@@ -4471,7 +5649,7 @@ LOCATION:Stelios Kyriakides Stadium\, Paphos
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20261220-rangers-heart-of-midlothian-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:HEARTS | Премьершип | Т19 | ✈️ | Rangers 🇬🇧
@@ -4480,7 +5658,7 @@ DESCRIPTION:Басталуы: 16:00 (Europe/Madrid) · Шотландия
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20261220-rangers-heart-of-midlothian@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20261220T150000Z
 DTEND:20261220T164500Z
 SUMMARY:Rangers - Heart of Midlothian
@@ -4489,7 +5667,7 @@ LOCATION:Ibrox Stadium\, Glasgow
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20261227-heart-of-midlothian-hibernian-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 SUMMARY:HEARTS | Премьершип | Т20 | 🏟️ | Hibernian 🇬🇧
@@ -4498,7 +5676,7 @@ DESCRIPTION:Басталуы: 13:00 (Europe/Madrid) · Шотландия
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20261227-heart-of-midlothian-hibernian@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20261227T120000Z
 DTEND:20261227T134500Z
 SUMMARY:Heart of Midlothian - Hibernian
@@ -4507,7 +5685,7 @@ LOCATION:Tynecastle Park\, Edinburgh
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20261230-st-johnstone-heart-of-midlothian-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:HEARTS | Премьершип | Т21 | ✈️ | St Johnstone 🇬
@@ -4517,7 +5695,7 @@ DESCRIPTION:Басталуы: 20:45 (Europe/Madrid) · Шотландия
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20261230-st-johnstone-heart-of-midlothian@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20261230T194500Z
 DTEND:20261230T213000Z
 SUMMARY:St Johnstone - Heart of Midlothian
@@ -4526,7 +5704,7 @@ LOCATION:McDiarmid Park\, Perth and Kinross
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20270102-heart-of-midlothian-kilmarnock-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
 SUMMARY:HEARTS | Премьершип | Т22 | 🏟️ | Kilmarnock 🇬
@@ -4536,7 +5714,7 @@ DESCRIPTION:Басталуы: 16:00 (Europe/Madrid) · Шотландия
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20270102-heart-of-midlothian-kilmarnock@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20270102T150000Z
 DTEND:20270102T164500Z
 SUMMARY:Heart of Midlothian - Kilmarnock
@@ -4545,7 +5723,7 @@ LOCATION:Tynecastle Park\, Edinburgh
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20270109-aberdeen-heart-of-midlothian-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:HEARTS | Премьершип | Т23 | ✈️ | Aberdeen 🇬🇧
@@ -4554,7 +5732,7 @@ DESCRIPTION:Басталуы: 16:00 (Europe/Madrid) · Шотландия
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20270109-aberdeen-heart-of-midlothian@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20270109T150000Z
 DTEND:20270109T164500Z
 SUMMARY:Aberdeen - Heart of Midlothian
@@ -4563,7 +5741,7 @@ LOCATION:Pittodrie Stadium\, Aberdeen
 END:VEVENT
 BEGIN:VEVENT
 UID:scottishcup-20270116-heart-of-midlothian-cumbernauld-colts-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:HEARTS | Шотландия кубогы | Төртінші кез
@@ -4573,7 +5751,7 @@ DESCRIPTION:Басталуы: 16:00 (Europe/Madrid) · Шотландия
 END:VEVENT
 BEGIN:VEVENT
 UID:scottishcup-20270116-heart-of-midlothian-cumbernauld-colts@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20270116T150000Z
 DTEND:20270116T164500Z
 SUMMARY:Heart of Midlothian - Cumbernauld Colts
@@ -4582,7 +5760,7 @@ LOCATION:Tynecastle Park\, Edinburgh
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20270123-falkirk-heart-of-midlothian-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
 SUMMARY:HEARTS | Премьершип | Т24 | ✈️ | Falkirk 🇬🇧
@@ -4591,7 +5769,7 @@ DESCRIPTION:Басталуы: 16:00 (Europe/Madrid) · Шотландия
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20270123-falkirk-heart-of-midlothian@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20270123T150000Z
 DTEND:20270123T164500Z
 SUMMARY:Falkirk - Heart of Midlothian
@@ -4600,7 +5778,7 @@ LOCATION:Falkirk Stadium\, Falkirk
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20270130-heart-of-midlothian-st-mirren-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:HEARTS | Премьершип | Т25 | 🏟️ | St Mirren 🇬🇧
@@ -4609,7 +5787,7 @@ DESCRIPTION:Басталуы: 16:00 (Europe/Madrid) · Шотландия
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20270130-heart-of-midlothian-st-mirren@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20270130T150000Z
 DTEND:20270130T164500Z
 SUMMARY:Heart of Midlothian - St Mirren
@@ -4618,7 +5796,7 @@ LOCATION:Tynecastle Park\, Edinburgh
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20270203-heart-of-midlothian-dundee-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270203
 DTEND;VALUE=DATE:20270204
 SUMMARY:HEARTS | Премьершип | Т26 | 🏟️ | Dundee 🇬🇧
@@ -4627,7 +5805,7 @@ DESCRIPTION:Басталуы: 20:45 (Europe/Madrid) · Шотландия
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20270203-heart-of-midlothian-dundee@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20270203T194500Z
 DTEND:20270203T213000Z
 SUMMARY:Heart of Midlothian - Dundee
@@ -4636,7 +5814,7 @@ LOCATION:Tynecastle Park\, Edinburgh
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20270213-celtic-heart-of-midlothian-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 SUMMARY:HEARTS | Премьершип | Т27 | ✈️ | Celtic 🇬🇧
@@ -4645,7 +5823,7 @@ DESCRIPTION:Басталуы: 16:00 (Europe/Madrid) · Шотландия
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20270213-celtic-heart-of-midlothian@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20270213T150000Z
 DTEND:20270213T164500Z
 SUMMARY:Celtic - Heart of Midlothian
@@ -4654,7 +5832,7 @@ LOCATION:Celtic Park\, Glasgow
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20270220-motherwell-heart-of-midlothian-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:HEARTS | Премьершип | Т28 | ✈️ | Motherwell 🇬🇧
@@ -4663,7 +5841,7 @@ DESCRIPTION:Басталуы: 16:00 (Europe/Madrid) · Шотландия
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20270220-motherwell-heart-of-midlothian@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20270220T150000Z
 DTEND:20270220T164500Z
 SUMMARY:Motherwell - Heart of Midlothian
@@ -4672,7 +5850,7 @@ LOCATION:Fir Park\, Motherwell
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20270227-heart-of-midlothian-dundee-united-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:HEARTS | Премьершип | Т29 | 🏟️ | Dundee United 🇬
@@ -4682,7 +5860,7 @@ DESCRIPTION:Басталуы: 16:00 (Europe/Madrid) · Шотландия
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20270227-heart-of-midlothian-dundee-united@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20270227T150000Z
 DTEND:20270227T164500Z
 SUMMARY:Heart of Midlothian - Dundee United
@@ -4691,7 +5869,7 @@ LOCATION:Tynecastle Park\, Edinburgh
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20270313-kilmarnock-heart-of-midlothian-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
 SUMMARY:HEARTS | Премьершип | Т30 | ✈️ | Kilmarnock 🇬🇧
@@ -4700,7 +5878,7 @@ DESCRIPTION:Басталуы: 16:00 (Europe/Madrid) · Шотландия
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20270313-kilmarnock-heart-of-midlothian@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20270313T150000Z
 DTEND:20270313T164500Z
 SUMMARY:Kilmarnock - Heart of Midlothian
@@ -4709,7 +5887,7 @@ LOCATION:Rugby Park\, Kilmarnock
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20270320-heart-of-midlothian-rangers-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 SUMMARY:HEARTS | Премьершип | Т31 | 🏟️ | Rangers 🇬🇧
@@ -4718,7 +5896,7 @@ DESCRIPTION:Басталуы: 16:00 (Europe/Madrid) · Шотландия
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20270320-heart-of-midlothian-rangers@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20270320T150000Z
 DTEND:20270320T164500Z
 SUMMARY:Heart of Midlothian - Rangers
@@ -4727,7 +5905,7 @@ LOCATION:Tynecastle Park\, Edinburgh
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20270403-heart-of-midlothian-st-johnstone-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270403
 DTEND;VALUE=DATE:20270404
 SUMMARY:HEARTS | Премьершип | Т32 | 🏟️ | St Johnstone 🇬
@@ -4737,7 +5915,7 @@ DESCRIPTION:Басталуы: 16:00 (Europe/Madrid) · Шотландия
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20270403-heart-of-midlothian-st-johnstone@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20270403T140000Z
 DTEND:20270403T154500Z
 SUMMARY:Heart of Midlothian - St Johnstone
@@ -4746,7 +5924,7 @@ LOCATION:Tynecastle Park\, Edinburgh
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20270410-hibernian-heart-of-midlothian-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
 SUMMARY:HEARTS | Премьершип | Т33 | ✈️ | Hibernian 🇬🇧
@@ -4755,7 +5933,7 @@ DESCRIPTION:Басталуы: 16:00 (Europe/Madrid) · Шотландия
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20270410-hibernian-heart-of-midlothian@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20270410T140000Z
 DTEND:20270410T154500Z
 SUMMARY:Hibernian - Heart of Midlothian

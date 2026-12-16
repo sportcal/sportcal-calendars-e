@@ -4,11 +4,14 @@ PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Gimnástica Segoviana · Totes les competicions
-X-WR-CALDESC:Totes les competicions: Copa del Rey\, Segunda Federación.
-X-SPORTCAL-COMBINED:copadelrey,segundafederacion-g5
+X-WR-CALDESC:Totes les competicions: Copa del Rey\, Primera Federación\, S
+ egunda Federación\, Segunda Federación\, Segunda Federación\, Segunda F
+ ederación.
+X-SPORTCAL-COMBINED:copadelrey,primerafederaciong1,segundafederacion-g1,seg
+ undafederacion-g3,segundafederacion-g4,segundafederacion-g5
 BEGIN:VEVENT
 UID:copadelrey-20170830-gimnastica-segoviana-pontevedra-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20170830
 DTEND;VALUE=DATE:20170831
 SUMMARY:SEGOVIANA | Копа дел Реј | Прво коло | 🏟️ | 
@@ -18,7 +21,7 @@ DESCRIPTION:Почеток: 20:00 (Europe/Madrid) · Копа дел Реј
 END:VEVENT
 BEGIN:VEVENT
 UID:copadelrey-20170830-gimnastica-segoviana-pontevedra@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART:20170830T180000Z
 DTEND:20170830T194500Z
 SUMMARY:Gimnástica Segoviana 2-0 Pontevedra
@@ -27,7 +30,7 @@ LOCATION:La Albuera\, Segovia
 END:VEVENT
 BEGIN:VEVENT
 UID:copadelrey-20170906-marbella-gimnastica-segoviana-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20170906
 DTEND;VALUE=DATE:20170907
 SUMMARY:SEGOVIANA | Копа дел Реј | Второ коло | ✈️ |
@@ -37,7 +40,7 @@ DESCRIPTION:Почеток: 20:00 (Europe/Madrid) · Копа дел Реј
 END:VEVENT
 BEGIN:VEVENT
 UID:copadelrey-20170906-marbella-gimnastica-segoviana@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART:20170906T180000Z
 DTEND:20170906T194500Z
 SUMMARY:Marbella 1-2 Gimnástica Segoviana
@@ -46,7 +49,7 @@ LOCATION:Municipal\, Marbella
 END:VEVENT
 BEGIN:VEVENT
 UID:copadelrey-20170920-gimnastica-segoviana-ponferradina-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20170920
 DTEND;VALUE=DATE:20170921
 SUMMARY:SEGOVIANA | Копа дел Реј | Трето коло | 🏟️ 
@@ -56,7 +59,7 @@ DESCRIPTION:Почеток: 20:15 (Europe/Madrid) · Копа дел Реј
 END:VEVENT
 BEGIN:VEVENT
 UID:copadelrey-20170920-gimnastica-segoviana-ponferradina@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART:20170920T181500Z
 DTEND:20170920T200000Z
 SUMMARY:Gimnástica Segoviana 0-1 SD Ponferradina
@@ -65,7 +68,7 @@ LOCATION:La Albuera\, Segovia
 END:VEVENT
 BEGIN:VEVENT
 UID:copadelrey-20191217-gimnastica-segoviana-elche-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20191217
 DTEND;VALUE=DATE:20191218
 SUMMARY:SEGOVIANA | Копа дел Реј | Прво коло | 🏟️ | 
@@ -75,7 +78,7 @@ DESCRIPTION:Почеток: 20:30 (Europe/Madrid) · Копа дел Реј
 END:VEVENT
 BEGIN:VEVENT
 UID:copadelrey-20191217-gimnastica-segoviana-elche@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART:20191217T193000Z
 DTEND:20191217T211500Z
 SUMMARY:Gimnástica Segoviana 0-2 Elche CF
@@ -84,7 +87,7 @@ LOCATION:La Albuera\, Segovia
 END:VEVENT
 BEGIN:VEVENT
 UID:copadelrey-20201217-gimnastica-segoviana-girona-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20201217
 DTEND;VALUE=DATE:20201218
 SUMMARY:SEGOVIANA | Копа дел Реј | Прво коло | 🏟️ | 
@@ -94,7 +97,7 @@ DESCRIPTION:Почеток: 19:00 (Europe/Madrid) · Копа дел Реј
 END:VEVENT
 BEGIN:VEVENT
 UID:copadelrey-20201217-gimnastica-segoviana-girona@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART:20201217T180000Z
 DTEND:20201217T194500Z
 SUMMARY:Gimnástica Segoviana 0-2 Girona FC
@@ -102,8 +105,254 @@ DESCRIPTION:Копа дел Реј
 LOCATION:La Albuera\, Segovia
 END:VEVENT
 BEGIN:VEVENT
+UID:segundafederacion-g1-20210905-ad-union-adarve-gimnastica-segoviana-dia@
+ sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20210905
+DTEND;VALUE=DATE:20210906
+SUMMARY:SEGOVIANA | Segunda Federación · Grup 1 | К1 | ✈️ | AD Unió
+ n Adarve 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20210905-ad-union-adarve-gimnastica-segoviana@spor
+ tcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20210905
+DTEND;VALUE=DATE:20210906
+SUMMARY:AD Unión Adarve 4-1 Gimnástica Segoviana
+DESCRIPTION:Segunda Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20210912-gimnastica-segoviana-cda-navalcarnero-dia
+ @sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20210912
+DTEND;VALUE=DATE:20210913
+SUMMARY:SEGOVIANA | Segunda Federación · Grup 1 | К2 | 🏟️ | CDA Nav
+ alcarnero 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20210912-gimnastica-segoviana-cda-navalcarnero@spo
+ rtcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20210912
+DTEND;VALUE=DATE:20210913
+SUMMARY:Gimnástica Segoviana 3-1 CDA Navalcarnero
+DESCRIPTION:Segunda Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20210919-real-aviles-cf-gimnastica-segoviana-dia@s
+ portcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20210919
+DTEND;VALUE=DATE:20210920
+SUMMARY:SEGOVIANA | Segunda Federación · Grup 1 | К3 | ✈️ | Real Avi
+ lés CF 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20210919-real-aviles-cf-gimnastica-segoviana@sport
+ cal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20210919
+DTEND;VALUE=DATE:20210920
+SUMMARY:Real Avilés CF 1-1 Gimnástica Segoviana
+DESCRIPTION:Segunda Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20210926-gimnastica-segoviana-arosa-sc-dia@sportca
+ l
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20210926
+DTEND;VALUE=DATE:20210927
+SUMMARY:SEGOVIANA | Segunda Federación · Grup 1 | К4 | 🏟️ | Arosa S
+ C 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20210926-gimnastica-segoviana-arosa-sc@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20210926
+DTEND;VALUE=DATE:20210927
+SUMMARY:Gimnástica Segoviana 2-0 Arosa SC
+DESCRIPTION:Segunda Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20211002-up-langreo-gimnastica-segoviana-dia@sport
+ cal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20211002
+DTEND;VALUE=DATE:20211003
+SUMMARY:SEGOVIANA | Segunda Federación · Grup 1 | К5 | ✈️ | UP Langr
+ eo 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20211002-up-langreo-gimnastica-segoviana@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20211002
+DTEND;VALUE=DATE:20211003
+SUMMARY:UP Langreo 1-1 Gimnástica Segoviana
+DESCRIPTION:Segunda Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20211010-gimnastica-segoviana-uc-ceares-dia@sportc
+ al
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20211010
+DTEND;VALUE=DATE:20211011
+SUMMARY:SEGOVIANA | Segunda Federación · Grup 1 | К6 | 🏟️ | UC Cear
+ es 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20211010-gimnastica-segoviana-uc-ceares@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20211010
+DTEND;VALUE=DATE:20211011
+SUMMARY:Gimnástica Segoviana 2-1 UC Ceares
+DESCRIPTION:Segunda Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20211017-salamanca-cf-uds-gimnastica-segoviana-dia
+ @sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20211017
+DTEND;VALUE=DATE:20211018
+SUMMARY:SEGOVIANA | Segunda Federación · Grup 1 | К7 | ✈️ | Salamanc
+ a CF UDS 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20211017-salamanca-cf-uds-gimnastica-segoviana@spo
+ rtcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20211017
+DTEND;VALUE=DATE:20211018
+SUMMARY:Salamanca CF UDS 0-0 Gimnástica Segoviana
+DESCRIPTION:Segunda Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20211024-gimnastica-segoviana-pontevedra-cf-dia@sp
+ ortcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20211024
+DTEND;VALUE=DATE:20211025
+SUMMARY:SEGOVIANA | Segunda Federación · Grup 1 | К8 | 🏟️ | Ponteve
+ dra CF 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20211024-gimnastica-segoviana-pontevedra-cf@sportc
+ al
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20211024
+DTEND;VALUE=DATE:20211025
+SUMMARY:Gimnástica Segoviana 0-2 Pontevedra CF
+DESCRIPTION:Segunda Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20211031-sd-compostela-gimnastica-segoviana-dia@sp
+ ortcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20211031
+DTEND;VALUE=DATE:20211101
+SUMMARY:SEGOVIANA | Segunda Federación · Grup 1 | К9 | ✈️ | SD Compo
+ stela 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 1\nСтадион: Estadio Multiuso
+ s de San Lázaro
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20211031-sd-compostela-gimnastica-segoviana@sportc
+ al
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20211031
+DTEND;VALUE=DATE:20211101
+SUMMARY:SD Compostela 2-0 Gimnástica Segoviana
+DESCRIPTION:Segunda Federación · Grup 1
+LOCATION:Estadio Multiusos de San Lázaro
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20211107-gimnastica-segoviana-cd-mostoles-urjc-dia
+ @sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20211107
+DTEND;VALUE=DATE:20211108
+SUMMARY:SEGOVIANA | Segunda Federación · Grup 1 | К10 | 🏟️ | CD Mó
+ stoles URJC 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20211107-gimnastica-segoviana-cd-mostoles-urjc@spo
+ rtcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20211107
+DTEND;VALUE=DATE:20211108
+SUMMARY:Gimnástica Segoviana 0-1 CD Móstoles URJC
+DESCRIPTION:Segunda Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20211114-cd-leganes-b-gimnastica-segoviana-dia@spo
+ rtcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20211114
+DTEND;VALUE=DATE:20211115
+SUMMARY:SEGOVIANA | Segunda Federación · Grup 1 | К11 | ✈️ | CD Lega
+ nés B 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20211114-cd-leganes-b-gimnastica-segoviana@sportca
+ l
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20211114
+DTEND;VALUE=DATE:20211115
+SUMMARY:CD Leganés B 1-0 Gimnástica Segoviana
+DESCRIPTION:Segunda Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20211121-gimnastica-segoviana-bergantinos-fc-dia@s
+ portcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20211121
+DTEND;VALUE=DATE:20211122
+SUMMARY:SEGOVIANA | Segunda Federación · Grup 1 | К12 | 🏟️ | Bergan
+ tiños FC 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20211121-gimnastica-segoviana-bergantinos-fc@sport
+ cal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20211121
+DTEND;VALUE=DATE:20211122
+SUMMARY:Gimnástica Segoviana 0-1 Bergantiños FC
+DESCRIPTION:Segunda Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20211128-cd-arenteiro-gimnastica-segoviana-dia@spo
+ rtcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20211128
+DTEND;VALUE=DATE:20211129
+SUMMARY:SEGOVIANA | Segunda Federación · Grup 1 | К13 | ✈️ | CD Aren
+ teiro 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20211128-cd-arenteiro-gimnastica-segoviana@sportca
+ l
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20211128
+DTEND;VALUE=DATE:20211129
+SUMMARY:CD Arenteiro 1-1 Gimnástica Segoviana
+DESCRIPTION:Segunda Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
 UID:copadelrey-20211201-gimnastica-segoviana-mallorca-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20211201
 DTEND;VALUE=DATE:20211202
 SUMMARY:SEGOVIANA | Копа дел Реј | Прво коло | 🏟️ | 
@@ -113,7 +362,7 @@ DESCRIPTION:Почеток: 19:00 (Europe/Madrid) · Копа дел Реј
 END:VEVENT
 BEGIN:VEVENT
 UID:copadelrey-20211201-gimnastica-segoviana-mallorca@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART:20211201T180000Z
 DTEND:20211201T194500Z
 SUMMARY:Gimnástica Segoviana 0-2 RCD Mallorca
@@ -121,8 +370,1390 @@ DESCRIPTION:Копа дел Реј
 LOCATION:La Albuera\, Segovia
 END:VEVENT
 BEGIN:VEVENT
+UID:segundafederacion-g1-20211205-gimnastica-segoviana-club-marino-de-luanc
+ o-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20211205
+DTEND;VALUE=DATE:20211206
+SUMMARY:SEGOVIANA | Segunda Federación · Grup 1 | К14 | 🏟️ | Club M
+ arino de Luanco 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20211205-gimnastica-segoviana-club-marino-de-luanc
+ o@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20211205
+DTEND;VALUE=DATE:20211206
+SUMMARY:Gimnástica Segoviana 4-1 Club Marino de Luanco
+DESCRIPTION:Segunda Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20211212-ud-llanera-gimnastica-segoviana-dia@sport
+ cal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20211212
+DTEND;VALUE=DATE:20211213
+SUMMARY:SEGOVIANA | Segunda Federación · Grup 1 | К15 | ✈️ | UD Llan
+ era 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 1\nСтадион: Estadio Pepe Qui
+ marán
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20211212-ud-llanera-gimnastica-segoviana@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20211212
+DTEND;VALUE=DATE:20211213
+SUMMARY:UD Llanera 0-0 Gimnástica Segoviana
+DESCRIPTION:Segunda Federación · Grup 1
+LOCATION:Estadio Pepe Quimarán
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20211219-cd-palencia-cristo-atletico-gimnastica-se
+ goviana-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20211219
+DTEND;VALUE=DATE:20211220
+SUMMARY:SEGOVIANA | Segunda Federación · Grup 1 | К16 | ✈️ | CD Pale
+ ncia Cristo Atlético 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20211219-cd-palencia-cristo-atletico-gimnastica-se
+ goviana@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20211219
+DTEND;VALUE=DATE:20211220
+SUMMARY:CD Palencia Cristo Atlético 1-0 Gimnástica Segoviana
+DESCRIPTION:Segunda Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20220109-gimnastica-segoviana-coruxo-fc-dia@sportc
+ al
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20220109
+DTEND;VALUE=DATE:20220110
+SUMMARY:SEGOVIANA | Segunda Federación · Grup 1 | К17 | 🏟️ | Coruxo
+  FC 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20220109-gimnastica-segoviana-coruxo-fc@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20220109
+DTEND;VALUE=DATE:20220110
+SUMMARY:Gimnástica Segoviana 2-0 Coruxo FC
+DESCRIPTION:Segunda Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20220123-gimnastica-segoviana-ad-union-adarve-dia@
+ sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20220123
+DTEND;VALUE=DATE:20220124
+SUMMARY:SEGOVIANA | Segunda Federación · Grup 1 | К18 | 🏟️ | AD Uni
+ ón Adarve 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20220123-gimnastica-segoviana-ad-union-adarve@spor
+ tcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20220123
+DTEND;VALUE=DATE:20220124
+SUMMARY:Gimnástica Segoviana 1-1 AD Unión Adarve
+DESCRIPTION:Segunda Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20220130-cda-navalcarnero-gimnastica-segoviana-dia
+ @sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20220130
+DTEND;VALUE=DATE:20220131
+SUMMARY:SEGOVIANA | Segunda Federación · Grup 1 | К19 | ✈️ | CDA Nav
+ alcarnero 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20220130-cda-navalcarnero-gimnastica-segoviana@spo
+ rtcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20220130
+DTEND;VALUE=DATE:20220131
+SUMMARY:CDA Navalcarnero 4-2 Gimnástica Segoviana
+DESCRIPTION:Segunda Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20220206-gimnastica-segoviana-real-aviles-cf-dia@s
+ portcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20220206
+DTEND;VALUE=DATE:20220207
+SUMMARY:SEGOVIANA | Segunda Federación · Grup 1 | К20 | 🏟️ | Real A
+ vilés CF 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20220206-gimnastica-segoviana-real-aviles-cf@sport
+ cal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20220206
+DTEND;VALUE=DATE:20220207
+SUMMARY:Gimnástica Segoviana 1-1 Real Avilés CF
+DESCRIPTION:Segunda Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20220212-arosa-sc-gimnastica-segoviana-dia@sportca
+ l
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20220212
+DTEND;VALUE=DATE:20220213
+SUMMARY:SEGOVIANA | Segunda Federación · Grup 1 | К21 | ✈️ | Arosa S
+ C 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 1\nСтадион: A Lomba
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20220212-arosa-sc-gimnastica-segoviana@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20220212
+DTEND;VALUE=DATE:20220213
+SUMMARY:Arosa SC 1-0 Gimnástica Segoviana
+DESCRIPTION:Segunda Federación · Grup 1
+LOCATION:A Lomba
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20220220-gimnastica-segoviana-up-langreo-dia@sport
+ cal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20220220
+DTEND;VALUE=DATE:20220221
+SUMMARY:SEGOVIANA | Segunda Federación · Grup 1 | К22 | 🏟️ | UP Lan
+ greo 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20220220-gimnastica-segoviana-up-langreo@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20220220
+DTEND;VALUE=DATE:20220221
+SUMMARY:Gimnástica Segoviana 2-0 UP Langreo
+DESCRIPTION:Segunda Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20220226-uc-ceares-gimnastica-segoviana-dia@sportc
+ al
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20220226
+DTEND;VALUE=DATE:20220227
+SUMMARY:SEGOVIANA | Segunda Federación · Grup 1 | К23 | ✈️ | UC Cear
+ es 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20220226-uc-ceares-gimnastica-segoviana@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20220226
+DTEND;VALUE=DATE:20220227
+SUMMARY:UC Ceares 1-1 Gimnástica Segoviana
+DESCRIPTION:Segunda Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20220306-gimnastica-segoviana-salamanca-cf-uds-dia
+ @sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20220306
+DTEND;VALUE=DATE:20220307
+SUMMARY:SEGOVIANA | Segunda Federación · Grup 1 | К24 | 🏟️ | Salama
+ nca CF UDS 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20220306-gimnastica-segoviana-salamanca-cf-uds@spo
+ rtcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20220306
+DTEND;VALUE=DATE:20220307
+SUMMARY:Gimnástica Segoviana 0-0 Salamanca CF UDS
+DESCRIPTION:Segunda Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20220312-pontevedra-cf-gimnastica-segoviana-dia@sp
+ ortcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20220312
+DTEND;VALUE=DATE:20220313
+SUMMARY:SEGOVIANA | Segunda Federación · Grup 1 | К25 | ✈️ | Ponteve
+ dra CF 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20220312-pontevedra-cf-gimnastica-segoviana@sportc
+ al
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20220312
+DTEND;VALUE=DATE:20220313
+SUMMARY:Pontevedra CF 3-0 Gimnástica Segoviana
+DESCRIPTION:Segunda Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20220320-gimnastica-segoviana-sd-compostela-dia@sp
+ ortcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20220320
+DTEND;VALUE=DATE:20220321
+SUMMARY:SEGOVIANA | Segunda Federación · Grup 1 | К26 | 🏟️ | SD Com
+ postela 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20220320-gimnastica-segoviana-sd-compostela@sportc
+ al
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20220320
+DTEND;VALUE=DATE:20220321
+SUMMARY:Gimnástica Segoviana 2-1 SD Compostela
+DESCRIPTION:Segunda Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20220327-cd-mostoles-urjc-gimnastica-segoviana-dia
+ @sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20220327
+DTEND;VALUE=DATE:20220328
+SUMMARY:SEGOVIANA | Segunda Federación · Grup 1 | К27 | ✈️ | CD Mós
+ toles URJC 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20220327-cd-mostoles-urjc-gimnastica-segoviana@spo
+ rtcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20220327
+DTEND;VALUE=DATE:20220328
+SUMMARY:CD Móstoles URJC 0-3 Gimnástica Segoviana
+DESCRIPTION:Segunda Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20220403-gimnastica-segoviana-cd-leganes-b-dia@spo
+ rtcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20220403
+DTEND;VALUE=DATE:20220404
+SUMMARY:SEGOVIANA | Segunda Federación · Grup 1 | К28 | 🏟️ | CD Leg
+ anés B 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20220403-gimnastica-segoviana-cd-leganes-b@sportca
+ l
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20220403
+DTEND;VALUE=DATE:20220404
+SUMMARY:Gimnástica Segoviana 1-3 CD Leganés B
+DESCRIPTION:Segunda Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20220410-bergantinos-fc-gimnastica-segoviana-dia@s
+ portcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20220410
+DTEND;VALUE=DATE:20220411
+SUMMARY:SEGOVIANA | Segunda Federación · Grup 1 | К29 | ✈️ | Bergant
+ iños FC 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 1\nСтадион: As Eiroas
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20220410-bergantinos-fc-gimnastica-segoviana@sport
+ cal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20220410
+DTEND;VALUE=DATE:20220411
+SUMMARY:Bergantiños FC 1-2 Gimnástica Segoviana
+DESCRIPTION:Segunda Federación · Grup 1
+LOCATION:As Eiroas
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20220417-gimnastica-segoviana-cd-arenteiro-dia@spo
+ rtcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20220417
+DTEND;VALUE=DATE:20220418
+SUMMARY:SEGOVIANA | Segunda Federación · Grup 1 | К30 | 🏟️ | CD Are
+ nteiro 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20220417-gimnastica-segoviana-cd-arenteiro@sportca
+ l
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20220417
+DTEND;VALUE=DATE:20220418
+SUMMARY:Gimnástica Segoviana 1-0 CD Arenteiro
+DESCRIPTION:Segunda Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20220424-club-marino-de-luanco-gimnastica-segovian
+ a-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20220424
+DTEND;VALUE=DATE:20220425
+SUMMARY:SEGOVIANA | Segunda Federación · Grup 1 | К31 | ✈️ | Club Ma
+ rino de Luanco 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 1\nСтадион: Estadio Municipa
+ l de Miramar
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20220424-club-marino-de-luanco-gimnastica-segovian
+ a@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20220424
+DTEND;VALUE=DATE:20220425
+SUMMARY:Club Marino de Luanco 1-2 Gimnástica Segoviana
+DESCRIPTION:Segunda Federación · Grup 1
+LOCATION:Estadio Municipal de Miramar
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20220501-gimnastica-segoviana-ud-llanera-dia@sport
+ cal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20220501
+DTEND;VALUE=DATE:20220502
+SUMMARY:SEGOVIANA | Segunda Federación · Grup 1 | К32 | 🏟️ | UD Lla
+ nera 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20220501-gimnastica-segoviana-ud-llanera@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20220501
+DTEND;VALUE=DATE:20220502
+SUMMARY:Gimnástica Segoviana 1-2 UD Llanera
+DESCRIPTION:Segunda Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20220508-gimnastica-segoviana-cd-palencia-cristo-a
+ tletico-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20220508
+DTEND;VALUE=DATE:20220509
+SUMMARY:SEGOVIANA | Segunda Federación · Grup 1 | К33 | 🏟️ | CD Pal
+ encia Cristo Atlético 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20220508-gimnastica-segoviana-cd-palencia-cristo-a
+ tletico@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20220508
+DTEND;VALUE=DATE:20220509
+SUMMARY:Gimnástica Segoviana 0-1 CD Palencia Cristo Atlético
+DESCRIPTION:Segunda Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20220515-coruxo-fc-gimnastica-segoviana-dia@sportc
+ al
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20220515
+DTEND;VALUE=DATE:20220516
+SUMMARY:SEGOVIANA | Segunda Federación · Grup 1 | К34 | ✈️ | Coruxo 
+ FC 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 1\nСтадион: Campo do Vao
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20220515-coruxo-fc-gimnastica-segoviana@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20220515
+DTEND;VALUE=DATE:20220516
+SUMMARY:Coruxo FC 4-1 Gimnástica Segoviana
+DESCRIPTION:Segunda Federación · Grup 1
+LOCATION:Campo do Vao
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20220522-cerdanyola-del-valles-fc-gimnastica-segov
+ iana-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20220522
+DTEND;VALUE=DATE:20220523
+SUMMARY:SEGOVIANA | Segunda Federación · Grup 1 | Play-outs - Финал
+ е | ✈️ | Cerdanyola del Vallès FC 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 1\nСтадион: Estadio Pepico A
+ mat\, Elda
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20220522-cerdanyola-del-valles-fc-gimnastica-segov
+ iana@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20220522
+DTEND;VALUE=DATE:20220523
+SUMMARY:Cerdanyola del Vallès FC 1-3 Gimnástica Segoviana
+DESCRIPTION:Segunda Federación · Grup 1
+LOCATION:Estadio Pepico Amat\, Elda
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g3-20220522-cerdanyola-del-valles-fc-gimnastica-segov
+ iana-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20220522
+DTEND;VALUE=DATE:20220523
+SUMMARY:SEGOVIANA | Segunda Federación · Grup 3 | Play-outs - Финал
+ е | ✈️ | Cerdanyola del Vallès FC 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 3\nСтадион: Estadio Pepico A
+ mat\, Elda
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g3-20220522-cerdanyola-del-valles-fc-gimnastica-segov
+ iana@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20220522
+DTEND;VALUE=DATE:20220523
+SUMMARY:Cerdanyola del Vallès FC 1-3 Gimnástica Segoviana
+DESCRIPTION:Segunda Federación · Grup 3
+LOCATION:Estadio Pepico Amat\, Elda
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g5-20220904-gimnastica-segoviana-atletico-madrid-b-di
+ a@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20220904
+DTEND;VALUE=DATE:20220905
+SUMMARY:SEGOVIANA | Segunda Federación · Grup 5 | К1 | 🏟️ | Atléti
+ co Madrid B 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 5\nСтадион: La Albuera
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g5-20220904-gimnastica-segoviana-atletico-madrid-b@sp
+ ortcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20220904
+DTEND;VALUE=DATE:20220905
+SUMMARY:Gimnástica Segoviana 1-0 Atlético Madrid B
+DESCRIPTION:Segunda Federación · Grup 5
+LOCATION:La Albuera
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g5-20220911-cd-estepona-gimnastica-segoviana-dia@spor
+ tcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20220911
+DTEND;VALUE=DATE:20220912
+SUMMARY:SEGOVIANA | Segunda Federación · Grup 5 | К2 | ✈️ | CD Estep
+ ona 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 5
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g5-20220911-cd-estepona-gimnastica-segoviana@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20220911
+DTEND;VALUE=DATE:20220912
+SUMMARY:CD Estepona 2-0 Gimnástica Segoviana
+DESCRIPTION:Segunda Federación · Grup 5
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g5-20220918-cd-leganes-b-gimnastica-segoviana-dia@spo
+ rtcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20220918
+DTEND;VALUE=DATE:20220919
+SUMMARY:SEGOVIANA | Segunda Federación · Grup 5 | К3 | ✈️ | CD Legan
+ és B 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 5
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g5-20220918-cd-leganes-b-gimnastica-segoviana@sportca
+ l
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20220918
+DTEND;VALUE=DATE:20220919
+SUMMARY:CD Leganés B 1-3 Gimnástica Segoviana
+DESCRIPTION:Segunda Federación · Grup 5
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g5-20220924-gimnastica-segoviana-cd-don-benito-dia@sp
+ ortcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20220924
+DTEND;VALUE=DATE:20220925
+SUMMARY:SEGOVIANA | Segunda Federación · Grup 5 | К4 | 🏟️ | CD Don 
+ Benito 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 5\nСтадион: La Albuera
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g5-20220924-gimnastica-segoviana-cd-don-benito@sportc
+ al
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20220924
+DTEND;VALUE=DATE:20220925
+SUMMARY:Gimnástica Segoviana 0-0 CD Don Benito
+DESCRIPTION:Segunda Federación · Grup 5
+LOCATION:La Albuera
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g5-20221002-cd-coria-gimnastica-segoviana-dia@sportca
+ l
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20221002
+DTEND;VALUE=DATE:20221003
+SUMMARY:SEGOVIANA | Segunda Federación · Grup 5 | К5 | ✈️ | CD Coria
+  🇪🇸
+DESCRIPTION:Segunda Federación · Grup 5
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g5-20221002-cd-coria-gimnastica-segoviana@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20221002
+DTEND;VALUE=DATE:20221003
+SUMMARY:CD Coria 1-1 Gimnástica Segoviana
+DESCRIPTION:Segunda Federación · Grup 5
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g5-20221009-gimnastica-segoviana-ud-montijo-dia@sport
+ cal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20221009
+DTEND;VALUE=DATE:20221010
+SUMMARY:SEGOVIANA | Segunda Federación · Grup 5 | К6 | 🏟️ | UD Mont
+ ijo 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 5\nСтадион: La Albuera
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g5-20221009-gimnastica-segoviana-ud-montijo@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20221009
+DTEND;VALUE=DATE:20221010
+SUMMARY:Gimnástica Segoviana 3-2 UD Montijo
+DESCRIPTION:Segunda Federación · Grup 5
+LOCATION:La Albuera
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g5-20221016-cerdanyola-del-valles-fc-gimnastica-segov
+ iana-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20221016
+DTEND;VALUE=DATE:20221017
+SUMMARY:SEGOVIANA | Segunda Federación · Grup 5 | К7 | ✈️ | Cerdanyo
+ la del Vallès FC 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 5
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g5-20221016-cerdanyola-del-valles-fc-gimnastica-segov
+ iana@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20221016
+DTEND;VALUE=DATE:20221017
+SUMMARY:Cerdanyola del Vallès FC 4-2 Gimnástica Segoviana
+DESCRIPTION:Segunda Federación · Grup 5
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g5-20221023-gimnastica-segoviana-ad-alcorcon-b-dia@sp
+ ortcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20221023
+DTEND;VALUE=DATE:20221024
+SUMMARY:SEGOVIANA | Segunda Federación · Grup 5 | К8 | 🏟️ | AD Alco
+ rcón B 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 5\nСтадион: La Albuera
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g5-20221023-gimnastica-segoviana-ad-alcorcon-b@sportc
+ al
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20221023
+DTEND;VALUE=DATE:20221024
+SUMMARY:Gimnástica Segoviana 4-2 AD Alcorcón B
+DESCRIPTION:Segunda Federación · Grup 5
+LOCATION:La Albuera
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g5-20221030-cda-navalcarnero-gimnastica-segoviana-dia
+ @sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20221030
+DTEND;VALUE=DATE:20221031
+SUMMARY:SEGOVIANA | Segunda Federación · Grup 5 | К9 | ✈️ | CDA Nava
+ lcarnero 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 5\nСтадион: Mariano Gonzále
+ z
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g5-20221030-cda-navalcarnero-gimnastica-segoviana@spo
+ rtcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20221030
+DTEND;VALUE=DATE:20221031
+SUMMARY:CDA Navalcarnero 0-0 Gimnástica Segoviana
+DESCRIPTION:Segunda Federación · Grup 5
+LOCATION:Mariano González
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g5-20221106-gimnastica-segoviana-ud-melilla-dia@sport
+ cal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20221106
+DTEND;VALUE=DATE:20221107
+SUMMARY:SEGOVIANA | Segunda Federación · Grup 5 | К10 | 🏟️ | UD Mel
+ illa 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 5\nСтадион: La Albuera
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g5-20221106-gimnastica-segoviana-ud-melilla@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20221106
+DTEND;VALUE=DATE:20221107
+SUMMARY:Gimnástica Segoviana 2-1 UD Melilla
+DESCRIPTION:Segunda Federación · Grup 5
+LOCATION:La Albuera
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g5-20221120-cd-atletico-paso-gimnastica-segoviana-dia
+ @sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20221120
+DTEND;VALUE=DATE:20221121
+SUMMARY:SEGOVIANA | Segunda Federación · Grup 5 | К11 | ✈️ | CD Atl
+ ético Paso 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 5\nСтадион: Municipal
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g5-20221120-cd-atletico-paso-gimnastica-segoviana@spo
+ rtcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20221120
+DTEND;VALUE=DATE:20221121
+SUMMARY:CD Atlético Paso 3-1 Gimnástica Segoviana
+DESCRIPTION:Segunda Federación · Grup 5
+LOCATION:Municipal
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g5-20221127-gimnastica-segoviana-cf-villanovense-dia@
+ sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20221127
+DTEND;VALUE=DATE:20221128
+SUMMARY:SEGOVIANA | Segunda Federación · Grup 5 | К12 | 🏟️ | CF Vil
+ lanovense 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 5\nСтадион: La Albuera
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g5-20221127-gimnastica-segoviana-cf-villanovense@spor
+ tcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20221127
+DTEND;VALUE=DATE:20221128
+SUMMARY:Gimnástica Segoviana 0-0 CF Villanovense
+DESCRIPTION:Segunda Federación · Grup 5
+LOCATION:La Albuera
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g5-20221204-cp-cacereno-gimnastica-segoviana-dia@spor
+ tcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20221204
+DTEND;VALUE=DATE:20221205
+SUMMARY:SEGOVIANA | Segunda Federación · Grup 5 | К13 | ✈️ | CP Cace
+ reño 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 5
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g5-20221204-cp-cacereno-gimnastica-segoviana@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20221204
+DTEND;VALUE=DATE:20221205
+SUMMARY:CP Cacereño 2-2 Gimnástica Segoviana
+DESCRIPTION:Segunda Federación · Grup 5
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g5-20221211-gimnastica-segoviana-cd-diocesano-dia@spo
+ rtcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20221211
+DTEND;VALUE=DATE:20221212
+SUMMARY:SEGOVIANA | Segunda Federación · Grup 5 | К14 | 🏟️ | CD Dio
+ cesano 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 5\nСтадион: La Albuera
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g5-20221211-gimnastica-segoviana-cd-diocesano@sportca
+ l
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20221211
+DTEND;VALUE=DATE:20221212
+SUMMARY:Gimnástica Segoviana 1-0 CD Diocesano
+DESCRIPTION:Segunda Federación · Grup 5
+LOCATION:La Albuera
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g5-20221218-ud-socuellamos-gimnastica-segoviana-dia@s
+ portcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20221218
+DTEND;VALUE=DATE:20221219
+SUMMARY:SEGOVIANA | Segunda Federación · Grup 5 | К15 | ✈️ | UD Socu
+ éllamos 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 5
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g5-20221218-ud-socuellamos-gimnastica-segoviana@sport
+ cal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20221218
+DTEND;VALUE=DATE:20221219
+SUMMARY:UD Socuéllamos 0-2 Gimnástica Segoviana
+DESCRIPTION:Segunda Federación · Grup 5
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g5-20230108-gimnastica-segoviana-cd-guadalajara-dia@s
+ portcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230108
+DTEND;VALUE=DATE:20230109
+SUMMARY:SEGOVIANA | Segunda Federación · Grup 5 | К16 | 🏟️ | CD Gua
+ dalajara 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 5\nСтадион: La Albuera
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g5-20230108-gimnastica-segoviana-cd-guadalajara@sport
+ cal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230108
+DTEND;VALUE=DATE:20230109
+SUMMARY:Gimnástica Segoviana 2-1 CD Guadalajara
+DESCRIPTION:Segunda Federación · Grup 5
+LOCATION:La Albuera
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g5-20230115-ad-union-adarve-gimnastica-segoviana-dia@
+ sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230115
+DTEND;VALUE=DATE:20230116
+SUMMARY:SEGOVIANA | Segunda Federación · Grup 5 | К17 | ✈️ | AD Uni
+ ón Adarve 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 5
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g5-20230115-ad-union-adarve-gimnastica-segoviana@spor
+ tcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230115
+DTEND;VALUE=DATE:20230116
+SUMMARY:AD Unión Adarve 2-0 Gimnástica Segoviana
+DESCRIPTION:Segunda Federación · Grup 5
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g5-20230122-atletico-madrid-b-gimnastica-segoviana-di
+ a@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230122
+DTEND;VALUE=DATE:20230123
+SUMMARY:SEGOVIANA | Segunda Federación · Grup 5 | К18 | ✈️ | Atléti
+ co Madrid B 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 5
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g5-20230122-atletico-madrid-b-gimnastica-segoviana@sp
+ ortcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230122
+DTEND;VALUE=DATE:20230123
+SUMMARY:Atlético Madrid B 2-1 Gimnástica Segoviana
+DESCRIPTION:Segunda Federación · Grup 5
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g5-20230129-gimnastica-segoviana-cd-estepona-dia@spor
+ tcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230129
+DTEND;VALUE=DATE:20230130
+SUMMARY:SEGOVIANA | Segunda Federación · Grup 5 | К19 | 🏟️ | CD Est
+ epona 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 5\nСтадион: La Albuera
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g5-20230129-gimnastica-segoviana-cd-estepona@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230129
+DTEND;VALUE=DATE:20230130
+SUMMARY:Gimnástica Segoviana 0-0 CD Estepona
+DESCRIPTION:Segunda Federación · Grup 5
+LOCATION:La Albuera
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g5-20230205-gimnastica-segoviana-cd-leganes-b-dia@spo
+ rtcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230205
+DTEND;VALUE=DATE:20230206
+SUMMARY:SEGOVIANA | Segunda Federación · Grup 5 | К20 | 🏟️ | CD Leg
+ anés B 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 5\nСтадион: La Albuera
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g5-20230205-gimnastica-segoviana-cd-leganes-b@sportca
+ l
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230205
+DTEND;VALUE=DATE:20230206
+SUMMARY:Gimnástica Segoviana 2-2 CD Leganés B
+DESCRIPTION:Segunda Federación · Grup 5
+LOCATION:La Albuera
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g5-20230212-cd-don-benito-gimnastica-segoviana-dia@sp
+ ortcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230212
+DTEND;VALUE=DATE:20230213
+SUMMARY:SEGOVIANA | Segunda Federación · Grup 5 | К21 | ✈️ | CD Don 
+ Benito 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 5
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g5-20230212-cd-don-benito-gimnastica-segoviana@sportc
+ al
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230212
+DTEND;VALUE=DATE:20230213
+SUMMARY:CD Don Benito 0-0 Gimnástica Segoviana
+DESCRIPTION:Segunda Federación · Grup 5
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g5-20230219-gimnastica-segoviana-cd-coria-dia@sportca
+ l
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230219
+DTEND;VALUE=DATE:20230220
+SUMMARY:SEGOVIANA | Segunda Federación · Grup 5 | К22 | 🏟️ | CD Cor
+ ia 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 5\nСтадион: La Albuera
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g5-20230219-gimnastica-segoviana-cd-coria@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230219
+DTEND;VALUE=DATE:20230220
+SUMMARY:Gimnástica Segoviana 3-0 CD Coria
+DESCRIPTION:Segunda Federación · Grup 5
+LOCATION:La Albuera
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g5-20230226-ud-montijo-gimnastica-segoviana-dia@sport
+ cal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230226
+DTEND;VALUE=DATE:20230227
+SUMMARY:SEGOVIANA | Segunda Federación · Grup 5 | К23 | ✈️ | UD Mont
+ ijo 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 5
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g5-20230226-ud-montijo-gimnastica-segoviana@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230226
+DTEND;VALUE=DATE:20230227
+SUMMARY:UD Montijo 1-2 Gimnástica Segoviana
+DESCRIPTION:Segunda Federación · Grup 5
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g5-20230305-gimnastica-segoviana-cerdanyola-del-valle
+ s-fc-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230305
+DTEND;VALUE=DATE:20230306
+SUMMARY:SEGOVIANA | Segunda Federación · Grup 5 | К24 | 🏟️ | Cerdan
+ yola del Vallès FC 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 5\nСтадион: La Albuera
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g5-20230305-gimnastica-segoviana-cerdanyola-del-valle
+ s-fc@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230305
+DTEND;VALUE=DATE:20230306
+SUMMARY:Gimnástica Segoviana 3-0 Cerdanyola del Vallès FC
+DESCRIPTION:Segunda Federación · Grup 5
+LOCATION:La Albuera
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g5-20230311-ad-alcorcon-b-gimnastica-segoviana-dia@sp
+ ortcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230311
+DTEND;VALUE=DATE:20230312
+SUMMARY:SEGOVIANA | Segunda Federación · Grup 5 | К25 | ✈️ | AD Alco
+ rcón B 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 5
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g5-20230311-ad-alcorcon-b-gimnastica-segoviana@sportc
+ al
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230311
+DTEND;VALUE=DATE:20230312
+SUMMARY:AD Alcorcón B 2-2 Gimnástica Segoviana
+DESCRIPTION:Segunda Federación · Grup 5
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g5-20230319-gimnastica-segoviana-cda-navalcarnero-dia
+ @sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230319
+DTEND;VALUE=DATE:20230320
+SUMMARY:SEGOVIANA | Segunda Federación · Grup 5 | К26 | 🏟️ | CDA Na
+ valcarnero 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 5\nСтадион: La Albuera
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g5-20230319-gimnastica-segoviana-cda-navalcarnero@spo
+ rtcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230319
+DTEND;VALUE=DATE:20230320
+SUMMARY:Gimnástica Segoviana 0-1 CDA Navalcarnero
+DESCRIPTION:Segunda Federación · Grup 5
+LOCATION:La Albuera
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g5-20230326-ud-melilla-gimnastica-segoviana-dia@sport
+ cal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230326
+DTEND;VALUE=DATE:20230327
+SUMMARY:SEGOVIANA | Segunda Federación · Grup 5 | К27 | ✈️ | UD Meli
+ lla 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 5
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g5-20230326-ud-melilla-gimnastica-segoviana@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230326
+DTEND;VALUE=DATE:20230327
+SUMMARY:UD Melilla 1-0 Gimnástica Segoviana
+DESCRIPTION:Segunda Federación · Grup 5
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g5-20230402-gimnastica-segoviana-cd-atletico-paso-dia
+ @sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230402
+DTEND;VALUE=DATE:20230403
+SUMMARY:SEGOVIANA | Segunda Federación · Grup 5 | К28 | 🏟️ | CD Atl
+ ético Paso 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 5\nСтадион: La Albuera
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g5-20230402-gimnastica-segoviana-cd-atletico-paso@spo
+ rtcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230402
+DTEND;VALUE=DATE:20230403
+SUMMARY:Gimnástica Segoviana 2-1 CD Atlético Paso
+DESCRIPTION:Segunda Federación · Grup 5
+LOCATION:La Albuera
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g5-20230408-cf-villanovense-gimnastica-segoviana-dia@
+ sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230408
+DTEND;VALUE=DATE:20230409
+SUMMARY:SEGOVIANA | Segunda Federación · Grup 5 | К29 | ✈️ | CF Vill
+ anovense 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 5
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g5-20230408-cf-villanovense-gimnastica-segoviana@spor
+ tcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230408
+DTEND;VALUE=DATE:20230409
+SUMMARY:CF Villanovense 2-1 Gimnástica Segoviana
+DESCRIPTION:Segunda Federación · Grup 5
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g5-20230416-gimnastica-segoviana-cp-cacereno-dia@spor
+ tcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230416
+DTEND;VALUE=DATE:20230417
+SUMMARY:SEGOVIANA | Segunda Federación · Grup 5 | К30 | 🏟️ | CP Cac
+ ereño 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 5\nСтадион: La Albuera
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g5-20230416-gimnastica-segoviana-cp-cacereno@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230416
+DTEND;VALUE=DATE:20230417
+SUMMARY:Gimnástica Segoviana 1-5 CP Cacereño
+DESCRIPTION:Segunda Federación · Grup 5
+LOCATION:La Albuera
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g5-20230423-cd-diocesano-gimnastica-segoviana-dia@spo
+ rtcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230423
+DTEND;VALUE=DATE:20230424
+SUMMARY:SEGOVIANA | Segunda Federación · Grup 5 | К31 | ✈️ | CD Dioc
+ esano 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 5
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g5-20230423-cd-diocesano-gimnastica-segoviana@sportca
+ l
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230423
+DTEND;VALUE=DATE:20230424
+SUMMARY:CD Diocesano 1-1 Gimnástica Segoviana
+DESCRIPTION:Segunda Federación · Grup 5
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g5-20230430-gimnastica-segoviana-ud-socuellamos-dia@s
+ portcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230430
+DTEND;VALUE=DATE:20230501
+SUMMARY:SEGOVIANA | Segunda Federación · Grup 5 | К32 | 🏟️ | UD Soc
+ uéllamos 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 5\nСтадион: La Albuera
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g5-20230430-gimnastica-segoviana-ud-socuellamos@sport
+ cal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230430
+DTEND;VALUE=DATE:20230501
+SUMMARY:Gimnástica Segoviana 3-2 UD Socuéllamos
+DESCRIPTION:Segunda Federación · Grup 5
+LOCATION:La Albuera
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g5-20230507-cd-guadalajara-gimnastica-segoviana-dia@s
+ portcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230507
+DTEND;VALUE=DATE:20230508
+SUMMARY:SEGOVIANA | Segunda Federación · Grup 5 | К33 | ✈️ | CD Guad
+ alajara 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 5\nСтадион: Estadio Akron
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g5-20230507-cd-guadalajara-gimnastica-segoviana@sport
+ cal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230507
+DTEND;VALUE=DATE:20230508
+SUMMARY:CD Guadalajara 3-1 Gimnástica Segoviana
+DESCRIPTION:Segunda Federación · Grup 5
+LOCATION:Estadio Akron
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g5-20230514-gimnastica-segoviana-ad-union-adarve-dia@
+ sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230514
+DTEND;VALUE=DATE:20230515
+SUMMARY:SEGOVIANA | Segunda Federación · Grup 5 | К34 | 🏟️ | AD Uni
+ ón Adarve 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 5\nСтадион: La Albuera
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g5-20230514-gimnastica-segoviana-ad-union-adarve@spor
+ tcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230514
+DTEND;VALUE=DATE:20230515
+SUMMARY:Gimnástica Segoviana 2-0 AD Unión Adarve
+DESCRIPTION:Segunda Federación · Grup 5
+LOCATION:La Albuera
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g4-20230521-gimnastica-segoviana-rc-recreativo-de-hue
+ lva-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230521
+DTEND;VALUE=DATE:20230522
+SUMMARY:SEGOVIANA | Segunda Federación · Grup 4 | Плеј-оф - Пол
+ уфиналиња | 🏟️ | RC Recreativo de Huelva 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 4\nСтадион: Estadio municipa
+ l de La Albuera\, Segovia
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g4-20230521-gimnastica-segoviana-rc-recreativo-de-hue
+ lva@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230521
+DTEND;VALUE=DATE:20230522
+SUMMARY:Gimnástica Segoviana 0-0 RC Recreativo de Huelva
+DESCRIPTION:Segunda Federación · Grup 4
+LOCATION:Estadio municipal de La Albuera\, Segovia
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g5-20230521-gimnastica-segoviana-rc-recreativo-de-hue
+ lva-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230521
+DTEND;VALUE=DATE:20230522
+SUMMARY:SEGOVIANA | Segunda Federación · Grup 5 | Плеј-оф - Пол
+ уфиналиња | 🏟️ | RC Recreativo de Huelva 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 5\nСтадион: Estadio municipa
+ l de La Albuera\, Segovia
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g5-20230521-gimnastica-segoviana-rc-recreativo-de-hue
+ lva@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230521
+DTEND;VALUE=DATE:20230522
+SUMMARY:Gimnástica Segoviana 0-0 RC Recreativo de Huelva
+DESCRIPTION:Segunda Federación · Grup 5
+LOCATION:Estadio municipal de La Albuera\, Segovia
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g4-20230528-rc-recreativo-de-huelva-gimnastica-segovi
+ ana-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230528
+DTEND;VALUE=DATE:20230529
+SUMMARY:SEGOVIANA | Segunda Federación · Grup 4 | Плеј-оф - Пол
+ уфиналиња | ✈️ | RC Recreativo de Huelva 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 4\nСтадион: Estadio Nuevo Co
+ lombino\, Huelva
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g4-20230528-rc-recreativo-de-huelva-gimnastica-segovi
+ ana@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230528
+DTEND;VALUE=DATE:20230529
+SUMMARY:RC Recreativo de Huelva 1-0 Gimnástica Segoviana
+DESCRIPTION:Segunda Federación · Grup 4
+LOCATION:Estadio Nuevo Colombino\, Huelva
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g5-20230528-rc-recreativo-de-huelva-gimnastica-segovi
+ ana-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230528
+DTEND;VALUE=DATE:20230529
+SUMMARY:SEGOVIANA | Segunda Federación · Grup 5 | Плеј-оф - Пол
+ уфиналиња | ✈️ | RC Recreativo de Huelva 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 5\nСтадион: Estadio Nuevo Co
+ lombino\, Huelva
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g5-20230528-rc-recreativo-de-huelva-gimnastica-segovi
+ ana@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230528
+DTEND;VALUE=DATE:20230529
+SUMMARY:RC Recreativo de Huelva 1-0 Gimnástica Segoviana
+DESCRIPTION:Segunda Federación · Grup 5
+LOCATION:Estadio Nuevo Colombino\, Huelva
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g5-20230903-gimnastica-segoviana-cd-numancia-dia@spor
+ tcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230903
+DTEND;VALUE=DATE:20230904
+SUMMARY:SEGOVIANA | Segunda Federación · Grup 5 | К1 | 🏟️ | CD Numa
+ ncia 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 5\nСтадион: La Albuera
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g5-20230903-gimnastica-segoviana-cd-numancia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230903
+DTEND;VALUE=DATE:20230904
+SUMMARY:Gimnástica Segoviana 2-0 CD Numancia
+DESCRIPTION:Segunda Federación · Grup 5
+LOCATION:La Albuera
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g5-20230910-cda-navalcarnero-gimnastica-segoviana-dia
+ @sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230910
+DTEND;VALUE=DATE:20230911
+SUMMARY:SEGOVIANA | Segunda Federación · Grup 5 | К2 | ✈️ | CDA Nava
+ lcarnero 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 5\nСтадион: Mariano Gonzále
+ z
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g5-20230910-cda-navalcarnero-gimnastica-segoviana@spo
+ rtcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230910
+DTEND;VALUE=DATE:20230911
+SUMMARY:CDA Navalcarnero 2-2 Gimnástica Segoviana
+DESCRIPTION:Segunda Federación · Grup 5
+LOCATION:Mariano González
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g5-20230917-gimnastica-segoviana-cf-villanovense-dia@
+ sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230917
+DTEND;VALUE=DATE:20230918
+SUMMARY:SEGOVIANA | Segunda Federación · Grup 5 | К3 | 🏟️ | CF Vill
+ anovense 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 5\nСтадион: La Albuera
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g5-20230917-gimnastica-segoviana-cf-villanovense@spor
+ tcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230917
+DTEND;VALUE=DATE:20230918
+SUMMARY:Gimnástica Segoviana 3-0 CF Villanovense
+DESCRIPTION:Segunda Federación · Grup 5
+LOCATION:La Albuera
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g5-20230924-getafe-cf-b-gimnastica-segoviana-dia@spor
+ tcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230924
+DTEND;VALUE=DATE:20230925
+SUMMARY:SEGOVIANA | Segunda Federación · Grup 5 | К4 | ✈️ | Getafe C
+ F B 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 5\nСтадион: Ciudad Deportiva
+  Getafe CF
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g5-20230924-getafe-cf-b-gimnastica-segoviana@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230924
+DTEND;VALUE=DATE:20230925
+SUMMARY:Getafe CF B 1-1 Gimnástica Segoviana
+DESCRIPTION:Segunda Federación · Grup 5
+LOCATION:Ciudad Deportiva Getafe CF
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g5-20231001-gimnastica-segoviana-cd-mensajero-dia@spo
+ rtcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20231001
+DTEND;VALUE=DATE:20231002
+SUMMARY:SEGOVIANA | Segunda Federación · Grup 5 | К5 | 🏟️ | CD Mens
+ ajero 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 5\nСтадион: La Albuera
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g5-20231001-gimnastica-segoviana-cd-mensajero@sportca
+ l
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20231001
+DTEND;VALUE=DATE:20231002
+SUMMARY:Gimnástica Segoviana 0-0 CD Mensajero
+DESCRIPTION:Segunda Federación · Grup 5
+LOCATION:La Albuera
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g5-20231008-ud-san-sebastian-de-los-reyes-gimnastica-
+ segoviana-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20231008
+DTEND;VALUE=DATE:20231009
+SUMMARY:SEGOVIANA | Segunda Federación · Grup 5 | К6 | ✈️ | UD San S
+ ebastián de los Reyes 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 5\nСтадион: Nuevo Matapiñon
+ era
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g5-20231008-ud-san-sebastian-de-los-reyes-gimnastica-
+ segoviana@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20231008
+DTEND;VALUE=DATE:20231009
+SUMMARY:UD San Sebastián de los Reyes 0-0 Gimnástica Segoviana
+DESCRIPTION:Segunda Federación · Grup 5
+LOCATION:Nuevo Matapiñonera
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g5-20231015-gimnastica-segoviana-ad-union-adarve-dia@
+ sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20231015
+DTEND;VALUE=DATE:20231016
+SUMMARY:SEGOVIANA | Segunda Federación · Grup 5 | К7 | 🏟️ | AD Uni
+ ón Adarve 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 5\nСтадион: La Albuera
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g5-20231015-gimnastica-segoviana-ad-union-adarve@spor
+ tcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20231015
+DTEND;VALUE=DATE:20231016
+SUMMARY:Gimnástica Segoviana 0-1 AD Unión Adarve
+DESCRIPTION:Segunda Federación · Grup 5
+LOCATION:La Albuera
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g5-20231022-cd-guadalajara-gimnastica-segoviana-dia@s
+ portcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20231022
+DTEND;VALUE=DATE:20231023
+SUMMARY:SEGOVIANA | Segunda Federación · Grup 5 | К8 | ✈️ | CD Guada
+ lajara 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 5\nСтадион: Estadio Akron
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g5-20231022-cd-guadalajara-gimnastica-segoviana@sport
+ cal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20231022
+DTEND;VALUE=DATE:20231023
+SUMMARY:CD Guadalajara 1-1 Gimnástica Segoviana
+DESCRIPTION:Segunda Federación · Grup 5
+LOCATION:Estadio Akron
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g5-20231029-gimnastica-segoviana-ud-san-fernando-dia@
+ sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20231029
+DTEND;VALUE=DATE:20231030
+SUMMARY:SEGOVIANA | Segunda Federación · Grup 5 | К9 | 🏟️ | UD San 
+ Fernando 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 5\nСтадион: La Albuera
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g5-20231029-gimnastica-segoviana-ud-san-fernando@spor
+ tcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20231029
+DTEND;VALUE=DATE:20231030
+SUMMARY:Gimnástica Segoviana 1-0 UD San Fernando
+DESCRIPTION:Segunda Federación · Grup 5
+LOCATION:La Albuera
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g5-20231105-cd-e-ursaria-gimnastica-segoviana-dia@spo
+ rtcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20231105
+DTEND;VALUE=DATE:20231106
+SUMMARY:SEGOVIANA | Segunda Federación · Grup 5 | К10 | ✈️ | CD E. U
+ rsaria 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 5
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g5-20231105-cd-e-ursaria-gimnastica-segoviana@sportca
+ l
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20231105
+DTEND;VALUE=DATE:20231106
+SUMMARY:CD E. Ursaria 3-0 Gimnástica Segoviana
+DESCRIPTION:Segunda Federación · Grup 5
+END:VEVENT
+BEGIN:VEVENT
 UID:copadelrey-20231108-gimnastica-segoviana-sestao-river-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20231108
 DTEND;VALUE=DATE:20231109
 SUMMARY:SEGOVIANA | Копа дел Реј | Прво коло | 🏟️ | 
@@ -132,7 +1763,7 @@ DESCRIPTION:Почеток: 18:00 (Europe/Madrid) · Копа дел Реј
 END:VEVENT
 BEGIN:VEVENT
 UID:copadelrey-20231108-gimnastica-segoviana-sestao-river@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART:20231108T170000Z
 DTEND:20231108T184500Z
 SUMMARY:Gimnástica Segoviana 3-4 Sestao River
@@ -140,8 +1771,657 @@ DESCRIPTION:Копа дел Реј
 LOCATION:La Albuera\, Segovia
 END:VEVENT
 BEGIN:VEVENT
+UID:segundafederacion-g5-20231112-gimnastica-segoviana-cf-talavera-de-la-re
+ ina-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20231112
+DTEND;VALUE=DATE:20231113
+SUMMARY:SEGOVIANA | Segunda Federación · Grup 5 | К11 | 🏟️ | CF Tal
+ avera de la Reina 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 5\nСтадион: La Albuera
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g5-20231112-gimnastica-segoviana-cf-talavera-de-la-re
+ ina@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20231112
+DTEND;VALUE=DATE:20231113
+SUMMARY:Gimnástica Segoviana 0-1 CF Talavera de la Reina
+DESCRIPTION:Segunda Federación · Grup 5
+LOCATION:La Albuera
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g5-20231119-cp-cacereno-gimnastica-segoviana-dia@spor
+ tcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20231119
+DTEND;VALUE=DATE:20231120
+SUMMARY:SEGOVIANA | Segunda Federación · Grup 5 | К12 | ✈️ | CP Cace
+ reño 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 5
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g5-20231119-cp-cacereno-gimnastica-segoviana@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20231119
+DTEND;VALUE=DATE:20231120
+SUMMARY:CP Cacereño 2-3 Gimnástica Segoviana
+DESCRIPTION:Segunda Federación · Grup 5
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g5-20231126-cd-badajoz-gimnastica-segoviana-dia@sport
+ cal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20231126
+DTEND;VALUE=DATE:20231127
+SUMMARY:SEGOVIANA | Segunda Federación · Grup 5 | К13 | ✈️ | CD Bada
+ joz 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 5
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g5-20231126-cd-badajoz-gimnastica-segoviana@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20231126
+DTEND;VALUE=DATE:20231127
+SUMMARY:CD Badajoz 0-1 Gimnástica Segoviana
+DESCRIPTION:Segunda Federación · Grup 5
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g5-20231203-gimnastica-segoviana-ud-montijo-dia@sport
+ cal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20231203
+DTEND;VALUE=DATE:20231204
+SUMMARY:SEGOVIANA | Segunda Federación · Grup 5 | К14 | 🏟️ | UD Mon
+ tijo 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 5\nСтадион: La Albuera
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g5-20231203-gimnastica-segoviana-ud-montijo@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20231203
+DTEND;VALUE=DATE:20231204
+SUMMARY:Gimnástica Segoviana 4-1 UD Montijo
+DESCRIPTION:Segunda Federación · Grup 5
+LOCATION:La Albuera
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g5-20231210-ad-llerenense-gimnastica-segoviana-dia@sp
+ ortcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20231210
+DTEND;VALUE=DATE:20231211
+SUMMARY:SEGOVIANA | Segunda Federación · Grup 5 | К15 | ✈️ | AD Ller
+ enense 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 5
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g5-20231210-ad-llerenense-gimnastica-segoviana@sportc
+ al
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20231210
+DTEND;VALUE=DATE:20231211
+SUMMARY:AD Llerenense 1-1 Gimnástica Segoviana
+DESCRIPTION:Segunda Federación · Grup 5
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g5-20231217-gimnastica-segoviana-cd-atletico-paso-dia
+ @sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20231217
+DTEND;VALUE=DATE:20231218
+SUMMARY:SEGOVIANA | Segunda Federación · Grup 5 | К16 | 🏟️ | CD Atl
+ ético Paso 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 5\nСтадион: La Albuera
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g5-20231217-gimnastica-segoviana-cd-atletico-paso@spo
+ rtcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20231217
+DTEND;VALUE=DATE:20231218
+SUMMARY:Gimnástica Segoviana 2-1 CD Atlético Paso
+DESCRIPTION:Segunda Federación · Grup 5
+LOCATION:La Albuera
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g5-20240107-cd-illescas-gimnastica-segoviana-dia@spor
+ tcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20240107
+DTEND;VALUE=DATE:20240108
+SUMMARY:SEGOVIANA | Segunda Federación · Grup 5 | К17 | ✈️ | CD Ille
+ scas 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 5
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g5-20240107-cd-illescas-gimnastica-segoviana@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20240107
+DTEND;VALUE=DATE:20240108
+SUMMARY:CD Illescas 0-0 Gimnástica Segoviana
+DESCRIPTION:Segunda Federación · Grup 5
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g5-20240114-cd-numancia-gimnastica-segoviana-dia@spor
+ tcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20240114
+DTEND;VALUE=DATE:20240115
+SUMMARY:SEGOVIANA | Segunda Federación · Grup 5 | К18 | ✈️ | CD Numa
+ ncia 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 5\nСтадион: Nuevo Estadio Lo
+ s Pajaritos
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g5-20240114-cd-numancia-gimnastica-segoviana@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20240114
+DTEND;VALUE=DATE:20240115
+SUMMARY:CD Numancia 3-1 Gimnástica Segoviana
+DESCRIPTION:Segunda Federación · Grup 5
+LOCATION:Nuevo Estadio Los Pajaritos
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g5-20240121-gimnastica-segoviana-cda-navalcarnero-dia
+ @sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20240121
+DTEND;VALUE=DATE:20240122
+SUMMARY:SEGOVIANA | Segunda Federación · Grup 5 | К19 | 🏟️ | CDA Na
+ valcarnero 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 5\nСтадион: La Albuera
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g5-20240121-gimnastica-segoviana-cda-navalcarnero@spo
+ rtcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20240121
+DTEND;VALUE=DATE:20240122
+SUMMARY:Gimnástica Segoviana 0-0 CDA Navalcarnero
+DESCRIPTION:Segunda Federación · Grup 5
+LOCATION:La Albuera
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g5-20240128-cf-villanovense-gimnastica-segoviana-dia@
+ sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20240128
+DTEND;VALUE=DATE:20240129
+SUMMARY:SEGOVIANA | Segunda Federación · Grup 5 | К20 | ✈️ | CF Vill
+ anovense 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 5
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g5-20240128-cf-villanovense-gimnastica-segoviana@spor
+ tcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20240128
+DTEND;VALUE=DATE:20240129
+SUMMARY:CF Villanovense 1-2 Gimnástica Segoviana
+DESCRIPTION:Segunda Federación · Grup 5
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g5-20240204-gimnastica-segoviana-getafe-cf-b-dia@spor
+ tcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20240204
+DTEND;VALUE=DATE:20240205
+SUMMARY:SEGOVIANA | Segunda Federación · Grup 5 | К21 | 🏟️ | Getafe
+  CF B 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 5\nСтадион: La Albuera
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g5-20240204-gimnastica-segoviana-getafe-cf-b@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20240204
+DTEND;VALUE=DATE:20240205
+SUMMARY:Gimnástica Segoviana 1-1 Getafe CF B
+DESCRIPTION:Segunda Federación · Grup 5
+LOCATION:La Albuera
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g5-20240211-cd-mensajero-gimnastica-segoviana-dia@spo
+ rtcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20240211
+DTEND;VALUE=DATE:20240212
+SUMMARY:SEGOVIANA | Segunda Federación · Grup 5 | К22 | ✈️ | CD Mens
+ ajero 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 5
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g5-20240211-cd-mensajero-gimnastica-segoviana@sportca
+ l
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20240211
+DTEND;VALUE=DATE:20240212
+SUMMARY:CD Mensajero 0-1 Gimnástica Segoviana
+DESCRIPTION:Segunda Federación · Grup 5
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g5-20240218-gimnastica-segoviana-ud-san-sebastian-de-
+ los-reyes-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20240218
+DTEND;VALUE=DATE:20240219
+SUMMARY:SEGOVIANA | Segunda Federación · Grup 5 | К23 | 🏟️ | UD San
+  Sebastián de los Reyes 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 5\nСтадион: La Albuera
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g5-20240218-gimnastica-segoviana-ud-san-sebastian-de-
+ los-reyes@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20240218
+DTEND;VALUE=DATE:20240219
+SUMMARY:Gimnástica Segoviana 1-0 UD San Sebastián de los Reyes
+DESCRIPTION:Segunda Federación · Grup 5
+LOCATION:La Albuera
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g5-20240225-ad-union-adarve-gimnastica-segoviana-dia@
+ sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20240225
+DTEND;VALUE=DATE:20240226
+SUMMARY:SEGOVIANA | Segunda Federación · Grup 5 | К24 | ✈️ | AD Uni
+ ón Adarve 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 5
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g5-20240225-ad-union-adarve-gimnastica-segoviana@spor
+ tcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20240225
+DTEND;VALUE=DATE:20240226
+SUMMARY:AD Unión Adarve 3-3 Gimnástica Segoviana
+DESCRIPTION:Segunda Federación · Grup 5
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g5-20240310-ud-san-fernando-gimnastica-segoviana-dia@
+ sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20240310
+DTEND;VALUE=DATE:20240311
+SUMMARY:SEGOVIANA | Segunda Federación · Grup 5 | К26 | ✈️ | UD San 
+ Fernando 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 5
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g5-20240310-ud-san-fernando-gimnastica-segoviana@spor
+ tcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20240310
+DTEND;VALUE=DATE:20240311
+SUMMARY:UD San Fernando 1-0 Gimnástica Segoviana
+DESCRIPTION:Segunda Federación · Grup 5
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g5-20240317-gimnastica-segoviana-cd-e-ursaria-dia@spo
+ rtcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20240317
+DTEND;VALUE=DATE:20240318
+SUMMARY:SEGOVIANA | Segunda Federación · Grup 5 | К27 | 🏟️ | CD E. 
+ Ursaria 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 5\nСтадион: La Albuera
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g5-20240317-gimnastica-segoviana-cd-e-ursaria@sportca
+ l
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20240317
+DTEND;VALUE=DATE:20240318
+SUMMARY:Gimnástica Segoviana 2-0 CD E. Ursaria
+DESCRIPTION:Segunda Federación · Grup 5
+LOCATION:La Albuera
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g5-20240324-cf-talavera-de-la-reina-gimnastica-segovi
+ ana-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20240324
+DTEND;VALUE=DATE:20240325
+SUMMARY:SEGOVIANA | Segunda Federación · Grup 5 | К28 | ✈️ | CF Tala
+ vera de la Reina 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 5\nСтадион: Diego Mateo "Zar
+ ra"
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g5-20240324-cf-talavera-de-la-reina-gimnastica-segovi
+ ana@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20240324
+DTEND;VALUE=DATE:20240325
+SUMMARY:CF Talavera de la Reina 1-0 Gimnástica Segoviana
+DESCRIPTION:Segunda Federación · Grup 5
+LOCATION:Diego Mateo "Zarra"
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g5-20240327-gimnastica-segoviana-cd-guadalajara-dia@s
+ portcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20240327
+DTEND;VALUE=DATE:20240328
+SUMMARY:SEGOVIANA | Segunda Federación · Grup 5 | К25 | 🏟️ | CD Gua
+ dalajara 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 5\nСтадион: La Albuera
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g5-20240327-gimnastica-segoviana-cd-guadalajara@sport
+ cal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20240327
+DTEND;VALUE=DATE:20240328
+SUMMARY:Gimnástica Segoviana 2-0 CD Guadalajara
+DESCRIPTION:Segunda Federación · Grup 5
+LOCATION:La Albuera
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g5-20240331-gimnastica-segoviana-cp-cacereno-dia@spor
+ tcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20240331
+DTEND;VALUE=DATE:20240401
+SUMMARY:SEGOVIANA | Segunda Federación · Grup 5 | К29 | 🏟️ | CP Cac
+ ereño 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 5\nСтадион: La Albuera
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g5-20240331-gimnastica-segoviana-cp-cacereno@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20240331
+DTEND;VALUE=DATE:20240401
+SUMMARY:Gimnástica Segoviana 5-0 CP Cacereño
+DESCRIPTION:Segunda Federación · Grup 5
+LOCATION:La Albuera
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g5-20240407-gimnastica-segoviana-cd-badajoz-dia@sport
+ cal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20240407
+DTEND;VALUE=DATE:20240408
+SUMMARY:SEGOVIANA | Segunda Federación · Grup 5 | К30 | 🏟️ | CD Bad
+ ajoz 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 5\nСтадион: La Albuera
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g5-20240407-gimnastica-segoviana-cd-badajoz@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20240407
+DTEND;VALUE=DATE:20240408
+SUMMARY:Gimnástica Segoviana 2-1 CD Badajoz
+DESCRIPTION:Segunda Federación · Grup 5
+LOCATION:La Albuera
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g5-20240414-ud-montijo-gimnastica-segoviana-dia@sport
+ cal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20240414
+DTEND;VALUE=DATE:20240415
+SUMMARY:SEGOVIANA | Segunda Federación · Grup 5 | К31 | ✈️ | UD Mont
+ ijo 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 5
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g5-20240414-ud-montijo-gimnastica-segoviana@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20240414
+DTEND;VALUE=DATE:20240415
+SUMMARY:UD Montijo 0-2 Gimnástica Segoviana
+DESCRIPTION:Segunda Federación · Grup 5
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g5-20240421-gimnastica-segoviana-ad-llerenense-dia@sp
+ ortcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20240421
+DTEND;VALUE=DATE:20240422
+SUMMARY:SEGOVIANA | Segunda Federación · Grup 5 | К32 | 🏟️ | AD Lle
+ renense 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 5\nСтадион: La Albuera
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g5-20240421-gimnastica-segoviana-ad-llerenense@sportc
+ al
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20240421
+DTEND;VALUE=DATE:20240422
+SUMMARY:Gimnástica Segoviana 1-0 AD Llerenense
+DESCRIPTION:Segunda Federación · Grup 5
+LOCATION:La Albuera
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g5-20240428-cd-atletico-paso-gimnastica-segoviana-dia
+ @sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20240428
+DTEND;VALUE=DATE:20240429
+SUMMARY:SEGOVIANA | Segunda Federación · Grup 5 | К33 | ✈️ | CD Atl
+ ético Paso 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 5\nСтадион: Municipal
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g5-20240428-cd-atletico-paso-gimnastica-segoviana@spo
+ rtcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20240428
+DTEND;VALUE=DATE:20240429
+SUMMARY:CD Atlético Paso 2-1 Gimnástica Segoviana
+DESCRIPTION:Segunda Federación · Grup 5
+LOCATION:Municipal
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g5-20240505-gimnastica-segoviana-cd-illescas-dia@spor
+ tcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20240505
+DTEND;VALUE=DATE:20240506
+SUMMARY:SEGOVIANA | Segunda Federación · Grup 5 | К34 | 🏟️ | CD Ill
+ escas 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 5\nСтадион: La Albuera
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g5-20240505-gimnastica-segoviana-cd-illescas@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20240505
+DTEND;VALUE=DATE:20240506
+SUMMARY:Gimnástica Segoviana 1-0 CD Illescas
+DESCRIPTION:Segunda Federación · Grup 5
+LOCATION:La Albuera
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20240824-sd-amorebieta-gimnastica-segoviana-dia@spo
+ rtcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20240824
+DTEND;VALUE=DATE:20240825
+SUMMARY:SEGOVIANA | Primera Federación · Grup 1 | К1 | ✈️ | SD Amore
+ bieta 🇪🇸
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20240824-sd-amorebieta-gimnastica-segoviana@sportca
+ l
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20240824
+DTEND;VALUE=DATE:20240825
+SUMMARY:SD Amorebieta 0-1 Gimnástica Segoviana
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20240901-gimnastica-segoviana-sd-ponferradina-dia@s
+ portcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20240901
+DTEND;VALUE=DATE:20240902
+SUMMARY:SEGOVIANA | Primera Federación · Grup 1 | К2 | 🏟️ | SD Ponf
+ erradina 🇪🇸
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20240901-gimnastica-segoviana-sd-ponferradina@sport
+ cal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20240901
+DTEND;VALUE=DATE:20240902
+SUMMARY:Gimnástica Segoviana 2-2 SD Ponferradina
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20240908-barakaldo-cf-gimnastica-segoviana-dia@spor
+ tcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20240908
+DTEND;VALUE=DATE:20240909
+SUMMARY:SEGOVIANA | Primera Federación · Grup 1 | К3 | ✈️ | Barakald
+ o CF 🇪🇸
+DESCRIPTION:Primera Federación · Grup 1\nСтадион: Estadio Nuevo La
+ sesarre
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20240908-barakaldo-cf-gimnastica-segoviana@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20240908
+DTEND;VALUE=DATE:20240909
+SUMMARY:Barakaldo CF 2-0 Gimnástica Segoviana
+DESCRIPTION:Primera Federación · Grup 1
+LOCATION:Estadio Nuevo Lasesarre
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20240914-ourense-cf-gimnastica-segoviana-dia@sportc
+ al
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20240914
+DTEND;VALUE=DATE:20240915
+SUMMARY:SEGOVIANA | Primera Federación · Grup 1 | К4 | ✈️ | Ourense 
+ CF 🇪🇸
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20240914-ourense-cf-gimnastica-segoviana@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20240914
+DTEND;VALUE=DATE:20240915
+SUMMARY:Ourense CF 0-0 Gimnástica Segoviana
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20240922-gimnastica-segoviana-athletic-club-b-dia@s
+ portcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20240922
+DTEND;VALUE=DATE:20240923
+SUMMARY:SEGOVIANA | Primera Federación · Grup 1 | К5 | 🏟️ | Athleti
+ c Club B 🇪🇸
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20240922-gimnastica-segoviana-athletic-club-b@sport
+ cal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20240922
+DTEND;VALUE=DATE:20240923
+SUMMARY:Gimnástica Segoviana 2-1 Athletic Club B
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20240929-cd-arenteiro-gimnastica-segoviana-dia@spor
+ tcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20240929
+DTEND;VALUE=DATE:20240930
+SUMMARY:SEGOVIANA | Primera Federación · Grup 1 | К6 | ✈️ | CD Arent
+ eiro 🇪🇸
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20240929-cd-arenteiro-gimnastica-segoviana@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20240929
+DTEND;VALUE=DATE:20240930
+SUMMARY:CD Arenteiro 2-0 Gimnástica Segoviana
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20241006-gimnastica-segoviana-zamora-cf-dia@sportca
+ l
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20241006
+DTEND;VALUE=DATE:20241007
+SUMMARY:SEGOVIANA | Primera Federación · Grup 1 | К7 | 🏟️ | Zamora 
+ CF 🇪🇸
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20241006-gimnastica-segoviana-zamora-cf@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20241006
+DTEND;VALUE=DATE:20241007
+SUMMARY:Gimnástica Segoviana 1-1 Zamora CF
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20241012-ca-osasuna-b-gimnastica-segoviana-dia@spor
+ tcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20241012
+DTEND;VALUE=DATE:20241013
+SUMMARY:SEGOVIANA | Primera Federación · Grup 1 | К8 | ✈️ | CA Osasu
+ na B 🇪🇸
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20241012-ca-osasuna-b-gimnastica-segoviana@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20241012
+DTEND;VALUE=DATE:20241013
+SUMMARY:CA Osasuna B 3-2 Gimnástica Segoviana
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20241020-gimnastica-segoviana-real-union-dia@sportc
+ al
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20241020
+DTEND;VALUE=DATE:20241021
+SUMMARY:SEGOVIANA | Primera Federación · Grup 1 | К9 | 🏟️ | Real Un
+ ión 🇪🇸
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20241020-gimnastica-segoviana-real-union@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20241020
+DTEND;VALUE=DATE:20241021
+SUMMARY:Gimnástica Segoviana 3-0 Real Unión
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20241026-celta-fortuna-gimnastica-segoviana-dia@spo
+ rtcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20241026
+DTEND;VALUE=DATE:20241027
+SUMMARY:SEGOVIANA | Primera Federación · Grup 1 | К10 | ✈️ | Celta F
+ ortuna 🇪🇸
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20241026-celta-fortuna-gimnastica-segoviana@sportca
+ l
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20241026
+DTEND;VALUE=DATE:20241027
+SUMMARY:Celta Fortuna 4-1 Gimnástica Segoviana
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
 UID:copadelrey-20241030-cacereno-gimnastica-segoviana-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20241030
 DTEND;VALUE=DATE:20241031
 SUMMARY:SEGOVIANA | Копа дел Реј | Прво коло | ✈️ | C
@@ -151,7 +2431,7 @@ DESCRIPTION:Почеток: 20:30 (Europe/Madrid) · Копа дел Реј
 END:VEVENT
 BEGIN:VEVENT
 UID:copadelrey-20241030-cacereno-gimnastica-segoviana@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART:20241030T193000Z
 DTEND:20241030T211500Z
 SUMMARY:Cacereño 2-1 Gimnástica Segoviana
@@ -159,9 +2439,1180 @@ DESCRIPTION:Копа дел Реј
 LOCATION:Príncipe Felipe\, Cáceres
 END:VEVENT
 BEGIN:VEVENT
+UID:primerafederaciong1-20241102-gimnastica-segoviana-fc-barcelona-atletic-
+ dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20241102
+DTEND;VALUE=DATE:20241103
+SUMMARY:SEGOVIANA | Primera Federación · Grup 1 | К11 | 🏟️ | FC Bar
+ celona Atlètic 🇪🇸
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20241102-gimnastica-segoviana-fc-barcelona-atletic@
+ sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20241102
+DTEND;VALUE=DATE:20241103
+SUMMARY:Gimnástica Segoviana 2-2 FC Barcelona Atlètic
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20241108-sd-tarazona-gimnastica-segoviana-dia@sport
+ cal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20241108
+DTEND;VALUE=DATE:20241109
+SUMMARY:SEGOVIANA | Primera Federación · Grup 1 | К12 | ✈️ | SD Tara
+ zona 🇪🇸
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20241108-sd-tarazona-gimnastica-segoviana@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20241108
+DTEND;VALUE=DATE:20241109
+SUMMARY:SD Tarazona 2-2 Gimnástica Segoviana
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20241117-gimnastica-segoviana-sestao-river-dia@spor
+ tcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20241117
+DTEND;VALUE=DATE:20241118
+SUMMARY:SEGOVIANA | Primera Federación · Grup 1 | К13 | 🏟️ | Sestao
+  River 🇪🇸
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20241117-gimnastica-segoviana-sestao-river@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20241117
+DTEND;VALUE=DATE:20241118
+SUMMARY:Gimnástica Segoviana 0-0 Sestao River
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20241123-real-sociedad-b-gimnastica-segoviana-dia@s
+ portcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20241123
+DTEND;VALUE=DATE:20241124
+SUMMARY:SEGOVIANA | Primera Federación · Grup 1 | К14 | ✈️ | Real So
+ ciedad B 🇪🇸
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20241123-real-sociedad-b-gimnastica-segoviana@sport
+ cal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20241123
+DTEND;VALUE=DATE:20241124
+SUMMARY:Real Sociedad B 4-1 Gimnástica Segoviana
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20241201-gimnastica-segoviana-fc-andorra-dia@sportc
+ al
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20241201
+DTEND;VALUE=DATE:20241202
+SUMMARY:SEGOVIANA | Primera Federación · Grup 1 | К15 | 🏟️ | FC And
+ orra 🇪🇸
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20241201-gimnastica-segoviana-fc-andorra@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20241201
+DTEND;VALUE=DATE:20241202
+SUMMARY:Gimnástica Segoviana 3-2 FC Andorra
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20241207-gimnastica-segoviana-unionistas-de-salaman
+ ca-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20241207
+DTEND;VALUE=DATE:20241208
+SUMMARY:SEGOVIANA | Primera Federación · Grup 1 | К16 | 🏟️ | Unioni
+ stas de Salamanca 🇪🇸
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20241207-gimnastica-segoviana-unionistas-de-salaman
+ ca@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20241207
+DTEND;VALUE=DATE:20241208
+SUMMARY:Gimnástica Segoviana 1-1 Unionistas de Salamanca
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20241215-cultural-leonesa-gimnastica-segoviana-dia@
+ sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20241215
+DTEND;VALUE=DATE:20241216
+SUMMARY:SEGOVIANA | Primera Federación · Grup 1 | К17 | ✈️ | Cultura
+ l Leonesa 🇪🇸
+DESCRIPTION:Primera Federación · Grup 1\nСтадион: Estadio Reino de
+  León
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20241215-cultural-leonesa-gimnastica-segoviana@spor
+ tcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20241215
+DTEND;VALUE=DATE:20241216
+SUMMARY:Cultural Leonesa 2-3 Gimnástica Segoviana
+DESCRIPTION:Primera Federación · Grup 1
+LOCATION:Estadio Reino de León
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20241222-gimnastica-segoviana-cd-lugo-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20241222
+DTEND;VALUE=DATE:20241223
+SUMMARY:SEGOVIANA | Primera Federación · Grup 1 | К18 | 🏟️ | CD Lug
+ o 🇪🇸
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20241222-gimnastica-segoviana-cd-lugo@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20241222
+DTEND;VALUE=DATE:20241223
+SUMMARY:Gimnástica Segoviana 1-0 CD Lugo
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20250111-gimnastic-de-tarragona-gimnastica-segovian
+ a-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20250111
+DTEND;VALUE=DATE:20250112
+SUMMARY:SEGOVIANA | Primera Federación · Grup 1 | К19 | ✈️ | Gimnàs
+ tic de Tarragona 🇪🇸
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20250111-gimnastic-de-tarragona-gimnastica-segovian
+ a@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20250111
+DTEND;VALUE=DATE:20250112
+SUMMARY:Gimnàstic de Tarragona 5-0 Gimnástica Segoviana
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20250118-gimnastica-segoviana-cd-arenteiro-dia@spor
+ tcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20250118
+DTEND;VALUE=DATE:20250119
+SUMMARY:SEGOVIANA | Primera Federación · Grup 1 | К20 | 🏟️ | CD Are
+ nteiro 🇪🇸
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20250118-gimnastica-segoviana-cd-arenteiro@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20250118
+DTEND;VALUE=DATE:20250119
+SUMMARY:Gimnástica Segoviana 1-2 CD Arenteiro
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20250125-real-union-gimnastica-segoviana-dia@sportc
+ al
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20250125
+DTEND;VALUE=DATE:20250126
+SUMMARY:SEGOVIANA | Primera Federación · Grup 1 | К21 | ✈️ | Real Un
+ ión 🇪🇸
+DESCRIPTION:Primera Federación · Grup 1\nСтадион: Stadium Gal
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20250125-real-union-gimnastica-segoviana@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20250125
+DTEND;VALUE=DATE:20250126
+SUMMARY:Real Unión 5-0 Gimnástica Segoviana
+DESCRIPTION:Primera Federación · Grup 1
+LOCATION:Stadium Gal
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20250131-gimnastica-segoviana-sd-tarazona-dia@sport
+ cal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20250131
+DTEND;VALUE=DATE:20250201
+SUMMARY:SEGOVIANA | Primera Federación · Grup 1 | К22 | 🏟️ | SD Tar
+ azona 🇪🇸
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20250131-gimnastica-segoviana-sd-tarazona@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20250131
+DTEND;VALUE=DATE:20250201
+SUMMARY:Gimnástica Segoviana 0-1 SD Tarazona
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20250208-fc-barcelona-atletic-gimnastica-segoviana-
+ dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20250208
+DTEND;VALUE=DATE:20250209
+SUMMARY:SEGOVIANA | Primera Federación · Grup 1 | К23 | ✈️ | FC Barc
+ elona Atlètic 🇪🇸
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20250208-fc-barcelona-atletic-gimnastica-segoviana@
+ sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20250208
+DTEND;VALUE=DATE:20250209
+SUMMARY:FC Barcelona Atlètic 2-2 Gimnástica Segoviana
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20250216-gimnastica-segoviana-ca-osasuna-b-dia@spor
+ tcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20250216
+DTEND;VALUE=DATE:20250217
+SUMMARY:SEGOVIANA | Primera Federación · Grup 1 | К24 | 🏟️ | CA Osa
+ suna B 🇪🇸
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20250216-gimnastica-segoviana-ca-osasuna-b@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20250216
+DTEND;VALUE=DATE:20250217
+SUMMARY:Gimnástica Segoviana 2-4 CA Osasuna B
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20250223-sd-ponferradina-gimnastica-segoviana-dia@s
+ portcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20250223
+DTEND;VALUE=DATE:20250224
+SUMMARY:SEGOVIANA | Primera Federación · Grup 1 | К25 | ✈️ | SD Ponf
+ erradina 🇪🇸
+DESCRIPTION:Primera Federación · Grup 1\nСтадион: Estadio El Toral
+ ín
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20250223-sd-ponferradina-gimnastica-segoviana@sport
+ cal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20250223
+DTEND;VALUE=DATE:20250224
+SUMMARY:SD Ponferradina 4-0 Gimnástica Segoviana
+DESCRIPTION:Primera Federación · Grup 1
+LOCATION:Estadio El Toralín
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20250302-gimnastica-segoviana-ourense-cf-dia@sportc
+ al
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20250302
+DTEND;VALUE=DATE:20250303
+SUMMARY:SEGOVIANA | Primera Federación · Grup 1 | К26 | 🏟️ | Ourens
+ e CF 🇪🇸
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20250302-gimnastica-segoviana-ourense-cf@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20250302
+DTEND;VALUE=DATE:20250303
+SUMMARY:Gimnástica Segoviana 0-2 Ourense CF
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20250308-athletic-club-b-gimnastica-segoviana-dia@s
+ portcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20250308
+DTEND;VALUE=DATE:20250309
+SUMMARY:SEGOVIANA | Primera Federación · Grup 1 | К27 | ✈️ | Athleti
+ c Club B 🇪🇸
+DESCRIPTION:Primera Federación · Grup 1\nСтадион: Estadio Municipa
+ l de La Pintana
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20250308-athletic-club-b-gimnastica-segoviana@sport
+ cal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20250308
+DTEND;VALUE=DATE:20250309
+SUMMARY:Athletic Club B 1-2 Gimnástica Segoviana
+DESCRIPTION:Primera Federación · Grup 1
+LOCATION:Estadio Municipal de La Pintana
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20250316-gimnastica-segoviana-cultural-leonesa-dia@
+ sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20250316
+DTEND;VALUE=DATE:20250317
+SUMMARY:SEGOVIANA | Primera Federación · Grup 1 | К28 | 🏟️ | Cultur
+ al Leonesa 🇪🇸
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20250316-gimnastica-segoviana-cultural-leonesa@spor
+ tcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20250316
+DTEND;VALUE=DATE:20250317
+SUMMARY:Gimnástica Segoviana 1-1 Cultural Leonesa
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20250323-unionistas-de-salamanca-gimnastica-segovia
+ na-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20250323
+DTEND;VALUE=DATE:20250324
+SUMMARY:SEGOVIANA | Primera Federación · Grup 1 | К29 | ✈️ | Unionis
+ tas de Salamanca 🇪🇸
+DESCRIPTION:Primera Federación · Grup 1\nСтадион: Estadio Municipa
+ l Reina Sofía
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20250323-unionistas-de-salamanca-gimnastica-segovia
+ na@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20250323
+DTEND;VALUE=DATE:20250324
+SUMMARY:Unionistas de Salamanca 0-0 Gimnástica Segoviana
+DESCRIPTION:Primera Federación · Grup 1
+LOCATION:Estadio Municipal Reina Sofía
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20250330-gimnastica-segoviana-sd-amorebieta-dia@spo
+ rtcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20250330
+DTEND;VALUE=DATE:20250331
+SUMMARY:SEGOVIANA | Primera Federación · Grup 1 | К30 | 🏟️ | SD Amo
+ rebieta 🇪🇸
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20250330-gimnastica-segoviana-sd-amorebieta@sportca
+ l
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20250330
+DTEND;VALUE=DATE:20250331
+SUMMARY:Gimnástica Segoviana 1-1 SD Amorebieta
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20250406-cd-lugo-gimnastica-segoviana-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20250406
+DTEND;VALUE=DATE:20250407
+SUMMARY:SEGOVIANA | Primera Federación · Grup 1 | К31 | ✈️ | CD Lugo
+  🇪🇸
+DESCRIPTION:Primera Federación · Grup 1\nСтадион: Estadio Anxo Car
+ ro
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20250406-cd-lugo-gimnastica-segoviana@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20250406
+DTEND;VALUE=DATE:20250407
+SUMMARY:CD Lugo 0-1 Gimnástica Segoviana
+DESCRIPTION:Primera Federación · Grup 1
+LOCATION:Estadio Anxo Carro
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20250413-gimnastica-segoviana-celta-fortuna-dia@spo
+ rtcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20250413
+DTEND;VALUE=DATE:20250414
+SUMMARY:SEGOVIANA | Primera Federación · Grup 1 | К32 | 🏟️ | Celta 
+ Fortuna 🇪🇸
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20250413-gimnastica-segoviana-celta-fortuna@sportca
+ l
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20250413
+DTEND;VALUE=DATE:20250414
+SUMMARY:Gimnástica Segoviana 1-3 Celta Fortuna
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20250420-fc-andorra-gimnastica-segoviana-dia@sportc
+ al
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20250420
+DTEND;VALUE=DATE:20250421
+SUMMARY:SEGOVIANA | Primera Federación · Grup 1 | К33 | ✈️ | FC Ando
+ rra 🇪🇸
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20250420-fc-andorra-gimnastica-segoviana@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20250420
+DTEND;VALUE=DATE:20250421
+SUMMARY:FC Andorra 5-1 Gimnástica Segoviana
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20250427-gimnastica-segoviana-barakaldo-cf-dia@spor
+ tcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20250427
+DTEND;VALUE=DATE:20250428
+SUMMARY:SEGOVIANA | Primera Federación · Grup 1 | К34 | 🏟️ | Baraka
+ ldo CF 🇪🇸
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20250427-gimnastica-segoviana-barakaldo-cf@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20250427
+DTEND;VALUE=DATE:20250428
+SUMMARY:Gimnástica Segoviana 1-1 Barakaldo CF
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20250502-gimnastica-segoviana-real-sociedad-b-dia@s
+ portcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20250502
+DTEND;VALUE=DATE:20250503
+SUMMARY:SEGOVIANA | Primera Federación · Grup 1 | К35 | 🏟️ | Real S
+ ociedad B 🇪🇸
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20250502-gimnastica-segoviana-real-sociedad-b@sport
+ cal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20250502
+DTEND;VALUE=DATE:20250503
+SUMMARY:Gimnástica Segoviana 0-0 Real Sociedad B
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20250511-sestao-river-gimnastica-segoviana-dia@spor
+ tcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20250511
+DTEND;VALUE=DATE:20250512
+SUMMARY:SEGOVIANA | Primera Federación · Grup 1 | К36 | ✈️ | Sestao 
+ River 🇪🇸
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20250511-sestao-river-gimnastica-segoviana@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20250511
+DTEND;VALUE=DATE:20250512
+SUMMARY:Sestao River 1-2 Gimnástica Segoviana
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20250517-gimnastica-segoviana-gimnastic-de-tarragon
+ a-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20250517
+DTEND;VALUE=DATE:20250518
+SUMMARY:SEGOVIANA | Primera Federación · Grup 1 | К37 | 🏟️ | Gimnà
+ stic de Tarragona 🇪🇸
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20250517-gimnastica-segoviana-gimnastic-de-tarragon
+ a@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20250517
+DTEND;VALUE=DATE:20250518
+SUMMARY:Gimnástica Segoviana 2-2 Gimnàstic de Tarragona
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20250524-zamora-cf-gimnastica-segoviana-dia@sportca
+ l
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20250524
+DTEND;VALUE=DATE:20250525
+SUMMARY:SEGOVIANA | Primera Federación · Grup 1 | К38 | ✈️ | Zamora 
+ CF 🇪🇸
+DESCRIPTION:Primera Federación · Grup 1\nСтадион: Estadio Ruta de 
+ la Plata
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20250524-zamora-cf-gimnastica-segoviana@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20250524
+DTEND;VALUE=DATE:20250525
+SUMMARY:Zamora CF 1-1 Gimnástica Segoviana
+DESCRIPTION:Primera Federación · Grup 1
+LOCATION:Estadio Ruta de la Plata
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20250907-gimnastica-segoviana-ud-samano-dia@sportc
+ al
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20250907
+DTEND;VALUE=DATE:20250908
+SUMMARY:SEGOVIANA | Segunda Federación · Grup 1 | К1 | 🏟️ | UD Sám
+ ano 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20250907-gimnastica-segoviana-ud-samano@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20250907
+DTEND;VALUE=DATE:20250908
+SUMMARY:Gimnástica Segoviana 3-0 UD Sámano
+DESCRIPTION:Segunda Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20250914-real-valladolid-promesas-gimnastica-segov
+ iana-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20250914
+DTEND;VALUE=DATE:20250915
+SUMMARY:SEGOVIANA | Segunda Federación · Grup 1 | К2 | ✈️ | Real Val
+ ladolid Promesas 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20250914-real-valladolid-promesas-gimnastica-segov
+ iana@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20250914
+DTEND;VALUE=DATE:20250915
+SUMMARY:Real Valladolid Promesas 2-2 Gimnástica Segoviana
+DESCRIPTION:Segunda Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20250921-gimnastica-segoviana-sd-sarriana-dia@spor
+ tcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20250921
+DTEND;VALUE=DATE:20250922
+SUMMARY:SEGOVIANA | Segunda Federación · Grup 1 | К3 | 🏟️ | SD Sarr
+ iana 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20250921-gimnastica-segoviana-sd-sarriana@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20250921
+DTEND;VALUE=DATE:20250922
+SUMMARY:Gimnástica Segoviana 1-0 SD Sarriana
+DESCRIPTION:Segunda Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20250928-cd-numancia-gimnastica-segoviana-dia@spor
+ tcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20250928
+DTEND;VALUE=DATE:20250929
+SUMMARY:SEGOVIANA | Segunda Federación · Grup 1 | К4 | ✈️ | CD Numan
+ cia 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20250928-cd-numancia-gimnastica-segoviana@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20250928
+DTEND;VALUE=DATE:20250929
+SUMMARY:CD Numancia 1-0 Gimnástica Segoviana
+DESCRIPTION:Segunda Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20251005-gimnastica-segoviana-coruxo-fc-dia@sportc
+ al
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20251005
+DTEND;VALUE=DATE:20251006
+SUMMARY:SEGOVIANA | Segunda Federación · Grup 1 | К5 | 🏟️ | Coruxo 
+ FC 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20251005-gimnastica-segoviana-coruxo-fc@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20251005
+DTEND;VALUE=DATE:20251006
+SUMMARY:Gimnástica Segoviana 2-0 Coruxo FC
+DESCRIPTION:Segunda Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20251011-club-marino-de-luanco-gimnastica-segovian
+ a-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20251011
+DTEND;VALUE=DATE:20251012
+SUMMARY:SEGOVIANA | Segunda Federación · Grup 1 | К6 | ✈️ | Club Mar
+ ino de Luanco 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 1\nСтадион: Estadio Municipa
+ l de Miramar
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20251011-club-marino-de-luanco-gimnastica-segovian
+ a@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20251011
+DTEND;VALUE=DATE:20251012
+SUMMARY:Club Marino de Luanco 0-0 Gimnástica Segoviana
+DESCRIPTION:Segunda Federación · Grup 1
+LOCATION:Estadio Municipal de Miramar
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20251019-gimnastica-segoviana-real-avila-cf-dia@sp
+ ortcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20251019
+DTEND;VALUE=DATE:20251020
+SUMMARY:SEGOVIANA | Segunda Federación · Grup 1 | К7 | 🏟️ | Real Á
+ vila CF 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20251019-gimnastica-segoviana-real-avila-cf@sportc
+ al
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20251019
+DTEND;VALUE=DATE:20251020
+SUMMARY:Gimnástica Segoviana 1-0 Real Ávila CF
+DESCRIPTION:Segunda Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20251026-salamanca-cf-uds-gimnastica-segoviana-dia
+ @sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20251026
+DTEND;VALUE=DATE:20251027
+SUMMARY:SEGOVIANA | Segunda Federación · Grup 1 | К8 | ✈️ | Salamanc
+ a CF UDS 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20251026-salamanca-cf-uds-gimnastica-segoviana@spo
+ rtcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20251026
+DTEND;VALUE=DATE:20251027
+SUMMARY:Salamanca CF UDS 1-2 Gimnástica Segoviana
+DESCRIPTION:Segunda Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20251102-gimnastica-segoviana-burgos-c-f-promesas-
+ dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20251102
+DTEND;VALUE=DATE:20251103
+SUMMARY:SEGOVIANA | Segunda Federación · Grup 1 | К9 | 🏟️ | Burgos 
+ C. F. Promesas 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20251102-gimnastica-segoviana-burgos-c-f-promesas@
+ sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20251102
+DTEND;VALUE=DATE:20251103
+SUMMARY:Gimnástica Segoviana 0-0 Burgos C. F. Promesas
+DESCRIPTION:Segunda Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20251108-rayo-cantabria-gimnastica-segoviana-dia@s
+ portcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20251108
+DTEND;VALUE=DATE:20251109
+SUMMARY:SEGOVIANA | Segunda Federación · Grup 1 | К10 | ✈️ | Rayo Ca
+ ntabria 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 1\nСтадион: Campo Santi Guti
+ érrez Calle
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20251108-rayo-cantabria-gimnastica-segoviana@sport
+ cal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20251108
+DTEND;VALUE=DATE:20251109
+SUMMARY:Rayo Cantabria 1-2 Gimnástica Segoviana
+DESCRIPTION:Segunda Federación · Grup 1
+LOCATION:Campo Santi Gutiérrez Calle
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20251116-gimnastica-segoviana-up-langreo-dia@sport
+ cal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20251116
+DTEND;VALUE=DATE:20251117
+SUMMARY:SEGOVIANA | Segunda Federación · Grup 1 | К11 | 🏟️ | UP Lan
+ greo 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20251116-gimnastica-segoviana-up-langreo@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20251116
+DTEND;VALUE=DATE:20251117
+SUMMARY:Gimnástica Segoviana 1-0 UP Langreo
+DESCRIPTION:Segunda Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20251123-rc-deportivo-fabril-gimnastica-segoviana-
+ dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20251123
+DTEND;VALUE=DATE:20251124
+SUMMARY:SEGOVIANA | Segunda Federación · Grup 1 | К12 | ✈️ | RC Depo
+ rtivo Fabril 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20251123-rc-deportivo-fabril-gimnastica-segoviana@
+ sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20251123
+DTEND;VALUE=DATE:20251124
+SUMMARY:RC Deportivo Fabril 0-1 Gimnástica Segoviana
+DESCRIPTION:Segunda Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20251130-gimnastica-segoviana-atletico-astorga-dia
+ @sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20251130
+DTEND;VALUE=DATE:20251201
+SUMMARY:SEGOVIANA | Segunda Federación · Grup 1 | К13 | 🏟️ | Atlét
+ ico Astorga 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20251130-gimnastica-segoviana-atletico-astorga@spo
+ rtcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20251130
+DTEND;VALUE=DATE:20251201
+SUMMARY:Gimnástica Segoviana 1-1 Atlético Astorga
+DESCRIPTION:Segunda Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20251207-bergantinos-fc-gimnastica-segoviana-dia@s
+ portcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20251207
+DTEND;VALUE=DATE:20251208
+SUMMARY:SEGOVIANA | Segunda Federación · Grup 1 | К14 | ✈️ | Bergant
+ iños FC 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 1\nСтадион: As Eiroas
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20251207-bergantinos-fc-gimnastica-segoviana@sport
+ cal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20251207
+DTEND;VALUE=DATE:20251208
+SUMMARY:Bergantiños FC 3-1 Gimnástica Segoviana
+DESCRIPTION:Segunda Federación · Grup 1
+LOCATION:As Eiroas
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20251214-gimnastica-segoviana-ud-ourense-dia@sport
+ cal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20251214
+DTEND;VALUE=DATE:20251215
+SUMMARY:SEGOVIANA | Segunda Federación · Grup 1 | К15 | 🏟️ | UD Our
+ ense 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20251214-gimnastica-segoviana-ud-ourense@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20251214
+DTEND;VALUE=DATE:20251215
+SUMMARY:Gimnástica Segoviana 2-0 UD Ourense
+DESCRIPTION:Segunda Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20251221-real-oviedo-vetusta-gimnastica-segoviana-
+ dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20251221
+DTEND;VALUE=DATE:20251222
+SUMMARY:SEGOVIANA | Segunda Federación · Grup 1 | К16 | ✈️ | Real Ov
+ iedo Vetusta 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 1\nСтадион: Carlos Tartiere 
+ Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20251221-real-oviedo-vetusta-gimnastica-segoviana@
+ sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20251221
+DTEND;VALUE=DATE:20251222
+SUMMARY:Real Oviedo Vetusta 3-0 Gimnástica Segoviana
+DESCRIPTION:Segunda Federación · Grup 1
+LOCATION:Carlos Tartiere Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20260104-gimnastica-segoviana-cd-lealtad-dia@sport
+ cal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20260104
+DTEND;VALUE=DATE:20260105
+SUMMARY:SEGOVIANA | Segunda Federación · Grup 1 | К17 | 🏟️ | CD Lea
+ ltad 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20260104-gimnastica-segoviana-cd-lealtad@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20260104
+DTEND;VALUE=DATE:20260105
+SUMMARY:Gimnástica Segoviana 2-1 CD Lealtad
+DESCRIPTION:Segunda Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20260111-burgos-c-f-promesas-gimnastica-segoviana-
+ dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20260111
+DTEND;VALUE=DATE:20260112
+SUMMARY:SEGOVIANA | Segunda Federación · Grup 1 | К18 | ✈️ | Burgos 
+ C. F. Promesas 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20260111-burgos-c-f-promesas-gimnastica-segoviana@
+ sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20260111
+DTEND;VALUE=DATE:20260112
+SUMMARY:Burgos C. F. Promesas 3-0 Gimnástica Segoviana
+DESCRIPTION:Segunda Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20260118-gimnastica-segoviana-rayo-cantabria-dia@s
+ portcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20260118
+DTEND;VALUE=DATE:20260119
+SUMMARY:SEGOVIANA | Segunda Federación · Grup 1 | К19 | 🏟️ | Rayo C
+ antabria 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20260118-gimnastica-segoviana-rayo-cantabria@sport
+ cal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20260118
+DTEND;VALUE=DATE:20260119
+SUMMARY:Gimnástica Segoviana 3-3 Rayo Cantabria
+DESCRIPTION:Segunda Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20260125-gimnastica-segoviana-cd-numancia-dia@spor
+ tcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20260125
+DTEND;VALUE=DATE:20260126
+SUMMARY:SEGOVIANA | Segunda Federación · Grup 1 | К20 | 🏟️ | CD Num
+ ancia 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20260125-gimnastica-segoviana-cd-numancia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20260125
+DTEND;VALUE=DATE:20260126
+SUMMARY:Gimnástica Segoviana 0-0 CD Numancia
+DESCRIPTION:Segunda Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20260201-ud-samano-gimnastica-segoviana-dia@sportc
+ al
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20260201
+DTEND;VALUE=DATE:20260202
+SUMMARY:SEGOVIANA | Segunda Federación · Grup 1 | К21 | ✈️ | UD Sám
+ ano 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20260201-ud-samano-gimnastica-segoviana@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20260201
+DTEND;VALUE=DATE:20260202
+SUMMARY:UD Sámano 0-1 Gimnástica Segoviana
+DESCRIPTION:Segunda Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20260215-sd-sarriana-gimnastica-segoviana-dia@spor
+ tcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20260215
+DTEND;VALUE=DATE:20260216
+SUMMARY:SEGOVIANA | Segunda Federación · Grup 1 | К23 | ✈️ | SD Sarr
+ iana 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20260215-sd-sarriana-gimnastica-segoviana@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20260215
+DTEND;VALUE=DATE:20260216
+SUMMARY:SD Sarriana 1-2 Gimnástica Segoviana
+DESCRIPTION:Segunda Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20260222-gimnastica-segoviana-bergantinos-fc-dia@s
+ portcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20260222
+DTEND;VALUE=DATE:20260223
+SUMMARY:SEGOVIANA | Segunda Federación · Grup 1 | К24 | 🏟️ | Bergan
+ tiños FC 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20260222-gimnastica-segoviana-bergantinos-fc@sport
+ cal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20260222
+DTEND;VALUE=DATE:20260223
+SUMMARY:Gimnástica Segoviana 1-1 Bergantiños FC
+DESCRIPTION:Segunda Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20260228-up-langreo-gimnastica-segoviana-dia@sport
+ cal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20260228
+DTEND;VALUE=DATE:20260301
+SUMMARY:SEGOVIANA | Segunda Federación · Grup 1 | К25 | ✈️ | UP Lang
+ reo 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20260228-up-langreo-gimnastica-segoviana@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20260228
+DTEND;VALUE=DATE:20260301
+SUMMARY:UP Langreo 1-0 Gimnástica Segoviana
+DESCRIPTION:Segunda Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20260304-gimnastica-segoviana-club-marino-de-luanc
+ o-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20260304
+DTEND;VALUE=DATE:20260305
+SUMMARY:SEGOVIANA | Segunda Federación · Grup 1 | К22 | 🏟️ | Club M
+ arino de Luanco 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20260304-gimnastica-segoviana-club-marino-de-luanc
+ o@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20260304
+DTEND;VALUE=DATE:20260305
+SUMMARY:Gimnástica Segoviana 3-2 Club Marino de Luanco
+DESCRIPTION:Segunda Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20260308-cd-lealtad-gimnastica-segoviana-dia@sport
+ cal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20260308
+DTEND;VALUE=DATE:20260309
+SUMMARY:SEGOVIANA | Segunda Federación · Grup 1 | К26 | ✈️ | CD Leal
+ tad 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20260308-cd-lealtad-gimnastica-segoviana@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20260308
+DTEND;VALUE=DATE:20260309
+SUMMARY:CD Lealtad 1-0 Gimnástica Segoviana
+DESCRIPTION:Segunda Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20260314-gimnastica-segoviana-rc-deportivo-fabril-
+ dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20260314
+DTEND;VALUE=DATE:20260315
+SUMMARY:SEGOVIANA | Segunda Federación · Grup 1 | К27 | 🏟️ | RC Dep
+ ortivo Fabril 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20260314-gimnastica-segoviana-rc-deportivo-fabril@
+ sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20260314
+DTEND;VALUE=DATE:20260315
+SUMMARY:Gimnástica Segoviana 0-0 RC Deportivo Fabril
+DESCRIPTION:Segunda Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20260321-atletico-astorga-gimnastica-segoviana-dia
+ @sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20260321
+DTEND;VALUE=DATE:20260322
+SUMMARY:SEGOVIANA | Segunda Federación · Grup 1 | К28 | ✈️ | Atléti
+ co Astorga 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 1\nСтадион: La Eragudina[[As
+ torga
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20260321-atletico-astorga-gimnastica-segoviana@spo
+ rtcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20260321
+DTEND;VALUE=DATE:20260322
+SUMMARY:Atlético Astorga 2-2 Gimnástica Segoviana
+DESCRIPTION:Segunda Federación · Grup 1
+LOCATION:La Eragudina[[Astorga
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20260329-gimnastica-segoviana-real-valladolid-prom
+ esas-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20260329
+DTEND;VALUE=DATE:20260330
+SUMMARY:SEGOVIANA | Segunda Federación · Grup 1 | К29 | 🏟️ | Real V
+ alladolid Promesas 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20260329-gimnastica-segoviana-real-valladolid-prom
+ esas@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20260329
+DTEND;VALUE=DATE:20260330
+SUMMARY:Gimnástica Segoviana 1-2 Real Valladolid Promesas
+DESCRIPTION:Segunda Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20260405-ud-ourense-gimnastica-segoviana-dia@sport
+ cal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20260405
+DTEND;VALUE=DATE:20260406
+SUMMARY:SEGOVIANA | Segunda Federación · Grup 1 | К30 | ✈️ | UD Oure
+ nse 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20260405-ud-ourense-gimnastica-segoviana@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20260405
+DTEND;VALUE=DATE:20260406
+SUMMARY:UD Ourense 1-0 Gimnástica Segoviana
+DESCRIPTION:Segunda Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20260412-gimnastica-segoviana-salamanca-cf-uds-dia
+ @sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20260412
+DTEND;VALUE=DATE:20260413
+SUMMARY:SEGOVIANA | Segunda Federación · Grup 1 | К31 | 🏟️ | Salama
+ nca CF UDS 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20260412-gimnastica-segoviana-salamanca-cf-uds@spo
+ rtcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20260412
+DTEND;VALUE=DATE:20260413
+SUMMARY:Gimnástica Segoviana 0-1 Salamanca CF UDS
+DESCRIPTION:Segunda Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20260419-real-avila-cf-gimnastica-segoviana-dia@sp
+ ortcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20260419
+DTEND;VALUE=DATE:20260420
+SUMMARY:SEGOVIANA | Segunda Federación · Grup 1 | К32 | ✈️ | Real Á
+ vila CF 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20260419-real-avila-cf-gimnastica-segoviana@sportc
+ al
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20260419
+DTEND;VALUE=DATE:20260420
+SUMMARY:Real Ávila CF 2-1 Gimnástica Segoviana
+DESCRIPTION:Segunda Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20260426-gimnastica-segoviana-real-oviedo-vetusta-
+ dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20260426
+DTEND;VALUE=DATE:20260427
+SUMMARY:SEGOVIANA | Segunda Federación · Grup 1 | К33 | 🏟️ | Real O
+ viedo Vetusta 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20260426-gimnastica-segoviana-real-oviedo-vetusta@
+ sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20260426
+DTEND;VALUE=DATE:20260427
+SUMMARY:Gimnástica Segoviana 1-0 Real Oviedo Vetusta
+DESCRIPTION:Segunda Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20260503-coruxo-fc-gimnastica-segoviana-dia@sportc
+ al
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20260503
+DTEND;VALUE=DATE:20260504
+SUMMARY:SEGOVIANA | Segunda Federación · Grup 1 | К34 | ✈️ | Coruxo 
+ FC 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 1\nСтадион: Campo do Vao
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20260503-coruxo-fc-gimnastica-segoviana@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20260503
+DTEND;VALUE=DATE:20260504
+SUMMARY:Coruxo FC 3-1 Gimnástica Segoviana
+DESCRIPTION:Segunda Federación · Grup 1
+LOCATION:Campo do Vao
+END:VEVENT
+BEGIN:VEVENT
 UID:segundafederacion-g5-20260906-calvo-sotelo-puertollano-gimnastica-segov
  iana-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20260906
 DTEND;VALUE=DATE:20260907
 SUMMARY:SEGOVIANA | Segunda Federación · Grup 5 | К1 | ✈️ | Calvo So
@@ -172,7 +3623,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g5-20260906-calvo-sotelo-puertollano-gimnastica-segov
  iana@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20260906
 DTEND;VALUE=DATE:20260907
 SUMMARY:Calvo Sotelo Puertollano 0-3 Gimnástica Segoviana
@@ -182,7 +3633,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g5-20260913-gimnastica-segoviana-ub-conquense-dia@spo
  rtcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20260913
 DTEND;VALUE=DATE:20260914
 SUMMARY:SEGOVIANA | Segunda Federación · Grup 5 | К2 | 🏟️ | UB Conq
@@ -192,7 +3643,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g5-20260913-gimnastica-segoviana-ub-conquense@sportca
  l
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20260913
 DTEND;VALUE=DATE:20260914
 SUMMARY:Gimnástica Segoviana 1-2 UB Conquense
@@ -202,7 +3653,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g5-20260920-rsd-alcala-gimnastica-segoviana-dia@sport
  cal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20260921
 SUMMARY:SEGOVIANA | Segunda Federación · Grup 5 | К3 | ✈️ | RSD Alca
@@ -212,7 +3663,7 @@ DESCRIPTION:Segunda Federación · Grup 5\nСтадион: Estadio Municipa
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g5-20260920-rsd-alcala-gimnastica-segoviana@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20260921
 SUMMARY:RSD Alcalá 5-2 Gimnástica Segoviana
@@ -222,7 +3673,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g5-20260926-gimnastica-segoviana-ud-san-sebastian-de-
  los-reyes-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20260926
 DTEND;VALUE=DATE:20260927
 SUMMARY:SEGOVIANA | Segunda Federación · Grup 5 | К4 | 🏟️ | UD San 
@@ -232,7 +3683,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g5-20260926-gimnastica-segoviana-ud-san-sebastian-de-
  los-reyes@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20260926
 DTEND;VALUE=DATE:20260927
 SUMMARY:Gimnástica Segoviana 2-0 UD San Sebastián de los Reyes
@@ -242,7 +3693,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g5-20261003-cd-guadalajara-gimnastica-segoviana-dia@s
  portcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261003
 DTEND;VALUE=DATE:20261004
 SUMMARY:SEGOVIANA | Segunda Federación · Grup 5 | К5 | ✈️ | CD Guada
@@ -252,7 +3703,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g5-20261003-cd-guadalajara-gimnastica-segoviana@sport
  cal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261003
 DTEND;VALUE=DATE:20261004
 SUMMARY:CD Guadalajara 3-3 Gimnástica Segoviana
@@ -262,7 +3713,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g5-20261011-gimnastica-segoviana-real-valladolid-prom
  esas-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261011
 DTEND;VALUE=DATE:20261012
 SUMMARY:SEGOVIANA | Segunda Federación · Grup 5 | К6 | 🏟️ | Real Va
@@ -272,7 +3723,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g5-20261011-gimnastica-segoviana-real-valladolid-prom
  esas@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261011
 DTEND;VALUE=DATE:20261012
 SUMMARY:Gimnástica Segoviana 1-1 Real Valladolid Promesas
@@ -282,7 +3733,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g5-20261017-atletico-de-madrid-c-gimnastica-segoviana
  -dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261017
 DTEND;VALUE=DATE:20261018
 SUMMARY:SEGOVIANA | Segunda Federación · Grup 5 | К7 | ✈️ | Atlétic
@@ -293,7 +3744,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g5-20261017-atletico-de-madrid-c-gimnastica-segoviana
  @sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261017
 DTEND;VALUE=DATE:20261018
 SUMMARY:Atlético de Madrid C 1-1 Gimnástica Segoviana
@@ -303,7 +3754,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g5-20261024-gimnastica-segoviana-atletico-tordesillas
  -dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261024
 DTEND;VALUE=DATE:20261025
 SUMMARY:SEGOVIANA | Segunda Federación · Grup 5 | К8 | 🏟️ | Atléti
@@ -313,7 +3764,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g5-20261024-gimnastica-segoviana-atletico-tordesillas
  @sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261024
 DTEND;VALUE=DATE:20261025
 SUMMARY:Gimnástica Segoviana 1-1 Atlético Tordesillas
@@ -322,7 +3773,7 @@ LOCATION:La Albuera
 END:VEVENT
 BEGIN:VEVENT
 UID:copadelrey-20261027-gimnastica-segoviana-cultural-leonesa-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261027
 DTEND;VALUE=DATE:20261028
 SUMMARY:SEGOVIANA | Копа дел Реј | Прво коло - Grup 1 | 
@@ -332,7 +3783,7 @@ DESCRIPTION:Почеток: 20:00 (Europe/Madrid) · Копа дел Реј
 END:VEVENT
 BEGIN:VEVENT
 UID:copadelrey-20261027-gimnastica-segoviana-cultural-leonesa@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART:20261027T190000Z
 DTEND:20261027T204500Z
 SUMMARY:Gimnástica Segoviana 0-1 Cultural Leonesa
@@ -342,7 +3793,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g5-20261101-salamanca-cf-uds-gimnastica-segoviana-dia
  @sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261101
 DTEND;VALUE=DATE:20261102
 SUMMARY:SEGOVIANA | Segunda Federación · Grup 5 | К9 | ✈️ | Salamanc
@@ -353,7 +3804,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g5-20261101-salamanca-cf-uds-gimnastica-segoviana@spo
  rtcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261101
 DTEND;VALUE=DATE:20261102
 SUMMARY:Salamanca CF UDS 1-0 Gimnástica Segoviana
@@ -363,7 +3814,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g5-20261108-atletico-albacete-gimnastica-segoviana-di
  a@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261108
 DTEND;VALUE=DATE:20261109
 SUMMARY:SEGOVIANA | Segunda Federación · Grup 5 | К10 | ✈️ | Atléti
@@ -374,7 +3825,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g5-20261108-atletico-albacete-gimnastica-segoviana@sp
  ortcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261108
 DTEND;VALUE=DATE:20261109
 SUMMARY:Atlético Albacete 1-0 Gimnástica Segoviana
@@ -384,7 +3835,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g5-20261115-gimnastica-segoviana-real-avila-cf-dia@sp
  ortcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261115
 DTEND;VALUE=DATE:20261116
 SUMMARY:SEGOVIANA | Segunda Federación · Grup 5 | К11 | 🏟️ | Real 
@@ -394,7 +3845,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g5-20261115-gimnastica-segoviana-real-avila-cf@sportc
  al
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261115
 DTEND;VALUE=DATE:20261116
 SUMMARY:Gimnástica Segoviana 1-0 Real Ávila CF
@@ -404,7 +3855,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g5-20261122-cda-navalcarnero-gimnastica-segoviana-dia
  @sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261122
 DTEND;VALUE=DATE:20261123
 SUMMARY:SEGOVIANA | Segunda Federación · Grup 5 | К12 | ✈️ | CDA Nav
@@ -415,7 +3866,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g5-20261122-cda-navalcarnero-gimnastica-segoviana@spo
  rtcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261122
 DTEND;VALUE=DATE:20261123
 SUMMARY:CDA Navalcarnero 1-3 Gimnástica Segoviana
@@ -425,7 +3876,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g5-20261128-gimnastica-segoviana-cf-talavera-de-la-re
  ina-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
 SUMMARY:SEGOVIANA | Segunda Federación · Grup 5 | К13 | 🏟️ | CF Tal
@@ -435,7 +3886,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g5-20261128-gimnastica-segoviana-cf-talavera-de-la-re
  ina@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
 SUMMARY:Gimnástica Segoviana 3-1 CF Talavera de la Reina
@@ -445,7 +3896,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g5-20261206-cd-atletico-paso-gimnastica-segoviana-dia
  @sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:SEGOVIANA | Segunda Federación · Grup 5 | К14 | ✈️ | CD Atl
@@ -455,7 +3906,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g5-20261206-cd-atletico-paso-gimnastica-segoviana@spo
  rtcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:CD Atlético Paso 1-1 Gimnástica Segoviana
@@ -465,7 +3916,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g5-20261213-gimnastica-segoviana-real-madrid-c-dia@sp
  ortcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:SEGOVIANA | Segunda Federación · Grup 5 | К15 | 🏟️ | Real M
@@ -475,7 +3926,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g5-20261213-gimnastica-segoviana-real-madrid-c@sportc
  al
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:Gimnástica Segoviana 3-3 Real Madrid C
@@ -485,7 +3936,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g5-20261220-gimnastica-segoviana-cd-numancia-dia@spor
  tcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:SEGOVIANA | Segunda Federación · Grup 5 | К16 | 🏟️ | CD Num
@@ -495,7 +3946,7 @@ DESCRIPTION:Време што чека потврда · Segunda Federació
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g5-20261220-gimnastica-segoviana-cd-numancia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:Gimnástica Segoviana - CD Numancia · TBD
@@ -506,7 +3957,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g5-20270110-getafe-cf-b-gimnastica-segoviana-dia@spor
  tcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:SEGOVIANA | Segunda Federación · Grup 5 | К17 | ✈️ | Getafe 
@@ -516,7 +3967,7 @@ DESCRIPTION:Време што чека потврда · Segunda Federació
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g5-20270110-getafe-cf-b-gimnastica-segoviana@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:Getafe CF B - Gimnástica Segoviana · TBD
@@ -527,7 +3978,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g5-20270117-gimnastica-segoviana-calvo-sotelo-puertol
  lano-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 SUMMARY:SEGOVIANA | Segunda Federación · Grup 5 | К18 | 🏟️ | Calvo 
@@ -538,7 +3989,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g5-20270117-gimnastica-segoviana-calvo-sotelo-puertol
  lano@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 SUMMARY:Gimnástica Segoviana - Calvo Sotelo Puertollano · TBD
@@ -549,7 +4000,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g5-20270124-real-valladolid-promesas-gimnastica-segov
  iana-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
 SUMMARY:SEGOVIANA | Segunda Federación · Grup 5 | К19 | ✈️ | Real Va
@@ -560,7 +4011,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g5-20270124-real-valladolid-promesas-gimnastica-segov
  iana@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
 SUMMARY:Real Valladolid Promesas - Gimnástica Segoviana · TBD
@@ -571,7 +4022,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g5-20270131-gimnastica-segoviana-cd-guadalajara-dia@s
  portcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:SEGOVIANA | Segunda Federación · Grup 5 | К20 | 🏟️ | CD Gua
@@ -582,7 +4033,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g5-20270131-gimnastica-segoviana-cd-guadalajara@sport
  cal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:Gimnástica Segoviana - CD Guadalajara · TBD
@@ -593,7 +4044,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g5-20270206-atletico-tordesillas-gimnastica-segoviana
  -dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:SEGOVIANA | Segunda Federación · Grup 5 | К21 | ✈️ | Atléti
@@ -604,7 +4055,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g5-20270206-atletico-tordesillas-gimnastica-segoviana
  @sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:Atlético Tordesillas - Gimnástica Segoviana · TBD
@@ -615,7 +4066,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g5-20270214-gimnastica-segoviana-salamanca-cf-uds-dia
  @sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
 SUMMARY:SEGOVIANA | Segunda Federación · Grup 5 | К22 | 🏟️ | Salama
@@ -626,7 +4077,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g5-20270214-gimnastica-segoviana-salamanca-cf-uds@spo
  rtcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
 SUMMARY:Gimnástica Segoviana - Salamanca CF UDS · TBD
@@ -637,7 +4088,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g5-20270221-gimnastica-segoviana-cd-atletico-paso-dia
  @sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270221
 DTEND;VALUE=DATE:20270222
 SUMMARY:SEGOVIANA | Segunda Federación · Grup 5 | К23 | 🏟️ | CD Atl
@@ -648,7 +4099,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g5-20270221-gimnastica-segoviana-cd-atletico-paso@spo
  rtcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270221
 DTEND;VALUE=DATE:20270222
 SUMMARY:Gimnástica Segoviana - CD Atlético Paso · TBD
@@ -659,7 +4110,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g5-20270228-ud-san-sebastian-de-los-reyes-gimnastica-
  segoviana-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:SEGOVIANA | Segunda Federación · Grup 5 | К24 | ✈️ | UD San 
@@ -670,7 +4121,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g5-20270228-ud-san-sebastian-de-los-reyes-gimnastica-
  segoviana@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:UD San Sebastián de los Reyes - Gimnástica Segoviana · TBD
@@ -681,7 +4132,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g5-20270307-gimnastica-segoviana-cda-navalcarnero-dia
  @sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270308
 SUMMARY:SEGOVIANA | Segunda Federación · Grup 5 | К25 | 🏟️ | CDA Na
@@ -692,7 +4143,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g5-20270307-gimnastica-segoviana-cda-navalcarnero@spo
  rtcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270308
 SUMMARY:Gimnástica Segoviana - CDA Navalcarnero · TBD
@@ -703,7 +4154,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g5-20270314-real-madrid-c-gimnastica-segoviana-dia@sp
  ortcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
 SUMMARY:SEGOVIANA | Segunda Federación · Grup 5 | К26 | ✈️ | Real Ma
@@ -714,7 +4165,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g5-20270314-real-madrid-c-gimnastica-segoviana@sportc
  al
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
 SUMMARY:Real Madrid C - Gimnástica Segoviana · TBD
@@ -725,7 +4176,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g5-20270321-gimnastica-segoviana-atletico-albacete-di
  a@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270321
 DTEND;VALUE=DATE:20270322
 SUMMARY:SEGOVIANA | Segunda Federación · Grup 5 | К27 | 🏟️ | Atlét
@@ -736,7 +4187,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g5-20270321-gimnastica-segoviana-atletico-albacete@sp
  ortcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270321
 DTEND;VALUE=DATE:20270322
 SUMMARY:Gimnástica Segoviana - Atlético Albacete · TBD
@@ -747,7 +4198,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g5-20270328-cd-numancia-gimnastica-segoviana-dia@spor
  tcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270328
 DTEND;VALUE=DATE:20270329
 SUMMARY:SEGOVIANA | Segunda Federación · Grup 5 | К28 | ✈️ | CD Numa
@@ -757,7 +4208,7 @@ DESCRIPTION:Време што чека потврда · Segunda Federació
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g5-20270328-cd-numancia-gimnastica-segoviana@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270328
 DTEND;VALUE=DATE:20270329
 SUMMARY:CD Numancia - Gimnástica Segoviana · TBD
@@ -768,7 +4219,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g5-20270404-real-avila-cf-gimnastica-segoviana-dia@sp
  ortcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270404
 DTEND;VALUE=DATE:20270405
 SUMMARY:SEGOVIANA | Segunda Federación · Grup 5 | К29 | ✈️ | Real Á
@@ -779,7 +4230,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g5-20270404-real-avila-cf-gimnastica-segoviana@sportc
  al
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270404
 DTEND;VALUE=DATE:20270405
 SUMMARY:Real Ávila CF - Gimnástica Segoviana · TBD
@@ -790,7 +4241,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g5-20270411-gimnastica-segoviana-atletico-de-madrid-c
  -dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270411
 DTEND;VALUE=DATE:20270412
 SUMMARY:SEGOVIANA | Segunda Federación · Grup 5 | К30 | 🏟️ | Atlét
@@ -801,7 +4252,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g5-20270411-gimnastica-segoviana-atletico-de-madrid-c
  @sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270411
 DTEND;VALUE=DATE:20270412
 SUMMARY:Gimnástica Segoviana - Atlético de Madrid C · TBD
@@ -812,7 +4263,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g5-20270418-gimnastica-segoviana-rsd-alcala-dia@sport
  cal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270418
 DTEND;VALUE=DATE:20270419
 SUMMARY:SEGOVIANA | Segunda Federación · Grup 5 | К31 | 🏟️ | RSD Al
@@ -822,7 +4273,7 @@ DESCRIPTION:Време што чека потврда · Segunda Federació
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g5-20270418-gimnastica-segoviana-rsd-alcala@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270418
 DTEND;VALUE=DATE:20270419
 SUMMARY:Gimnástica Segoviana - RSD Alcalá · TBD
@@ -833,7 +4284,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g5-20270425-cf-talavera-de-la-reina-gimnastica-segovi
  ana-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270425
 DTEND;VALUE=DATE:20270426
 SUMMARY:SEGOVIANA | Segunda Federación · Grup 5 | К32 | ✈️ | CF Tala
@@ -844,7 +4295,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g5-20270425-cf-talavera-de-la-reina-gimnastica-segovi
  ana@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270425
 DTEND;VALUE=DATE:20270426
 SUMMARY:CF Talavera de la Reina - Gimnástica Segoviana · TBD
@@ -855,7 +4306,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g5-20270502-gimnastica-segoviana-getafe-cf-b-dia@spor
  tcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270502
 DTEND;VALUE=DATE:20270503
 SUMMARY:SEGOVIANA | Segunda Federación · Grup 5 | К33 | 🏟️ | Getafe
@@ -865,7 +4316,7 @@ DESCRIPTION:Време што чека потврда · Segunda Federació
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g5-20270502-gimnastica-segoviana-getafe-cf-b@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270502
 DTEND;VALUE=DATE:20270503
 SUMMARY:Gimnástica Segoviana - Getafe CF B · TBD
@@ -876,7 +4327,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g5-20270509-ub-conquense-gimnastica-segoviana-dia@spo
  rtcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270509
 DTEND;VALUE=DATE:20270510
 SUMMARY:SEGOVIANA | Segunda Federación · Grup 5 | К34 | ✈️ | UB Conq
@@ -887,7 +4338,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g5-20270509-ub-conquense-gimnastica-segoviana@sportca
  l
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270509
 DTEND;VALUE=DATE:20270510
 SUMMARY:UB Conquense - Gimnástica Segoviana · TBD

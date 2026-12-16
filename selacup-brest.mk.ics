@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Brest · Sela Cup
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:selacup-20240810-newcastle-united-brest-dia@sportcal
+DTSTAMP:20261216T153747Z
+DTSTART;VALUE=DATE:20240810
+DTEND;VALUE=DATE:20240811
+SUMMARY:BREST | Sela Cup | ✈️ | Newcastle United 🇬🇧
+DESCRIPTION:Почеток: 17:00 (Europe/Madrid) · Sela Cup\nСтадио
+ н: St James' Park\, Newcastle upon Tyne
+END:VEVENT
+BEGIN:VEVENT
+UID:selacup-20240810-newcastle-united-brest@sportcal
+DTSTAMP:20261216T153747Z
+DTSTART:20240810T150000Z
+DTEND:20240810T164500Z
+SUMMARY:Newcastle United 1-0 Brest
+DESCRIPTION:Sela Cup
+LOCATION:St James' Park\, Newcastle upon Tyne
+END:VEVENT
+END:VCALENDAR

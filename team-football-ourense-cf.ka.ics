@@ -4,11 +4,13 @@ PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Ourense CF · Totes les competicions
-X-WR-CALDESC:Totes les competicions: Copa del Rey\, Segunda Federación.
-X-SPORTCAL-COMBINED:copadelrey,segundafederacion-g1
+X-WR-CALDESC:Totes les competicions: Copa del Rey\, Primera Federación\, S
+ egunda Federación\, Segunda Federación.
+X-SPORTCAL-COMBINED:copadelrey,primerafederaciong1,segundafederacion-g1,seg
+ undafederacion-g2
 BEGIN:VEVENT
 UID:copadelrey-20201215-ourense-cf-leganes-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20201215
 DTEND;VALUE=DATE:20201216
 SUMMARY:OURENSE CF | კოპა დელ რეი | Პირველ
@@ -18,7 +20,7 @@ DESCRIPTION:დაწყება: 20:00 (Europe/Madrid) · კოპა
 END:VEVENT
 BEGIN:VEVENT
 UID:copadelrey-20201215-ourense-cf-leganes@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART:20201215T190000Z
 DTEND:20201215T204500Z
 SUMMARY:Ourense CF 0-1 CD Leganés
@@ -26,8 +28,1545 @@ DESCRIPTION:კოპა დელ რეი
 LOCATION:O Couto\, Ourense
 END:VEVENT
 BEGIN:VEVENT
+UID:segundafederacion-g1-20220904-ourense-cf-rayo-cantabria-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20220904
+DTEND;VALUE=DATE:20220905
+SUMMARY:OURENSE CF | Segunda Federación · Grup 1 | ტ1 | 🏟️ | Rayo 
+ Cantabria 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 1\nსტადიონი: Estadi
+ o do Couto
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20220904-ourense-cf-rayo-cantabria@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20220904
+DTEND;VALUE=DATE:20220905
+SUMMARY:Ourense CF 1-2 Rayo Cantabria
+DESCRIPTION:Segunda Federación · Grup 1
+LOCATION:Estadio do Couto
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20220911-club-marino-de-luanco-ourense-cf-dia@spor
+ tcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20220911
+DTEND;VALUE=DATE:20220912
+SUMMARY:OURENSE CF | Segunda Federación · Grup 1 | ტ2 | ✈️ | Club M
+ arino de Luanco 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 1\nსტადიონი: Estadi
+ o Municipal de Miramar
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20220911-club-marino-de-luanco-ourense-cf@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20220911
+DTEND;VALUE=DATE:20220912
+SUMMARY:Club Marino de Luanco 1-0 Ourense CF
+DESCRIPTION:Segunda Federación · Grup 1
+LOCATION:Estadio Municipal de Miramar
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20220918-ourense-cf-sd-compostela-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20220918
+DTEND;VALUE=DATE:20220919
+SUMMARY:OURENSE CF | Segunda Federación · Grup 1 | ტ3 | 🏟️ | SD Co
+ mpostela 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 1\nსტადიონი: Estadi
+ o do Couto
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20220918-ourense-cf-sd-compostela@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20220918
+DTEND;VALUE=DATE:20220919
+SUMMARY:Ourense CF 1-1 SD Compostela
+DESCRIPTION:Segunda Federación · Grup 1
+LOCATION:Estadio do Couto
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20220925-burgos-c-f-promesas-ourense-cf-dia@sportc
+ al
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20220925
+DTEND;VALUE=DATE:20220926
+SUMMARY:OURENSE CF | Segunda Federación · Grup 1 | ტ4 | ✈️ | Burgos
+  C. F. Promesas 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20220925-burgos-c-f-promesas-ourense-cf@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20220925
+DTEND;VALUE=DATE:20220926
+SUMMARY:Burgos C. F. Promesas 1-1 Ourense CF
+DESCRIPTION:Segunda Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20221001-real-oviedo-vetusta-ourense-cf-dia@sportc
+ al
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20221001
+DTEND;VALUE=DATE:20221002
+SUMMARY:OURENSE CF | Segunda Federación · Grup 1 | ტ5 | ✈️ | Real O
+ viedo Vetusta 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 1\nსტადიონი: Carlos
+  Tartiere Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20221001-real-oviedo-vetusta-ourense-cf@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20221001
+DTEND;VALUE=DATE:20221002
+SUMMARY:Real Oviedo Vetusta 0-2 Ourense CF
+DESCRIPTION:Segunda Federación · Grup 1
+LOCATION:Carlos Tartiere Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20221008-ourense-cf-up-langreo-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20221008
+DTEND;VALUE=DATE:20221009
+SUMMARY:OURENSE CF | Segunda Federación · Grup 1 | ტ6 | 🏟️ | UP La
+ ngreo 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 1\nსტადიონი: Estadi
+ o do Couto
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20221008-ourense-cf-up-langreo@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20221008
+DTEND;VALUE=DATE:20221009
+SUMMARY:Ourense CF 1-0 UP Langreo
+DESCRIPTION:Segunda Federación · Grup 1
+LOCATION:Estadio do Couto
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20221016-zamora-cf-ourense-cf-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20221016
+DTEND;VALUE=DATE:20221017
+SUMMARY:OURENSE CF | Segunda Federación · Grup 1 | ტ7 | ✈️ | Zamora
+  CF 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20221016-zamora-cf-ourense-cf@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20221016
+DTEND;VALUE=DATE:20221017
+SUMMARY:Zamora CF 2-3 Ourense CF
+DESCRIPTION:Segunda Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20221023-ourense-cf-cd-guijuelo-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20221023
+DTEND;VALUE=DATE:20221024
+SUMMARY:OURENSE CF | Segunda Federación · Grup 1 | ტ8 | 🏟️ | CD Gu
+ ijuelo 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 1\nსტადიონი: Estadi
+ o do Couto
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20221023-ourense-cf-cd-guijuelo@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20221023
+DTEND;VALUE=DATE:20221024
+SUMMARY:Ourense CF 1-0 CD Guijuelo
+DESCRIPTION:Segunda Federación · Grup 1
+LOCATION:Estadio do Couto
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20221029-polvorin-fc-ourense-cf-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20221029
+DTEND;VALUE=DATE:20221030
+SUMMARY:OURENSE CF | Segunda Federación · Grup 1 | ტ9 | ✈️ | Polvor
+ ín FC 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20221029-polvorin-fc-ourense-cf@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20221029
+DTEND;VALUE=DATE:20221030
+SUMMARY:Polvorín FC 1-1 Ourense CF
+DESCRIPTION:Segunda Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20221106-ourense-cf-coruxo-fc-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20221106
+DTEND;VALUE=DATE:20221107
+SUMMARY:OURENSE CF | Segunda Federación · Grup 1 | ტ10 | 🏟️ | Coru
+ xo FC 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 1\nსტადიონი: Estadi
+ o do Couto
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20221106-ourense-cf-coruxo-fc@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20221106
+DTEND;VALUE=DATE:20221107
+SUMMARY:Ourense CF 0-2 Coruxo FC
+DESCRIPTION:Segunda Federación · Grup 1
+LOCATION:Estadio do Couto
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20221119-bergantinos-fc-ourense-cf-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20221119
+DTEND;VALUE=DATE:20221120
+SUMMARY:OURENSE CF | Segunda Federación · Grup 1 | ტ11 | ✈️ | Berga
+ ntiños FC 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 1\nსტადიონი: As Eir
+ oas
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20221119-bergantinos-fc-ourense-cf@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20221119
+DTEND;VALUE=DATE:20221120
+SUMMARY:Bergantiños FC 1-0 Ourense CF
+DESCRIPTION:Segunda Federación · Grup 1
+LOCATION:As Eiroas
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20221126-ourense-cf-gimnastica-de-torrelavega-dia@
+ sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20221126
+DTEND;VALUE=DATE:20221127
+SUMMARY:OURENSE CF | Segunda Federación · Grup 1 | ტ12 | 🏟️ | Gimn
+ ástica de Torrelavega 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 1\nსტადიონი: Estadi
+ o do Couto
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20221126-ourense-cf-gimnastica-de-torrelavega@spor
+ tcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20221126
+DTEND;VALUE=DATE:20221127
+SUMMARY:Ourense CF 1-2 Gimnástica de Torrelavega
+DESCRIPTION:Segunda Federación · Grup 1
+LOCATION:Estadio do Couto
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20221204-cd-arenteiro-ourense-cf-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20221204
+DTEND;VALUE=DATE:20221205
+SUMMARY:OURENSE CF | Segunda Federación · Grup 1 | ტ13 | ✈️ | CD Ar
+ enteiro 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20221204-cd-arenteiro-ourense-cf@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20221204
+DTEND;VALUE=DATE:20221205
+SUMMARY:CD Arenteiro 1-0 Ourense CF
+DESCRIPTION:Segunda Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20221211-ourense-cf-real-aviles-cf-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20221211
+DTEND;VALUE=DATE:20221212
+SUMMARY:OURENSE CF | Segunda Federación · Grup 1 | ტ14 | 🏟️ | Real
+  Avilés CF 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 1\nსტადიონი: Estadi
+ o do Couto
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20221211-ourense-cf-real-aviles-cf@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20221211
+DTEND;VALUE=DATE:20221212
+SUMMARY:Ourense CF 2-0 Real Avilés CF
+DESCRIPTION:Segunda Federación · Grup 1
+LOCATION:Estadio do Couto
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20221217-cd-palencia-cristo-atletico-ourense-cf-di
+ a@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20221217
+DTEND;VALUE=DATE:20221218
+SUMMARY:OURENSE CF | Segunda Federación · Grup 1 | ტ15 | ✈️ | CD Pa
+ lencia Cristo Atlético 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20221217-cd-palencia-cristo-atletico-ourense-cf@sp
+ ortcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20221217
+DTEND;VALUE=DATE:20221218
+SUMMARY:CD Palencia Cristo Atlético 0-0 Ourense CF
+DESCRIPTION:Segunda Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20230108-ourense-cf-real-valladolid-promesas-dia@s
+ portcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230108
+DTEND;VALUE=DATE:20230109
+SUMMARY:OURENSE CF | Segunda Federación · Grup 1 | ტ16 | 🏟️ | Real
+  Valladolid Promesas 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 1\nსტადიონი: Estadi
+ o do Couto
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20230108-ourense-cf-real-valladolid-promesas@sport
+ cal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230108
+DTEND;VALUE=DATE:20230109
+SUMMARY:Ourense CF 1-0 Real Valladolid Promesas
+DESCRIPTION:Segunda Federación · Grup 1
+LOCATION:Estadio do Couto
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20230115-cd-laredo-ourense-cf-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230115
+DTEND;VALUE=DATE:20230116
+SUMMARY:OURENSE CF | Segunda Federación · Grup 1 | ტ17 | ✈️ | CD La
+ redo 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20230115-cd-laredo-ourense-cf@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230115
+DTEND;VALUE=DATE:20230116
+SUMMARY:CD Laredo 0-2 Ourense CF
+DESCRIPTION:Segunda Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20230122-rayo-cantabria-ourense-cf-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230122
+DTEND;VALUE=DATE:20230123
+SUMMARY:OURENSE CF | Segunda Federación · Grup 1 | ტ18 | ✈️ | Rayo 
+ Cantabria 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 1\nსტადიონი: Campo 
+ Santi Gutiérrez Calle
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20230122-rayo-cantabria-ourense-cf@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230122
+DTEND;VALUE=DATE:20230123
+SUMMARY:Rayo Cantabria 1-2 Ourense CF
+DESCRIPTION:Segunda Federación · Grup 1
+LOCATION:Campo Santi Gutiérrez Calle
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20230128-ourense-cf-club-marino-de-luanco-dia@spor
+ tcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230128
+DTEND;VALUE=DATE:20230129
+SUMMARY:OURENSE CF | Segunda Federación · Grup 1 | ტ19 | 🏟️ | Club
+  Marino de Luanco 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 1\nსტადიონი: Estadi
+ o do Couto
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20230128-ourense-cf-club-marino-de-luanco@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230128
+DTEND;VALUE=DATE:20230129
+SUMMARY:Ourense CF 0-1 Club Marino de Luanco
+DESCRIPTION:Segunda Federación · Grup 1
+LOCATION:Estadio do Couto
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20230205-sd-compostela-ourense-cf-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230205
+DTEND;VALUE=DATE:20230206
+SUMMARY:OURENSE CF | Segunda Federación · Grup 1 | ტ20 | ✈️ | SD Co
+ mpostela 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 1\nსტადიონი: Estadi
+ o Multiusos de San Lázaro
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20230205-sd-compostela-ourense-cf@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230205
+DTEND;VALUE=DATE:20230206
+SUMMARY:SD Compostela 2-1 Ourense CF
+DESCRIPTION:Segunda Federación · Grup 1
+LOCATION:Estadio Multiusos de San Lázaro
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20230212-ourense-cf-burgos-c-f-promesas-dia@sportc
+ al
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230212
+DTEND;VALUE=DATE:20230213
+SUMMARY:OURENSE CF | Segunda Federación · Grup 1 | ტ21 | 🏟️ | Burg
+ os C. F. Promesas 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 1\nსტადიონი: Estadi
+ o do Couto
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20230212-ourense-cf-burgos-c-f-promesas@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230212
+DTEND;VALUE=DATE:20230213
+SUMMARY:Ourense CF 4-3 Burgos C. F. Promesas
+DESCRIPTION:Segunda Federación · Grup 1
+LOCATION:Estadio do Couto
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20230219-ourense-cf-real-oviedo-vetusta-dia@sportc
+ al
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230219
+DTEND;VALUE=DATE:20230220
+SUMMARY:OURENSE CF | Segunda Federación · Grup 1 | ტ22 | 🏟️ | Real
+  Oviedo Vetusta 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 1\nსტადიონი: Estadi
+ o do Couto
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20230219-ourense-cf-real-oviedo-vetusta@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230219
+DTEND;VALUE=DATE:20230220
+SUMMARY:Ourense CF 1-2 Real Oviedo Vetusta
+DESCRIPTION:Segunda Federación · Grup 1
+LOCATION:Estadio do Couto
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20230226-up-langreo-ourense-cf-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230226
+DTEND;VALUE=DATE:20230227
+SUMMARY:OURENSE CF | Segunda Federación · Grup 1 | ტ23 | ✈️ | UP La
+ ngreo 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20230226-up-langreo-ourense-cf@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230226
+DTEND;VALUE=DATE:20230227
+SUMMARY:UP Langreo 3-1 Ourense CF
+DESCRIPTION:Segunda Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20230305-ourense-cf-zamora-cf-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230305
+DTEND;VALUE=DATE:20230306
+SUMMARY:OURENSE CF | Segunda Federación · Grup 1 | ტ24 | 🏟️ | Zamo
+ ra CF 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 1\nსტადიონი: Estadi
+ o do Couto
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20230305-ourense-cf-zamora-cf@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230305
+DTEND;VALUE=DATE:20230306
+SUMMARY:Ourense CF 0-1 Zamora CF
+DESCRIPTION:Segunda Federación · Grup 1
+LOCATION:Estadio do Couto
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20230312-cd-guijuelo-ourense-cf-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230312
+DTEND;VALUE=DATE:20230313
+SUMMARY:OURENSE CF | Segunda Federación · Grup 1 | ტ25 | ✈️ | CD Gu
+ ijuelo 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20230312-cd-guijuelo-ourense-cf@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230312
+DTEND;VALUE=DATE:20230313
+SUMMARY:CD Guijuelo 2-0 Ourense CF
+DESCRIPTION:Segunda Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20230318-ourense-cf-polvorin-fc-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230318
+DTEND;VALUE=DATE:20230319
+SUMMARY:OURENSE CF | Segunda Federación · Grup 1 | ტ26 | 🏟️ | Polv
+ orín FC 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 1\nსტადიონი: Estadi
+ o do Couto
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20230318-ourense-cf-polvorin-fc@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230318
+DTEND;VALUE=DATE:20230319
+SUMMARY:Ourense CF 1-1 Polvorín FC
+DESCRIPTION:Segunda Federación · Grup 1
+LOCATION:Estadio do Couto
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20230326-coruxo-fc-ourense-cf-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230326
+DTEND;VALUE=DATE:20230327
+SUMMARY:OURENSE CF | Segunda Federación · Grup 1 | ტ27 | ✈️ | Corux
+ o FC 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 1\nსტადიონი: Campo 
+ do Vao
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20230326-coruxo-fc-ourense-cf@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230326
+DTEND;VALUE=DATE:20230327
+SUMMARY:Coruxo FC 1-1 Ourense CF
+DESCRIPTION:Segunda Federación · Grup 1
+LOCATION:Campo do Vao
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20230402-ourense-cf-bergantinos-fc-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230402
+DTEND;VALUE=DATE:20230403
+SUMMARY:OURENSE CF | Segunda Federación · Grup 1 | ტ28 | 🏟️ | Berg
+ antiños FC 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 1\nსტადიონი: Estadi
+ o do Couto
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20230402-ourense-cf-bergantinos-fc@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230402
+DTEND;VALUE=DATE:20230403
+SUMMARY:Ourense CF 1-0 Bergantiños FC
+DESCRIPTION:Segunda Federación · Grup 1
+LOCATION:Estadio do Couto
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20230409-gimnastica-de-torrelavega-ourense-cf-dia@
+ sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230409
+DTEND;VALUE=DATE:20230410
+SUMMARY:OURENSE CF | Segunda Federación · Grup 1 | ტ29 | ✈️ | Gimn
+ ástica de Torrelavega 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 1\nსტადიონი: Estadi
+ o El Malecón
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20230409-gimnastica-de-torrelavega-ourense-cf@spor
+ tcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230409
+DTEND;VALUE=DATE:20230410
+SUMMARY:Gimnástica de Torrelavega 1-0 Ourense CF
+DESCRIPTION:Segunda Federación · Grup 1
+LOCATION:Estadio El Malecón
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20230416-ourense-cf-cd-arenteiro-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230416
+DTEND;VALUE=DATE:20230417
+SUMMARY:OURENSE CF | Segunda Federación · Grup 1 | ტ30 | 🏟️ | CD A
+ renteiro 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 1\nსტადიონი: Estadi
+ o do Couto
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20230416-ourense-cf-cd-arenteiro@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230416
+DTEND;VALUE=DATE:20230417
+SUMMARY:Ourense CF 1-1 CD Arenteiro
+DESCRIPTION:Segunda Federación · Grup 1
+LOCATION:Estadio do Couto
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20230422-real-aviles-cf-ourense-cf-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230422
+DTEND;VALUE=DATE:20230423
+SUMMARY:OURENSE CF | Segunda Federación · Grup 1 | ტ31 | ✈️ | Real 
+ Avilés CF 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20230422-real-aviles-cf-ourense-cf@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230422
+DTEND;VALUE=DATE:20230423
+SUMMARY:Real Avilés CF 0-3 Ourense CF
+DESCRIPTION:Segunda Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20230429-ourense-cf-cd-palencia-cristo-atletico-di
+ a@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230429
+DTEND;VALUE=DATE:20230430
+SUMMARY:OURENSE CF | Segunda Federación · Grup 1 | ტ32 | 🏟️ | CD P
+ alencia Cristo Atlético 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 1\nსტადიონი: Estadi
+ o do Couto
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20230429-ourense-cf-cd-palencia-cristo-atletico@sp
+ ortcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230429
+DTEND;VALUE=DATE:20230430
+SUMMARY:Ourense CF 0-0 CD Palencia Cristo Atlético
+DESCRIPTION:Segunda Federación · Grup 1
+LOCATION:Estadio do Couto
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20230507-real-valladolid-promesas-ourense-cf-dia@s
+ portcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230507
+DTEND;VALUE=DATE:20230508
+SUMMARY:OURENSE CF | Segunda Federación · Grup 1 | ტ33 | ✈️ | Real 
+ Valladolid Promesas 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20230507-real-valladolid-promesas-ourense-cf@sport
+ cal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230507
+DTEND;VALUE=DATE:20230508
+SUMMARY:Real Valladolid Promesas 2-2 Ourense CF
+DESCRIPTION:Segunda Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20230514-ourense-cf-cd-laredo-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230514
+DTEND;VALUE=DATE:20230515
+SUMMARY:OURENSE CF | Segunda Federación · Grup 1 | ტ34 | 🏟️ | CD L
+ aredo 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 1\nსტადიონი: Estadi
+ o do Couto
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20230514-ourense-cf-cd-laredo@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230514
+DTEND;VALUE=DATE:20230515
+SUMMARY:Ourense CF 1-1 CD Laredo
+DESCRIPTION:Segunda Federación · Grup 1
+LOCATION:Estadio do Couto
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20230521-sd-beasain-ourense-cf-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230521
+DTEND;VALUE=DATE:20230522
+SUMMARY:OURENSE CF | Segunda Federación · Grup 1 | Play-outs - ფინ
+ ალი | ✈️ | SD Beasain 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 1\nსტადიონი: Estadi
+ o Municipal de Loinaz\, Beasáin
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20230521-sd-beasain-ourense-cf@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230521
+DTEND;VALUE=DATE:20230522
+SUMMARY:SD Beasain 0-0 Ourense CF
+DESCRIPTION:Segunda Federación · Grup 1
+LOCATION:Estadio Municipal de Loinaz\, Beasáin
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g2-20230521-sd-beasain-ourense-cf-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230521
+DTEND;VALUE=DATE:20230522
+SUMMARY:OURENSE CF | Segunda Federación · Grup 2 | Play-outs - ფინ
+ ალი | ✈️ | SD Beasain 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 2\nსტადიონი: Estadi
+ o Municipal de Loinaz\, Beasáin
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g2-20230521-sd-beasain-ourense-cf@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230521
+DTEND;VALUE=DATE:20230522
+SUMMARY:SD Beasain 0-0 Ourense CF
+DESCRIPTION:Segunda Federación · Grup 2
+LOCATION:Estadio Municipal de Loinaz\, Beasáin
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20230527-ourense-cf-sd-beasain-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230527
+DTEND;VALUE=DATE:20230528
+SUMMARY:OURENSE CF | Segunda Federación · Grup 1 | Play-outs - ფინ
+ ალი | 🏟️ | SD Beasain 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 1\nსტადიონი: Estadi
+ o de O Couto\, Orense
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20230527-ourense-cf-sd-beasain@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230527
+DTEND;VALUE=DATE:20230528
+SUMMARY:Ourense CF 1-0 SD Beasain
+DESCRIPTION:Segunda Federación · Grup 1
+LOCATION:Estadio de O Couto\, Orense
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g2-20230527-ourense-cf-sd-beasain-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230527
+DTEND;VALUE=DATE:20230528
+SUMMARY:OURENSE CF | Segunda Federación · Grup 2 | Play-outs - ფინ
+ ალი | 🏟️ | SD Beasain 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 2\nსტადიონი: Estadi
+ o de O Couto\, Orense
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g2-20230527-ourense-cf-sd-beasain@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230527
+DTEND;VALUE=DATE:20230528
+SUMMARY:Ourense CF 1-0 SD Beasain
+DESCRIPTION:Segunda Federación · Grup 2
+LOCATION:Estadio de O Couto\, Orense
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20230903-rayo-cantabria-ourense-cf-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230903
+DTEND;VALUE=DATE:20230904
+SUMMARY:OURENSE CF | Segunda Federación · Grup 1 | ტ1 | ✈️ | Rayo C
+ antabria 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 1\nსტადიონი: Campo 
+ Santi Gutiérrez Calle
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20230903-rayo-cantabria-ourense-cf@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230903
+DTEND;VALUE=DATE:20230904
+SUMMARY:Rayo Cantabria 1-1 Ourense CF
+DESCRIPTION:Segunda Federación · Grup 1
+LOCATION:Campo Santi Gutiérrez Calle
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20230910-ourense-cf-club-marino-de-luanco-dia@spor
+ tcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230910
+DTEND;VALUE=DATE:20230911
+SUMMARY:OURENSE CF | Segunda Federación · Grup 1 | ტ2 | 🏟️ | Club 
+ Marino de Luanco 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 1\nსტადიონი: Estadi
+ o do Couto
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20230910-ourense-cf-club-marino-de-luanco@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230910
+DTEND;VALUE=DATE:20230911
+SUMMARY:Ourense CF 1-0 Club Marino de Luanco
+DESCRIPTION:Segunda Federación · Grup 1
+LOCATION:Estadio do Couto
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20230916-arandina-cf-ourense-cf-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230916
+DTEND;VALUE=DATE:20230917
+SUMMARY:OURENSE CF | Segunda Federación · Grup 1 | ტ3 | ✈️ | Arandi
+ na CF 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20230916-arandina-cf-ourense-cf@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230916
+DTEND;VALUE=DATE:20230917
+SUMMARY:Arandina CF 0-0 Ourense CF
+DESCRIPTION:Segunda Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20230923-ourense-cf-cd-covadonga-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230923
+DTEND;VALUE=DATE:20230924
+SUMMARY:OURENSE CF | Segunda Federación · Grup 1 | ტ4 | 🏟️ | CD Co
+ vadonga 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 1\nსტადიონი: Estadi
+ o do Couto
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20230923-ourense-cf-cd-covadonga@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230923
+DTEND;VALUE=DATE:20230924
+SUMMARY:Ourense CF 3-1 CD Covadonga
+DESCRIPTION:Segunda Federación · Grup 1
+LOCATION:Estadio do Couto
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20231001-sd-compostela-ourense-cf-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20231001
+DTEND;VALUE=DATE:20231002
+SUMMARY:OURENSE CF | Segunda Federación · Grup 1 | ტ5 | ✈️ | SD Com
+ postela 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 1\nსტადიონი: Estadi
+ o Multiusos de San Lázaro
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20231001-sd-compostela-ourense-cf@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20231001
+DTEND;VALUE=DATE:20231002
+SUMMARY:SD Compostela 0-1 Ourense CF
+DESCRIPTION:Segunda Federación · Grup 1
+LOCATION:Estadio Multiusos de San Lázaro
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20231007-ourense-cf-zamora-cf-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20231007
+DTEND;VALUE=DATE:20231008
+SUMMARY:OURENSE CF | Segunda Federación · Grup 1 | ტ6 | 🏟️ | Zamor
+ a CF 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 1\nსტადიონი: Estadi
+ o do Couto
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20231007-ourense-cf-zamora-cf@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20231007
+DTEND;VALUE=DATE:20231008
+SUMMARY:Ourense CF 0-3 Zamora CF
+DESCRIPTION:Segunda Federación · Grup 1
+LOCATION:Estadio do Couto
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20231014-ourense-cf-rc-deportivo-fabril-dia@sportc
+ al
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20231014
+DTEND;VALUE=DATE:20231015
+SUMMARY:OURENSE CF | Segunda Federación · Grup 1 | ტ7 | 🏟️ | RC De
+ portivo Fabril 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 1\nსტადიონი: Estadi
+ o do Couto
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20231014-ourense-cf-rc-deportivo-fabril@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20231014
+DTEND;VALUE=DATE:20231015
+SUMMARY:Ourense CF 1-0 RC Deportivo Fabril
+DESCRIPTION:Segunda Federación · Grup 1
+LOCATION:Estadio do Couto
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20231021-racing-villalbes-ourense-cf-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20231021
+DTEND;VALUE=DATE:20231022
+SUMMARY:OURENSE CF | Segunda Federación · Grup 1 | ტ8 | ✈️ | Racing
+  Villalbés 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20231021-racing-villalbes-ourense-cf@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20231021
+DTEND;VALUE=DATE:20231022
+SUMMARY:Racing Villalbés 1-1 Ourense CF
+DESCRIPTION:Segunda Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20231028-ourense-cf-gimnastica-de-torrelavega-dia@
+ sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20231028
+DTEND;VALUE=DATE:20231029
+SUMMARY:OURENSE CF | Segunda Federación · Grup 1 | ტ9 | 🏟️ | Gimn
+ ástica de Torrelavega 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 1\nსტადიონი: Estadi
+ o do Couto
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20231028-ourense-cf-gimnastica-de-torrelavega@spor
+ tcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20231028
+DTEND;VALUE=DATE:20231029
+SUMMARY:Ourense CF 2-1 Gimnástica de Torrelavega
+DESCRIPTION:Segunda Federación · Grup 1
+LOCATION:Estadio do Couto
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20231105-real-valladolid-promesas-ourense-cf-dia@s
+ portcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20231105
+DTEND;VALUE=DATE:20231106
+SUMMARY:OURENSE CF | Segunda Federación · Grup 1 | ტ10 | ✈️ | Real 
+ Valladolid Promesas 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20231105-real-valladolid-promesas-ourense-cf@sport
+ cal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20231105
+DTEND;VALUE=DATE:20231106
+SUMMARY:Real Valladolid Promesas 0-1 Ourense CF
+DESCRIPTION:Segunda Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20231111-ourense-cf-up-langreo-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20231111
+DTEND;VALUE=DATE:20231112
+SUMMARY:OURENSE CF | Segunda Federación · Grup 1 | ტ11 | 🏟️ | UP L
+ angreo 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 1\nსტადიონი: Estadi
+ o do Couto
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20231111-ourense-cf-up-langreo@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20231111
+DTEND;VALUE=DATE:20231112
+SUMMARY:Ourense CF 3-0 UP Langreo
+DESCRIPTION:Segunda Federación · Grup 1
+LOCATION:Estadio do Couto
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20231119-cd-cayon-ourense-cf-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20231119
+DTEND;VALUE=DATE:20231120
+SUMMARY:OURENSE CF | Segunda Federación · Grup 1 | ტ12 | ✈️ | CD Ca
+ yón 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20231119-cd-cayon-ourense-cf@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20231119
+DTEND;VALUE=DATE:20231120
+SUMMARY:CD Cayón 1-3 Ourense CF
+DESCRIPTION:Segunda Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20231126-ourense-cf-cd-guijuelo-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20231126
+DTEND;VALUE=DATE:20231127
+SUMMARY:OURENSE CF | Segunda Federación · Grup 1 | ტ13 | 🏟️ | CD G
+ uijuelo 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 1\nსტადიონი: Estadi
+ o do Couto
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20231126-ourense-cf-cd-guijuelo@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20231126
+DTEND;VALUE=DATE:20231127
+SUMMARY:Ourense CF 1-0 CD Guijuelo
+DESCRIPTION:Segunda Federación · Grup 1
+LOCATION:Estadio do Couto
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20231202-coruxo-fc-ourense-cf-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20231202
+DTEND;VALUE=DATE:20231203
+SUMMARY:OURENSE CF | Segunda Federación · Grup 1 | ტ14 | ✈️ | Corux
+ o FC 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 1\nსტადიონი: Campo 
+ do Vao
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20231202-coruxo-fc-ourense-cf@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20231202
+DTEND;VALUE=DATE:20231203
+SUMMARY:Coruxo FC 2-1 Ourense CF
+DESCRIPTION:Segunda Federación · Grup 1
+LOCATION:Campo do Vao
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20231209-ourense-cf-pontevedra-cf-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20231209
+DTEND;VALUE=DATE:20231210
+SUMMARY:OURENSE CF | Segunda Federación · Grup 1 | ტ15 | 🏟️ | Pont
+ evedra CF 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 1\nსტადიონი: Estadi
+ o do Couto
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20231209-ourense-cf-pontevedra-cf@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20231209
+DTEND;VALUE=DATE:20231210
+SUMMARY:Ourense CF 0-0 Pontevedra CF
+DESCRIPTION:Segunda Federación · Grup 1
+LOCATION:Estadio do Couto
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20231216-real-oviedo-vetusta-ourense-cf-dia@sportc
+ al
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20231216
+DTEND;VALUE=DATE:20231217
+SUMMARY:OURENSE CF | Segunda Federación · Grup 1 | ტ16 | ✈️ | Real 
+ Oviedo Vetusta 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 1\nსტადიონი: Carlos
+  Tartiere Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20231216-real-oviedo-vetusta-ourense-cf@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20231216
+DTEND;VALUE=DATE:20231217
+SUMMARY:Real Oviedo Vetusta 0-0 Ourense CF
+DESCRIPTION:Segunda Federación · Grup 1
+LOCATION:Carlos Tartiere Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20240106-ourense-cf-real-aviles-cf-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20240106
+DTEND;VALUE=DATE:20240107
+SUMMARY:OURENSE CF | Segunda Federación · Grup 1 | ტ17 | 🏟️ | Real
+  Avilés CF 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 1\nსტადიონი: Estadi
+ o do Couto
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20240106-ourense-cf-real-aviles-cf@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20240106
+DTEND;VALUE=DATE:20240107
+SUMMARY:Ourense CF 2-0 Real Avilés CF
+DESCRIPTION:Segunda Federación · Grup 1
+LOCATION:Estadio do Couto
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20240113-ourense-cf-rayo-cantabria-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20240113
+DTEND;VALUE=DATE:20240114
+SUMMARY:OURENSE CF | Segunda Federación · Grup 1 | ტ18 | 🏟️ | Rayo
+  Cantabria 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 1\nსტადიონი: Estadi
+ o do Couto
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20240113-ourense-cf-rayo-cantabria@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20240113
+DTEND;VALUE=DATE:20240114
+SUMMARY:Ourense CF 3-0 Rayo Cantabria
+DESCRIPTION:Segunda Federación · Grup 1
+LOCATION:Estadio do Couto
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20240121-club-marino-de-luanco-ourense-cf-dia@spor
+ tcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20240121
+DTEND;VALUE=DATE:20240122
+SUMMARY:OURENSE CF | Segunda Federación · Grup 1 | ტ19 | ✈️ | Club 
+ Marino de Luanco 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 1\nსტადიონი: Estadi
+ o Municipal de Miramar
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20240121-club-marino-de-luanco-ourense-cf@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20240121
+DTEND;VALUE=DATE:20240122
+SUMMARY:Club Marino de Luanco 0-0 Ourense CF
+DESCRIPTION:Segunda Federación · Grup 1
+LOCATION:Estadio Municipal de Miramar
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20240128-ourense-cf-arandina-cf-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20240128
+DTEND;VALUE=DATE:20240129
+SUMMARY:OURENSE CF | Segunda Federación · Grup 1 | ტ20 | 🏟️ | Aran
+ dina CF 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 1\nსტადიონი: Estadi
+ o do Couto
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20240128-ourense-cf-arandina-cf@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20240128
+DTEND;VALUE=DATE:20240129
+SUMMARY:Ourense CF 2-0 Arandina CF
+DESCRIPTION:Segunda Federación · Grup 1
+LOCATION:Estadio do Couto
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20240204-cd-covadonga-ourense-cf-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20240204
+DTEND;VALUE=DATE:20240205
+SUMMARY:OURENSE CF | Segunda Federación · Grup 1 | ტ21 | ✈️ | CD Co
+ vadonga 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20240204-cd-covadonga-ourense-cf@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20240204
+DTEND;VALUE=DATE:20240205
+SUMMARY:CD Covadonga 2-2 Ourense CF
+DESCRIPTION:Segunda Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20240210-ourense-cf-sd-compostela-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20240210
+DTEND;VALUE=DATE:20240211
+SUMMARY:OURENSE CF | Segunda Federación · Grup 1 | ტ22 | 🏟️ | SD C
+ ompostela 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 1\nსტადიონი: Estadi
+ o do Couto
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20240210-ourense-cf-sd-compostela@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20240210
+DTEND;VALUE=DATE:20240211
+SUMMARY:Ourense CF 2-0 SD Compostela
+DESCRIPTION:Segunda Federación · Grup 1
+LOCATION:Estadio do Couto
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20240218-zamora-cf-ourense-cf-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20240218
+DTEND;VALUE=DATE:20240219
+SUMMARY:OURENSE CF | Segunda Federación · Grup 1 | ტ23 | ✈️ | Zamor
+ a CF 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20240218-zamora-cf-ourense-cf@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20240218
+DTEND;VALUE=DATE:20240219
+SUMMARY:Zamora CF 0-0 Ourense CF
+DESCRIPTION:Segunda Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20240225-rc-deportivo-fabril-ourense-cf-dia@sportc
+ al
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20240225
+DTEND;VALUE=DATE:20240226
+SUMMARY:OURENSE CF | Segunda Federación · Grup 1 | ტ24 | ✈️ | RC De
+ portivo Fabril 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20240225-rc-deportivo-fabril-ourense-cf@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20240225
+DTEND;VALUE=DATE:20240226
+SUMMARY:RC Deportivo Fabril 1-3 Ourense CF
+DESCRIPTION:Segunda Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20240302-ourense-cf-racing-villalbes-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20240302
+DTEND;VALUE=DATE:20240303
+SUMMARY:OURENSE CF | Segunda Federación · Grup 1 | ტ25 | 🏟️ | Raci
+ ng Villalbés 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 1\nსტადიონი: Estadi
+ o do Couto
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20240302-ourense-cf-racing-villalbes@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20240302
+DTEND;VALUE=DATE:20240303
+SUMMARY:Ourense CF 2-0 Racing Villalbés
+DESCRIPTION:Segunda Federación · Grup 1
+LOCATION:Estadio do Couto
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20240310-gimnastica-de-torrelavega-ourense-cf-dia@
+ sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20240310
+DTEND;VALUE=DATE:20240311
+SUMMARY:OURENSE CF | Segunda Federación · Grup 1 | ტ26 | ✈️ | Gimn
+ ástica de Torrelavega 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 1\nსტადიონი: Estadi
+ o El Malecón
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20240310-gimnastica-de-torrelavega-ourense-cf@spor
+ tcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20240310
+DTEND;VALUE=DATE:20240311
+SUMMARY:Gimnástica de Torrelavega 2-1 Ourense CF
+DESCRIPTION:Segunda Federación · Grup 1
+LOCATION:Estadio El Malecón
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20240316-ourense-cf-real-valladolid-promesas-dia@s
+ portcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20240316
+DTEND;VALUE=DATE:20240317
+SUMMARY:OURENSE CF | Segunda Federación · Grup 1 | ტ27 | 🏟️ | Real
+  Valladolid Promesas 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 1\nსტადიონი: Estadi
+ o do Couto
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20240316-ourense-cf-real-valladolid-promesas@sport
+ cal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20240316
+DTEND;VALUE=DATE:20240317
+SUMMARY:Ourense CF 4-1 Real Valladolid Promesas
+DESCRIPTION:Segunda Federación · Grup 1
+LOCATION:Estadio do Couto
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20240323-up-langreo-ourense-cf-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20240323
+DTEND;VALUE=DATE:20240324
+SUMMARY:OURENSE CF | Segunda Federación · Grup 1 | ტ28 | ✈️ | UP La
+ ngreo 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20240323-up-langreo-ourense-cf@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20240323
+DTEND;VALUE=DATE:20240324
+SUMMARY:UP Langreo 1-1 Ourense CF
+DESCRIPTION:Segunda Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20240330-ourense-cf-cd-cayon-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20240330
+DTEND;VALUE=DATE:20240331
+SUMMARY:OURENSE CF | Segunda Federación · Grup 1 | ტ29 | 🏟️ | CD C
+ ayón 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 1\nსტადიონი: Estadi
+ o do Couto
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20240330-ourense-cf-cd-cayon@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20240330
+DTEND;VALUE=DATE:20240331
+SUMMARY:Ourense CF 1-0 CD Cayón
+DESCRIPTION:Segunda Federación · Grup 1
+LOCATION:Estadio do Couto
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20240406-cd-guijuelo-ourense-cf-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20240406
+DTEND;VALUE=DATE:20240407
+SUMMARY:OURENSE CF | Segunda Federación · Grup 1 | ტ30 | ✈️ | CD Gu
+ ijuelo 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20240406-cd-guijuelo-ourense-cf@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20240406
+DTEND;VALUE=DATE:20240407
+SUMMARY:CD Guijuelo 1-1 Ourense CF
+DESCRIPTION:Segunda Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20240413-ourense-cf-coruxo-fc-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20240413
+DTEND;VALUE=DATE:20240414
+SUMMARY:OURENSE CF | Segunda Federación · Grup 1 | ტ31 | 🏟️ | Coru
+ xo FC 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 1\nსტადიონი: Estadi
+ o do Couto
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20240413-ourense-cf-coruxo-fc@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20240413
+DTEND;VALUE=DATE:20240414
+SUMMARY:Ourense CF 5-1 Coruxo FC
+DESCRIPTION:Segunda Federación · Grup 1
+LOCATION:Estadio do Couto
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20240421-pontevedra-cf-ourense-cf-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20240421
+DTEND;VALUE=DATE:20240422
+SUMMARY:OURENSE CF | Segunda Federación · Grup 1 | ტ32 | ✈️ | Ponte
+ vedra CF 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20240421-pontevedra-cf-ourense-cf@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20240421
+DTEND;VALUE=DATE:20240422
+SUMMARY:Pontevedra CF 0-2 Ourense CF
+DESCRIPTION:Segunda Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20240428-ourense-cf-real-oviedo-vetusta-dia@sportc
+ al
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20240428
+DTEND;VALUE=DATE:20240429
+SUMMARY:OURENSE CF | Segunda Federación · Grup 1 | ტ33 | 🏟️ | Real
+  Oviedo Vetusta 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 1\nსტადიონი: Estadi
+ o do Couto
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20240428-ourense-cf-real-oviedo-vetusta@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20240428
+DTEND;VALUE=DATE:20240429
+SUMMARY:Ourense CF 2-0 Real Oviedo Vetusta
+DESCRIPTION:Segunda Federación · Grup 1
+LOCATION:Estadio do Couto
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20240505-real-aviles-cf-ourense-cf-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20240505
+DTEND;VALUE=DATE:20240506
+SUMMARY:OURENSE CF | Segunda Federación · Grup 1 | ტ34 | ✈️ | Real 
+ Avilés CF 🇪🇸
+DESCRIPTION:Segunda Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:segundafederacion-g1-20240505-real-aviles-cf-ourense-cf@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20240505
+DTEND;VALUE=DATE:20240506
+SUMMARY:Real Avilés CF 0-2 Ourense CF
+DESCRIPTION:Segunda Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20240824-gimnastic-de-tarragona-ourense-cf-dia@spor
+ tcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20240824
+DTEND;VALUE=DATE:20240825
+SUMMARY:OURENSE CF | Primera Federación · Grup 1 | ტ1 | ✈️ | Gimnà
+ stic de Tarragona 🇪🇸
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20240824-gimnastic-de-tarragona-ourense-cf@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20240824
+DTEND;VALUE=DATE:20240825
+SUMMARY:Gimnàstic de Tarragona 1-1 Ourense CF
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20240901-ourense-cf-ca-osasuna-b-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20240901
+DTEND;VALUE=DATE:20240902
+SUMMARY:OURENSE CF | Primera Federación · Grup 1 | ტ2 | 🏟️ | CA Os
+ asuna B 🇪🇸
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20240901-ourense-cf-ca-osasuna-b@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20240901
+DTEND;VALUE=DATE:20240902
+SUMMARY:Ourense CF 0-1 CA Osasuna B
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20240907-fc-barcelona-atletic-ourense-cf-dia@sportc
+ al
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20240907
+DTEND;VALUE=DATE:20240908
+SUMMARY:OURENSE CF | Primera Federación · Grup 1 | ტ3 | ✈️ | FC Bar
+ celona Atlètic 🇪🇸
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20240907-fc-barcelona-atletic-ourense-cf@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20240907
+DTEND;VALUE=DATE:20240908
+SUMMARY:FC Barcelona Atlètic 3-0 Ourense CF
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20240914-ourense-cf-gimnastica-segoviana-dia@sportc
+ al
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20240914
+DTEND;VALUE=DATE:20240915
+SUMMARY:OURENSE CF | Primera Federación · Grup 1 | ტ4 | 🏟️ | Gimn
+ ástica Segoviana 🇪🇸
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20240914-ourense-cf-gimnastica-segoviana@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20240914
+DTEND;VALUE=DATE:20240915
+SUMMARY:Ourense CF 0-0 Gimnástica Segoviana
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20240922-sd-amorebieta-ourense-cf-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20240922
+DTEND;VALUE=DATE:20240923
+SUMMARY:OURENSE CF | Primera Federación · Grup 1 | ტ5 | ✈️ | SD Amo
+ rebieta 🇪🇸
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20240922-sd-amorebieta-ourense-cf@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20240922
+DTEND;VALUE=DATE:20240923
+SUMMARY:SD Amorebieta 2-0 Ourense CF
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20240929-ourense-cf-barakaldo-cf-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20240929
+DTEND;VALUE=DATE:20240930
+SUMMARY:OURENSE CF | Primera Federación · Grup 1 | ტ6 | 🏟️ | Barak
+ aldo CF 🇪🇸
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20240929-ourense-cf-barakaldo-cf@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20240929
+DTEND;VALUE=DATE:20240930
+SUMMARY:Ourense CF 1-3 Barakaldo CF
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20241005-ourense-cf-unionistas-de-salamanca-dia@spo
+ rtcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20241005
+DTEND;VALUE=DATE:20241006
+SUMMARY:OURENSE CF | Primera Federación · Grup 1 | ტ7 | 🏟️ | Union
+ istas de Salamanca 🇪🇸
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20241005-ourense-cf-unionistas-de-salamanca@sportca
+ l
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20241005
+DTEND;VALUE=DATE:20241006
+SUMMARY:Ourense CF 2-2 Unionistas de Salamanca
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20241012-cultural-leonesa-ourense-cf-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20241012
+DTEND;VALUE=DATE:20241013
+SUMMARY:OURENSE CF | Primera Federación · Grup 1 | ტ8 | ✈️ | Cultur
+ al Leonesa 🇪🇸
+DESCRIPTION:Primera Federación · Grup 1\nსტადიონი: Estadi
+ o Reino de León
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20241012-cultural-leonesa-ourense-cf@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20241012
+DTEND;VALUE=DATE:20241013
+SUMMARY:Cultural Leonesa 3-0 Ourense CF
+DESCRIPTION:Primera Federación · Grup 1
+LOCATION:Estadio Reino de León
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20241020-ourense-cf-cd-arenteiro-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20241020
+DTEND;VALUE=DATE:20241021
+SUMMARY:OURENSE CF | Primera Federación · Grup 1 | ტ9 | 🏟️ | CD Ar
+ enteiro 🇪🇸
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20241020-ourense-cf-cd-arenteiro@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20241020
+DTEND;VALUE=DATE:20241021
+SUMMARY:Ourense CF 0-1 CD Arenteiro
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20241026-athletic-club-b-ourense-cf-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20241026
+DTEND;VALUE=DATE:20241027
+SUMMARY:OURENSE CF | Primera Federación · Grup 1 | ტ10 | ✈️ | Athle
+ tic Club B 🇪🇸
+DESCRIPTION:Primera Federación · Grup 1\nსტადიონი: Estadi
+ o Municipal de La Pintana
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20241026-athletic-club-b-ourense-cf@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20241026
+DTEND;VALUE=DATE:20241027
+SUMMARY:Athletic Club B 0-2 Ourense CF
+DESCRIPTION:Primera Federación · Grup 1
+LOCATION:Estadio Municipal de La Pintana
+END:VEVENT
+BEGIN:VEVENT
 UID:copadelrey-20241029-guijuelo-ourense-cf-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20241029
 DTEND;VALUE=DATE:20241030
 SUMMARY:OURENSE CF | კოპა დელ რეი | Პირველ
@@ -38,7 +1577,7 @@ DESCRIPTION:დაწყება: 20:00 (Europe/Madrid) · კოპა
 END:VEVENT
 BEGIN:VEVENT
 UID:copadelrey-20241029-guijuelo-ourense-cf@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART:20241029T190000Z
 DTEND:20241029T204500Z
 SUMMARY:Guijuelo 1-2 Ourense CF
@@ -46,8 +1585,95 @@ DESCRIPTION:კოპა დელ რეი
 LOCATION:Estadio Municipal\, Guijuelo
 END:VEVENT
 BEGIN:VEVENT
+UID:primerafederaciong1-20241103-ourense-cf-fc-andorra-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20241103
+DTEND;VALUE=DATE:20241104
+SUMMARY:OURENSE CF | Primera Federación · Grup 1 | ტ11 | 🏟️ | FC A
+ ndorra 🇪🇸
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20241103-ourense-cf-fc-andorra@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20241103
+DTEND;VALUE=DATE:20241104
+SUMMARY:Ourense CF 0-0 FC Andorra
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20241109-celta-fortuna-ourense-cf-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20241109
+DTEND;VALUE=DATE:20241110
+SUMMARY:OURENSE CF | Primera Federación · Grup 1 | ტ12 | ✈️ | Celta
+  Fortuna 🇪🇸
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20241109-celta-fortuna-ourense-cf@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20241109
+DTEND;VALUE=DATE:20241110
+SUMMARY:Celta Fortuna 1-0 Ourense CF
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20241117-ourense-cf-sd-tarazona-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20241117
+DTEND;VALUE=DATE:20241118
+SUMMARY:OURENSE CF | Primera Federación · Grup 1 | ტ13 | 🏟️ | SD T
+ arazona 🇪🇸
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20241117-ourense-cf-sd-tarazona@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20241117
+DTEND;VALUE=DATE:20241118
+SUMMARY:Ourense CF 3-2 SD Tarazona
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20241124-real-union-ourense-cf-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20241124
+DTEND;VALUE=DATE:20241125
+SUMMARY:OURENSE CF | Primera Federación · Grup 1 | ტ14 | ✈️ | Real 
+ Unión 🇪🇸
+DESCRIPTION:Primera Federación · Grup 1\nსტადიონი: Stadiu
+ m Gal
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20241124-real-union-ourense-cf@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20241124
+DTEND;VALUE=DATE:20241125
+SUMMARY:Real Unión 0-1 Ourense CF
+DESCRIPTION:Primera Federación · Grup 1
+LOCATION:Stadium Gal
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20241130-ourense-cf-sd-ponferradina-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20241130
+DTEND;VALUE=DATE:20241201
+SUMMARY:OURENSE CF | Primera Federación · Grup 1 | ტ15 | 🏟️ | SD P
+ onferradina 🇪🇸
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20241130-ourense-cf-sd-ponferradina@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20241130
+DTEND;VALUE=DATE:20241201
+SUMMARY:Ourense CF 2-1 SD Ponferradina
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
 UID:copadelrey-20241204-ourense-cf-deportivo-la-coruna-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20241204
 DTEND;VALUE=DATE:20241205
 SUMMARY:OURENSE CF | კოპა დელ რეი | Მეორე რ
@@ -57,7 +1683,7 @@ DESCRIPTION:დაწყება: 20:00 (Europe/Madrid) · კოპა
 END:VEVENT
 BEGIN:VEVENT
 UID:copadelrey-20241204-ourense-cf-deportivo-la-coruna@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART:20241204T190000Z
 DTEND:20241204T204500Z
 SUMMARY:Ourense CF 1-0 Deportivo La Coruña
@@ -65,8 +1691,61 @@ DESCRIPTION:კოპა დელ რეი
 LOCATION:O Couto\, Ourense
 END:VEVENT
 BEGIN:VEVENT
+UID:primerafederaciong1-20241207-zamora-cf-ourense-cf-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20241207
+DTEND;VALUE=DATE:20241208
+SUMMARY:OURENSE CF | Primera Federación · Grup 1 | ტ16 | ✈️ | Zamor
+ a CF 🇪🇸
+DESCRIPTION:Primera Federación · Grup 1\nსტადიონი: Estadi
+ o Ruta de la Plata
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20241207-zamora-cf-ourense-cf@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20241207
+DTEND;VALUE=DATE:20241208
+SUMMARY:Zamora CF 1-1 Ourense CF
+DESCRIPTION:Primera Federación · Grup 1
+LOCATION:Estadio Ruta de la Plata
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20241215-ourense-cf-sestao-river-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20241215
+DTEND;VALUE=DATE:20241216
+SUMMARY:OURENSE CF | Primera Federación · Grup 1 | ტ17 | 🏟️ | Sest
+ ao River 🇪🇸
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20241215-ourense-cf-sestao-river@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20241215
+DTEND;VALUE=DATE:20241216
+SUMMARY:Ourense CF 0-0 Sestao River
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20241222-real-sociedad-b-ourense-cf-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20241222
+DTEND;VALUE=DATE:20241223
+SUMMARY:OURENSE CF | Primera Federación · Grup 1 | ტ18 | ✈️ | Real 
+ Sociedad B 🇪🇸
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20241222-real-sociedad-b-ourense-cf@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20241222
+DTEND;VALUE=DATE:20241223
+SUMMARY:Real Sociedad B 2-1 Ourense CF
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
 UID:copadelrey-20250105-ourense-cf-valladolid-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20250105
 DTEND;VALUE=DATE:20250106
 SUMMARY:OURENSE CF | კოპა დელ რეი | 1/16 ფინა
@@ -76,7 +1755,7 @@ DESCRIPTION:დაწყება: 12:00 (Europe/Madrid) · კოპა
 END:VEVENT
 BEGIN:VEVENT
 UID:copadelrey-20250105-ourense-cf-valladolid@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART:20250105T110000Z
 DTEND:20250105T124500Z
 SUMMARY:Ourense CF 3-2 Real Valladolid
@@ -84,8 +1763,25 @@ DESCRIPTION:კოპა დელ რეი
 LOCATION:O Couto\, Ourense
 END:VEVENT
 BEGIN:VEVENT
+UID:primerafederaciong1-20250111-ourense-cf-cd-lugo-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20250111
+DTEND;VALUE=DATE:20250112
+SUMMARY:OURENSE CF | Primera Federación · Grup 1 | ტ19 | 🏟️ | CD L
+ ugo 🇪🇸
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20250111-ourense-cf-cd-lugo@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20250111
+DTEND;VALUE=DATE:20250112
+SUMMARY:Ourense CF 2-1 CD Lugo
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
 UID:copadelrey-20250114-ourense-cf-valencia-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20250114
 DTEND;VALUE=DATE:20250115
 SUMMARY:OURENSE CF | კოპა დელ რეი | 1/8 ფინალ
@@ -95,7 +1791,7 @@ DESCRIPTION:დაწყება: 21:00 (Europe/Madrid) · კოპა
 END:VEVENT
 BEGIN:VEVENT
 UID:copadelrey-20250114-ourense-cf-valencia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART:20250114T200000Z
 DTEND:20250114T214500Z
 SUMMARY:Ourense CF 0-2 Valencia
@@ -103,8 +1799,504 @@ DESCRIPTION:კოპა დელ რეი
 LOCATION:O Couto\, Ourense
 END:VEVENT
 BEGIN:VEVENT
+UID:primerafederaciong1-20250119-barakaldo-cf-ourense-cf-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20250119
+DTEND;VALUE=DATE:20250120
+SUMMARY:OURENSE CF | Primera Federación · Grup 1 | ტ20 | ✈️ | Barak
+ aldo CF 🇪🇸
+DESCRIPTION:Primera Federación · Grup 1\nსტადიონი: Estadi
+ o Nuevo Lasesarre
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20250119-barakaldo-cf-ourense-cf@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20250119
+DTEND;VALUE=DATE:20250120
+SUMMARY:Barakaldo CF 1-1 Ourense CF
+DESCRIPTION:Primera Federación · Grup 1
+LOCATION:Estadio Nuevo Lasesarre
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20250125-ourense-cf-fc-barcelona-atletic-dia@sportc
+ al
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20250125
+DTEND;VALUE=DATE:20250126
+SUMMARY:OURENSE CF | Primera Federación · Grup 1 | ტ21 | 🏟️ | FC B
+ arcelona Atlètic 🇪🇸
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20250125-ourense-cf-fc-barcelona-atletic@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20250125
+DTEND;VALUE=DATE:20250126
+SUMMARY:Ourense CF 1-1 FC Barcelona Atlètic
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20250202-fc-andorra-ourense-cf-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20250202
+DTEND;VALUE=DATE:20250203
+SUMMARY:OURENSE CF | Primera Federación · Grup 1 | ტ22 | ✈️ | FC An
+ dorra 🇪🇸
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20250202-fc-andorra-ourense-cf@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20250202
+DTEND;VALUE=DATE:20250203
+SUMMARY:FC Andorra 0-0 Ourense CF
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20250209-ourense-cf-celta-fortuna-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20250209
+DTEND;VALUE=DATE:20250210
+SUMMARY:OURENSE CF | Primera Federación · Grup 1 | ტ23 | 🏟️ | Celt
+ a Fortuna 🇪🇸
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20250209-ourense-cf-celta-fortuna@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20250209
+DTEND;VALUE=DATE:20250210
+SUMMARY:Ourense CF 1-0 Celta Fortuna
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20250214-unionistas-de-salamanca-ourense-cf-dia@spo
+ rtcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20250214
+DTEND;VALUE=DATE:20250215
+SUMMARY:OURENSE CF | Primera Federación · Grup 1 | ტ24 | ✈️ | Union
+ istas de Salamanca 🇪🇸
+DESCRIPTION:Primera Federación · Grup 1\nსტადიონი: Estadi
+ o Municipal Reina Sofía
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20250214-unionistas-de-salamanca-ourense-cf@sportca
+ l
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20250214
+DTEND;VALUE=DATE:20250215
+SUMMARY:Unionistas de Salamanca 2-1 Ourense CF
+DESCRIPTION:Primera Federación · Grup 1
+LOCATION:Estadio Municipal Reina Sofía
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20250222-ourense-cf-gimnastic-de-tarragona-dia@spor
+ tcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20250222
+DTEND;VALUE=DATE:20250223
+SUMMARY:OURENSE CF | Primera Federación · Grup 1 | ტ25 | 🏟️ | Gimn
+ àstic de Tarragona 🇪🇸
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20250222-ourense-cf-gimnastic-de-tarragona@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20250222
+DTEND;VALUE=DATE:20250223
+SUMMARY:Ourense CF 2-1 Gimnàstic de Tarragona
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20250302-gimnastica-segoviana-ourense-cf-dia@sportc
+ al
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20250302
+DTEND;VALUE=DATE:20250303
+SUMMARY:OURENSE CF | Primera Federación · Grup 1 | ტ26 | ✈️ | Gimn
+ ástica Segoviana 🇪🇸
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20250302-gimnastica-segoviana-ourense-cf@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20250302
+DTEND;VALUE=DATE:20250303
+SUMMARY:Gimnástica Segoviana 0-2 Ourense CF
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20250309-sd-ponferradina-ourense-cf-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20250309
+DTEND;VALUE=DATE:20250310
+SUMMARY:OURENSE CF | Primera Federación · Grup 1 | ტ27 | ✈️ | SD Po
+ nferradina 🇪🇸
+DESCRIPTION:Primera Federación · Grup 1\nსტადიონი: Estadi
+ o El Toralín
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20250309-sd-ponferradina-ourense-cf@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20250309
+DTEND;VALUE=DATE:20250310
+SUMMARY:SD Ponferradina 2-0 Ourense CF
+DESCRIPTION:Primera Federación · Grup 1
+LOCATION:Estadio El Toralín
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20250316-ourense-cf-real-union-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20250316
+DTEND;VALUE=DATE:20250317
+SUMMARY:OURENSE CF | Primera Federación · Grup 1 | ტ28 | 🏟️ | Real
+  Unión 🇪🇸
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20250316-ourense-cf-real-union@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20250316
+DTEND;VALUE=DATE:20250317
+SUMMARY:Ourense CF 1-0 Real Unión
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20250323-ourense-cf-real-sociedad-b-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20250323
+DTEND;VALUE=DATE:20250324
+SUMMARY:OURENSE CF | Primera Federación · Grup 1 | ტ29 | 🏟️ | Real
+  Sociedad B 🇪🇸
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20250323-ourense-cf-real-sociedad-b@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20250323
+DTEND;VALUE=DATE:20250324
+SUMMARY:Ourense CF 1-0 Real Sociedad B
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20250329-cd-lugo-ourense-cf-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20250329
+DTEND;VALUE=DATE:20250330
+SUMMARY:OURENSE CF | Primera Federación · Grup 1 | ტ30 | ✈️ | CD Lu
+ go 🇪🇸
+DESCRIPTION:Primera Federación · Grup 1\nსტადიონი: Estadi
+ o Anxo Carro
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20250329-cd-lugo-ourense-cf@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20250329
+DTEND;VALUE=DATE:20250330
+SUMMARY:CD Lugo 0-2 Ourense CF
+DESCRIPTION:Primera Federación · Grup 1
+LOCATION:Estadio Anxo Carro
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20250406-ourense-cf-zamora-cf-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20250406
+DTEND;VALUE=DATE:20250407
+SUMMARY:OURENSE CF | Primera Federación · Grup 1 | ტ31 | 🏟️ | Zamo
+ ra CF 🇪🇸
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20250406-ourense-cf-zamora-cf@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20250406
+DTEND;VALUE=DATE:20250407
+SUMMARY:Ourense CF 1-0 Zamora CF
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20250413-cd-arenteiro-ourense-cf-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20250413
+DTEND;VALUE=DATE:20250414
+SUMMARY:OURENSE CF | Primera Federación · Grup 1 | ტ32 | ✈️ | CD Ar
+ enteiro 🇪🇸
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20250413-cd-arenteiro-ourense-cf@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20250413
+DTEND;VALUE=DATE:20250414
+SUMMARY:CD Arenteiro 1-1 Ourense CF
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20250420-ourense-cf-athletic-club-b-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20250420
+DTEND;VALUE=DATE:20250421
+SUMMARY:OURENSE CF | Primera Federación · Grup 1 | ტ33 | 🏟️ | Athl
+ etic Club B 🇪🇸
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20250420-ourense-cf-athletic-club-b@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20250420
+DTEND;VALUE=DATE:20250421
+SUMMARY:Ourense CF 1-2 Athletic Club B
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20250427-sestao-river-ourense-cf-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20250427
+DTEND;VALUE=DATE:20250428
+SUMMARY:OURENSE CF | Primera Federación · Grup 1 | ტ34 | ✈️ | Sesta
+ o River 🇪🇸
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20250427-sestao-river-ourense-cf@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20250427
+DTEND;VALUE=DATE:20250428
+SUMMARY:Sestao River 2-2 Ourense CF
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20250503-ourense-cf-cultural-leonesa-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20250503
+DTEND;VALUE=DATE:20250504
+SUMMARY:OURENSE CF | Primera Federación · Grup 1 | ტ35 | 🏟️ | Cult
+ ural Leonesa 🇪🇸
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20250503-ourense-cf-cultural-leonesa@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20250503
+DTEND;VALUE=DATE:20250504
+SUMMARY:Ourense CF 1-0 Cultural Leonesa
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20250510-sd-tarazona-ourense-cf-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20250510
+DTEND;VALUE=DATE:20250511
+SUMMARY:OURENSE CF | Primera Federación · Grup 1 | ტ36 | ✈️ | SD Ta
+ razona 🇪🇸
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20250510-sd-tarazona-ourense-cf@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20250510
+DTEND;VALUE=DATE:20250511
+SUMMARY:SD Tarazona 4-0 Ourense CF
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20250517-ourense-cf-sd-amorebieta-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20250517
+DTEND;VALUE=DATE:20250518
+SUMMARY:OURENSE CF | Primera Federación · Grup 1 | ტ37 | 🏟️ | SD A
+ morebieta 🇪🇸
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20250517-ourense-cf-sd-amorebieta@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20250517
+DTEND;VALUE=DATE:20250518
+SUMMARY:Ourense CF 0-3 SD Amorebieta
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20250524-ca-osasuna-b-ourense-cf-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20250524
+DTEND;VALUE=DATE:20250525
+SUMMARY:OURENSE CF | Primera Federación · Grup 1 | ტ38 | ✈️ | CA Os
+ asuna B 🇪🇸
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20250524-ca-osasuna-b-ourense-cf@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20250524
+DTEND;VALUE=DATE:20250525
+SUMMARY:CA Osasuna B 1-1 Ourense CF
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20250831-ourense-cf-athletic-club-b-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20250831
+DTEND;VALUE=DATE:20250901
+SUMMARY:OURENSE CF | Primera Federación · Grup 1 | ტ1 | 🏟️ | Athle
+ tic Club B 🇪🇸
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20250831-ourense-cf-athletic-club-b@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20250831
+DTEND;VALUE=DATE:20250901
+SUMMARY:Ourense CF 0-0 Athletic Club B
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20250907-ca-osasuna-b-ourense-cf-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20250907
+DTEND;VALUE=DATE:20250908
+SUMMARY:OURENSE CF | Primera Federación · Grup 1 | ტ2 | ✈️ | CA Osa
+ suna B 🇪🇸
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20250907-ca-osasuna-b-ourense-cf@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20250907
+DTEND;VALUE=DATE:20250908
+SUMMARY:CA Osasuna B 1-1 Ourense CF
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20250914-ourense-cf-cf-talavera-de-la-reina-dia@spo
+ rtcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20250914
+DTEND;VALUE=DATE:20250915
+SUMMARY:OURENSE CF | Primera Federación · Grup 1 | ტ3 | 🏟️ | CF Ta
+ lavera de la Reina 🇪🇸
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20250914-ourense-cf-cf-talavera-de-la-reina@sportca
+ l
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20250914
+DTEND;VALUE=DATE:20250915
+SUMMARY:Ourense CF 1-2 CF Talavera de la Reina
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20250921-tenerife-ourense-cf-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20250921
+DTEND;VALUE=DATE:20250922
+SUMMARY:OURENSE CF | Primera Federación · Grup 1 | ტ4 | ✈️ | Teneri
+ fe 🇪🇸
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20250921-tenerife-ourense-cf@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20250921
+DTEND;VALUE=DATE:20250922
+SUMMARY:Tenerife 3-0 Ourense CF
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20250927-ourense-cf-pontevedra-cf-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20250927
+DTEND;VALUE=DATE:20250928
+SUMMARY:OURENSE CF | Primera Federación · Grup 1 | ტ5 | 🏟️ | Ponte
+ vedra CF 🇪🇸
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20250927-ourense-cf-pontevedra-cf@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20250927
+DTEND;VALUE=DATE:20250928
+SUMMARY:Ourense CF 1-2 Pontevedra CF
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20251004-racing-de-ferrol-ourense-cf-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20251004
+DTEND;VALUE=DATE:20251005
+SUMMARY:OURENSE CF | Primera Federación · Grup 1 | ტ6 | ✈️ | Racing
+  de Ferrol 🇪🇸
+DESCRIPTION:Primera Federación · Grup 1\nსტადიონი: Munici
+ pal Stadium of A Malata
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20251004-racing-de-ferrol-ourense-cf@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20251004
+DTEND;VALUE=DATE:20251005
+SUMMARY:Racing de Ferrol 1-1 Ourense CF
+DESCRIPTION:Primera Federación · Grup 1
+LOCATION:Municipal Stadium of A Malata
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20251011-celta-fortuna-ourense-cf-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20251011
+DTEND;VALUE=DATE:20251012
+SUMMARY:OURENSE CF | Primera Federación · Grup 1 | ტ7 | ✈️ | Celta 
+ Fortuna 🇪🇸
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20251011-celta-fortuna-ourense-cf@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20251011
+DTEND;VALUE=DATE:20251012
+SUMMARY:Celta Fortuna 0-0 Ourense CF
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20251019-ourense-cf-real-madrid-castilla-dia@sportc
+ al
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20251019
+DTEND;VALUE=DATE:20251020
+SUMMARY:OURENSE CF | Primera Federación · Grup 1 | ტ8 | 🏟️ | Real 
+ Madrid Castilla 🇪🇸
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20251019-ourense-cf-real-madrid-castilla@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20251019
+DTEND;VALUE=DATE:20251020
+SUMMARY:Ourense CF 1-3 Real Madrid Castilla
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20251025-cp-cacereno-ourense-cf-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20251025
+DTEND;VALUE=DATE:20251026
+SUMMARY:OURENSE CF | Primera Federación · Grup 1 | ტ9 | ✈️ | CP Cac
+ ereño 🇪🇸
+DESCRIPTION:Primera Federación · Grup 1\nსტადიონი: Estadi
+ o Príncipe Felipe
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20251025-cp-cacereno-ourense-cf@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20251025
+DTEND;VALUE=DATE:20251026
+SUMMARY:CP Cacereño 0-0 Ourense CF
+DESCRIPTION:Primera Federación · Grup 1
+LOCATION:Estadio Príncipe Felipe
+END:VEVENT
+BEGIN:VEVENT
 UID:copadelrey-20251028-ourense-cf-oviedo-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20251028
 DTEND;VALUE=DATE:20251029
 SUMMARY:OURENSE CF | კოპა დელ რეი | Პირველ
@@ -114,7 +2306,7 @@ DESCRIPTION:დაწყება: 19:00 (Europe/Madrid) · კოპა
 END:VEVENT
 BEGIN:VEVENT
 UID:copadelrey-20251028-ourense-cf-oviedo@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART:20251028T180000Z
 DTEND:20251028T194500Z
 SUMMARY:Ourense CF 4-2 Real Oviedo
@@ -122,8 +2314,97 @@ DESCRIPTION:კოპა დელ რეი
 LOCATION:O Couto\, Ourense
 END:VEVENT
 BEGIN:VEVENT
+UID:primerafederaciong1-20251102-ourense-cf-arenas-de-getxo-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20251102
+DTEND;VALUE=DATE:20251103
+SUMMARY:OURENSE CF | Primera Federación · Grup 1 | ტ10 | 🏟️ | Aren
+ as de Getxo 🇪🇸
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20251102-ourense-cf-arenas-de-getxo@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20251102
+DTEND;VALUE=DATE:20251103
+SUMMARY:Ourense CF 1-0 Arenas de Getxo
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20251112-zamora-cf-ourense-cf-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20251112
+DTEND;VALUE=DATE:20251113
+SUMMARY:OURENSE CF | Primera Federación · Grup 1 | ტ11 | ✈️ | Zamor
+ a CF 🇪🇸
+DESCRIPTION:Primera Federación · Grup 1\nსტადიონი: Estadi
+ o Ruta de la Plata
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20251112-zamora-cf-ourense-cf@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20251112
+DTEND;VALUE=DATE:20251113
+SUMMARY:Zamora CF 0-0 Ourense CF
+DESCRIPTION:Primera Federación · Grup 1
+LOCATION:Estadio Ruta de la Plata
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20251116-ourense-cf-cd-guadalajara-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20251116
+DTEND;VALUE=DATE:20251117
+SUMMARY:OURENSE CF | Primera Federación · Grup 1 | ტ12 | 🏟️ | CD G
+ uadalajara 🇪🇸
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20251116-ourense-cf-cd-guadalajara@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20251116
+DTEND;VALUE=DATE:20251117
+SUMMARY:Ourense CF 3-0 CD Guadalajara
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20251122-cd-arenteiro-ourense-cf-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20251122
+DTEND;VALUE=DATE:20251123
+SUMMARY:OURENSE CF | Primera Federación · Grup 1 | ტ13 | ✈️ | CD Ar
+ enteiro 🇪🇸
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20251122-cd-arenteiro-ourense-cf@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20251122
+DTEND;VALUE=DATE:20251123
+SUMMARY:CD Arenteiro 0-2 Ourense CF
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20251129-ourense-cf-unionistas-de-salamanca-dia@spo
+ rtcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20251129
+DTEND;VALUE=DATE:20251130
+SUMMARY:OURENSE CF | Primera Federación · Grup 1 | ტ14 | 🏟️ | Unio
+ nistas de Salamanca 🇪🇸
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20251129-ourense-cf-unionistas-de-salamanca@sportca
+ l
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20251129
+DTEND;VALUE=DATE:20251130
+SUMMARY:Ourense CF 4-3 Unionistas de Salamanca
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
 UID:copadelrey-20251203-ourense-cf-girona-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20251203
 DTEND;VALUE=DATE:20251204
 SUMMARY:OURENSE CF | კოპა დელ რეი | Მეორე რ
@@ -133,7 +2414,7 @@ DESCRIPTION:დაწყება: 21:00 (Europe/Madrid) · კოპა
 END:VEVENT
 BEGIN:VEVENT
 UID:copadelrey-20251203-ourense-cf-girona@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART:20251203T200000Z
 DTEND:20251203T214500Z
 SUMMARY:Ourense CF 2-1 Girona FC
@@ -141,8 +2422,44 @@ DESCRIPTION:კოპა დელ რეი
 LOCATION:O Couto\, Ourense
 END:VEVENT
 BEGIN:VEVENT
+UID:primerafederaciong1-20251207-ad-merida-ourense-cf-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20251207
+DTEND;VALUE=DATE:20251208
+SUMMARY:OURENSE CF | Primera Federación · Grup 1 | ტ15 | ✈️ | AD M
+ érida 🇪🇸
+DESCRIPTION:Primera Federación · Grup 1\nსტადიონი: Estadi
+ o Romano
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20251207-ad-merida-ourense-cf@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20251207
+DTEND;VALUE=DATE:20251208
+SUMMARY:AD Mérida 3-2 Ourense CF
+DESCRIPTION:Primera Federación · Grup 1
+LOCATION:Estadio Romano
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20251213-ourense-cf-barakaldo-cf-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20251213
+DTEND;VALUE=DATE:20251214
+SUMMARY:OURENSE CF | Primera Federación · Grup 1 | ტ16 | 🏟️ | Bara
+ kaldo CF 🇪🇸
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20251213-ourense-cf-barakaldo-cf@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20251213
+DTEND;VALUE=DATE:20251214
+SUMMARY:Ourense CF 2-2 Barakaldo CF
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
 UID:copadelrey-20251218-ourense-cf-athletic-bilbao-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20251218
 DTEND;VALUE=DATE:20251219
 SUMMARY:OURENSE CF | კოპა დელ რეი | 1/16 ფინა
@@ -152,7 +2469,7 @@ DESCRIPTION:დაწყება: 19:00 (Europe/Madrid) · კოპა
 END:VEVENT
 BEGIN:VEVENT
 UID:copadelrey-20251218-ourense-cf-athletic-bilbao@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART:20251218T180000Z
 DTEND:20251218T194500Z
 SUMMARY:Ourense CF 0-1 Athletic Club
@@ -160,8 +2477,403 @@ DESCRIPTION:კოპა დელ რეი
 LOCATION:O Couto\, Ourense
 END:VEVENT
 BEGIN:VEVENT
+UID:primerafederaciong1-20251221-cd-lugo-ourense-cf-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20251221
+DTEND;VALUE=DATE:20251222
+SUMMARY:OURENSE CF | Primera Federación · Grup 1 | ტ17 | ✈️ | CD Lu
+ go 🇪🇸
+DESCRIPTION:Primera Federación · Grup 1\nსტადიონი: Estadi
+ o Anxo Carro
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20251221-cd-lugo-ourense-cf@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20251221
+DTEND;VALUE=DATE:20251222
+SUMMARY:CD Lugo 2-1 Ourense CF
+DESCRIPTION:Primera Federación · Grup 1
+LOCATION:Estadio Anxo Carro
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20260103-ourense-cf-real-aviles-cf-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20260103
+DTEND;VALUE=DATE:20260104
+SUMMARY:OURENSE CF | Primera Federación · Grup 1 | ტ18 | 🏟️ | Real
+  Avilés CF 🇪🇸
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20260103-ourense-cf-real-aviles-cf@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20260103
+DTEND;VALUE=DATE:20260104
+SUMMARY:Ourense CF 2-1 Real Avilés CF
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20260110-sd-ponferradina-ourense-cf-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20260110
+DTEND;VALUE=DATE:20260111
+SUMMARY:OURENSE CF | Primera Federación · Grup 1 | ტ19 | ✈️ | SD Po
+ nferradina 🇪🇸
+DESCRIPTION:Primera Federación · Grup 1\nსტადიონი: Estadi
+ o El Toralín
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20260110-sd-ponferradina-ourense-cf@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20260110
+DTEND;VALUE=DATE:20260111
+SUMMARY:SD Ponferradina 2-0 Ourense CF
+DESCRIPTION:Primera Federación · Grup 1
+LOCATION:Estadio El Toralín
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20260118-ourense-cf-ca-osasuna-b-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20260118
+DTEND;VALUE=DATE:20260119
+SUMMARY:OURENSE CF | Primera Federación · Grup 1 | ტ20 | 🏟️ | CA O
+ sasuna B 🇪🇸
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20260118-ourense-cf-ca-osasuna-b@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20260118
+DTEND;VALUE=DATE:20260119
+SUMMARY:Ourense CF 2-0 CA Osasuna B
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20260125-ourense-cf-cp-cacereno-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20260125
+DTEND;VALUE=DATE:20260126
+SUMMARY:OURENSE CF | Primera Federación · Grup 1 | ტ21 | 🏟️ | CP C
+ acereño 🇪🇸
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20260125-ourense-cf-cp-cacereno@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20260125
+DTEND;VALUE=DATE:20260126
+SUMMARY:Ourense CF 0-1 CP Cacereño
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20260201-arenas-de-getxo-ourense-cf-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20260201
+DTEND;VALUE=DATE:20260202
+SUMMARY:OURENSE CF | Primera Federación · Grup 1 | ტ22 | ✈️ | Arena
+ s de Getxo 🇪🇸
+DESCRIPTION:Primera Federación · Grup 1\nსტადიონი: Campo 
+ Municipal de Gobela
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20260201-arenas-de-getxo-ourense-cf@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20260201
+DTEND;VALUE=DATE:20260202
+SUMMARY:Arenas de Getxo 2-1 Ourense CF
+DESCRIPTION:Primera Federación · Grup 1
+LOCATION:Campo Municipal de Gobela
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20260207-unionistas-de-salamanca-ourense-cf-dia@spo
+ rtcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20260207
+DTEND;VALUE=DATE:20260208
+SUMMARY:OURENSE CF | Primera Federación · Grup 1 | ტ23 | ✈️ | Union
+ istas de Salamanca 🇪🇸
+DESCRIPTION:Primera Federación · Grup 1\nსტადიონი: Estadi
+ o Municipal Reina Sofía
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20260207-unionistas-de-salamanca-ourense-cf@sportca
+ l
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20260207
+DTEND;VALUE=DATE:20260208
+SUMMARY:Unionistas de Salamanca 1-0 Ourense CF
+DESCRIPTION:Primera Federación · Grup 1
+LOCATION:Estadio Municipal Reina Sofía
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20260214-ourense-cf-ad-merida-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20260214
+DTEND;VALUE=DATE:20260215
+SUMMARY:OURENSE CF | Primera Federación · Grup 1 | ტ24 | 🏟️ | AD M
+ érida 🇪🇸
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20260214-ourense-cf-ad-merida@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20260214
+DTEND;VALUE=DATE:20260215
+SUMMARY:Ourense CF 3-1 AD Mérida
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20260222-cd-guadalajara-ourense-cf-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20260222
+DTEND;VALUE=DATE:20260223
+SUMMARY:OURENSE CF | Primera Federación · Grup 1 | ტ25 | ✈️ | CD Gu
+ adalajara 🇪🇸
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20260222-cd-guadalajara-ourense-cf@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20260222
+DTEND;VALUE=DATE:20260223
+SUMMARY:CD Guadalajara 1-0 Ourense CF
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20260228-ourense-cf-cd-arenteiro-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20260228
+DTEND;VALUE=DATE:20260301
+SUMMARY:OURENSE CF | Primera Federación · Grup 1 | ტ26 | 🏟️ | CD A
+ renteiro 🇪🇸
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20260228-ourense-cf-cd-arenteiro@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20260228
+DTEND;VALUE=DATE:20260301
+SUMMARY:Ourense CF 2-0 CD Arenteiro
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20260308-barakaldo-cf-ourense-cf-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20260308
+DTEND;VALUE=DATE:20260309
+SUMMARY:OURENSE CF | Primera Federación · Grup 1 | ტ27 | ✈️ | Barak
+ aldo CF 🇪🇸
+DESCRIPTION:Primera Federación · Grup 1\nსტადიონი: Estadi
+ o Nuevo Lasesarre
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20260308-barakaldo-cf-ourense-cf@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20260308
+DTEND;VALUE=DATE:20260309
+SUMMARY:Barakaldo CF 1-0 Ourense CF
+DESCRIPTION:Primera Federación · Grup 1
+LOCATION:Estadio Nuevo Lasesarre
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20260314-ourense-cf-racing-de-ferrol-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20260314
+DTEND;VALUE=DATE:20260315
+SUMMARY:OURENSE CF | Primera Federación · Grup 1 | ტ28 | 🏟️ | Raci
+ ng de Ferrol 🇪🇸
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20260314-ourense-cf-racing-de-ferrol@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20260314
+DTEND;VALUE=DATE:20260315
+SUMMARY:Ourense CF 1-1 Racing de Ferrol
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20260321-pontevedra-cf-ourense-cf-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20260321
+DTEND;VALUE=DATE:20260322
+SUMMARY:OURENSE CF | Primera Federación · Grup 1 | ტ29 | ✈️ | Ponte
+ vedra CF 🇪🇸
+DESCRIPTION:Primera Federación · Grup 1\nსტადიონი: Pasar
+ ón Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20260321-pontevedra-cf-ourense-cf@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20260321
+DTEND;VALUE=DATE:20260322
+SUMMARY:Pontevedra CF 0-0 Ourense CF
+DESCRIPTION:Primera Federación · Grup 1
+LOCATION:Pasarón Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20260329-ourense-cf-sd-ponferradina-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20260329
+DTEND;VALUE=DATE:20260330
+SUMMARY:OURENSE CF | Primera Federación · Grup 1 | ტ30 | 🏟️ | SD P
+ onferradina 🇪🇸
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20260329-ourense-cf-sd-ponferradina@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20260329
+DTEND;VALUE=DATE:20260330
+SUMMARY:Ourense CF 0-0 SD Ponferradina
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20260405-real-aviles-cf-ourense-cf-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20260405
+DTEND;VALUE=DATE:20260406
+SUMMARY:OURENSE CF | Primera Federación · Grup 1 | ტ31 | ✈️ | Real 
+ Avilés CF 🇪🇸
+DESCRIPTION:Primera Federación · Grup 1\nსტადიონი: Estadi
+ o Román Suárez Puerta
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20260405-real-aviles-cf-ourense-cf@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20260405
+DTEND;VALUE=DATE:20260406
+SUMMARY:Real Avilés CF 2-1 Ourense CF
+DESCRIPTION:Primera Federación · Grup 1
+LOCATION:Estadio Román Suárez Puerta
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20260411-ourense-cf-cd-lugo-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20260411
+DTEND;VALUE=DATE:20260412
+SUMMARY:OURENSE CF | Primera Federación · Grup 1 | ტ32 | 🏟️ | CD L
+ ugo 🇪🇸
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20260411-ourense-cf-cd-lugo@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20260411
+DTEND;VALUE=DATE:20260412
+SUMMARY:Ourense CF 4-2 CD Lugo
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20260414-real-madrid-castilla-ourense-cf-dia@sportc
+ al
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20260414
+DTEND;VALUE=DATE:20260415
+SUMMARY:OURENSE CF | Primera Federación · Grup 1 | ტ33 | ✈️ | Real 
+ Madrid Castilla 🇪🇸
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20260414-real-madrid-castilla-ourense-cf@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20260414
+DTEND;VALUE=DATE:20260415
+SUMMARY:Real Madrid Castilla 1-1 Ourense CF
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20260426-ourense-cf-zamora-cf-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20260426
+DTEND;VALUE=DATE:20260427
+SUMMARY:OURENSE CF | Primera Federación · Grup 1 | ტ34 | 🏟️ | Zamo
+ ra CF 🇪🇸
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20260426-ourense-cf-zamora-cf@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20260426
+DTEND;VALUE=DATE:20260427
+SUMMARY:Ourense CF 1-2 Zamora CF
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20260503-athletic-club-b-ourense-cf-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20260503
+DTEND;VALUE=DATE:20260504
+SUMMARY:OURENSE CF | Primera Federación · Grup 1 | ტ35 | ✈️ | Athle
+ tic Club B 🇪🇸
+DESCRIPTION:Primera Federación · Grup 1\nსტადიონი: Estadi
+ o Municipal de La Pintana
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20260503-athletic-club-b-ourense-cf@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20260503
+DTEND;VALUE=DATE:20260504
+SUMMARY:Athletic Club B 2-2 Ourense CF
+DESCRIPTION:Primera Federación · Grup 1
+LOCATION:Estadio Municipal de La Pintana
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20260510-ourense-cf-celta-fortuna-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20260510
+DTEND;VALUE=DATE:20260511
+SUMMARY:OURENSE CF | Primera Federación · Grup 1 | ტ36 | 🏟️ | Celt
+ a Fortuna 🇪🇸
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20260510-ourense-cf-celta-fortuna@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20260510
+DTEND;VALUE=DATE:20260511
+SUMMARY:Ourense CF 2-4 Celta Fortuna
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20260517-cf-talavera-de-la-reina-ourense-cf-dia@spo
+ rtcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20260517
+DTEND;VALUE=DATE:20260518
+SUMMARY:OURENSE CF | Primera Federación · Grup 1 | ტ37 | ✈️ | CF Ta
+ lavera de la Reina 🇪🇸
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20260517-cf-talavera-de-la-reina-ourense-cf@sportca
+ l
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20260517
+DTEND;VALUE=DATE:20260518
+SUMMARY:CF Talavera de la Reina 0-0 Ourense CF
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20260523-ourense-cf-tenerife-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20260523
+DTEND;VALUE=DATE:20260524
+SUMMARY:OURENSE CF | Primera Federación · Grup 1 | ტ38 | 🏟️ | Tene
+ rife 🇪🇸
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
+UID:primerafederaciong1-20260523-ourense-cf-tenerife@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20260523
+DTEND;VALUE=DATE:20260524
+SUMMARY:Ourense CF 2-1 Tenerife
+DESCRIPTION:Primera Federación · Grup 1
+END:VEVENT
+BEGIN:VEVENT
 UID:segundafederacion-g1-20260906-ourense-cf-cd-basconia-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20260906
 DTEND;VALUE=DATE:20260907
 SUMMARY:OURENSE CF | Segunda Federación · Grup 1 | ტ1 | 🏟️ | CD Ba
@@ -171,7 +2883,7 @@ DESCRIPTION:Segunda Federación · Grup 1\nსტადიონი: Estadi
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g1-20260906-ourense-cf-cd-basconia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20260906
 DTEND;VALUE=DATE:20260907
 SUMMARY:Ourense CF 2-1 CD Basconia
@@ -181,7 +2893,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g1-20260913-club-marino-de-luanco-ourense-cf-dia@spor
  tcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20260913
 DTEND;VALUE=DATE:20260914
 SUMMARY:OURENSE CF | Segunda Federación · Grup 1 | ტ2 | ✈️ | Club M
@@ -191,7 +2903,7 @@ DESCRIPTION:Segunda Federación · Grup 1\nსტადიონი: Estadi
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g1-20260913-club-marino-de-luanco-ourense-cf@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20260913
 DTEND;VALUE=DATE:20260914
 SUMMARY:Club Marino de Luanco 0-2 Ourense CF
@@ -200,7 +2912,7 @@ LOCATION:Estadio Municipal de Miramar
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g1-20260919-ourense-cf-sd-eibar-b-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20260919
 DTEND;VALUE=DATE:20260920
 SUMMARY:OURENSE CF | Segunda Federación · Grup 1 | ტ3 | 🏟️ | SD Ei
@@ -210,7 +2922,7 @@ DESCRIPTION:Segunda Federación · Grup 1\nსტადიონი: Estadi
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g1-20260919-ourense-cf-sd-eibar-b@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20260919
 DTEND;VALUE=DATE:20260920
 SUMMARY:Ourense CF 0-2 SD Eibar B
@@ -219,7 +2931,7 @@ LOCATION:Estadio do Couto
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g1-20260926-sd-amorebieta-ourense-cf-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20260926
 DTEND;VALUE=DATE:20260927
 SUMMARY:OURENSE CF | Segunda Federación · Grup 1 | ტ4 | ✈️ | SD Amo
@@ -229,7 +2941,7 @@ DESCRIPTION:Segunda Federación · Grup 1\nსტადიონი: Urritx
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g1-20260926-sd-amorebieta-ourense-cf@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20260926
 DTEND;VALUE=DATE:20260927
 SUMMARY:SD Amorebieta 0-1 Ourense CF
@@ -238,7 +2950,7 @@ LOCATION:Urritxe
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g1-20261004-ourense-cf-arosa-sc-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261004
 DTEND;VALUE=DATE:20261005
 SUMMARY:OURENSE CF | Segunda Federación · Grup 1 | ტ5 | 🏟️ | Arosa
@@ -248,7 +2960,7 @@ DESCRIPTION:Segunda Federación · Grup 1\nსტადიონი: Estadi
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g1-20261004-ourense-cf-arosa-sc@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261004
 DTEND;VALUE=DATE:20261005
 SUMMARY:Ourense CF 0-0 Arosa SC
@@ -257,7 +2969,7 @@ LOCATION:Estadio do Couto
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g1-20261010-atletico-astorga-ourense-cf-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261010
 DTEND;VALUE=DATE:20261011
 SUMMARY:OURENSE CF | Segunda Federación · Grup 1 | ტ6 | ✈️ | Atlét
@@ -267,7 +2979,7 @@ DESCRIPTION:Segunda Federación · Grup 1\nსტადიონი: La Era
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g1-20261010-atletico-astorga-ourense-cf@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261010
 DTEND;VALUE=DATE:20261011
 SUMMARY:Atlético Astorga 4-0 Ourense CF
@@ -276,7 +2988,7 @@ LOCATION:La Eragudina[[Astorga
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g1-20261017-ourense-cf-coruxo-fc-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261017
 DTEND;VALUE=DATE:20261018
 SUMMARY:OURENSE CF | Segunda Federación · Grup 1 | ტ7 | 🏟️ | Corux
@@ -286,7 +2998,7 @@ DESCRIPTION:Segunda Federación · Grup 1\nსტადიონი: Estadi
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g1-20261017-ourense-cf-coruxo-fc@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261017
 DTEND;VALUE=DATE:20261018
 SUMMARY:Ourense CF 0-1 Coruxo FC
@@ -296,7 +3008,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g1-20261025-ourense-cf-gimnastica-de-torrelavega-dia@
  sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261025
 DTEND;VALUE=DATE:20261026
 SUMMARY:OURENSE CF | Segunda Federación · Grup 1 | ტ8 | 🏟️ | Gimn
@@ -307,7 +3019,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g1-20261025-ourense-cf-gimnastica-de-torrelavega@spor
  tcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261025
 DTEND;VALUE=DATE:20261026
 SUMMARY:Ourense CF 3-0 Gimnástica de Torrelavega
@@ -316,7 +3028,7 @@ LOCATION:Estadio do Couto
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g1-20261101-bergantinos-fc-ourense-cf-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261101
 DTEND;VALUE=DATE:20261102
 SUMMARY:OURENSE CF | Segunda Federación · Grup 1 | ტ9 | ✈️ | Bergan
@@ -326,7 +3038,7 @@ DESCRIPTION:Segunda Federación · Grup 1\nსტადიონი: As Eir
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g1-20261101-bergantinos-fc-ourense-cf@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261101
 DTEND;VALUE=DATE:20261102
 SUMMARY:Bergantiños FC 1-1 Ourense CF
@@ -335,7 +3047,7 @@ LOCATION:As Eiroas
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g1-20261108-ourense-cf-club-portugalete-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261108
 DTEND;VALUE=DATE:20261109
 SUMMARY:OURENSE CF | Segunda Federación · Grup 1 | ტ10 | 🏟️ | Club
@@ -345,7 +3057,7 @@ DESCRIPTION:Segunda Federación · Grup 1\nსტადიონი: Estadi
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g1-20261108-ourense-cf-club-portugalete@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261108
 DTEND;VALUE=DATE:20261109
 SUMMARY:Ourense CF 0-3 Club Portugalete
@@ -354,7 +3066,7 @@ LOCATION:Estadio do Couto
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g1-20261115-sd-compostela-ourense-cf-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261115
 DTEND;VALUE=DATE:20261116
 SUMMARY:OURENSE CF | Segunda Federación · Grup 1 | ტ11 | ✈️ | SD Co
@@ -364,7 +3076,7 @@ DESCRIPTION:Segunda Federación · Grup 1\nსტადიონი: Estadi
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g1-20261115-sd-compostela-ourense-cf@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261115
 DTEND;VALUE=DATE:20261116
 SUMMARY:SD Compostela 0-1 Ourense CF
@@ -373,7 +3085,7 @@ LOCATION:Estadio Multiusos de San Lázaro
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g1-20261122-ud-llanera-ourense-cf-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261122
 DTEND;VALUE=DATE:20261123
 SUMMARY:OURENSE CF | Segunda Federación · Grup 1 | ტ12 | ✈️ | UD Ll
@@ -383,7 +3095,7 @@ DESCRIPTION:Segunda Federación · Grup 1\nსტადიონი: Estadi
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g1-20261122-ud-llanera-ourense-cf@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261122
 DTEND;VALUE=DATE:20261123
 SUMMARY:UD Llanera 2-0 Ourense CF
@@ -392,7 +3104,7 @@ LOCATION:Estadio Pepe Quimarán
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g1-20261128-ourense-cf-sd-gernika-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
 SUMMARY:OURENSE CF | Segunda Federación · Grup 1 | ტ13 | 🏟️ | SD G
@@ -402,7 +3114,7 @@ DESCRIPTION:Segunda Federación · Grup 1\nსტადიონი: Estadi
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g1-20261128-ourense-cf-sd-gernika@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
 SUMMARY:Ourense CF 3-0 SD Gernika
@@ -411,7 +3123,7 @@ LOCATION:Estadio do Couto
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g1-20261206-sestao-river-ourense-cf-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:OURENSE CF | Segunda Federación · Grup 1 | ტ14 | ✈️ | Sesta
@@ -421,7 +3133,7 @@ DESCRIPTION:Segunda Federación · Grup 1\nსტადიონი: Las Ll
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g1-20261206-sestao-river-ourense-cf@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:Sestao River 1-0 Ourense CF
@@ -431,7 +3143,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g1-20261213-ourense-cf-deportivo-alaves-b-dia@sportca
  l
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:OURENSE CF | Segunda Federación · Grup 1 | ტ15 | 🏟️ | Depo
@@ -441,7 +3153,7 @@ DESCRIPTION:Segunda Federación · Grup 1\nსტადიონი: Estadi
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g1-20261213-ourense-cf-deportivo-alaves-b@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:Ourense CF 1-2 Deportivo Alavés B
@@ -451,7 +3163,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g1-20261219-real-oviedo-vetusta-ourense-cf-dia@sportc
  al
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:OURENSE CF | Segunda Federación · Grup 1 | ტ16 | ✈️ | Real 
@@ -461,7 +3173,7 @@ DESCRIPTION:დრო დადასტურების მოლოდ
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g1-20261219-real-oviedo-vetusta-ourense-cf@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:Real Oviedo Vetusta - Ourense CF · TBD
@@ -472,7 +3184,7 @@ LOCATION:Carlos Tartiere Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g1-20270110-ourense-cf-rayo-cantabria-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:OURENSE CF | Segunda Federación · Grup 1 | ტ17 | 🏟️ | Rayo
@@ -482,7 +3194,7 @@ DESCRIPTION:დრო დადასტურების მოლოდ
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g1-20270110-ourense-cf-rayo-cantabria@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:Ourense CF - Rayo Cantabria · TBD
@@ -493,7 +3205,7 @@ LOCATION:Estadio do Couto
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g1-20270117-ourense-cf-atletico-astorga-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 SUMMARY:OURENSE CF | Segunda Federación · Grup 1 | ტ18 | 🏟️ | Atl
@@ -503,7 +3215,7 @@ DESCRIPTION:დრო დადასტურების მოლოდ
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g1-20270117-ourense-cf-atletico-astorga@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 SUMMARY:Ourense CF - Atlético Astorga · TBD
@@ -514,7 +3226,7 @@ LOCATION:Estadio do Couto
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g1-20270124-coruxo-fc-ourense-cf-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
 SUMMARY:OURENSE CF | Segunda Federación · Grup 1 | ტ19 | ✈️ | Corux
@@ -524,7 +3236,7 @@ DESCRIPTION:დრო დადასტურების მოლოდ
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g1-20270124-coruxo-fc-ourense-cf@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
 SUMMARY:Coruxo FC - Ourense CF · TBD
@@ -535,7 +3247,7 @@ LOCATION:Campo do Vao
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g1-20270131-cd-basconia-ourense-cf-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:OURENSE CF | Segunda Federación · Grup 1 | ტ20 | ✈️ | CD Ba
@@ -545,7 +3257,7 @@ DESCRIPTION:დრო დადასტურების მოლოდ
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g1-20270131-cd-basconia-ourense-cf@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:CD Basconia - Ourense CF · TBD
@@ -556,7 +3268,7 @@ LOCATION:Artunduaga
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g1-20270206-ourense-cf-sd-compostela-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:OURENSE CF | Segunda Federación · Grup 1 | ტ21 | 🏟️ | SD C
@@ -566,7 +3278,7 @@ DESCRIPTION:დრო დადასტურების მოლოდ
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g1-20270206-ourense-cf-sd-compostela@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:Ourense CF - SD Compostela · TBD
@@ -577,7 +3289,7 @@ LOCATION:Estadio do Couto
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g1-20270214-sd-gernika-ourense-cf-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
 SUMMARY:OURENSE CF | Segunda Federación · Grup 1 | ტ22 | ✈️ | SD Ge
@@ -587,7 +3299,7 @@ DESCRIPTION:დრო დადასტურების მოლოდ
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g1-20270214-sd-gernika-ourense-cf@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
 SUMMARY:SD Gernika - Ourense CF · TBD
@@ -598,7 +3310,7 @@ LOCATION:Complejo Deportivo Urbieta
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g1-20270221-ourense-cf-ud-llanera-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270221
 DTEND;VALUE=DATE:20270222
 SUMMARY:OURENSE CF | Segunda Federación · Grup 1 | ტ23 | 🏟️ | UD L
@@ -608,7 +3320,7 @@ DESCRIPTION:დრო დადასტურების მოლოდ
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g1-20270221-ourense-cf-ud-llanera@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270221
 DTEND;VALUE=DATE:20270222
 SUMMARY:Ourense CF - UD Llanera · TBD
@@ -619,7 +3331,7 @@ LOCATION:Estadio do Couto
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g1-20270228-arosa-sc-ourense-cf-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:OURENSE CF | Segunda Federación · Grup 1 | ტ24 | ✈️ | Arosa
@@ -629,7 +3341,7 @@ DESCRIPTION:დრო დადასტურების მოლოდ
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g1-20270228-arosa-sc-ourense-cf@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:Arosa SC - Ourense CF · TBD
@@ -640,7 +3352,7 @@ LOCATION:A Lomba
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g1-20270307-ourense-cf-bergantinos-fc-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270308
 SUMMARY:OURENSE CF | Segunda Federación · Grup 1 | ტ25 | 🏟️ | Berg
@@ -650,7 +3362,7 @@ DESCRIPTION:დრო დადასტურების მოლოდ
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g1-20270307-ourense-cf-bergantinos-fc@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270308
 SUMMARY:Ourense CF - Bergantiños FC · TBD
@@ -662,7 +3374,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g1-20270314-gimnastica-de-torrelavega-ourense-cf-dia@
  sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
 SUMMARY:OURENSE CF | Segunda Federación · Grup 1 | ტ26 | ✈️ | Gimn
@@ -673,7 +3385,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g1-20270314-gimnastica-de-torrelavega-ourense-cf@spor
  tcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
 SUMMARY:Gimnástica de Torrelavega - Ourense CF · TBD
@@ -684,7 +3396,7 @@ LOCATION:Estadio El Malecón
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g1-20270321-ourense-cf-sd-amorebieta-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270321
 DTEND;VALUE=DATE:20270322
 SUMMARY:OURENSE CF | Segunda Federación · Grup 1 | ტ27 | 🏟️ | SD A
@@ -694,7 +3406,7 @@ DESCRIPTION:დრო დადასტურების მოლოდ
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g1-20270321-ourense-cf-sd-amorebieta@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270321
 DTEND;VALUE=DATE:20270322
 SUMMARY:Ourense CF - SD Amorebieta · TBD
@@ -706,7 +3418,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g1-20270328-deportivo-alaves-b-ourense-cf-dia@sportca
  l
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270328
 DTEND;VALUE=DATE:20270329
 SUMMARY:OURENSE CF | Segunda Federación · Grup 1 | ტ28 | ✈️ | Depor
@@ -716,7 +3428,7 @@ DESCRIPTION:დრო დადასტურების მოლოდ
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g1-20270328-deportivo-alaves-b-ourense-cf@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270328
 DTEND;VALUE=DATE:20270329
 SUMMARY:Deportivo Alavés B - Ourense CF · TBD
@@ -728,7 +3440,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g1-20270404-ourense-cf-real-oviedo-vetusta-dia@sportc
  al
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270404
 DTEND;VALUE=DATE:20270405
 SUMMARY:OURENSE CF | Segunda Federación · Grup 1 | ტ29 | 🏟️ | Real
@@ -738,7 +3450,7 @@ DESCRIPTION:დრო დადასტურების მოლოდ
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g1-20270404-ourense-cf-real-oviedo-vetusta@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270404
 DTEND;VALUE=DATE:20270405
 SUMMARY:Ourense CF - Real Oviedo Vetusta · TBD
@@ -749,7 +3461,7 @@ LOCATION:Estadio do Couto
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g1-20270411-rayo-cantabria-ourense-cf-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270411
 DTEND;VALUE=DATE:20270412
 SUMMARY:OURENSE CF | Segunda Federación · Grup 1 | ტ30 | ✈️ | Rayo 
@@ -759,7 +3471,7 @@ DESCRIPTION:დრო დადასტურების მოლოდ
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g1-20270411-rayo-cantabria-ourense-cf@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270411
 DTEND;VALUE=DATE:20270412
 SUMMARY:Rayo Cantabria - Ourense CF · TBD
@@ -770,7 +3482,7 @@ LOCATION:Campo Santi Gutiérrez Calle
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g1-20270418-sd-eibar-b-ourense-cf-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270418
 DTEND;VALUE=DATE:20270419
 SUMMARY:OURENSE CF | Segunda Federación · Grup 1 | ტ31 | ✈️ | SD Ei
@@ -780,7 +3492,7 @@ DESCRIPTION:დრო დადასტურების მოლოდ
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g1-20270418-sd-eibar-b-ourense-cf@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270418
 DTEND;VALUE=DATE:20270419
 SUMMARY:SD Eibar B - Ourense CF · TBD
@@ -791,7 +3503,7 @@ LOCATION:Unbe Facilities
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g1-20270425-ourense-cf-sestao-river-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270425
 DTEND;VALUE=DATE:20270426
 SUMMARY:OURENSE CF | Segunda Federación · Grup 1 | ტ32 | 🏟️ | Sest
@@ -801,7 +3513,7 @@ DESCRIPTION:დრო დადასტურების მოლოდ
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g1-20270425-ourense-cf-sestao-river@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270425
 DTEND;VALUE=DATE:20270426
 SUMMARY:Ourense CF - Sestao River · TBD
@@ -812,7 +3524,7 @@ LOCATION:Estadio do Couto
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g1-20270502-club-portugalete-ourense-cf-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270502
 DTEND;VALUE=DATE:20270503
 SUMMARY:OURENSE CF | Segunda Federación · Grup 1 | ტ33 | ✈️ | Club 
@@ -822,7 +3534,7 @@ DESCRIPTION:დრო დადასტურების მოლოდ
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g1-20270502-club-portugalete-ourense-cf@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270502
 DTEND;VALUE=DATE:20270503
 SUMMARY:Club Portugalete - Ourense CF · TBD
@@ -834,7 +3546,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g1-20270509-ourense-cf-club-marino-de-luanco-dia@spor
  tcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270509
 DTEND;VALUE=DATE:20270510
 SUMMARY:OURENSE CF | Segunda Federación · Grup 1 | ტ34 | 🏟️ | Club
@@ -844,7 +3556,7 @@ DESCRIPTION:დრო დადასტურების მოლოდ
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g1-20270509-ourense-cf-club-marino-de-luanco@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270509
 DTEND;VALUE=DATE:20270510
 SUMMARY:Ourense CF - Club Marino de Luanco · TBD

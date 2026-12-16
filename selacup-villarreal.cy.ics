@@ -1,0 +1,45 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Villarreal · Sela Cup
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:selacup-20230805-nice-villarreal-dia@sportcal
+DTSTAMP:20261216T153747Z
+DTSTART;VALUE=DATE:20230805
+DTEND;VALUE=DATE:20230806
+SUMMARY:VILLARREAL | Sela Cup | ✈️ | Nice 🇬🇧
+DESCRIPTION:Cic gyntaf: 13:30 (Europe/Madrid) · Sela Cup\nStadiwm: St Jame
+ s' Park\, Newcastle upon Tyne\, England
+END:VEVENT
+BEGIN:VEVENT
+UID:selacup-20230805-nice-villarreal@sportcal
+DTSTAMP:20261216T153747Z
+DTSTART:20230805T113000Z
+DTEND:20230805T131500Z
+SUMMARY:Nice 1-1 Villarreal
+DESCRIPTION:Sela Cup
+LOCATION:St James' Park\, Newcastle upon Tyne\, England
+END:VEVENT
+BEGIN:VEVENT
+UID:selacup-20230806-newcastle-united-villarreal-dia@sportcal
+DTSTAMP:20261216T153747Z
+DTSTART;VALUE=DATE:20230806
+DTEND;VALUE=DATE:20230807
+SUMMARY:VILLARREAL | Sela Cup | ✈️ | Newcastle United 🇬🇧
+DESCRIPTION:Cic gyntaf: 17:00 (Europe/Madrid) · Sela Cup\nStadiwm: St Jame
+ s' Park\, Newcastle upon Tyne
+END:VEVENT
+BEGIN:VEVENT
+UID:selacup-20230806-newcastle-united-villarreal@sportcal
+DTSTAMP:20261216T153747Z
+DTSTART:20230806T150000Z
+DTEND:20230806T164500Z
+SUMMARY:Newcastle United 4-0 Villarreal
+DESCRIPTION:Sela Cup
+LOCATION:St James' Park\, Newcastle upon Tyne
+END:VEVENT
+END:VCALENDAR
