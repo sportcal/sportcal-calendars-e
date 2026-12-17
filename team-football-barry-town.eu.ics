@@ -4,11 +4,12 @@ PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Barry Town · Totes les competicions
-X-WR-CALDESC:Totes les competicions: Cup Winners' Cup\, Welsh Cup.
-X-SPORTCAL-COMBINED:cupwinnerscup,welshcup
+X-WR-CALDESC:Totes les competicions: Cup Winners' Cup\, Europa League\, Wel
+ sh Cup.
+X-SPORTCAL-COMBINED:cupwinnerscup,europa,welshcup
 BEGIN:VEVENT
 UID:cupwinnerscup-19940811-barry-town-zalgiris-dia@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19940811
 DTEND;VALUE=DATE:19940812
 SUMMARY:BARRY TOWN | Cup Winners' Cup | Sailkapen kanporaketa | 🏟️ | 
@@ -18,7 +19,7 @@ DESCRIPTION:Hasiera: 19:30 (Europe/Madrid) · European Cup Winners' Cup\nEs
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19940811-barry-town-zalgiris@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART:19940811T173000Z
 DTEND:19940811T191500Z
 SUMMARY:Barry Town 0-1 Žalgiris
@@ -27,7 +28,7 @@ LOCATION:Ninian Park\, Cardiff
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19940825-zalgiris-barry-town-dia@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19940825
 DTEND;VALUE=DATE:19940826
 SUMMARY:BARRY TOWN | Cup Winners' Cup | Sailkapen kanporaketa | ✈️ | Ž
@@ -37,7 +38,7 @@ DESCRIPTION:Hasiera: 18:30 (Europe/Madrid) · European Cup Winners' Cup\nEs
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19940825-zalgiris-barry-town@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART:19940825T163000Z
 DTEND:19940825T181500Z
 SUMMARY:Žalgiris 6-0 Barry Town
@@ -45,8 +46,80 @@ DESCRIPTION:European Cup Winners' Cup
 LOCATION:Žalgiris Stadium\, Vilnius
 END:VEVENT
 BEGIN:VEVENT
+UID:europa-19960718-barry-town-dinaburg-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19960718
+DTEND;VALUE=DATE:19960719
+SUMMARY:BARRY TOWN | Europa Liga | Aurre-kanporaketa | 🏟️ | Dinaburg
+DESCRIPTION:Hasiera: 20:30 (Europe/Madrid) · UEFA Europa Liga\nEstadioa: J
+ enner Park\, Barry
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19960718-barry-town-dinaburg@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19960718T183000Z
+DTEND:19960718T201500Z
+SUMMARY:Barry Town 0-0 Dinaburg
+DESCRIPTION:UEFA Europa Liga
+LOCATION:Jenner Park\, Barry
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19960723-dinaburg-barry-town-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19960723
+DTEND;VALUE=DATE:19960724
+SUMMARY:BARRY TOWN | Europa Liga | Aurre-kanporaketa | ✈️ | Dinaburg
+DESCRIPTION:Hasiera: 17:00 (Europe/Madrid) · UEFA Europa Liga\nEstadioa: C
+ eltnieks Stadium\, Daugavpils
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19960723-dinaburg-barry-town@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19960723T150000Z
+DTEND:19960723T164500Z
+SUMMARY:Dinaburg 1-2 Barry Town
+DESCRIPTION:UEFA Europa Liga
+LOCATION:Celtnieks Stadium\, Daugavpils
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19960910-aberdeen-barry-town-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19960910
+DTEND;VALUE=DATE:19960911
+SUMMARY:BARRY TOWN | Europa Liga | Lehen kanporaketa | ✈️ | Aberdeen
+DESCRIPTION:Hasiera: 20:30 (Europe/Madrid) · UEFA Europa Liga\nEstadioa: P
+ ittodrie Stadium\, Aberdeen
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19960910-aberdeen-barry-town@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19960910T183000Z
+DTEND:19960910T201500Z
+SUMMARY:Aberdeen 3-1 Barry Town
+DESCRIPTION:UEFA Europa Liga
+LOCATION:Pittodrie Stadium\, Aberdeen
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19960924-barry-town-aberdeen-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19960924
+DTEND;VALUE=DATE:19960925
+SUMMARY:BARRY TOWN | Europa Liga | Lehen kanporaketa | 🏟️ | Aberdeen
+DESCRIPTION:Hasiera: 20:30 (Europe/Madrid) · UEFA Europa Liga\nEstadioa: J
+ enner Park\, Barry
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19960924-barry-town-aberdeen@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19960924T183000Z
+DTEND:19960924T201500Z
+SUMMARY:Barry Town 3-3 Aberdeen
+DESCRIPTION:UEFA Europa Liga
+LOCATION:Jenner Park\, Barry
+END:VEVENT
+BEGIN:VEVENT
 UID:welshcup-20190126-barry-town-pen-y-bont-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20190126
 DTEND;VALUE=DATE:20190127
 SUMMARY:BARRY TOWN | Wales Kopa | Hirugarren kanporaketa | 🏟️ | Pen-y-
@@ -55,7 +128,7 @@ DESCRIPTION:Wales Kopa
 END:VEVENT
 BEGIN:VEVENT
 UID:welshcup-20190126-barry-town-pen-y-bont@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20190126
 DTEND;VALUE=DATE:20190127
 SUMMARY:Barry Town 4-1 Pen-y-Bont

@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:CSKA Moscow · Totes les competicions
 X-WR-CALDESC:Totes les competicions: Champions\, Cup Winners' Cup\, Europa 
- League.
-X-SPORTCAL-COMBINED:champions,cupwinnerscup,europa
+ League\, UEFA Super Cup.
+X-SPORTCAL-COMBINED:champions,cupwinnerscup,europa,uefasupercup
 BEGIN:VEVENT
 UID:champions-19710915-galatasaray-cska-moscow-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19710915
 DTEND;VALUE=DATE:19710916
 SUMMARY:CSKA MOSCOW | ჩემპიონთა ლიგა | Პირ
@@ -19,7 +19,7 @@ DESCRIPTION:უეფას ჩემპიონთა ლიგა\nს
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19710915-galatasaray-cska-moscow@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19710915
 DTEND;VALUE=DATE:19710916
 SUMMARY:Galatasaray 1-1 CSKA Moscow
@@ -28,7 +28,7 @@ LOCATION:Mithat Paşa Stadyumu\, Istanbul
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19710929-cska-moscow-galatasaray-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19710929
 DTEND;VALUE=DATE:19710930
 SUMMARY:CSKA MOSCOW | ჩემპიონთა ლიგა | Პირ
@@ -38,7 +38,7 @@ DESCRIPTION:უეფას ჩემპიონთა ლიგა\nს
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19710929-cska-moscow-galatasaray@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19710929
 DTEND;VALUE=DATE:19710930
 SUMMARY:CSKA Moscow 3-0 Galatasaray
@@ -47,7 +47,7 @@ LOCATION:Central Stadium Vladimir Lenin\, Moscow
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19711020-cska-moscow-standard-liege-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19711020
 DTEND;VALUE=DATE:19711021
 SUMMARY:CSKA MOSCOW | ჩემპიონთა ლიგა | Მეო
@@ -57,7 +57,7 @@ DESCRIPTION:უეფას ჩემპიონთა ლიგა\nს
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19711020-cska-moscow-standard-liege@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19711020
 DTEND;VALUE=DATE:19711021
 SUMMARY:CSKA Moscow 1-0 Standard Liège
@@ -66,7 +66,7 @@ LOCATION:Central Stadium Vladimir Lenin\, Moscow
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19711103-standard-liege-cska-moscow-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19711103
 DTEND;VALUE=DATE:19711104
 SUMMARY:CSKA MOSCOW | ჩემპიონთა ლიგა | Მეო
@@ -76,7 +76,7 @@ DESCRIPTION:უეფას ჩემპიონთა ლიგა\nს
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19711103-standard-liege-cska-moscow@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19711103
 DTEND;VALUE=DATE:19711104
 SUMMARY:Standard Liège 2-0 CSKA Moscow
@@ -84,8 +84,48 @@ DESCRIPTION:უეფას ჩემპიონთა ლიგა
 LOCATION:Sclessin\, Liège
 END:VEVENT
 BEGIN:VEVENT
+UID:europa-19810916-sk-sturm-graz-cska-moscow-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19810916
+DTEND;VALUE=DATE:19810917
+SUMMARY:CSKA MOSCOW | ევროპა ლიგა | Პირველ
+ ი რაუნდი | ✈️ | SK Sturm Graz 🇦🇹
+DESCRIPTION:დაწყება: 19:30 (Europe/Madrid) · უეფას
+  ევროპა ლიგა\nსტადიონი: Stadion Graz-L
+ iebenau\, Graz
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19810916-sk-sturm-graz-cska-moscow@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19810916T173000Z
+DTEND:19810916T191500Z
+SUMMARY:SK Sturm Graz 1-0 CSKA Moscow
+DESCRIPTION:უეფას ევროპა ლიგა
+LOCATION:Stadion Graz-Liebenau\, Graz
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19810930-cska-moscow-sk-sturm-graz-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19810930
+DTEND;VALUE=DATE:19811001
+SUMMARY:CSKA MOSCOW | ევროპა ლიგა | Პირველ
+ ი რაუნდი | 🏟️ | SK Sturm Graz 🇦🇹
+DESCRIPTION:დაწყება: 18:00 (Europe/Madrid) · უეფას
+  ევროპა ლიგა\nსტადიონი: Peschanoe Stad
+ ium\, Moscow
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19810930-cska-moscow-sk-sturm-graz@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19810930T170000Z
+DTEND:19810930T184500Z
+SUMMARY:CSKA Moscow 2-1 SK Sturm Graz
+DESCRIPTION:უეფას ევროპა ლიგა
+LOCATION:Peschanoe Stadium\, Moscow
+END:VEVENT
+BEGIN:VEVENT
 UID:cupwinnerscup-19910918-cska-moscow-as-roma-dia@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19910918
 DTEND;VALUE=DATE:19910919
 SUMMARY:CSKA MOSCOW | Cup Winners' Cup | Პირველი რაუნ
@@ -95,7 +135,7 @@ DESCRIPTION:European Cup Winners' Cup\nსტადიონი: Central Le
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19910918-cska-moscow-as-roma@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19910918
 DTEND;VALUE=DATE:19910919
 SUMMARY:CSKA Moscow 1-2 AS Roma
@@ -104,7 +144,7 @@ LOCATION:Central Lenin Stadium\, Moscow
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19911002-as-roma-cska-moscow-dia@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19911002
 DTEND;VALUE=DATE:19911003
 SUMMARY:CSKA MOSCOW | Cup Winners' Cup | Პირველი რაუნ
@@ -114,7 +154,7 @@ DESCRIPTION:European Cup Winners' Cup\nსტადიონი: Stadio Oli
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19911002-as-roma-cska-moscow@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19911002
 DTEND;VALUE=DATE:19911003
 SUMMARY:AS Roma 0-1 CSKA Moscow
@@ -123,7 +163,7 @@ LOCATION:Stadio Olimpico\, Rome
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19920916-vikingur-reykjavik-cska-moscow-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19920916
 DTEND;VALUE=DATE:19920917
 SUMMARY:CSKA MOSCOW | ჩემპიონთა ლიგა | Პირ
@@ -134,7 +174,7 @@ DESCRIPTION:დაწყება: 19:30 (Europe/Madrid) · უეფას
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19920916-vikingur-reykjavik-cska-moscow@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:19920916T173000Z
 DTEND:19920916T191500Z
 SUMMARY:Víkingur Reykjavík 0-1 CSKA Moscow
@@ -143,7 +183,7 @@ LOCATION:Laugardalsvöllur\, Reykjavík
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19920930-cska-moscow-vikingur-reykjavik-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19920930
 DTEND;VALUE=DATE:19921001
 SUMMARY:CSKA MOSCOW | ჩემპიონთა ლიგა | Პირ
@@ -154,7 +194,7 @@ DESCRIPTION:დაწყება: 18:00 (Europe/Madrid) · უეფას
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19920930-cska-moscow-vikingur-reykjavik@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:19920930T170000Z
 DTEND:19920930T184500Z
 SUMMARY:CSKA Moscow 4-2 Víkingur Reykjavík
@@ -163,7 +203,7 @@ LOCATION:Grigory Fedotov Stadium\, Moscow
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19921021-cska-moscow-fc-barcelona-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19921021
 DTEND;VALUE=DATE:19921022
 SUMMARY:CSKA MOSCOW | ჩემპიონთა ლიგა | Მეო
@@ -174,7 +214,7 @@ DESCRIPTION:დაწყება: 19:00 (Europe/Madrid) · უეფას
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19921021-cska-moscow-fc-barcelona@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:19921021T180000Z
 DTEND:19921021T194500Z
 SUMMARY:CSKA Moscow 1-1 FC Barcelona
@@ -183,7 +223,7 @@ LOCATION:Luzhniki Stadium\, Moscow
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19921104-fc-barcelona-cska-moscow-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19921104
 DTEND;VALUE=DATE:19921105
 SUMMARY:CSKA MOSCOW | ჩემპიონთა ლიგა | Მეო
@@ -194,7 +234,7 @@ DESCRIPTION:დაწყება: 20:45 (Europe/Madrid) · უეფას
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19921104-fc-barcelona-cska-moscow@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:19921104T194500Z
 DTEND:19921104T213000Z
 SUMMARY:FC Barcelona 2-3 CSKA Moscow
@@ -203,7 +243,7 @@ LOCATION:Estadi del Futbol Club Barcelona\, Barcelona
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19921125-club-brugge-kv-cska-moscow-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19921125
 DTEND;VALUE=DATE:19921126
 SUMMARY:CSKA MOSCOW | ჩემპიონთა ლიგა | ტ1 | ✈
@@ -214,7 +254,7 @@ DESCRIPTION:დაწყება: 20:30 (Europe/Madrid) · უეფას
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19921125-club-brugge-kv-cska-moscow@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:19921125T193000Z
 DTEND:19921125T211500Z
 SUMMARY:Club Brugge KV 1-0 CSKA Moscow
@@ -223,7 +263,7 @@ LOCATION:Olympiastadion\, Bruges
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19921209-cska-moscow-rangers-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19921209
 DTEND;VALUE=DATE:19921210
 SUMMARY:CSKA MOSCOW | ჩემპიონთა ლიგა | ტ2 | 
@@ -234,7 +274,7 @@ DESCRIPTION:დაწყება: 20:30 (Europe/Madrid) · უეფას
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19921209-cska-moscow-rangers@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:19921209T193000Z
 DTEND:19921209T211500Z
 SUMMARY:CSKA Moscow 0-1 Rangers
@@ -243,7 +283,7 @@ LOCATION:Ruhrstadion\, Bochum\, Germany
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19930303-cska-moscow-olympique-marseille-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19930303
 DTEND;VALUE=DATE:19930304
 SUMMARY:CSKA MOSCOW | ჩემპიონთა ლიგა | ტ3 | 
@@ -254,7 +294,7 @@ DESCRIPTION:დაწყება: 20:30 (Europe/Madrid) · უეფას
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19930303-cska-moscow-olympique-marseille@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:19930303T193000Z
 DTEND:19930303T211500Z
 SUMMARY:CSKA Moscow 1-1 Olympique Marseille
@@ -263,7 +303,7 @@ LOCATION:Olympiastadion\, Berlin\, Germany
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19930317-olympique-marseille-cska-moscow-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19930317
 DTEND;VALUE=DATE:19930318
 SUMMARY:CSKA MOSCOW | ჩემპიონთა ლიგა | ტ4 | ✈
@@ -274,7 +314,7 @@ DESCRIPTION:დაწყება: 20:30 (Europe/Madrid) · უეფას
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19930317-olympique-marseille-cska-moscow@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:19930317T193000Z
 DTEND:19930317T211500Z
 SUMMARY:Olympique Marseille 6-0 CSKA Moscow
@@ -283,7 +323,7 @@ LOCATION:Stade Vélodrome\, Marseille
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19930407-cska-moscow-club-brugge-kv-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19930407
 DTEND;VALUE=DATE:19930408
 SUMMARY:CSKA MOSCOW | ჩემპიონთა ლიგა | ტ5 | 
@@ -294,7 +334,7 @@ DESCRIPTION:დაწყება: 20:30 (Europe/Madrid) · უეფას
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19930407-cska-moscow-club-brugge-kv@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:19930407T183000Z
 DTEND:19930407T201500Z
 SUMMARY:CSKA Moscow 1-2 Club Brugge KV
@@ -303,7 +343,7 @@ LOCATION:Olympiastadion\, Berlin\, Germany
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19930421-rangers-cska-moscow-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19930421
 DTEND;VALUE=DATE:19930422
 SUMMARY:CSKA MOSCOW | ჩემპიონთა ლიგა | ტ6 | ✈
@@ -314,7 +354,7 @@ DESCRIPTION:დაწყება: 19:30 (Europe/Madrid) · უეფას
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19930421-rangers-cska-moscow@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:19930421T173000Z
 DTEND:19930421T191500Z
 SUMMARY:Rangers 0-0 CSKA Moscow
@@ -323,7 +363,7 @@ LOCATION:Ibrox Park\, Glasgow
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19940915-cska-moscow-ferencvarosi-dia@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19940915
 DTEND;VALUE=DATE:19940916
 SUMMARY:CSKA MOSCOW | Cup Winners' Cup | Პირველი რაუნ
@@ -333,7 +373,7 @@ DESCRIPTION:დაწყება: 19:00 (Europe/Madrid) · European Cup Wi
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19940915-cska-moscow-ferencvarosi@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART:19940915T170000Z
 DTEND:19940915T184500Z
 SUMMARY:CSKA Moscow 2-1 Ferencvarosi
@@ -342,7 +382,7 @@ LOCATION:Central Dynamo Stadium\, Moscow
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19940929-ferencvarosi-cska-moscow-dia@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19940929
 DTEND;VALUE=DATE:19940930
 SUMMARY:CSKA MOSCOW | Cup Winners' Cup | Პირველი რაუნ
@@ -352,7 +392,7 @@ DESCRIPTION:დაწყება: 18:00 (Europe/Madrid) · European Cup Wi
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19940929-ferencvarosi-cska-moscow@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART:19940929T170000Z
 DTEND:19940929T184500Z
 SUMMARY:Ferencvarosi 2-1 CSKA Moscow
@@ -360,8 +400,128 @@ DESCRIPTION:European Cup Winners' Cup
 LOCATION:Üllői úti stadion\, Budapest
 END:VEVENT
 BEGIN:VEVENT
+UID:europa-19960910-cska-moscow-feyenoord-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19960910
+DTEND;VALUE=DATE:19960911
+SUMMARY:CSKA MOSCOW | ევროპა ლიგა | Პირველ
+ ი რაუნდი | 🏟️ | Feyenoord 🇳🇱
+DESCRIPTION:დაწყება: 19:00 (Europe/Madrid) · უეფას
+  ევროპა ლიგა\nსტადიონი: Central Dynamo
+  Stadium\, Moscow
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19960910-cska-moscow-feyenoord@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19960910T170000Z
+DTEND:19960910T184500Z
+SUMMARY:CSKA Moscow 0-1 Feyenoord
+DESCRIPTION:უეფას ევროპა ლიგა
+LOCATION:Central Dynamo Stadium\, Moscow
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19960924-feyenoord-cska-moscow-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19960924
+DTEND;VALUE=DATE:19960925
+SUMMARY:CSKA MOSCOW | ევროპა ლიგა | Პირველ
+ ი რაუნდი | ✈️ | Feyenoord 🇳🇱
+DESCRIPTION:დაწყება: 20:30 (Europe/Madrid) · უეფას
+  ევროპა ლიგა\nსტადიონი: De Kuip\, Rott
+ erdam
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19960924-feyenoord-cska-moscow@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19960924T183000Z
+DTEND:19960924T201500Z
+SUMMARY:Feyenoord 1-1 CSKA Moscow
+DESCRIPTION:უეფას ევროპა ლიგა
+LOCATION:De Kuip\, Rotterdam
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20000914-cska-moscow-viborg-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20000914
+DTEND;VALUE=DATE:20000915
+SUMMARY:CSKA MOSCOW | ევროპა ლიგა | Პირველ
+ ი რაუნდი | 🏟️ | Viborg
+DESCRIPTION:დაწყება: 18:00 (Europe/Madrid) · უეფას
+  ევროპა ლიგა\nსტადიონი: Dynamo Stadium
+ \, Moscow
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20000914-cska-moscow-viborg@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20000914T160000Z
+DTEND:20000914T174500Z
+SUMMARY:CSKA Moscow 0-0 Viborg
+DESCRIPTION:უეფას ევროპა ლიგა
+LOCATION:Dynamo Stadium\, Moscow
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20000926-viborg-cska-moscow-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20000926
+DTEND;VALUE=DATE:20000927
+SUMMARY:CSKA MOSCOW | ევროპა ლიგა | Პირველ
+ ი რაუნდი | ✈️ | Viborg
+DESCRIPTION:დაწყება: 18:00 (Europe/Madrid) · უეფას
+  ევროპა ლიგა\nსტადიონი: Silkeborg Stad
+ ion\, Silkeborg
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20000926-viborg-cska-moscow@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20000926T160000Z
+DTEND:20000926T174500Z
+SUMMARY:Viborg 1-0 CSKA Moscow
+DESCRIPTION:უეფას ევროპა ლიგა
+LOCATION:Silkeborg Stadion\, Silkeborg
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20020919-cska-moscow-parma-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20020919
+DTEND;VALUE=DATE:20020920
+SUMMARY:CSKA MOSCOW | ევროპა ლიგა | Პირველ
+ ი რაუნდი | 🏟️ | Parma
+DESCRIPTION:დაწყება: 18:30 (Europe/Madrid) · უეფას
+  ევროპა ლიგა\nსტადიონი: Saturn Stadium
+ \, Ramenskoye
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20020919-cska-moscow-parma@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20020919T163000Z
+DTEND:20020919T181500Z
+SUMMARY:CSKA Moscow 1-1 Parma
+DESCRIPTION:უეფას ევროპა ლიგა
+LOCATION:Saturn Stadium\, Ramenskoye
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20021003-parma-cska-moscow-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20021003
+DTEND;VALUE=DATE:20021004
+SUMMARY:CSKA MOSCOW | ევროპა ლიგა | Პირველ
+ ი რაუნდი | ✈️ | Parma
+DESCRIPTION:დაწყება: 21:00 (Europe/Madrid) · უეფას
+  ევროპა ლიგა\nსტადიონი: Stadio Ennio T
+ ardini\, Parma
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20021003-parma-cska-moscow@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20021003T190000Z
+DTEND:20021003T204500Z
+SUMMARY:Parma 3-2 CSKA Moscow
+DESCRIPTION:უეფას ევროპა ლიგა
+LOCATION:Stadio Ennio Tardini\, Parma
+END:VEVENT
+BEGIN:VEVENT
 UID:champions-20040914-fc-porto-cska-moscow-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20040914
 DTEND;VALUE=DATE:20040915
 SUMMARY:CSKA MOSCOW | ჩემპიონთა ლიგა | ტ1 | ✈
@@ -372,7 +532,7 @@ DESCRIPTION:დაწყება: 21:45 (Europe/Madrid) · უეფას
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20040914-fc-porto-cska-moscow@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20040914T194500Z
 DTEND:20040914T213000Z
 SUMMARY:FC Porto 0-0 CSKA Moscow
@@ -381,7 +541,7 @@ LOCATION:Estádio do Dragão\, Porto
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20040929-cska-moscow-paris-saint-germain-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20040929
 DTEND;VALUE=DATE:20040930
 SUMMARY:CSKA MOSCOW | ჩემპიონთა ლიგა | ტ2 | 
@@ -392,7 +552,7 @@ DESCRIPTION:დაწყება: 16:30 (Europe/Madrid) · უეფას
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20040929-cska-moscow-paris-saint-germain@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20040929T143000Z
 DTEND:20040929T161500Z
 SUMMARY:CSKA Moscow 2-0 Paris Saint-Germain
@@ -401,7 +561,7 @@ LOCATION:Lokomotiv Stadium\, Moscow
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20041020-chelsea-cska-moscow-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20041020
 DTEND;VALUE=DATE:20041021
 SUMMARY:CSKA MOSCOW | ჩემპიონთა ლიგა | ტ3 | ✈
@@ -412,7 +572,7 @@ DESCRIPTION:დაწყება: 21:45 (Europe/Madrid) · უეფას
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20041020-chelsea-cska-moscow@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20041020T194500Z
 DTEND:20041020T213000Z
 SUMMARY:Chelsea 2-0 CSKA Moscow
@@ -421,7 +581,7 @@ LOCATION:Stamford Bridge\, London
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20041102-cska-moscow-chelsea-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20041102
 DTEND;VALUE=DATE:20041103
 SUMMARY:CSKA MOSCOW | ჩემპიონთა ლიგა | ტ4 | 
@@ -432,7 +592,7 @@ DESCRIPTION:დაწყება: 16:30 (Europe/Madrid) · უეფას
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20041102-cska-moscow-chelsea@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20041102T153000Z
 DTEND:20041102T171500Z
 SUMMARY:CSKA Moscow 0-1 Chelsea
@@ -441,7 +601,7 @@ LOCATION:Lokomotiv Stadium\, Moscow
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20041124-cska-moscow-fc-porto-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20041124
 DTEND;VALUE=DATE:20041125
 SUMMARY:CSKA MOSCOW | ჩემპიონთა ლიგა | ტ5 | 
@@ -452,7 +612,7 @@ DESCRIPTION:დაწყება: 16:30 (Europe/Madrid) · უეფას
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20041124-cska-moscow-fc-porto@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20041124T153000Z
 DTEND:20041124T171500Z
 SUMMARY:CSKA Moscow 0-1 FC Porto
@@ -461,7 +621,7 @@ LOCATION:Lokomotiv Stadium\, Moscow
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20041207-paris-saint-germain-cska-moscow-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20041207
 DTEND;VALUE=DATE:20041208
 SUMMARY:CSKA MOSCOW | ჩემპიონთა ლიგა | ტ6 | ✈
@@ -472,7 +632,7 @@ DESCRIPTION:დაწყება: 20:45 (Europe/Madrid) · უეფას
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20041207-paris-saint-germain-cska-moscow@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20041207T194500Z
 DTEND:20041207T213000Z
 SUMMARY:Paris Saint-Germain 1-3 CSKA Moscow
@@ -480,8 +640,327 @@ DESCRIPTION:უეფას ჩემპიონთა ლიგა
 LOCATION:Parc des Princes\, Paris
 END:VEVENT
 BEGIN:VEVENT
+UID:europa-20050217-cska-moscow-benfica-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20050217
+DTEND;VALUE=DATE:20050218
+SUMMARY:CSKA MOSCOW | ევროპა ლიგა | 1/16 ფინა
+ ლი | 🏟️ | Benfica 🇵🇹
+DESCRIPTION:დაწყება: 19:00 (Europe/Madrid) · უეფას
+  ევროპა ლიგა\nსტადიონი: Kuban Stadium\
+ , Krasnodar
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20050217-cska-moscow-benfica@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20050217T180000Z
+DTEND:20050217T194500Z
+SUMMARY:CSKA Moscow 2-0 Benfica
+DESCRIPTION:უეფას ევროპა ლიგა
+LOCATION:Kuban Stadium\, Krasnodar
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20050224-benfica-cska-moscow-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20050224
+DTEND;VALUE=DATE:20050225
+SUMMARY:CSKA MOSCOW | ევროპა ლიგა | 1/16 ფინა
+ ლი | ✈️ | Benfica 🇵🇹
+DESCRIPTION:დაწყება: 21:30 (Europe/Madrid) · უეფას
+  ევროპა ლიგა\nსტადიონი: Estádio da Lu
+ z\, Lisbon
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20050224-benfica-cska-moscow@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20050224T203000Z
+DTEND:20050224T221500Z
+SUMMARY:Benfica 1-1 CSKA Moscow
+DESCRIPTION:უეფას ევროპა ლიგა
+LOCATION:Estádio da Luz\, Lisbon
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20050310-partizan-belgrade-cska-moscow-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20050310
+DTEND;VALUE=DATE:20050311
+SUMMARY:CSKA MOSCOW | ევროპა ლიგა | 1/8 ფინალ
+ ი | ✈️ | Partizan Belgrade
+DESCRIPTION:დაწყება: 17:00 (Europe/Madrid) · უეფას
+  ევროპა ლიგა\nსტადიონი: Partizan Stadi
+ um\, Belgrade
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20050310-partizan-belgrade-cska-moscow@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20050310T160000Z
+DTEND:20050310T174500Z
+SUMMARY:Partizan Belgrade 1-1 CSKA Moscow
+DESCRIPTION:უეფას ევროპა ლიგა
+LOCATION:Partizan Stadium\, Belgrade
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20050317-cska-moscow-partizan-belgrade-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20050317
+DTEND;VALUE=DATE:20050318
+SUMMARY:CSKA MOSCOW | ევროპა ლიგა | 1/8 ფინალ
+ ი | 🏟️ | Partizan Belgrade
+DESCRIPTION:დაწყება: 17:00 (Europe/Madrid) · უეფას
+  ევროპა ლიგა\nსტადიონი: Kuban Stadium\
+ , Krasnodar
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20050317-cska-moscow-partizan-belgrade@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20050317T160000Z
+DTEND:20050317T174500Z
+SUMMARY:CSKA Moscow 2-0 Partizan Belgrade
+DESCRIPTION:უეფას ევროპა ლიგა
+LOCATION:Kuban Stadium\, Krasnodar
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20050407-cska-moscow-auxerre-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20050407
+DTEND;VALUE=DATE:20050408
+SUMMARY:CSKA MOSCOW | ევროპა ლიგა | მეოთხე
+ დფინალები | 🏟️ | Auxerre
+DESCRIPTION:დაწყება: 18:30 (Europe/Madrid) · უეფას
+  ევროპა ლიგა\nსტადიონი: Lokomotiv Stad
+ ium\, Moscow
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20050407-cska-moscow-auxerre@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20050407T163000Z
+DTEND:20050407T181500Z
+SUMMARY:CSKA Moscow 4-0 Auxerre
+DESCRIPTION:უეფას ევროპა ლიგა
+LOCATION:Lokomotiv Stadium\, Moscow
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20050414-auxerre-cska-moscow-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20050414
+DTEND;VALUE=DATE:20050415
+SUMMARY:CSKA MOSCOW | ევროპა ლიგა | მეოთხე
+ დფინალები | ✈️ | Auxerre
+DESCRIPTION:დაწყება: 20:45 (Europe/Madrid) · უეფას
+  ევროპა ლიგა\nსტადიონი: Stade de l'Abb
+ é-Deschamps\, Auxerre
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20050414-auxerre-cska-moscow@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20050414T184500Z
+DTEND:20050414T203000Z
+SUMMARY:Auxerre 2-0 CSKA Moscow
+DESCRIPTION:უეფას ევროპა ლიგა
+LOCATION:Stade de l'Abbé-Deschamps\, Auxerre
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20050428-parma-cska-moscow-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20050428
+DTEND;VALUE=DATE:20050429
+SUMMARY:CSKA MOSCOW | ევროპა ლიგა | ნახევა
+ რფინალები | ✈️ | Parma
+DESCRIPTION:დაწყება: 21:00 (Europe/Madrid) · უეფას
+  ევროპა ლიგა\nსტადიონი: Stadio Ennio T
+ ardini\, Parma
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20050428-parma-cska-moscow@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20050428T190000Z
+DTEND:20050428T204500Z
+SUMMARY:Parma 0-0 CSKA Moscow
+DESCRIPTION:უეფას ევროპა ლიგა
+LOCATION:Stadio Ennio Tardini\, Parma
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20050505-cska-moscow-parma-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20050505
+DTEND;VALUE=DATE:20050506
+SUMMARY:CSKA MOSCOW | ევროპა ლიგა | ნახევა
+ რფინალები | 🏟️ | Parma
+DESCRIPTION:დაწყება: 18:45 (Europe/Madrid) · უეფას
+  ევროპა ლიგა\nსტადიონი: Lokomotiv Stad
+ ium\, Moscow
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20050505-cska-moscow-parma@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20050505T164500Z
+DTEND:20050505T183000Z
+SUMMARY:CSKA Moscow 3-0 Parma
+DESCRIPTION:უეფას ევროპა ლიგა
+LOCATION:Lokomotiv Stadium\, Moscow
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20050518-sporting-portugal-cska-moscow-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20050518
+DTEND;VALUE=DATE:20050519
+SUMMARY:CSKA MOSCOW | ევროპა ლიგა | ფინალი 
+ | ✈️ | Sporting Portugal 🇵🇹
+DESCRIPTION:დაწყება: 20:45 (Europe/Madrid) · უეფას
+  ევროპა ლიგა\nსტადიონი: Estádio José
+  Alvalade\, Lisbon
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20050518-sporting-portugal-cska-moscow@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20050518T184500Z
+DTEND:20050518T203000Z
+SUMMARY:Sporting Portugal 1-3 CSKA Moscow
+DESCRIPTION:უეფას ევროპა ლიგა
+LOCATION:Estádio José Alvalade\, Lisbon
+END:VEVENT
+BEGIN:VEVENT
+UID:uefasupercup-20050826-liverpool-cska-moscow-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20050826
+DTEND;VALUE=DATE:20050827
+SUMMARY:CSKA MOSCOW | უეფას სუპერთასი | ფი
+ ნალი | ✈️ | Liverpool 🇬🇧
+DESCRIPTION:უეფას სუპერთასი\nსტადიო
+ ნი: Stade Louis II
+END:VEVENT
+BEGIN:VEVENT
+UID:uefasupercup-20050826-liverpool-cska-moscow@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20050826
+DTEND;VALUE=DATE:20050827
+SUMMARY:Liverpool 3-1 CSKA Moscow
+DESCRIPTION:უეფას სუპერთასი
+LOCATION:Stade Louis II
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20050915-cska-moscow-fc-midtjylland-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20050915
+DTEND;VALUE=DATE:20050916
+SUMMARY:CSKA MOSCOW | ევროპა ლიგა | Პირველ
+ ი რაუნდი | 🏟️ | FC Midtjylland 🇩🇰
+DESCRIPTION:დაწყება: 17:00 (Europe/Madrid) · უეფას
+  ევროპა ლიგა\nსტადიონი: Dynamo Stadium
+ \, Moscow
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20050915-cska-moscow-fc-midtjylland@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20050915T150000Z
+DTEND:20050915T164500Z
+SUMMARY:CSKA Moscow 3-1 FC Midtjylland
+DESCRIPTION:უეფას ევროპა ლიგა
+LOCATION:Dynamo Stadium\, Moscow
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20050929-fc-midtjylland-cska-moscow-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20050929
+DTEND;VALUE=DATE:20050930
+SUMMARY:CSKA MOSCOW | ევროპა ლიგა | Პირველ
+ ი რაუნდი | ✈️ | FC Midtjylland 🇩🇰
+DESCRIPTION:დაწყება: 20:00 (Europe/Madrid) · უეფას
+  ევროპა ლიგა\nსტადიონი: MCH Arena\, He
+ rning
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20050929-fc-midtjylland-cska-moscow@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20050929T180000Z
+DTEND:20050929T194500Z
+SUMMARY:FC Midtjylland 1-3 CSKA Moscow
+DESCRIPTION:უეფას ევროპა ლიგა
+LOCATION:MCH Arena\, Herning
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20051020-cska-moscow-olympique-marseille-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20051020
+DTEND;VALUE=DATE:20051021
+SUMMARY:CSKA MOSCOW | ევროპა ლიგა | ტ1 | 🏟️ | Ol
+ ympique Marseille 🇫🇷
+DESCRIPTION:დაწყება: 17:30 (Europe/Madrid) · უეფას
+  ევროპა ლიგა\nსტადიონი: Dynamo Stadium
+ \, Moscow
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20051020-cska-moscow-olympique-marseille@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20051020T153000Z
+DTEND:20051020T171500Z
+SUMMARY:CSKA Moscow 1-2 Olympique Marseille
+DESCRIPTION:უეფას ევროპა ლიგა
+LOCATION:Dynamo Stadium\, Moscow
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20051103-sc-heerenveen-cska-moscow-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20051103
+DTEND;VALUE=DATE:20051104
+SUMMARY:CSKA MOSCOW | ევროპა ლიგა | ტ2 | ✈️ | sc 
+ Heerenveen
+DESCRIPTION:დაწყება: 20:30 (Europe/Madrid) · უეფას
+  ევროპა ლიგა\nსტადიონი: Abe Lenstra St
+ adion\, Heerenveen
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20051103-sc-heerenveen-cska-moscow@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20051103T193000Z
+DTEND:20051103T211500Z
+SUMMARY:sc Heerenveen 0-0 CSKA Moscow
+DESCRIPTION:უეფას ევროპა ლიგა
+LOCATION:Abe Lenstra Stadion\, Heerenveen
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20051124-cska-moscow-pfc-levski-sofia-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20051124
+DTEND;VALUE=DATE:20051125
+SUMMARY:CSKA MOSCOW | ევროპა ლიგა | ტ3 | 🏟️ | PF
+ C Levski Sofia 🇧🇬
+DESCRIPTION:დაწყება: 16:30 (Europe/Madrid) · უეფას
+  ევროპა ლიგა\nსტადიონი: Dynamo Stadium
+ \, Moscow
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20051124-cska-moscow-pfc-levski-sofia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20051124T153000Z
+DTEND:20051124T171500Z
+SUMMARY:CSKA Moscow 2-1 PFC Levski Sofia
+DESCRIPTION:უეფას ევროპა ლიგა
+LOCATION:Dynamo Stadium\, Moscow
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20051201-dinamo-bucuresti-cska-moscow-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20051201
+DTEND;VALUE=DATE:20051202
+SUMMARY:CSKA MOSCOW | ევროპა ლიგა | ტ4 | ✈️ | Din
+ amo București
+DESCRIPTION:დაწყება: 18:30 (Europe/Madrid) · უეფას
+  ევროპა ლიგა\nსტადიონი: Stadionul Dina
+ mo\, Bucharest
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20051201-dinamo-bucuresti-cska-moscow@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20051201T173000Z
+DTEND:20051201T191500Z
+SUMMARY:Dinamo București 1-0 CSKA Moscow
+DESCRIPTION:უეფას ევროპა ლიგა
+LOCATION:Stadionul Dinamo\, Bucharest
+END:VEVENT
+BEGIN:VEVENT
 UID:champions-20060913-fc-porto-cska-moscow-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20060913
 DTEND;VALUE=DATE:20060914
 SUMMARY:CSKA MOSCOW | ჩემპიონთა ლიგა | ტ1 | ✈
@@ -492,7 +971,7 @@ DESCRIPTION:დაწყება: 21:45 (Europe/Madrid) · უეფას
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20060913-fc-porto-cska-moscow@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20060913T194500Z
 DTEND:20060913T213000Z
 SUMMARY:FC Porto 0-0 CSKA Moscow
@@ -501,7 +980,7 @@ LOCATION:Estádio do Dragão\, Porto
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20060926-cska-moscow-hamburger-sv-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20060926
 DTEND;VALUE=DATE:20060927
 SUMMARY:CSKA MOSCOW | ჩემპიონთა ლიგა | ტ2 | 
@@ -512,7 +991,7 @@ DESCRIPTION:დაწყება: 16:30 (Europe/Madrid) · უეფას
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20060926-cska-moscow-hamburger-sv@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20060926T143000Z
 DTEND:20060926T161500Z
 SUMMARY:CSKA Moscow 1-0 Hamburger SV
@@ -521,7 +1000,7 @@ LOCATION:Lokomotiv Stadium\, Moscow
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20061017-cska-moscow-arsenal-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20061017
 DTEND;VALUE=DATE:20061018
 SUMMARY:CSKA MOSCOW | ჩემპიონთა ლიგა | ტ3 | 
@@ -532,7 +1011,7 @@ DESCRIPTION:დაწყება: 16:30 (Europe/Madrid) · უეფას
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20061017-cska-moscow-arsenal@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20061017T143000Z
 DTEND:20061017T161500Z
 SUMMARY:CSKA Moscow 1-0 Arsenal
@@ -541,7 +1020,7 @@ LOCATION:Lokomotiv Stadium\, Moscow
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20061101-arsenal-cska-moscow-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20061101
 DTEND;VALUE=DATE:20061102
 SUMMARY:CSKA MOSCOW | ჩემპიონთა ლიგა | ტ4 | ✈
@@ -552,7 +1031,7 @@ DESCRIPTION:დაწყება: 21:45 (Europe/Madrid) · უეფას
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20061101-arsenal-cska-moscow@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20061101T204500Z
 DTEND:20061101T223000Z
 SUMMARY:Arsenal 0-0 CSKA Moscow
@@ -561,7 +1040,7 @@ LOCATION:Emirates Stadium\, London
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20061121-cska-moscow-fc-porto-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20061121
 DTEND;VALUE=DATE:20061122
 SUMMARY:CSKA MOSCOW | ჩემპიონთა ლიგა | ტ5 | 
@@ -572,7 +1051,7 @@ DESCRIPTION:დაწყება: 16:30 (Europe/Madrid) · უეფას
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20061121-cska-moscow-fc-porto@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20061121T153000Z
 DTEND:20061121T171500Z
 SUMMARY:CSKA Moscow 0-2 FC Porto
@@ -581,7 +1060,7 @@ LOCATION:Lokomotiv Stadium\, Moscow
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20061206-hamburger-sv-cska-moscow-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20061206
 DTEND;VALUE=DATE:20061207
 SUMMARY:CSKA MOSCOW | ჩემპიონთა ლიგა | ტ6 | ✈
@@ -592,7 +1071,7 @@ DESCRIPTION:დაწყება: 20:45 (Europe/Madrid) · უეფას
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20061206-hamburger-sv-cska-moscow@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20061206T194500Z
 DTEND:20061206T213000Z
 SUMMARY:Hamburger SV 3-2 CSKA Moscow
@@ -600,8 +1079,48 @@ DESCRIPTION:უეფას ჩემპიონთა ლიგა
 LOCATION:Volksparkstadion\, Hamburg
 END:VEVENT
 BEGIN:VEVENT
+UID:europa-20070214-cska-moscow-maccabi-haifa-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20070214
+DTEND;VALUE=DATE:20070215
+SUMMARY:CSKA MOSCOW | ევროპა ლიგა | 1/16 ფინა
+ ლი | 🏟️ | Maccabi Haifa
+DESCRIPTION:დაწყება: 17:00 (Europe/Madrid) · უეფას
+  ევროპა ლიგა\nსტადიონი: Republican Spa
+ rtak Stadium\, Vladikavkaz
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20070214-cska-moscow-maccabi-haifa@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20070214T160000Z
+DTEND:20070214T174500Z
+SUMMARY:CSKA Moscow 0-0 Maccabi Haifa
+DESCRIPTION:უეფას ევროპა ლიგა
+LOCATION:Republican Spartak Stadium\, Vladikavkaz
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20070222-maccabi-haifa-cska-moscow-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20070222
+DTEND;VALUE=DATE:20070223
+SUMMARY:CSKA MOSCOW | ევროპა ლიგა | 1/16 ფინა
+ ლი | ✈️ | Maccabi Haifa
+DESCRIPTION:დაწყება: 18:45 (Europe/Madrid) · უეფას
+  ევროპა ლიგა\nსტადიონი: Bloomfield Sta
+ dium\, Tel Aviv
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20070222-maccabi-haifa-cska-moscow@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20070222T174500Z
+DTEND:20070222T193000Z
+SUMMARY:Maccabi Haifa 1-0 CSKA Moscow
+DESCRIPTION:უეფას ევროპა ლიგა
+LOCATION:Bloomfield Stadium\, Tel Aviv
+END:VEVENT
+BEGIN:VEVENT
 UID:champions-20070919-psv-cska-moscow-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20070919
 DTEND;VALUE=DATE:20070920
 SUMMARY:CSKA MOSCOW | ჩემპიონთა ლიგა | ტ1 | ✈
@@ -612,7 +1131,7 @@ DESCRIPTION:დაწყება: 20:45 (Europe/Madrid) · უეფას
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20070919-psv-cska-moscow@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20070919T184500Z
 DTEND:20070919T203000Z
 SUMMARY:PSV 2-1 CSKA Moscow
@@ -621,7 +1140,7 @@ LOCATION:Philips Stadion\, Eindhoven
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20071002-cska-moscow-fenerbahce-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20071002
 DTEND;VALUE=DATE:20071003
 SUMMARY:CSKA MOSCOW | ჩემპიონთა ლიგა | ტ2 | 
@@ -632,7 +1151,7 @@ DESCRIPTION:დაწყება: 16:30 (Europe/Madrid) · უეფას
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20071002-cska-moscow-fenerbahce@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20071002T143000Z
 DTEND:20071002T161500Z
 SUMMARY:CSKA Moscow 2-2 Fenerbahçe
@@ -641,7 +1160,7 @@ LOCATION:Lokomotiv Stadium\, Moscow
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20071023-cska-moscow-inter-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20071023
 DTEND;VALUE=DATE:20071024
 SUMMARY:CSKA MOSCOW | ჩემპიონთა ლიგა | ტ3 | 
@@ -652,7 +1171,7 @@ DESCRIPTION:დაწყება: 17:30 (Europe/Madrid) · უეფას
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20071023-cska-moscow-inter@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20071023T153000Z
 DTEND:20071023T171500Z
 SUMMARY:CSKA Moscow 1-2 Inter
@@ -661,7 +1180,7 @@ LOCATION:Lokomotiv Stadium\, Moscow
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20071107-inter-cska-moscow-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20071107
 DTEND;VALUE=DATE:20071108
 SUMMARY:CSKA MOSCOW | ჩემპიონთა ლიგა | ტ4 | ✈
@@ -672,7 +1191,7 @@ DESCRIPTION:დაწყება: 20:45 (Europe/Madrid) · უეფას
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20071107-inter-cska-moscow@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20071107T194500Z
 DTEND:20071107T213000Z
 SUMMARY:Inter 4-2 CSKA Moscow
@@ -681,7 +1200,7 @@ LOCATION:San Siro\, Milan
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20071127-cska-moscow-psv-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20071127
 DTEND;VALUE=DATE:20071128
 SUMMARY:CSKA MOSCOW | ჩემპიონთა ლიგა | ტ5 | 
@@ -692,7 +1211,7 @@ DESCRIPTION:დაწყება: 16:30 (Europe/Madrid) · უეფას
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20071127-cska-moscow-psv@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20071127T153000Z
 DTEND:20071127T171500Z
 SUMMARY:CSKA Moscow 0-1 PSV
@@ -701,7 +1220,7 @@ LOCATION:Lokomotiv Stadium\, Moscow
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20071212-fenerbahce-cska-moscow-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20071212
 DTEND;VALUE=DATE:20071213
 SUMMARY:CSKA MOSCOW | ჩემპიონთა ლიგა | ტ6 | ✈
@@ -712,7 +1231,7 @@ DESCRIPTION:დაწყება: 19:45 (Europe/Madrid) · უეფას
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20071212-fenerbahce-cska-moscow@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20071212T184500Z
 DTEND:20071212T203000Z
 SUMMARY:Fenerbahçe 3-1 CSKA Moscow
@@ -720,8 +1239,208 @@ DESCRIPTION:უეფას ჩემპიონთა ლიგა
 LOCATION:Şükrü Saracoğlu Stadium\, Istanbul
 END:VEVENT
 BEGIN:VEVENT
+UID:europa-20080918-slaven-belupo-cska-moscow-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20080918
+DTEND;VALUE=DATE:20080919
+SUMMARY:CSKA MOSCOW | ევროპა ლიგა | Პირველ
+ ი რაუნდი | ✈️ | Slaven Belupo
+DESCRIPTION:დაწყება: 18:30 (Europe/Madrid) · უეფას
+  ევროპა ლიგა\nსტადიონი: Gradski stadio
+ n u Koprivnici\, Koprivnica
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20080918-slaven-belupo-cska-moscow@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20080918T163000Z
+DTEND:20080918T181500Z
+SUMMARY:Slaven Belupo 1-2 CSKA Moscow
+DESCRIPTION:უეფას ევროპა ლიგა
+LOCATION:Gradski stadion u Koprivnici\, Koprivnica
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20080930-cska-moscow-slaven-belupo-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20080930
+DTEND;VALUE=DATE:20081001
+SUMMARY:CSKA MOSCOW | ევროპა ლიგა | Პირველ
+ ი რაუნდი | 🏟️ | Slaven Belupo
+DESCRIPTION:დაწყება: 20:00 (Europe/Madrid) · უეფას
+  ევროპა ლიგა\nსტადიონი: Luzhniki Stadi
+ um\, Moscow
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20080930-cska-moscow-slaven-belupo@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20080930T180000Z
+DTEND:20080930T194500Z
+SUMMARY:CSKA Moscow 1-0 Slaven Belupo
+DESCRIPTION:უეფას ევროპა ლიგა
+LOCATION:Luzhniki Stadium\, Moscow
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20081023-cska-moscow-deportivo-la-coruna-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20081023
+DTEND;VALUE=DATE:20081024
+SUMMARY:CSKA MOSCOW | ევროპა ლიგა | ტ1 | 🏟️ | De
+ portivo La Coruña
+DESCRIPTION:დაწყება: 16:00 (Europe/Madrid) · უეფას
+  ევროპა ლიგა\nსტადიონი: Luzhniki Stadi
+ um\, Moscow
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20081023-cska-moscow-deportivo-la-coruna@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20081023T140000Z
+DTEND:20081023T154500Z
+SUMMARY:CSKA Moscow 3-0 Deportivo La Coruña
+DESCRIPTION:უეფას ევროპა ლიგა
+LOCATION:Luzhniki Stadium\, Moscow
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20081106-feyenoord-cska-moscow-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20081106
+DTEND;VALUE=DATE:20081107
+SUMMARY:CSKA MOSCOW | ევროპა ლიგა | ტ2 | ✈️ | Fey
+ enoord 🇳🇱
+DESCRIPTION:დაწყება: 19:30 (Europe/Madrid) · უეფას
+  ევროპა ლიგა\nსტადიონი: Feijenoord Sta
+ dion\, Rotterdam
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20081106-feyenoord-cska-moscow@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20081106T183000Z
+DTEND:20081106T201500Z
+SUMMARY:Feyenoord 1-3 CSKA Moscow
+DESCRIPTION:უეფას ევროპა ლიგა
+LOCATION:Feijenoord Stadion\, Rotterdam
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20081127-cska-moscow-lech-poznan-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20081127
+DTEND;VALUE=DATE:20081128
+SUMMARY:CSKA MOSCOW | ევროპა ლიგა | ტ3 | 🏟️ | Le
+ ch Poznań 🇵🇱
+DESCRIPTION:დაწყება: 16:00 (Europe/Madrid) · უეფას
+  ევროპა ლიგა\nსტადიონი: Luzhniki Stadi
+ um\, Moscow
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20081127-cska-moscow-lech-poznan@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20081127T150000Z
+DTEND:20081127T164500Z
+SUMMARY:CSKA Moscow 2-1 Lech Poznań
+DESCRIPTION:უეფას ევროპა ლიგა
+LOCATION:Luzhniki Stadium\, Moscow
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20081204-nancy-cska-moscow-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20081204
+DTEND;VALUE=DATE:20081205
+SUMMARY:CSKA MOSCOW | ევროპა ლიგა | ტ4 | ✈️ | Nan
+ cy
+DESCRIPTION:დაწყება: 20:45 (Europe/Madrid) · უეფას
+  ევროპა ლიგა\nსტადიონი: Stade Marcel P
+ icot\, Tomblaine
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20081204-nancy-cska-moscow@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20081204T194500Z
+DTEND:20081204T213000Z
+SUMMARY:Nancy 3-4 CSKA Moscow
+DESCRIPTION:უეფას ევროპა ლიგა
+LOCATION:Stade Marcel Picot\, Tomblaine
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20090218-aston-villa-cska-moscow-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20090218
+DTEND;VALUE=DATE:20090219
+SUMMARY:CSKA MOSCOW | ევროპა ლიგა | 1/16 ფინა
+ ლი | ✈️ | Aston Villa 🇬🇧
+DESCRIPTION:დაწყება: 20:00 (Europe/Madrid) · უეფას
+  ევროპა ლიგა\nსტადიონი: Villa Park\, B
+ irmingham
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20090218-aston-villa-cska-moscow@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20090218T190000Z
+DTEND:20090218T204500Z
+SUMMARY:Aston Villa 1-1 CSKA Moscow
+DESCRIPTION:უეფას ევროპა ლიგა
+LOCATION:Villa Park\, Birmingham
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20090226-cska-moscow-aston-villa-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20090226
+DTEND;VALUE=DATE:20090227
+SUMMARY:CSKA MOSCOW | ევროპა ლიგა | 1/16 ფინა
+ ლი | 🏟️ | Aston Villa 🇬🇧
+DESCRIPTION:დაწყება: 18:00 (Europe/Madrid) · უეფას
+  ევროპა ლიგა\nსტადიონი: Luzhniki Stadi
+ um\, Moscow
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20090226-cska-moscow-aston-villa@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20090226T170000Z
+DTEND:20090226T184500Z
+SUMMARY:CSKA Moscow 2-0 Aston Villa
+DESCRIPTION:უეფას ევროპა ლიგა
+LOCATION:Luzhniki Stadium\, Moscow
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20090312-cska-moscow-shakhtar-donetsk-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20090312
+DTEND;VALUE=DATE:20090313
+SUMMARY:CSKA MOSCOW | ევროპა ლიგა | 1/8 ფინალ
+ ი | 🏟️ | Shakhtar Donetsk 🇺🇦
+DESCRIPTION:დაწყება: 18:00 (Europe/Madrid) · უეფას
+  ევროპა ლიგა\nსტადიონი: Luzhniki Stadi
+ um\, Moscow
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20090312-cska-moscow-shakhtar-donetsk@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20090312T170000Z
+DTEND:20090312T184500Z
+SUMMARY:CSKA Moscow 1-0 Shakhtar Donetsk
+DESCRIPTION:უეფას ევროპა ლიგა
+LOCATION:Luzhniki Stadium\, Moscow
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20090319-shakhtar-donetsk-cska-moscow-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20090319
+DTEND;VALUE=DATE:20090320
+SUMMARY:CSKA MOSCOW | ევროპა ლიგა | 1/8 ფინალ
+ ი | ✈️ | Shakhtar Donetsk 🇺🇦
+DESCRIPTION:დაწყება: 18:30 (Europe/Madrid) · უეფას
+  ევროპა ლიგა\nსტადიონი: RSK Olimpiysky
+ i\, Donetsk
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20090319-shakhtar-donetsk-cska-moscow@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20090319T173000Z
+DTEND:20090319T191500Z
+SUMMARY:Shakhtar Donetsk 2-0 CSKA Moscow
+DESCRIPTION:უეფას ევროპა ლიგა
+LOCATION:RSK Olimpiyskyi\, Donetsk
+END:VEVENT
+BEGIN:VEVENT
 UID:champions-20090915-vfl-wolfsburg-cska-moscow-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20090915
 DTEND;VALUE=DATE:20090916
 SUMMARY:CSKA MOSCOW | ჩემპიონთა ლიგა | ტ1 | ✈
@@ -732,7 +1451,7 @@ DESCRIPTION:დაწყება: 20:45 (Europe/Madrid) · უეფას
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20090915-vfl-wolfsburg-cska-moscow@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20090915T184500Z
 DTEND:20090915T203000Z
 SUMMARY:VfL Wolfsburg 3-1 CSKA Moscow
@@ -741,7 +1460,7 @@ LOCATION:Volkswagen Arena\, Wolfsburg
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20090930-cska-moscow-besiktas-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20090930
 DTEND;VALUE=DATE:20091001
 SUMMARY:CSKA MOSCOW | ჩემპიონთა ლიგა | ტ2 | 
@@ -752,7 +1471,7 @@ DESCRIPTION:დაწყება: 16:30 (Europe/Madrid) · უეფას
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20090930-cska-moscow-besiktas@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20090930T143000Z
 DTEND:20090930T161500Z
 SUMMARY:CSKA Moscow 2-1 Beşiktaş
@@ -761,7 +1480,7 @@ LOCATION:Luzhniki Stadium\, Moscow
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20091021-cska-moscow-manchester-united-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20091021
 DTEND;VALUE=DATE:20091022
 SUMMARY:CSKA MOSCOW | ჩემპიონთა ლიგა | ტ3 | 
@@ -772,7 +1491,7 @@ DESCRIPTION:დაწყება: 16:30 (Europe/Madrid) · უეფას
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20091021-cska-moscow-manchester-united@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20091021T143000Z
 DTEND:20091021T161500Z
 SUMMARY:CSKA Moscow 0-1 Manchester United
@@ -781,7 +1500,7 @@ LOCATION:Luzhniki Stadium\, Moscow
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20091103-manchester-united-cska-moscow-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20091103
 DTEND;VALUE=DATE:20091104
 SUMMARY:CSKA MOSCOW | ჩემპიონთა ლიგა | ტ4 | ✈
@@ -792,7 +1511,7 @@ DESCRIPTION:დაწყება: 21:45 (Europe/Madrid) · უეფას
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20091103-manchester-united-cska-moscow@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20091103T204500Z
 DTEND:20091103T223000Z
 SUMMARY:Manchester United 3-3 CSKA Moscow
@@ -801,7 +1520,7 @@ LOCATION:Old Trafford\, Manchester
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20091125-cska-moscow-vfl-wolfsburg-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20091125
 DTEND;VALUE=DATE:20091126
 SUMMARY:CSKA MOSCOW | ჩემპიონთა ლიგა | ტ5 | 
@@ -812,7 +1531,7 @@ DESCRIPTION:დაწყება: 16:30 (Europe/Madrid) · უეფას
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20091125-cska-moscow-vfl-wolfsburg@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20091125T153000Z
 DTEND:20091125T171500Z
 SUMMARY:CSKA Moscow 2-1 VfL Wolfsburg
@@ -821,7 +1540,7 @@ LOCATION:Luzhniki Stadium\, Moscow
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20091208-besiktas-cska-moscow-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20091208
 DTEND;VALUE=DATE:20091209
 SUMMARY:CSKA MOSCOW | ჩემპიონთა ლიგა | ტ6 | ✈
@@ -832,7 +1551,7 @@ DESCRIPTION:დაწყება: 19:45 (Europe/Madrid) · უეფას
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20091208-besiktas-cska-moscow@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20091208T184500Z
 DTEND:20091208T203000Z
 SUMMARY:Beşiktaş 1-2 CSKA Moscow
@@ -841,7 +1560,7 @@ LOCATION:BJK İnönü Stadium\, Istanbul
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20100224-cska-moscow-sevilla-fc-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20100224
 DTEND;VALUE=DATE:20100225
 SUMMARY:CSKA MOSCOW | ჩემპიონთა ლიგა | 1/8 ფი
@@ -852,7 +1571,7 @@ DESCRIPTION:დაწყება: 16:30 (Europe/Madrid) · უეფას
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20100224-cska-moscow-sevilla-fc@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20100224T153000Z
 DTEND:20100224T171500Z
 SUMMARY:CSKA Moscow 1-1 Sevilla FC
@@ -861,7 +1580,7 @@ LOCATION:Luzhniki Stadium\, Moscow
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20100316-sevilla-fc-cska-moscow-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20100316
 DTEND;VALUE=DATE:20100317
 SUMMARY:CSKA MOSCOW | ჩემპიონთა ლიგა | 1/8 ფი
@@ -872,7 +1591,7 @@ DESCRIPTION:დაწყება: 20:45 (Europe/Madrid) · უეფას
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20100316-sevilla-fc-cska-moscow@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20100316T194500Z
 DTEND:20100316T213000Z
 SUMMARY:Sevilla FC 1-2 CSKA Moscow
@@ -881,7 +1600,7 @@ LOCATION:Ramón Sánchez Pizjuán\, Seville
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20100331-inter-cska-moscow-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20100331
 DTEND;VALUE=DATE:20100401
 SUMMARY:CSKA MOSCOW | ჩემპიონთა ლიგა | მეო
@@ -892,7 +1611,7 @@ DESCRIPTION:დაწყება: 20:45 (Europe/Madrid) · უეფას
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20100331-inter-cska-moscow@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20100331T184500Z
 DTEND:20100331T203000Z
 SUMMARY:Inter 1-0 CSKA Moscow
@@ -901,7 +1620,7 @@ LOCATION:San Siro\, Milan
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20100406-cska-moscow-inter-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20100406
 DTEND;VALUE=DATE:20100407
 SUMMARY:CSKA MOSCOW | ჩემპიონთა ლიგა | მეო
@@ -912,7 +1631,7 @@ DESCRIPTION:დაწყება: 16:30 (Europe/Madrid) · უეფას
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20100406-cska-moscow-inter@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20100406T143000Z
 DTEND:20100406T161500Z
 SUMMARY:CSKA Moscow 0-1 Inter
@@ -921,7 +1640,7 @@ LOCATION:Luzhniki Stadium\, Moscow
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20100916-lausanne-sport-cska-moscow-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20100916
 DTEND;VALUE=DATE:20100917
 SUMMARY:CSKA MOSCOW | ევროპა ლიგა | ტ1 | ✈️ | Lau
@@ -932,7 +1651,7 @@ DESCRIPTION:დაწყება: 19:00 (Europe/Madrid) · უეფას
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20100916-lausanne-sport-cska-moscow@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20100916T170000Z
 DTEND:20100916T184500Z
 SUMMARY:Lausanne-Sport 0-3 CSKA Moscow
@@ -941,7 +1660,7 @@ LOCATION:Stade Olympique de la Pontaise\, Lausanne
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20100930-cska-moscow-sparta-praag-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20100930
 DTEND;VALUE=DATE:20101001
 SUMMARY:CSKA MOSCOW | ევროპა ლიგა | ტ2 | 🏟️ | Sp
@@ -952,7 +1671,7 @@ DESCRIPTION:დაწყება: 19:00 (Europe/Madrid) · უეფას
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20100930-cska-moscow-sparta-praag@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20100930T170000Z
 DTEND:20100930T184500Z
 SUMMARY:CSKA Moscow 3-0 Sparta Praag
@@ -961,7 +1680,7 @@ LOCATION:Arena Khimki\, Khimki
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20101021-palermo-cska-moscow-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20101021
 DTEND;VALUE=DATE:20101022
 SUMMARY:CSKA MOSCOW | ევროპა ლიგა | ტ3 | ✈️ | Pal
@@ -972,7 +1691,7 @@ DESCRIPTION:დაწყება: 21:05 (Europe/Madrid) · უეფას
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20101021-palermo-cska-moscow@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20101021T190500Z
 DTEND:20101021T205000Z
 SUMMARY:Palermo 0-3 CSKA Moscow
@@ -981,7 +1700,7 @@ LOCATION:Stadio Renzo Barbera\, Palermo
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20101104-cska-moscow-palermo-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20101104
 DTEND;VALUE=DATE:20101105
 SUMMARY:CSKA MOSCOW | ევროპა ლიგა | ტ4 | 🏟️ | Pa
@@ -992,7 +1711,7 @@ DESCRIPTION:დაწყება: 19:00 (Europe/Madrid) · უეფას
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20101104-cska-moscow-palermo@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20101104T180000Z
 DTEND:20101104T194500Z
 SUMMARY:CSKA Moscow 3-1 Palermo
@@ -1001,7 +1720,7 @@ LOCATION:Arena Khimki\, Khimki
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20101202-cska-moscow-lausanne-sport-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20101202
 DTEND;VALUE=DATE:20101203
 SUMMARY:CSKA MOSCOW | ევროპა ლიგა | ტ5 | 🏟️ | La
@@ -1012,7 +1731,7 @@ DESCRIPTION:დაწყება: 19:00 (Europe/Madrid) · უეფას
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20101202-cska-moscow-lausanne-sport@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20101202T180000Z
 DTEND:20101202T194500Z
 SUMMARY:CSKA Moscow 5-1 Lausanne-Sport
@@ -1021,7 +1740,7 @@ LOCATION:Arena Khimki\, Khimki
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20101215-sparta-praag-cska-moscow-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20101215
 DTEND;VALUE=DATE:20101216
 SUMMARY:CSKA MOSCOW | ევროპა ლიგა | ტ6 | ✈️ | Spa
@@ -1032,7 +1751,7 @@ DESCRIPTION:დაწყება: 19:00 (Europe/Madrid) · უეფას
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20101215-sparta-praag-cska-moscow@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20101215T180000Z
 DTEND:20101215T194500Z
 SUMMARY:Sparta Praag 1-1 CSKA Moscow
@@ -1041,7 +1760,7 @@ LOCATION:Generali Arena\, Prague
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20110217-paok-cska-moscow-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20110217
 DTEND;VALUE=DATE:20110218
 SUMMARY:CSKA MOSCOW | ევროპა ლიგა | 1/16 ფინა
@@ -1052,7 +1771,7 @@ DESCRIPTION:დაწყება: 21:05 (Europe/Madrid) · უეფას
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20110217-paok-cska-moscow@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20110217T200500Z
 DTEND:20110217T215000Z
 SUMMARY:PAOK 0-1 CSKA Moscow
@@ -1061,7 +1780,7 @@ LOCATION:Toumba Stadium\, Thessaloniki
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20110222-cska-moscow-paok-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20110222
 DTEND;VALUE=DATE:20110223
 SUMMARY:CSKA MOSCOW | ევროპა ლიგა | 1/16 ფინა
@@ -1072,7 +1791,7 @@ DESCRIPTION:დაწყება: 18:00 (Europe/Madrid) · უეფას
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20110222-cska-moscow-paok@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20110222T170000Z
 DTEND:20110222T184500Z
 SUMMARY:CSKA Moscow 1-1 PAOK
@@ -1081,7 +1800,7 @@ LOCATION:Luzhniki Stadium\, Moscow
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20110310-cska-moscow-fc-porto-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20110310
 DTEND;VALUE=DATE:20110311
 SUMMARY:CSKA MOSCOW | ევროპა ლიგა | 1/8 ფინალ
@@ -1092,7 +1811,7 @@ DESCRIPTION:დაწყება: 19:00 (Europe/Madrid) · უეფას
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20110310-cska-moscow-fc-porto@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20110310T180000Z
 DTEND:20110310T194500Z
 SUMMARY:CSKA Moscow 0-1 FC Porto
@@ -1101,7 +1820,7 @@ LOCATION:Luzhniki Stadium\, Moscow
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20110317-fc-porto-cska-moscow-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20110317
 DTEND;VALUE=DATE:20110318
 SUMMARY:CSKA MOSCOW | ევროპა ლიგა | 1/8 ფინალ
@@ -1112,7 +1831,7 @@ DESCRIPTION:დაწყება: 21:05 (Europe/Madrid) · უეფას
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20110317-fc-porto-cska-moscow@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20110317T200500Z
 DTEND:20110317T215000Z
 SUMMARY:FC Porto 2-1 CSKA Moscow
@@ -1121,7 +1840,7 @@ LOCATION:Estádio do Dragão\, Porto
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20110914-lille-cska-moscow-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20110914
 DTEND;VALUE=DATE:20110915
 SUMMARY:CSKA MOSCOW | ჩემპიონთა ლიგა | ტ1 | ✈
@@ -1132,7 +1851,7 @@ DESCRIPTION:დაწყება: 20:45 (Europe/Madrid) · უეფას
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20110914-lille-cska-moscow@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20110914T184500Z
 DTEND:20110914T203000Z
 SUMMARY:Lille 2-2 CSKA Moscow
@@ -1141,7 +1860,7 @@ LOCATION:Decathlon Arena – Stade Pierre-Mauroy\, Lille
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20110927-cska-moscow-inter-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20110927
 DTEND;VALUE=DATE:20110928
 SUMMARY:CSKA MOSCOW | ჩემპიონთა ლიგა | ტ2 | 
@@ -1151,7 +1870,7 @@ DESCRIPTION:დაწყება: 18:00 (Europe/Madrid) · უეფას
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20110927-cska-moscow-inter@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20110927T160000Z
 DTEND:20110927T174500Z
 SUMMARY:CSKA Moscow 2-3 Inter
@@ -1159,7 +1878,7 @@ DESCRIPTION:უეფას ჩემპიონთა ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20111018-cska-moscow-trabzonspor-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20111018
 DTEND;VALUE=DATE:20111019
 SUMMARY:CSKA MOSCOW | ჩემპიონთა ლიგა | ტ3 | 
@@ -1169,7 +1888,7 @@ DESCRIPTION:დაწყება: 18:00 (Europe/Madrid) · უეფას
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20111018-cska-moscow-trabzonspor@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20111018T160000Z
 DTEND:20111018T174500Z
 SUMMARY:CSKA Moscow 3-0 Trabzonspor
@@ -1177,7 +1896,7 @@ DESCRIPTION:უეფას ჩემპიონთა ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20111102-trabzonspor-cska-moscow-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20111102
 DTEND;VALUE=DATE:20111103
 SUMMARY:CSKA MOSCOW | ჩემპიონთა ლიგა | ტ4 | ✈
@@ -1187,7 +1906,7 @@ DESCRIPTION:დაწყება: 20:45 (Europe/Madrid) · უეფას
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20111102-trabzonspor-cska-moscow@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20111102T194500Z
 DTEND:20111102T213000Z
 SUMMARY:Trabzonspor 0-0 CSKA Moscow
@@ -1195,7 +1914,7 @@ DESCRIPTION:უეფას ჩემპიონთა ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20111122-cska-moscow-lille-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20111122
 DTEND;VALUE=DATE:20111123
 SUMMARY:CSKA MOSCOW | ჩემპიონთა ლიგა | ტ5 | 
@@ -1205,7 +1924,7 @@ DESCRIPTION:დაწყება: 18:00 (Europe/Madrid) · უეფას
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20111122-cska-moscow-lille@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20111122T170000Z
 DTEND:20111122T184500Z
 SUMMARY:CSKA Moscow 0-2 Lille
@@ -1213,7 +1932,7 @@ DESCRIPTION:უეფას ჩემპიონთა ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20111207-inter-cska-moscow-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20111207
 DTEND;VALUE=DATE:20111208
 SUMMARY:CSKA MOSCOW | ჩემპიონთა ლიგა | ტ6 | ✈
@@ -1224,7 +1943,7 @@ DESCRIPTION:დაწყება: 20:45 (Europe/Madrid) · უეფას
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20111207-inter-cska-moscow@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20111207T194500Z
 DTEND:20111207T213000Z
 SUMMARY:Inter 1-2 CSKA Moscow
@@ -1233,7 +1952,7 @@ LOCATION:Stadio Giuseppe Meazza\, Milan
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20120221-cska-moscow-real-madrid-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20120221
 DTEND;VALUE=DATE:20120222
 SUMMARY:CSKA MOSCOW | ჩემპიონთა ლიგა | 1/8 ფი
@@ -1243,7 +1962,7 @@ DESCRIPTION:დაწყება: 18:00 (Europe/Madrid) · უეფას
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20120221-cska-moscow-real-madrid@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20120221T170000Z
 DTEND:20120221T184500Z
 SUMMARY:CSKA Moscow 1-1 Real Madrid
@@ -1251,7 +1970,7 @@ DESCRIPTION:უეფას ჩემპიონთა ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20120314-real-madrid-cska-moscow-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20120314
 DTEND;VALUE=DATE:20120315
 SUMMARY:CSKA MOSCOW | ჩემპიონთა ლიგა | 1/8 ფი
@@ -1262,7 +1981,7 @@ DESCRIPTION:დაწყება: 20:45 (Europe/Madrid) · უეფას
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20120314-real-madrid-cska-moscow@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20120314T194500Z
 DTEND:20120314T213000Z
 SUMMARY:Real Madrid 4-1 CSKA Moscow
@@ -1271,7 +1990,7 @@ LOCATION:Santiago Bernabéu\, Madrid
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20130917-bayern-munchen-cska-moscow-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20130917
 DTEND;VALUE=DATE:20130918
 SUMMARY:CSKA MOSCOW | ჩემპიონთა ლიგა | ტ1 | ✈
@@ -1282,7 +2001,7 @@ DESCRIPTION:დაწყება: 20:45 (Europe/Madrid) · უეფას
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20130917-bayern-munchen-cska-moscow@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20130917T184500Z
 DTEND:20130917T203000Z
 SUMMARY:Bayern München 3-0 CSKA Moscow
@@ -1291,7 +2010,7 @@ LOCATION:Allianz Arena\, Munich
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20131002-cska-moscow-fc-viktoria-plzen-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20131002
 DTEND;VALUE=DATE:20131003
 SUMMARY:CSKA MOSCOW | ჩემპიონთა ლიგა | ტ2 | 
@@ -1301,7 +2020,7 @@ DESCRIPTION:დაწყება: 18:00 (Europe/Madrid) · უეფას
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20131002-cska-moscow-fc-viktoria-plzen@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20131002T160000Z
 DTEND:20131002T174500Z
 SUMMARY:CSKA Moscow 3-2 FC Viktoria Plzen
@@ -1309,7 +2028,7 @@ DESCRIPTION:უეფას ჩემპიონთა ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20131023-cska-moscow-manchester-city-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20131023
 DTEND;VALUE=DATE:20131024
 SUMMARY:CSKA MOSCOW | ჩემპიონთა ლიგა | ტ3 | 
@@ -1319,7 +2038,7 @@ DESCRIPTION:დაწყება: 18:00 (Europe/Madrid) · უეფას
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20131023-cska-moscow-manchester-city@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20131023T160000Z
 DTEND:20131023T174500Z
 SUMMARY:CSKA Moscow 1-2 Manchester City
@@ -1327,7 +2046,7 @@ DESCRIPTION:უეფას ჩემპიონთა ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20131105-manchester-city-cska-moscow-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20131105
 DTEND;VALUE=DATE:20131106
 SUMMARY:CSKA MOSCOW | ჩემპიონთა ლიგა | ტ4 | ✈
@@ -1338,7 +2057,7 @@ DESCRIPTION:დაწყება: 20:45 (Europe/Madrid) · უეფას
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20131105-manchester-city-cska-moscow@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20131105T194500Z
 DTEND:20131105T213000Z
 SUMMARY:Manchester City 5-2 CSKA Moscow
@@ -1347,7 +2066,7 @@ LOCATION:Etihad Stadium\, Manchester
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20131127-cska-moscow-bayern-munchen-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20131127
 DTEND;VALUE=DATE:20131128
 SUMMARY:CSKA MOSCOW | ჩემპიონთა ლიგა | ტ5 | 
@@ -1357,7 +2076,7 @@ DESCRIPTION:დაწყება: 18:00 (Europe/Madrid) · უეფას
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20131127-cska-moscow-bayern-munchen@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20131127T170000Z
 DTEND:20131127T184500Z
 SUMMARY:CSKA Moscow 1-3 Bayern München
@@ -1365,7 +2084,7 @@ DESCRIPTION:უეფას ჩემპიონთა ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20131210-fc-viktoria-plzen-cska-moscow-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20131210
 DTEND;VALUE=DATE:20131211
 SUMMARY:CSKA MOSCOW | ჩემპიონთა ლიგა | ტ6 | ✈
@@ -1375,7 +2094,7 @@ DESCRIPTION:დაწყება: 20:45 (Europe/Madrid) · უეფას
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20131210-fc-viktoria-plzen-cska-moscow@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20131210T194500Z
 DTEND:20131210T213000Z
 SUMMARY:FC Viktoria Plzen 2-1 CSKA Moscow
@@ -1383,7 +2102,7 @@ DESCRIPTION:უეფას ჩემპიონთა ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20140917-as-roma-cska-moscow-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20140917
 DTEND;VALUE=DATE:20140918
 SUMMARY:CSKA MOSCOW | ჩემპიონთა ლიგა | ტ1 | ✈
@@ -1394,7 +2113,7 @@ DESCRIPTION:დაწყება: 20:45 (Europe/Madrid) · უეფას
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20140917-as-roma-cska-moscow@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20140917T184500Z
 DTEND:20140917T203000Z
 SUMMARY:AS Roma 5-1 CSKA Moscow
@@ -1403,7 +2122,7 @@ LOCATION:Stadio Olimpico\, Rome
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20140930-cska-moscow-bayern-munchen-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20140930
 DTEND;VALUE=DATE:20141001
 SUMMARY:CSKA MOSCOW | ჩემპიონთა ლიგა | ტ2 | 
@@ -1413,7 +2132,7 @@ DESCRIPTION:დაწყება: 18:00 (Europe/Madrid) · უეფას
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20140930-cska-moscow-bayern-munchen@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20140930T160000Z
 DTEND:20140930T174500Z
 SUMMARY:CSKA Moscow 0-1 Bayern München
@@ -1421,7 +2140,7 @@ DESCRIPTION:უეფას ჩემპიონთა ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20141021-cska-moscow-manchester-city-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20141021
 DTEND;VALUE=DATE:20141022
 SUMMARY:CSKA MOSCOW | ჩემპიონთა ლიგა | ტ3 | 
@@ -1431,7 +2150,7 @@ DESCRIPTION:დაწყება: 18:00 (Europe/Madrid) · უეფას
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20141021-cska-moscow-manchester-city@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20141021T160000Z
 DTEND:20141021T174500Z
 SUMMARY:CSKA Moscow 2-2 Manchester City
@@ -1439,7 +2158,7 @@ DESCRIPTION:უეფას ჩემპიონთა ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20141105-manchester-city-cska-moscow-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20141105
 DTEND;VALUE=DATE:20141106
 SUMMARY:CSKA MOSCOW | ჩემპიონთა ლიგა | ტ4 | ✈
@@ -1450,7 +2169,7 @@ DESCRIPTION:დაწყება: 20:45 (Europe/Madrid) · უეფას
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20141105-manchester-city-cska-moscow@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20141105T194500Z
 DTEND:20141105T213000Z
 SUMMARY:Manchester City 1-2 CSKA Moscow
@@ -1459,7 +2178,7 @@ LOCATION:Etihad Stadium\, Manchester
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20141125-cska-moscow-as-roma-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20141125
 DTEND;VALUE=DATE:20141126
 SUMMARY:CSKA MOSCOW | ჩემპიონთა ლიგა | ტ5 | 
@@ -1469,7 +2188,7 @@ DESCRIPTION:დაწყება: 18:00 (Europe/Madrid) · უეფას
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20141125-cska-moscow-as-roma@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20141125T170000Z
 DTEND:20141125T184500Z
 SUMMARY:CSKA Moscow 1-1 AS Roma
@@ -1477,7 +2196,7 @@ DESCRIPTION:უეფას ჩემპიონთა ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20141210-bayern-munchen-cska-moscow-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20141210
 DTEND;VALUE=DATE:20141211
 SUMMARY:CSKA MOSCOW | ჩემპიონთა ლიგა | ტ6 | ✈
@@ -1488,7 +2207,7 @@ DESCRIPTION:დაწყება: 20:45 (Europe/Madrid) · უეფას
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20141210-bayern-munchen-cska-moscow@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20141210T194500Z
 DTEND:20141210T213000Z
 SUMMARY:Bayern München 3-0 CSKA Moscow
@@ -1497,7 +2216,7 @@ LOCATION:Allianz Arena\, Munich
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20150915-vfl-wolfsburg-cska-moscow-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20150915
 DTEND;VALUE=DATE:20150916
 SUMMARY:CSKA MOSCOW | ჩემპიონთა ლიგა | ტ1 | ✈
@@ -1507,7 +2226,7 @@ DESCRIPTION:დაწყება: 20:45 (Europe/Madrid) · უეფას
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20150915-vfl-wolfsburg-cska-moscow@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20150915T184500Z
 DTEND:20150915T203000Z
 SUMMARY:VfL Wolfsburg 1-0 CSKA Moscow
@@ -1515,7 +2234,7 @@ DESCRIPTION:უეფას ჩემპიონთა ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20150930-cska-moscow-psv-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20150930
 DTEND;VALUE=DATE:20151001
 SUMMARY:CSKA MOSCOW | ჩემპიონთა ლიგა | ტ2 | 
@@ -1525,7 +2244,7 @@ DESCRIPTION:დაწყება: 20:45 (Europe/Madrid) · უეფას
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20150930-cska-moscow-psv@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20150930T184500Z
 DTEND:20150930T203000Z
 SUMMARY:CSKA Moscow 3-2 PSV
@@ -1533,7 +2252,7 @@ DESCRIPTION:უეფას ჩემპიონთა ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20151021-cska-moscow-manchester-united-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20151021
 DTEND;VALUE=DATE:20151022
 SUMMARY:CSKA MOSCOW | ჩემპიონთა ლიგა | ტ3 | 
@@ -1543,7 +2262,7 @@ DESCRIPTION:დაწყება: 20:45 (Europe/Madrid) · უეფას
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20151021-cska-moscow-manchester-united@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20151021T184500Z
 DTEND:20151021T203000Z
 SUMMARY:CSKA Moscow 1-1 Manchester United
@@ -1551,7 +2270,7 @@ DESCRIPTION:უეფას ჩემპიონთა ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20151103-manchester-united-cska-moscow-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20151103
 DTEND;VALUE=DATE:20151104
 SUMMARY:CSKA MOSCOW | ჩემპიონთა ლიგა | ტ4 | ✈
@@ -1562,7 +2281,7 @@ DESCRIPTION:დაწყება: 20:45 (Europe/Madrid) · უეფას
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20151103-manchester-united-cska-moscow@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20151103T194500Z
 DTEND:20151103T213000Z
 SUMMARY:Manchester United 1-0 CSKA Moscow
@@ -1571,7 +2290,7 @@ LOCATION:Old Trafford\, Trafford
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20151125-cska-moscow-vfl-wolfsburg-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20151125
 DTEND;VALUE=DATE:20151126
 SUMMARY:CSKA MOSCOW | ჩემპიონთა ლიგა | ტ5 | 
@@ -1581,7 +2300,7 @@ DESCRIPTION:დაწყება: 18:00 (Europe/Madrid) · უეფას
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20151125-cska-moscow-vfl-wolfsburg@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20151125T170000Z
 DTEND:20151125T184500Z
 SUMMARY:CSKA Moscow 0-2 VfL Wolfsburg
@@ -1589,7 +2308,7 @@ DESCRIPTION:უეფას ჩემპიონთა ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20151208-psv-cska-moscow-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20151208
 DTEND;VALUE=DATE:20151209
 SUMMARY:CSKA MOSCOW | ჩემპიონთა ლიგა | ტ6 | ✈
@@ -1600,7 +2319,7 @@ DESCRIPTION:დაწყება: 20:45 (Europe/Madrid) · უეფას
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20151208-psv-cska-moscow@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20151208T194500Z
 DTEND:20151208T213000Z
 SUMMARY:PSV 2-1 CSKA Moscow
@@ -1609,7 +2328,7 @@ LOCATION:Philips Stadion\, Eindhoven
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20160914-bayer-leverkusen-cska-moscow-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20160914
 DTEND;VALUE=DATE:20160915
 SUMMARY:CSKA MOSCOW | ჩემპიონთა ლიგა | ტ1 | ✈
@@ -1619,7 +2338,7 @@ DESCRIPTION:დაწყება: 20:45 (Europe/Madrid) · უეფას
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20160914-bayer-leverkusen-cska-moscow@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20160914T184500Z
 DTEND:20160914T203000Z
 SUMMARY:Bayer Leverkusen 2-2 CSKA Moscow
@@ -1627,7 +2346,7 @@ DESCRIPTION:უეფას ჩემპიონთა ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20160927-cska-moscow-tottenham-hotspur-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20160927
 DTEND;VALUE=DATE:20160928
 SUMMARY:CSKA MOSCOW | ჩემპიონთა ლიგა | ტ2 | 
@@ -1637,7 +2356,7 @@ DESCRIPTION:დაწყება: 20:45 (Europe/Madrid) · უეფას
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20160927-cska-moscow-tottenham-hotspur@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20160927T184500Z
 DTEND:20160927T203000Z
 SUMMARY:CSKA Moscow 0-1 Tottenham Hotspur
@@ -1645,7 +2364,7 @@ DESCRIPTION:უეფას ჩემპიონთა ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20161018-cska-moscow-as-monaco-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20161018
 DTEND;VALUE=DATE:20161019
 SUMMARY:CSKA MOSCOW | ჩემპიონთა ლიგა | ტ3 | 
@@ -1655,7 +2374,7 @@ DESCRIPTION:დაწყება: 20:45 (Europe/Madrid) · უეფას
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20161018-cska-moscow-as-monaco@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20161018T184500Z
 DTEND:20161018T203000Z
 SUMMARY:CSKA Moscow 1-1 AS Monaco
@@ -1663,7 +2382,7 @@ DESCRIPTION:უეფას ჩემპიონთა ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20161102-as-monaco-cska-moscow-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20161102
 DTEND;VALUE=DATE:20161103
 SUMMARY:CSKA MOSCOW | ჩემპიონთა ლიგა | ტ4 | ✈
@@ -1673,7 +2392,7 @@ DESCRIPTION:დაწყება: 20:45 (Europe/Madrid) · უეფას
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20161102-as-monaco-cska-moscow@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20161102T194500Z
 DTEND:20161102T213000Z
 SUMMARY:AS Monaco 3-0 CSKA Moscow
@@ -1681,7 +2400,7 @@ DESCRIPTION:უეფას ჩემპიონთა ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20161122-cska-moscow-bayer-leverkusen-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20161122
 DTEND;VALUE=DATE:20161123
 SUMMARY:CSKA MOSCOW | ჩემპიონთა ლიგა | ტ5 | 
@@ -1691,7 +2410,7 @@ DESCRIPTION:დაწყება: 18:00 (Europe/Madrid) · უეფას
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20161122-cska-moscow-bayer-leverkusen@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20161122T170000Z
 DTEND:20161122T184500Z
 SUMMARY:CSKA Moscow 1-1 Bayer Leverkusen
@@ -1699,7 +2418,7 @@ DESCRIPTION:უეფას ჩემპიონთა ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20161207-tottenham-hotspur-cska-moscow-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20161207
 DTEND;VALUE=DATE:20161208
 SUMMARY:CSKA MOSCOW | ჩემპიონთა ლიგა | ტ6 | ✈
@@ -1709,7 +2428,7 @@ DESCRIPTION:დაწყება: 20:45 (Europe/Madrid) · უეფას
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20161207-tottenham-hotspur-cska-moscow@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20161207T194500Z
 DTEND:20161207T213000Z
 SUMMARY:Tottenham Hotspur 3-1 CSKA Moscow
@@ -1717,7 +2436,7 @@ DESCRIPTION:უეფას ჩემპიონთა ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20170912-benfica-cska-moscow-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20170912
 DTEND;VALUE=DATE:20170913
 SUMMARY:CSKA MOSCOW | ჩემპიონთა ლიგა | ტ1 | ✈
@@ -1727,7 +2446,7 @@ DESCRIPTION:დაწყება: 20:45 (Europe/Madrid) · უეფას
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20170912-benfica-cska-moscow@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20170912T184500Z
 DTEND:20170912T203000Z
 SUMMARY:Benfica 1-2 CSKA Moscow
@@ -1735,7 +2454,7 @@ DESCRIPTION:უეფას ჩემპიონთა ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20170927-cska-moscow-manchester-united-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20170927
 DTEND;VALUE=DATE:20170928
 SUMMARY:CSKA MOSCOW | ჩემპიონთა ლიგა | ტ2 | 
@@ -1745,7 +2464,7 @@ DESCRIPTION:დაწყება: 20:45 (Europe/Madrid) · უეფას
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20170927-cska-moscow-manchester-united@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20170927T184500Z
 DTEND:20170927T203000Z
 SUMMARY:CSKA Moscow 1-4 Manchester United
@@ -1753,7 +2472,7 @@ DESCRIPTION:უეფას ჩემპიონთა ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20171018-cska-moscow-fc-basel-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20171018
 DTEND;VALUE=DATE:20171019
 SUMMARY:CSKA MOSCOW | ჩემპიონთა ლიგა | ტ3 | 
@@ -1763,7 +2482,7 @@ DESCRIPTION:დაწყება: 20:45 (Europe/Madrid) · უეფას
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20171018-cska-moscow-fc-basel@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20171018T184500Z
 DTEND:20171018T203000Z
 SUMMARY:CSKA Moscow 0-2 FC Basel
@@ -1771,7 +2490,7 @@ DESCRIPTION:უეფას ჩემპიონთა ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20171031-fc-basel-cska-moscow-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20171031
 DTEND;VALUE=DATE:20171101
 SUMMARY:CSKA MOSCOW | ჩემპიონთა ლიგა | ტ4 | ✈
@@ -1781,7 +2500,7 @@ DESCRIPTION:დაწყება: 20:45 (Europe/Madrid) · უეფას
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20171031-fc-basel-cska-moscow@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20171031T194500Z
 DTEND:20171031T213000Z
 SUMMARY:FC Basel 1-2 CSKA Moscow
@@ -1789,7 +2508,7 @@ DESCRIPTION:უეფას ჩემპიონთა ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20171122-cska-moscow-benfica-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20171122
 DTEND;VALUE=DATE:20171123
 SUMMARY:CSKA MOSCOW | ჩემპიონთა ლიგა | ტ5 | 
@@ -1799,7 +2518,7 @@ DESCRIPTION:დაწყება: 18:00 (Europe/Madrid) · უეფას
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20171122-cska-moscow-benfica@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20171122T170000Z
 DTEND:20171122T184500Z
 SUMMARY:CSKA Moscow 2-0 Benfica
@@ -1807,7 +2526,7 @@ DESCRIPTION:უეფას ჩემპიონთა ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20171205-manchester-united-cska-moscow-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20171205
 DTEND;VALUE=DATE:20171206
 SUMMARY:CSKA MOSCOW | ჩემპიონთა ლიგა | ტ6 | ✈
@@ -1818,7 +2537,7 @@ DESCRIPTION:დაწყება: 20:45 (Europe/Madrid) · უეფას
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20171205-manchester-united-cska-moscow@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20171205T194500Z
 DTEND:20171205T213000Z
 SUMMARY:Manchester United 2-1 CSKA Moscow
@@ -1827,7 +2546,7 @@ LOCATION:Old Trafford\, Trafford
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20180213-red-star-belgrade-cska-moscow-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20180213
 DTEND;VALUE=DATE:20180214
 SUMMARY:CSKA MOSCOW | ევროპა ლიგა | 1/16 ფინა
@@ -1838,7 +2557,7 @@ DESCRIPTION:დაწყება: 18:00 (Europe/Madrid) · უეფას
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20180213-red-star-belgrade-cska-moscow@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20180213T170000Z
 DTEND:20180213T184500Z
 SUMMARY:Red Star Belgrade 0-0 CSKA Moscow
@@ -1847,7 +2566,7 @@ LOCATION:Red Star Stadium\, Belgrade
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20180221-cska-moscow-red-star-belgrade-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20180221
 DTEND;VALUE=DATE:20180222
 SUMMARY:CSKA MOSCOW | ევროპა ლიგა | 1/16 ფინა
@@ -1858,7 +2577,7 @@ DESCRIPTION:დაწყება: 18:00 (Europe/Madrid) · უეფას
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20180221-cska-moscow-red-star-belgrade@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20180221T170000Z
 DTEND:20180221T184500Z
 SUMMARY:CSKA Moscow 1-0 Red Star Belgrade
@@ -1867,7 +2586,7 @@ LOCATION:VEB Arena\, Moscow
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20180308-cska-moscow-olympique-lyonnais-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20180308
 DTEND;VALUE=DATE:20180309
 SUMMARY:CSKA MOSCOW | ევროპა ლიგა | 1/8 ფინალ
@@ -1878,7 +2597,7 @@ DESCRIPTION:დაწყება: 19:00 (Europe/Madrid) · უეფას
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20180308-cska-moscow-olympique-lyonnais@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20180308T180000Z
 DTEND:20180308T194500Z
 SUMMARY:CSKA Moscow 0-1 Olympique Lyonnais
@@ -1887,7 +2606,7 @@ LOCATION:VEB Arena\, Moscow
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20180315-olympique-lyonnais-cska-moscow-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20180315
 DTEND;VALUE=DATE:20180316
 SUMMARY:CSKA MOSCOW | ევროპა ლიგა | 1/8 ფინალ
@@ -1898,7 +2617,7 @@ DESCRIPTION:დაწყება: 21:05 (Europe/Madrid) · უეფას
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20180315-olympique-lyonnais-cska-moscow@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20180315T200500Z
 DTEND:20180315T215000Z
 SUMMARY:Olympique Lyonnais 2-3 CSKA Moscow
@@ -1907,7 +2626,7 @@ LOCATION:Parc Olympique Lyonnais\, Décines-Charpieu
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20180405-arsenal-cska-moscow-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20180405
 DTEND;VALUE=DATE:20180406
 SUMMARY:CSKA MOSCOW | ევროპა ლიგა | მეოთხე
@@ -1918,7 +2637,7 @@ DESCRIPTION:დაწყება: 21:05 (Europe/Madrid) · უეფას
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20180405-arsenal-cska-moscow@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20180405T190500Z
 DTEND:20180405T205000Z
 SUMMARY:Arsenal 4-1 CSKA Moscow
@@ -1927,7 +2646,7 @@ LOCATION:Emirates Stadium\, London
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20180412-cska-moscow-arsenal-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20180412
 DTEND;VALUE=DATE:20180413
 SUMMARY:CSKA MOSCOW | ევროპა ლიგა | მეოთხე
@@ -1938,7 +2657,7 @@ DESCRIPTION:დაწყება: 21:05 (Europe/Madrid) · უეფას
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20180412-cska-moscow-arsenal@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20180412T190500Z
 DTEND:20180412T205000Z
 SUMMARY:CSKA Moscow 2-2 Arsenal
@@ -1947,7 +2666,7 @@ LOCATION:VEB Arena\, Moscow
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20180919-fc-viktoria-plzen-cska-moscow-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20180919
 DTEND;VALUE=DATE:20180920
 SUMMARY:CSKA MOSCOW | ჩემპიონთა ლიგა | ტ1 | ✈
@@ -1957,7 +2676,7 @@ DESCRIPTION:დაწყება: 21:00 (Europe/Madrid) · უეფას
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20180919-fc-viktoria-plzen-cska-moscow@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20180919T190000Z
 DTEND:20180919T204500Z
 SUMMARY:FC Viktoria Plzen 2-2 CSKA Moscow
@@ -1965,7 +2684,7 @@ DESCRIPTION:უეფას ჩემპიონთა ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20181002-cska-moscow-real-madrid-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20181002
 DTEND;VALUE=DATE:20181003
 SUMMARY:CSKA MOSCOW | ჩემპიონთა ლიგა | ტ2 | 
@@ -1975,7 +2694,7 @@ DESCRIPTION:დაწყება: 21:00 (Europe/Madrid) · უეფას
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20181002-cska-moscow-real-madrid@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20181002T190000Z
 DTEND:20181002T204500Z
 SUMMARY:CSKA Moscow 1-0 Real Madrid
@@ -1983,7 +2702,7 @@ DESCRIPTION:უეფას ჩემპიონთა ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20181023-as-roma-cska-moscow-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20181023
 DTEND;VALUE=DATE:20181024
 SUMMARY:CSKA MOSCOW | ჩემპიონთა ლიგა | ტ3 | ✈
@@ -1994,7 +2713,7 @@ DESCRIPTION:დაწყება: 21:00 (Europe/Madrid) · უეფას
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20181023-as-roma-cska-moscow@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20181023T190000Z
 DTEND:20181023T204500Z
 SUMMARY:AS Roma 3-0 CSKA Moscow
@@ -2003,7 +2722,7 @@ LOCATION:Stadio Olimpico\, Rome
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20181107-cska-moscow-as-roma-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20181107
 DTEND;VALUE=DATE:20181108
 SUMMARY:CSKA MOSCOW | ჩემპიონთა ლიგა | ტ4 | 
@@ -2013,7 +2732,7 @@ DESCRIPTION:დაწყება: 18:55 (Europe/Madrid) · უეფას
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20181107-cska-moscow-as-roma@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20181107T175500Z
 DTEND:20181107T194000Z
 SUMMARY:CSKA Moscow 1-2 AS Roma
@@ -2021,7 +2740,7 @@ DESCRIPTION:უეფას ჩემპიონთა ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20181127-cska-moscow-fc-viktoria-plzen-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20181127
 DTEND;VALUE=DATE:20181128
 SUMMARY:CSKA MOSCOW | ჩემპიონთა ლიგა | ტ5 | 
@@ -2031,7 +2750,7 @@ DESCRIPTION:დაწყება: 18:55 (Europe/Madrid) · უეფას
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20181127-cska-moscow-fc-viktoria-plzen@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20181127T175500Z
 DTEND:20181127T194000Z
 SUMMARY:CSKA Moscow 1-2 FC Viktoria Plzen
@@ -2039,7 +2758,7 @@ DESCRIPTION:უეფას ჩემპიონთა ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20181212-real-madrid-cska-moscow-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20181212
 DTEND;VALUE=DATE:20181213
 SUMMARY:CSKA MOSCOW | ჩემპიონთა ლიგა | ტ6 | ✈
@@ -2050,7 +2769,7 @@ DESCRIPTION:დაწყება: 18:55 (Europe/Madrid) · უეფას
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20181212-real-madrid-cska-moscow@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20181212T175500Z
 DTEND:20181212T194000Z
 SUMMARY:Real Madrid 0-3 CSKA Moscow
@@ -2059,7 +2778,7 @@ LOCATION:Santiago Bernabéu\, Madrid
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20190919-ludogorets-razgrad-cska-moscow-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20190919
 DTEND;VALUE=DATE:20190920
 SUMMARY:CSKA MOSCOW | ევროპა ლიგა | ტ1 | ✈️ | Lud
@@ -2070,7 +2789,7 @@ DESCRIPTION:დაწყება: 20:00 (Europe/Madrid) · უეფას
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20190919-ludogorets-razgrad-cska-moscow@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20190919T180000Z
 DTEND:20190919T194500Z
 SUMMARY:Ludogorets Razgrad 5-1 CSKA Moscow
@@ -2079,7 +2798,7 @@ LOCATION:Ludogorets Arena\, Razgrad
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20191003-cska-moscow-espanyol-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20191003
 DTEND;VALUE=DATE:20191004
 SUMMARY:CSKA MOSCOW | ევროპა ლიგა | ტ2 | 🏟️ | Es
@@ -2090,7 +2809,7 @@ DESCRIPTION:დაწყება: 17:55 (Europe/Madrid) · უეფას
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20191003-cska-moscow-espanyol@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20191003T155500Z
 DTEND:20191003T174000Z
 SUMMARY:CSKA Moscow 0-2 Espanyol
@@ -2099,7 +2818,7 @@ LOCATION:VEB Arena\, Moscow
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20191024-cska-moscow-ferencvarosi-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20191024
 DTEND;VALUE=DATE:20191025
 SUMMARY:CSKA MOSCOW | ევროპა ლიგა | ტ3 | 🏟️ | Fe
@@ -2110,7 +2829,7 @@ DESCRIPTION:დაწყება: 17:55 (Europe/Madrid) · უეფას
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20191024-cska-moscow-ferencvarosi@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20191024T155500Z
 DTEND:20191024T174000Z
 SUMMARY:CSKA Moscow 0-1 Ferencvarosi
@@ -2119,7 +2838,7 @@ LOCATION:VEB Arena\, Moscow
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20191107-ferencvarosi-cska-moscow-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20191107
 DTEND;VALUE=DATE:20191108
 SUMMARY:CSKA MOSCOW | ევროპა ლიგა | ტ4 | ✈️ | Fer
@@ -2130,7 +2849,7 @@ DESCRIPTION:დაწყება: 21:00 (Europe/Madrid) · უეფას
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20191107-ferencvarosi-cska-moscow@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20191107T200000Z
 DTEND:20191107T214500Z
 SUMMARY:Ferencvarosi 0-0 CSKA Moscow
@@ -2139,7 +2858,7 @@ LOCATION:Groupama Arena\, Budapest
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20191128-cska-moscow-ludogorets-razgrad-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20191128
 DTEND;VALUE=DATE:20191129
 SUMMARY:CSKA MOSCOW | ევროპა ლიგა | ტ5 | 🏟️ | Lu
@@ -2150,7 +2869,7 @@ DESCRIPTION:დაწყება: 16:55 (Europe/Madrid) · უეფას
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20191128-cska-moscow-ludogorets-razgrad@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20191128T155500Z
 DTEND:20191128T174000Z
 SUMMARY:CSKA Moscow 1-1 Ludogorets Razgrad
@@ -2159,7 +2878,7 @@ LOCATION:VEB Arena\, Moscow
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20191212-espanyol-cska-moscow-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20191212
 DTEND;VALUE=DATE:20191213
 SUMMARY:CSKA MOSCOW | ევროპა ლიგა | ტ6 | ✈️ | Esp
@@ -2170,7 +2889,7 @@ DESCRIPTION:დაწყება: 21:00 (Europe/Madrid) · უეფას
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20191212-espanyol-cska-moscow@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20191212T200000Z
 DTEND:20191212T214500Z
 SUMMARY:Espanyol 0-1 CSKA Moscow
@@ -2179,7 +2898,7 @@ LOCATION:RCDE Stadium\, Cornellà de Llobregat
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20201022-wolfsberger-ac-cska-moscow-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20201022
 DTEND;VALUE=DATE:20201023
 SUMMARY:CSKA MOSCOW | ევროპა ლიგა | ტ1 | ✈️ | Wol
@@ -2189,7 +2908,7 @@ DESCRIPTION:დაწყება: 21:00 (Europe/Madrid) · უეფას
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20201022-wolfsberger-ac-cska-moscow@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20201022T190000Z
 DTEND:20201022T204500Z
 SUMMARY:Wolfsberger AC 1-1 CSKA Moscow
@@ -2197,7 +2916,7 @@ DESCRIPTION:უეფას ევროპა ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20201029-cska-moscow-dinamo-zagreb-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20201029
 DTEND;VALUE=DATE:20201030
 SUMMARY:CSKA MOSCOW | ევროპა ლიგა | ტ2 | 🏟️ | Di
@@ -2207,7 +2926,7 @@ DESCRIPTION:დაწყება: 18:55 (Europe/Madrid) · უეფას
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20201029-cska-moscow-dinamo-zagreb@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20201029T175500Z
 DTEND:20201029T194000Z
 SUMMARY:CSKA Moscow 0-0 Dinamo Zagreb
@@ -2215,7 +2934,7 @@ DESCRIPTION:უეფას ევროპა ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20201105-feyenoord-cska-moscow-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20201105
 DTEND;VALUE=DATE:20201106
 SUMMARY:CSKA MOSCOW | ევროპა ლიგა | ტ3 | ✈️ | Fey
@@ -2225,7 +2944,7 @@ DESCRIPTION:დაწყება: 21:00 (Europe/Madrid) · უეფას
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20201105-feyenoord-cska-moscow@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20201105T200000Z
 DTEND:20201105T214500Z
 SUMMARY:Feyenoord 3-1 CSKA Moscow
@@ -2233,7 +2952,7 @@ DESCRIPTION:უეფას ევროპა ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20201126-cska-moscow-feyenoord-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20201126
 DTEND;VALUE=DATE:20201127
 SUMMARY:CSKA MOSCOW | ევროპა ლიგა | ტ4 | 🏟️ | Fe
@@ -2243,7 +2962,7 @@ DESCRIPTION:დაწყება: 18:55 (Europe/Madrid) · უეფას
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20201126-cska-moscow-feyenoord@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20201126T175500Z
 DTEND:20201126T194000Z
 SUMMARY:CSKA Moscow 0-0 Feyenoord
@@ -2251,7 +2970,7 @@ DESCRIPTION:უეფას ევროპა ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20201203-cska-moscow-wolfsberger-ac-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20201203
 DTEND;VALUE=DATE:20201204
 SUMMARY:CSKA MOSCOW | ევროპა ლიგა | ტ5 | 🏟️ | Wo
@@ -2261,7 +2980,7 @@ DESCRIPTION:დაწყება: 18:55 (Europe/Madrid) · უეფას
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20201203-cska-moscow-wolfsberger-ac@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20201203T175500Z
 DTEND:20201203T194000Z
 SUMMARY:CSKA Moscow 0-1 Wolfsberger AC
@@ -2269,7 +2988,7 @@ DESCRIPTION:უეფას ევროპა ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20201210-dinamo-zagreb-cska-moscow-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20201210
 DTEND;VALUE=DATE:20201211
 SUMMARY:CSKA MOSCOW | ევროპა ლიგა | ტ6 | ✈️ | Din
@@ -2280,7 +2999,7 @@ DESCRIPTION:დაწყება: 21:00 (Europe/Madrid) · უეფას
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20201210-dinamo-zagreb-cska-moscow@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20201210T200000Z
 DTEND:20201210T214500Z
 SUMMARY:Dinamo Zagreb 3-1 CSKA Moscow

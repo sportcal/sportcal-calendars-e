@@ -4,12 +4,12 @@ PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Avenir Beggen · Totes les competicions
-X-WR-CALDESC:Totes les competicions: Champions\, Cup Winners' Cup\, Luxembo
- urg Cup.
-X-SPORTCAL-COMBINED:champions,cupwinnerscup,luxembourgcup
+X-WR-CALDESC:Totes les competicions: Champions\, Cup Winners' Cup\, Europa 
+ League\, Luxembourg Cup.
+X-SPORTCAL-COMBINED:champions,cupwinnerscup,europa,luxembourgcup
 BEGIN:VEVENT
 UID:champions-19690910-ac-milan-avenir-beggen-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19690910
 DTEND;VALUE=DATE:19690911
 SUMMARY:AVENIR BEGGEN | Çempionlar Liqası | Birinci mərhələ | ✈️ |
@@ -18,7 +18,7 @@ DESCRIPTION:UEFA Çempionlar Liqası\nStadion: San Siro\, Milan
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19690910-ac-milan-avenir-beggen@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19690910
 DTEND;VALUE=DATE:19690911
 SUMMARY:AC Milan 5-0 Avenir Beggen
@@ -27,7 +27,7 @@ LOCATION:San Siro\, Milan
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19690924-avenir-beggen-ac-milan-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19690924
 DTEND;VALUE=DATE:19690925
 SUMMARY:AVENIR BEGGEN | Çempionlar Liqası | Birinci mərhələ | 🏟️ 
@@ -37,7 +37,7 @@ DESCRIPTION:UEFA Çempionlar Liqası\nStadion: Municipal Stadium\, Luxembou
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19690924-avenir-beggen-ac-milan@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19690924
 DTEND;VALUE=DATE:19690925
 SUMMARY:Avenir Beggen 0-3 AC Milan
@@ -45,8 +45,44 @@ DESCRIPTION:UEFA Çempionlar Liqası
 LOCATION:Municipal Stadium\, Luxembourg
 END:VEVENT
 BEGIN:VEVENT
+UID:europa-19750917-fc-porto-avenir-beggen-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19750917
+DTEND;VALUE=DATE:19750918
+SUMMARY:AVENIR BEGGEN | Avropa Liqası | Birinci mərhələ | ✈️ | FC P
+ orto 🇵🇹
+DESCRIPTION:UEFA Avropa Liqası\nStadion: Estádio das Antas\, Porto
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19750917-fc-porto-avenir-beggen@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19750917
+DTEND;VALUE=DATE:19750918
+SUMMARY:FC Porto 7-0 Avenir Beggen
+DESCRIPTION:UEFA Avropa Liqası
+LOCATION:Estádio das Antas\, Porto
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19751001-avenir-beggen-fc-porto-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19751001
+DTEND;VALUE=DATE:19751002
+SUMMARY:AVENIR BEGGEN | Avropa Liqası | Birinci mərhələ | 🏟️ | FC 
+ Porto 🇵🇹
+DESCRIPTION:UEFA Avropa Liqası\nStadion: Stade Municipal\, Luxembourg City
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19751001-avenir-beggen-fc-porto@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19751001
+DTEND;VALUE=DATE:19751002
+SUMMARY:Avenir Beggen 0-3 FC Porto
+DESCRIPTION:UEFA Avropa Liqası
+LOCATION:Stade Municipal\, Luxembourg City
+END:VEVENT
+BEGIN:VEVENT
 UID:champions-19820915-avenir-beggen-rapid-wien-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19820915
 DTEND;VALUE=DATE:19820916
 SUMMARY:AVENIR BEGGEN | Çempionlar Liqası | Birinci mərhələ | 🏟️ 
@@ -56,7 +92,7 @@ DESCRIPTION:UEFA Çempionlar Liqası\nStadion: Stade Josy Barthel\, Luxembo
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19820915-avenir-beggen-rapid-wien@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19820915
 DTEND;VALUE=DATE:19820916
 SUMMARY:Avenir Beggen 0-5 Rapid Wien
@@ -65,7 +101,7 @@ LOCATION:Stade Josy Barthel\, Luxembourg City
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19820929-rapid-wien-avenir-beggen-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19820929
 DTEND;VALUE=DATE:19820930
 SUMMARY:AVENIR BEGGEN | Çempionlar Liqası | Birinci mərhələ | ✈️ |
@@ -75,7 +111,7 @@ DESCRIPTION:UEFA Çempionlar Liqası\nStadion: Gerhard-Hanappi-Stadion\, Vi
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19820929-rapid-wien-avenir-beggen@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19820929
 DTEND;VALUE=DATE:19820930
 SUMMARY:Rapid Wien 8-0 Avenir Beggen
@@ -84,7 +120,7 @@ LOCATION:Gerhard-Hanappi-Stadion\, Vienna
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19840919-avenir-beggen-ifk-goteborg-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19840919
 DTEND;VALUE=DATE:19840920
 SUMMARY:AVENIR BEGGEN | Çempionlar Liqası | Birinci mərhələ | 🏟️ 
@@ -94,7 +130,7 @@ DESCRIPTION:Başlanğıc: 19:30 (Europe/Madrid) · UEFA Çempionlar Liqası
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19840919-avenir-beggen-ifk-goteborg@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:19840919T173000Z
 DTEND:19840919T191500Z
 SUMMARY:Avenir Beggen 0-8 IFK Göteborg
@@ -103,7 +139,7 @@ LOCATION:Stade de Beggen\, Luxembourg City
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19841003-ifk-goteborg-avenir-beggen-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19841003
 DTEND;VALUE=DATE:19841004
 SUMMARY:AVENIR BEGGEN | Çempionlar Liqası | Birinci mərhələ | ✈️ |
@@ -113,7 +149,7 @@ DESCRIPTION:Başlanğıc: 18:00 (Europe/Madrid) · UEFA Çempionlar Liqası
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19841003-ifk-goteborg-avenir-beggen@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:19841003T170000Z
 DTEND:19841003T184500Z
 SUMMARY:IFK Göteborg 9-0 Avenir Beggen
@@ -121,8 +157,44 @@ DESCRIPTION:UEFA Çempionlar Liqası
 LOCATION:Ullevi\, Gothenburg
 END:VEVENT
 BEGIN:VEVENT
+UID:europa-19850911-avenir-beggen-psv-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19850911
+DTEND;VALUE=DATE:19850912
+SUMMARY:AVENIR BEGGEN | Avropa Liqası | Birinci mərhələ | 🏟️ | PSV
+  🇳🇱
+DESCRIPTION:UEFA Avropa Liqası\nStadion: Stade rue Henri Dunant\, Beggen
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19850911-avenir-beggen-psv@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19850911
+DTEND;VALUE=DATE:19850912
+SUMMARY:Avenir Beggen 0-2 PSV
+DESCRIPTION:UEFA Avropa Liqası
+LOCATION:Stade rue Henri Dunant\, Beggen
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19851002-psv-avenir-beggen-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19851002
+DTEND;VALUE=DATE:19851003
+SUMMARY:AVENIR BEGGEN | Avropa Liqası | Birinci mərhələ | ✈️ | PSV 
+ 🇳🇱
+DESCRIPTION:UEFA Avropa Liqası\nStadion: Philips Stadion\, Eindhoven
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19851002-psv-avenir-beggen@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19851002
+DTEND;VALUE=DATE:19851003
+SUMMARY:PSV 4-0 Avenir Beggen
+DESCRIPTION:UEFA Avropa Liqası
+LOCATION:Philips Stadion\, Eindhoven
+END:VEVENT
+BEGIN:VEVENT
 UID:champions-19860917-avenir-beggen-austria-wien-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19860917
 DTEND;VALUE=DATE:19860918
 SUMMARY:AVENIR BEGGEN | Çempionlar Liqası | Birinci mərhələ | 🏟️ 
@@ -132,7 +204,7 @@ DESCRIPTION:Başlanğıc: 18:30 (Europe/Madrid) · UEFA Çempionlar Liqası
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19860917-avenir-beggen-austria-wien@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:19860917T163000Z
 DTEND:19860917T181500Z
 SUMMARY:Avenir Beggen 0-3 Austria Wien
@@ -141,7 +213,7 @@ LOCATION:Stade rue Henri Dunant\, Beggen
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19861001-austria-wien-avenir-beggen-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19861001
 DTEND;VALUE=DATE:19861002
 SUMMARY:AVENIR BEGGEN | Çempionlar Liqası | Birinci mərhələ | ✈️ |
@@ -151,7 +223,7 @@ DESCRIPTION:Başlanğıc: 17:00 (Europe/Madrid) · UEFA Çempionlar Liqası
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19861001-austria-wien-avenir-beggen@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:19861001T160000Z
 DTEND:19861001T174500Z
 SUMMARY:Austria Wien 3-0 Avenir Beggen
@@ -160,7 +232,7 @@ LOCATION:Stadion Lehen\, Salzburg
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19870915-avenir-beggen-hamburger-sv-dia@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19870915
 DTEND;VALUE=DATE:19870916
 SUMMARY:AVENIR BEGGEN | Cup Winners' Cup | Birinci mərhələ | 🏟️ | H
@@ -170,7 +242,7 @@ DESCRIPTION:European Cup Winners' Cup\nStadion: Stade rue Henri Dunant\, Lu
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19870915-avenir-beggen-hamburger-sv@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19870915
 DTEND;VALUE=DATE:19870916
 SUMMARY:Avenir Beggen 0-5 Hamburger SV
@@ -179,7 +251,7 @@ LOCATION:Stade rue Henri Dunant\, Luxembourg
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19870930-hamburger-sv-avenir-beggen-dia@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19870930
 DTEND;VALUE=DATE:19871001
 SUMMARY:AVENIR BEGGEN | Cup Winners' Cup | Birinci mərhələ | ✈️ | Ha
@@ -188,7 +260,7 @@ DESCRIPTION:European Cup Winners' Cup\nStadion: Volksparkstadion\, Hamburg
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19870930-hamburger-sv-avenir-beggen@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19870930
 DTEND;VALUE=DATE:19871001
 SUMMARY:Hamburger SV 3-0 Avenir Beggen
@@ -197,7 +269,7 @@ LOCATION:Volksparkstadion\, Hamburg
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19880907-mechelen-avenir-beggen-dia@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19880907
 DTEND;VALUE=DATE:19880908
 SUMMARY:AVENIR BEGGEN | Cup Winners' Cup | Birinci mərhələ | ✈️ | Me
@@ -207,7 +279,7 @@ DESCRIPTION:European Cup Winners' Cup\nStadion: Achter de Kazerne\, Mechele
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19880907-mechelen-avenir-beggen@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19880907
 DTEND;VALUE=DATE:19880908
 SUMMARY:Mechelen 5-0 Avenir Beggen
@@ -216,7 +288,7 @@ LOCATION:Achter de Kazerne\, Mechelen
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19880928-avenir-beggen-mechelen-dia@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19880928
 DTEND;VALUE=DATE:19880929
 SUMMARY:AVENIR BEGGEN | Cup Winners' Cup | Birinci mərhələ | 🏟️ | M
@@ -226,7 +298,7 @@ DESCRIPTION:European Cup Winners' Cup\nStadion: Stade rue Henri Dunant\, Lu
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19880928-avenir-beggen-mechelen@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19880928
 DTEND;VALUE=DATE:19880929
 SUMMARY:Avenir Beggen 1-3 Mechelen
@@ -234,8 +306,46 @@ DESCRIPTION:European Cup Winners' Cup
 LOCATION:Stade rue Henri Dunant\, Luxembourg City
 END:VEVENT
 BEGIN:VEVENT
+UID:europa-19900918-avenir-beggen-inter-bratislava-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19900918
+DTEND;VALUE=DATE:19900919
+SUMMARY:AVENIR BEGGEN | Avropa Liqası | Birinci mərhələ | 🏟️ | Int
+ er Bratislava
+DESCRIPTION:Başlanğıc: 19:30 (Europe/Madrid) · UEFA Avropa Liqası\nSta
+ dion: Stade rue Henri Dunant\, Luxembourg
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19900918-avenir-beggen-inter-bratislava@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19900918T173000Z
+DTEND:19900918T191500Z
+SUMMARY:Avenir Beggen 2-1 Inter Bratislava
+DESCRIPTION:UEFA Avropa Liqası
+LOCATION:Stade rue Henri Dunant\, Luxembourg
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19901003-inter-bratislava-avenir-beggen-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19901003
+DTEND;VALUE=DATE:19901004
+SUMMARY:AVENIR BEGGEN | Avropa Liqası | Birinci mərhələ | ✈️ | Inte
+ r Bratislava
+DESCRIPTION:Başlanğıc: 16:00 (Europe/Madrid) · UEFA Avropa Liqası\nSta
+ dion: Štadión Pasienky\, Bratislava
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19901003-inter-bratislava-avenir-beggen@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19901003T150000Z
+DTEND:19901003T164500Z
+SUMMARY:Inter Bratislava 5-0 Avenir Beggen
+DESCRIPTION:UEFA Avropa Liqası
+LOCATION:Štadión Pasienky\, Bratislava
+END:VEVENT
+BEGIN:VEVENT
 UID:cupwinnerscup-19920819-avenir-beggen-b36-torshavn-dia@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19920819
 DTEND;VALUE=DATE:19920820
 SUMMARY:AVENIR BEGGEN | Cup Winners' Cup | Təsnifat mərhələsi | 🏟️
@@ -245,7 +355,7 @@ DESCRIPTION:Başlanğıc: 17:30 (Europe/Madrid) · European Cup Winners' Cu
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19920819-avenir-beggen-b36-torshavn@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART:19920819T153000Z
 DTEND:19920819T171500Z
 SUMMARY:Avenir Beggen 1-0 B36 Tórshavn
@@ -254,7 +364,7 @@ LOCATION:Stade rue Henri Dunant\, Luxembourg
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19920902-b36-torshavn-avenir-beggen-dia@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19920902
 DTEND;VALUE=DATE:19920903
 SUMMARY:AVENIR BEGGEN | Cup Winners' Cup | Təsnifat mərhələsi | ✈️ 
@@ -264,7 +374,7 @@ DESCRIPTION:Başlanğıc: 16:30 (Europe/Madrid) · European Cup Winners' Cu
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19920902-b36-torshavn-avenir-beggen@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART:19920902T143000Z
 DTEND:19920902T161500Z
 SUMMARY:B36 Tórshavn 1-1 Avenir Beggen
@@ -273,7 +383,7 @@ LOCATION:Gundadalur\, Tórshavn
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19920916-spartak-moscow-avenir-beggen-dia@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19920916
 DTEND;VALUE=DATE:19920917
 SUMMARY:AVENIR BEGGEN | Cup Winners' Cup | Birinci mərhələ | ✈️ | Sp
@@ -283,7 +393,7 @@ DESCRIPTION:Başlanğıc: 18:00 (Europe/Madrid) · European Cup Winners' Cu
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19920916-spartak-moscow-avenir-beggen@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART:19920916T160000Z
 DTEND:19920916T174500Z
 SUMMARY:Spartak Moscow 0-0 Avenir Beggen
@@ -292,7 +402,7 @@ LOCATION:Luzhniki Stadium\, Moscow
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19920930-avenir-beggen-spartak-moscow-dia@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19920930
 DTEND;VALUE=DATE:19921001
 SUMMARY:AVENIR BEGGEN | Cup Winners' Cup | Birinci mərhələ | 🏟️ | S
@@ -302,7 +412,7 @@ DESCRIPTION:Başlanğıc: 19:00 (Europe/Madrid) · European Cup Winners' Cu
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19920930-avenir-beggen-spartak-moscow@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART:19920930T180000Z
 DTEND:19920930T194500Z
 SUMMARY:Avenir Beggen 1-5 Spartak Moscow
@@ -311,7 +421,7 @@ LOCATION:Stade rue Henri Dunant\, Luxembourg
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19930818-avenir-beggen-rosenborg-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19930818
 DTEND;VALUE=DATE:19930819
 SUMMARY:AVENIR BEGGEN | Çempionlar Liqası | İlkin mərhələ | 🏟️ |
@@ -321,7 +431,7 @@ DESCRIPTION:Başlanğıc: 20:15 (Europe/Madrid) · UEFA Çempionlar Liqası
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19930818-avenir-beggen-rosenborg@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:19930818T181500Z
 DTEND:19930818T200000Z
 SUMMARY:Avenir Beggen 0-2 Rosenborg
@@ -330,7 +440,7 @@ LOCATION:Stade rue Henri Dunant\, Luxembourg City
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19930901-rosenborg-avenir-beggen-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19930901
 DTEND;VALUE=DATE:19930902
 SUMMARY:AVENIR BEGGEN | Çempionlar Liqası | İlkin mərhələ | ✈️ | 
@@ -340,7 +450,7 @@ DESCRIPTION:Başlanğıc: 19:00 (Europe/Madrid) · UEFA Çempionlar Liqası
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19930901-rosenborg-avenir-beggen@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:19930901T170000Z
 DTEND:19930901T184500Z
 SUMMARY:Rosenborg 1-0 Avenir Beggen
@@ -348,8 +458,85 @@ DESCRIPTION:UEFA Çempionlar Liqası
 LOCATION:Lerkendal Stadion\, Trondheim
 END:VEVENT
 BEGIN:VEVENT
+UID:europa-19950808-orebro-avenir-beggen-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19950808
+DTEND;VALUE=DATE:19950809
+SUMMARY:AVENIR BEGGEN | Avropa Liqası | İlkin mərhələ | ✈️ | Öreb
+ ro
+DESCRIPTION:Başlanğıc: 19:00 (Europe/Madrid) · UEFA Avropa Liqası\nSta
+ dion: Eyravallen\, Örebro
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19950808-orebro-avenir-beggen@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19950808T170000Z
+DTEND:19950808T184500Z
+SUMMARY:Örebro 0-0 Avenir Beggen
+DESCRIPTION:UEFA Avropa Liqası
+LOCATION:Eyravallen\, Örebro
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19950822-avenir-beggen-orebro-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19950822
+DTEND;VALUE=DATE:19950823
+SUMMARY:AVENIR BEGGEN | Avropa Liqası | İlkin mərhələ | 🏟️ | Öre
+ bro
+DESCRIPTION:Başlanğıc: 19:30 (Europe/Madrid) · UEFA Avropa Liqası\nSta
+ dion: Stade Henri-Dunant\, Luxembourg
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19950822-avenir-beggen-orebro@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19950822T173000Z
+DTEND:19950822T191500Z
+SUMMARY:Avenir Beggen 1-1 Örebro
+DESCRIPTION:UEFA Avropa Liqası\nÖrebro fielded an ineligible player\, so 
+ this match was awarded 3-0 to Avenir Beggen.
+LOCATION:Stade Henri-Dunant\, Luxembourg
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19950914-lens-avenir-beggen-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19950914
+DTEND;VALUE=DATE:19950915
+SUMMARY:AVENIR BEGGEN | Avropa Liqası | Birinci mərhələ | ✈️ | Lens
+  🇫🇷
+DESCRIPTION:Başlanğıc: 20:30 (Europe/Madrid) · UEFA Avropa Liqası\nSta
+ dion: Stade Félix-Bollaert\, Lens
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19950914-lens-avenir-beggen@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19950914T183000Z
+DTEND:19950914T201500Z
+SUMMARY:Lens 6-0 Avenir Beggen
+DESCRIPTION:UEFA Avropa Liqası
+LOCATION:Stade Félix-Bollaert\, Lens
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19950927-avenir-beggen-lens-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19950927
+DTEND;VALUE=DATE:19950928
+SUMMARY:AVENIR BEGGEN | Avropa Liqası | Birinci mərhələ | 🏟️ | Len
+ s 🇫🇷
+DESCRIPTION:Başlanğıc: 17:00 (Europe/Madrid) · UEFA Avropa Liqası\nSta
+ dion: Stade rue Henri Dunant\, Luxembourg
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19950927-avenir-beggen-lens@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19950927T160000Z
+DTEND:19950927T174500Z
+SUMMARY:Avenir Beggen 0-7 Lens
+DESCRIPTION:UEFA Avropa Liqası
+LOCATION:Stade rue Henri Dunant\, Luxembourg
+END:VEVENT
+BEGIN:VEVENT
 UID:luxembourgcup-20231001-alss-luxembourg-avenir-beggen-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20231001
 DTEND;VALUE=DATE:20231002
 SUMMARY:AVENIR BEGGEN | Lüksemburq Kuboku | Ikinci mərhələ | ✈️ | A
@@ -358,7 +545,7 @@ DESCRIPTION:Lüksemburq Kuboku
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgcup-20231001-alss-luxembourg-avenir-beggen@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20231001
 DTEND;VALUE=DATE:20231002
 SUMMARY:ALSS Luxembourg 2-1 Avenir Beggen
@@ -366,7 +553,7 @@ DESCRIPTION:Lüksemburq Kuboku
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgcup-20241006-union-kayl-tetange-avenir-beggen-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20241006
 DTEND;VALUE=DATE:20241007
 SUMMARY:AVENIR BEGGEN | Lüksemburq Kuboku | Ikinci mərhələ | ✈️ | U
@@ -375,7 +562,7 @@ DESCRIPTION:Lüksemburq Kuboku\nStadion: Stade Victor Marchal
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgcup-20241006-union-kayl-tetange-avenir-beggen@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20241006
 DTEND;VALUE=DATE:20241007
 SUMMARY:Union Kayl-Tétange 2-0 Avenir Beggen
@@ -384,7 +571,7 @@ LOCATION:Stade Victor Marchal
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgcup-20250906-blo-waiss-itzig-avenir-beggen-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20250906
 DTEND;VALUE=DATE:20250907
 SUMMARY:AVENIR BEGGEN | Lüksemburq Kuboku | Birinci mərhələ | ✈️ | 
@@ -393,7 +580,7 @@ DESCRIPTION:Lüksemburq Kuboku\nStadion: [[Stade Municipal
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgcup-20250906-blo-waiss-itzig-avenir-beggen@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20250906
 DTEND;VALUE=DATE:20250907
 SUMMARY:Blo Waiss Itzig 1-2 Avenir Beggen
@@ -402,7 +589,7 @@ LOCATION:[[Stade Municipal
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgcup-20250921-avenir-beggen-rumelange-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20250921
 DTEND;VALUE=DATE:20250922
 SUMMARY:AVENIR BEGGEN | Lüksemburq Kuboku | Ikinci mərhələ | 🏟️ | 
@@ -411,7 +598,7 @@ DESCRIPTION:Lüksemburq Kuboku\nStadion: Stade rue Henri Dunant
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgcup-20250921-avenir-beggen-rumelange@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20250921
 DTEND;VALUE=DATE:20250922
 SUMMARY:Avenir Beggen 2-3 Rumelange
@@ -420,7 +607,7 @@ LOCATION:Stade rue Henri Dunant
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgcup-20260920-les-ardoisiers-perle-avenir-beggen-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20260921
 SUMMARY:AVENIR BEGGEN | Lüksemburq Kuboku | Ikinci mərhələ | ✈️ | L
@@ -429,7 +616,7 @@ DESCRIPTION:Lüksemburq Kuboku\nStadion: Stade Jos Becker
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgcup-20260920-les-ardoisiers-perle-avenir-beggen@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20260921
 SUMMARY:Les Ardoisiers Perlé 0-7 Avenir Beggen
@@ -438,7 +625,7 @@ LOCATION:Stade Jos Becker
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgcup-20261108-avenir-beggen-una-strassen-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20261108
 DTEND;VALUE=DATE:20261109
 SUMMARY:AVENIR BEGGEN | Lüksemburq Kuboku | 1/16 final | 🏟️ | UNA Str
@@ -447,7 +634,7 @@ DESCRIPTION:Lüksemburq Kuboku\nStadion: Stade rue Henri Dunant
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgcup-20261108-avenir-beggen-una-strassen@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20261108
 DTEND;VALUE=DATE:20261109
 SUMMARY:Avenir Beggen 3-0 UNA Strassen
@@ -456,7 +643,7 @@ LOCATION:Stade rue Henri Dunant
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgcup-20261213-avenir-beggen-union-titus-petange-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:AVENIR BEGGEN | Lüksemburq Kuboku | 1/8 final | 🏟️ | Union Ti
@@ -465,7 +652,7 @@ DESCRIPTION:Lüksemburq Kuboku\nStadion: Stade rue Henri Dunant
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgcup-20261213-avenir-beggen-union-titus-petange@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:Avenir Beggen 1-3 Union Titus Pétange

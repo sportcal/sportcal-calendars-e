@@ -5,11 +5,12 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Mechelen · Totes les competicions
 X-WR-CALDESC:Totes les competicions: Belgian Cup\, Belgian Super Cup\, Cham
- pions\, Cup Winners' Cup.
-X-SPORTCAL-COMBINED:bekervanbelgie,belgiansupercup,champions,cupwinnerscup
+ pions\, Cup Winners' Cup\, Europa League\, UEFA Super Cup.
+X-SPORTCAL-COMBINED:bekervanbelgie,belgiansupercup,champions,cupwinnerscup,
+ europa,uefasupercup
 BEGIN:VEVENT
 UID:cupwinnerscup-19880907-mechelen-avenir-beggen-dia@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19880907
 DTEND;VALUE=DATE:19880908
 SUMMARY:MECHELEN | Cup Winners' Cup | Raundi i parë | 🏟️ | Avenir Beg
@@ -19,7 +20,7 @@ DESCRIPTION:European Cup Winners' Cup\nStadiumi: Achter de Kazerne\, Mechel
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19880907-mechelen-avenir-beggen@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19880907
 DTEND;VALUE=DATE:19880908
 SUMMARY:Mechelen 5-0 Avenir Beggen
@@ -28,7 +29,7 @@ LOCATION:Achter de Kazerne\, Mechelen
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19880928-avenir-beggen-mechelen-dia@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19880928
 DTEND;VALUE=DATE:19880929
 SUMMARY:MECHELEN | Cup Winners' Cup | Raundi i parë | ✈️ | Avenir Begg
@@ -38,7 +39,7 @@ DESCRIPTION:European Cup Winners' Cup\nStadiumi: Stade rue Henri Dunant\, L
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19880928-avenir-beggen-mechelen@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19880928
 DTEND;VALUE=DATE:19880929
 SUMMARY:Avenir Beggen 1-3 Mechelen
@@ -47,7 +48,7 @@ LOCATION:Stade rue Henri Dunant\, Luxembourg City
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19881026-mechelen-rsc-anderlecht-dia@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19881026
 DTEND;VALUE=DATE:19881027
 SUMMARY:MECHELEN | Cup Winners' Cup | Raundi i dytë | 🏟️ | RSC Anderl
@@ -57,7 +58,7 @@ DESCRIPTION:European Cup Winners' Cup\nStadiumi: Achter de Kazerne\, Mechel
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19881026-mechelen-rsc-anderlecht@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19881026
 DTEND;VALUE=DATE:19881027
 SUMMARY:Mechelen 1-0 RSC Anderlecht
@@ -66,7 +67,7 @@ LOCATION:Achter de Kazerne\, Mechelen
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19881109-rsc-anderlecht-mechelen-dia@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19881109
 DTEND;VALUE=DATE:19881110
 SUMMARY:MECHELEN | Cup Winners' Cup | Raundi i dytë | ✈️ | RSC Anderle
@@ -76,7 +77,7 @@ DESCRIPTION:European Cup Winners' Cup\nStadiumi: Constant Vanden Stock Stad
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19881109-rsc-anderlecht-mechelen@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19881109
 DTEND;VALUE=DATE:19881110
 SUMMARY:RSC Anderlecht 0-2 Mechelen
@@ -84,8 +85,45 @@ DESCRIPTION:European Cup Winners' Cup
 LOCATION:Constant Vanden Stock Stadium\, Brussels
 END:VEVENT
 BEGIN:VEVENT
+UID:uefasupercup-19890201-mechelen-psv-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19890201
+DTEND;VALUE=DATE:19890202
+SUMMARY:MECHELEN | Superkupa e UEFA-s | Finalja - Ndeshja e parë | 🏟️
+  | PSV 🇳🇱
+DESCRIPTION:Superkupa e UEFA-s\nStadiumi: Argosstadion Achter de Kazerne\, 
+ Mechelen
+END:VEVENT
+BEGIN:VEVENT
+UID:uefasupercup-19890201-mechelen-psv@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19890201
+DTEND;VALUE=DATE:19890202
+SUMMARY:Mechelen 3-0 PSV
+DESCRIPTION:Superkupa e UEFA-s
+LOCATION:Argosstadion Achter de Kazerne\, Mechelen
+END:VEVENT
+BEGIN:VEVENT
+UID:uefasupercup-19890208-psv-mechelen-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19890208
+DTEND;VALUE=DATE:19890209
+SUMMARY:MECHELEN | Superkupa e UEFA-s | Finalja - Ndeshja e kthimit | ✈
+ ️ | PSV 🇳🇱
+DESCRIPTION:Superkupa e UEFA-s\nStadiumi: Philips Stadion\, Eindhoven
+END:VEVENT
+BEGIN:VEVENT
+UID:uefasupercup-19890208-psv-mechelen@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19890208
+DTEND;VALUE=DATE:19890209
+SUMMARY:PSV 1-0 Mechelen
+DESCRIPTION:Superkupa e UEFA-s
+LOCATION:Philips Stadion\, Eindhoven
+END:VEVENT
+BEGIN:VEVENT
 UID:cupwinnerscup-19890301-eintracht-frankfurt-mechelen-dia@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19890301
 DTEND;VALUE=DATE:19890302
 SUMMARY:MECHELEN | Cup Winners' Cup | Çerekfinalet | ✈️ | Eintracht Fr
@@ -94,7 +132,7 @@ DESCRIPTION:European Cup Winners' Cup\nStadiumi: Waldstadion\, Frankfurt
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19890301-eintracht-frankfurt-mechelen@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19890301
 DTEND;VALUE=DATE:19890302
 SUMMARY:Eintracht Frankfurt 0-0 Mechelen
@@ -103,7 +141,7 @@ LOCATION:Waldstadion\, Frankfurt
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19890315-mechelen-eintracht-frankfurt-dia@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19890315
 DTEND;VALUE=DATE:19890316
 SUMMARY:MECHELEN | Cup Winners' Cup | Çerekfinalet | 🏟️ | Eintracht F
@@ -113,7 +151,7 @@ DESCRIPTION:European Cup Winners' Cup\nStadiumi: Achter de Kazerne\, Mechel
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19890315-mechelen-eintracht-frankfurt@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19890315
 DTEND;VALUE=DATE:19890316
 SUMMARY:Mechelen 1-0 Eintracht Frankfurt
@@ -122,7 +160,7 @@ LOCATION:Achter de Kazerne\, Mechelen
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19890405-mechelen-sampdoria-dia@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19890405
 DTEND;VALUE=DATE:19890406
 SUMMARY:MECHELEN | Cup Winners' Cup | Gjysmëfinalet | 🏟️ | Sampdoria
@@ -131,7 +169,7 @@ DESCRIPTION:European Cup Winners' Cup\nStadiumi: Achter de Kazerne\, Mechel
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19890405-mechelen-sampdoria@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19890405
 DTEND;VALUE=DATE:19890406
 SUMMARY:Mechelen 2-1 Sampdoria
@@ -140,7 +178,7 @@ LOCATION:Achter de Kazerne\, Mechelen
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19890419-sampdoria-mechelen-dia@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19890419
 DTEND;VALUE=DATE:19890420
 SUMMARY:MECHELEN | Cup Winners' Cup | Gjysmëfinalet | ✈️ | Sampdoria
@@ -149,7 +187,7 @@ DESCRIPTION:European Cup Winners' Cup\nStadiumi: Stadio Luigi Ferraris\, Ge
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19890419-sampdoria-mechelen@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19890419
 DTEND;VALUE=DATE:19890420
 SUMMARY:Sampdoria 3-0 Mechelen
@@ -158,7 +196,7 @@ LOCATION:Stadio Luigi Ferraris\, Genoa
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19890913-rosenborg-mechelen-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19890913
 DTEND;VALUE=DATE:19890914
 SUMMARY:MECHELEN | Liga e Kampionëve | Raundi i parë | ✈️ | Rosenborg
@@ -167,7 +205,7 @@ DESCRIPTION:Liga e Kampionëve e UEFA-s\nStadiumi: Lerkendal Stadion\, Tron
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19890913-rosenborg-mechelen@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19890913
 DTEND;VALUE=DATE:19890914
 SUMMARY:Rosenborg 0-0 Mechelen
@@ -176,7 +214,7 @@ LOCATION:Lerkendal Stadion\, Trondheim
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19890927-mechelen-rosenborg-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19890927
 DTEND;VALUE=DATE:19890928
 SUMMARY:MECHELEN | Liga e Kampionëve | Raundi i parë | 🏟️ | Rosenbor
@@ -186,7 +224,7 @@ DESCRIPTION:Liga e Kampionëve e UEFA-s\nStadiumi: Achter de Kazerne\, Mech
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19890927-mechelen-rosenborg@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19890927
 DTEND;VALUE=DATE:19890928
 SUMMARY:Mechelen 5-0 Rosenborg
@@ -195,7 +233,7 @@ LOCATION:Achter de Kazerne\, Mechelen
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19891018-malmo-ff-mechelen-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19891018
 DTEND;VALUE=DATE:19891019
 SUMMARY:MECHELEN | Liga e Kampionëve | Raundi i dytë | ✈️ | Malmö FF
@@ -204,7 +242,7 @@ DESCRIPTION:Liga e Kampionëve e UEFA-s\nStadiumi: Malmö Stadion\, Malmö
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19891018-malmo-ff-mechelen@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19891018
 DTEND;VALUE=DATE:19891019
 SUMMARY:Malmö FF 0-0 Mechelen
@@ -213,7 +251,7 @@ LOCATION:Malmö Stadion\, Malmö
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19891101-mechelen-malmo-ff-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19891101
 DTEND;VALUE=DATE:19891102
 SUMMARY:MECHELEN | Liga e Kampionëve | Raundi i dytë | 🏟️ | Malmö F
@@ -223,7 +261,7 @@ DESCRIPTION:Liga e Kampionëve e UEFA-s\nStadiumi: Achter de Kazerne\, Mech
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19891101-mechelen-malmo-ff@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19891101
 DTEND;VALUE=DATE:19891102
 SUMMARY:Mechelen 4-1 Malmö FF
@@ -232,7 +270,7 @@ LOCATION:Achter de Kazerne\, Mechelen
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19900307-mechelen-ac-milan-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19900307
 DTEND;VALUE=DATE:19900308
 SUMMARY:MECHELEN | Liga e Kampionëve | Çerekfinalet | 🏟️ | AC Milan 
@@ -242,7 +280,7 @@ DESCRIPTION:Liga e Kampionëve e UEFA-s\nStadiumi: Stade du Heysel\, Brusse
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19900307-mechelen-ac-milan@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19900307
 DTEND;VALUE=DATE:19900308
 SUMMARY:Mechelen 0-0 AC Milan
@@ -251,7 +289,7 @@ LOCATION:Stade du Heysel\, Brussels
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19900321-ac-milan-mechelen-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19900321
 DTEND;VALUE=DATE:19900322
 SUMMARY:MECHELEN | Liga e Kampionëve | Çerekfinalet | ✈️ | AC Milan 
@@ -260,7 +298,7 @@ DESCRIPTION:Liga e Kampionëve e UEFA-s\nStadiumi: San Siro\, Milan
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19900321-ac-milan-mechelen@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19900321
 DTEND;VALUE=DATE:19900322
 SUMMARY:AC Milan 2-0 Mechelen
@@ -268,8 +306,269 @@ DESCRIPTION:Liga e Kampionëve e UEFA-s
 LOCATION:San Siro\, Milan
 END:VEVENT
 BEGIN:VEVENT
+UID:europa-19900918-sporting-portugal-mechelen-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19900918
+DTEND;VALUE=DATE:19900919
+SUMMARY:MECHELEN | Liga e Evropës | Raundi i parë | ✈️ | Sporting Por
+ tugal 🇵🇹
+DESCRIPTION:Fillimi: 22:00 (Europe/Madrid) · Liga e Evropës e UEFA-s\nSta
+ diumi: Estádio José Alvalade\, Lisbon
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19900918-sporting-portugal-mechelen@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19900918T200000Z
+DTEND:19900918T214500Z
+SUMMARY:Sporting Portugal 1-0 Mechelen
+DESCRIPTION:Liga e Evropës e UEFA-s
+LOCATION:Estádio José Alvalade\, Lisbon
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19901003-mechelen-sporting-portugal-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19901003
+DTEND;VALUE=DATE:19901004
+SUMMARY:MECHELEN | Liga e Evropës | Raundi i parë | 🏟️ | Sporting Po
+ rtugal 🇵🇹
+DESCRIPTION:Fillimi: 19:00 (Europe/Madrid) · Liga e Evropës e UEFA-s\nSta
+ diumi: Achter de Kazerne\, Mechelen
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19901003-mechelen-sporting-portugal@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19901003T180000Z
+DTEND:19901003T194500Z
+SUMMARY:Mechelen 2-2 Sporting Portugal
+DESCRIPTION:Liga e Evropës e UEFA-s
+LOCATION:Achter de Kazerne\, Mechelen
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19910918-paok-mechelen-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19910918
+DTEND;VALUE=DATE:19910919
+SUMMARY:MECHELEN | Liga e Evropës | Raundi i parë | ✈️ | PAOK 🇬
+ 🇷
+DESCRIPTION:Fillimi: 19:30 (Europe/Madrid) · Liga e Evropës e UEFA-s\nSta
+ diumi: Toumba Stadium\, Thessaloniki
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19910918-paok-mechelen@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19910918T173000Z
+DTEND:19910918T191500Z
+SUMMARY:PAOK 1-1 Mechelen
+DESCRIPTION:Liga e Evropës e UEFA-s
+LOCATION:Toumba Stadium\, Thessaloniki
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19911002-mechelen-paok-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19911002
+DTEND;VALUE=DATE:19911003
+SUMMARY:MECHELEN | Liga e Evropës | Raundi i parë | 🏟️ | PAOK 🇬
+ 🇷
+DESCRIPTION:Fillimi: 19:00 (Europe/Madrid) · Liga e Evropës e UEFA-s\nSta
+ diumi: Achter de Kazerne\, Mechelen
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19911002-mechelen-paok@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19911002T180000Z
+DTEND:19911002T194500Z
+SUMMARY:Mechelen 0-1 PAOK
+DESCRIPTION:Liga e Evropës e UEFA-s
+LOCATION:Achter de Kazerne\, Mechelen
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19920916-mechelen-orebro-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19920916
+DTEND;VALUE=DATE:19920917
+SUMMARY:MECHELEN | Liga e Evropës | Raundi i parë | 🏟️ | Örebro
+DESCRIPTION:Fillimi: 19:30 (Europe/Madrid) · Liga e Evropës e UEFA-s\nSta
+ diumi: Achter de Kazerne\, Mechelen
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19920916-mechelen-orebro@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19920916T173000Z
+DTEND:19920916T191500Z
+SUMMARY:Mechelen 2-1 Örebro
+DESCRIPTION:Liga e Evropës e UEFA-s
+LOCATION:Achter de Kazerne\, Mechelen
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19920930-orebro-mechelen-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19920930
+DTEND;VALUE=DATE:19921001
+SUMMARY:MECHELEN | Liga e Evropës | Raundi i parë | ✈️ | Örebro
+DESCRIPTION:Fillimi: 18:00 (Europe/Madrid) · Liga e Evropës e UEFA-s\nSta
+ diumi: Eyravallen\, Örebro
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19920930-orebro-mechelen@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19920930T170000Z
+DTEND:19920930T184500Z
+SUMMARY:Örebro 0-0 Mechelen
+DESCRIPTION:Liga e Evropës e UEFA-s
+LOCATION:Eyravallen\, Örebro
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19921021-vitesse-arnhem-mechelen-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19921021
+DTEND;VALUE=DATE:19921022
+SUMMARY:MECHELEN | Liga e Evropës | Raundi i dytë | ✈️ | Vitesse Arnh
+ em
+DESCRIPTION:Fillimi: 19:00 (Europe/Madrid) · Liga e Evropës e UEFA-s\nSta
+ diumi: Nieuw-Monnikenhuize\, Arnhem
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19921021-vitesse-arnhem-mechelen@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19921021T180000Z
+DTEND:19921021T194500Z
+SUMMARY:Vitesse Arnhem 1-0 Mechelen
+DESCRIPTION:Liga e Evropës e UEFA-s
+LOCATION:Nieuw-Monnikenhuize\, Arnhem
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19921103-mechelen-vitesse-arnhem-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19921103
+DTEND;VALUE=DATE:19921104
+SUMMARY:MECHELEN | Liga e Evropës | Raundi i dytë | 🏟️ | Vitesse Arn
+ hem
+DESCRIPTION:Fillimi: 20:00 (Europe/Madrid) · Liga e Evropës e UEFA-s\nSta
+ diumi: Achter de Kazerne\, Mechelen
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19921103-mechelen-vitesse-arnhem@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19921103T190000Z
+DTEND:19921103T204500Z
+SUMMARY:Mechelen 0-1 Vitesse Arnhem
+DESCRIPTION:Liga e Evropës e UEFA-s
+LOCATION:Achter de Kazerne\, Mechelen
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19930915-ifk-norrkoping-mechelen-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19930915
+DTEND;VALUE=DATE:19930916
+SUMMARY:MECHELEN | Liga e Evropës | Raundi i parë | ✈️ | IFK Norrköp
+ ing
+DESCRIPTION:Fillimi: 19:00 (Europe/Madrid) · Liga e Evropës e UEFA-s\nSta
+ diumi: Norrköpings Idrottspark\, Norrköping
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19930915-ifk-norrkoping-mechelen@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19930915T170000Z
+DTEND:19930915T184500Z
+SUMMARY:IFK Norrköping 0-1 Mechelen
+DESCRIPTION:Liga e Evropës e UEFA-s
+LOCATION:Norrköpings Idrottspark\, Norrköping
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19930928-mechelen-ifk-norrkoping-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19930928
+DTEND;VALUE=DATE:19930929
+SUMMARY:MECHELEN | Liga e Evropës | Raundi i parë | 🏟️ | IFK Norrkö
+ ping
+DESCRIPTION:Fillimi: 19:00 (Europe/Madrid) · Liga e Evropës e UEFA-s\nSta
+ diumi: Achter de Kazerne\, Mechelen
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19930928-mechelen-ifk-norrkoping@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19930928T180000Z
+DTEND:19930928T194500Z
+SUMMARY:Mechelen 1-1 IFK Norrköping
+DESCRIPTION:Liga e Evropës e UEFA-s
+LOCATION:Achter de Kazerne\, Mechelen
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19931020-mechelen-mtk-budapest-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19931020
+DTEND;VALUE=DATE:19931021
+SUMMARY:MECHELEN | Liga e Evropës | Raundi i dytë | 🏟️ | MTK Budapes
+ t
+DESCRIPTION:Fillimi: 19:00 (Europe/Madrid) · Liga e Evropës e UEFA-s\nSta
+ diumi: Achter de Kazerne\, Mechelen
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19931020-mechelen-mtk-budapest@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19931020T180000Z
+DTEND:19931020T194500Z
+SUMMARY:Mechelen 5-0 MTK Budapest
+DESCRIPTION:Liga e Evropës e UEFA-s
+LOCATION:Achter de Kazerne\, Mechelen
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19931102-mtk-budapest-mechelen-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19931102
+DTEND;VALUE=DATE:19931103
+SUMMARY:MECHELEN | Liga e Evropës | Raundi i dytë | ✈️ | MTK Budapest
+DESCRIPTION:Fillimi: 18:00 (Europe/Madrid) · Liga e Evropës e UEFA-s\nSta
+ diumi: MTK Stadion\, Budapest
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19931102-mtk-budapest-mechelen@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19931102T170000Z
+DTEND:19931102T184500Z
+SUMMARY:MTK Budapest 1-1 Mechelen
+DESCRIPTION:Liga e Evropës e UEFA-s
+LOCATION:MTK Stadion\, Budapest
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19931125-mechelen-cagliari-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19931125
+DTEND;VALUE=DATE:19931126
+SUMMARY:MECHELEN | Liga e Evropës | Raundi i tretë | 🏟️ | Cagliari
+DESCRIPTION:Fillimi: 20:00 (Europe/Madrid) · Liga e Evropës e UEFA-s\nSta
+ diumi: Achter de Kazerne\, Mechelen
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19931125-mechelen-cagliari@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19931125T190000Z
+DTEND:19931125T204500Z
+SUMMARY:Mechelen 1-3 Cagliari
+DESCRIPTION:Liga e Evropës e UEFA-s
+LOCATION:Achter de Kazerne\, Mechelen
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19931208-cagliari-mechelen-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19931208
+DTEND;VALUE=DATE:19931209
+SUMMARY:MECHELEN | Liga e Evropës | Raundi i tretë | ✈️ | Cagliari
+DESCRIPTION:Fillimi: 17:45 (Europe/Madrid) · Liga e Evropës e UEFA-s\nSta
+ diumi: Stadio Sant'Elia\, Cagliari
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19931208-cagliari-mechelen@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19931208T164500Z
+DTEND:19931208T183000Z
+SUMMARY:Cagliari 2-0 Mechelen
+DESCRIPTION:Liga e Evropës e UEFA-s
+LOCATION:Stadio Sant'Elia\, Cagliari
+END:VEVENT
+BEGIN:VEVENT
 UID:bekervanbelgie-20101027-mechelen-racing-waregem-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20101027
 DTEND;VALUE=DATE:20101028
 SUMMARY:MECHELEN | Kupa e Belgjikës | Raundi 6 | 🏟️ | Racing Waregem 
@@ -279,7 +578,7 @@ DESCRIPTION:Fillimi: 21:30 (Europe/Madrid) · Kupa e Belgjikës\nStadiumi:
 END:VEVENT
 BEGIN:VEVENT
 UID:bekervanbelgie-20101027-mechelen-racing-waregem@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20101027T193000Z
 DTEND:20101027T211500Z
 SUMMARY:Mechelen 7-0 Racing Waregem
@@ -288,7 +587,7 @@ LOCATION:Argosstadion Achter de Kazerne\, Mechelen
 END:VEVENT
 BEGIN:VEVENT
 UID:bekervanbelgie-20101110-kortrijk-mechelen-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20101110
 DTEND;VALUE=DATE:20101111
 SUMMARY:MECHELEN | Kupa e Belgjikës | Raundi 7 | ✈️ | Kortrijk 🇧
@@ -298,7 +597,7 @@ DESCRIPTION:Fillimi: 20:30 (Europe/Madrid) · Kupa e Belgjikës\nStadiumi:
 END:VEVENT
 BEGIN:VEVENT
 UID:bekervanbelgie-20101110-kortrijk-mechelen@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20101110T193000Z
 DTEND:20101110T211500Z
 SUMMARY:Kortrijk 1-2 Mechelen
@@ -307,7 +606,7 @@ LOCATION:Guldensporen Stadion\, Kortrijk
 END:VEVENT
 BEGIN:VEVENT
 UID:bekervanbelgie-20110126-standard-liege-mechelen-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20110126
 DTEND;VALUE=DATE:20110127
 SUMMARY:MECHELEN | Kupa e Belgjikës | First legs | ✈️ | Standard Lièg
@@ -317,7 +616,7 @@ DESCRIPTION:Fillimi: 20:35 (Europe/Madrid) · Kupa e Belgjikës\nStadiumi:
 END:VEVENT
 BEGIN:VEVENT
 UID:bekervanbelgie-20110126-standard-liege-mechelen@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20110126T193500Z
 DTEND:20110126T212000Z
 SUMMARY:Standard Liège 2-0 Mechelen
@@ -326,7 +625,7 @@ LOCATION:Stade Maurice Dufrasne\, Liège
 END:VEVENT
 BEGIN:VEVENT
 UID:bekervanbelgie-20110302-mechelen-standard-liege-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20110302
 DTEND;VALUE=DATE:20110303
 SUMMARY:MECHELEN | Kupa e Belgjikës | Second legs | 🏟️ | Standard Li
@@ -336,7 +635,7 @@ DESCRIPTION:Fillimi: 20:30 (Europe/Madrid) · Kupa e Belgjikës\nStadiumi:
 END:VEVENT
 BEGIN:VEVENT
 UID:bekervanbelgie-20110302-mechelen-standard-liege@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20110302T193000Z
 DTEND:20110302T211500Z
 SUMMARY:Mechelen 1-4 Standard Liège
@@ -345,7 +644,7 @@ LOCATION:Argosstadion Achter de Kazerne\, Mechelen
 END:VEVENT
 BEGIN:VEVENT
 UID:bekervanbelgie-20110921-oostende-mechelen-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20110921
 DTEND;VALUE=DATE:20110922
 SUMMARY:MECHELEN | Kupa e Belgjikës | Raundi 6 | ✈️ | Oostende 🇧
@@ -355,7 +654,7 @@ DESCRIPTION:Fillimi: 20:30 (Europe/Madrid) · Kupa e Belgjikës\nStadiumi:
 END:VEVENT
 BEGIN:VEVENT
 UID:bekervanbelgie-20110921-oostende-mechelen@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20110921T183000Z
 DTEND:20110921T201500Z
 SUMMARY:Oostende 0-3 Mechelen
@@ -364,7 +663,7 @@ LOCATION:Albertpark\, Ostend
 END:VEVENT
 BEGIN:VEVENT
 UID:bekervanbelgie-20111026-mons-mechelen-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20111026
 DTEND;VALUE=DATE:20111027
 SUMMARY:MECHELEN | Kupa e Belgjikës | Raundi 7 | ✈️ | Mons 🇧🇪
@@ -373,7 +672,7 @@ DESCRIPTION:Fillimi: 20:30 (Europe/Madrid) · Kupa e Belgjikës\nStadiumi:
 END:VEVENT
 BEGIN:VEVENT
 UID:bekervanbelgie-20111026-mons-mechelen@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20111026T183000Z
 DTEND:20111026T201500Z
 SUMMARY:Mons 1-0 Mechelen
@@ -382,7 +681,7 @@ LOCATION:Stade Charles Tondreau\, Mons
 END:VEVENT
 BEGIN:VEVENT
 UID:bekervanbelgie-20120926-mechelen-r-entente-bertrigeoise-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20120926
 DTEND;VALUE=DATE:20120927
 SUMMARY:MECHELEN | Kupa e Belgjikës | Raundi 6 | 🏟️ | R. Entente Bert
@@ -392,7 +691,7 @@ DESCRIPTION:Fillimi: 20:00 (Europe/Madrid) · Kupa e Belgjikës\nStadiumi:
 END:VEVENT
 BEGIN:VEVENT
 UID:bekervanbelgie-20120926-mechelen-r-entente-bertrigeoise@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20120926T180000Z
 DTEND:20120926T194500Z
 SUMMARY:Mechelen 6-0 R. Entente Bertrigeoise
@@ -401,7 +700,7 @@ LOCATION:Argosstadion Achter de Kazerne\, Mechelen
 END:VEVENT
 BEGIN:VEVENT
 UID:bekervanbelgie-20121127-anderlecht-mechelen-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20121127
 DTEND;VALUE=DATE:20121128
 SUMMARY:MECHELEN | Kupa e Belgjikës | Raundi 7 | ✈️ | Anderlecht 🇧
@@ -411,7 +710,7 @@ DESCRIPTION:Fillimi: 20:00 (Europe/Madrid) · Kupa e Belgjikës\nStadiumi:
 END:VEVENT
 BEGIN:VEVENT
 UID:bekervanbelgie-20121127-anderlecht-mechelen@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20121127T190000Z
 DTEND:20121127T204500Z
 SUMMARY:Anderlecht 2-0 Mechelen
@@ -420,7 +719,7 @@ LOCATION:Constant Vanden Stock Stadium\, Brussels
 END:VEVENT
 BEGIN:VEVENT
 UID:bekervanbelgie-20130925-mechelen-boussu-dour-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20130925
 DTEND;VALUE=DATE:20130926
 SUMMARY:MECHELEN | Kupa e Belgjikës | Raundi 6 | 🏟️ | Boussu Dour 
@@ -430,7 +729,7 @@ DESCRIPTION:Fillimi: 20:00 (Europe/Madrid) · Kupa e Belgjikës\nStadiumi:
 END:VEVENT
 BEGIN:VEVENT
 UID:bekervanbelgie-20130925-mechelen-boussu-dour@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20130925T180000Z
 DTEND:20130925T194500Z
 SUMMARY:Mechelen 3-0 Boussu Dour
@@ -439,7 +738,7 @@ LOCATION:Argosstadion Achter de Kazerne\, Mechelen
 END:VEVENT
 BEGIN:VEVENT
 UID:bekervanbelgie-20131204-mechelen-genk-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20131204
 DTEND;VALUE=DATE:20131205
 SUMMARY:MECHELEN | Kupa e Belgjikës | Raundi 7 | 🏟️ | Genk 🇧🇪
@@ -448,7 +747,7 @@ DESCRIPTION:Fillimi: 20:00 (Europe/Madrid) · Kupa e Belgjikës\nStadiumi:
 END:VEVENT
 BEGIN:VEVENT
 UID:bekervanbelgie-20131204-mechelen-genk@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20131204T190000Z
 DTEND:20131204T204500Z
 SUMMARY:Mechelen 1-2 Genk
@@ -457,7 +756,7 @@ LOCATION:Argosstadion Achter de Kazerne\, Mechelen
 END:VEVENT
 BEGIN:VEVENT
 UID:bekervanbelgie-20141217-mechelen-club-brugge-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20141217
 DTEND;VALUE=DATE:20141218
 SUMMARY:MECHELEN | Kupa e Belgjikës | First legs | 🏟️ | Club Brugge 
@@ -467,7 +766,7 @@ DESCRIPTION:Fillimi: 20:30 (Europe/Madrid) · Kupa e Belgjikës\nStadiumi:
 END:VEVENT
 BEGIN:VEVENT
 UID:bekervanbelgie-20141217-mechelen-club-brugge@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20141217T193000Z
 DTEND:20141217T211500Z
 SUMMARY:Mechelen 0-0 Club Brugge
@@ -476,7 +775,7 @@ LOCATION:Argosstadion\, Mechelen
 END:VEVENT
 BEGIN:VEVENT
 UID:bekervanbelgie-20150120-club-brugge-mechelen-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20150120
 DTEND;VALUE=DATE:20150121
 SUMMARY:MECHELEN | Kupa e Belgjikës | Second legs | ✈️ | Club Brugge 
@@ -486,7 +785,7 @@ DESCRIPTION:Fillimi: 20:45 (Europe/Madrid) · Kupa e Belgjikës\nStadiumi:
 END:VEVENT
 BEGIN:VEVENT
 UID:bekervanbelgie-20150120-club-brugge-mechelen@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20150120T194500Z
 DTEND:20150120T213000Z
 SUMMARY:Club Brugge 3-2 Mechelen
@@ -495,7 +794,7 @@ LOCATION:Jan Breydel Stadium\, Bruges
 END:VEVENT
 BEGIN:VEVENT
 UID:bekervanbelgie-20151216-gent-mechelen-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20151216
 DTEND;VALUE=DATE:20151217
 SUMMARY:MECHELEN | Kupa e Belgjikës | Çerekfinalet | ✈️ | Gent 🇧
@@ -505,7 +804,7 @@ DESCRIPTION:Fillimi: 20:45 (Europe/Madrid) · Kupa e Belgjikës\nStadiumi:
 END:VEVENT
 BEGIN:VEVENT
 UID:bekervanbelgie-20151216-gent-mechelen@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20151216T194500Z
 DTEND:20151216T213000Z
 SUMMARY:Gent 1-0 Mechelen
@@ -514,7 +813,7 @@ LOCATION:Ghelamco Arena\, Ghent
 END:VEVENT
 BEGIN:VEVENT
 UID:bekervanbelgie-20171129-mechelen-genk-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20171129
 DTEND;VALUE=DATE:20171130
 SUMMARY:MECHELEN | Kupa e Belgjikës | Raundi i shtatë | 🏟️ | Genk 
@@ -524,7 +823,7 @@ DESCRIPTION:Fillimi: 20:00 (Europe/Madrid) · Kupa e Belgjikës\nStadiumi:
 END:VEVENT
 BEGIN:VEVENT
 UID:bekervanbelgie-20171129-mechelen-genk@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20171129T190000Z
 DTEND:20171129T204500Z
 SUMMARY:Mechelen 1-1 Genk
@@ -533,7 +832,7 @@ LOCATION:AFAS-stadion Achter de Kazerne\, Mechelen
 END:VEVENT
 BEGIN:VEVENT
 UID:belgiansupercup-20190720-genk-mechelen-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20190720
 DTEND;VALUE=DATE:20190721
 SUMMARY:MECHELEN | Superkupa e Belgjikës | Finalja | ✈️ | Genk 🇧
@@ -543,7 +842,7 @@ DESCRIPTION:Fillimi: 20:30 (Europe/Madrid) · Superkupa e Belgjikës\nStadi
 END:VEVENT
 BEGIN:VEVENT
 UID:belgiansupercup-20190720-genk-mechelen@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20190720T183000Z
 DTEND:20190720T201500Z
 SUMMARY:Genk 3-0 Mechelen
@@ -552,7 +851,7 @@ LOCATION:Luminus Arena\, Genk
 END:VEVENT
 BEGIN:VEVENT
 UID:belgiansupercup-20230723-antwerp-mechelen-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20230723
 DTEND;VALUE=DATE:20230724
 SUMMARY:MECHELEN | Superkupa e Belgjikës | Finalja | ✈️ | Antwerp 🇧
@@ -562,7 +861,7 @@ DESCRIPTION:Fillimi: 18:00 (Europe/Madrid) · Superkupa e Belgjikës\nStadi
 END:VEVENT
 BEGIN:VEVENT
 UID:belgiansupercup-20230723-antwerp-mechelen@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20230723T160000Z
 DTEND:20230723T174500Z
 SUMMARY:Antwerp 1-1 Mechelen
@@ -571,7 +870,7 @@ LOCATION:Bosuilstadion\, Antwerp
 END:VEVENT
 BEGIN:VEVENT
 UID:bekervanbelgie-20231031-knokke-mechelen-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20231031
 DTEND;VALUE=DATE:20231101
 SUMMARY:MECHELEN | Kupa e Belgjikës | Raundi i shtatë | ✈️ | Knokke 
@@ -581,7 +880,7 @@ DESCRIPTION:Fillimi: 20:00 (Europe/Madrid) · Kupa e Belgjikës\nStadiumi:
 END:VEVENT
 BEGIN:VEVENT
 UID:bekervanbelgie-20231031-knokke-mechelen@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20231031T190000Z
 DTEND:20231031T204500Z
 SUMMARY:Knokke 1-1 Mechelen
@@ -590,7 +889,7 @@ LOCATION:Burgemeester Graaf Leopold Lippens Park\, Knokke
 END:VEVENT
 BEGIN:VEVENT
 UID:bekervanbelgie-20241030-mechelen-la-louviere-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20241030
 DTEND;VALUE=DATE:20241031
 SUMMARY:MECHELEN | Kupa e Belgjikës | Raundi i shtatë | 🏟️ | La Louv
@@ -600,7 +899,7 @@ DESCRIPTION:Fillimi: 20:00 (Europe/Madrid) · Kupa e Belgjikës\nStadiumi:
 END:VEVENT
 BEGIN:VEVENT
 UID:bekervanbelgie-20241030-mechelen-la-louviere@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20241030T190000Z
 DTEND:20241030T204500Z
 SUMMARY:Mechelen 3-1 La Louvière
@@ -609,7 +908,7 @@ LOCATION:Achter de Kazerne\, Mechelen
 END:VEVENT
 BEGIN:VEVENT
 UID:bekervanbelgie-20241204-beerschot-mechelen-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20241204
 DTEND;VALUE=DATE:20241205
 SUMMARY:MECHELEN | Kupa e Belgjikës | Raundi i tetë | ✈️ | Beerschot 
@@ -619,7 +918,7 @@ DESCRIPTION:Fillimi: 20:30 (Europe/Madrid) · Kupa e Belgjikës\nStadiumi:
 END:VEVENT
 BEGIN:VEVENT
 UID:bekervanbelgie-20241204-beerschot-mechelen@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20241204T193000Z
 DTEND:20241204T211500Z
 SUMMARY:Beerschot 2-2 Mechelen
@@ -628,7 +927,7 @@ LOCATION:Olympisch Stadion\, Antwerp
 END:VEVENT
 BEGIN:VEVENT
 UID:bekervanbelgie-20251028-mechelen-lierse-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20251028
 DTEND;VALUE=DATE:20251029
 SUMMARY:MECHELEN | Kupa e Belgjikës | Raundi i shtatë | 🏟️ | Lierse 
@@ -638,7 +937,7 @@ DESCRIPTION:Fillimi: 20:30 (Europe/Madrid) · Kupa e Belgjikës\nStadiumi:
 END:VEVENT
 BEGIN:VEVENT
 UID:bekervanbelgie-20251028-mechelen-lierse@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20251028T193000Z
 DTEND:20251028T211500Z
 SUMMARY:Mechelen 2-1 Lierse
@@ -647,7 +946,7 @@ LOCATION:Achter de Kazerne\, Mechelen
 END:VEVENT
 BEGIN:VEVENT
 UID:bekervanbelgie-20251204-charleroi-mechelen-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20251204
 DTEND;VALUE=DATE:20251205
 SUMMARY:MECHELEN | Kupa e Belgjikës | Raundi i tetë | ✈️ | Charleroi 
@@ -657,7 +956,7 @@ DESCRIPTION:Fillimi: 20:30 (Europe/Madrid) · Kupa e Belgjikës\nStadiumi:
 END:VEVENT
 BEGIN:VEVENT
 UID:bekervanbelgie-20251204-charleroi-mechelen@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20251204T193000Z
 DTEND:20251204T211500Z
 SUMMARY:Charleroi 2-0 Mechelen

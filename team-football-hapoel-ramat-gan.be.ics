@@ -4,11 +4,50 @@ PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Hapoel Ramat Gan · Totes les competicions
-X-WR-CALDESC:Totes les competicions: Premier League\, State Cup.
-X-SPORTCAL-COMBINED:israelpremier,israelstatecup
+X-WR-CALDESC:Totes les competicions: Europa League\, Premier League\, State
+  Cup.
+X-SPORTCAL-COMBINED:europa,israelpremier,israelstatecup
+BEGIN:VEVENT
+UID:europa-20030924-hapoel-ramat-gan-pfc-levski-sofia-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20030924
+DTEND;VALUE=DATE:20030925
+SUMMARY:RAMAT GAN | Ліга Еўропы | Першы раўнд | 🏟️
+  | PFC Levski Sofia 🇧🇬
+DESCRIPTION:Пачатак: 15:30 (Europe/Madrid) · Ліга Еўропы 
+ УЕФА\nСтадыён: Mestský Stadion\, Dunajská Streda\, Slovakia
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20030924-hapoel-ramat-gan-pfc-levski-sofia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20030924T133000Z
+DTEND:20030924T151500Z
+SUMMARY:Hapoel Ramat Gan 0-1 PFC Levski Sofia
+DESCRIPTION:Ліга Еўропы УЕФА
+LOCATION:Mestský Stadion\, Dunajská Streda\, Slovakia
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20031015-pfc-levski-sofia-hapoel-ramat-gan-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20031015
+DTEND;VALUE=DATE:20031016
+SUMMARY:RAMAT GAN | Ліга Еўропы | Першы раўнд | ✈️ 
+ | PFC Levski Sofia 🇧🇬
+DESCRIPTION:Пачатак: 17:30 (Europe/Madrid) · Ліга Еўропы 
+ УЕФА\nСтадыён: Georgi Asparuhov Stadium\, Sofia
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20031015-pfc-levski-sofia-hapoel-ramat-gan@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20031015T153000Z
+DTEND:20031015T171500Z
+SUMMARY:PFC Levski Sofia 4-0 Hapoel Ramat Gan
+DESCRIPTION:Ліга Еўропы УЕФА
+LOCATION:Georgi Asparuhov Stadium\, Sofia
+END:VEVENT
 BEGIN:VEVENT
 UID:israelpremier-20120826-hapoel-ramat-gan-hapoel-tel-aviv-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20120826
 DTEND;VALUE=DATE:20120827
 SUMMARY:RAMAT GAN | Прэм'ер-ліга | Т1 | 🏟️ | Hapoel Tel Avi
@@ -17,7 +56,7 @@ DESCRIPTION:Ізраільская Прэм'ер-ліга
 END:VEVENT
 BEGIN:VEVENT
 UID:israelpremier-20120826-hapoel-ramat-gan-hapoel-tel-aviv@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20120826
 DTEND;VALUE=DATE:20120827
 SUMMARY:Hapoel Ramat Gan 0-1 Hapoel Tel Aviv
@@ -25,7 +64,7 @@ DESCRIPTION:Ізраільская Прэм'ер-ліга
 END:VEVENT
 BEGIN:VEVENT
 UID:israelpremier-20120901-bnei-yehuda-hapoel-ramat-gan-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20120901
 DTEND;VALUE=DATE:20120902
 SUMMARY:RAMAT GAN | Прэм'ер-ліга | Т2 | ✈️ | Bnei Yehuda 
@@ -34,7 +73,7 @@ DESCRIPTION:Ізраільская Прэм'ер-ліга
 END:VEVENT
 BEGIN:VEVENT
 UID:israelpremier-20120901-bnei-yehuda-hapoel-ramat-gan@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20120901
 DTEND;VALUE=DATE:20120902
 SUMMARY:Bnei Yehuda 1-0 Hapoel Ramat Gan
@@ -43,7 +82,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:israelpremier-20120915-hapoel-ramat-gan-ironi-nir-ramat-hasharon-dia@sp
  ortcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20120915
 DTEND;VALUE=DATE:20120916
 SUMMARY:RAMAT GAN | Прэм'ер-ліга | Т3 | 🏟️ | Ironi Nir Rama
@@ -53,7 +92,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:israelpremier-20120915-hapoel-ramat-gan-ironi-nir-ramat-hasharon@sportc
  al
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20120915
 DTEND;VALUE=DATE:20120916
 SUMMARY:Hapoel Ramat Gan 1-1 Ironi Nir Ramat HaSharon
@@ -61,7 +100,7 @@ DESCRIPTION:Ізраільская Прэм'ер-ліга
 END:VEVENT
 BEGIN:VEVENT
 UID:israelpremier-20120922-bnei-sakhnin-hapoel-ramat-gan-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20120922
 DTEND;VALUE=DATE:20120923
 SUMMARY:RAMAT GAN | Прэм'ер-ліга | Т4 | ✈️ | Bnei Sakhnin 
@@ -70,7 +109,7 @@ DESCRIPTION:Ізраільская Прэм'ер-ліга
 END:VEVENT
 BEGIN:VEVENT
 UID:israelpremier-20120922-bnei-sakhnin-hapoel-ramat-gan@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20120922
 DTEND;VALUE=DATE:20120923
 SUMMARY:Bnei Sakhnin 1-3 Hapoel Ramat Gan
@@ -78,7 +117,7 @@ DESCRIPTION:Ізраільская Прэм'ер-ліга
 END:VEVENT
 BEGIN:VEVENT
 UID:israelpremier-20120929-hapoel-ramat-gan-beitar-jerusalem-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20120929
 DTEND;VALUE=DATE:20120930
 SUMMARY:RAMAT GAN | Прэм'ер-ліга | Т5 | 🏟️ | Beitar Jerusal
@@ -87,7 +126,7 @@ DESCRIPTION:Ізраільская Прэм'ер-ліга
 END:VEVENT
 BEGIN:VEVENT
 UID:israelpremier-20120929-hapoel-ramat-gan-beitar-jerusalem@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20120929
 DTEND;VALUE=DATE:20120930
 SUMMARY:Hapoel Ramat Gan 2-2 Beitar Jerusalem
@@ -95,7 +134,7 @@ DESCRIPTION:Ізраільская Прэм'ер-ліга
 END:VEVENT
 BEGIN:VEVENT
 UID:israelpremier-20121006-maccabi-haifa-hapoel-ramat-gan-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20121006
 DTEND;VALUE=DATE:20121007
 SUMMARY:RAMAT GAN | Прэм'ер-ліга | Т6 | ✈️ | Maccabi Haifa 
@@ -104,7 +143,7 @@ DESCRIPTION:Ізраільская Прэм'ер-ліга
 END:VEVENT
 BEGIN:VEVENT
 UID:israelpremier-20121006-maccabi-haifa-hapoel-ramat-gan@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20121006
 DTEND;VALUE=DATE:20121007
 SUMMARY:Maccabi Haifa 2-0 Hapoel Ramat Gan
@@ -112,7 +151,7 @@ DESCRIPTION:Ізраільская Прэм'ер-ліга
 END:VEVENT
 BEGIN:VEVENT
 UID:israelpremier-20121020-hapoel-ramat-gan-maccabi-netanya-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20121020
 DTEND;VALUE=DATE:20121021
 SUMMARY:RAMAT GAN | Прэм'ер-ліга | Т7 | 🏟️ | Maccabi Netany
@@ -121,7 +160,7 @@ DESCRIPTION:Ізраільская Прэм'ер-ліга
 END:VEVENT
 BEGIN:VEVENT
 UID:israelpremier-20121020-hapoel-ramat-gan-maccabi-netanya@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20121020
 DTEND;VALUE=DATE:20121021
 SUMMARY:Hapoel Ramat Gan 1-1 Maccabi Netanya
@@ -129,7 +168,7 @@ DESCRIPTION:Ізраільская Прэм'ер-ліга
 END:VEVENT
 BEGIN:VEVENT
 UID:israelpremier-20121103-maccabi-tel-aviv-hapoel-ramat-gan-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20121103
 DTEND;VALUE=DATE:20121104
 SUMMARY:RAMAT GAN | Прэм'ер-ліга | Т8 | ✈️ | Maccabi Tel Avi
@@ -138,7 +177,7 @@ DESCRIPTION:Ізраільская Прэм'ер-ліга
 END:VEVENT
 BEGIN:VEVENT
 UID:israelpremier-20121103-maccabi-tel-aviv-hapoel-ramat-gan@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20121103
 DTEND;VALUE=DATE:20121104
 SUMMARY:Maccabi Tel Aviv 3-1 Hapoel Ramat Gan
@@ -147,7 +186,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:israelpremier-20121111-hapoel-ramat-gan-ironi-kiryat-shmona-dia@sportca
  l
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20121111
 DTEND;VALUE=DATE:20121112
 SUMMARY:RAMAT GAN | Прэм'ер-ліга | Т9 | 🏟️ | Ironi Kiryat S
@@ -156,7 +195,7 @@ DESCRIPTION:Ізраільская Прэм'ер-ліга
 END:VEVENT
 BEGIN:VEVENT
 UID:israelpremier-20121111-hapoel-ramat-gan-ironi-kiryat-shmona@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20121111
 DTEND;VALUE=DATE:20121112
 SUMMARY:Hapoel Ramat Gan 1-1 Ironi Kiryat Shmona
@@ -164,7 +203,7 @@ DESCRIPTION:Ізраільская Прэм'ер-ліга
 END:VEVENT
 BEGIN:VEVENT
 UID:israelpremier-20121124-hapoel-ramat-gan-f-c-ashdod-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20121124
 DTEND;VALUE=DATE:20121125
 SUMMARY:RAMAT GAN | Прэм'ер-ліга | Т11 | 🏟️ | F.C. Ashdod 
@@ -173,7 +212,7 @@ DESCRIPTION:Ізраільская Прэм'ер-ліга
 END:VEVENT
 BEGIN:VEVENT
 UID:israelpremier-20121124-hapoel-ramat-gan-f-c-ashdod@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20121124
 DTEND;VALUE=DATE:20121125
 SUMMARY:Hapoel Ramat Gan 0-1 F.C. Ashdod
@@ -181,7 +220,7 @@ DESCRIPTION:Ізраільская Прэм'ер-ліга
 END:VEVENT
 BEGIN:VEVENT
 UID:israelpremier-20121201-hapoel-acre-hapoel-ramat-gan-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20121201
 DTEND;VALUE=DATE:20121202
 SUMMARY:RAMAT GAN | Прэм'ер-ліга | Т12 | ✈️ | Hapoel Acre 
@@ -190,7 +229,7 @@ DESCRIPTION:Ізраільская Прэм'ер-ліга
 END:VEVENT
 BEGIN:VEVENT
 UID:israelpremier-20121201-hapoel-acre-hapoel-ramat-gan@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20121201
 DTEND;VALUE=DATE:20121202
 SUMMARY:Hapoel Acre 0-3 Hapoel Ramat Gan
@@ -198,7 +237,7 @@ DESCRIPTION:Ізраільская Прэм'ер-ліга
 END:VEVENT
 BEGIN:VEVENT
 UID:israelpremier-20121204-hapoel-be-er-sheva-hapoel-ramat-gan-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20121204
 DTEND;VALUE=DATE:20121205
 SUMMARY:RAMAT GAN | Прэм'ер-ліга | Т10 | ✈️ | Hapoel Be'er S
@@ -207,7 +246,7 @@ DESCRIPTION:Ізраільская Прэм'ер-ліга
 END:VEVENT
 BEGIN:VEVENT
 UID:israelpremier-20121204-hapoel-be-er-sheva-hapoel-ramat-gan@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20121204
 DTEND;VALUE=DATE:20121205
 SUMMARY:Hapoel Be'er Sheva 3-2 Hapoel Ramat Gan
@@ -215,7 +254,7 @@ DESCRIPTION:Ізраільская Прэм'ер-ліга
 END:VEVENT
 BEGIN:VEVENT
 UID:israelpremier-20121208-hapoel-ramat-gan-hapoel-haifa-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20121208
 DTEND;VALUE=DATE:20121209
 SUMMARY:RAMAT GAN | Прэм'ер-ліга | Т13 | 🏟️ | Hapoel Haifa 
@@ -224,7 +263,7 @@ DESCRIPTION:Ізраільская Прэм'ер-ліга
 END:VEVENT
 BEGIN:VEVENT
 UID:israelpremier-20121208-hapoel-ramat-gan-hapoel-haifa@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20121208
 DTEND;VALUE=DATE:20121209
 SUMMARY:Hapoel Ramat Gan 1-1 Hapoel Haifa
@@ -232,7 +271,7 @@ DESCRIPTION:Ізраільская Прэм'ер-ліга
 END:VEVENT
 BEGIN:VEVENT
 UID:israelpremier-20121215-hapoel-tel-aviv-hapoel-ramat-gan-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20121215
 DTEND;VALUE=DATE:20121216
 SUMMARY:RAMAT GAN | Прэм'ер-ліга | Т14 | ✈️ | Hapoel Tel Avi
@@ -241,7 +280,7 @@ DESCRIPTION:Ізраільская Прэм'ер-ліга
 END:VEVENT
 BEGIN:VEVENT
 UID:israelpremier-20121215-hapoel-tel-aviv-hapoel-ramat-gan@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20121215
 DTEND;VALUE=DATE:20121216
 SUMMARY:Hapoel Tel Aviv 2-2 Hapoel Ramat Gan
@@ -249,7 +288,7 @@ DESCRIPTION:Ізраільская Прэм'ер-ліга
 END:VEVENT
 BEGIN:VEVENT
 UID:israelpremier-20121222-hapoel-ramat-gan-bnei-yehuda-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20121222
 DTEND;VALUE=DATE:20121223
 SUMMARY:RAMAT GAN | Прэм'ер-ліга | Т15 | 🏟️ | Bnei Yehuda 
@@ -258,7 +297,7 @@ DESCRIPTION:Ізраільская Прэм'ер-ліга
 END:VEVENT
 BEGIN:VEVENT
 UID:israelpremier-20121222-hapoel-ramat-gan-bnei-yehuda@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20121222
 DTEND;VALUE=DATE:20121223
 SUMMARY:Hapoel Ramat Gan 1-0 Bnei Yehuda
@@ -267,7 +306,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:israelpremier-20121229-ironi-nir-ramat-hasharon-hapoel-ramat-gan-dia@sp
  ortcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20121229
 DTEND;VALUE=DATE:20121230
 SUMMARY:RAMAT GAN | Прэм'ер-ліга | Т16 | ✈️ | Ironi Nir Rama
@@ -277,7 +316,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:israelpremier-20121229-ironi-nir-ramat-hasharon-hapoel-ramat-gan@sportc
  al
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20121229
 DTEND;VALUE=DATE:20121230
 SUMMARY:Ironi Nir Ramat HaSharon 1-0 Hapoel Ramat Gan
@@ -285,7 +324,7 @@ DESCRIPTION:Ізраільская Прэм'ер-ліга
 END:VEVENT
 BEGIN:VEVENT
 UID:israelpremier-20130105-hapoel-ramat-gan-bnei-sakhnin-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20130105
 DTEND;VALUE=DATE:20130106
 SUMMARY:RAMAT GAN | Прэм'ер-ліга | Т17 | 🏟️ | Bnei Sakhnin 
@@ -294,7 +333,7 @@ DESCRIPTION:Ізраільская Прэм'ер-ліга
 END:VEVENT
 BEGIN:VEVENT
 UID:israelpremier-20130105-hapoel-ramat-gan-bnei-sakhnin@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20130105
 DTEND;VALUE=DATE:20130106
 SUMMARY:Hapoel Ramat Gan 2-1 Bnei Sakhnin
@@ -302,7 +341,7 @@ DESCRIPTION:Ізраільская Прэм'ер-ліга
 END:VEVENT
 BEGIN:VEVENT
 UID:israelpremier-20130113-beitar-jerusalem-hapoel-ramat-gan-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20130113
 DTEND;VALUE=DATE:20130114
 SUMMARY:RAMAT GAN | Прэм'ер-ліга | Т18 | ✈️ | Beitar Jerusal
@@ -311,7 +350,7 @@ DESCRIPTION:Ізраільская Прэм'ер-ліга
 END:VEVENT
 BEGIN:VEVENT
 UID:israelpremier-20130113-beitar-jerusalem-hapoel-ramat-gan@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20130113
 DTEND;VALUE=DATE:20130114
 SUMMARY:Beitar Jerusalem 3-2 Hapoel Ramat Gan
@@ -319,7 +358,7 @@ DESCRIPTION:Ізраільская Прэм'ер-ліга
 END:VEVENT
 BEGIN:VEVENT
 UID:israelpremier-20130120-hapoel-ramat-gan-maccabi-haifa-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20130120
 DTEND;VALUE=DATE:20130121
 SUMMARY:RAMAT GAN | Прэм'ер-ліга | Т19 | 🏟️ | Maccabi Haifa
@@ -328,7 +367,7 @@ DESCRIPTION:Ізраільская Прэм'ер-ліга
 END:VEVENT
 BEGIN:VEVENT
 UID:israelpremier-20130120-hapoel-ramat-gan-maccabi-haifa@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20130120
 DTEND;VALUE=DATE:20130121
 SUMMARY:Hapoel Ramat Gan 0-3 Maccabi Haifa
@@ -336,7 +375,7 @@ DESCRIPTION:Ізраільская Прэм'ер-ліга
 END:VEVENT
 BEGIN:VEVENT
 UID:israelpremier-20130126-maccabi-netanya-hapoel-ramat-gan-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20130126
 DTEND;VALUE=DATE:20130127
 SUMMARY:RAMAT GAN | Прэм'ер-ліга | Т20 | ✈️ | Maccabi Netany
@@ -345,7 +384,7 @@ DESCRIPTION:Ізраільская Прэм'ер-ліга
 END:VEVENT
 BEGIN:VEVENT
 UID:israelpremier-20130126-maccabi-netanya-hapoel-ramat-gan@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20130126
 DTEND;VALUE=DATE:20130127
 SUMMARY:Maccabi Netanya 1-1 Hapoel Ramat Gan
@@ -353,7 +392,7 @@ DESCRIPTION:Ізраільская Прэм'ер-ліга
 END:VEVENT
 BEGIN:VEVENT
 UID:israelpremier-20130202-hapoel-ramat-gan-maccabi-tel-aviv-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20130202
 DTEND;VALUE=DATE:20130203
 SUMMARY:RAMAT GAN | Прэм'ер-ліга | Т21 | 🏟️ | Maccabi Tel A
@@ -362,7 +401,7 @@ DESCRIPTION:Ізраільская Прэм'ер-ліга
 END:VEVENT
 BEGIN:VEVENT
 UID:israelpremier-20130202-hapoel-ramat-gan-maccabi-tel-aviv@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20130202
 DTEND;VALUE=DATE:20130203
 SUMMARY:Hapoel Ramat Gan 0-1 Maccabi Tel Aviv
@@ -371,7 +410,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:israelpremier-20130209-ironi-kiryat-shmona-hapoel-ramat-gan-dia@sportca
  l
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20130209
 DTEND;VALUE=DATE:20130210
 SUMMARY:RAMAT GAN | Прэм'ер-ліга | Т22 | ✈️ | Ironi Kiryat S
@@ -380,7 +419,7 @@ DESCRIPTION:Ізраільская Прэм'ер-ліга
 END:VEVENT
 BEGIN:VEVENT
 UID:israelpremier-20130209-ironi-kiryat-shmona-hapoel-ramat-gan@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20130209
 DTEND;VALUE=DATE:20130210
 SUMMARY:Ironi Kiryat Shmona 3-1 Hapoel Ramat Gan
@@ -388,7 +427,7 @@ DESCRIPTION:Ізраільская Прэм'ер-ліга
 END:VEVENT
 BEGIN:VEVENT
 UID:israelpremier-20130216-hapoel-ramat-gan-hapoel-be-er-sheva-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20130216
 DTEND;VALUE=DATE:20130217
 SUMMARY:RAMAT GAN | Прэм'ер-ліга | Т23 | 🏟️ | Hapoel Be'er 
@@ -397,7 +436,7 @@ DESCRIPTION:Ізраільская Прэм'ер-ліга
 END:VEVENT
 BEGIN:VEVENT
 UID:israelpremier-20130216-hapoel-ramat-gan-hapoel-be-er-sheva@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20130216
 DTEND;VALUE=DATE:20130217
 SUMMARY:Hapoel Ramat Gan 3-0 Hapoel Be'er Sheva
@@ -405,7 +444,7 @@ DESCRIPTION:Ізраільская Прэм'ер-ліга
 END:VEVENT
 BEGIN:VEVENT
 UID:israelpremier-20130223-f-c-ashdod-hapoel-ramat-gan-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20130223
 DTEND;VALUE=DATE:20130224
 SUMMARY:RAMAT GAN | Прэм'ер-ліга | Т24 | ✈️ | F.C. Ashdod 
@@ -414,7 +453,7 @@ DESCRIPTION:Ізраільская Прэм'ер-ліга
 END:VEVENT
 BEGIN:VEVENT
 UID:israelpremier-20130223-f-c-ashdod-hapoel-ramat-gan@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20130223
 DTEND;VALUE=DATE:20130224
 SUMMARY:F.C. Ashdod 2-3 Hapoel Ramat Gan
@@ -422,7 +461,7 @@ DESCRIPTION:Ізраільская Прэм'ер-ліга
 END:VEVENT
 BEGIN:VEVENT
 UID:israelpremier-20130302-hapoel-ramat-gan-hapoel-acre-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20130302
 DTEND;VALUE=DATE:20130303
 SUMMARY:RAMAT GAN | Прэм'ер-ліга | Т25 | 🏟️ | Hapoel Acre 
@@ -431,7 +470,7 @@ DESCRIPTION:Ізраільская Прэм'ер-ліга
 END:VEVENT
 BEGIN:VEVENT
 UID:israelpremier-20130302-hapoel-ramat-gan-hapoel-acre@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20130302
 DTEND;VALUE=DATE:20130303
 SUMMARY:Hapoel Ramat Gan 1-2 Hapoel Acre
@@ -439,7 +478,7 @@ DESCRIPTION:Ізраільская Прэм'ер-ліга
 END:VEVENT
 BEGIN:VEVENT
 UID:israelpremier-20130309-hapoel-haifa-hapoel-ramat-gan-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20130309
 DTEND;VALUE=DATE:20130310
 SUMMARY:RAMAT GAN | Прэм'ер-ліга | Т26 | ✈️ | Hapoel Haifa 
@@ -448,7 +487,7 @@ DESCRIPTION:Ізраільская Прэм'ер-ліга
 END:VEVENT
 BEGIN:VEVENT
 UID:israelpremier-20130309-hapoel-haifa-hapoel-ramat-gan@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20130309
 DTEND;VALUE=DATE:20130310
 SUMMARY:Hapoel Haifa 2-1 Hapoel Ramat Gan
@@ -456,7 +495,7 @@ DESCRIPTION:Ізраільская Прэм'ер-ліга
 END:VEVENT
 BEGIN:VEVENT
 UID:israelpremier-20130317-beitar-jerusalem-hapoel-ramat-gan-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20130317
 DTEND;VALUE=DATE:20130318
 SUMMARY:RAMAT GAN | Прэм'ер-ліга | Т27 | ✈️ | Beitar Jerusal
@@ -465,7 +504,7 @@ DESCRIPTION:Ізраільская Прэм'ер-ліга
 END:VEVENT
 BEGIN:VEVENT
 UID:israelpremier-20130317-beitar-jerusalem-hapoel-ramat-gan@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20130317
 DTEND;VALUE=DATE:20130318
 SUMMARY:Beitar Jerusalem 1-2 Hapoel Ramat Gan
@@ -473,7 +512,7 @@ DESCRIPTION:Ізраільская Прэм'ер-ліга
 END:VEVENT
 BEGIN:VEVENT
 UID:israelpremier-20130330-hapoel-ramat-gan-hapoel-be-er-sheva-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20130330
 DTEND;VALUE=DATE:20130331
 SUMMARY:RAMAT GAN | Прэм'ер-ліга | Т28 | 🏟️ | Hapoel Be'er 
@@ -482,7 +521,7 @@ DESCRIPTION:Ізраільская Прэм'ер-ліга
 END:VEVENT
 BEGIN:VEVENT
 UID:israelpremier-20130330-hapoel-ramat-gan-hapoel-be-er-sheva@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20130330
 DTEND;VALUE=DATE:20130331
 SUMMARY:Hapoel Ramat Gan 1-1 Hapoel Be'er Sheva
@@ -490,7 +529,7 @@ DESCRIPTION:Ізраільская Прэм'ер-ліга
 END:VEVENT
 BEGIN:VEVENT
 UID:israelpremier-20130406-hapoel-haifa-hapoel-ramat-gan-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20130406
 DTEND;VALUE=DATE:20130407
 SUMMARY:RAMAT GAN | Прэм'ер-ліга | Т29 | ✈️ | Hapoel Haifa 
@@ -499,7 +538,7 @@ DESCRIPTION:Ізраільская Прэм'ер-ліга
 END:VEVENT
 BEGIN:VEVENT
 UID:israelpremier-20130406-hapoel-haifa-hapoel-ramat-gan@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20130406
 DTEND;VALUE=DATE:20130407
 SUMMARY:Hapoel Haifa 1-0 Hapoel Ramat Gan
@@ -507,7 +546,7 @@ DESCRIPTION:Ізраільская Прэм'ер-ліга
 END:VEVENT
 BEGIN:VEVENT
 UID:israelpremier-20130413-hapoel-ramat-gan-maccabi-netanya-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20130413
 DTEND;VALUE=DATE:20130414
 SUMMARY:RAMAT GAN | Прэм'ер-ліга | Т30 | 🏟️ | Maccabi Netan
@@ -516,7 +555,7 @@ DESCRIPTION:Ізраільская Прэм'ер-ліга
 END:VEVENT
 BEGIN:VEVENT
 UID:israelpremier-20130413-hapoel-ramat-gan-maccabi-netanya@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20130413
 DTEND;VALUE=DATE:20130414
 SUMMARY:Hapoel Ramat Gan 0-0 Maccabi Netanya
@@ -524,7 +563,7 @@ DESCRIPTION:Ізраільская Прэм'ер-ліга
 END:VEVENT
 BEGIN:VEVENT
 UID:israelpremier-20130423-bnei-sakhnin-hapoel-ramat-gan-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20130423
 DTEND;VALUE=DATE:20130424
 SUMMARY:RAMAT GAN | Прэм'ер-ліга | Т31 | ✈️ | Bnei Sakhnin 
@@ -533,7 +572,7 @@ DESCRIPTION:Ізраільская Прэм'ер-ліга
 END:VEVENT
 BEGIN:VEVENT
 UID:israelpremier-20130423-bnei-sakhnin-hapoel-ramat-gan@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20130423
 DTEND;VALUE=DATE:20130424
 SUMMARY:Bnei Sakhnin 1-0 Hapoel Ramat Gan
@@ -541,7 +580,7 @@ DESCRIPTION:Ізраільская Прэм'ер-ліга
 END:VEVENT
 BEGIN:VEVENT
 UID:israelpremier-20130427-hapoel-acre-hapoel-ramat-gan-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20130427
 DTEND;VALUE=DATE:20130428
 SUMMARY:RAMAT GAN | Прэм'ер-ліга | Т32 | ✈️ | Hapoel Acre 
@@ -550,7 +589,7 @@ DESCRIPTION:Ізраільская Прэм'ер-ліга
 END:VEVENT
 BEGIN:VEVENT
 UID:israelpremier-20130427-hapoel-acre-hapoel-ramat-gan@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20130427
 DTEND;VALUE=DATE:20130428
 SUMMARY:Hapoel Acre 2-1 Hapoel Ramat Gan
@@ -558,7 +597,7 @@ DESCRIPTION:Ізраільская Прэм'ер-ліга
 END:VEVENT
 BEGIN:VEVENT
 UID:israelpremier-20130504-hapoel-ramat-gan-f-c-ashdod-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20130504
 DTEND;VALUE=DATE:20130505
 SUMMARY:RAMAT GAN | Прэм'ер-ліга | Т33 | 🏟️ | F.C. Ashdod 
@@ -567,7 +606,7 @@ DESCRIPTION:Ізраільская Прэм'ер-ліга
 END:VEVENT
 BEGIN:VEVENT
 UID:israelpremier-20130504-hapoel-ramat-gan-f-c-ashdod@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20130504
 DTEND;VALUE=DATE:20130505
 SUMMARY:Hapoel Ramat Gan 1-2 F.C. Ashdod
@@ -576,7 +615,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:israelstatecup-20210315-beitar-tel-aviv-bat-yam-hapoel-ramat-gan-dia@sp
  ortcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20210315
 DTEND;VALUE=DATE:20210316
 SUMMARY:RAMAT GAN | State Cup | 1/8 фіналу | ✈️ | Beitar Tel Aviv
@@ -587,7 +626,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:israelstatecup-20210315-beitar-tel-aviv-bat-yam-hapoel-ramat-gan@sportc
  al
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20210315T180000Z
 DTEND:20210315T194500Z
 SUMMARY:Beitar Tel Aviv Bat Yam 3-1 Hapoel Ramat Gan
@@ -596,7 +635,7 @@ LOCATION:Ness Ziona Stadium\, Ness Ziona
 END:VEVENT
 BEGIN:VEVENT
 UID:israelpremier-20260822-maccabi-haifa-hapoel-ramat-gan-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260822
 DTEND;VALUE=DATE:20260823
 SUMMARY:RAMAT GAN | Прэм'ер-ліга | Т1 | ✈️ | Maccabi Haifa 
@@ -606,7 +645,7 @@ DESCRIPTION:Пачатак: 19:30 (Europe/Madrid) · Ізраільская
 END:VEVENT
 BEGIN:VEVENT
 UID:israelpremier-20260822-maccabi-haifa-hapoel-ramat-gan@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20260822T173000Z
 DTEND:20260822T191500Z
 SUMMARY:Maccabi Haifa 2-1 Hapoel Ramat Gan
@@ -615,7 +654,7 @@ LOCATION:Sammy Ofer Stadium\, Haifa
 END:VEVENT
 BEGIN:VEVENT
 UID:israelpremier-20260829-hapoel-ramat-gan-hapoel-be-er-sheva-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260829
 DTEND;VALUE=DATE:20260830
 SUMMARY:RAMAT GAN | Прэм'ер-ліга | Т2 | 🏟️ | Hapoel Be'er S
@@ -625,7 +664,7 @@ DESCRIPTION:Пачатак: 19:00 (Europe/Madrid) · Ізраільская
 END:VEVENT
 BEGIN:VEVENT
 UID:israelpremier-20260829-hapoel-ramat-gan-hapoel-be-er-sheva@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20260829T170000Z
 DTEND:20260829T184500Z
 SUMMARY:Hapoel Ramat Gan 1-2 Hapoel Be'er Sheva
@@ -634,7 +673,7 @@ LOCATION:Rehovot Stadium\, Rehovot
 END:VEVENT
 BEGIN:VEVENT
 UID:israelpremier-20260907-hapoel-tel-aviv-hapoel-ramat-gan-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260907
 DTEND;VALUE=DATE:20260908
 SUMMARY:RAMAT GAN | Прэм'ер-ліга | Т3 | ✈️ | Hapoel Tel Aviv
@@ -644,7 +683,7 @@ DESCRIPTION:Пачатак: 19:00 (Europe/Madrid) · Ізраільская
 END:VEVENT
 BEGIN:VEVENT
 UID:israelpremier-20260907-hapoel-tel-aviv-hapoel-ramat-gan@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20260907T170000Z
 DTEND:20260907T184500Z
 SUMMARY:Hapoel Tel Aviv 4-0 Hapoel Ramat Gan
@@ -653,7 +692,7 @@ LOCATION:Bloomfield Stadium\, Tel Aviv
 END:VEVENT
 BEGIN:VEVENT
 UID:israelpremier-20260914-hapoel-ramat-gan-maccabi-netanya-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260914
 DTEND;VALUE=DATE:20260915
 SUMMARY:RAMAT GAN | Прэм'ер-ліга | Т4 | 🏟️ | Maccabi Netany
@@ -663,7 +702,7 @@ DESCRIPTION:Пачатак: 18:30 (Europe/Madrid) · Ізраільская
 END:VEVENT
 BEGIN:VEVENT
 UID:israelpremier-20260914-hapoel-ramat-gan-maccabi-netanya@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20260914T163000Z
 DTEND:20260914T181500Z
 SUMMARY:Hapoel Ramat Gan 2-0 Maccabi Netanya
@@ -672,7 +711,7 @@ LOCATION:Rehovot Stadium\, Rehovot
 END:VEVENT
 BEGIN:VEVENT
 UID:israelpremier-20260919-bnei-sakhnin-hapoel-ramat-gan-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260919
 DTEND;VALUE=DATE:20260920
 SUMMARY:RAMAT GAN | Прэм'ер-ліга | Т5 | ✈️ | Bnei Sakhnin 
@@ -682,7 +721,7 @@ DESCRIPTION:Пачатак: 18:30 (Europe/Madrid) · Ізраільская
 END:VEVENT
 BEGIN:VEVENT
 UID:israelpremier-20260919-bnei-sakhnin-hapoel-ramat-gan@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20260919T163000Z
 DTEND:20260919T181500Z
 SUMMARY:Bnei Sakhnin 1-0 Hapoel Ramat Gan
@@ -691,7 +730,7 @@ LOCATION:Doha Stadium\, Sakhnin
 END:VEVENT
 BEGIN:VEVENT
 UID:israelpremier-20261011-hapoel-ramat-gan-beitar-jerusalem-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20261011
 DTEND;VALUE=DATE:20261012
 SUMMARY:RAMAT GAN | Прэм'ер-ліга | Т6 | 🏟️ | Beitar Jerusal
@@ -701,7 +740,7 @@ DESCRIPTION:Пачатак: 19:15 (Europe/Madrid) · Ізраільская
 END:VEVENT
 BEGIN:VEVENT
 UID:israelpremier-20261011-hapoel-ramat-gan-beitar-jerusalem@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20261011T171500Z
 DTEND:20261011T190000Z
 SUMMARY:Hapoel Ramat Gan 0-4 Beitar Jerusalem
@@ -710,7 +749,7 @@ LOCATION:Rehovot Stadium\, Rehovot
 END:VEVENT
 BEGIN:VEVENT
 UID:israelpremier-20261017-hapoel-haifa-hapoel-ramat-gan-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20261017
 DTEND;VALUE=DATE:20261018
 SUMMARY:RAMAT GAN | Прэм'ер-ліга | Т7 | ✈️ | Hapoel Haifa 
@@ -720,7 +759,7 @@ DESCRIPTION:Пачатак: 18:00 (Europe/Madrid) · Ізраільская
 END:VEVENT
 BEGIN:VEVENT
 UID:israelpremier-20261017-hapoel-haifa-hapoel-ramat-gan@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20261017T160000Z
 DTEND:20261017T174500Z
 SUMMARY:Hapoel Haifa 0-2 Hapoel Ramat Gan
@@ -730,7 +769,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:israelpremier-20261024-hapoel-ramat-gan-maccabi-petah-tikva-dia@sportca
  l
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20261024
 DTEND;VALUE=DATE:20261025
 SUMMARY:RAMAT GAN | Прэм'ер-ліга | Т8 | 🏟️ | Maccabi Petah 
@@ -740,7 +779,7 @@ DESCRIPTION:Пачатак: 18:00 (Europe/Madrid) · Ізраільская
 END:VEVENT
 BEGIN:VEVENT
 UID:israelpremier-20261024-hapoel-ramat-gan-maccabi-petah-tikva@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20261024T160000Z
 DTEND:20261024T174500Z
 SUMMARY:Hapoel Ramat Gan 1-2 Maccabi Petah Tikva
@@ -749,7 +788,7 @@ LOCATION:Rehovot Stadium\, Rehovot
 END:VEVENT
 BEGIN:VEVENT
 UID:israelpremier-20261102-hapoel-ramat-gan-maccabi-tel-aviv-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20261102
 DTEND;VALUE=DATE:20261103
 SUMMARY:RAMAT GAN | Прэм'ер-ліга | Т9 | 🏟️ | Maccabi Tel Av
@@ -759,7 +798,7 @@ DESCRIPTION:Пачатак: 19:00 (Europe/Madrid) · Ізраільская
 END:VEVENT
 BEGIN:VEVENT
 UID:israelpremier-20261102-hapoel-ramat-gan-maccabi-tel-aviv@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20261102T180000Z
 DTEND:20261102T194500Z
 SUMMARY:Hapoel Ramat Gan 0-5 Maccabi Tel Aviv
@@ -768,7 +807,7 @@ LOCATION:Rehovot Stadium\, Rehovot
 END:VEVENT
 BEGIN:VEVENT
 UID:israelpremier-20261107-hapoel-petah-tikva-hapoel-ramat-gan-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20261107
 DTEND;VALUE=DATE:20261108
 SUMMARY:RAMAT GAN | Прэм'ер-ліга | Т10 | ✈️ | Hapoel Petah T
@@ -778,7 +817,7 @@ DESCRIPTION:Пачатак: 14:00 (Europe/Madrid) · Ізраільская
 END:VEVENT
 BEGIN:VEVENT
 UID:israelpremier-20261107-hapoel-petah-tikva-hapoel-ramat-gan@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20261107T130000Z
 DTEND:20261107T144500Z
 SUMMARY:Hapoel Petah Tikva 2-1 Hapoel Ramat Gan
@@ -788,7 +827,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:israelpremier-20261128-hapoel-ramat-gan-ironi-kiryat-shmona-dia@sportca
  l
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
 SUMMARY:RAMAT GAN | Прэм'ер-ліга | Т11 | 🏟️ | Ironi Kiryat 
@@ -798,7 +837,7 @@ DESCRIPTION:Пачатак: 16:30 (Europe/Madrid) · Ізраільская
 END:VEVENT
 BEGIN:VEVENT
 UID:israelpremier-20261128-hapoel-ramat-gan-ironi-kiryat-shmona@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20261128T153000Z
 DTEND:20261128T171500Z
 SUMMARY:Hapoel Ramat Gan 1-0 Ironi Kiryat Shmona
@@ -807,7 +846,7 @@ LOCATION:Rehovot Stadium\, Rehovot
 END:VEVENT
 BEGIN:VEVENT
 UID:israelpremier-20261201-ironi-tiberias-hapoel-ramat-gan-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
 SUMMARY:RAMAT GAN | Прэм'ер-ліга | Т12 | ✈️ | Ironi Tiberias
@@ -817,7 +856,7 @@ DESCRIPTION:Пачатак: 18:30 (Europe/Madrid) · Ізраільская
 END:VEVENT
 BEGIN:VEVENT
 UID:israelpremier-20261201-ironi-tiberias-hapoel-ramat-gan@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20261201T173000Z
 DTEND:20261201T191500Z
 SUMMARY:Ironi Tiberias 1-0 Hapoel Ramat Gan
@@ -826,7 +865,7 @@ LOCATION:Barel Stadium\, Nof HaGalil
 END:VEVENT
 BEGIN:VEVENT
 UID:israelpremier-20261205-hapoel-ramat-gan-hapoel-jerusalem-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:RAMAT GAN | Прэм'ер-ліга | Т13 | 🏟️ | Hapoel Jerusa
@@ -836,7 +875,7 @@ DESCRIPTION:Пачатак: 17:00 (Europe/Madrid) · Ізраільская
 END:VEVENT
 BEGIN:VEVENT
 UID:israelpremier-20261205-hapoel-ramat-gan-hapoel-jerusalem@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20261205T160000Z
 DTEND:20261205T174500Z
 SUMMARY:Hapoel Ramat Gan 0-0 Hapoel Jerusalem
@@ -845,7 +884,7 @@ LOCATION:Rehovot Stadium\, Rehovot
 END:VEVENT
 BEGIN:VEVENT
 UID:israelpremier-20261212-hapoel-ramat-gan-maccabi-haifa-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:RAMAT GAN | Прэм'ер-ліга | Т14 | 🏟️ | Maccabi Haifa
@@ -855,7 +894,7 @@ DESCRIPTION:Пачатак: 16:30 (Europe/Madrid) · Ізраільская
 END:VEVENT
 BEGIN:VEVENT
 UID:israelpremier-20261212-hapoel-ramat-gan-maccabi-haifa@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20261212T153000Z
 DTEND:20261212T171500Z
 SUMMARY:Hapoel Ramat Gan 0-2 Maccabi Haifa
@@ -864,7 +903,7 @@ LOCATION:Rehovot Stadium\, Rehovot
 END:VEVENT
 BEGIN:VEVENT
 UID:israelpremier-20261220-hapoel-be-er-sheva-hapoel-ramat-gan-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:RAMAT GAN | Прэм'ер-ліга | Т15 | ✈️ | Hapoel Be'er S
@@ -874,7 +913,7 @@ DESCRIPTION:Пачатак: 19:15 (Europe/Madrid) · Ізраільская
 END:VEVENT
 BEGIN:VEVENT
 UID:israelpremier-20261220-hapoel-be-er-sheva-hapoel-ramat-gan@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20261220T181500Z
 DTEND:20261220T200000Z
 SUMMARY:Hapoel Be'er Sheva - Hapoel Ramat Gan
@@ -883,7 +922,7 @@ LOCATION:Turner Stadium\, Be'er Sheva
 END:VEVENT
 BEGIN:VEVENT
 UID:israelpremier-20261230-hapoel-ramat-gan-hapoel-tel-aviv-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:RAMAT GAN | Прэм'ер-ліга | Т16 | 🏟️ | Hapoel Tel Av
@@ -893,7 +932,7 @@ DESCRIPTION:Пачатак: 19:00 (Europe/Madrid) · Ізраільская
 END:VEVENT
 BEGIN:VEVENT
 UID:israelpremier-20261230-hapoel-ramat-gan-hapoel-tel-aviv@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20261230T180000Z
 DTEND:20261230T194500Z
 SUMMARY:Hapoel Ramat Gan - Hapoel Tel Aviv
@@ -902,7 +941,7 @@ LOCATION:Rehovot Stadium\, Rehovot
 END:VEVENT
 BEGIN:VEVENT
 UID:israelpremier-20270102-maccabi-netanya-hapoel-ramat-gan-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
 SUMMARY:RAMAT GAN | Прэм'ер-ліга | Т17 | ✈️ | Maccabi Netany
@@ -912,7 +951,7 @@ DESCRIPTION:Пачатак: 16:30 (Europe/Madrid) · Ізраільская
 END:VEVENT
 BEGIN:VEVENT
 UID:israelpremier-20270102-maccabi-netanya-hapoel-ramat-gan@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20270102T153000Z
 DTEND:20270102T171500Z
 SUMMARY:Maccabi Netanya - Hapoel Ramat Gan
@@ -921,7 +960,7 @@ LOCATION:Miriam Stadium\, Netanya
 END:VEVENT
 BEGIN:VEVENT
 UID:israelpremier-20270109-hapoel-ramat-gan-bnei-sakhnin-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:RAMAT GAN | Прэм'ер-ліга | Т18 | 🏟️ | Bnei Sakhnin 
@@ -931,7 +970,7 @@ DESCRIPTION:Час чакае пацверджання · Ізраільс
 END:VEVENT
 BEGIN:VEVENT
 UID:israelpremier-20270109-hapoel-ramat-gan-bnei-sakhnin@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:Hapoel Ramat Gan - Bnei Sakhnin · TBD
@@ -942,7 +981,7 @@ LOCATION:Rehovot Stadium\, Rehovot
 END:VEVENT
 BEGIN:VEVENT
 UID:israelpremier-20270116-beitar-jerusalem-hapoel-ramat-gan-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:RAMAT GAN | Прэм'ер-ліга | Т19 | ✈️ | Beitar Jerusal
@@ -952,7 +991,7 @@ DESCRIPTION:Час чакае пацверджання · Ізраільс
 END:VEVENT
 BEGIN:VEVENT
 UID:israelpremier-20270116-beitar-jerusalem-hapoel-ramat-gan@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:Beitar Jerusalem - Hapoel Ramat Gan · TBD
@@ -963,7 +1002,7 @@ LOCATION:Teddy Stadium\, Jerusalem
 END:VEVENT
 BEGIN:VEVENT
 UID:israelpremier-20270123-hapoel-ramat-gan-hapoel-haifa-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
 SUMMARY:RAMAT GAN | Прэм'ер-ліга | Т20 | 🏟️ | Hapoel Haifa 
@@ -973,7 +1012,7 @@ DESCRIPTION:Час чакае пацверджання · Ізраільс
 END:VEVENT
 BEGIN:VEVENT
 UID:israelpremier-20270123-hapoel-ramat-gan-hapoel-haifa@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
 SUMMARY:Hapoel Ramat Gan - Hapoel Haifa · TBD
@@ -985,7 +1024,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:israelpremier-20270130-maccabi-petah-tikva-hapoel-ramat-gan-dia@sportca
  l
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:RAMAT GAN | Прэм'ер-ліга | Т21 | ✈️ | Maccabi Petah 
@@ -995,7 +1034,7 @@ DESCRIPTION:Час чакае пацверджання · Ізраільс
 END:VEVENT
 BEGIN:VEVENT
 UID:israelpremier-20270130-maccabi-petah-tikva-hapoel-ramat-gan@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:Maccabi Petah Tikva - Hapoel Ramat Gan · TBD
@@ -1006,7 +1045,7 @@ LOCATION:HaMoshava Stadium\, Petah Tikva
 END:VEVENT
 BEGIN:VEVENT
 UID:israelpremier-20270206-maccabi-tel-aviv-hapoel-ramat-gan-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:RAMAT GAN | Прэм'ер-ліга | Т22 | ✈️ | Maccabi Tel Av
@@ -1016,7 +1055,7 @@ DESCRIPTION:Час чакае пацверджання · Ізраільс
 END:VEVENT
 BEGIN:VEVENT
 UID:israelpremier-20270206-maccabi-tel-aviv-hapoel-ramat-gan@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:Maccabi Tel Aviv - Hapoel Ramat Gan · TBD
@@ -1027,7 +1066,7 @@ LOCATION:Bloomfield Stadium\, Tel Aviv
 END:VEVENT
 BEGIN:VEVENT
 UID:israelpremier-20270213-hapoel-ramat-gan-hapoel-petah-tikva-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 SUMMARY:RAMAT GAN | Прэм'ер-ліга | Т23 | 🏟️ | Hapoel Petah 
@@ -1037,7 +1076,7 @@ DESCRIPTION:Час чакае пацверджання · Ізраільс
 END:VEVENT
 BEGIN:VEVENT
 UID:israelpremier-20270213-hapoel-ramat-gan-hapoel-petah-tikva@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 SUMMARY:Hapoel Ramat Gan - Hapoel Petah Tikva · TBD
@@ -1049,7 +1088,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:israelpremier-20270220-ironi-kiryat-shmona-hapoel-ramat-gan-dia@sportca
  l
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:RAMAT GAN | Прэм'ер-ліга | Т24 | ✈️ | Ironi Kiryat S
@@ -1059,7 +1098,7 @@ DESCRIPTION:Час чакае пацверджання · Ізраільс
 END:VEVENT
 BEGIN:VEVENT
 UID:israelpremier-20270220-ironi-kiryat-shmona-hapoel-ramat-gan@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:Ironi Kiryat Shmona - Hapoel Ramat Gan · TBD
@@ -1070,7 +1109,7 @@ LOCATION:Miriam Stadium\, Netanya
 END:VEVENT
 BEGIN:VEVENT
 UID:israelpremier-20270227-hapoel-ramat-gan-ironi-tiberias-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:RAMAT GAN | Прэм'ер-ліга | Т25 | 🏟️ | Ironi Tiberia
@@ -1080,7 +1119,7 @@ DESCRIPTION:Час чакае пацверджання · Ізраільс
 END:VEVENT
 BEGIN:VEVENT
 UID:israelpremier-20270227-hapoel-ramat-gan-ironi-tiberias@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:Hapoel Ramat Gan - Ironi Tiberias · TBD
@@ -1091,7 +1130,7 @@ LOCATION:Rehovot Stadium\, Rehovot
 END:VEVENT
 BEGIN:VEVENT
 UID:israelpremier-20270306-hapoel-jerusalem-hapoel-ramat-gan-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20270307
 SUMMARY:RAMAT GAN | Прэм'ер-ліга | Т26 | ✈️ | Hapoel Jerusal
@@ -1101,7 +1140,7 @@ DESCRIPTION:Час чакае пацверджання · Ізраільс
 END:VEVENT
 BEGIN:VEVENT
 UID:israelpremier-20270306-hapoel-jerusalem-hapoel-ramat-gan@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20270307
 SUMMARY:Hapoel Jerusalem - Hapoel Ramat Gan · TBD

@@ -4,11 +4,52 @@ PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Unirea Urziceni · Totes les competicions
-X-WR-CALDESC:Totes les competicions: Champions\, Supercupa României.
-X-SPORTCAL-COMBINED:champions,supercuparomaniei
+X-WR-CALDESC:Totes les competicions: Champions\, Europa League\, Supercupa 
+ României.
+X-SPORTCAL-COMBINED:champions,europa,supercuparomaniei
+BEGIN:VEVENT
+UID:europa-20080918-hamburger-sv-unirea-urziceni-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20080918
+DTEND;VALUE=DATE:20080919
+SUMMARY:UNIREA URZICENI | ევროპა ლიგა | Პირვე
+ ლი რაუნდი | ✈️ | Hamburger SV
+DESCRIPTION:დაწყება: 19:00 (Europe/Madrid) · უეფას
+  ევროპა ლიგა\nსტადიონი: HSH Nordbank A
+ rena\, Hamburg
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20080918-hamburger-sv-unirea-urziceni@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20080918T170000Z
+DTEND:20080918T184500Z
+SUMMARY:Hamburger SV 0-0 Unirea Urziceni
+DESCRIPTION:უეფას ევროპა ლიგა
+LOCATION:HSH Nordbank Arena\, Hamburg
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20081002-unirea-urziceni-hamburger-sv-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20081002
+DTEND;VALUE=DATE:20081003
+SUMMARY:UNIREA URZICENI | ევროპა ლიგა | Პირვე
+ ლი რაუნდი | 🏟️ | Hamburger SV
+DESCRIPTION:დაწყება: 18:00 (Europe/Madrid) · უეფას
+  ევროპა ლიგა\nსტადიონი: Stadionul Tine
+ retului\, Urziceni
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20081002-unirea-urziceni-hamburger-sv@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20081002T160000Z
+DTEND:20081002T174500Z
+SUMMARY:Unirea Urziceni 0-2 Hamburger SV
+DESCRIPTION:უეფას ევროპა ლიგა
+LOCATION:Stadionul Tineretului\, Urziceni
+END:VEVENT
 BEGIN:VEVENT
 UID:champions-20090916-sevilla-fc-unirea-urziceni-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20090916
 DTEND;VALUE=DATE:20090917
 SUMMARY:UNIREA URZICENI | ჩემპიონთა ლიგა | ტ1 |
@@ -19,7 +60,7 @@ DESCRIPTION:დაწყება: 20:45 (Europe/Madrid) · უეფას
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20090916-sevilla-fc-unirea-urziceni@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20090916T184500Z
 DTEND:20090916T203000Z
 SUMMARY:Sevilla FC 2-0 Unirea Urziceni
@@ -28,7 +69,7 @@ LOCATION:Ramón Sánchez Pizjuán\, Seville
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20090929-unirea-urziceni-vfb-stuttgart-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20090929
 DTEND;VALUE=DATE:20090930
 SUMMARY:UNIREA URZICENI | ჩემპიონთა ლიგა | ტ2 |
@@ -39,7 +80,7 @@ DESCRIPTION:დაწყება: 19:45 (Europe/Madrid) · უეფას
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20090929-unirea-urziceni-vfb-stuttgart@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20090929T174500Z
 DTEND:20090929T193000Z
 SUMMARY:Unirea Urziceni 1-1 VfB Stuttgart
@@ -48,7 +89,7 @@ LOCATION:Stadionul Steaua\, Bucharest
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20091020-rangers-unirea-urziceni-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20091020
 DTEND;VALUE=DATE:20091021
 SUMMARY:UNIREA URZICENI | ჩემპიონთა ლიგა | ტ3 |
@@ -59,7 +100,7 @@ DESCRIPTION:დაწყება: 21:45 (Europe/Madrid) · უეფას
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20091020-rangers-unirea-urziceni@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20091020T194500Z
 DTEND:20091020T213000Z
 SUMMARY:Rangers 1-4 Unirea Urziceni
@@ -68,7 +109,7 @@ LOCATION:Ibrox Stadium\, Glasgow
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20091104-unirea-urziceni-rangers-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20091104
 DTEND;VALUE=DATE:20091105
 SUMMARY:UNIREA URZICENI | ჩემპიონთა ლიგა | ტ4 |
@@ -79,7 +120,7 @@ DESCRIPTION:დაწყება: 19:45 (Europe/Madrid) · უეფას
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20091104-unirea-urziceni-rangers@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20091104T184500Z
 DTEND:20091104T203000Z
 SUMMARY:Unirea Urziceni 1-1 Rangers
@@ -88,7 +129,7 @@ LOCATION:Stadionul Steaua\, Bucharest
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20091124-unirea-urziceni-sevilla-fc-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20091124
 DTEND;VALUE=DATE:20091125
 SUMMARY:UNIREA URZICENI | ჩემპიონთა ლიგა | ტ5 |
@@ -99,7 +140,7 @@ DESCRIPTION:დაწყება: 19:45 (Europe/Madrid) · უეფას
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20091124-unirea-urziceni-sevilla-fc@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20091124T184500Z
 DTEND:20091124T203000Z
 SUMMARY:Unirea Urziceni 1-0 Sevilla FC
@@ -108,7 +149,7 @@ LOCATION:Stadionul Steaua\, Bucharest
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20091209-vfb-stuttgart-unirea-urziceni-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20091209
 DTEND;VALUE=DATE:20091210
 SUMMARY:UNIREA URZICENI | ჩემპიონთა ლიგა | ტ6 |
@@ -119,7 +160,7 @@ DESCRIPTION:დაწყება: 20:45 (Europe/Madrid) · უეფას
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20091209-vfb-stuttgart-unirea-urziceni@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20091209T194500Z
 DTEND:20091209T213000Z
 SUMMARY:VfB Stuttgart 3-1 Unirea Urziceni
@@ -127,8 +168,48 @@ DESCRIPTION:უეფას ჩემპიონთა ლიგა
 LOCATION:Mercedes-Benz Arena\, Stuttgart
 END:VEVENT
 BEGIN:VEVENT
+UID:europa-20100218-liverpool-unirea-urziceni-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20100218
+DTEND;VALUE=DATE:20100219
+SUMMARY:UNIREA URZICENI | ევროპა ლიგა | 1/16 ფინ
+ ალი | ✈️ | Liverpool 🇬🇧
+DESCRIPTION:დაწყება: 21:05 (Europe/Madrid) · უეფას
+  ევროპა ლიგა\nსტადიონი: Anfield\, Live
+ rpool
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20100218-liverpool-unirea-urziceni@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20100218T200500Z
+DTEND:20100218T215000Z
+SUMMARY:Liverpool 1-0 Unirea Urziceni
+DESCRIPTION:უეფას ევროპა ლიგა
+LOCATION:Anfield\, Liverpool
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20100225-unirea-urziceni-liverpool-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20100225
+DTEND;VALUE=DATE:20100226
+SUMMARY:UNIREA URZICENI | ევროპა ლიგა | 1/16 ფინ
+ ალი | 🏟️ | Liverpool 🇬🇧
+DESCRIPTION:დაწყება: 19:00 (Europe/Madrid) · უეფას
+  ევროპა ლიგა\nსტადიონი: Stadionul Stea
+ ua\, Bucharest
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20100225-unirea-urziceni-liverpool@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20100225T180000Z
+DTEND:20100225T194500Z
+SUMMARY:Unirea Urziceni 1-3 Liverpool
+DESCRIPTION:უეფას ევროპა ლიგა
+LOCATION:Stadionul Steaua\, Bucharest
+END:VEVENT
+BEGIN:VEVENT
 UID:supercuparomaniei-20100718-cfr-cluj-unirea-urziceni-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20100718
 DTEND;VALUE=DATE:20100719
 SUMMARY:UNIREA URZICENI | სუპერკუპა რუმანიე
@@ -139,7 +220,7 @@ DESCRIPTION:დაწყება: 19:30 (Europe/Madrid) · სუპერ
 END:VEVENT
 BEGIN:VEVENT
 UID:supercuparomaniei-20100718-cfr-cluj-unirea-urziceni@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20100718T173000Z
 DTEND:20100718T191500Z
 SUMMARY:CFR Cluj 2-2 Unirea Urziceni

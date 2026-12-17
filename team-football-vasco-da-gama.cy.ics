@@ -4,11 +4,107 @@ PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Vasco da Gama · Totes les competicions
-X-WR-CALDESC:Totes les competicions: Copa do Brasil\, Taça de Portugal.
-X-SPORTCAL-COMBINED:copadobrasil,tacadeportugal
+X-WR-CALDESC:Totes les competicions: Club World Cup\, Copa do Brasil\, Inte
+ rcontinental Cup\, Taça de Portugal.
+X-SPORTCAL-COMBINED:clubworldcup,copadobrasil,intercontinental,tacadeportug
+ al
+BEGIN:VEVENT
+UID:intercontinental-19981201-real-madrid-vasco-da-gama-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19981201
+DTEND;VALUE=DATE:19981202
+SUMMARY:VASCO DA GAMA | Cwpan Rhynggyfandirol | Rownd derfynol | ✈️ | R
+ eal Madrid 🇪🇸
+DESCRIPTION:Cic gyntaf: 11:10 (Europe/Madrid) · Cwpan Rhynggyfandirol FIFA
+ \nStadiwm: National Stadium\, Tokyo
+END:VEVENT
+BEGIN:VEVENT
+UID:intercontinental-19981201-real-madrid-vasco-da-gama@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19981201T101000Z
+DTEND:19981201T115500Z
+SUMMARY:Real Madrid 2-1 Vasco da Gama
+DESCRIPTION:Cwpan Rhynggyfandirol FIFA
+LOCATION:National Stadium\, Tokyo
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20000106-vasco-da-gama-south-melbourne-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20000106
+DTEND;VALUE=DATE:20000107
+SUMMARY:VASCO DA GAMA | Cwpan Clybiau'r Byd | Grŵp B | 🏟️ | South Mel
+ bourne
+DESCRIPTION:Cic gyntaf: 23:45 (Europe/Madrid) · Cwpan Clybiau'r Byd FIFA\n
+ Stadiwm: Estádio do Maracanã\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20000106-vasco-da-gama-south-melbourne@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20000106T224500Z
+DTEND:20000107T003000Z
+SUMMARY:Vasco da Gama 2-0 South Melbourne
+DESCRIPTION:Cwpan Clybiau'r Byd FIFA
+LOCATION:Estádio do Maracanã\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20000108-manchester-united-vasco-da-gama-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20000108
+DTEND;VALUE=DATE:20000109
+SUMMARY:VASCO DA GAMA | Cwpan Clybiau'r Byd | Grŵp B | ✈️ | Manchester
+  United 🇬🇧
+DESCRIPTION:Cic gyntaf: 21:15 (Europe/Madrid) · Cwpan Clybiau'r Byd FIFA\n
+ Stadiwm: Estádio do Maracanã\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20000108-manchester-united-vasco-da-gama@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20000108T201500Z
+DTEND:20000108T220000Z
+SUMMARY:Manchester United 1-3 Vasco da Gama
+DESCRIPTION:Cwpan Clybiau'r Byd FIFA
+LOCATION:Estádio do Maracanã\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20000111-necaxa-vasco-da-gama-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20000111
+DTEND;VALUE=DATE:20000112
+SUMMARY:VASCO DA GAMA | Cwpan Clybiau'r Byd | Grŵp B | ✈️ | Necaxa
+DESCRIPTION:Cic gyntaf: 23:45 (Europe/Madrid) · Cwpan Clybiau'r Byd FIFA\n
+ Stadiwm: Estádio do Maracanã\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20000111-necaxa-vasco-da-gama@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20000111T224500Z
+DTEND:20000112T003000Z
+SUMMARY:Necaxa 1-2 Vasco da Gama
+DESCRIPTION:Cwpan Clybiau'r Byd FIFA
+LOCATION:Estádio do Maracanã\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20000114-corinthians-vasco-da-gama-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20000114
+DTEND;VALUE=DATE:20000115
+SUMMARY:VASCO DA GAMA | Cwpan Clybiau'r Byd | Rownd derfynol | ✈️ | Cor
+ inthians 🇧🇷
+DESCRIPTION:Cic gyntaf: 23:00 (Europe/Madrid) · Cwpan Clybiau'r Byd FIFA\n
+ Stadiwm: Estádio do Maracanã\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20000114-corinthians-vasco-da-gama@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20000114T220000Z
+DTEND:20000114T234500Z
+SUMMARY:Corinthians 0-0 Vasco da Gama
+DESCRIPTION:Cwpan Clybiau'r Byd FIFA\nCorinthians won 4–3 on penalties.
+LOCATION:Estádio do Maracanã\, Rio de Janeiro
+END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20110223-comercial-ms-vasco-da-gama-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20110223
 DTEND;VALUE=DATE:20110224
 SUMMARY:VASCO DA GAMA | Copa do Brasil | First phase - Grup 17 | ✈️ | C
@@ -18,7 +114,7 @@ DESCRIPTION:Copa do Brasil\nStadiwm: Estádio Universitário Pedro Pedrossi
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20110223-comercial-ms-vasco-da-gama@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20110223
 DTEND;VALUE=DATE:20110224
 SUMMARY:Comercial (MS) 1-6 Vasco da Gama
@@ -27,7 +123,7 @@ LOCATION:Estádio Universitário Pedro Pedrossian (Morenão)\, Campo Grande
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20110330-abc-vasco-da-gama-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20110330
 DTEND;VALUE=DATE:20110331
 SUMMARY:VASCO DA GAMA | Copa do Brasil | Second phase - Grup 41 | ✈️ | 
@@ -37,7 +133,7 @@ DESCRIPTION:Copa do Brasil\nStadiwm: Estádio Maria Lamas Farache (Frasquei
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20110330-abc-vasco-da-gama@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20110330
 DTEND;VALUE=DATE:20110331
 SUMMARY:ABC 0-0 Vasco da Gama
@@ -46,7 +142,7 @@ LOCATION:Estádio Maria Lamas Farache (Frasqueirão)\, Natal
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20110406-vasco-da-gama-abc-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20110406
 DTEND;VALUE=DATE:20110407
 SUMMARY:VASCO DA GAMA | Copa do Brasil | Second phase - Grup 41 | 🏟️ |
@@ -56,7 +152,7 @@ DESCRIPTION:Copa do Brasil\nStadiwm: Estádio Vasco da Gama (São Januário
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20110406-vasco-da-gama-abc@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20110406
 DTEND;VALUE=DATE:20110407
 SUMMARY:Vasco da Gama 2-1 ABC
@@ -65,7 +161,7 @@ LOCATION:Estádio Vasco da Gama (São Januário)\, Rio de Janeiro
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20110413-nautico-vasco-da-gama-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20110413
 DTEND;VALUE=DATE:20110414
 SUMMARY:VASCO DA GAMA | Copa do Brasil | Rownd o 16 - Grup 53 | ✈️ | N
@@ -75,7 +171,7 @@ DESCRIPTION:Copa do Brasil\nStadiwm: Estádio Eládio de Barros Carvalho (A
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20110413-nautico-vasco-da-gama@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20110413
 DTEND;VALUE=DATE:20110414
 SUMMARY:Náutico 0-3 Vasco da Gama
@@ -84,7 +180,7 @@ LOCATION:Estádio Eládio de Barros Carvalho (Aflitos)\, Recife
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20110427-vasco-da-gama-nautico-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20110427
 DTEND;VALUE=DATE:20110428
 SUMMARY:VASCO DA GAMA | Copa do Brasil | Rownd o 16 - Grup 53 | 🏟️ | N
@@ -94,7 +190,7 @@ DESCRIPTION:Copa do Brasil\nStadiwm: Estádio São Januário\, Rio de Janei
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20110427-vasco-da-gama-nautico@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20110427
 DTEND;VALUE=DATE:20110428
 SUMMARY:Vasco da Gama 0-0 Náutico
@@ -103,7 +199,7 @@ LOCATION:Estádio São Januário\, Rio de Janeiro
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20110504-atletico-paranaense-vasco-da-gama-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20110504
 DTEND;VALUE=DATE:20110505
 SUMMARY:VASCO DA GAMA | Copa do Brasil | Rownd yr wyth olaf - Grup 59 | ✈
@@ -113,7 +209,7 @@ DESCRIPTION:Copa do Brasil\nStadiwm: Estádio Joaquim Américo Guimarães (
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20110504-atletico-paranaense-vasco-da-gama@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20110504
 DTEND;VALUE=DATE:20110505
 SUMMARY:Atlético Paranaense 2-2 Vasco da Gama
@@ -122,7 +218,7 @@ LOCATION:Estádio Joaquim Américo Guimarães (Arena de Baixada)\, Curitiba
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20110512-vasco-da-gama-atletico-paranaense-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20110512
 DTEND;VALUE=DATE:20110513
 SUMMARY:VASCO DA GAMA | Copa do Brasil | Rownd yr wyth olaf - Grup 59 | 
@@ -132,7 +228,7 @@ DESCRIPTION:Copa do Brasil\nStadiwm: Estádio São Januário\, Rio de Janei
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20110512-vasco-da-gama-atletico-paranaense@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20110512
 DTEND;VALUE=DATE:20110513
 SUMMARY:Vasco da Gama 1-1 Atlético Paranaense
@@ -141,7 +237,7 @@ LOCATION:Estádio São Januário\, Rio de Janeiro
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20110518-vasco-da-gama-avai-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20110518
 DTEND;VALUE=DATE:20110519
 SUMMARY:VASCO DA GAMA | Copa do Brasil | Rowndiau cynderfynol - Grup 62 | 
@@ -151,7 +247,7 @@ DESCRIPTION:Copa do Brasil\nStadiwm: Estádio São Januário\, Rio de Janei
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20110518-vasco-da-gama-avai@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20110518
 DTEND;VALUE=DATE:20110519
 SUMMARY:Vasco da Gama 1-1 Avaí
@@ -160,7 +256,7 @@ LOCATION:Estádio São Januário\, Rio de Janeiro
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20110525-avai-vasco-da-gama-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20110525
 DTEND;VALUE=DATE:20110526
 SUMMARY:VASCO DA GAMA | Copa do Brasil | Rowndiau cynderfynol - Grup 62 | 
@@ -170,7 +266,7 @@ DESCRIPTION:Copa do Brasil\nStadiwm: Estádio Aderbal Ramos da Silva (Ressa
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20110525-avai-vasco-da-gama@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20110525
 DTEND;VALUE=DATE:20110526
 SUMMARY:Avaí 0-2 Vasco da Gama
@@ -179,7 +275,7 @@ LOCATION:Estádio Aderbal Ramos da Silva (Ressacada)\, Florianópolis
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20110601-vasco-da-gama-coritiba-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20110601
 DTEND;VALUE=DATE:20110602
 SUMMARY:VASCO DA GAMA | Copa do Brasil | Rownd derfynol - Grup 63 | 🏟️
@@ -189,7 +285,7 @@ DESCRIPTION:Copa do Brasil\nStadiwm: Estádio São Januário\, Rio de Janei
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20110601-vasco-da-gama-coritiba@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20110601
 DTEND;VALUE=DATE:20110602
 SUMMARY:Vasco da Gama 1-0 Coritiba
@@ -198,7 +294,7 @@ LOCATION:Estádio São Januário\, Rio de Janeiro
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20110608-coritiba-vasco-da-gama-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20110608
 DTEND;VALUE=DATE:20110609
 SUMMARY:VASCO DA GAMA | Copa do Brasil | Rownd derfynol - Grup 63 | ✈️ 
@@ -208,7 +304,7 @@ DESCRIPTION:Copa do Brasil\nStadiwm: Estádio Major Antônio Couto Pereira\
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20110608-coritiba-vasco-da-gama@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20110608
 DTEND;VALUE=DATE:20110609
 SUMMARY:Coritiba 3-2 Vasco da Gama
@@ -217,7 +313,7 @@ LOCATION:Estádio Major Antônio Couto Pereira\, Curitiba
 END:VEVENT
 BEGIN:VEVENT
 UID:tacadeportugal-20120826-vasco-da-gama-cacadores-das-taipas-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20120826
 DTEND;VALUE=DATE:20120827
 SUMMARY:VASCO DA GAMA | Taça de Portugal | Rownd gyntaf | 🏟️ | Caçad
@@ -227,7 +323,7 @@ DESCRIPTION:Cic gyntaf: 17:00 (Europe/Madrid) · Taça de Portugal\nStadiwm
 END:VEVENT
 BEGIN:VEVENT
 UID:tacadeportugal-20120826-vasco-da-gama-cacadores-das-taipas@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART:20120826T150000Z
 DTEND:20120826T164500Z
 SUMMARY:Vasco da Gama 3-2 Caçadores das Taipas
@@ -236,7 +332,7 @@ LOCATION:Estádio Municipal de Vidigueira\, Vidigueira
 END:VEVENT
 BEGIN:VEVENT
 UID:tacadeportugal-20120916-vasco-da-gama-santa-clara-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20120916
 DTEND;VALUE=DATE:20120917
 SUMMARY:VASCO DA GAMA | Taça de Portugal | Rownd ail | 🏟️ | Santa Cla
@@ -246,7 +342,7 @@ DESCRIPTION:Cic gyntaf: 16:00 (Europe/Madrid) · Taça de Portugal\nStadiwm
 END:VEVENT
 BEGIN:VEVENT
 UID:tacadeportugal-20120916-vasco-da-gama-santa-clara@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART:20120916T140000Z
 DTEND:20120916T154500Z
 SUMMARY:Vasco da Gama 0-3 Santa Clara
@@ -255,7 +351,7 @@ LOCATION:Estádio Municipal de Vidigueira\, Vidigueira
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20130821-nacional-am-vasco-da-gama-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20130821
 DTEND;VALUE=DATE:20130822
 SUMMARY:VASCO DA GAMA | Copa do Brasil | Rownd o 16 - Cymal cyntaf | ✈️
@@ -265,7 +361,7 @@ DESCRIPTION:Cic gyntaf: 02:50 (Europe/Madrid) · Copa do Brasil\nStadiwm: E
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20130821-nacional-am-vasco-da-gama@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART:20130821T005000Z
 DTEND:20130821T023500Z
 SUMMARY:Nacional-AM 0-2 Vasco da Gama
@@ -274,7 +370,7 @@ LOCATION:Estádio Roberto Simonsen\, Manaus
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20130830-vasco-da-gama-nacional-am-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20130830
 DTEND;VALUE=DATE:20130831
 SUMMARY:VASCO DA GAMA | Copa do Brasil | Rownd o 16 - Ail gymal | 🏟️ |
@@ -284,7 +380,7 @@ DESCRIPTION:Cic gyntaf: 02:50 (Europe/Madrid) · Copa do Brasil\nStadiwm: E
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20130830-vasco-da-gama-nacional-am@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART:20130830T005000Z
 DTEND:20130830T023500Z
 SUMMARY:Vasco da Gama 2-1 Nacional-AM
@@ -293,7 +389,7 @@ LOCATION:Estádio São Januário\, Rio de Janeiro
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20130926-goias-vasco-da-gama-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20130926
 DTEND;VALUE=DATE:20130927
 SUMMARY:VASCO DA GAMA | Copa do Brasil | Rownd yr wyth olaf - Cymal cyntaf 
@@ -303,7 +399,7 @@ DESCRIPTION:Cic gyntaf: 02:50 (Europe/Madrid) · Copa do Brasil\nStadiwm: E
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20130926-goias-vasco-da-gama@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART:20130926T005000Z
 DTEND:20130926T023500Z
 SUMMARY:Goiás 2-1 Vasco da Gama
@@ -312,7 +408,7 @@ LOCATION:Estádio Serra Dourada\, Goiânia
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20131025-vasco-da-gama-goias@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART:20131024T230000Z
 DTEND:20131025T004500Z
 SUMMARY:Vasco da Gama 3-2 Goiás
@@ -321,7 +417,7 @@ LOCATION:Estádio do Maracanã\, Rio de Janeiro
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20131025-vasco-da-gama-goias-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20131025
 DTEND;VALUE=DATE:20131026
 SUMMARY:VASCO DA GAMA | Copa do Brasil | Rownd yr wyth olaf - Ail gymal | 
@@ -331,7 +427,7 @@ DESCRIPTION:Cic gyntaf: 01:00 (Europe/Madrid) · Copa do Brasil\nStadiwm: E
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20140404-resende-vasco-da-gama@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART:20140403T233000Z
 DTEND:20140404T011500Z
 SUMMARY:Resende 0-0 Vasco da Gama
@@ -340,7 +436,7 @@ LOCATION:Arena da Amazônia\, Manaus
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20140404-resende-vasco-da-gama-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20140404
 DTEND;VALUE=DATE:20140405
 SUMMARY:VASCO DA GAMA | Copa do Brasil | Rownd gyntaf | ✈️ | Resende 
@@ -350,7 +446,7 @@ DESCRIPTION:Cic gyntaf: 01:30 (Europe/Madrid) · Copa do Brasil\nStadiwm: A
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20140417-vasco-da-gama-resende-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20140417
 DTEND;VALUE=DATE:20140418
 SUMMARY:VASCO DA GAMA | Copa do Brasil | Rownd gyntaf | 🏟️ | Resende 
@@ -360,7 +456,7 @@ DESCRIPTION:Cic gyntaf: 03:00 (Europe/Madrid) · Copa do Brasil\nStadiwm: E
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20140417-vasco-da-gama-resende@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART:20140417T010000Z
 DTEND:20140417T024500Z
 SUMMARY:Vasco da Gama 1-0 Resende
@@ -369,7 +465,7 @@ LOCATION:Estádio São Januário\, Rio de Janeiro
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20140501-treze-vasco-da-gama-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20140501
 DTEND;VALUE=DATE:20140502
 SUMMARY:VASCO DA GAMA | Copa do Brasil | Rownd ail | ✈️ | Treze 🇧
@@ -379,7 +475,7 @@ DESCRIPTION:Cic gyntaf: 03:00 (Europe/Madrid) · Copa do Brasil\nStadiwm: E
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20140501-treze-vasco-da-gama@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART:20140501T010000Z
 DTEND:20140501T024500Z
 SUMMARY:Treze 1-2 Vasco da Gama
@@ -388,7 +484,7 @@ LOCATION:Estádio Governador Ernani Sátyro (Amigão)\, Campina Grande
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20140508-vasco-da-gama-treze-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20140508
 DTEND;VALUE=DATE:20140509
 SUMMARY:VASCO DA GAMA | Copa do Brasil | Rownd ail | 🏟️ | Treze 🇧
@@ -398,7 +494,7 @@ DESCRIPTION:Cic gyntaf: 03:00 (Europe/Madrid) · Copa do Brasil\nStadiwm: E
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20140508-vasco-da-gama-treze@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART:20140508T010000Z
 DTEND:20140508T024500Z
 SUMMARY:Vasco da Gama 1-1 Treze
@@ -407,7 +503,7 @@ LOCATION:Estádio São Januário\, Rio de Janeiro
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20140724-ponte-preta-vasco-da-gama-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20140724
 DTEND;VALUE=DATE:20140725
 SUMMARY:VASCO DA GAMA | Copa do Brasil | Rownd drydedd | ✈️ | Ponte Pre
@@ -417,7 +513,7 @@ DESCRIPTION:Cic gyntaf: 03:00 (Europe/Madrid) · Copa do Brasil\nStadiwm: E
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20140724-ponte-preta-vasco-da-gama@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART:20140724T010000Z
 DTEND:20140724T024500Z
 SUMMARY:Ponte Preta 0-2 Vasco da Gama
@@ -426,7 +522,7 @@ LOCATION:Estádio Moisés Lucarelli\, Campinas
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20140731-vasco-da-gama-ponte-preta-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20140731
 DTEND;VALUE=DATE:20140801
 SUMMARY:VASCO DA GAMA | Copa do Brasil | Rownd drydedd | 🏟️ | Ponte Pr
@@ -436,7 +532,7 @@ DESCRIPTION:Cic gyntaf: 03:00 (Europe/Madrid) · Copa do Brasil\nStadiwm: E
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20140731-vasco-da-gama-ponte-preta@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART:20140731T010000Z
 DTEND:20140731T024500Z
 SUMMARY:Vasco da Gama 2-1 Ponte Preta
@@ -445,7 +541,7 @@ LOCATION:Estádio São Januário\, Rio de Janeiro
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20140827-vasco-da-gama-abc@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART:20140826T223000Z
 DTEND:20140827T001500Z
 SUMMARY:Vasco da Gama 1-1 ABC
@@ -454,7 +550,7 @@ LOCATION:Estádio São Januário\, Rio de Janeiro
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20140827-vasco-da-gama-abc-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20140827
 DTEND;VALUE=DATE:20140828
 SUMMARY:VASCO DA GAMA | Copa do Brasil | Rownd o 16 | 🏟️ | ABC 🇧
@@ -464,7 +560,7 @@ DESCRIPTION:Cic gyntaf: 00:30 (Europe/Madrid) · Copa do Brasil\nStadiwm: E
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20140903-abc-vasco-da-gama@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART:20140902T223000Z
 DTEND:20140903T001500Z
 SUMMARY:ABC 2-1 Vasco da Gama
@@ -473,7 +569,7 @@ LOCATION:Arena das Dunas\, Natal
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20140903-abc-vasco-da-gama-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20140903
 DTEND;VALUE=DATE:20140904
 SUMMARY:VASCO DA GAMA | Copa do Brasil | Rownd o 16 | ✈️ | ABC 🇧🇷
@@ -482,7 +578,7 @@ DESCRIPTION:Cic gyntaf: 00:30 (Europe/Madrid) · Copa do Brasil\nStadiwm: A
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20150402-rio-branco-vasco-da-gama-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20150402
 DTEND;VALUE=DATE:20150403
 SUMMARY:VASCO DA GAMA | Copa do Brasil | Rownd gyntaf | ✈️ | Rio Branco
@@ -492,7 +588,7 @@ DESCRIPTION:Cic gyntaf: 03:00 (Europe/Madrid) · Copa do Brasil\nStadiwm: A
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20150402-rio-branco-vasco-da-gama@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART:20150402T010000Z
 DTEND:20150402T024500Z
 SUMMARY:Rio Branco 1-2 Vasco da Gama
@@ -501,7 +597,7 @@ LOCATION:Arena da Floresta\, Rio Branco
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20150416-vasco-da-gama-rio-branco-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20150416
 DTEND;VALUE=DATE:20150417
 SUMMARY:VASCO DA GAMA | Copa do Brasil | Rownd gyntaf | 🏟️ | Rio Branc
@@ -511,7 +607,7 @@ DESCRIPTION:Cic gyntaf: 03:00 (Europe/Madrid) · Copa do Brasil\nStadiwm: E
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20150416-vasco-da-gama-rio-branco@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART:20150416T010000Z
 DTEND:20150416T024500Z
 SUMMARY:Vasco da Gama 3-2 Rio Branco
@@ -520,7 +616,7 @@ LOCATION:Estádio São Januário\, Rio de Janeiro
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20150514-cuiaba-vasco-da-gama-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20150514
 DTEND;VALUE=DATE:20150515
 SUMMARY:VASCO DA GAMA | Copa do Brasil | Rownd ail | ✈️ | Cuiabá 🇧
@@ -530,7 +626,7 @@ DESCRIPTION:Cic gyntaf: 03:00 (Europe/Madrid) · Copa do Brasil\nStadiwm: A
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20150514-cuiaba-vasco-da-gama@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART:20150514T010000Z
 DTEND:20150514T024500Z
 SUMMARY:Cuiabá 1-1 Vasco da Gama
@@ -539,7 +635,7 @@ LOCATION:Arena Pantanal\, Cuiabá
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20150521-vasco-da-gama-cuiaba-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20150521
 DTEND;VALUE=DATE:20150522
 SUMMARY:VASCO DA GAMA | Copa do Brasil | Rownd ail | 🏟️ | Cuiabá 🇧
@@ -549,7 +645,7 @@ DESCRIPTION:Cic gyntaf: 03:00 (Europe/Madrid) · Copa do Brasil\nStadiwm: E
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20150521-vasco-da-gama-cuiaba@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART:20150521T010000Z
 DTEND:20150521T024500Z
 SUMMARY:Vasco da Gama 0-0 Cuiabá
@@ -558,7 +654,7 @@ LOCATION:Estádio São Januário\, Rio de Janeiro
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20150716-vasco-da-gama-america-de-natal-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20150716
 DTEND;VALUE=DATE:20150717
 SUMMARY:VASCO DA GAMA | Copa do Brasil | Rownd drydedd | 🏟️ | América
@@ -568,7 +664,7 @@ DESCRIPTION:Cic gyntaf: 02:00 (Europe/Madrid) · Copa do Brasil\nStadiwm: E
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20150716-vasco-da-gama-america-de-natal@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART:20150716T000000Z
 DTEND:20150716T014500Z
 SUMMARY:Vasco da Gama 3-1 América de Natal
@@ -577,7 +673,7 @@ LOCATION:Estádio São Januário\, Rio de Janeiro
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20150723-america-de-natal-vasco-da-gama-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20150723
 DTEND;VALUE=DATE:20150724
 SUMMARY:VASCO DA GAMA | Copa do Brasil | Rownd drydedd | ✈️ | América 
@@ -587,7 +683,7 @@ DESCRIPTION:Cic gyntaf: 03:00 (Europe/Madrid) · Copa do Brasil\nStadiwm: A
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20150723-america-de-natal-vasco-da-gama@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART:20150723T010000Z
 DTEND:20150723T024500Z
 SUMMARY:América de Natal 2-3 Vasco da Gama
@@ -596,7 +692,7 @@ LOCATION:Arena das Dunas\, Natal
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20150820-flamengo-vasco-da-gama-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20150820
 DTEND;VALUE=DATE:20150821
 SUMMARY:VASCO DA GAMA | Copa do Brasil | Match 74 | ✈️ | Flamengo 🇧
@@ -606,7 +702,7 @@ DESCRIPTION:Cic gyntaf: 03:00 (Europe/Madrid) · Copa do Brasil\nStadiwm: E
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20150820-flamengo-vasco-da-gama@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART:20150820T010000Z
 DTEND:20150820T024500Z
 SUMMARY:Flamengo 0-1 Vasco da Gama
@@ -615,7 +711,7 @@ LOCATION:Estádio do Maracanã\, Rio de Janeiro
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20150827-vasco-da-gama-flamengo-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20150827
 DTEND;VALUE=DATE:20150828
 SUMMARY:VASCO DA GAMA | Copa do Brasil | Match 74 | 🏟️ | Flamengo 🇧
@@ -625,7 +721,7 @@ DESCRIPTION:Cic gyntaf: 03:00 (Europe/Madrid) · Copa do Brasil\nStadiwm: E
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20150827-vasco-da-gama-flamengo@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART:20150827T010000Z
 DTEND:20150827T024500Z
 SUMMARY:Vasco da Gama 1-1 Flamengo
@@ -634,7 +730,7 @@ LOCATION:Estádio do Maracanã\, Rio de Janeiro
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20150924-sao-paulo-vasco-da-gama-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20150924
 DTEND;VALUE=DATE:20150925
 SUMMARY:VASCO DA GAMA | Copa do Brasil | Match 79 | ✈️ | São Paulo 
@@ -644,7 +740,7 @@ DESCRIPTION:Cic gyntaf: 03:00 (Europe/Madrid) · Copa do Brasil\nStadiwm: E
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20150924-sao-paulo-vasco-da-gama@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART:20150924T010000Z
 DTEND:20150924T024500Z
 SUMMARY:São Paulo 3-0 Vasco da Gama
@@ -653,7 +749,7 @@ LOCATION:Estádio do Morumbi\, São Paulo
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20151001-vasco-da-gama-sao-paulo-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20151001
 DTEND;VALUE=DATE:20151002
 SUMMARY:VASCO DA GAMA | Copa do Brasil | Match 79 | 🏟️ | São Paulo 
@@ -663,7 +759,7 @@ DESCRIPTION:Cic gyntaf: 03:00 (Europe/Madrid) · Copa do Brasil\nStadiwm: E
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20151001-vasco-da-gama-sao-paulo@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART:20151001T010000Z
 DTEND:20151001T024500Z
 SUMMARY:Vasco da Gama 1-1 São Paulo
@@ -672,7 +768,7 @@ LOCATION:Estádio do Maracanã\, Rio de Janeiro
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20160413-remo-vasco-da-gama-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20160413
 DTEND;VALUE=DATE:20160414
 SUMMARY:VASCO DA GAMA | Copa do Brasil | Rownd gyntaf | ✈️ | Remo 🇧
@@ -681,7 +777,7 @@ DESCRIPTION:Copa do Brasil\nStadiwm: Mangueirão\, Belém
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20160413-remo-vasco-da-gama@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20160413
 DTEND;VALUE=DATE:20160414
 SUMMARY:Remo 0-1 Vasco da Gama
@@ -690,7 +786,7 @@ LOCATION:Mangueirão\, Belém
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20160427-vasco-da-gama-remo-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20160427
 DTEND;VALUE=DATE:20160428
 SUMMARY:VASCO DA GAMA | Copa do Brasil | Rownd gyntaf | 🏟️ | Remo 🇧
@@ -700,7 +796,7 @@ DESCRIPTION:Copa do Brasil\nStadiwm: Estádio São Januário\, Rio de Janei
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20160427-vasco-da-gama-remo@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20160427
 DTEND;VALUE=DATE:20160428
 SUMMARY:Vasco da Gama 2-1 Remo
@@ -709,7 +805,7 @@ LOCATION:Estádio São Januário\, Rio de Janeiro
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20160511-crb-vasco-da-gama-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20160511
 DTEND;VALUE=DATE:20160512
 SUMMARY:VASCO DA GAMA | Copa do Brasil | Rownd ail | ✈️ | CRB 🇧🇷
@@ -717,7 +813,7 @@ DESCRIPTION:Copa do Brasil\nStadiwm: Estádio Rei Pelé\, Maceió
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20160511-crb-vasco-da-gama@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20160511
 DTEND;VALUE=DATE:20160512
 SUMMARY:CRB 0-1 Vasco da Gama
@@ -726,7 +822,7 @@ LOCATION:Estádio Rei Pelé\, Maceió
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20160518-vasco-da-gama-crb-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20160518
 DTEND;VALUE=DATE:20160519
 SUMMARY:VASCO DA GAMA | Copa do Brasil | Rownd ail | 🏟️ | CRB 🇧🇷
@@ -735,7 +831,7 @@ DESCRIPTION:Copa do Brasil\nStadiwm: Estádio São Januário\, Rio de Janei
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20160518-vasco-da-gama-crb@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20160518
 DTEND;VALUE=DATE:20160519
 SUMMARY:Vasco da Gama 1-1 CRB
@@ -744,7 +840,7 @@ LOCATION:Estádio São Januário\, Rio de Janeiro
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20160713-vasco-da-gama-santa-cruz-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20160713
 DTEND;VALUE=DATE:20160714
 SUMMARY:VASCO DA GAMA | Copa do Brasil | Rownd drydedd | 🏟️ | Santa Cr
@@ -754,7 +850,7 @@ DESCRIPTION:Copa do Brasil\nStadiwm: Estádio São Januário\, Rio de Janei
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20160713-vasco-da-gama-santa-cruz@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20160713
 DTEND;VALUE=DATE:20160714
 SUMMARY:Vasco da Gama 1-1 Santa Cruz
@@ -763,7 +859,7 @@ LOCATION:Estádio São Januário\, Rio de Janeiro
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20160720-santa-cruz-vasco-da-gama-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20160720
 DTEND;VALUE=DATE:20160721
 SUMMARY:VASCO DA GAMA | Copa do Brasil | Rownd drydedd | ✈️ | Santa Cru
@@ -772,7 +868,7 @@ DESCRIPTION:Copa do Brasil\nStadiwm: Estádio do Arruda\, Recife
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20160720-santa-cruz-vasco-da-gama@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20160720
 DTEND;VALUE=DATE:20160721
 SUMMARY:Santa Cruz 2-3 Vasco da Gama
@@ -781,7 +877,7 @@ LOCATION:Estádio do Arruda\, Recife
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20160824-santos-vasco-da-gama-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20160824
 DTEND;VALUE=DATE:20160825
 SUMMARY:VASCO DA GAMA | Copa do Brasil | Rownd o 16 | ✈️ | Santos 🇧
@@ -790,7 +886,7 @@ DESCRIPTION:Copa do Brasil\nStadiwm: Estádio Urbano Caldeira\, Santos
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20160824-santos-vasco-da-gama@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20160824
 DTEND;VALUE=DATE:20160825
 SUMMARY:Santos 3-1 Vasco da Gama
@@ -799,7 +895,7 @@ LOCATION:Estádio Urbano Caldeira\, Santos
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20160921-vasco-da-gama-santos-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20160921
 DTEND;VALUE=DATE:20160922
 SUMMARY:VASCO DA GAMA | Copa do Brasil | Rownd o 16 | 🏟️ | Santos 🇧
@@ -809,7 +905,7 @@ DESCRIPTION:Copa do Brasil\nStadiwm: Estádio São Januário\, Rio de Janei
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20160921-vasco-da-gama-santos@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20160921
 DTEND;VALUE=DATE:20160922
 SUMMARY:Vasco da Gama 2-2 Santos
@@ -818,7 +914,7 @@ LOCATION:Estádio São Januário\, Rio de Janeiro
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20170210-santos-vasco-da-gama@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART:20170209T230000Z
 DTEND:20170210T004500Z
 SUMMARY:Santos 0-2 Vasco da Gama
@@ -827,7 +923,7 @@ LOCATION:Arena das Dunas\, Natal
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20170210-santos-vasco-da-gama-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20170210
 DTEND;VALUE=DATE:20170211
 SUMMARY:VASCO DA GAMA | Copa do Brasil | Rownd gyntaf | ✈️ | Santos 
@@ -837,7 +933,7 @@ DESCRIPTION:Cic gyntaf: 00:00 (Europe/Madrid) · Copa do Brasil\nStadiwm: A
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20170302-vila-nova-vasco-da-gama-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20170302
 DTEND;VALUE=DATE:20170303
 SUMMARY:VASCO DA GAMA | Copa do Brasil | Rownd ail | ✈️ | Vila Nova 
@@ -847,7 +943,7 @@ DESCRIPTION:Cic gyntaf: 01:45 (Europe/Madrid) · Copa do Brasil\nStadiwm: E
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20170302-vila-nova-vasco-da-gama@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART:20170302T004500Z
 DTEND:20170302T023000Z
 SUMMARY:Vila Nova 1-2 Vasco da Gama
@@ -856,7 +952,7 @@ LOCATION:Estádio Serra Dourada\, Goiânia
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20170309-vasco-da-gama-vitoria-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20170309
 DTEND;VALUE=DATE:20170310
 SUMMARY:VASCO DA GAMA | Copa do Brasil | Rownd drydedd | 🏟️ | Vitória
@@ -866,7 +962,7 @@ DESCRIPTION:Cic gyntaf: 23:15 (Europe/Madrid) · Copa do Brasil\nStadiwm: E
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20170309-vasco-da-gama-vitoria@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART:20170309T221500Z
 DTEND:20170310T000000Z
 SUMMARY:Vasco da Gama 1-1 Vitória
@@ -875,7 +971,7 @@ LOCATION:Estádio São Januário\, Rio de Janeiro
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20170316-vitoria-vasco-da-gama-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20170316
 DTEND;VALUE=DATE:20170317
 SUMMARY:VASCO DA GAMA | Copa do Brasil | Rownd drydedd | ✈️ | Vitória 
@@ -885,7 +981,7 @@ DESCRIPTION:Cic gyntaf: 23:30 (Europe/Madrid) · Copa do Brasil\nStadiwm: B
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20170316-vitoria-vasco-da-gama@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART:20170316T223000Z
 DTEND:20170317T001500Z
 SUMMARY:Vitória 1-0 Vasco da Gama
@@ -894,7 +990,7 @@ LOCATION:Barradão\, Salvador
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20180510-bahia-vasco-da-gama-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20180510
 DTEND;VALUE=DATE:20180511
 SUMMARY:VASCO DA GAMA | Copa do Brasil | Rownd o 16 | ✈️ | Bahia 🇧
@@ -904,7 +1000,7 @@ DESCRIPTION:Cic gyntaf: 02:45 (Europe/Madrid) · Copa do Brasil\nStadiwm: A
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20180510-bahia-vasco-da-gama@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART:20180510T004500Z
 DTEND:20180510T023000Z
 SUMMARY:Bahia 3-0 Vasco da Gama
@@ -913,7 +1009,7 @@ LOCATION:Arena Fonte Nova\, Salvador
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20180717-vasco-da-gama-bahia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART:20180716T230000Z
 DTEND:20180717T004500Z
 SUMMARY:Vasco da Gama 2-0 Bahia
@@ -922,7 +1018,7 @@ LOCATION:Estádio São Januário\, Rio de Janeiro
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20180717-vasco-da-gama-bahia-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20180717
 DTEND;VALUE=DATE:20180718
 SUMMARY:VASCO DA GAMA | Copa do Brasil | Rownd o 16 | 🏟️ | Bahia 🇧
@@ -932,7 +1028,7 @@ DESCRIPTION:Cic gyntaf: 01:00 (Europe/Madrid) · Copa do Brasil\nStadiwm: E
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20190207-juazeirense-vasco-da-gama-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20190207
 DTEND;VALUE=DATE:20190208
 SUMMARY:VASCO DA GAMA | Copa do Brasil | First Stage | ✈️ | Juazeirense
@@ -942,7 +1038,7 @@ DESCRIPTION:Cic gyntaf: 01:30 (Europe/Madrid) · Copa do Brasil\nStadiwm: E
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20190207-juazeirense-vasco-da-gama@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART:20190207T003000Z
 DTEND:20190207T021500Z
 SUMMARY:Juazeirense 2-2 Vasco da Gama
@@ -951,7 +1047,7 @@ LOCATION:Estádio Adauto Moraes\, Juazeiro
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20190221-serra-vasco-da-gama-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20190221
 DTEND;VALUE=DATE:20190222
 SUMMARY:VASCO DA GAMA | Copa do Brasil | Second Stage | ✈️ | Serra 🇧
@@ -961,7 +1057,7 @@ DESCRIPTION:Cic gyntaf: 01:30 (Europe/Madrid) · Copa do Brasil\nStadiwm: E
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20190221-serra-vasco-da-gama@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART:20190221T003000Z
 DTEND:20190221T021500Z
 SUMMARY:Serra 0-2 Vasco da Gama
@@ -970,7 +1066,7 @@ LOCATION:Estádio Kléber Andrade\, Cariacica
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20190315-vasco-da-gama-avai-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20190315
 DTEND;VALUE=DATE:20190316
 SUMMARY:VASCO DA GAMA | Copa do Brasil | Third Stage | 🏟️ | Avaí 🇧
@@ -980,7 +1076,7 @@ DESCRIPTION:Cic gyntaf: 01:30 (Europe/Madrid) · Copa do Brasil\nStadiwm: E
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20190315-vasco-da-gama-avai@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART:20190315T003000Z
 DTEND:20190315T021500Z
 SUMMARY:Vasco da Gama 3-2 Avaí
@@ -989,7 +1085,7 @@ LOCATION:Estádio São Januário\, Rio de Janeiro
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20190411-avai-vasco-da-gama-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20190411
 DTEND;VALUE=DATE:20190412
 SUMMARY:VASCO DA GAMA | Copa do Brasil | Third Stage | ✈️ | Avaí 🇧
@@ -999,7 +1095,7 @@ DESCRIPTION:Cic gyntaf: 02:30 (Europe/Madrid) · Copa do Brasil\nStadiwm: E
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20190411-avai-vasco-da-gama@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART:20190411T003000Z
 DTEND:20190411T021500Z
 SUMMARY:Avaí 0-1 Vasco da Gama
@@ -1008,7 +1104,7 @@ LOCATION:Estádio da Ressacada\, Florianópolis
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20190418-santos-vasco-da-gama@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART:20190417T221500Z
 DTEND:20190418T000000Z
 SUMMARY:Santos 2-0 Vasco da Gama
@@ -1017,7 +1113,7 @@ LOCATION:Estádio Urbano Caldeira\, Santos
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20190418-santos-vasco-da-gama-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20190418
 DTEND;VALUE=DATE:20190419
 SUMMARY:VASCO DA GAMA | Copa do Brasil | Fourth Stage | ✈️ | Santos 
@@ -1027,7 +1123,7 @@ DESCRIPTION:Cic gyntaf: 00:15 (Europe/Madrid) · Copa do Brasil\nStadiwm: E
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20190425-vasco-da-gama-santos@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART:20190424T221500Z
 DTEND:20190425T000000Z
 SUMMARY:Vasco da Gama 2-1 Santos
@@ -1036,7 +1132,7 @@ LOCATION:Estádio São Januário\, Rio de Janeiro
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20190425-vasco-da-gama-santos-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20190425
 DTEND;VALUE=DATE:20190426
 SUMMARY:VASCO DA GAMA | Copa do Brasil | Fourth Stage | 🏟️ | Santos 
@@ -1046,7 +1142,7 @@ DESCRIPTION:Cic gyntaf: 00:15 (Europe/Madrid) · Copa do Brasil\nStadiwm: E
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20200213-altos-vasco-da-gama-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20200213
 DTEND;VALUE=DATE:20200214
 SUMMARY:VASCO DA GAMA | Copa do Brasil | First Stage | ✈️ | Altos 🇧
@@ -1056,7 +1152,7 @@ DESCRIPTION:Cic gyntaf: 01:30 (Europe/Madrid) · Copa do Brasil\nStadiwm: A
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20200213-altos-vasco-da-gama@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART:20200213T003000Z
 DTEND:20200213T021500Z
 SUMMARY:Altos 1-1 Vasco da Gama
@@ -1065,7 +1161,7 @@ LOCATION:Albertão\, Teresina
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20200306-vasco-da-gama-abc-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20200306
 DTEND;VALUE=DATE:20200307
 SUMMARY:VASCO DA GAMA | Copa do Brasil | Second Stage | 🏟️ | ABC 🇧
@@ -1075,7 +1171,7 @@ DESCRIPTION:Cic gyntaf: 01:30 (Europe/Madrid) · Copa do Brasil\nStadiwm: M
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20200306-vasco-da-gama-abc@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART:20200306T003000Z
 DTEND:20200306T021500Z
 SUMMARY:Vasco da Gama 1-0 ABC
@@ -1084,7 +1180,7 @@ LOCATION:Maracanã\, Rio de Janeiro
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20200313-vasco-da-gama-goias-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20200313
 DTEND;VALUE=DATE:20200314
 SUMMARY:VASCO DA GAMA | Copa do Brasil | Third Stage | 🏟️ | Goiás 
@@ -1094,7 +1190,7 @@ DESCRIPTION:Cic gyntaf: 01:30 (Europe/Madrid) · Copa do Brasil\nStadiwm: E
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20200313-vasco-da-gama-goias@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART:20200313T003000Z
 DTEND:20200313T021500Z
 SUMMARY:Vasco da Gama 0-1 Goiás
@@ -1103,7 +1199,7 @@ LOCATION:Estádio São Januário\, Rio de Janeiro
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20200827-goias-vasco-da-gama-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20200827
 DTEND;VALUE=DATE:20200828
 SUMMARY:VASCO DA GAMA | Copa do Brasil | Third Stage | ✈️ | Goiás 🇧
@@ -1113,7 +1209,7 @@ DESCRIPTION:Cic gyntaf: 02:30 (Europe/Madrid) · Copa do Brasil\nStadiwm: E
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20200827-goias-vasco-da-gama@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART:20200827T003000Z
 DTEND:20200827T021500Z
 SUMMARY:Goiás 1-2 Vasco da Gama
@@ -1122,7 +1218,7 @@ LOCATION:Estádio da Serrinha\, Goiânia
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20200918-botafogo-vasco-da-gama@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART:20200917T220000Z
 DTEND:20200917T234500Z
 SUMMARY:Botafogo 1-0 Vasco da Gama
@@ -1131,7 +1227,7 @@ LOCATION:Estádio Olímpico Nilton Santos\, Rio de Janeiro
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20200918-botafogo-vasco-da-gama-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20200918
 DTEND;VALUE=DATE:20200919
 SUMMARY:VASCO DA GAMA | Copa do Brasil | Fourth Stage | ✈️ | Botafogo 
@@ -1141,7 +1237,7 @@ DESCRIPTION:Cic gyntaf: 00:00 (Europe/Madrid) · Copa do Brasil\nStadiwm: E
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20200924-vasco-da-gama-botafogo-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20200924
 DTEND;VALUE=DATE:20200925
 SUMMARY:VASCO DA GAMA | Copa do Brasil | Fourth Stage | 🏟️ | Botafogo 
@@ -1151,7 +1247,7 @@ DESCRIPTION:Cic gyntaf: 02:30 (Europe/Madrid) · Copa do Brasil\nStadiwm: E
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20200924-vasco-da-gama-botafogo@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART:20200924T003000Z
 DTEND:20200924T021500Z
 SUMMARY:Vasco da Gama 0-0 Botafogo
@@ -1160,7 +1256,7 @@ LOCATION:Estádio São Januário\, Rio de Janeiro
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20210318-caldense-vasco-da-gama-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20210318
 DTEND;VALUE=DATE:20210319
 SUMMARY:VASCO DA GAMA | Copa do Brasil | Matches | ✈️ | Caldense 🇧
@@ -1170,7 +1266,7 @@ DESCRIPTION:Cic gyntaf: 21:30 (Europe/Madrid) · Copa do Brasil\nStadiwm: R
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20210318-caldense-vasco-da-gama@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART:20210318T203000Z
 DTEND:20210318T221500Z
 SUMMARY:Caldense 1-1 Vasco da Gama
@@ -1179,7 +1275,7 @@ LOCATION:Ronaldão\, Poços de Caldas
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20210408-tombense-vasco-da-gama-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20210408
 DTEND;VALUE=DATE:20210409
 SUMMARY:VASCO DA GAMA | Copa do Brasil | Matches | ✈️ | Tombense 🇧
@@ -1189,7 +1285,7 @@ DESCRIPTION:Cic gyntaf: 02:30 (Europe/Madrid) · Copa do Brasil\nStadiwm: E
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20210408-tombense-vasco-da-gama@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART:20210408T003000Z
 DTEND:20210408T021500Z
 SUMMARY:Tombense 1-2 Vasco da Gama
@@ -1198,7 +1294,7 @@ LOCATION:Estádio Antônio Guimarães de Almeida\, Tombos
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20210602-boavista-vasco-da-gama-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20210602
 DTEND;VALUE=DATE:20210603
 SUMMARY:VASCO DA GAMA | Copa do Brasil | Matches | ✈️ | Boavista 🇧
@@ -1208,7 +1304,7 @@ DESCRIPTION:Cic gyntaf: 02:30 (Europe/Madrid) · Copa do Brasil\nStadiwm: E
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20210602-boavista-vasco-da-gama@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART:20210602T003000Z
 DTEND:20210602T021500Z
 SUMMARY:Boavista 0-1 Vasco da Gama
@@ -1217,7 +1313,7 @@ LOCATION:Estádio Elcyr Resende de Mendonça\, Saquarema
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20210609-vasco-da-gama-boavista-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20210609
 DTEND;VALUE=DATE:20210610
 SUMMARY:VASCO DA GAMA | Copa do Brasil | Matches | 🏟️ | Boavista 🇧
@@ -1227,7 +1323,7 @@ DESCRIPTION:Cic gyntaf: 21:30 (Europe/Madrid) · Copa do Brasil\nStadiwm: E
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20210609-vasco-da-gama-boavista@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART:20210609T193000Z
 DTEND:20210609T211500Z
 SUMMARY:Vasco da Gama 1-1 Boavista
@@ -1236,7 +1332,7 @@ LOCATION:Estádio São Januário\, Rio de Janeiro
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20210729-sao-paulo-vasco-da-gama-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20210729
 DTEND;VALUE=DATE:20210730
 SUMMARY:VASCO DA GAMA | Copa do Brasil | Rownd o 16 | ✈️ | São Paulo 
@@ -1246,7 +1342,7 @@ DESCRIPTION:Cic gyntaf: 02:30 (Europe/Madrid) · Copa do Brasil\nStadiwm: E
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20210729-sao-paulo-vasco-da-gama@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART:20210729T003000Z
 DTEND:20210729T021500Z
 SUMMARY:São Paulo 2-0 Vasco da Gama
@@ -1255,7 +1351,7 @@ LOCATION:Estádio do Morumbi\, São Paulo
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20210805-vasco-da-gama-sao-paulo-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20210805
 DTEND;VALUE=DATE:20210806
 SUMMARY:VASCO DA GAMA | Copa do Brasil | Rownd o 16 | 🏟️ | São Paulo 
@@ -1265,7 +1361,7 @@ DESCRIPTION:Cic gyntaf: 02:30 (Europe/Madrid) · Copa do Brasil\nStadiwm: E
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20210805-vasco-da-gama-sao-paulo@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART:20210805T003000Z
 DTEND:20210805T021500Z
 SUMMARY:Vasco da Gama 1-2 São Paulo
@@ -1274,7 +1370,7 @@ LOCATION:Estádio São Januário\, Rio de Janeiro
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20220303-ferroviaria-vasco-da-gama-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20220303
 DTEND;VALUE=DATE:20220304
 SUMMARY:VASCO DA GAMA | Copa do Brasil | Matches | ✈️ | Ferroviária 
@@ -1284,7 +1380,7 @@ DESCRIPTION:Cic gyntaf: 01:30 (Europe/Madrid) · Copa do Brasil\nStadiwm: E
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20220303-ferroviaria-vasco-da-gama@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART:20220303T003000Z
 DTEND:20220303T021500Z
 SUMMARY:Ferroviária 0-1 Vasco da Gama
@@ -1293,7 +1389,7 @@ LOCATION:Estádio Fonte Luminosa\, Araraquara
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20220310-juazeirense-vasco-da-gama-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20220310
 DTEND;VALUE=DATE:20220311
 SUMMARY:VASCO DA GAMA | Copa do Brasil | Matches | ✈️ | Juazeirense 
@@ -1303,7 +1399,7 @@ DESCRIPTION:Cic gyntaf: 01:30 (Europe/Madrid) · Copa do Brasil\nStadiwm: E
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20220310-juazeirense-vasco-da-gama@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART:20220310T003000Z
 DTEND:20220310T021500Z
 SUMMARY:Juazeirense 1-1 Vasco da Gama
@@ -1312,7 +1408,7 @@ LOCATION:Estádio Adauto Moraes\, Juazeiro
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20250219-uniao-rondonopolis-vasco-da-gama-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20250219
 DTEND;VALUE=DATE:20250220
 SUMMARY:VASCO DA GAMA | Copa do Brasil | Rownd gyntaf | ✈️ | União Ron
@@ -1322,7 +1418,7 @@ DESCRIPTION:Cic gyntaf: 01:30 (Europe/Madrid) · Copa do Brasil\nStadiwm: K
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20250219-uniao-rondonopolis-vasco-da-gama@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART:20250219T003000Z
 DTEND:20250219T021500Z
 SUMMARY:União Rondonópolis 0-3 Vasco da Gama
@@ -1331,7 +1427,7 @@ LOCATION:Kleber Andrade\, Cariacica
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20250306-nova-iguacu-vasco-da-gama-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20250306
 DTEND;VALUE=DATE:20250307
 SUMMARY:VASCO DA GAMA | Copa do Brasil | Rownd ail | ✈️ | Nova Iguaçu 
@@ -1341,7 +1437,7 @@ DESCRIPTION:Cic gyntaf: 01:30 (Europe/Madrid) · Copa do Brasil\nStadiwm: N
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20250306-nova-iguacu-vasco-da-gama@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART:20250306T003000Z
 DTEND:20250306T021500Z
 SUMMARY:Nova Iguaçu 0-3 Vasco da Gama
@@ -1350,7 +1446,7 @@ LOCATION:Nilton Santos\, Rio de Janeiro
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20250501-operario-ferroviario-vasco-da-gama-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20250501
 DTEND;VALUE=DATE:20250502
 SUMMARY:VASCO DA GAMA | Copa do Brasil | Rownd drydedd - Cymal cyntaf | ✈
@@ -1360,7 +1456,7 @@ DESCRIPTION:Cic gyntaf: 21:00 (Europe/Madrid) · Copa do Brasil\nStadiwm: G
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20250501-operario-ferroviario-vasco-da-gama@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART:20250501T190000Z
 DTEND:20250501T204500Z
 SUMMARY:Operário Ferroviário 1-1 Vasco da Gama
@@ -1369,7 +1465,7 @@ LOCATION:Germano Krüger\, Ponta Grossa
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20250521-vasco-da-gama-operario-ferroviario@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART:20250520T220000Z
 DTEND:20250520T234500Z
 SUMMARY:Vasco da Gama 1-1 Operário Ferroviário
@@ -1378,7 +1474,7 @@ LOCATION:São Januário\, Rio de Janeiro
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20250521-vasco-da-gama-operario-ferroviario-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20250521
 DTEND;VALUE=DATE:20250522
 SUMMARY:VASCO DA GAMA | Copa do Brasil | Rownd drydedd - Ail gymal | 🏟
@@ -1388,7 +1484,7 @@ DESCRIPTION:Cic gyntaf: 00:00 (Europe/Madrid) · Copa do Brasil\nStadiwm: S
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20250731-csa-vasco-da-gama@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART:20250730T220000Z
 DTEND:20250730T234500Z
 SUMMARY:CSA 0-0 Vasco da Gama
@@ -1397,7 +1493,7 @@ LOCATION:Rei Pelé\, Maceió
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20250731-csa-vasco-da-gama-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20250731
 DTEND;VALUE=DATE:20250801
 SUMMARY:VASCO DA GAMA | Copa do Brasil | Rownd o 16 - Cymal cyntaf | ✈️
@@ -1407,7 +1503,7 @@ DESCRIPTION:Cic gyntaf: 00:00 (Europe/Madrid) · Copa do Brasil\nStadiwm: R
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20250808-vasco-da-gama-csa@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART:20250807T230000Z
 DTEND:20250808T004500Z
 SUMMARY:Vasco da Gama 3-1 CSA
@@ -1416,7 +1512,7 @@ LOCATION:São Januário\, Rio de Janeiro
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20250808-vasco-da-gama-csa-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20250808
 DTEND;VALUE=DATE:20250809
 SUMMARY:VASCO DA GAMA | Copa do Brasil | Rownd o 16 - Ail gymal | 🏟️ |
@@ -1426,7 +1522,7 @@ DESCRIPTION:Cic gyntaf: 01:00 (Europe/Madrid) · Copa do Brasil\nStadiwm: S
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20250828-vasco-da-gama-botafogo-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20250828
 DTEND;VALUE=DATE:20250829
 SUMMARY:VASCO DA GAMA | Copa do Brasil | Rownd yr wyth olaf - Cymal cyntaf 
@@ -1436,7 +1532,7 @@ DESCRIPTION:Cic gyntaf: 02:30 (Europe/Madrid) · Copa do Brasil\nStadiwm: S
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20250828-vasco-da-gama-botafogo@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART:20250828T003000Z
 DTEND:20250828T021500Z
 SUMMARY:Vasco da Gama 1-1 Botafogo
@@ -1445,7 +1541,7 @@ LOCATION:São Januário\, Rio de Janeiro
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20250912-botafogo-vasco-da-gama-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20250912
 DTEND;VALUE=DATE:20250913
 SUMMARY:VASCO DA GAMA | Copa do Brasil | Rownd yr wyth olaf - Ail gymal | 
@@ -1455,7 +1551,7 @@ DESCRIPTION:Cic gyntaf: 02:30 (Europe/Madrid) · Copa do Brasil\nStadiwm: N
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20250912-botafogo-vasco-da-gama@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART:20250912T003000Z
 DTEND:20250912T021500Z
 SUMMARY:Botafogo 1-1 Vasco da Gama
@@ -1464,7 +1560,7 @@ LOCATION:Nilton Santos\, Rio de Janeiro
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20251212-vasco-da-gama-fluminense@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART:20251211T230000Z
 DTEND:20251212T004500Z
 SUMMARY:Vasco da Gama 2-1 Fluminense
@@ -1473,7 +1569,7 @@ LOCATION:Maracanã\, Rio de Janeiro
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20251212-vasco-da-gama-fluminense-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20251212
 DTEND;VALUE=DATE:20251213
 SUMMARY:VASCO DA GAMA | Copa do Brasil | Rowndiau cynderfynol - Cymal cynta
@@ -1483,7 +1579,7 @@ DESCRIPTION:Cic gyntaf: 00:00 (Europe/Madrid) · Copa do Brasil\nStadiwm: M
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20251215-fluminense-vasco-da-gama@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART:20251214T233000Z
 DTEND:20251215T011500Z
 SUMMARY:Fluminense 1-0 Vasco da Gama
@@ -1492,7 +1588,7 @@ LOCATION:Maracanã\, Rio de Janeiro
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20251215-fluminense-vasco-da-gama-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20251215
 DTEND;VALUE=DATE:20251216
 SUMMARY:VASCO DA GAMA | Copa do Brasil | Rowndiau cynderfynol - Ail gymal |
@@ -1502,7 +1598,7 @@ DESCRIPTION:Cic gyntaf: 00:30 (Europe/Madrid) · Copa do Brasil\nStadiwm: M
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20251218-corinthians-vasco-da-gama-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20251218
 DTEND;VALUE=DATE:20251219
 SUMMARY:VASCO DA GAMA | Copa do Brasil | Rownd derfynol - Cymal cyntaf | 
@@ -1512,7 +1608,7 @@ DESCRIPTION:Cic gyntaf: 01:30 (Europe/Madrid) · Copa do Brasil\nStadiwm: A
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20251218-corinthians-vasco-da-gama@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART:20251218T003000Z
 DTEND:20251218T021500Z
 SUMMARY:Corinthians 0-0 Vasco da Gama
@@ -1521,7 +1617,7 @@ LOCATION:Arena Corinthians\, São Paulo
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20251221-vasco-da-gama-corinthians-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20251221
 DTEND;VALUE=DATE:20251222
 SUMMARY:VASCO DA GAMA | Copa do Brasil | Rownd derfynol - Ail gymal | 🏟
@@ -1531,7 +1627,7 @@ DESCRIPTION:Cic gyntaf: 22:00 (Europe/Madrid) · Copa do Brasil\nStadiwm: M
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20251221-vasco-da-gama-corinthians@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART:20251221T210000Z
 DTEND:20251221T224500Z
 SUMMARY:Vasco da Gama 1-2 Corinthians
@@ -1540,7 +1636,7 @@ LOCATION:Maracanã\, Rio de Janeiro
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20260422-paysandu-vasco-da-gama-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260422
 DTEND;VALUE=DATE:20260423
 SUMMARY:VASCO DA GAMA | Copa do Brasil | Rownd bumed | ✈️ | Paysandu 
@@ -1550,7 +1646,7 @@ DESCRIPTION:Cic gyntaf: 02:30 (Europe/Madrid) · Copa do Brasil\nStadiwm: M
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20260422-paysandu-vasco-da-gama@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART:20260422T003000Z
 DTEND:20260422T021500Z
 SUMMARY:Paysandu 0-2 Vasco da Gama
@@ -1559,7 +1655,7 @@ LOCATION:Mangueirão\, Belém
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20260514-vasco-da-gama-paysandu@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART:20260513T220000Z
 DTEND:20260513T234500Z
 SUMMARY:Vasco da Gama 2-2 Paysandu
@@ -1568,7 +1664,7 @@ LOCATION:São Januário\, Rio de Janeiro
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20260514-vasco-da-gama-paysandu-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260514
 DTEND;VALUE=DATE:20260515
 SUMMARY:VASCO DA GAMA | Copa do Brasil | Rownd bumed | 🏟️ | Paysandu 
@@ -1578,7 +1674,7 @@ DESCRIPTION:Cic gyntaf: 00:00 (Europe/Madrid) · Copa do Brasil\nStadiwm: S
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20260801-vasco-da-gama-fluminense-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260801
 DTEND;VALUE=DATE:20260802
 SUMMARY:VASCO DA GAMA | Copa do Brasil | Rownd o 16 | 🏟️ | Fluminense 
@@ -1588,7 +1684,7 @@ DESCRIPTION:Cic gyntaf: 22:30 (Europe/Madrid) · Copa do Brasil\nStadiwm: M
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20260801-vasco-da-gama-fluminense@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART:20260801T203000Z
 DTEND:20260801T221500Z
 SUMMARY:Vasco da Gama 0-0 Fluminense
@@ -1597,7 +1693,7 @@ LOCATION:Maracanã\, Rio de Janeiro
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20260806-fluminense-vasco-da-gama-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260806
 DTEND;VALUE=DATE:20260807
 SUMMARY:VASCO DA GAMA | Copa do Brasil | Rownd o 16 | ✈️ | Fluminense 
@@ -1607,7 +1703,7 @@ DESCRIPTION:Cic gyntaf: 02:30 (Europe/Madrid) · Copa do Brasil\nStadiwm: M
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20260806-fluminense-vasco-da-gama@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART:20260806T003000Z
 DTEND:20260806T021500Z
 SUMMARY:Fluminense 1-3 Vasco da Gama
@@ -1616,7 +1712,7 @@ LOCATION:Maracanã\, Rio de Janeiro
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20260827-vasco-da-gama-vitoria-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260827
 DTEND;VALUE=DATE:20260828
 SUMMARY:VASCO DA GAMA | Copa do Brasil | Rownd yr wyth olaf | 🏟️ | Vit
@@ -1626,7 +1722,7 @@ DESCRIPTION:Cic gyntaf: 02:30 (Europe/Madrid) · Copa do Brasil\nStadiwm: S
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20260827-vasco-da-gama-vitoria@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART:20260827T003000Z
 DTEND:20260827T021500Z
 SUMMARY:Vasco da Gama 1-0 Vitória
@@ -1635,7 +1731,7 @@ LOCATION:São Januário\, Rio de Janeiro
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20260903-vitoria-vasco-da-gama-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260903
 DTEND;VALUE=DATE:20260904
 SUMMARY:VASCO DA GAMA | Copa do Brasil | Rownd yr wyth olaf | ✈️ | Vit
@@ -1645,7 +1741,7 @@ DESCRIPTION:Cic gyntaf: 02:30 (Europe/Madrid) · Copa do Brasil\nStadiwm: B
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20260903-vitoria-vasco-da-gama@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART:20260903T003000Z
 DTEND:20260903T021500Z
 SUMMARY:Vitória 0-2 Vasco da Gama
@@ -1654,7 +1750,7 @@ LOCATION:Barradão\, Salvador
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20261101-palmeiras-vasco-da-gama-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20261101
 DTEND;VALUE=DATE:20261102
 SUMMARY:VASCO DA GAMA | Copa do Brasil | Rowndiau cynderfynol | ✈️ | Pa
@@ -1664,7 +1760,7 @@ DESCRIPTION:Cic gyntaf: 20:00 (Europe/Madrid) · Copa do Brasil\nStadiwm: N
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20261101-palmeiras-vasco-da-gama@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART:20261101T190000Z
 DTEND:20261101T204500Z
 SUMMARY:Palmeiras 1-0 Vasco da Gama
@@ -1673,7 +1769,7 @@ LOCATION:Nubank Parque\, São Paulo
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20261108-vasco-da-gama-palmeiras-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20261108
 DTEND;VALUE=DATE:20261109
 SUMMARY:VASCO DA GAMA | Copa do Brasil | Rowndiau cynderfynol | 🏟️ | P
@@ -1683,7 +1779,7 @@ DESCRIPTION:Cic gyntaf: 21:00 (Europe/Madrid) · Copa do Brasil\nStadiwm: S
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20261108-vasco-da-gama-palmeiras@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART:20261108T200000Z
 DTEND:20261108T214500Z
 SUMMARY:Vasco da Gama 2-1 Palmeiras

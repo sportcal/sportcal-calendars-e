@@ -4,12 +4,13 @@ PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Lausanne-Sports · Totes les competicions
-X-WR-CALDESC:Totes les competicions: Champions\, Cup Winners' Cup.
-X-SPORTCAL-COMBINED:champions,cupwinnerscup
+X-WR-CALDESC:Totes les competicions: Champions\, Cup Winners' Cup\, Europa 
+ League.
+X-SPORTCAL-COMBINED:champions,cupwinnerscup,europa
 BEGIN:VEVENT
 UID:cupwinnerscup-19621114-lausanne-sports-sk-slovan-bratislava-dia@sportca
  l
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19621114
 DTEND;VALUE=DATE:19621115
 SUMMARY:LAUSANNE-SPORTS | Cup Winners' Cup | Прво коло | 🏟️ | 
@@ -19,7 +20,7 @@ DESCRIPTION:European Cup Winners' Cup\nСтадион: Stade Olympique de l
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19621114-lausanne-sports-sk-slovan-bratislava@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19621114
 DTEND;VALUE=DATE:19621115
 SUMMARY:Lausanne-Sports 1-1 SK Slovan Bratislava
@@ -29,7 +30,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19621128-sk-slovan-bratislava-lausanne-sports-dia@sportca
  l
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19621128
 DTEND;VALUE=DATE:19621129
 SUMMARY:LAUSANNE-SPORTS | Cup Winners' Cup | Прво коло | ✈️ | S
@@ -39,7 +40,7 @@ DESCRIPTION:European Cup Winners' Cup\nСтадион: Tehelné pole\, Brat
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19621128-sk-slovan-bratislava-lausanne-sports@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19621128
 DTEND;VALUE=DATE:19621129
 SUMMARY:SK Slovan Bratislava 1-0 Lausanne-Sports
@@ -48,7 +49,7 @@ LOCATION:Tehelné pole\, Bratislava
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19650922-lausanne-sports-sparta-praag-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19650922
 DTEND;VALUE=DATE:19650923
 SUMMARY:LAUSANNE-SPORTS | Лига на шампиони | Прелимин
@@ -58,7 +59,7 @@ DESCRIPTION:Лига на шампиони на УЕФА\nСтадион: S
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19650922-lausanne-sports-sparta-praag@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19650922
 DTEND;VALUE=DATE:19650923
 SUMMARY:Lausanne-Sports 0-0 Sparta Praag
@@ -67,7 +68,7 @@ LOCATION:Stade Olympique de la Pontaise\, Lausanne
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19650929-sparta-praag-lausanne-sports-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19650929
 DTEND;VALUE=DATE:19650930
 SUMMARY:LAUSANNE-SPORTS | Лига на шампиони | Прелимин
@@ -77,11 +78,163 @@ DESCRIPTION:Лига на шампиони на УЕФА\nСтадион: S
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19650929-sparta-praag-lausanne-sports@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19650929
 DTEND;VALUE=DATE:19650930
 SUMMARY:Sparta Praag 4-0 Lausanne-Sports
 DESCRIPTION:Лига на шампиони на УЕФА
 LOCATION:Stadion Letná\, Prague
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19990916-lausanne-sports-celta-de-vigo-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19990916
+DTEND;VALUE=DATE:19990917
+SUMMARY:LAUSANNE-SPORTS | Лига Европа | Прво коло | 🏟
+ ️ | Celta de Vigo 🇪🇸
+DESCRIPTION:Почеток: 20:15 (Europe/Madrid) · Лига Европа 
+ на УЕФА\nСтадион: Olympique de la Pontaise\, Lausanne
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19990916-lausanne-sports-celta-de-vigo@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19990916T181500Z
+DTEND:19990916T200000Z
+SUMMARY:Lausanne-Sports 3-2 Celta de Vigo
+DESCRIPTION:Лига Европа на УЕФА
+LOCATION:Olympique de la Pontaise\, Lausanne
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19990930-celta-de-vigo-lausanne-sports-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19990930
+DTEND;VALUE=DATE:19991001
+SUMMARY:LAUSANNE-SPORTS | Лига Европа | Прво коло | ✈
+ ️ | Celta de Vigo 🇪🇸
+DESCRIPTION:Почеток: 20:00 (Europe/Madrid) · Лига Европа 
+ на УЕФА\nСтадион: Balaídos\, Vigo
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19990930-celta-de-vigo-lausanne-sports@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19990930T180000Z
+DTEND:19990930T194500Z
+SUMMARY:Celta de Vigo 4-0 Lausanne-Sports
+DESCRIPTION:Лига Европа на УЕФА
+LOCATION:Balaídos\, Vigo
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20000914-lausanne-sports-torpedo-moscow-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20000914
+DTEND;VALUE=DATE:20000915
+SUMMARY:LAUSANNE-SPORTS | Лига Европа | Прво коло | 🏟
+ ️ | Torpedo Moscow
+DESCRIPTION:Почеток: 18:30 (Europe/Madrid) · Лига Европа 
+ на УЕФА\nСтадион: Stade Olympique de la Pontaise\, Lausanne
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20000914-lausanne-sports-torpedo-moscow@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20000914T163000Z
+DTEND:20000914T181500Z
+SUMMARY:Lausanne-Sports 3-2 Torpedo Moscow
+DESCRIPTION:Лига Европа на УЕФА
+LOCATION:Stade Olympique de la Pontaise\, Lausanne
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20000928-torpedo-moscow-lausanne-sports-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20000928
+DTEND;VALUE=DATE:20000929
+SUMMARY:LAUSANNE-SPORTS | Лига Европа | Прво коло | ✈
+ ️ | Torpedo Moscow
+DESCRIPTION:Почеток: 17:30 (Europe/Madrid) · Лига Европа 
+ на УЕФА\nСтадион: Luzhniki Stadium\, Moscow
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20000928-torpedo-moscow-lausanne-sports@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20000928T153000Z
+DTEND:20000928T171500Z
+SUMMARY:Torpedo Moscow 0-2 Lausanne-Sports
+DESCRIPTION:Лига Европа на УЕФА
+LOCATION:Luzhniki Stadium\, Moscow
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20001026-lausanne-sports-ajax-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20001026
+DTEND;VALUE=DATE:20001027
+SUMMARY:LAUSANNE-SPORTS | Лига Европа | Второ коло | 
+ 🏟️ | Ajax 🇳🇱
+DESCRIPTION:Почеток: 19:00 (Europe/Madrid) · Лига Европа 
+ на УЕФА\nСтадион: Stade Olympique de la Pontaise\, Lausanne
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20001026-lausanne-sports-ajax@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20001026T170000Z
+DTEND:20001026T184500Z
+SUMMARY:Lausanne-Sports 1-0 Ajax
+DESCRIPTION:Лига Европа на УЕФА
+LOCATION:Stade Olympique de la Pontaise\, Lausanne
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20001109-ajax-lausanne-sports-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20001109
+DTEND;VALUE=DATE:20001110
+SUMMARY:LAUSANNE-SPORTS | Лига Европа | Второ коло | ✈
+ ️ | Ajax 🇳🇱
+DESCRIPTION:Почеток: 20:45 (Europe/Madrid) · Лига Европа 
+ на УЕФА\nСтадион: Amsterdam Arena\, Amsterdam
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20001109-ajax-lausanne-sports@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20001109T194500Z
+DTEND:20001109T213000Z
+SUMMARY:Ajax 2-2 Lausanne-Sports
+DESCRIPTION:Лига Европа на УЕФА
+LOCATION:Amsterdam Arena\, Amsterdam
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20001123-nantes-lausanne-sports-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20001123
+DTEND;VALUE=DATE:20001124
+SUMMARY:LAUSANNE-SPORTS | Лига Европа | Трето коло | ✈
+ ️ | Nantes
+DESCRIPTION:Почеток: 19:15 (Europe/Madrid) · Лига Европа 
+ на УЕФА\nСтадион: Stade de la Beaujoire\, Nantes
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20001123-nantes-lausanne-sports@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20001123T181500Z
+DTEND:20001123T200000Z
+SUMMARY:Nantes 4-3 Lausanne-Sports
+DESCRIPTION:Лига Европа на УЕФА
+LOCATION:Stade de la Beaujoire\, Nantes
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20001207-lausanne-sports-nantes-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20001207
+DTEND;VALUE=DATE:20001208
+SUMMARY:LAUSANNE-SPORTS | Лига Европа | Трето коло | 
+ 🏟️ | Nantes
+DESCRIPTION:Почеток: 20:15 (Europe/Madrid) · Лига Европа 
+ на УЕФА\nСтадион: Stade Olympique de la Pontaise\, Lausanne
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20001207-lausanne-sports-nantes@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20001207T191500Z
+DTEND:20001207T210000Z
+SUMMARY:Lausanne-Sports 1-3 Nantes
+DESCRIPTION:Лига Европа на УЕФА
+LOCATION:Stade Olympique de la Pontaise\, Lausanne
 END:VEVENT
 END:VCALENDAR

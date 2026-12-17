@@ -4,11 +4,12 @@ PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Sedan · Totes les competicions
-X-WR-CALDESC:Totes les competicions: Coupe de France\, Cup Winners' Cup.
-X-SPORTCAL-COMBINED:coupedefrance,cupwinnerscup
+X-WR-CALDESC:Totes les competicions: Coupe de France\, Cup Winners' Cup\, E
+ uropa League.
+X-SPORTCAL-COMBINED:coupedefrance,cupwinnerscup,europa
 BEGIN:VEVENT
 UID:cupwinnerscup-19610913-sedan-atletico-madrid-dia@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19610913
 DTEND;VALUE=DATE:19610914
 SUMMARY:SEDAN | Cup Winners' Cup | İlkin mərhələ | 🏟️ | Atlético 
@@ -17,7 +18,7 @@ DESCRIPTION:European Cup Winners' Cup\nStadion: Stade Émile Albeau\, Sedan
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19610913-sedan-atletico-madrid@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19610913
 DTEND;VALUE=DATE:19610914
 SUMMARY:Sedan 2-3 Atlético de Madrid
@@ -26,7 +27,7 @@ LOCATION:Stade Émile Albeau\, Sedan
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19610927-atletico-madrid-sedan-dia@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19610927
 DTEND;VALUE=DATE:19610928
 SUMMARY:SEDAN | Cup Winners' Cup | İlkin mərhələ | ✈️ | Atlético d
@@ -36,7 +37,7 @@ DESCRIPTION:European Cup Winners' Cup\nStadion: Estadio Metropolitano\, Mad
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19610927-atletico-madrid-sedan@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19610927
 DTEND;VALUE=DATE:19610928
 SUMMARY:Atlético de Madrid 4-1 Sedan
@@ -44,8 +45,46 @@ DESCRIPTION:European Cup Winners' Cup
 LOCATION:Estadio Metropolitano\, Madrid
 END:VEVENT
 BEGIN:VEVENT
+UID:europa-20010920-marila-pribram-sedan-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20010920
+DTEND;VALUE=DATE:20010921
+SUMMARY:SEDAN | Avropa Liqası | Birinci mərhələ | ✈️ | Marila Pří
+ bram
+DESCRIPTION:Başlanğıc: 16:30 (Europe/Madrid) · UEFA Avropa Liqası\nSta
+ dion: Na Litavce\, Příbram
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20010920-marila-pribram-sedan@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20010920T143000Z
+DTEND:20010920T161500Z
+SUMMARY:Marila Příbram 4-0 Sedan
+DESCRIPTION:UEFA Avropa Liqası
+LOCATION:Na Litavce\, Příbram
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20010927-sedan-marila-pribram-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20010927
+DTEND;VALUE=DATE:20010928
+SUMMARY:SEDAN | Avropa Liqası | Birinci mərhələ | 🏟️ | Marila Př
+ íbram
+DESCRIPTION:Başlanğıc: 19:30 (Europe/Madrid) · UEFA Avropa Liqası\nSta
+ dion: Stade Louis Dugauguez\, Sedan
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20010927-sedan-marila-pribram@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20010927T173000Z
+DTEND:20010927T191500Z
+SUMMARY:Sedan 3-1 Marila Příbram
+DESCRIPTION:UEFA Avropa Liqası
+LOCATION:Stade Louis Dugauguez\, Sedan
+END:VEVENT
+BEGIN:VEVENT
 UID:coupedefrance-20151114-afc-creil-sedan-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20151114
 DTEND;VALUE=DATE:20151115
 SUMMARY:SEDAN | Coupe de France | Mərhələ 7 | ✈️ | AFC Creil 🇫
@@ -55,7 +94,7 @@ DESCRIPTION:Başlanğıc: 20:00 (Europe/Madrid) · Coupe de France\nStadion
 END:VEVENT
 BEGIN:VEVENT
 UID:coupedefrance-20151114-afc-creil-sedan@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20151114T190000Z
 DTEND:20151114T204500Z
 SUMMARY:AFC Creil 1-4 Sedan
@@ -64,7 +103,7 @@ LOCATION:Stade Vélodrome\, Creil
 END:VEVENT
 BEGIN:VEVENT
 UID:coupedefrance-20151205-sedan-croix-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20151205
 DTEND;VALUE=DATE:20151206
 SUMMARY:SEDAN | Coupe de France | Mərhələ 8 | 🏟️ | Croix 🇫🇷
@@ -73,7 +112,7 @@ DESCRIPTION:Başlanğıc: 18:00 (Europe/Madrid) · Coupe de France\nStadion
 END:VEVENT
 BEGIN:VEVENT
 UID:coupedefrance-20151205-sedan-croix@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20151205T170000Z
 DTEND:20151205T184500Z
 SUMMARY:Sedan 2-1 Croix
@@ -82,7 +121,7 @@ LOCATION:Stade Louis Dugauguez\, Sedan
 END:VEVENT
 BEGIN:VEVENT
 UID:coupedefrance-20160102-sedan-bastia-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20160102
 DTEND;VALUE=DATE:20160103
 SUMMARY:SEDAN | Coupe de France | 1/32 final | 🏟️ | Bastia 🇫🇷
@@ -91,7 +130,7 @@ DESCRIPTION:Başlanğıc: 20:45 (Europe/Madrid) · Coupe de France\nStadion
 END:VEVENT
 BEGIN:VEVENT
 UID:coupedefrance-20160102-sedan-bastia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20160102T194500Z
 DTEND:20160102T213000Z
 SUMMARY:Sedan 0-2 Bastia

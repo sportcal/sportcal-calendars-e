@@ -4,11 +4,48 @@ PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Roda · Totes les competicions
-X-WR-CALDESC:Totes les competicions: Copa del Rey\, Cup Winners' Cup.
-X-SPORTCAL-COMBINED:copadelrey,cupwinnerscup
+X-WR-CALDESC:Totes les competicions: Copa del Rey\, Cup Winners' Cup\, Euro
+ pa League.
+X-SPORTCAL-COMBINED:copadelrey,cupwinnerscup,europa
+BEGIN:VEVENT
+UID:europa-19960910-schalke-04-roda-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19960910
+DTEND;VALUE=DATE:19960911
+SUMMARY:RODA | Cynghrair Europa | Rownd gyntaf | ✈️ | Schalke 04
+DESCRIPTION:Cic gyntaf: 18:30 (Europe/Madrid) · Cynghrair Europa UEFA\nSta
+ diwm: Parkstadion\, Gelsenkirchen
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19960910-schalke-04-roda@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19960910T163000Z
+DTEND:19960910T181500Z
+SUMMARY:Schalke 04 3-0 Roda
+DESCRIPTION:Cynghrair Europa UEFA
+LOCATION:Parkstadion\, Gelsenkirchen
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19960924-roda-schalke-04-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19960924
+DTEND;VALUE=DATE:19960925
+SUMMARY:RODA | Cynghrair Europa | Rownd gyntaf | 🏟️ | Schalke 04
+DESCRIPTION:Cic gyntaf: 14:00 (Europe/Madrid) · Cynghrair Europa UEFA\nSta
+ diwm: Gemeentelijk Sportpark Kaalheide\, Kerkrade
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19960924-roda-schalke-04@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19960924T120000Z
+DTEND:19960924T134500Z
+SUMMARY:Roda 2-2 Schalke 04
+DESCRIPTION:Cynghrair Europa UEFA
+LOCATION:Gemeentelijk Sportpark Kaalheide\, Kerkrade
+END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19970918-hapoel-be-er-sheva-roda-dia@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19970918
 DTEND;VALUE=DATE:19970919
 SUMMARY:RODA | Cup Winners' Cup | Rownd gyntaf | ✈️ | Hapoel Be'er Shev
@@ -18,7 +55,7 @@ DESCRIPTION:Cic gyntaf: 20:30 (Europe/Madrid) · European Cup Winners' Cup\
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19970918-hapoel-be-er-sheva-roda@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART:19970918T183000Z
 DTEND:19970918T201500Z
 SUMMARY:Hapoel Be'er Sheva 1-4 Roda
@@ -27,7 +64,7 @@ LOCATION:Vasermil Stadium\, Beersheba
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19971002-roda-hapoel-be-er-sheva-dia@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19971002
 DTEND;VALUE=DATE:19971003
 SUMMARY:RODA | Cup Winners' Cup | Rownd gyntaf | 🏟️ | Hapoel Be'er She
@@ -37,7 +74,7 @@ DESCRIPTION:Cic gyntaf: 20:30 (Europe/Madrid) · European Cup Winners' Cup\
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19971002-roda-hapoel-be-er-sheva@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART:19971002T183000Z
 DTEND:19971002T201500Z
 SUMMARY:Roda 10-0 Hapoel Be'er Sheva
@@ -46,7 +83,7 @@ LOCATION:Gemeentelijk Sportpark Kaalheide\, Kerkrade
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19971023-primorje-roda-dia@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19971023
 DTEND;VALUE=DATE:19971024
 SUMMARY:RODA | Cup Winners' Cup | Rownd ail | ✈️ | Primorje
@@ -55,7 +92,7 @@ DESCRIPTION:Cic gyntaf: 20:30 (Europe/Madrid) · European Cup Winners' Cup\
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19971023-primorje-roda@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART:19971023T183000Z
 DTEND:19971023T201500Z
 SUMMARY:Primorje 0-2 Roda
@@ -64,7 +101,7 @@ LOCATION:Stadion Bežigrad\, Ljubljana
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19971106-roda-primorje-dia@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19971106
 DTEND;VALUE=DATE:19971107
 SUMMARY:RODA | Cup Winners' Cup | Rownd ail | 🏟️ | Primorje
@@ -73,7 +110,7 @@ DESCRIPTION:Cic gyntaf: 20:30 (Europe/Madrid) · European Cup Winners' Cup\
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19971106-roda-primorje@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART:19971106T193000Z
 DTEND:19971106T211500Z
 SUMMARY:Roda 4-0 Primorje
@@ -82,7 +119,7 @@ LOCATION:Gemeentelijk Sportpark Kaalheide\, Kerkrade
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19980305-roda-vicenza-dia@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19980305
 DTEND;VALUE=DATE:19980306
 SUMMARY:RODA | Cup Winners' Cup | Rownd yr wyth olaf | 🏟️ | Vicenza
@@ -91,7 +128,7 @@ DESCRIPTION:Cic gyntaf: 20:45 (Europe/Madrid) · European Cup Winners' Cup\
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19980305-roda-vicenza@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART:19980305T194500Z
 DTEND:19980305T213000Z
 SUMMARY:Roda 1-4 Vicenza
@@ -100,7 +137,7 @@ LOCATION:Gemeentelijk Sportpark Kaalheide\, Kerkrade
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19980319-vicenza-roda-dia@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19980319
 DTEND;VALUE=DATE:19980320
 SUMMARY:RODA | Cup Winners' Cup | Rownd yr wyth olaf | ✈️ | Vicenza
@@ -109,7 +146,7 @@ DESCRIPTION:Cic gyntaf: 20:45 (Europe/Madrid) · European Cup Winners' Cup\
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19980319-vicenza-roda@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART:19980319T194500Z
 DTEND:19980319T213000Z
 SUMMARY:Vicenza 5-0 Roda
@@ -118,7 +155,7 @@ LOCATION:Stadio Romeo Menti\, Vicenza
 END:VEVENT
 BEGIN:VEVENT
 UID:copadelrey-20251028-roda-granada-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20251028
 DTEND;VALUE=DATE:20251029
 SUMMARY:RODA | Copa del Rey | Rownd gyntaf - Grup 3 | 🏟️ | Granada CF 
@@ -128,7 +165,7 @@ DESCRIPTION:Cic gyntaf: 20:00 (Europe/Madrid) · Copa del Rey\nStadiwm: Ciu
 END:VEVENT
 BEGIN:VEVENT
 UID:copadelrey-20251028-roda-granada@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20251028T190000Z
 DTEND:20251028T204500Z
 SUMMARY:Roda 1-5 Granada CF

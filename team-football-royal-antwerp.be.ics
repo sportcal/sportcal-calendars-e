@@ -4,11 +4,12 @@ PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Royal Antwerp · Totes les competicions
-X-WR-CALDESC:Totes les competicions: Belgian Cup\, Champions.
-X-SPORTCAL-COMBINED:bekervanbelgie,champions
+X-WR-CALDESC:Totes les competicions: Belgian Cup\, Champions\, Europa Leagu
+ e.
+X-SPORTCAL-COMBINED:bekervanbelgie,champions,europa
 BEGIN:VEVENT
 UID:champions-19571031-royal-antwerp-real-madrid-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19571031
 DTEND;VALUE=DATE:19571101
 SUMMARY:ROYAL ANTWERP | Ліга чэмпіёнаў | Першы раўнд
@@ -18,7 +19,7 @@ DESCRIPTION:Пачатак: 15:30 (Europe/Madrid) · Ліга чэмпіё
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19571031-royal-antwerp-real-madrid@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:19571031T143000Z
 DTEND:19571031T161500Z
 SUMMARY:Royal Antwerp 1-2 Real Madrid
@@ -27,7 +28,7 @@ LOCATION:Bosuilstadion\, Antwerp
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19571128-real-madrid-royal-antwerp-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19571128
 DTEND;VALUE=DATE:19571129
 SUMMARY:ROYAL ANTWERP | Ліга чэмпіёнаў | Першы раўнд
@@ -37,7 +38,7 @@ DESCRIPTION:Пачатак: 20:15 (Europe/Madrid) · Ліга чэмпіё
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19571128-real-madrid-royal-antwerp@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:19571128T191500Z
 DTEND:19571128T210000Z
 SUMMARY:Real Madrid 6-0 Royal Antwerp
@@ -45,8 +46,349 @@ DESCRIPTION:Ліга чэмпіёнаў УЕФА
 LOCATION:Santiago Bernabéu\, Madrid
 END:VEVENT
 BEGIN:VEVENT
+UID:europa-19740918-sk-sturm-graz-royal-antwerp-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19740918
+DTEND;VALUE=DATE:19740919
+SUMMARY:ROYAL ANTWERP | Ліга Еўропы | Першы раўнд | ✈
+ ️ | SK Sturm Graz 🇦🇹
+DESCRIPTION:Ліга Еўропы УЕФА\nСтадыён: Gruabn\, Graz
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19740918-sk-sturm-graz-royal-antwerp@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19740918
+DTEND;VALUE=DATE:19740919
+SUMMARY:SK Sturm Graz 2-1 Royal Antwerp
+DESCRIPTION:Ліга Еўропы УЕФА
+LOCATION:Gruabn\, Graz
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19741002-royal-antwerp-sk-sturm-graz-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19741002
+DTEND;VALUE=DATE:19741003
+SUMMARY:ROYAL ANTWERP | Ліга Еўропы | Першы раўнд | 
+ 🏟️ | SK Sturm Graz 🇦🇹
+DESCRIPTION:Ліга Еўропы УЕФА\nСтадыён: Bosuilstadion\,
+  Antwerp
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19741002-royal-antwerp-sk-sturm-graz@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19741002
+DTEND;VALUE=DATE:19741003
+SUMMARY:Royal Antwerp 1-0 SK Sturm Graz
+DESCRIPTION:Ліга Еўропы УЕФА
+LOCATION:Bosuilstadion\, Antwerp
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19741023-ajax-royal-antwerp-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19741023
+DTEND;VALUE=DATE:19741024
+SUMMARY:ROYAL ANTWERP | Ліга Еўропы | Другі раўнд | ✈
+ ️ | Ajax 🇳🇱
+DESCRIPTION:Ліга Еўропы УЕФА\nСтадыён: Olympic Stadium
+ \, Amsterdam
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19741023-ajax-royal-antwerp@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19741023
+DTEND;VALUE=DATE:19741024
+SUMMARY:Ajax 1-0 Royal Antwerp
+DESCRIPTION:Ліга Еўропы УЕФА
+LOCATION:Olympic Stadium\, Amsterdam
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19741113-royal-antwerp-ajax-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19741113
+DTEND;VALUE=DATE:19741114
+SUMMARY:ROYAL ANTWERP | Ліга Еўропы | Другі раўнд | 
+ 🏟️ | Ajax 🇳🇱
+DESCRIPTION:Ліга Еўропы УЕФА\nСтадыён: Bosuilstadion\,
+  Antwerp
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19741113-royal-antwerp-ajax@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19741113
+DTEND;VALUE=DATE:19741114
+SUMMARY:Royal Antwerp 2-1 Ajax
+DESCRIPTION:Ліга Еўропы УЕФА
+LOCATION:Bosuilstadion\, Antwerp
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19750917-royal-antwerp-aston-villa-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19750917
+DTEND;VALUE=DATE:19750918
+SUMMARY:ROYAL ANTWERP | Ліга Еўропы | Першы раўнд | 
+ 🏟️ | Aston Villa 🇬🇧
+DESCRIPTION:Ліга Еўропы УЕФА\nСтадыён: Bosuilstadion\,
+  Antwerp
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19750917-royal-antwerp-aston-villa@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19750917
+DTEND;VALUE=DATE:19750918
+SUMMARY:Royal Antwerp 4-1 Aston Villa
+DESCRIPTION:Ліга Еўропы УЕФА
+LOCATION:Bosuilstadion\, Antwerp
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19751001-aston-villa-royal-antwerp-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19751001
+DTEND;VALUE=DATE:19751002
+SUMMARY:ROYAL ANTWERP | Ліга Еўропы | Першы раўнд | ✈
+ ️ | Aston Villa 🇬🇧
+DESCRIPTION:Ліга Еўропы УЕФА\nСтадыён: Villa Park\, Bi
+ rmingham
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19751001-aston-villa-royal-antwerp@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19751001
+DTEND;VALUE=DATE:19751002
+SUMMARY:Aston Villa 0-1 Royal Antwerp
+DESCRIPTION:Ліга Еўропы УЕФА
+LOCATION:Villa Park\, Birmingham
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19751022-slask-wroc-aw-royal-antwerp-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19751022
+DTEND;VALUE=DATE:19751023
+SUMMARY:ROYAL ANTWERP | Ліга Еўропы | Другі раўнд | ✈
+ ️ | Śląsk Wrocław 🇵🇱
+DESCRIPTION:Ліга Еўропы УЕФА\nСтадыён: Stadion Olimpij
+ ski\, Wrocław
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19751022-slask-wroc-aw-royal-antwerp@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19751022
+DTEND;VALUE=DATE:19751023
+SUMMARY:Śląsk Wrocław 1-1 Royal Antwerp
+DESCRIPTION:Ліга Еўропы УЕФА
+LOCATION:Stadion Olimpijski\, Wrocław
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19751105-royal-antwerp-slask-wroc-aw-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19751105
+DTEND;VALUE=DATE:19751106
+SUMMARY:ROYAL ANTWERP | Ліга Еўропы | Другі раўнд | 
+ 🏟️ | Śląsk Wrocław 🇵🇱
+DESCRIPTION:Ліга Еўропы УЕФА\nСтадыён: Bosuilstadion\,
+  Antwerp
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19751105-royal-antwerp-slask-wroc-aw@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19751105
+DTEND;VALUE=DATE:19751106
+SUMMARY:Royal Antwerp 1-2 Śląsk Wrocław
+DESCRIPTION:Ліга Еўропы УЕФА
+LOCATION:Bosuilstadion\, Antwerp
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19830914-fc-zurich-royal-antwerp-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19830914
+DTEND;VALUE=DATE:19830915
+SUMMARY:ROYAL ANTWERP | Ліга Еўропы | Першы раўнд | ✈
+ ️ | FC Zurich
+DESCRIPTION:Пачатак: 20:00 (Europe/Madrid) · Ліга Еўропы 
+ УЕФА\nСтадыён: Letzigrund\, Zürich
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19830914-fc-zurich-royal-antwerp@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19830914T180000Z
+DTEND:19830914T194500Z
+SUMMARY:FC Zurich 1-4 Royal Antwerp
+DESCRIPTION:Ліга Еўропы УЕФА
+LOCATION:Letzigrund\, Zürich
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19830927-royal-antwerp-fc-zurich-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19830927
+DTEND;VALUE=DATE:19830928
+SUMMARY:ROYAL ANTWERP | Ліга Еўропы | Першы раўнд | 
+ 🏟️ | FC Zurich
+DESCRIPTION:Пачатак: 19:00 (Europe/Madrid) · Ліга Еўропы 
+ УЕФА\nСтадыён: Bosuilstadion\, Antwerp
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19830927-royal-antwerp-fc-zurich@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19830927T180000Z
+DTEND:19830927T194500Z
+SUMMARY:Royal Antwerp 4-2 FC Zurich
+DESCRIPTION:Ліга Еўропы УЕФА
+LOCATION:Bosuilstadion\, Antwerp
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19831019-lens-royal-antwerp-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19831019
+DTEND;VALUE=DATE:19831020
+SUMMARY:ROYAL ANTWERP | Ліга Еўропы | Другі раўнд | ✈
+ ️ | Lens 🇫🇷
+DESCRIPTION:Пачатак: 19:30 (Europe/Madrid) · Ліга Еўропы 
+ УЕФА\nСтадыён: Stade Félix-Bollaert\, Lens
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19831019-lens-royal-antwerp@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19831019T183000Z
+DTEND:19831019T201500Z
+SUMMARY:Lens 2-2 Royal Antwerp
+DESCRIPTION:Ліга Еўропы УЕФА
+LOCATION:Stade Félix-Bollaert\, Lens
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19831102-royal-antwerp-lens-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19831102
+DTEND;VALUE=DATE:19831103
+SUMMARY:ROYAL ANTWERP | Ліга Еўропы | Другі раўнд | 
+ 🏟️ | Lens 🇫🇷
+DESCRIPTION:Пачатак: 20:00 (Europe/Madrid) · Ліга Еўропы 
+ УЕФА\nСтадыён: Bosuilstadion\, Antwerp
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19831102-royal-antwerp-lens@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19831102T190000Z
+DTEND:19831102T204500Z
+SUMMARY:Royal Antwerp 2-3 Lens
+DESCRIPTION:Ліга Еўропы УЕФА
+LOCATION:Bosuilstadion\, Antwerp
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19930914-royal-antwerp-maritimo-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19930914
+DTEND;VALUE=DATE:19930915
+SUMMARY:ROYAL ANTWERP | Ліга Еўропы | Першы раўнд | 
+ 🏟️ | Marítimo
+DESCRIPTION:Пачатак: 20:00 (Europe/Madrid) · Ліга Еўропы 
+ УЕФА\nСтадыён: Bosuilstadion\, Antwerp
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19930914-royal-antwerp-maritimo@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19930914T180000Z
+DTEND:19930914T194500Z
+SUMMARY:Royal Antwerp 2-0 Marítimo
+DESCRIPTION:Ліга Еўропы УЕФА
+LOCATION:Bosuilstadion\, Antwerp
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19930928-maritimo-royal-antwerp-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19930928
+DTEND;VALUE=DATE:19930929
+SUMMARY:ROYAL ANTWERP | Ліга Еўропы | Першы раўнд | ✈
+ ️ | Marítimo
+DESCRIPTION:Пачатак: 19:30 (Europe/Madrid) · Ліга Еўропы 
+ УЕФА\nСтадыён: Estádio dos Barreiros\, Funchal
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19930928-maritimo-royal-antwerp@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19930928T183000Z
+DTEND:19930928T201500Z
+SUMMARY:Marítimo 2-2 Royal Antwerp
+DESCRIPTION:Ліга Еўропы УЕФА
+LOCATION:Estádio dos Barreiros\, Funchal
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19931019-austria-salzburg-royal-antwerp-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19931019
+DTEND;VALUE=DATE:19931020
+SUMMARY:ROYAL ANTWERP | Ліга Еўропы | Другі раўнд | ✈
+ ️ | Austria Salzburg
+DESCRIPTION:Пачатак: 18:00 (Europe/Madrid) · Ліга Еўропы 
+ УЕФА\nСтадыён: Stadion Lehen\, Salzburg
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19931019-austria-salzburg-royal-antwerp@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19931019T170000Z
+DTEND:19931019T184500Z
+SUMMARY:Austria Salzburg 1-0 Royal Antwerp
+DESCRIPTION:Ліга Еўропы УЕФА
+LOCATION:Stadion Lehen\, Salzburg
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19931102-royal-antwerp-austria-salzburg-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19931102
+DTEND;VALUE=DATE:19931103
+SUMMARY:ROYAL ANTWERP | Ліга Еўропы | Другі раўнд | 
+ 🏟️ | Austria Salzburg
+DESCRIPTION:Пачатак: 20:00 (Europe/Madrid) · Ліга Еўропы 
+ УЕФА\nСтадыён: Bosuilstadion\, Antwerp
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19931102-royal-antwerp-austria-salzburg@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19931102T190000Z
+DTEND:19931102T204500Z
+SUMMARY:Royal Antwerp 0-1 Austria Salzburg
+DESCRIPTION:Ліга Еўропы УЕФА
+LOCATION:Bosuilstadion\, Antwerp
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19940913-royal-antwerp-newcastle-united-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19940913
+DTEND;VALUE=DATE:19940914
+SUMMARY:ROYAL ANTWERP | Ліга Еўропы | Першы раўнд | 
+ 🏟️ | Newcastle United
+DESCRIPTION:Пачатак: 20:00 (Europe/Madrid) · Ліга Еўропы 
+ УЕФА\nСтадыён: Bosuilstadion\, Antwerp
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19940913-royal-antwerp-newcastle-united@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19940913T180000Z
+DTEND:19940913T194500Z
+SUMMARY:Royal Antwerp 0-5 Newcastle United
+DESCRIPTION:Ліга Еўропы УЕФА
+LOCATION:Bosuilstadion\, Antwerp
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19940927-newcastle-united-royal-antwerp-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19940927
+DTEND;VALUE=DATE:19940928
+SUMMARY:ROYAL ANTWERP | Ліга Еўропы | Першы раўнд | ✈
+ ️ | Newcastle United
+DESCRIPTION:Пачатак: 20:00 (Europe/Madrid) · Ліга Еўропы 
+ УЕФА\nСтадыён: St James' Park\, Newcastle upon Tyne
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19940927-newcastle-united-royal-antwerp@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19940927T190000Z
+DTEND:19940927T204500Z
+SUMMARY:Newcastle United 5-2 Royal Antwerp
+DESCRIPTION:Ліга Еўропы УЕФА
+LOCATION:St James' Park\, Newcastle upon Tyne
+END:VEVENT
+BEGIN:VEVENT
 UID:bekervanbelgie-20101027-standard-liege-royal-antwerp-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20101027
 DTEND;VALUE=DATE:20101028
 SUMMARY:ROYAL ANTWERP | Кубак Бельгіі | Раўнд 6 | ✈️ |
@@ -56,7 +398,7 @@ DESCRIPTION:Пачатак: 21:30 (Europe/Madrid) · Кубак Бельг
 END:VEVENT
 BEGIN:VEVENT
 UID:bekervanbelgie-20101027-standard-liege-royal-antwerp@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20101027T193000Z
 DTEND:20101027T211500Z
 SUMMARY:Standard Liège 2-1 Royal Antwerp

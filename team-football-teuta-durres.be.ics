@@ -4,12 +4,50 @@ PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Teuta Durrës · Totes les competicions
-X-WR-CALDESC:Totes les competicions: Cup Winners' Cup\, Kategoria Superiore
- .
-X-SPORTCAL-COMBINED:cupwinnerscup,kategoriasuperiore
+X-WR-CALDESC:Totes les competicions: Cup Winners' Cup\, Europa League\, Kat
+ egoria Superiore.
+X-SPORTCAL-COMBINED:cupwinnerscup,europa,kategoriasuperiore
+BEGIN:VEVENT
+UID:europa-19940809-teuta-durres-apollon-limassol-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19940809
+DTEND;VALUE=DATE:19940810
+SUMMARY:TEUTA | Ліга Еўропы | Папярэдні раўнд | 
+ 🏟️ | Apollon Limassol
+DESCRIPTION:Пачатак: 17:00 (Europe/Madrid) · Ліга Еўропы 
+ УЕФА\nСтадыён: Niko Dovana Stadium\, Durrës
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19940809-teuta-durres-apollon-limassol@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19940809T150000Z
+DTEND:19940809T164500Z
+SUMMARY:Teuta Durrës 1-4 Apollon Limassol
+DESCRIPTION:Ліга Еўропы УЕФА
+LOCATION:Niko Dovana Stadium\, Durrës
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19940823-apollon-limassol-teuta-durres-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19940823
+DTEND;VALUE=DATE:19940824
+SUMMARY:TEUTA | Ліга Еўропы | Папярэдні раўнд | ✈
+ ️ | Apollon Limassol
+DESCRIPTION:Пачатак: 19:00 (Europe/Madrid) · Ліга Еўропы 
+ УЕФА\nСтадыён: Tsirio Stadium\, Limassol
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19940823-apollon-limassol-teuta-durres@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19940823T170000Z
+DTEND:19940823T184500Z
+SUMMARY:Apollon Limassol 4-2 Teuta Durrës
+DESCRIPTION:Ліга Еўропы УЕФА
+LOCATION:Tsirio Stadium\, Limassol
+END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19950810-tps-turku-teuta-durres-dia@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19950810
 DTEND;VALUE=DATE:19950811
 SUMMARY:TEUTA | Cup Winners' Cup | Кваліфікацыйны раўнд 
@@ -19,7 +57,7 @@ DESCRIPTION:Пачатак: 19:00 (Europe/Madrid) · European Cup Winners'
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19950810-tps-turku-teuta-durres@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART:19950810T170000Z
 DTEND:19950810T184500Z
 SUMMARY:TPS Turku 1-0 Teuta Durrës
@@ -28,7 +66,7 @@ LOCATION:Kupittaan jalkapallostadion\, Turku
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19950824-teuta-durres-tps-turku-dia@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19950824
 DTEND;VALUE=DATE:19950825
 SUMMARY:TEUTA | Cup Winners' Cup | Кваліфікацыйны раўнд 
@@ -38,7 +76,7 @@ DESCRIPTION:Пачатак: 16:30 (Europe/Madrid) · European Cup Winners'
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19950824-teuta-durres-tps-turku@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART:19950824T143000Z
 DTEND:19950824T161500Z
 SUMMARY:Teuta Durrës 3-0 TPS Turku
@@ -47,7 +85,7 @@ LOCATION:Qemal Stafa Stadium\, Tirana
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19950914-teuta-durres-parma-dia@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19950914
 DTEND;VALUE=DATE:19950915
 SUMMARY:TEUTA | Cup Winners' Cup | Першы раўнд | 🏟️ | Parma
@@ -56,7 +94,7 @@ DESCRIPTION:Пачатак: 16:30 (Europe/Madrid) · European Cup Winners'
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19950914-teuta-durres-parma@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART:19950914T143000Z
 DTEND:19950914T161500Z
 SUMMARY:Teuta Durrës 0-2 Parma
@@ -65,7 +103,7 @@ LOCATION:Qemal Stafa Stadium\, Tirana
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19950928-parma-teuta-durres-dia@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19950928
 DTEND;VALUE=DATE:19950929
 SUMMARY:TEUTA | Cup Winners' Cup | Першы раўнд | ✈️ | Parma
@@ -74,7 +112,7 @@ DESCRIPTION:Пачатак: 19:45 (Europe/Madrid) · European Cup Winners'
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19950928-parma-teuta-durres@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART:19950928T184500Z
 DTEND:19950928T203000Z
 SUMMARY:Parma 2-0 Teuta Durrës
@@ -82,8 +120,46 @@ DESCRIPTION:European Cup Winners' Cup
 LOCATION:Stadio Ennio Tardini\, Parma
 END:VEVENT
 BEGIN:VEVENT
+UID:europa-19960717-teuta-durres-kosice-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19960717
+DTEND;VALUE=DATE:19960718
+SUMMARY:TEUTA | Ліга Еўропы | Папярэдні раўнд | 
+ 🏟️ | Košice
+DESCRIPTION:Пачатак: 17:30 (Europe/Madrid) · Ліга Еўропы 
+ УЕФА\nСтадыён: Selman Stërmasi Stadium\, Tirana
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19960717-teuta-durres-kosice@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19960717T153000Z
+DTEND:19960717T171500Z
+SUMMARY:Teuta Durrës 1-4 Košice
+DESCRIPTION:Ліга Еўропы УЕФА
+LOCATION:Selman Stërmasi Stadium\, Tirana
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19960724-kosice-teuta-durres-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19960724
+DTEND;VALUE=DATE:19960725
+SUMMARY:TEUTA | Ліга Еўропы | Папярэдні раўнд | ✈
+ ️ | Košice
+DESCRIPTION:Пачатак: 17:00 (Europe/Madrid) · Ліга Еўропы 
+ УЕФА\nСтадыён: Všešportový areál\, Košice
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19960724-kosice-teuta-durres@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19960724T150000Z
+DTEND:19960724T164500Z
+SUMMARY:Košice 2-1 Teuta Durrës
+DESCRIPTION:Ліга Еўропы УЕФА
+LOCATION:Všešportový areál\, Košice
+END:VEVENT
+BEGIN:VEVENT
 UID:kategoriasuperiore-20260822-partizani-tirana-teuta-durres-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260822
 DTEND;VALUE=DATE:20260823
 SUMMARY:TEUTA | Kategoria Superiore | Т1 | ✈️ | Partizani Tirana 🇦
@@ -93,7 +169,7 @@ DESCRIPTION:Пачатак: 16:00 (Europe/Madrid) · Kategoria Superiore\n
 END:VEVENT
 BEGIN:VEVENT
 UID:kategoriasuperiore-20260822-partizani-tirana-teuta-durres@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20260822T140000Z
 DTEND:20260822T154500Z
 SUMMARY:Partizani Tirana 0-0 Teuta Durrës
@@ -102,7 +178,7 @@ LOCATION:Selman Stërmasi Stadium\, Tirana
 END:VEVENT
 BEGIN:VEVENT
 UID:kategoriasuperiore-20260830-teuta-durres-tirana-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260830
 DTEND;VALUE=DATE:20260831
 SUMMARY:TEUTA | Kategoria Superiore | Т2 | 🏟️ | Tirana 🇦🇱
@@ -111,7 +187,7 @@ DESCRIPTION:Пачатак: 21:00 (Europe/Madrid) · Kategoria Superiore\n
 END:VEVENT
 BEGIN:VEVENT
 UID:kategoriasuperiore-20260830-teuta-durres-tirana@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20260830T190000Z
 DTEND:20260830T204500Z
 SUMMARY:Teuta Durrës 3-1 Tirana
@@ -120,7 +196,7 @@ LOCATION:Niko Dovana Stadium\, Durrës
 END:VEVENT
 BEGIN:VEVENT
 UID:kategoriasuperiore-20260905-laci-teuta-durres-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260905
 DTEND;VALUE=DATE:20260906
 SUMMARY:TEUTA | Kategoria Superiore | Т3 | ✈️ | Laçi 🇦🇱
@@ -129,7 +205,7 @@ DESCRIPTION:Пачатак: 16:00 (Europe/Madrid) · Kategoria Superiore\n
 END:VEVENT
 BEGIN:VEVENT
 UID:kategoriasuperiore-20260905-laci-teuta-durres@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20260905T140000Z
 DTEND:20260905T154500Z
 SUMMARY:Laçi 1-3 Teuta Durrës
@@ -138,7 +214,7 @@ LOCATION:National Sports Centre\, Kamëz
 END:VEVENT
 BEGIN:VEVENT
 UID:kategoriasuperiore-20260912-teuta-durres-vora-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260912
 DTEND;VALUE=DATE:20260913
 SUMMARY:TEUTA | Kategoria Superiore | Т4 | 🏟️ | Vora 🇦🇱
@@ -147,7 +223,7 @@ DESCRIPTION:Пачатак: 18:30 (Europe/Madrid) · Kategoria Superiore\n
 END:VEVENT
 BEGIN:VEVENT
 UID:kategoriasuperiore-20260912-teuta-durres-vora@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20260912T163000Z
 DTEND:20260912T181500Z
 SUMMARY:Teuta Durrës 2-0 Vora
@@ -156,7 +232,7 @@ LOCATION:Niko Dovana Stadium\, Durrës
 END:VEVENT
 BEGIN:VEVENT
 UID:kategoriasuperiore-20260918-vllaznia-shkoder-teuta-durres-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260918
 DTEND;VALUE=DATE:20260919
 SUMMARY:TEUTA | Kategoria Superiore | Т5 | ✈️ | Vllaznia Shkodër 🇦
@@ -166,7 +242,7 @@ DESCRIPTION:Пачатак: 18:30 (Europe/Madrid) · Kategoria Superiore\n
 END:VEVENT
 BEGIN:VEVENT
 UID:kategoriasuperiore-20260918-vllaznia-shkoder-teuta-durres@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20260918T163000Z
 DTEND:20260918T181500Z
 SUMMARY:Vllaznia Shkodër 0-2 Teuta Durrës
@@ -175,7 +251,7 @@ LOCATION:Loro Boriçi Stadium\, Shkodër
 END:VEVENT
 BEGIN:VEVENT
 UID:kategoriasuperiore-20261010-teuta-durres-skenderbeu-korce-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20261010
 DTEND;VALUE=DATE:20261011
 SUMMARY:TEUTA | Kategoria Superiore | Т6 | 🏟️ | Skënderbeu Korçë 
@@ -185,7 +261,7 @@ DESCRIPTION:Пачатак: 18:30 (Europe/Madrid) · Kategoria Superiore\n
 END:VEVENT
 BEGIN:VEVENT
 UID:kategoriasuperiore-20261010-teuta-durres-skenderbeu-korce@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20261010T163000Z
 DTEND:20261010T181500Z
 SUMMARY:Teuta Durrës 2-0 Skënderbeu Korçë
@@ -194,7 +270,7 @@ LOCATION:Niko Dovana Stadium\, Durrës
 END:VEVENT
 BEGIN:VEVENT
 UID:kategoriasuperiore-20261016-dinamo-city-teuta-durres-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20261016
 DTEND;VALUE=DATE:20261017
 SUMMARY:TEUTA | Kategoria Superiore | Т7 | ✈️ | Dinamo City 🇦🇱
@@ -203,7 +279,7 @@ DESCRIPTION:Пачатак: 18:30 (Europe/Madrid) · Kategoria Superiore\n
 END:VEVENT
 BEGIN:VEVENT
 UID:kategoriasuperiore-20261016-dinamo-city-teuta-durres@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20261016T163000Z
 DTEND:20261016T181500Z
 SUMMARY:Dinamo City 0-2 Teuta Durrës
@@ -212,7 +288,7 @@ LOCATION:Selman Stërmasi Stadium\, Tirana
 END:VEVENT
 BEGIN:VEVENT
 UID:kategoriasuperiore-20261024-teuta-durres-elbasani-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20261024
 DTEND;VALUE=DATE:20261025
 SUMMARY:TEUTA | Kategoria Superiore | Т8 | 🏟️ | Elbasani 🇦🇱
@@ -221,7 +297,7 @@ DESCRIPTION:Пачатак: 18:30 (Europe/Madrid) · Kategoria Superiore\n
 END:VEVENT
 BEGIN:VEVENT
 UID:kategoriasuperiore-20261024-teuta-durres-elbasani@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20261024T163000Z
 DTEND:20261024T181500Z
 SUMMARY:Teuta Durrës 0-0 Elbasani
@@ -230,7 +306,7 @@ LOCATION:Niko Dovana Stadium\, Durrës
 END:VEVENT
 BEGIN:VEVENT
 UID:kategoriasuperiore-20261029-egnatia-teuta-durres-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20261029
 DTEND;VALUE=DATE:20261030
 SUMMARY:TEUTA | Kategoria Superiore | Т9 | ✈️ | Egnatia 🇦🇱
@@ -239,7 +315,7 @@ DESCRIPTION:Пачатак: 18:30 (Europe/Madrid) · Kategoria Superiore\n
 END:VEVENT
 BEGIN:VEVENT
 UID:kategoriasuperiore-20261029-egnatia-teuta-durres@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20261029T173000Z
 DTEND:20261029T191500Z
 SUMMARY:Egnatia 1-0 Teuta Durrës
@@ -248,7 +324,7 @@ LOCATION:Egnatia Arena\, Rrogozhinë
 END:VEVENT
 BEGIN:VEVENT
 UID:kategoriasuperiore-20261102-teuta-durres-partizani-tirana-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20261102
 DTEND;VALUE=DATE:20261103
 SUMMARY:TEUTA | Kategoria Superiore | Т10 | 🏟️ | Partizani Tirana 
@@ -258,7 +334,7 @@ DESCRIPTION:Пачатак: 18:30 (Europe/Madrid) · Kategoria Superiore\n
 END:VEVENT
 BEGIN:VEVENT
 UID:kategoriasuperiore-20261102-teuta-durres-partizani-tirana@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20261102T173000Z
 DTEND:20261102T191500Z
 SUMMARY:Teuta Durrës 0-1 Partizani Tirana
@@ -267,7 +343,7 @@ LOCATION:Niko Dovana Stadium\, Durrës
 END:VEVENT
 BEGIN:VEVENT
 UID:kategoriasuperiore-20261107-tirana-teuta-durres-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20261107
 DTEND;VALUE=DATE:20261108
 SUMMARY:TEUTA | Kategoria Superiore | Т11 | ✈️ | Tirana 🇦🇱
@@ -276,7 +352,7 @@ DESCRIPTION:Kategoria Superiore\nСтадыён: Selman Stërmasi Stadium\,
 END:VEVENT
 BEGIN:VEVENT
 UID:kategoriasuperiore-20261107-tirana-teuta-durres@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20261107
 DTEND;VALUE=DATE:20261108
 SUMMARY:Tirana 1-0 Teuta Durrës
@@ -285,7 +361,7 @@ LOCATION:Selman Stërmasi Stadium\, Tirana
 END:VEVENT
 BEGIN:VEVENT
 UID:kategoriasuperiore-20261121-teuta-durres-laci-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20261121
 DTEND;VALUE=DATE:20261122
 SUMMARY:TEUTA | Kategoria Superiore | Т12 | 🏟️ | Laçi 🇦🇱
@@ -294,7 +370,7 @@ DESCRIPTION:Пачатак: 16:00 (Europe/Madrid) · Kategoria Superiore\n
 END:VEVENT
 BEGIN:VEVENT
 UID:kategoriasuperiore-20261121-teuta-durres-laci@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20261121T150000Z
 DTEND:20261121T164500Z
 SUMMARY:Teuta Durrës 1-0 Laçi
@@ -303,7 +379,7 @@ LOCATION:Niko Dovana Stadium\, Durrës
 END:VEVENT
 BEGIN:VEVENT
 UID:kategoriasuperiore-20261128-vora-teuta-durres-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
 SUMMARY:TEUTA | Kategoria Superiore | Т13 | ✈️ | Vora 🇦🇱
@@ -312,7 +388,7 @@ DESCRIPTION:Пачатак: 13:30 (Europe/Madrid) · Kategoria Superiore\n
 END:VEVENT
 BEGIN:VEVENT
 UID:kategoriasuperiore-20261128-vora-teuta-durres@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20261128T123000Z
 DTEND:20261128T141500Z
 SUMMARY:Vora 2-3 Teuta Durrës
@@ -321,7 +397,7 @@ LOCATION:Vora Stadium\, Vorë
 END:VEVENT
 BEGIN:VEVENT
 UID:kategoriasuperiore-20261202-teuta-durres-vllaznia-shkoder-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261203
 SUMMARY:TEUTA | Kategoria Superiore | Т14 | 🏟️ | Vllaznia Shkodër 
@@ -331,7 +407,7 @@ DESCRIPTION:Пачатак: 18:30 (Europe/Madrid) · Kategoria Superiore\n
 END:VEVENT
 BEGIN:VEVENT
 UID:kategoriasuperiore-20261202-teuta-durres-vllaznia-shkoder@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20261202T173000Z
 DTEND:20261202T191500Z
 SUMMARY:Teuta Durrës 2-0 Vllaznia Shkodër
@@ -340,7 +416,7 @@ LOCATION:Niko Dovana Stadium\, Durrës
 END:VEVENT
 BEGIN:VEVENT
 UID:kategoriasuperiore-20261207-skenderbeu-korce-teuta-durres-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:TEUTA | Kategoria Superiore | Т15 | ✈️ | Skënderbeu Korçë 
@@ -350,7 +426,7 @@ DESCRIPTION:Пачатак: 16:00 (Europe/Madrid) · Kategoria Superiore\n
 END:VEVENT
 BEGIN:VEVENT
 UID:kategoriasuperiore-20261207-skenderbeu-korce-teuta-durres@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20261207T150000Z
 DTEND:20261207T164500Z
 SUMMARY:Skënderbeu Korçë 1-2 Teuta Durrës
@@ -359,7 +435,7 @@ LOCATION:Skënderbeu Stadium\, Korçë
 END:VEVENT
 BEGIN:VEVENT
 UID:kategoriasuperiore-20261219-elbasani-teuta-durres-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:TEUTA | Kategoria Superiore | Т17 | ✈️ | Elbasani 🇦🇱
@@ -368,7 +444,7 @@ DESCRIPTION:Пачатак: 18:30 (Europe/Madrid) · Kategoria Superiore\n
 END:VEVENT
 BEGIN:VEVENT
 UID:kategoriasuperiore-20261219-elbasani-teuta-durres@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20261219T173000Z
 DTEND:20261219T191500Z
 SUMMARY:Elbasani - Teuta Durrës
@@ -377,7 +453,7 @@ LOCATION:Elbasan Arena\, Elbasan
 END:VEVENT
 BEGIN:VEVENT
 UID:kategoriasuperiore-20261224-teuta-durres-egnatia-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
 SUMMARY:TEUTA | Kategoria Superiore | Т18 | 🏟️ | Egnatia 🇦🇱
@@ -386,7 +462,7 @@ DESCRIPTION:Пачатак: 18:30 (Europe/Madrid) · Kategoria Superiore\n
 END:VEVENT
 BEGIN:VEVENT
 UID:kategoriasuperiore-20261224-teuta-durres-egnatia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20261224T173000Z
 DTEND:20261224T191500Z
 SUMMARY:Teuta Durrës - Egnatia

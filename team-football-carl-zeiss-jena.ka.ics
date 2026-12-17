@@ -5,12 +5,12 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:FC Carl Zeiss Jena · Totes les competicions
 X-WR-CALDESC:Totes les competicions: 3. Liga\, Champions\, Cup Winners' Cup
- \, DFB-Pokal\, Fairs Cup\, Regionalliga Nordost.
-X-SPORTCAL-COMBINED:bundesliga3,champions,cupwinnerscup,dfbpokal,fairscup,r
- egionalliga-nordost
+ \, DFB-Pokal\, Europa League\, Fairs Cup\, Regionalliga Nordost.
+X-SPORTCAL-COMBINED:bundesliga3,champions,cupwinnerscup,dfbpokal,europa,fai
+ rscup,regionalliga-nordost
 BEGIN:VEVENT
 UID:champions-19630918-dinamo-bucuresti-carl-zeiss-jena-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19630918
 DTEND;VALUE=DATE:19630919
 SUMMARY:CARL ZEISS JENA | ჩემპიონთა ლიგა | წი
@@ -21,7 +21,7 @@ DESCRIPTION:დაწყება: 16:00 (Europe/Madrid) · უეფას
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19630918-dinamo-bucuresti-carl-zeiss-jena@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:19630918T150000Z
 DTEND:19630918T164500Z
 SUMMARY:Dinamo București 2-0 Carl Zeiss Jena
@@ -30,7 +30,7 @@ LOCATION:Stadionul August 23\, Bucharest
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19630925-carl-zeiss-jena-dinamo-bucuresti-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19630925
 DTEND;VALUE=DATE:19630926
 SUMMARY:CARL ZEISS JENA | ჩემპიონთა ლიგა | წი
@@ -41,7 +41,7 @@ DESCRIPTION:დაწყება: 17:15 (Europe/Madrid) · უეფას
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19630925-carl-zeiss-jena-dinamo-bucuresti@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:19630925T161500Z
 DTEND:19630925T180000Z
 SUMMARY:Carl Zeiss Jena 0-1 Dinamo București
@@ -50,7 +50,7 @@ LOCATION:Ernst-Abbe-Sportfeld\, Jena
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19690916-carl-zeiss-jena-altay-dia@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19690916
 DTEND;VALUE=DATE:19690917
 SUMMARY:CARL ZEISS JENA | Fairs Cup | Პირველი რაუნდ
@@ -59,7 +59,7 @@ DESCRIPTION:Inter-Cities Fairs Cup
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19690916-carl-zeiss-jena-altay@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19690916
 DTEND;VALUE=DATE:19690917
 SUMMARY:Carl Zeiss Jena 1-0 Altay
@@ -67,7 +67,7 @@ DESCRIPTION:Inter-Cities Fairs Cup
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19691001-altay-carl-zeiss-jena-dia@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19691001
 DTEND;VALUE=DATE:19691002
 SUMMARY:CARL ZEISS JENA | Fairs Cup | Პირველი რაუნდ
@@ -76,7 +76,7 @@ DESCRIPTION:Inter-Cities Fairs Cup
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19691001-altay-carl-zeiss-jena@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19691001
 DTEND;VALUE=DATE:19691002
 SUMMARY:Altay 0-0 Carl Zeiss Jena
@@ -84,7 +84,7 @@ DESCRIPTION:Inter-Cities Fairs Cup
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19691112-carl-zeiss-jena-cagliari-dia@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19691112
 DTEND;VALUE=DATE:19691113
 SUMMARY:CARL ZEISS JENA | Fairs Cup | Მეორე რაუნდი | 
@@ -93,7 +93,7 @@ DESCRIPTION:Inter-Cities Fairs Cup\nსტადიონი: Jena
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19691112-carl-zeiss-jena-cagliari@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19691112
 DTEND;VALUE=DATE:19691113
 SUMMARY:Carl Zeiss Jena 2-0 Cagliari
@@ -102,7 +102,7 @@ LOCATION:Jena
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19691126-cagliari-carl-zeiss-jena-dia@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19691126
 DTEND;VALUE=DATE:19691127
 SUMMARY:CARL ZEISS JENA | Fairs Cup | Მეორე რაუნდი | 
@@ -111,7 +111,7 @@ DESCRIPTION:Inter-Cities Fairs Cup\nსტადიონი: Cagliari
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19691126-cagliari-carl-zeiss-jena@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19691126
 DTEND;VALUE=DATE:19691127
 SUMMARY:Cagliari 0-1 Carl Zeiss Jena
@@ -120,7 +120,7 @@ LOCATION:Cagliari
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19700114-carl-zeiss-jena-ujpest-dia@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19700114
 DTEND;VALUE=DATE:19700115
 SUMMARY:CARL ZEISS JENA | Fairs Cup | Მესამე რაუნდი
@@ -129,7 +129,7 @@ DESCRIPTION:Inter-Cities Fairs Cup
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19700114-carl-zeiss-jena-ujpest@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19700114
 DTEND;VALUE=DATE:19700115
 SUMMARY:Carl Zeiss Jena 1-0 Újpest
@@ -137,7 +137,7 @@ DESCRIPTION:Inter-Cities Fairs Cup
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19700121-ujpest-carl-zeiss-jena-dia@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19700121
 DTEND;VALUE=DATE:19700122
 SUMMARY:CARL ZEISS JENA | Fairs Cup | Მესამე რაუნდი
@@ -146,7 +146,7 @@ DESCRIPTION:Inter-Cities Fairs Cup
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19700121-ujpest-carl-zeiss-jena@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19700121
 DTEND;VALUE=DATE:19700122
 SUMMARY:Újpest 0-3 Carl Zeiss Jena
@@ -154,7 +154,7 @@ DESCRIPTION:Inter-Cities Fairs Cup
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19700304-carl-zeiss-jena-ajax-dia@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19700304
 DTEND;VALUE=DATE:19700305
 SUMMARY:CARL ZEISS JENA | Fairs Cup | მეოთხედფინალ
@@ -163,7 +163,7 @@ DESCRIPTION:Inter-Cities Fairs Cup
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19700304-carl-zeiss-jena-ajax@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19700304
 DTEND;VALUE=DATE:19700305
 SUMMARY:Carl Zeiss Jena 3-1 Ajax
@@ -171,7 +171,7 @@ DESCRIPTION:Inter-Cities Fairs Cup
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19700311-ajax-carl-zeiss-jena-dia@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19700311
 DTEND;VALUE=DATE:19700312
 SUMMARY:CARL ZEISS JENA | Fairs Cup | მეოთხედფინალ
@@ -180,7 +180,7 @@ DESCRIPTION:Inter-Cities Fairs Cup
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19700311-ajax-carl-zeiss-jena@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19700311
 DTEND;VALUE=DATE:19700312
 SUMMARY:Ajax 5-1 Carl Zeiss Jena
@@ -188,7 +188,7 @@ DESCRIPTION:Inter-Cities Fairs Cup
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19700916-fenerbahce-carl-zeiss-jena-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19700916
 DTEND;VALUE=DATE:19700917
 SUMMARY:CARL ZEISS JENA | ჩემპიონთა ლიგა | Პი
@@ -198,7 +198,7 @@ DESCRIPTION:უეფას ჩემპიონთა ლიგა\nს
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19700916-fenerbahce-carl-zeiss-jena@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19700916
 DTEND;VALUE=DATE:19700917
 SUMMARY:Fenerbahçe 0-4 Carl Zeiss Jena
@@ -207,7 +207,7 @@ LOCATION:Fenerbahçe Stadyumu\, Istanbul
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19700930-carl-zeiss-jena-fenerbahce-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19700930
 DTEND;VALUE=DATE:19701001
 SUMMARY:CARL ZEISS JENA | ჩემპიონთა ლიგა | Პი
@@ -217,7 +217,7 @@ DESCRIPTION:უეფას ჩემპიონთა ლიგა\nს
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19700930-carl-zeiss-jena-fenerbahce@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19700930
 DTEND;VALUE=DATE:19701001
 SUMMARY:Carl Zeiss Jena 1-0 Fenerbahçe
@@ -226,7 +226,7 @@ LOCATION:Ernst-Abbe-Sportfeld\, Jena
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19701021-carl-zeiss-jena-sporting-portugal-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19701021
 DTEND;VALUE=DATE:19701022
 SUMMARY:CARL ZEISS JENA | ჩემპიონთა ლიგა | Მე
@@ -236,7 +236,7 @@ DESCRIPTION:უეფას ჩემპიონთა ლიგა\nს
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19701021-carl-zeiss-jena-sporting-portugal@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19701021
 DTEND;VALUE=DATE:19701022
 SUMMARY:Carl Zeiss Jena 2-1 Sporting Portugal
@@ -245,7 +245,7 @@ LOCATION:Ernst-Abbe-Sportfeld\, Jena
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19701104-sporting-portugal-carl-zeiss-jena-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19701104
 DTEND;VALUE=DATE:19701105
 SUMMARY:CARL ZEISS JENA | ჩემპიონთა ლიგა | Მე
@@ -255,7 +255,7 @@ DESCRIPTION:უეფას ჩემპიონთა ლიგა\nს
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19701104-sporting-portugal-carl-zeiss-jena@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19701104
 DTEND;VALUE=DATE:19701105
 SUMMARY:Sporting Portugal 1-2 Carl Zeiss Jena
@@ -264,7 +264,7 @@ LOCATION:Estádio José Alvalade\, Lisbon
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19710310-carl-zeiss-jena-red-star-belgrade-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19710310
 DTEND;VALUE=DATE:19710311
 SUMMARY:CARL ZEISS JENA | ჩემპიონთა ლიგა | მე
@@ -275,7 +275,7 @@ DESCRIPTION:უეფას ჩემპიონთა ლიგა\nს
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19710310-carl-zeiss-jena-red-star-belgrade@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19710310
 DTEND;VALUE=DATE:19710311
 SUMMARY:Carl Zeiss Jena 3-2 Red Star Belgrade
@@ -284,7 +284,7 @@ LOCATION:Ernst-Abbe-Sportfeld\, Jena
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19710324-red-star-belgrade-carl-zeiss-jena-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19710324
 DTEND;VALUE=DATE:19710325
 SUMMARY:CARL ZEISS JENA | ჩემპიონთა ლიგა | მე
@@ -295,7 +295,7 @@ DESCRIPTION:უეფას ჩემპიონთა ლიგა\nს
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19710324-red-star-belgrade-carl-zeiss-jena@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19710324
 DTEND;VALUE=DATE:19710325
 SUMMARY:Red Star Belgrade 4-0 Carl Zeiss Jena
@@ -303,8 +303,819 @@ DESCRIPTION:უეფას ჩემპიონთა ლიგა
 LOCATION:Stadion Crvena Zvezda\, Belgrade
 END:VEVENT
 BEGIN:VEVENT
+UID:europa-19710915-carl-zeiss-jena-lokomotiv-plovdiv-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19710915
+DTEND;VALUE=DATE:19710916
+SUMMARY:CARL ZEISS JENA | ევროპა ლიგა | Პირვე
+ ლი რაუნდი | 🏟️ | Lokomotiv Plovdiv
+DESCRIPTION:უეფას ევროპა ლიგა\nსტად
+ იონი: Ernst-Abbe-Sportfeld\, Jena
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19710915-carl-zeiss-jena-lokomotiv-plovdiv@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19710915
+DTEND;VALUE=DATE:19710916
+SUMMARY:Carl Zeiss Jena 3-0 Lokomotiv Plovdiv
+DESCRIPTION:უეფას ევროპა ლიგა
+LOCATION:Ernst-Abbe-Sportfeld\, Jena
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19710929-lokomotiv-plovdiv-carl-zeiss-jena-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19710929
+DTEND;VALUE=DATE:19710930
+SUMMARY:CARL ZEISS JENA | ევროპა ლიგა | Პირვე
+ ლი რაუნდი | ✈️ | Lokomotiv Plovdiv
+DESCRIPTION:უეფას ევროპა ლიგა\nსტად
+ იონი: Stadion Lokomotiv\, Plovdiv
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19710929-lokomotiv-plovdiv-carl-zeiss-jena@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19710929
+DTEND;VALUE=DATE:19710930
+SUMMARY:Lokomotiv Plovdiv 3-1 Carl Zeiss Jena
+DESCRIPTION:უეფას ევროპა ლიგა
+LOCATION:Stadion Lokomotiv\, Plovdiv
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19711020-ofk-beograd-carl-zeiss-jena-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19711020
+DTEND;VALUE=DATE:19711021
+SUMMARY:CARL ZEISS JENA | ევროპა ლიგა | Მეორე
+  რაუნდი | ✈️ | OFK Beograd
+DESCRIPTION:უეფას ევროპა ლიგა\nსტად
+ იონი: Omladinski Stadium\, Belgrade
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19711020-ofk-beograd-carl-zeiss-jena@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19711020
+DTEND;VALUE=DATE:19711021
+SUMMARY:OFK Beograd 1-1 Carl Zeiss Jena
+DESCRIPTION:უეფას ევროპა ლიგა
+LOCATION:Omladinski Stadium\, Belgrade
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19711103-carl-zeiss-jena-ofk-beograd-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19711103
+DTEND;VALUE=DATE:19711104
+SUMMARY:CARL ZEISS JENA | ევროპა ლიგა | Მეორე
+  რაუნდი | 🏟️ | OFK Beograd
+DESCRIPTION:უეფას ევროპა ლიგა\nსტად
+ იონი: Ernst-Abbe-Sportfeld\, Jena
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19711103-carl-zeiss-jena-ofk-beograd@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19711103
+DTEND;VALUE=DATE:19711104
+SUMMARY:Carl Zeiss Jena 4-0 OFK Beograd
+DESCRIPTION:უეფას ევროპა ლიგა
+LOCATION:Ernst-Abbe-Sportfeld\, Jena
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19711123-carl-zeiss-jena-wolverhampton-wanderers-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19711123
+DTEND;VALUE=DATE:19711124
+SUMMARY:CARL ZEISS JENA | ევროპა ლიგა | Მესამ
+ ე რაუნდი | 🏟️ | Wolverhampton Wanderers
+DESCRIPTION:უეფას ევროპა ლიგა\nსტად
+ იონი: Ernst-Abbe-Sportfeld\, Jena
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19711123-carl-zeiss-jena-wolverhampton-wanderers@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19711123
+DTEND;VALUE=DATE:19711124
+SUMMARY:Carl Zeiss Jena 0-1 Wolverhampton Wanderers
+DESCRIPTION:უეფას ევროპა ლიგა
+LOCATION:Ernst-Abbe-Sportfeld\, Jena
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19711208-wolverhampton-wanderers-carl-zeiss-jena-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19711208
+DTEND;VALUE=DATE:19711209
+SUMMARY:CARL ZEISS JENA | ევროპა ლიგა | Მესამ
+ ე რაუნდი | ✈️ | Wolverhampton Wanderers
+DESCRIPTION:უეფას ევროპა ლიგა\nსტად
+ იონი: Molineux Stadium\, Wolverhampton
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19711208-wolverhampton-wanderers-carl-zeiss-jena@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19711208
+DTEND;VALUE=DATE:19711209
+SUMMARY:Wolverhampton Wanderers 3-0 Carl Zeiss Jena
+DESCRIPTION:უეფას ევროპა ლიგა
+LOCATION:Molineux Stadium\, Wolverhampton
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19730919-carl-zeiss-jena-mikkelin-palloilijat-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19730919
+DTEND;VALUE=DATE:19730920
+SUMMARY:CARL ZEISS JENA | ევროპა ლიგა | Პირვე
+ ლი რაუნდი | 🏟️ | Mikkelin Palloilijat
+DESCRIPTION:უეფას ევროპა ლიგა\nსტად
+ იონი: Ernst-Abbe-Sportfeld\, Jena
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19730919-carl-zeiss-jena-mikkelin-palloilijat@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19730919
+DTEND;VALUE=DATE:19730920
+SUMMARY:Carl Zeiss Jena 3-0 Mikkelin Palloilijat
+DESCRIPTION:უეფას ევროპა ლიგა
+LOCATION:Ernst-Abbe-Sportfeld\, Jena
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19731003-mikkelin-palloilijat-carl-zeiss-jena-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19731003
+DTEND;VALUE=DATE:19731004
+SUMMARY:CARL ZEISS JENA | ევროპა ლიგა | Პირვე
+ ლი რაუნდი | ✈️ | Mikkelin Palloilijat
+DESCRIPTION:უეფას ევროპა ლიგა\nსტად
+ იონი: Mikkelin Urheilupuisto\, Mikkeli
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19731003-mikkelin-palloilijat-carl-zeiss-jena@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19731003
+DTEND;VALUE=DATE:19731004
+SUMMARY:Mikkelin Palloilijat 0-3 Carl Zeiss Jena
+DESCRIPTION:უეფას ევროპა ლიგა
+LOCATION:Mikkelin Urheilupuisto\, Mikkeli
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19731024-ruch-chorzow-carl-zeiss-jena-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19731024
+DTEND;VALUE=DATE:19731025
+SUMMARY:CARL ZEISS JENA | ევროპა ლიგა | Მეორე
+  რაუნდი | ✈️ | Ruch Chorzów
+DESCRIPTION:უეფას ევროპა ლიგა\nსტად
+ იონი: Stadion Miejski\, Chorzów
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19731024-ruch-chorzow-carl-zeiss-jena@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19731024
+DTEND;VALUE=DATE:19731025
+SUMMARY:Ruch Chorzów 3-0 Carl Zeiss Jena
+DESCRIPTION:უეფას ევროპა ლიგა
+LOCATION:Stadion Miejski\, Chorzów
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19731107-carl-zeiss-jena-ruch-chorzow-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19731107
+DTEND;VALUE=DATE:19731108
+SUMMARY:CARL ZEISS JENA | ევროპა ლიგა | Მეორე
+  რაუნდი | 🏟️ | Ruch Chorzów
+DESCRIPTION:უეფას ევროპა ლიგა\nსტად
+ იონი: Ernst-Abbe-Sportfeld\, Jena
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19731107-carl-zeiss-jena-ruch-chorzow@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19731107
+DTEND;VALUE=DATE:19731108
+SUMMARY:Carl Zeiss Jena 1-0 Ruch Chorzów
+DESCRIPTION:უეფას ევროპა ლიგა
+LOCATION:Ernst-Abbe-Sportfeld\, Jena
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19750917-carl-zeiss-jena-olympique-marseille-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19750917
+DTEND;VALUE=DATE:19750918
+SUMMARY:CARL ZEISS JENA | ევროპა ლიგა | Პირვე
+ ლი რაუნდი | 🏟️ | Olympique Marseille 🇫🇷
+DESCRIPTION:უეფას ევროპა ლიგა\nსტად
+ იონი: Ernst-Abbe-Sportfeld\, Jena
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19750917-carl-zeiss-jena-olympique-marseille@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19750917
+DTEND;VALUE=DATE:19750918
+SUMMARY:Carl Zeiss Jena 3-0 Olympique Marseille
+DESCRIPTION:უეფას ევროპა ლიგა
+LOCATION:Ernst-Abbe-Sportfeld\, Jena
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19751001-olympique-marseille-carl-zeiss-jena-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19751001
+DTEND;VALUE=DATE:19751002
+SUMMARY:CARL ZEISS JENA | ევროპა ლიგა | Პირვე
+ ლი რაუნდი | ✈️ | Olympique Marseille 🇫🇷
+DESCRIPTION:უეფას ევროპა ლიგა\nსტად
+ იონი: Stade Vélodrome\, Marseille
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19751001-olympique-marseille-carl-zeiss-jena@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19751001
+DTEND;VALUE=DATE:19751002
+SUMMARY:Olympique Marseille 0-1 Carl Zeiss Jena
+DESCRIPTION:უეფას ევროპა ლიგა
+LOCATION:Stade Vélodrome\, Marseille
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19751022-carl-zeiss-jena-stal-mielec-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19751022
+DTEND;VALUE=DATE:19751023
+SUMMARY:CARL ZEISS JENA | ევროპა ლიგა | Მეორე
+  რაუნდი | 🏟️ | Stal Mielec
+DESCRIPTION:უეფას ევროპა ლიგა\nსტად
+ იონი: Ernst-Abbe-Sportfeld\, Jena
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19751022-carl-zeiss-jena-stal-mielec@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19751022
+DTEND;VALUE=DATE:19751023
+SUMMARY:Carl Zeiss Jena 1-0 Stal Mielec
+DESCRIPTION:უეფას ევროპა ლიგა
+LOCATION:Ernst-Abbe-Sportfeld\, Jena
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19751105-stal-mielec-carl-zeiss-jena-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19751105
+DTEND;VALUE=DATE:19751106
+SUMMARY:CARL ZEISS JENA | ევროპა ლიგა | Მეორე
+  რაუნდი | ✈️ | Stal Mielec
+DESCRIPTION:უეფას ევროპა ლიგა\nსტად
+ იონი: Stadion Miejski\, Mielec
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19751105-stal-mielec-carl-zeiss-jena@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19751105
+DTEND;VALUE=DATE:19751106
+SUMMARY:Stal Mielec 1-0 Carl Zeiss Jena
+DESCRIPTION:უეფას ევროპა ლიგა
+LOCATION:Stadion Miejski\, Mielec
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19770914-carl-zeiss-jena-altay-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19770914
+DTEND;VALUE=DATE:19770915
+SUMMARY:CARL ZEISS JENA | ევროპა ლიგა | Პირვე
+ ლი რაუნდი | 🏟️ | Altay
+DESCRIPTION:უეფას ევროპა ლიგა\nსტად
+ იონი: Ernst-Abbe-Sportfeld\, Jena
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19770914-carl-zeiss-jena-altay@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19770914
+DTEND;VALUE=DATE:19770915
+SUMMARY:Carl Zeiss Jena 5-1 Altay
+DESCRIPTION:უეფას ევროპა ლიგა
+LOCATION:Ernst-Abbe-Sportfeld\, Jena
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19770928-altay-carl-zeiss-jena-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19770928
+DTEND;VALUE=DATE:19770929
+SUMMARY:CARL ZEISS JENA | ევროპა ლიგა | Პირვე
+ ლი რაუნდი | ✈️ | Altay
+DESCRIPTION:უეფას ევროპა ლიგა\nსტად
+ იონი: İzmir Alsancak Stadium\, İzmir
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19770928-altay-carl-zeiss-jena@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19770928
+DTEND;VALUE=DATE:19770929
+SUMMARY:Altay 4-1 Carl Zeiss Jena
+DESCRIPTION:უეფას ევროპა ლიგა
+LOCATION:İzmir Alsancak Stadium\, İzmir
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19771019-r-w-d-molenbeek-carl-zeiss-jena-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19771019
+DTEND;VALUE=DATE:19771020
+SUMMARY:CARL ZEISS JENA | ევროპა ლიგა | Მეორე
+  რაუნდი | ✈️ | R.W.D. Molenbeek
+DESCRIPTION:უეფას ევროპა ლიგა\nსტად
+ იონი: Oscar Bossaert Stadium\, Brussels
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19771019-r-w-d-molenbeek-carl-zeiss-jena@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19771019
+DTEND;VALUE=DATE:19771020
+SUMMARY:R.W.D. Molenbeek 1-1 Carl Zeiss Jena
+DESCRIPTION:უეფას ევროპა ლიგა
+LOCATION:Oscar Bossaert Stadium\, Brussels
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19771102-carl-zeiss-jena-r-w-d-molenbeek-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19771102
+DTEND;VALUE=DATE:19771103
+SUMMARY:CARL ZEISS JENA | ევროპა ლიგა | Მეორე
+  რაუნდი | 🏟️ | R.W.D. Molenbeek
+DESCRIPTION:უეფას ევროპა ლიგა\nსტად
+ იონი: Ernst-Abbe-Sportfeld\, Jena
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19771102-carl-zeiss-jena-r-w-d-molenbeek@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19771102
+DTEND;VALUE=DATE:19771103
+SUMMARY:Carl Zeiss Jena 1-1 R.W.D. Molenbeek
+DESCRIPTION:უეფას ევროპა ლიგა\nCarl Zeiss Jen
+ a won 6–5 on penalties.
+LOCATION:Ernst-Abbe-Sportfeld\, Jena
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19771123-carl-zeiss-jena-standard-liege-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19771123
+DTEND;VALUE=DATE:19771124
+SUMMARY:CARL ZEISS JENA | ევროპა ლიგა | Მესამ
+ ე რაუნდი | 🏟️ | Standard Liège
+DESCRIPTION:უეფას ევროპა ლიგა\nსტად
+ იონი: Ernst-Abbe-Sportfeld\, Jena
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19771123-carl-zeiss-jena-standard-liege@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19771123
+DTEND;VALUE=DATE:19771124
+SUMMARY:Carl Zeiss Jena 2-0 Standard Liège
+DESCRIPTION:უეფას ევროპა ლიგა
+LOCATION:Ernst-Abbe-Sportfeld\, Jena
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19771207-standard-liege-carl-zeiss-jena-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19771207
+DTEND;VALUE=DATE:19771208
+SUMMARY:CARL ZEISS JENA | ევროპა ლიგა | Მესამ
+ ე რაუნდი | ✈️ | Standard Liège
+DESCRIPTION:უეფას ევროპა ლიგა\nსტად
+ იონი: Stade Maurice Dufrasne\, Liège
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19771207-standard-liege-carl-zeiss-jena@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19771207
+DTEND;VALUE=DATE:19771208
+SUMMARY:Standard Liège 1-2 Carl Zeiss Jena
+DESCRIPTION:უეფას ევროპა ლიგა
+LOCATION:Stade Maurice Dufrasne\, Liège
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19780301-bastia-carl-zeiss-jena-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19780301
+DTEND;VALUE=DATE:19780302
+SUMMARY:CARL ZEISS JENA | ევროპა ლიგა | მეოთხ
+ ედფინალები | ✈️ | Bastia
+DESCRIPTION:უეფას ევროპა ლიგა\nსტად
+ იონი: Stade Armand-Cesari\, Furiani
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19780301-bastia-carl-zeiss-jena@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19780301
+DTEND;VALUE=DATE:19780302
+SUMMARY:Bastia 7-2 Carl Zeiss Jena
+DESCRIPTION:უეფას ევროპა ლიგა
+LOCATION:Stade Armand-Cesari\, Furiani
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19780315-carl-zeiss-jena-bastia-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19780315
+DTEND;VALUE=DATE:19780316
+SUMMARY:CARL ZEISS JENA | ევროპა ლიგა | მეოთხ
+ ედფინალები | 🏟️ | Bastia
+DESCRIPTION:უეფას ევროპა ლიგა\nსტად
+ იონი: Ernst-Abbe-Sportfeld\, Jena
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19780315-carl-zeiss-jena-bastia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19780315
+DTEND;VALUE=DATE:19780316
+SUMMARY:Carl Zeiss Jena 4-2 Bastia
+DESCRIPTION:უეფას ევროპა ლიგა
+LOCATION:Ernst-Abbe-Sportfeld\, Jena
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19780913-carl-zeiss-jena-lierse-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19780913
+DTEND;VALUE=DATE:19780914
+SUMMARY:CARL ZEISS JENA | ევროპა ლიგა | Პირვე
+ ლი რაუნდი | 🏟️ | Lierse
+DESCRIPTION:უეფას ევროპა ლიგა\nსტად
+ იონი: Ernst-Abbe-Sportfeld\, Jena
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19780913-carl-zeiss-jena-lierse@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19780913
+DTEND;VALUE=DATE:19780914
+SUMMARY:Carl Zeiss Jena 1-0 Lierse
+DESCRIPTION:უეფას ევროპა ლიგა
+LOCATION:Ernst-Abbe-Sportfeld\, Jena
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19780927-lierse-carl-zeiss-jena-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19780927
+DTEND;VALUE=DATE:19780928
+SUMMARY:CARL ZEISS JENA | ევროპა ლიგა | Პირვე
+ ლი რაუნდი | ✈️ | Lierse
+DESCRIPTION:უეფას ევროპა ლიგა\nსტად
+ იონი: Herman Vanderpoortenstadion\, Lier
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19780927-lierse-carl-zeiss-jena@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19780927
+DTEND;VALUE=DATE:19780928
+SUMMARY:Lierse 2-2 Carl Zeiss Jena
+DESCRIPTION:უეფას ევროპა ლიგა
+LOCATION:Herman Vanderpoortenstadion\, Lier
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19781018-carl-zeiss-jena-msv-duisburg-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19781018
+DTEND;VALUE=DATE:19781019
+SUMMARY:CARL ZEISS JENA | ევროპა ლიგა | Მეორე
+  რაუნდი | 🏟️ | MSV Duisburg
+DESCRIPTION:უეფას ევროპა ლიგა\nსტად
+ იონი: Ernst-Abbe-Sportfeld\, Jena
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19781018-carl-zeiss-jena-msv-duisburg@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19781018
+DTEND;VALUE=DATE:19781019
+SUMMARY:Carl Zeiss Jena 0-0 MSV Duisburg
+DESCRIPTION:უეფას ევროპა ლიგა
+LOCATION:Ernst-Abbe-Sportfeld\, Jena
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19781101-msv-duisburg-carl-zeiss-jena-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19781101
+DTEND;VALUE=DATE:19781102
+SUMMARY:CARL ZEISS JENA | ევროპა ლიგა | Მეორე
+  რაუნდი | ✈️ | MSV Duisburg
+DESCRIPTION:უეფას ევროპა ლიგა\nსტად
+ იონი: Wedaustadion\, Duisburg
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19781101-msv-duisburg-carl-zeiss-jena@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19781101
+DTEND;VALUE=DATE:19781102
+SUMMARY:MSV Duisburg 3-0 Carl Zeiss Jena
+DESCRIPTION:უეფას ევროპა ლიგა
+LOCATION:Wedaustadion\, Duisburg
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19790919-carl-zeiss-jena-west-bromwich-albion-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19790919
+DTEND;VALUE=DATE:19790920
+SUMMARY:CARL ZEISS JENA | ევროპა ლიგა | Პირვე
+ ლი რაუნდი | 🏟️ | West Bromwich Albion
+DESCRIPTION:უეფას ევროპა ლიგა\nსტად
+ იონი: Ernst-Abbe-Sportfeld\, Jena
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19790919-carl-zeiss-jena-west-bromwich-albion@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19790919
+DTEND;VALUE=DATE:19790920
+SUMMARY:Carl Zeiss Jena 2-0 West Bromwich Albion
+DESCRIPTION:უეფას ევროპა ლიგა
+LOCATION:Ernst-Abbe-Sportfeld\, Jena
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19791003-west-bromwich-albion-carl-zeiss-jena-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19791003
+DTEND;VALUE=DATE:19791004
+SUMMARY:CARL ZEISS JENA | ევროპა ლიგა | Პირვე
+ ლი რაუნდი | ✈️ | West Bromwich Albion
+DESCRIPTION:უეფას ევროპა ლიგა\nსტად
+ იონი: The Hawthorns\, West Bromwich
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19791003-west-bromwich-albion-carl-zeiss-jena@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19791003
+DTEND;VALUE=DATE:19791004
+SUMMARY:West Bromwich Albion 1-2 Carl Zeiss Jena
+DESCRIPTION:უეფას ევროპა ლიგა
+LOCATION:The Hawthorns\, West Bromwich
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19791024-red-star-belgrade-carl-zeiss-jena-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19791024
+DTEND;VALUE=DATE:19791025
+SUMMARY:CARL ZEISS JENA | ევროპა ლიგა | Მეორე
+  რაუნდი | ✈️ | Red Star Belgrade 🇷🇸
+DESCRIPTION:უეფას ევროპა ლიგა\nსტად
+ იონი: Red Star Stadium\, Belgrade
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19791024-red-star-belgrade-carl-zeiss-jena@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19791024
+DTEND;VALUE=DATE:19791025
+SUMMARY:Red Star Belgrade 3-2 Carl Zeiss Jena
+DESCRIPTION:უეფას ევროპა ლიგა
+LOCATION:Red Star Stadium\, Belgrade
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19791107-carl-zeiss-jena-red-star-belgrade-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19791107
+DTEND;VALUE=DATE:19791108
+SUMMARY:CARL ZEISS JENA | ევროპა ლიგა | Მეორე
+  რაუნდი | 🏟️ | Red Star Belgrade 🇷🇸
+DESCRIPTION:უეფას ევროპა ლიგა\nსტად
+ იონი: Ernst-Abbe-Sportfeld\, Jena
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19791107-carl-zeiss-jena-red-star-belgrade@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19791107
+DTEND;VALUE=DATE:19791108
+SUMMARY:Carl Zeiss Jena 2-3 Red Star Belgrade
+DESCRIPTION:უეფას ევროპა ლიგა
+LOCATION:Ernst-Abbe-Sportfeld\, Jena
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19810916-dinamo-tirana-carl-zeiss-jena-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19810916
+DTEND;VALUE=DATE:19810917
+SUMMARY:CARL ZEISS JENA | ევროპა ლიგა | Პირვე
+ ლი რაუნდი | ✈️ | Dinamo Tirana
+DESCRIPTION:დაწყება: 16:30 (Europe/Madrid) · უეფას
+  ევროპა ლიგა\nსტადიონი: Selman Stërma
+ si Stadium\, Tirana
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19810916-dinamo-tirana-carl-zeiss-jena@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19810916T143000Z
+DTEND:19810916T161500Z
+SUMMARY:Dinamo Tirana 1-0 Carl Zeiss Jena
+DESCRIPTION:უეფას ევროპა ლიგა
+LOCATION:Selman Stërmasi Stadium\, Tirana
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19810930-carl-zeiss-jena-dinamo-tirana-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19810930
+DTEND;VALUE=DATE:19811001
+SUMMARY:CARL ZEISS JENA | ევროპა ლიგა | Პირვე
+ ლი რაუნდი | 🏟️ | Dinamo Tirana
+DESCRIPTION:დაწყება: 19:00 (Europe/Madrid) · უეფას
+  ევროპა ლიგა\nსტადიონი: Ernst-Abbe-Spo
+ rtfeld\, Jena
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19810930-carl-zeiss-jena-dinamo-tirana@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19810930T180000Z
+DTEND:19810930T194500Z
+SUMMARY:Carl Zeiss Jena 4-0 Dinamo Tirana
+DESCRIPTION:უეფას ევროპა ლიგა
+LOCATION:Ernst-Abbe-Sportfeld\, Jena
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19811021-real-madrid-carl-zeiss-jena-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19811021
+DTEND;VALUE=DATE:19811022
+SUMMARY:CARL ZEISS JENA | ევროპა ლიგა | Მეორე
+  რაუნდი | ✈️ | Real Madrid 🇪🇸
+DESCRIPTION:დაწყება: 20:00 (Europe/Madrid) · უეფას
+  ევროპა ლიგა\nსტადიონი: Santiago Berna
+ béu\, Madrid
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19811021-real-madrid-carl-zeiss-jena@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19811021T190000Z
+DTEND:19811021T204500Z
+SUMMARY:Real Madrid 3-2 Carl Zeiss Jena
+DESCRIPTION:უეფას ევროპა ლიგა
+LOCATION:Santiago Bernabéu\, Madrid
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19811104-carl-zeiss-jena-real-madrid-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19811104
+DTEND;VALUE=DATE:19811105
+SUMMARY:CARL ZEISS JENA | ევროპა ლიგა | Მეორე
+  რაუნდი | 🏟️ | Real Madrid 🇪🇸
+DESCRIPTION:დაწყება: 20:00 (Europe/Madrid) · უეფას
+  ევროპა ლიგა\nსტადიონი: Ernst-Abbe-Spo
+ rtfeld\, Jena
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19811104-carl-zeiss-jena-real-madrid@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19811104T190000Z
+DTEND:19811104T204500Z
+SUMMARY:Carl Zeiss Jena 0-0 Real Madrid
+DESCRIPTION:უეფას ევროპა ლიგა
+LOCATION:Ernst-Abbe-Sportfeld\, Jena
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19820915-carl-zeiss-jena-bordeaux-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19820915
+DTEND;VALUE=DATE:19820916
+SUMMARY:CARL ZEISS JENA | ევროპა ლიგა | Პირვე
+ ლი რაუნდი | 🏟️ | Bordeaux
+DESCRIPTION:დაწყება: 17:00 (Europe/Madrid) · უეფას
+  ევროპა ლიგა\nსტადიონი: Ernst Abbe Spo
+ rtfield\, Jena
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19820915-carl-zeiss-jena-bordeaux@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19820915T150000Z
+DTEND:19820915T164500Z
+SUMMARY:Carl Zeiss Jena 3-1 Bordeaux
+DESCRIPTION:უეფას ევროპა ლიგა
+LOCATION:Ernst Abbe Sportfield\, Jena
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19820929-bordeaux-carl-zeiss-jena-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19820929
+DTEND;VALUE=DATE:19820930
+SUMMARY:CARL ZEISS JENA | ევროპა ლიგა | Პირვე
+ ლი რაუნდი | ✈️ | Bordeaux
+DESCRIPTION:დაწყება: 19:00 (Europe/Madrid) · უეფას
+  ევროპა ლიგა\nსტადიონი: Stade du Parc 
+ Lescure\, Bordeaux
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19820929-bordeaux-carl-zeiss-jena@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19820929T180000Z
+DTEND:19820929T194500Z
+SUMMARY:Bordeaux 5-0 Carl Zeiss Jena
+DESCRIPTION:უეფას ევროპა ლიგა
+LOCATION:Stade du Parc Lescure\, Bordeaux
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19830913-ibv-carl-zeiss-jena-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19830913
+DTEND;VALUE=DATE:19830914
+SUMMARY:CARL ZEISS JENA | ევროპა ლიგა | Პირვე
+ ლი რაუნდი | ✈️ | ÍBV
+DESCRIPTION:დაწყება: 16:00 (Europe/Madrid) · უეფას
+  ევროპა ლიგა\nსტადიონი: Kópavogsvöll
+ ur\, Kópavogur
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19830913-ibv-carl-zeiss-jena@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19830913T140000Z
+DTEND:19830913T154500Z
+SUMMARY:ÍBV 0-0 Carl Zeiss Jena
+DESCRIPTION:უეფას ევროპა ლიგა
+LOCATION:Kópavogsvöllur\, Kópavogur
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19830928-carl-zeiss-jena-ibv-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19830928
+DTEND;VALUE=DATE:19830929
+SUMMARY:CARL ZEISS JENA | ევროპა ლიგა | Პირვე
+ ლი რაუნდი | 🏟️ | ÍBV
+DESCRIPTION:დაწყება: 19:00 (Europe/Madrid) · უეფას
+  ევროპა ლიგა\nსტადიონი: Ernst-Abbe-Spo
+ rtfeld\, Jena
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19830928-carl-zeiss-jena-ibv@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19830928T180000Z
+DTEND:19830928T194500Z
+SUMMARY:Carl Zeiss Jena 3-0 ÍBV
+DESCRIPTION:უეფას ევროპა ლიგა
+LOCATION:Ernst-Abbe-Sportfeld\, Jena
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19831019-sparta-rotterdam-carl-zeiss-jena-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19831019
+DTEND;VALUE=DATE:19831020
+SUMMARY:CARL ZEISS JENA | ევროპა ლიგა | Მეორე
+  რაუნდი | ✈️ | Sparta Rotterdam
+DESCRIPTION:დაწყება: 19:00 (Europe/Madrid) · უეფას
+  ევროპა ლიგა\nსტადიონი: Sparta Stadion
+ \, Rotterdam
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19831019-sparta-rotterdam-carl-zeiss-jena@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19831019T180000Z
+DTEND:19831019T194500Z
+SUMMARY:Sparta Rotterdam 3-2 Carl Zeiss Jena
+DESCRIPTION:უეფას ევროპა ლიგა
+LOCATION:Sparta Stadion\, Rotterdam
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19831102-carl-zeiss-jena-sparta-rotterdam-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19831102
+DTEND;VALUE=DATE:19831103
+SUMMARY:CARL ZEISS JENA | ევროპა ლიგა | Მეორე
+  რაუნდი | 🏟️ | Sparta Rotterdam
+DESCRIPTION:დაწყება: 17:00 (Europe/Madrid) · უეფას
+  ევროპა ლიგა\nსტადიონი: Ernst-Abbe-Spo
+ rtfeld\, Jena
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19831102-carl-zeiss-jena-sparta-rotterdam@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19831102T160000Z
+DTEND:19831102T174500Z
+SUMMARY:Carl Zeiss Jena 1-1 Sparta Rotterdam
+DESCRIPTION:უეფას ევროპა ლიგა
+LOCATION:Ernst-Abbe-Sportfeld\, Jena
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19860917-bayer-05-uerdingen-carl-zeiss-jena-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19860917
+DTEND;VALUE=DATE:19860918
+SUMMARY:CARL ZEISS JENA | ევროპა ლიგა | Პირვე
+ ლი რაუნდი | ✈️ | Bayer 05 Uerdingen
+DESCRIPTION:დაწყება: 20:00 (Europe/Madrid) · უეფას
+  ევროპა ლიგა\nსტადიონი: Grotenburg-Sta
+ dion\, Krefeld
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19860917-bayer-05-uerdingen-carl-zeiss-jena@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19860917T180000Z
+DTEND:19860917T194500Z
+SUMMARY:Bayer 05 Uerdingen 3-0 Carl Zeiss Jena
+DESCRIPTION:უეფას ევროპა ლიგა
+LOCATION:Grotenburg-Stadion\, Krefeld
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19861001-carl-zeiss-jena-bayer-05-uerdingen-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19861001
+DTEND;VALUE=DATE:19861002
+SUMMARY:CARL ZEISS JENA | ევროპა ლიგა | Პირვე
+ ლი რაუნდი | 🏟️ | Bayer 05 Uerdingen
+DESCRIPTION:დაწყება: 19:00 (Europe/Madrid) · უეფას
+  ევროპა ლიგა\nსტადიონი: Ernst-Abbe-Spo
+ rtfeld\, Jena
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19861001-carl-zeiss-jena-bayer-05-uerdingen@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19861001T180000Z
+DTEND:19861001T194500Z
+SUMMARY:Carl Zeiss Jena 0-4 Bayer 05 Uerdingen
+DESCRIPTION:უეფას ევროპა ლიგა
+LOCATION:Ernst-Abbe-Sportfeld\, Jena
+END:VEVENT
+BEGIN:VEVENT
 UID:cupwinnerscup-19880907-carl-zeiss-jena-kremser-sc-dia@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19880907
 DTEND;VALUE=DATE:19880908
 SUMMARY:CARL ZEISS JENA | Cup Winners' Cup | Პირველი რა
@@ -314,7 +1125,7 @@ DESCRIPTION:European Cup Winners' Cup\nსტადიონი: Ernst-Abbe
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19880907-carl-zeiss-jena-kremser-sc@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19880907
 DTEND;VALUE=DATE:19880908
 SUMMARY:Carl Zeiss Jena 5-0 Kremser SC
@@ -323,7 +1134,7 @@ LOCATION:Ernst-Abbe-Sportfeld\, Jena
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19881005-kremser-sc-carl-zeiss-jena-dia@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19881005
 DTEND;VALUE=DATE:19881006
 SUMMARY:CARL ZEISS JENA | Cup Winners' Cup | Პირველი რა
@@ -333,7 +1144,7 @@ DESCRIPTION:European Cup Winners' Cup\nსტადიონი: Sepp-Doll-
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19881005-kremser-sc-carl-zeiss-jena@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19881005
 DTEND;VALUE=DATE:19881006
 SUMMARY:Kremser SC 1-0 Carl Zeiss Jena
@@ -342,7 +1153,7 @@ LOCATION:Sepp-Doll-Stadion\, Krems an der Donau
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19881026-carl-zeiss-jena-sampdoria-dia@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19881026
 DTEND;VALUE=DATE:19881027
 SUMMARY:CARL ZEISS JENA | Cup Winners' Cup | Მეორე რაუნ
@@ -352,7 +1163,7 @@ DESCRIPTION:European Cup Winners' Cup\nსტადიონი: Ernst-Abbe
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19881026-carl-zeiss-jena-sampdoria@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19881026
 DTEND;VALUE=DATE:19881027
 SUMMARY:Carl Zeiss Jena 1-1 Sampdoria
@@ -361,7 +1172,7 @@ LOCATION:Ernst-Abbe-Sportfeld\, Jena
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19881109-sampdoria-carl-zeiss-jena-dia@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19881109
 DTEND;VALUE=DATE:19881110
 SUMMARY:CARL ZEISS JENA | Cup Winners' Cup | Მეორე რაუნ
@@ -371,7 +1182,7 @@ DESCRIPTION:European Cup Winners' Cup\nსტადიონი: Stadio Lui
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19881109-sampdoria-carl-zeiss-jena@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19881109
 DTEND;VALUE=DATE:19881110
 SUMMARY:Sampdoria 3-1 Carl Zeiss Jena
@@ -381,7 +1192,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20100724-fc-carl-zeiss-jena-1-fc-heidenheim-1846-dia@sportc
  al
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20100724
 DTEND;VALUE=DATE:20100725
 SUMMARY:JENA | 3. ლიგა | ტ1 | 🏟️ | 1. FC Heidenheim 1846 
@@ -391,7 +1202,7 @@ DESCRIPTION:დაწყება: 14:00 (Europe/Madrid) · 3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20100724-fc-carl-zeiss-jena-1-fc-heidenheim-1846@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20100724T120000Z
 DTEND:20100724T134500Z
 SUMMARY:FC Carl Zeiss Jena 2-1 1. FC Heidenheim 1846
@@ -400,7 +1211,7 @@ LOCATION:Ernst Abbe Sportfeld\, Jena
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20100731-dynamo-dresden-fc-carl-zeiss-jena-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20100731
 DTEND;VALUE=DATE:20100801
 SUMMARY:JENA | 3. ლიგა | ტ2 | ✈️ | Dynamo Dresden 🇩🇪
@@ -409,7 +1220,7 @@ DESCRIPTION:დაწყება: 14:00 (Europe/Madrid) · 3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20100731-dynamo-dresden-fc-carl-zeiss-jena@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20100731T120000Z
 DTEND:20100731T134500Z
 SUMMARY:Dynamo Dresden 2-0 FC Carl Zeiss Jena
@@ -418,7 +1229,7 @@ LOCATION:Rudolf-Harbig-Stadion
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20100807-sv-sandhausen-fc-carl-zeiss-jena-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20100807
 DTEND;VALUE=DATE:20100808
 SUMMARY:JENA | 3. ლიგა | ტ4 | ✈️ | SV Sandhausen 🇩🇪
@@ -427,7 +1238,7 @@ DESCRIPTION:დაწყება: 14:00 (Europe/Madrid) · 3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20100807-sv-sandhausen-fc-carl-zeiss-jena@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20100807T120000Z
 DTEND:20100807T134500Z
 SUMMARY:SV Sandhausen 0-2 FC Carl Zeiss Jena
@@ -436,7 +1247,7 @@ LOCATION:Hardtwaldstadion
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20100811-fc-carl-zeiss-jena-1-fc-saarbrucken-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20100811
 DTEND;VALUE=DATE:20100812
 SUMMARY:JENA | 3. ლიგა | ტ3 | 🏟️ | 1.FC Saarbrücken 🇩
@@ -446,7 +1257,7 @@ DESCRIPTION:დაწყება: 19:00 (Europe/Madrid) · 3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20100811-fc-carl-zeiss-jena-1-fc-saarbrucken@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20100811T170000Z
 DTEND:20100811T184500Z
 SUMMARY:FC Carl Zeiss Jena 0-7 1.FC Saarbrücken
@@ -456,7 +1267,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20100821-fc-carl-zeiss-jena-fc-bayern-munchen-ii-dia@sportc
  al
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20100821
 DTEND;VALUE=DATE:20100822
 SUMMARY:JENA | 3. ლიგა | ტ5 | 🏟️ | FC Bayern München II 
@@ -466,7 +1277,7 @@ DESCRIPTION:დაწყება: 14:00 (Europe/Madrid) · 3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20100821-fc-carl-zeiss-jena-fc-bayern-munchen-ii@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20100821T120000Z
 DTEND:20100821T134500Z
 SUMMARY:FC Carl Zeiss Jena 1-1 FC Bayern München II
@@ -475,7 +1286,7 @@ LOCATION:Ernst-Abbe Sportfeld\, Jena
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20100829-sv-wehen-wiesbaden-fc-carl-zeiss-jena-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20100829
 DTEND;VALUE=DATE:20100830
 SUMMARY:JENA | 3. ლიგა | ტ6 | ✈️ | SV Wehen Wiesbaden 🇩
@@ -485,7 +1296,7 @@ DESCRIPTION:დაწყება: 14:00 (Europe/Madrid) · 3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20100829-sv-wehen-wiesbaden-fc-carl-zeiss-jena@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20100829T120000Z
 DTEND:20100829T134500Z
 SUMMARY:SV Wehen Wiesbaden 2-1 FC Carl Zeiss Jena
@@ -494,7 +1305,7 @@ LOCATION:BRITA-Arena\, Wiesbaden
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20100912-fc-carl-zeiss-jena-jahn-regensburg-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20100912
 DTEND;VALUE=DATE:20100913
 SUMMARY:JENA | 3. ლიგა | ტ7 | 🏟️ | Jahn Regensburg 🇩🇪
@@ -503,7 +1314,7 @@ DESCRIPTION:დაწყება: 14:00 (Europe/Madrid) · 3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20100912-fc-carl-zeiss-jena-jahn-regensburg@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20100912T120000Z
 DTEND:20100912T134500Z
 SUMMARY:FC Carl Zeiss Jena 1-2 Jahn Regensburg
@@ -512,7 +1323,7 @@ LOCATION:Ernst Abbe Sportfeld\, Jena
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20100918-rot-weiss-ahlen-fc-carl-zeiss-jena-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20100918
 DTEND;VALUE=DATE:20100919
 SUMMARY:JENA | 3. ლიგა | ტ8 | ✈️ | Rot Weiss Ahlen 🇩🇪
@@ -520,7 +1331,7 @@ DESCRIPTION:დაწყება: 14:00 (Europe/Madrid) · 3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20100918-rot-weiss-ahlen-fc-carl-zeiss-jena@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20100918T120000Z
 DTEND:20100918T134500Z
 SUMMARY:Rot Weiss Ahlen 3-0 FC Carl Zeiss Jena
@@ -528,7 +1339,7 @@ DESCRIPTION:3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20100922-fc-carl-zeiss-jena-vfr-aalen-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20100922
 DTEND;VALUE=DATE:20100923
 SUMMARY:JENA | 3. ლიგა | ტ9 | 🏟️ | VfR Aalen 🇩🇪
@@ -536,7 +1347,7 @@ DESCRIPTION:დაწყება: 18:30 (Europe/Madrid) · 3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20100922-fc-carl-zeiss-jena-vfr-aalen@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20100922T163000Z
 DTEND:20100922T181500Z
 SUMMARY:FC Carl Zeiss Jena 0-0 VfR Aalen
@@ -544,7 +1355,7 @@ DESCRIPTION:3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20100925-rot-wei-erfurt-fc-carl-zeiss-jena-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20100925
 DTEND;VALUE=DATE:20100926
 SUMMARY:JENA | 3. ლიგა | ტ10 | ✈️ | Rot-Weiß Erfurt 🇩🇪
@@ -553,7 +1364,7 @@ DESCRIPTION:დაწყება: 14:00 (Europe/Madrid) · 3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20100925-rot-wei-erfurt-fc-carl-zeiss-jena@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20100925T120000Z
 DTEND:20100925T134500Z
 SUMMARY:Rot-Weiß Erfurt 2-1 FC Carl Zeiss Jena
@@ -562,7 +1373,7 @@ LOCATION:Steigerwaldstadion\, Erfurt
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20101002-fc-carl-zeiss-jena-hansa-rostock-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20101002
 DTEND;VALUE=DATE:20101003
 SUMMARY:JENA | 3. ლიგა | ტ11 | 🏟️ | Hansa Rostock 🇩🇪
@@ -570,7 +1381,7 @@ DESCRIPTION:დაწყება: 14:00 (Europe/Madrid) · 3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20101002-fc-carl-zeiss-jena-hansa-rostock@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20101002T120000Z
 DTEND:20101002T134500Z
 SUMMARY:FC Carl Zeiss Jena 1-3 Hansa Rostock
@@ -578,7 +1389,7 @@ DESCRIPTION:3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20101015-tus-koblenz-fc-carl-zeiss-jena-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20101015
 DTEND;VALUE=DATE:20101016
 SUMMARY:JENA | 3. ლიგა | ტ12 | ✈️ | TuS Koblenz 🇩🇪
@@ -586,7 +1397,7 @@ DESCRIPTION:დაწყება: 19:00 (Europe/Madrid) · 3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20101015-tus-koblenz-fc-carl-zeiss-jena@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20101015T170000Z
 DTEND:20101015T184500Z
 SUMMARY:TuS Koblenz 1-0 FC Carl Zeiss Jena
@@ -594,7 +1405,7 @@ DESCRIPTION:3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20101023-fc-carl-zeiss-jena-werder-bremen-ii-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20101023
 DTEND;VALUE=DATE:20101024
 SUMMARY:JENA | 3. ლიგა | ტ13 | 🏟️ | Werder Bremen II 🇩
@@ -603,7 +1414,7 @@ DESCRIPTION:დაწყება: 14:00 (Europe/Madrid) · 3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20101023-fc-carl-zeiss-jena-werder-bremen-ii@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20101023T120000Z
 DTEND:20101023T134500Z
 SUMMARY:FC Carl Zeiss Jena 1-1 Werder Bremen II
@@ -611,7 +1422,7 @@ DESCRIPTION:3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20101030-spvgg-unterhaching-fc-carl-zeiss-jena-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20101030
 DTEND;VALUE=DATE:20101031
 SUMMARY:JENA | 3. ლიგა | ტ14 | ✈️ | SpVgg Unterhaching 🇩
@@ -620,7 +1431,7 @@ DESCRIPTION:დაწყება: 14:00 (Europe/Madrid) · 3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20101030-spvgg-unterhaching-fc-carl-zeiss-jena@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20101030T120000Z
 DTEND:20101030T134500Z
 SUMMARY:SpVgg Unterhaching 1-1 FC Carl Zeiss Jena
@@ -628,7 +1439,7 @@ DESCRIPTION:3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20101106-fc-carl-zeiss-jena-sv-babelsberg-03-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20101106
 DTEND;VALUE=DATE:20101107
 SUMMARY:JENA | 3. ლიგა | ტ15 | 🏟️ | SV Babelsberg 03 🇩
@@ -637,7 +1448,7 @@ DESCRIPTION:დაწყება: 14:00 (Europe/Madrid) · 3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20101106-fc-carl-zeiss-jena-sv-babelsberg-03@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20101106T130000Z
 DTEND:20101106T144500Z
 SUMMARY:FC Carl Zeiss Jena 0-0 SV Babelsberg 03
@@ -645,7 +1456,7 @@ DESCRIPTION:3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20101113-wacker-burghausen-fc-carl-zeiss-jena-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20101113
 DTEND;VALUE=DATE:20101114
 SUMMARY:JENA | 3. ლიგა | ტ16 | ✈️ | Wacker Burghausen 🇩
@@ -654,7 +1465,7 @@ DESCRIPTION:დაწყება: 14:00 (Europe/Madrid) · 3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20101113-wacker-burghausen-fc-carl-zeiss-jena@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20101113T130000Z
 DTEND:20101113T144500Z
 SUMMARY:Wacker Burghausen 2-3 FC Carl Zeiss Jena
@@ -662,7 +1473,7 @@ DESCRIPTION:3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20101120-fc-carl-zeiss-jena-kickers-offenbach-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20101120
 DTEND;VALUE=DATE:20101121
 SUMMARY:JENA | 3. ლიგა | ტ17 | 🏟️ | Kickers Offenbach 🇩
@@ -671,7 +1482,7 @@ DESCRIPTION:დაწყება: 14:00 (Europe/Madrid) · 3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20101120-fc-carl-zeiss-jena-kickers-offenbach@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20101120T130000Z
 DTEND:20101120T144500Z
 SUMMARY:FC Carl Zeiss Jena 1-0 Kickers Offenbach
@@ -680,7 +1491,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20101127-eintracht-braunschweig-fc-carl-zeiss-jena-dia@spor
  tcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20101127
 DTEND;VALUE=DATE:20101128
 SUMMARY:JENA | 3. ლიგა | ტ18 | ✈️ | Eintracht Braunschweig 
@@ -689,7 +1500,7 @@ DESCRIPTION:დაწყება: 14:00 (Europe/Madrid) · 3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20101127-eintracht-braunschweig-fc-carl-zeiss-jena@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20101127T130000Z
 DTEND:20101127T144500Z
 SUMMARY:Eintracht Braunschweig 6-0 FC Carl Zeiss Jena
@@ -697,7 +1508,7 @@ DESCRIPTION:3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20101211-fc-carl-zeiss-jena-dynamo-dresden-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20101211
 DTEND;VALUE=DATE:20101212
 SUMMARY:JENA | 3. ლიგა | ტ20 | 🏟️ | Dynamo Dresden 🇩🇪
@@ -705,7 +1516,7 @@ DESCRIPTION:დაწყება: 14:00 (Europe/Madrid) · 3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20101211-fc-carl-zeiss-jena-dynamo-dresden@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20101211T130000Z
 DTEND:20101211T144500Z
 SUMMARY:FC Carl Zeiss Jena 1-0 Dynamo Dresden
@@ -714,7 +1525,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20101218-1-fc-heidenheim-1846-fc-carl-zeiss-jena-dia@sportc
  al
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20101218
 DTEND;VALUE=DATE:20101219
 SUMMARY:JENA | 3. ლიგა | ტ21 | ✈️ | 1. FC Heidenheim 1846 
@@ -723,7 +1534,7 @@ DESCRIPTION:დაწყება: 14:00 (Europe/Madrid) · 3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20101218-1-fc-heidenheim-1846-fc-carl-zeiss-jena@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20101218T130000Z
 DTEND:20101218T144500Z
 SUMMARY:1. FC Heidenheim 1846 2-0 FC Carl Zeiss Jena
@@ -731,7 +1542,7 @@ DESCRIPTION:3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20110122-fc-carl-zeiss-jena-vfb-stuttgart-ii-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20110122
 DTEND;VALUE=DATE:20110123
 SUMMARY:JENA | 3. ლიგა | ტ19 | 🏟️ | VfB Stuttgart II 🇩
@@ -740,7 +1551,7 @@ DESCRIPTION:დაწყება: 13:30 (Europe/Madrid) · 3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20110122-fc-carl-zeiss-jena-vfb-stuttgart-ii@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20110122T123000Z
 DTEND:20110122T141500Z
 SUMMARY:FC Carl Zeiss Jena 1-1 VfB Stuttgart II
@@ -748,7 +1559,7 @@ DESCRIPTION:3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20110129-1-fc-saarbrucken-fc-carl-zeiss-jena-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20110129
 DTEND;VALUE=DATE:20110130
 SUMMARY:JENA | 3. ლიგა | ტ22 | ✈️ | 1.FC Saarbrücken 🇩
@@ -758,7 +1569,7 @@ DESCRIPTION:დაწყება: 14:00 (Europe/Madrid) · 3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20110129-1-fc-saarbrucken-fc-carl-zeiss-jena@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20110129T130000Z
 DTEND:20110129T144500Z
 SUMMARY:1.FC Saarbrücken 1-3 FC Carl Zeiss Jena
@@ -767,7 +1578,7 @@ LOCATION:Ludwigsparkstadion\, Saarbrücken
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20110205-fc-carl-zeiss-jena-sv-sandhausen-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20110205
 DTEND;VALUE=DATE:20110206
 SUMMARY:JENA | 3. ლიგა | ტ23 | 🏟️ | SV Sandhausen 🇩🇪
@@ -775,7 +1586,7 @@ DESCRIPTION:დაწყება: 14:00 (Europe/Madrid) · 3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20110205-fc-carl-zeiss-jena-sv-sandhausen@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20110205T130000Z
 DTEND:20110205T144500Z
 SUMMARY:FC Carl Zeiss Jena 3-0 SV Sandhausen
@@ -784,7 +1595,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20110211-fc-bayern-munchen-ii-fc-carl-zeiss-jena-dia@sportc
  al
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20110211
 DTEND;VALUE=DATE:20110212
 SUMMARY:JENA | 3. ლიგა | ტ24 | ✈️ | FC Bayern München II 
@@ -793,7 +1604,7 @@ DESCRIPTION:დაწყება: 18:30 (Europe/Madrid) · 3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20110211-fc-bayern-munchen-ii-fc-carl-zeiss-jena@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20110211T173000Z
 DTEND:20110211T191500Z
 SUMMARY:FC Bayern München II 1-2 FC Carl Zeiss Jena
@@ -801,7 +1612,7 @@ DESCRIPTION:3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20110219-fc-carl-zeiss-jena-sv-wehen-wiesbaden-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20110219
 DTEND;VALUE=DATE:20110220
 SUMMARY:JENA | 3. ლიგა | ტ25 | 🏟️ | SV Wehen Wiesbaden 🇩
@@ -810,7 +1621,7 @@ DESCRIPTION:დაწყება: 14:00 (Europe/Madrid) · 3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20110219-fc-carl-zeiss-jena-sv-wehen-wiesbaden@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20110219T130000Z
 DTEND:20110219T144500Z
 SUMMARY:FC Carl Zeiss Jena 1-0 SV Wehen Wiesbaden
@@ -818,7 +1629,7 @@ DESCRIPTION:3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20110305-fc-carl-zeiss-jena-rot-weiss-ahlen-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20110305
 DTEND;VALUE=DATE:20110306
 SUMMARY:JENA | 3. ლიგა | ტ27 | 🏟️ | Rot Weiss Ahlen 🇩🇪
@@ -826,7 +1637,7 @@ DESCRIPTION:დაწყება: 14:00 (Europe/Madrid) · 3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20110305-fc-carl-zeiss-jena-rot-weiss-ahlen@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20110305T130000Z
 DTEND:20110305T144500Z
 SUMMARY:FC Carl Zeiss Jena 3-3 Rot Weiss Ahlen
@@ -834,7 +1645,7 @@ DESCRIPTION:3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20110312-vfr-aalen-fc-carl-zeiss-jena-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20110312
 DTEND;VALUE=DATE:20110313
 SUMMARY:JENA | 3. ლიგა | ტ28 | ✈️ | VfR Aalen 🇩🇪
@@ -843,7 +1654,7 @@ DESCRIPTION:დაწყება: 14:00 (Europe/Madrid) · 3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20110312-vfr-aalen-fc-carl-zeiss-jena@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20110312T130000Z
 DTEND:20110312T144500Z
 SUMMARY:VfR Aalen 2-1 FC Carl Zeiss Jena
@@ -852,7 +1663,7 @@ LOCATION:Scholz-Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20110319-fc-carl-zeiss-jena-rot-wei-erfurt-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20110319
 DTEND;VALUE=DATE:20110320
 SUMMARY:JENA | 3. ლიგა | ტ29 | 🏟️ | Rot-Weiß Erfurt 🇩
@@ -861,7 +1672,7 @@ DESCRIPTION:დაწყება: 14:00 (Europe/Madrid) · 3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20110319-fc-carl-zeiss-jena-rot-wei-erfurt@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20110319T130000Z
 DTEND:20110319T144500Z
 SUMMARY:FC Carl Zeiss Jena 1-3 Rot-Weiß Erfurt
@@ -869,7 +1680,7 @@ DESCRIPTION:3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20110326-jahn-regensburg-fc-carl-zeiss-jena-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20110326
 DTEND;VALUE=DATE:20110327
 SUMMARY:JENA | 3. ლიგა | ტ26 | ✈️ | Jahn Regensburg 🇩🇪
@@ -878,7 +1689,7 @@ DESCRIPTION:დაწყება: 14:00 (Europe/Madrid) · 3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20110326-jahn-regensburg-fc-carl-zeiss-jena@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20110326T130000Z
 DTEND:20110326T144500Z
 SUMMARY:Jahn Regensburg 0-0 FC Carl Zeiss Jena
@@ -887,7 +1698,7 @@ LOCATION:Arena Regensburg\, Regensburg
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20110402-hansa-rostock-fc-carl-zeiss-jena-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20110402
 DTEND;VALUE=DATE:20110403
 SUMMARY:JENA | 3. ლიგა | ტ30 | ✈️ | Hansa Rostock 🇩🇪
@@ -896,7 +1707,7 @@ DESCRIPTION:დაწყება: 14:00 (Europe/Madrid) · 3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20110402-hansa-rostock-fc-carl-zeiss-jena@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20110402T120000Z
 DTEND:20110402T134500Z
 SUMMARY:Hansa Rostock 2-1 FC Carl Zeiss Jena
@@ -905,7 +1716,7 @@ LOCATION:Ostseestadion\, Rostock
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20110405-fc-carl-zeiss-jena-tus-koblenz-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20110405
 DTEND;VALUE=DATE:20110406
 SUMMARY:JENA | 3. ლიგა | ტ31 | 🏟️ | TuS Koblenz 🇩🇪
@@ -913,7 +1724,7 @@ DESCRIPTION:დაწყება: 18:30 (Europe/Madrid) · 3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20110405-fc-carl-zeiss-jena-tus-koblenz@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20110405T163000Z
 DTEND:20110405T181500Z
 SUMMARY:FC Carl Zeiss Jena 2-2 TuS Koblenz
@@ -921,7 +1732,7 @@ DESCRIPTION:3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20110409-werder-bremen-ii-fc-carl-zeiss-jena-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20110409
 DTEND;VALUE=DATE:20110410
 SUMMARY:JENA | 3. ლიგა | ტ32 | ✈️ | Werder Bremen II 🇩🇪
@@ -929,7 +1740,7 @@ DESCRIPTION:დაწყება: 14:00 (Europe/Madrid) · 3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20110409-werder-bremen-ii-fc-carl-zeiss-jena@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20110409T120000Z
 DTEND:20110409T134500Z
 SUMMARY:Werder Bremen II 0-0 FC Carl Zeiss Jena
@@ -937,7 +1748,7 @@ DESCRIPTION:3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20110416-fc-carl-zeiss-jena-spvgg-unterhaching-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20110416
 DTEND;VALUE=DATE:20110417
 SUMMARY:JENA | 3. ლიგა | ტ33 | 🏟️ | SpVgg Unterhaching 🇩
@@ -946,7 +1757,7 @@ DESCRIPTION:დაწყება: 14:00 (Europe/Madrid) · 3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20110416-fc-carl-zeiss-jena-spvgg-unterhaching@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20110416T120000Z
 DTEND:20110416T134500Z
 SUMMARY:FC Carl Zeiss Jena 1-2 SpVgg Unterhaching
@@ -954,7 +1765,7 @@ DESCRIPTION:3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20110419-sv-babelsberg-03-fc-carl-zeiss-jena-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20110419
 DTEND;VALUE=DATE:20110420
 SUMMARY:JENA | 3. ლიგა | ტ34 | ✈️ | SV Babelsberg 03 🇩🇪
@@ -962,7 +1773,7 @@ DESCRIPTION:დაწყება: 19:00 (Europe/Madrid) · 3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20110419-sv-babelsberg-03-fc-carl-zeiss-jena@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20110419T170000Z
 DTEND:20110419T184500Z
 SUMMARY:SV Babelsberg 03 4-1 FC Carl Zeiss Jena
@@ -970,7 +1781,7 @@ DESCRIPTION:3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20110423-fc-carl-zeiss-jena-wacker-burghausen-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20110423
 DTEND;VALUE=DATE:20110424
 SUMMARY:JENA | 3. ლიგა | ტ35 | 🏟️ | Wacker Burghausen 🇩
@@ -979,7 +1790,7 @@ DESCRIPTION:დაწყება: 14:00 (Europe/Madrid) · 3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20110423-fc-carl-zeiss-jena-wacker-burghausen@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20110423T120000Z
 DTEND:20110423T134500Z
 SUMMARY:FC Carl Zeiss Jena 1-0 Wacker Burghausen
@@ -987,7 +1798,7 @@ DESCRIPTION:3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20110429-kickers-offenbach-fc-carl-zeiss-jena-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20110429
 DTEND;VALUE=DATE:20110430
 SUMMARY:JENA | 3. ლიგა | ტ36 | ✈️ | Kickers Offenbach 🇩
@@ -996,7 +1807,7 @@ DESCRIPTION:დაწყება: 19:00 (Europe/Madrid) · 3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20110429-kickers-offenbach-fc-carl-zeiss-jena@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20110429T170000Z
 DTEND:20110429T184500Z
 SUMMARY:Kickers Offenbach 0-2 FC Carl Zeiss Jena
@@ -1005,7 +1816,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20110507-fc-carl-zeiss-jena-eintracht-braunschweig-dia@spor
  tcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20110507
 DTEND;VALUE=DATE:20110508
 SUMMARY:JENA | 3. ლიგა | ტ37 | 🏟️ | Eintracht Braunschweig 
@@ -1014,7 +1825,7 @@ DESCRIPTION:დაწყება: 13:30 (Europe/Madrid) · 3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20110507-fc-carl-zeiss-jena-eintracht-braunschweig@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20110507T113000Z
 DTEND:20110507T131500Z
 SUMMARY:FC Carl Zeiss Jena 2-2 Eintracht Braunschweig
@@ -1022,7 +1833,7 @@ DESCRIPTION:3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20110514-vfb-stuttgart-ii-fc-carl-zeiss-jena-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20110514
 DTEND;VALUE=DATE:20110515
 SUMMARY:JENA | 3. ლიგა | ტ38 | ✈️ | VfB Stuttgart II 🇩🇪
@@ -1031,7 +1842,7 @@ DESCRIPTION:დაწყება: 13:30 (Europe/Madrid) · 3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20110514-vfb-stuttgart-ii-fc-carl-zeiss-jena@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20110514T113000Z
 DTEND:20110514T131500Z
 SUMMARY:VfB Stuttgart II 3-2 FC Carl Zeiss Jena
@@ -1040,7 +1851,7 @@ LOCATION:Gazi-Stadion auf der Waldau\, Stuttgart
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20110723-rot-wei-erfurt-fc-carl-zeiss-jena-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20110723
 DTEND;VALUE=DATE:20110724
 SUMMARY:JENA | 3. ლიგა | ტ1 | ✈️ | Rot-Weiß Erfurt 🇩🇪
@@ -1048,7 +1859,7 @@ DESCRIPTION:დაწყება: 14:00 (Europe/Madrid) · 3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20110723-rot-wei-erfurt-fc-carl-zeiss-jena@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20110723T120000Z
 DTEND:20110723T134500Z
 SUMMARY:Rot-Weiß Erfurt 3-0 FC Carl Zeiss Jena
@@ -1056,7 +1867,7 @@ DESCRIPTION:3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20110802-fc-carl-zeiss-jena-wacker-burghausen-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20110802
 DTEND;VALUE=DATE:20110803
 SUMMARY:JENA | 3. ლიგა | ტ2 | 🏟️ | Wacker Burghausen 🇩
@@ -1065,7 +1876,7 @@ DESCRIPTION:დაწყება: 18:30 (Europe/Madrid) · 3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20110802-fc-carl-zeiss-jena-wacker-burghausen@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20110802T163000Z
 DTEND:20110802T181500Z
 SUMMARY:FC Carl Zeiss Jena 1-0 Wacker Burghausen
@@ -1073,7 +1884,7 @@ DESCRIPTION:3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20110805-1-fc-saarbrucken-fc-carl-zeiss-jena-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20110805
 DTEND;VALUE=DATE:20110806
 SUMMARY:JENA | 3. ლიგა | ტ3 | ✈️ | 1.FC Saarbrücken 🇩🇪
@@ -1082,7 +1893,7 @@ DESCRIPTION:დაწყება: 18:30 (Europe/Madrid) · 3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20110805-1-fc-saarbrucken-fc-carl-zeiss-jena@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20110805T163000Z
 DTEND:20110805T181500Z
 SUMMARY:1.FC Saarbrücken 2-1 FC Carl Zeiss Jena
@@ -1091,7 +1902,7 @@ LOCATION:Ludwigsparkstadion\, Saarbrücken
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20110813-fc-carl-zeiss-jena-preu-en-munster-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20110813
 DTEND;VALUE=DATE:20110814
 SUMMARY:JENA | 3. ლიგა | ტ4 | 🏟️ | Preußen Münster 🇩
@@ -1101,7 +1912,7 @@ DESCRIPTION:დაწყება: 14:00 (Europe/Madrid) · 3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20110813-fc-carl-zeiss-jena-preu-en-munster@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20110813T120000Z
 DTEND:20110813T134500Z
 SUMMARY:FC Carl Zeiss Jena 1-3 Preußen Münster
@@ -1111,7 +1922,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20110816-1-fc-heidenheim-1846-fc-carl-zeiss-jena-dia@sportc
  al
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20110816
 DTEND;VALUE=DATE:20110817
 SUMMARY:JENA | 3. ლიგა | ტ5 | ✈️ | 1. FC Heidenheim 1846 🇩
@@ -1121,7 +1932,7 @@ DESCRIPTION:დაწყება: 18:30 (Europe/Madrid) · 3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20110816-1-fc-heidenheim-1846-fc-carl-zeiss-jena@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20110816T163000Z
 DTEND:20110816T181500Z
 SUMMARY:1. FC Heidenheim 1846 0-0 FC Carl Zeiss Jena
@@ -1130,7 +1941,7 @@ LOCATION:Voith-Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20110820-fc-carl-zeiss-jena-kickers-offenbach-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20110820
 DTEND;VALUE=DATE:20110821
 SUMMARY:JENA | 3. ლიგა | ტ6 | 🏟️ | Kickers Offenbach 🇩
@@ -1139,7 +1950,7 @@ DESCRIPTION:დაწყება: 14:00 (Europe/Madrid) · 3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20110820-fc-carl-zeiss-jena-kickers-offenbach@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20110820T120000Z
 DTEND:20110820T134500Z
 SUMMARY:FC Carl Zeiss Jena 1-2 Kickers Offenbach
@@ -1147,7 +1958,7 @@ DESCRIPTION:3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20110827-spvgg-unterhaching-fc-carl-zeiss-jena-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20110827
 DTEND;VALUE=DATE:20110828
 SUMMARY:JENA | 3. ლიგა | ტ7 | ✈️ | SpVgg Unterhaching 🇩
@@ -1156,7 +1967,7 @@ DESCRIPTION:დაწყება: 14:00 (Europe/Madrid) · 3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20110827-spvgg-unterhaching-fc-carl-zeiss-jena@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20110827T120000Z
 DTEND:20110827T134500Z
 SUMMARY:SpVgg Unterhaching 6-0 FC Carl Zeiss Jena
@@ -1164,7 +1975,7 @@ DESCRIPTION:3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20110911-fc-carl-zeiss-jena-chemnitzer-fc-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20110911
 DTEND;VALUE=DATE:20110912
 SUMMARY:JENA | 3. ლიგა | ტ8 | 🏟️ | Chemnitzer FC 🇩🇪
@@ -1172,7 +1983,7 @@ DESCRIPTION:დაწყება: 14:00 (Europe/Madrid) · 3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20110911-fc-carl-zeiss-jena-chemnitzer-fc@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20110911T120000Z
 DTEND:20110911T134500Z
 SUMMARY:FC Carl Zeiss Jena 1-2 Chemnitzer FC
@@ -1181,7 +1992,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20110914-rot-weiss-oberhausen-fc-carl-zeiss-jena-dia@sportc
  al
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20110914
 DTEND;VALUE=DATE:20110915
 SUMMARY:JENA | 3. ლიგა | ტ9 | ✈️ | Rot-Weiss Oberhausen 🇩
@@ -1190,7 +2001,7 @@ DESCRIPTION:დაწყება: 18:30 (Europe/Madrid) · 3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20110914-rot-weiss-oberhausen-fc-carl-zeiss-jena@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20110914T163000Z
 DTEND:20110914T181500Z
 SUMMARY:Rot-Weiss Oberhausen 1-2 FC Carl Zeiss Jena
@@ -1198,7 +2009,7 @@ DESCRIPTION:3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20110917-fc-carl-zeiss-jena-sv-sandhausen-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20110917
 DTEND;VALUE=DATE:20110918
 SUMMARY:JENA | 3. ლიგა | ტ10 | 🏟️ | SV Sandhausen 🇩🇪
@@ -1206,7 +2017,7 @@ DESCRIPTION:დაწყება: 14:00 (Europe/Madrid) · 3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20110917-fc-carl-zeiss-jena-sv-sandhausen@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20110917T120000Z
 DTEND:20110917T134500Z
 SUMMARY:FC Carl Zeiss Jena 1-1 SV Sandhausen
@@ -1214,7 +2025,7 @@ DESCRIPTION:3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20110930-werder-bremen-ii-fc-carl-zeiss-jena-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20110930
 DTEND;VALUE=DATE:20111001
 SUMMARY:JENA | 3. ლიგა | ტ12 | ✈️ | Werder Bremen II 🇩🇪
@@ -1222,7 +2033,7 @@ DESCRIPTION:დაწყება: 18:30 (Europe/Madrid) · 3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20110930-werder-bremen-ii-fc-carl-zeiss-jena@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20110930T163000Z
 DTEND:20110930T181500Z
 SUMMARY:Werder Bremen II 2-2 FC Carl Zeiss Jena
@@ -1230,7 +2041,7 @@ DESCRIPTION:3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20111008-fc-carl-zeiss-jena-sv-babelsberg-03-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20111008
 DTEND;VALUE=DATE:20111009
 SUMMARY:JENA | 3. ლიგა | ტ11 | 🏟️ | SV Babelsberg 03 🇩
@@ -1239,7 +2050,7 @@ DESCRIPTION:დაწყება: 14:00 (Europe/Madrid) · 3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20111008-fc-carl-zeiss-jena-sv-babelsberg-03@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20111008T120000Z
 DTEND:20111008T134500Z
 SUMMARY:FC Carl Zeiss Jena 1-2 SV Babelsberg 03
@@ -1247,7 +2058,7 @@ DESCRIPTION:3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20111014-fc-carl-zeiss-jena-vfb-stuttgart-ii-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20111014
 DTEND;VALUE=DATE:20111015
 SUMMARY:JENA | 3. ლიგა | ტ13 | 🏟️ | VfB Stuttgart II 🇩
@@ -1256,7 +2067,7 @@ DESCRIPTION:დაწყება: 18:30 (Europe/Madrid) · 3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20111014-fc-carl-zeiss-jena-vfb-stuttgart-ii@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20111014T163000Z
 DTEND:20111014T181500Z
 SUMMARY:FC Carl Zeiss Jena 1-2 VfB Stuttgart II
@@ -1264,7 +2075,7 @@ DESCRIPTION:3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20111022-vfl-osnabruck-fc-carl-zeiss-jena-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20111022
 DTEND;VALUE=DATE:20111023
 SUMMARY:JENA | 3. ლიგა | ტ14 | ✈️ | VfL Osnabrück 🇩🇪
@@ -1272,7 +2083,7 @@ DESCRIPTION:დაწყება: 14:00 (Europe/Madrid) · 3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20111022-vfl-osnabruck-fc-carl-zeiss-jena@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20111022T120000Z
 DTEND:20111022T134500Z
 SUMMARY:VfL Osnabrück 2-2 FC Carl Zeiss Jena
@@ -1280,7 +2091,7 @@ DESCRIPTION:3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20111029-fc-carl-zeiss-jena-vfr-aalen-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20111029
 DTEND;VALUE=DATE:20111030
 SUMMARY:JENA | 3. ლიგა | ტ15 | 🏟️ | VfR Aalen 🇩🇪
@@ -1288,7 +2099,7 @@ DESCRIPTION:დაწყება: 14:00 (Europe/Madrid) · 3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20111029-fc-carl-zeiss-jena-vfr-aalen@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20111029T120000Z
 DTEND:20111029T134500Z
 SUMMARY:FC Carl Zeiss Jena 2-3 VfR Aalen
@@ -1296,7 +2107,7 @@ DESCRIPTION:3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20111104-sv-darmstadt-98-fc-carl-zeiss-jena-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20111104
 DTEND;VALUE=DATE:20111105
 SUMMARY:JENA | 3. ლიგა | ტ16 | ✈️ | SV Darmstadt 98 🇩🇪
@@ -1304,7 +2115,7 @@ DESCRIPTION:დაწყება: 18:30 (Europe/Madrid) · 3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20111104-sv-darmstadt-98-fc-carl-zeiss-jena@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20111104T173000Z
 DTEND:20111104T191500Z
 SUMMARY:SV Darmstadt 98 3-0 FC Carl Zeiss Jena
@@ -1313,7 +2124,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20111119-fc-carl-zeiss-jena-dsc-arminia-bielefeld-dia@sport
  cal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20111119
 DTEND;VALUE=DATE:20111120
 SUMMARY:JENA | 3. ლიგა | ტ17 | 🏟️ | DSC Arminia Bielefeld 
@@ -1322,7 +2133,7 @@ DESCRIPTION:დაწყება: 14:00 (Europe/Madrid) · 3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20111119-fc-carl-zeiss-jena-dsc-arminia-bielefeld@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20111119T130000Z
 DTEND:20111119T144500Z
 SUMMARY:FC Carl Zeiss Jena 4-3 DSC Arminia Bielefeld
@@ -1330,7 +2141,7 @@ DESCRIPTION:3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20111126-sv-wehen-wiesbaden-fc-carl-zeiss-jena-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20111126
 DTEND;VALUE=DATE:20111127
 SUMMARY:JENA | 3. ლიგა | ტ18 | ✈️ | SV Wehen Wiesbaden 🇩
@@ -1340,7 +2151,7 @@ DESCRIPTION:დაწყება: 14:00 (Europe/Madrid) · 3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20111126-sv-wehen-wiesbaden-fc-carl-zeiss-jena@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20111126T130000Z
 DTEND:20111126T144500Z
 SUMMARY:SV Wehen Wiesbaden 0-0 FC Carl Zeiss Jena
@@ -1349,7 +2160,7 @@ LOCATION:BRITA-Arena\, Wiesbaden
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20111203-fc-carl-zeiss-jena-jahn-regensburg-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20111203
 DTEND;VALUE=DATE:20111204
 SUMMARY:JENA | 3. ლიგა | ტ19 | 🏟️ | Jahn Regensburg 🇩🇪
@@ -1357,7 +2168,7 @@ DESCRIPTION:დაწყება: 14:00 (Europe/Madrid) · 3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20111203-fc-carl-zeiss-jena-jahn-regensburg@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20111203T130000Z
 DTEND:20111203T144500Z
 SUMMARY:FC Carl Zeiss Jena 0-1 Jahn Regensburg
@@ -1365,7 +2176,7 @@ DESCRIPTION:3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20111210-wacker-burghausen-fc-carl-zeiss-jena-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20111210
 DTEND;VALUE=DATE:20111211
 SUMMARY:JENA | 3. ლიგა | ტ20 | ✈️ | Wacker Burghausen 🇩
@@ -1374,7 +2185,7 @@ DESCRIPTION:დაწყება: 14:00 (Europe/Madrid) · 3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20111210-wacker-burghausen-fc-carl-zeiss-jena@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20111210T130000Z
 DTEND:20111210T144500Z
 SUMMARY:Wacker Burghausen 4-2 FC Carl Zeiss Jena
@@ -1382,7 +2193,7 @@ DESCRIPTION:3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20111217-fc-carl-zeiss-jena-rot-wei-erfurt-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20111217
 DTEND;VALUE=DATE:20111218
 SUMMARY:JENA | 3. ლიგა | ტ21 | 🏟️ | Rot-Weiß Erfurt 🇩
@@ -1391,7 +2202,7 @@ DESCRIPTION:დაწყება: 14:00 (Europe/Madrid) · 3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20111217-fc-carl-zeiss-jena-rot-wei-erfurt@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20111217T130000Z
 DTEND:20111217T144500Z
 SUMMARY:FC Carl Zeiss Jena 1-0 Rot-Weiß Erfurt
@@ -1399,7 +2210,7 @@ DESCRIPTION:3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20120121-fc-carl-zeiss-jena-1-fc-saarbrucken-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20120121
 DTEND;VALUE=DATE:20120122
 SUMMARY:JENA | 3. ლიგა | ტ22 | 🏟️ | 1.FC Saarbrücken 🇩
@@ -1408,7 +2219,7 @@ DESCRIPTION:დაწყება: 14:00 (Europe/Madrid) · 3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20120121-fc-carl-zeiss-jena-1-fc-saarbrucken@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20120121T130000Z
 DTEND:20120121T144500Z
 SUMMARY:FC Carl Zeiss Jena 1-1 1.FC Saarbrücken
@@ -1416,7 +2227,7 @@ DESCRIPTION:3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20120222-fc-carl-zeiss-jena-spvgg-unterhaching-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20120222
 DTEND;VALUE=DATE:20120223
 SUMMARY:JENA | 3. ლიგა | ტ26 | 🏟️ | SpVgg Unterhaching 🇩
@@ -1425,7 +2236,7 @@ DESCRIPTION:დაწყება: 19:00 (Europe/Madrid) · 3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20120222-fc-carl-zeiss-jena-spvgg-unterhaching@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20120222T180000Z
 DTEND:20120222T194500Z
 SUMMARY:FC Carl Zeiss Jena 2-0 SpVgg Unterhaching
@@ -1433,7 +2244,7 @@ DESCRIPTION:3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20120225-chemnitzer-fc-fc-carl-zeiss-jena-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20120225
 DTEND;VALUE=DATE:20120226
 SUMMARY:JENA | 3. ლიგა | ტ27 | ✈️ | Chemnitzer FC 🇩🇪
@@ -1441,7 +2252,7 @@ DESCRIPTION:დაწყება: 14:00 (Europe/Madrid) · 3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20120225-chemnitzer-fc-fc-carl-zeiss-jena@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20120225T130000Z
 DTEND:20120225T144500Z
 SUMMARY:Chemnitzer FC 1-1 FC Carl Zeiss Jena
@@ -1450,7 +2261,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20120228-fc-carl-zeiss-jena-1-fc-heidenheim-1846-dia@sportc
  al
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20120228
 DTEND;VALUE=DATE:20120229
 SUMMARY:JENA | 3. ლიგა | ტ24 | 🏟️ | 1. FC Heidenheim 1846 
@@ -1459,7 +2270,7 @@ DESCRIPTION:დაწყება: 19:00 (Europe/Madrid) · 3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20120228-fc-carl-zeiss-jena-1-fc-heidenheim-1846@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20120228T180000Z
 DTEND:20120228T194500Z
 SUMMARY:FC Carl Zeiss Jena 0-0 1. FC Heidenheim 1846
@@ -1468,7 +2279,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20120303-fc-carl-zeiss-jena-rot-weiss-oberhausen-dia@sportc
  al
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20120303
 DTEND;VALUE=DATE:20120304
 SUMMARY:JENA | 3. ლიგა | ტ28 | 🏟️ | Rot-Weiss Oberhausen 
@@ -1477,7 +2288,7 @@ DESCRIPTION:დაწყება: 14:00 (Europe/Madrid) · 3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20120303-fc-carl-zeiss-jena-rot-weiss-oberhausen@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20120303T130000Z
 DTEND:20120303T144500Z
 SUMMARY:FC Carl Zeiss Jena 0-0 Rot-Weiss Oberhausen
@@ -1485,7 +2296,7 @@ DESCRIPTION:3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20120310-sv-sandhausen-fc-carl-zeiss-jena-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20120310
 DTEND;VALUE=DATE:20120311
 SUMMARY:JENA | 3. ლიგა | ტ29 | ✈️ | SV Sandhausen 🇩🇪
@@ -1493,7 +2304,7 @@ DESCRIPTION:დაწყება: 14:00 (Europe/Madrid) · 3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20120310-sv-sandhausen-fc-carl-zeiss-jena@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20120310T130000Z
 DTEND:20120310T144500Z
 SUMMARY:SV Sandhausen 1-0 FC Carl Zeiss Jena
@@ -1501,7 +2312,7 @@ DESCRIPTION:3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20120317-sv-babelsberg-03-fc-carl-zeiss-jena-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20120317
 DTEND;VALUE=DATE:20120318
 SUMMARY:JENA | 3. ლიგა | ტ30 | ✈️ | SV Babelsberg 03 🇩🇪
@@ -1509,7 +2320,7 @@ DESCRIPTION:დაწყება: 14:00 (Europe/Madrid) · 3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20120317-sv-babelsberg-03-fc-carl-zeiss-jena@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20120317T130000Z
 DTEND:20120317T144500Z
 SUMMARY:SV Babelsberg 03 0-0 FC Carl Zeiss Jena
@@ -1517,7 +2328,7 @@ DESCRIPTION:3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20120320-kickers-offenbach-fc-carl-zeiss-jena-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20120320
 DTEND;VALUE=DATE:20120321
 SUMMARY:JENA | 3. ლიგა | ტ25 | ✈️ | Kickers Offenbach 🇩
@@ -1526,7 +2337,7 @@ DESCRIPTION:დაწყება: 19:00 (Europe/Madrid) · 3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20120320-kickers-offenbach-fc-carl-zeiss-jena@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20120320T180000Z
 DTEND:20120320T194500Z
 SUMMARY:Kickers Offenbach 1-1 FC Carl Zeiss Jena
@@ -1534,7 +2345,7 @@ DESCRIPTION:3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20120324-fc-carl-zeiss-jena-werder-bremen-ii-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20120324
 DTEND;VALUE=DATE:20120325
 SUMMARY:JENA | 3. ლიგა | ტ31 | 🏟️ | Werder Bremen II 🇩
@@ -1543,7 +2354,7 @@ DESCRIPTION:დაწყება: 14:00 (Europe/Madrid) · 3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20120324-fc-carl-zeiss-jena-werder-bremen-ii@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20120324T130000Z
 DTEND:20120324T144500Z
 SUMMARY:FC Carl Zeiss Jena 3-1 Werder Bremen II
@@ -1551,7 +2362,7 @@ DESCRIPTION:3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20120327-preu-en-munster-fc-carl-zeiss-jena-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20120327
 DTEND;VALUE=DATE:20120328
 SUMMARY:JENA | 3. ლიგა | ტ23 | ✈️ | Preußen Münster 🇩
@@ -1561,7 +2372,7 @@ DESCRIPTION:დაწყება: 19:00 (Europe/Madrid) · 3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20120327-preu-en-munster-fc-carl-zeiss-jena@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20120327T170000Z
 DTEND:20120327T184500Z
 SUMMARY:Preußen Münster 1-0 FC Carl Zeiss Jena
@@ -1570,7 +2381,7 @@ LOCATION:Preußenstadion\, Münster
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20120401-vfb-stuttgart-ii-fc-carl-zeiss-jena-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20120401
 DTEND;VALUE=DATE:20120402
 SUMMARY:JENA | 3. ლიგა | ტ32 | ✈️ | VfB Stuttgart II 🇩🇪
@@ -1579,7 +2390,7 @@ DESCRIPTION:დაწყება: 14:00 (Europe/Madrid) · 3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20120401-vfb-stuttgart-ii-fc-carl-zeiss-jena@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20120401T120000Z
 DTEND:20120401T134500Z
 SUMMARY:VfB Stuttgart II 3-0 FC Carl Zeiss Jena
@@ -1588,7 +2399,7 @@ LOCATION:Gazi-Stadion auf der Waldau\, Stuttgart
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20120407-fc-carl-zeiss-jena-vfl-osnabruck-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20120407
 DTEND;VALUE=DATE:20120408
 SUMMARY:JENA | 3. ლიგა | ტ33 | 🏟️ | VfL Osnabrück 🇩🇪
@@ -1596,7 +2407,7 @@ DESCRIPTION:დაწყება: 14:00 (Europe/Madrid) · 3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20120407-fc-carl-zeiss-jena-vfl-osnabruck@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20120407T120000Z
 DTEND:20120407T134500Z
 SUMMARY:FC Carl Zeiss Jena 2-0 VfL Osnabrück
@@ -1604,7 +2415,7 @@ DESCRIPTION:3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20120410-vfr-aalen-fc-carl-zeiss-jena-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20120410
 DTEND;VALUE=DATE:20120411
 SUMMARY:JENA | 3. ლიგა | ტ34 | ✈️ | VfR Aalen 🇩🇪
@@ -1612,7 +2423,7 @@ DESCRIPTION:დაწყება: 19:00 (Europe/Madrid) · 3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20120410-vfr-aalen-fc-carl-zeiss-jena@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20120410T170000Z
 DTEND:20120410T184500Z
 SUMMARY:VfR Aalen 4-1 FC Carl Zeiss Jena
@@ -1620,7 +2431,7 @@ DESCRIPTION:3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20120414-fc-carl-zeiss-jena-sv-darmstadt-98-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20120414
 DTEND;VALUE=DATE:20120415
 SUMMARY:JENA | 3. ლიგა | ტ35 | 🏟️ | SV Darmstadt 98 🇩🇪
@@ -1628,7 +2439,7 @@ DESCRIPTION:დაწყება: 14:00 (Europe/Madrid) · 3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20120414-fc-carl-zeiss-jena-sv-darmstadt-98@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20120414T120000Z
 DTEND:20120414T134500Z
 SUMMARY:FC Carl Zeiss Jena 2-1 SV Darmstadt 98
@@ -1637,7 +2448,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20120421-dsc-arminia-bielefeld-fc-carl-zeiss-jena-dia@sport
  cal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20120421
 DTEND;VALUE=DATE:20120422
 SUMMARY:JENA | 3. ლიგა | ტ36 | ✈️ | DSC Arminia Bielefeld 
@@ -1646,7 +2457,7 @@ DESCRIPTION:დაწყება: 14:00 (Europe/Madrid) · 3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20120421-dsc-arminia-bielefeld-fc-carl-zeiss-jena@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20120421T120000Z
 DTEND:20120421T134500Z
 SUMMARY:DSC Arminia Bielefeld 2-1 FC Carl Zeiss Jena
@@ -1654,7 +2465,7 @@ DESCRIPTION:3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20120428-fc-carl-zeiss-jena-sv-wehen-wiesbaden-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20120428
 DTEND;VALUE=DATE:20120429
 SUMMARY:JENA | 3. ლიგა | ტ37 | 🏟️ | SV Wehen Wiesbaden 🇩
@@ -1663,7 +2474,7 @@ DESCRIPTION:დაწყება: 14:00 (Europe/Madrid) · 3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20120428-fc-carl-zeiss-jena-sv-wehen-wiesbaden@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20120428T120000Z
 DTEND:20120428T134500Z
 SUMMARY:FC Carl Zeiss Jena 1-0 SV Wehen Wiesbaden
@@ -1671,7 +2482,7 @@ DESCRIPTION:3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20120505-jahn-regensburg-fc-carl-zeiss-jena-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20120505
 DTEND;VALUE=DATE:20120506
 SUMMARY:JENA | 3. ლიგა | ტ38 | ✈️ | Jahn Regensburg 🇩🇪
@@ -1680,7 +2491,7 @@ DESCRIPTION:დაწყება: 14:00 (Europe/Madrid) · 3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20120505-jahn-regensburg-fc-carl-zeiss-jena@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20120505T120000Z
 DTEND:20120505T134500Z
 SUMMARY:Jahn Regensburg 1-1 FC Carl Zeiss Jena
@@ -1689,7 +2500,7 @@ LOCATION:Arena Regensburg\, Regensburg
 END:VEVENT
 BEGIN:VEVENT
 UID:dfbpokal-20150809-carl-zeiss-jena-hamburger-sv-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20150809
 DTEND;VALUE=DATE:20150810
 SUMMARY:CARL ZEISS JENA | დფბ-პოკალი | Პირველ
@@ -1699,7 +2510,7 @@ DESCRIPTION:დაწყება: 14:30 (Europe/Madrid) · დფბ-პ
 END:VEVENT
 BEGIN:VEVENT
 UID:dfbpokal-20150809-carl-zeiss-jena-hamburger-sv@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20150809T123000Z
 DTEND:20150809T141500Z
 SUMMARY:Carl Zeiss Jena 3-2 Hamburger SV
@@ -1708,7 +2519,7 @@ LOCATION:Ernst-Abbe-Sportfeld\, Jena
 END:VEVENT
 BEGIN:VEVENT
 UID:dfbpokal-20151028-carl-zeiss-jena-vfb-stuttgart-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20151028
 DTEND;VALUE=DATE:20151029
 SUMMARY:CARL ZEISS JENA | დფბ-პოკალი | Მეორე 
@@ -1718,7 +2529,7 @@ DESCRIPTION:დაწყება: 20:30 (Europe/Madrid) · დფბ-პ
 END:VEVENT
 BEGIN:VEVENT
 UID:dfbpokal-20151028-carl-zeiss-jena-vfb-stuttgart@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20151028T193000Z
 DTEND:20151028T211500Z
 SUMMARY:Carl Zeiss Jena 0-2 VfB Stuttgart
@@ -1727,7 +2538,7 @@ LOCATION:Ernst-Abbe-Sportfeld\, Jena
 END:VEVENT
 BEGIN:VEVENT
 UID:dfbpokal-20160819-carl-zeiss-jena-bayern-munich-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20160819
 DTEND;VALUE=DATE:20160820
 SUMMARY:CARL ZEISS JENA | დფბ-პოკალი | Პირველ
@@ -1737,7 +2548,7 @@ DESCRIPTION:დაწყება: 20:45 (Europe/Madrid) · დფბ-პ
 END:VEVENT
 BEGIN:VEVENT
 UID:dfbpokal-20160819-carl-zeiss-jena-bayern-munich@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20160819T184500Z
 DTEND:20160819T203000Z
 SUMMARY:Carl Zeiss Jena 0-5 Bayern Munich
@@ -1746,7 +2557,7 @@ LOCATION:Ernst-Abbe-Sportfeld\, Jena
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20170722-sv-wehen-wiesbaden-fc-carl-zeiss-jena-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20170722
 DTEND;VALUE=DATE:20170723
 SUMMARY:JENA | 3. ლიგა | ტ1 | ✈️ | SV Wehen Wiesbaden 🇩
@@ -1756,7 +2567,7 @@ DESCRIPTION:დაწყება: 14:00 (Europe/Madrid) · 3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20170722-sv-wehen-wiesbaden-fc-carl-zeiss-jena@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20170722T120000Z
 DTEND:20170722T134500Z
 SUMMARY:SV Wehen Wiesbaden 1-0 FC Carl Zeiss Jena
@@ -1765,7 +2576,7 @@ LOCATION:Brita-Arena\, Wiesbaden
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20170729-fc-carl-zeiss-jena-fortuna-koln-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20170729
 DTEND;VALUE=DATE:20170730
 SUMMARY:JENA | 3. ლიგა | ტ2 | 🏟️ | Fortuna Köln 🇩🇪
@@ -1774,7 +2585,7 @@ DESCRIPTION:დაწყება: 14:00 (Europe/Madrid) · 3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20170729-fc-carl-zeiss-jena-fortuna-koln@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20170729T120000Z
 DTEND:20170729T134500Z
 SUMMARY:FC Carl Zeiss Jena 0-2 Fortuna Köln
@@ -1783,7 +2594,7 @@ LOCATION:Ernst-Abbe-Sportfeld\, Jena
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20170801-hallescher-fc-fc-carl-zeiss-jena-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20170801
 DTEND;VALUE=DATE:20170802
 SUMMARY:JENA | 3. ლიგა | ტ3 | ✈️ | Hallescher FC 🇩🇪
@@ -1792,7 +2603,7 @@ DESCRIPTION:დაწყება: 19:00 (Europe/Madrid) · 3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20170801-hallescher-fc-fc-carl-zeiss-jena@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20170801T170000Z
 DTEND:20170801T184500Z
 SUMMARY:Hallescher FC 0-2 FC Carl Zeiss Jena
@@ -1801,7 +2612,7 @@ LOCATION:Erdgas Sportpark\, Halle (Saale)
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20170805-fc-carl-zeiss-jena-chemnitzer-fc-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20170805
 DTEND;VALUE=DATE:20170806
 SUMMARY:JENA | 3. ლიგა | ტ4 | 🏟️ | Chemnitzer FC 🇩🇪
@@ -1810,7 +2621,7 @@ DESCRIPTION:დაწყება: 14:00 (Europe/Madrid) · 3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20170805-fc-carl-zeiss-jena-chemnitzer-fc@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20170805T120000Z
 DTEND:20170805T134500Z
 SUMMARY:FC Carl Zeiss Jena 1-1 Chemnitzer FC
@@ -1819,7 +2630,7 @@ LOCATION:Ernst-Abbe-Sportfeld\, Jena
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20170820-sportfreunde-lotte-fc-carl-zeiss-jena-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20170820
 DTEND;VALUE=DATE:20170821
 SUMMARY:JENA | 3. ლიგა | ტ5 | ✈️ | Sportfreunde Lotte 🇩
@@ -1829,7 +2640,7 @@ DESCRIPTION:დაწყება: 14:00 (Europe/Madrid) · 3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20170820-sportfreunde-lotte-fc-carl-zeiss-jena@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20170820T120000Z
 DTEND:20170820T134500Z
 SUMMARY:Sportfreunde Lotte 4-0 FC Carl Zeiss Jena
@@ -1839,7 +2650,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20170826-fc-carl-zeiss-jena-sg-sonnenhof-gro-aspach-dia@spo
  rtcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20170826
 DTEND;VALUE=DATE:20170827
 SUMMARY:JENA | 3. ლიგა | ტ6 | 🏟️ | SG Sonnenhof Großaspach 
@@ -1850,7 +2661,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20170826-fc-carl-zeiss-jena-sg-sonnenhof-gro-aspach@sportca
  l
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20170826T120000Z
 DTEND:20170826T134500Z
 SUMMARY:FC Carl Zeiss Jena 0-0 SG Sonnenhof Großaspach
@@ -1859,7 +2670,7 @@ LOCATION:Ernst-Abbe-Sportfeld\, Jena
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20170909-rot-wei-erfurt-fc-carl-zeiss-jena-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20170909
 DTEND;VALUE=DATE:20170910
 SUMMARY:JENA | 3. ლიგა | ტ7 | ✈️ | Rot-Weiß Erfurt 🇩🇪
@@ -1868,7 +2679,7 @@ DESCRIPTION:დაწყება: 14:00 (Europe/Madrid) · 3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20170909-rot-wei-erfurt-fc-carl-zeiss-jena@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20170909T120000Z
 DTEND:20170909T134500Z
 SUMMARY:Rot-Weiß Erfurt 1-0 FC Carl Zeiss Jena
@@ -1877,7 +2688,7 @@ LOCATION:Steigerwaldstadion\, Erfurt
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20170916-fc-carl-zeiss-jena-sv-meppen-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20170916
 DTEND;VALUE=DATE:20170917
 SUMMARY:JENA | 3. ლიგა | ტ8 | 🏟️ | SV Meppen 🇩🇪
@@ -1886,7 +2697,7 @@ DESCRIPTION:დაწყება: 14:00 (Europe/Madrid) · 3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20170916-fc-carl-zeiss-jena-sv-meppen@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20170916T120000Z
 DTEND:20170916T134500Z
 SUMMARY:FC Carl Zeiss Jena 2-2 SV Meppen
@@ -1895,7 +2706,7 @@ LOCATION:Ernst-Abbe-Sportfeld\, Jena
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20170920-wurzburger-kickers-fc-carl-zeiss-jena-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20170920
 DTEND;VALUE=DATE:20170921
 SUMMARY:JENA | 3. ლიგა | ტ9 | ✈️ | Würzburger Kickers 🇩
@@ -1905,7 +2716,7 @@ DESCRIPTION:დაწყება: 19:00 (Europe/Madrid) · 3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20170920-wurzburger-kickers-fc-carl-zeiss-jena@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20170920T170000Z
 DTEND:20170920T184500Z
 SUMMARY:Würzburger Kickers 2-2 FC Carl Zeiss Jena
@@ -1914,7 +2725,7 @@ LOCATION:Flyeralarm Arena\, Würzburg
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20170923-fc-carl-zeiss-jena-preu-en-munster-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20170923
 DTEND;VALUE=DATE:20170924
 SUMMARY:JENA | 3. ლიგა | ტ10 | 🏟️ | Preußen Münster 🇩
@@ -1924,7 +2735,7 @@ DESCRIPTION:დაწყება: 14:00 (Europe/Madrid) · 3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20170923-fc-carl-zeiss-jena-preu-en-munster@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20170923T120000Z
 DTEND:20170923T134500Z
 SUMMARY:FC Carl Zeiss Jena 2-0 Preußen Münster
@@ -1933,7 +2744,7 @@ LOCATION:Ernst-Abbe-Sportfeld\, Jena
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20171001-1-fc-magdeburg-fc-carl-zeiss-jena-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20171001
 DTEND;VALUE=DATE:20171002
 SUMMARY:JENA | 3. ლიგა | ტ11 | ✈️ | 1.FC Magdeburg 🇩🇪
@@ -1942,7 +2753,7 @@ DESCRIPTION:დაწყება: 14:00 (Europe/Madrid) · 3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20171001-1-fc-magdeburg-fc-carl-zeiss-jena@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20171001T120000Z
 DTEND:20171001T134500Z
 SUMMARY:1.FC Magdeburg 2-0 FC Carl Zeiss Jena
@@ -1951,7 +2762,7 @@ LOCATION:MDCC-Arena\, Magdeburg
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20171014-fc-carl-zeiss-jena-hansa-rostock-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20171014
 DTEND;VALUE=DATE:20171015
 SUMMARY:JENA | 3. ლიგა | ტ12 | 🏟️ | Hansa Rostock 🇩🇪
@@ -1960,7 +2771,7 @@ DESCRIPTION:დაწყება: 14:00 (Europe/Madrid) · 3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20171014-fc-carl-zeiss-jena-hansa-rostock@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20171014T120000Z
 DTEND:20171014T134500Z
 SUMMARY:FC Carl Zeiss Jena 1-0 Hansa Rostock
@@ -1969,7 +2780,7 @@ LOCATION:Ernst-Abbe-Sportfeld\, Jena
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20171022-fsv-zwickau-fc-carl-zeiss-jena-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20171022
 DTEND;VALUE=DATE:20171023
 SUMMARY:JENA | 3. ლიგა | ტ13 | ✈️ | FSV Zwickau 🇩🇪
@@ -1978,7 +2789,7 @@ DESCRIPTION:დაწყება: 14:00 (Europe/Madrid) · 3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20171022-fsv-zwickau-fc-carl-zeiss-jena@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20171022T120000Z
 DTEND:20171022T134500Z
 SUMMARY:FSV Zwickau 2-1 FC Carl Zeiss Jena
@@ -1987,7 +2798,7 @@ LOCATION:Stadion Zwickau\, Zwickau
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20171028-fc-carl-zeiss-jena-sc-paderborn-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20171028
 DTEND;VALUE=DATE:20171029
 SUMMARY:JENA | 3. ლიგა | ტ14 | 🏟️ | SC Paderborn 🇩🇪
@@ -1996,7 +2807,7 @@ DESCRIPTION:დაწყება: 14:00 (Europe/Madrid) · 3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20171028-fc-carl-zeiss-jena-sc-paderborn@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20171028T120000Z
 DTEND:20171028T134500Z
 SUMMARY:FC Carl Zeiss Jena 3-1 SC Paderborn
@@ -2005,7 +2816,7 @@ LOCATION:Ernst-Abbe-Sportfeld\, Jena
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20171104-vfr-aalen-fc-carl-zeiss-jena-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20171104
 DTEND;VALUE=DATE:20171105
 SUMMARY:JENA | 3. ლიგა | ტ15 | ✈️ | VfR Aalen 🇩🇪
@@ -2014,7 +2825,7 @@ DESCRIPTION:დაწყება: 14:00 (Europe/Madrid) · 3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20171104-vfr-aalen-fc-carl-zeiss-jena@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20171104T130000Z
 DTEND:20171104T144500Z
 SUMMARY:VfR Aalen 3-1 FC Carl Zeiss Jena
@@ -2023,7 +2834,7 @@ LOCATION:Ostalb Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20171118-fc-carl-zeiss-jena-werder-bremen-ii-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20171118
 DTEND;VALUE=DATE:20171119
 SUMMARY:JENA | 3. ლიგა | ტ16 | 🏟️ | Werder Bremen II 🇩
@@ -2033,7 +2844,7 @@ DESCRIPTION:დაწყება: 14:00 (Europe/Madrid) · 3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20171118-fc-carl-zeiss-jena-werder-bremen-ii@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20171118T130000Z
 DTEND:20171118T144500Z
 SUMMARY:FC Carl Zeiss Jena 2-1 Werder Bremen II
@@ -2042,7 +2853,7 @@ LOCATION:Ernst-Abbe-Sportfeld\, Jena
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20171125-fc-carl-zeiss-jena-vfl-osnabruck-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20171125
 DTEND;VALUE=DATE:20171126
 SUMMARY:JENA | 3. ლიგა | ტ17 | 🏟️ | VfL Osnabrück 🇩🇪
@@ -2051,7 +2862,7 @@ DESCRIPTION:დაწყება: 14:00 (Europe/Madrid) · 3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20171125-fc-carl-zeiss-jena-vfl-osnabruck@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20171125T130000Z
 DTEND:20171125T144500Z
 SUMMARY:FC Carl Zeiss Jena 0-0 VfL Osnabrück
@@ -2060,7 +2871,7 @@ LOCATION:Ernst-Abbe-Sportfeld\, Jena
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20171203-spvgg-unterhaching-fc-carl-zeiss-jena-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20171203
 DTEND;VALUE=DATE:20171204
 SUMMARY:JENA | 3. ლიგა | ტ18 | ✈️ | SpVgg Unterhaching 🇩
@@ -2070,7 +2881,7 @@ DESCRIPTION:დაწყება: 14:00 (Europe/Madrid) · 3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20171203-spvgg-unterhaching-fc-carl-zeiss-jena@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20171203T130000Z
 DTEND:20171203T144500Z
 SUMMARY:SpVgg Unterhaching 3-2 FC Carl Zeiss Jena
@@ -2079,7 +2890,7 @@ LOCATION:Alpenbauer Sportpark
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20171209-fc-carl-zeiss-jena-karlsruher-sc-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20171209
 DTEND;VALUE=DATE:20171210
 SUMMARY:JENA | 3. ლიგა | ტ19 | 🏟️ | Karlsruher SC 🇩🇪
@@ -2088,7 +2899,7 @@ DESCRIPTION:დაწყება: 13:00 (Europe/Madrid) · 3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20171209-fc-carl-zeiss-jena-karlsruher-sc@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20171209T120000Z
 DTEND:20171209T134500Z
 SUMMARY:FC Carl Zeiss Jena 0-0 Karlsruher SC
@@ -2097,7 +2908,7 @@ LOCATION:Ernst-Abbe-Sportfeld\, Jena
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20171216-fc-carl-zeiss-jena-sv-wehen-wiesbaden-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20171216
 DTEND;VALUE=DATE:20171217
 SUMMARY:JENA | 3. ლიგა | ტ20 | 🏟️ | SV Wehen Wiesbaden 🇩
@@ -2107,7 +2918,7 @@ DESCRIPTION:დაწყება: 13:00 (Europe/Madrid) · 3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20171216-fc-carl-zeiss-jena-sv-wehen-wiesbaden@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20171216T120000Z
 DTEND:20171216T134500Z
 SUMMARY:FC Carl Zeiss Jena 4-3 SV Wehen Wiesbaden
@@ -2116,7 +2927,7 @@ LOCATION:Ernst-Abbe-Sportfeld\, Jena
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20180120-fortuna-koln-fc-carl-zeiss-jena-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20180120
 DTEND;VALUE=DATE:20180121
 SUMMARY:JENA | 3. ლიგა | ტ21 | ✈️ | Fortuna Köln 🇩🇪
@@ -2125,7 +2936,7 @@ DESCRIPTION:დაწყება: 14:00 (Europe/Madrid) · 3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20180120-fortuna-koln-fc-carl-zeiss-jena@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20180120T130000Z
 DTEND:20180120T144500Z
 SUMMARY:Fortuna Köln 1-0 FC Carl Zeiss Jena
@@ -2134,7 +2945,7 @@ LOCATION:Südstadion\, Zollstock
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20180128-fc-carl-zeiss-jena-hallescher-fc-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20180128
 DTEND;VALUE=DATE:20180129
 SUMMARY:JENA | 3. ლიგა | ტ22 | 🏟️ | Hallescher FC 🇩🇪
@@ -2143,7 +2954,7 @@ DESCRIPTION:დაწყება: 14:00 (Europe/Madrid) · 3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20180128-fc-carl-zeiss-jena-hallescher-fc@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20180128T130000Z
 DTEND:20180128T144500Z
 SUMMARY:FC Carl Zeiss Jena 2-1 Hallescher FC
@@ -2152,7 +2963,7 @@ LOCATION:Ernst-Abbe-Sportfeld\, Jena
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20180203-chemnitzer-fc-fc-carl-zeiss-jena-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20180203
 DTEND;VALUE=DATE:20180204
 SUMMARY:JENA | 3. ლიგა | ტ23 | ✈️ | Chemnitzer FC 🇩🇪
@@ -2161,7 +2972,7 @@ DESCRIPTION:დაწყება: 14:00 (Europe/Madrid) · 3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20180203-chemnitzer-fc-fc-carl-zeiss-jena@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20180203T130000Z
 DTEND:20180203T144500Z
 SUMMARY:Chemnitzer FC 1-0 FC Carl Zeiss Jena
@@ -2170,7 +2981,7 @@ LOCATION:community4you Arena\, Sonnenberg
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20180210-fc-carl-zeiss-jena-sportfreunde-lotte-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20180210
 DTEND;VALUE=DATE:20180211
 SUMMARY:JENA | 3. ლიგა | ტ24 | 🏟️ | Sportfreunde Lotte 🇩
@@ -2180,7 +2991,7 @@ DESCRIPTION:დაწყება: 14:00 (Europe/Madrid) · 3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20180210-fc-carl-zeiss-jena-sportfreunde-lotte@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20180210T130000Z
 DTEND:20180210T144500Z
 SUMMARY:FC Carl Zeiss Jena 2-2 Sportfreunde Lotte
@@ -2190,7 +3001,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20180217-sg-sonnenhof-gro-aspach-fc-carl-zeiss-jena-dia@spo
  rtcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20180217
 DTEND;VALUE=DATE:20180218
 SUMMARY:JENA | 3. ლიგა | ტ25 | ✈️ | SG Sonnenhof Großaspach 
@@ -2201,7 +3012,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20180217-sg-sonnenhof-gro-aspach-fc-carl-zeiss-jena@sportca
  l
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20180217T130000Z
 DTEND:20180217T144500Z
 SUMMARY:SG Sonnenhof Großaspach 0-0 FC Carl Zeiss Jena
@@ -2210,7 +3021,7 @@ LOCATION:mechatronik Arena\, Aspach
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20180225-fc-carl-zeiss-jena-rot-wei-erfurt-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20180225
 DTEND;VALUE=DATE:20180226
 SUMMARY:JENA | 3. ლიგა | ტ26 | 🏟️ | Rot-Weiß Erfurt 🇩
@@ -2220,7 +3031,7 @@ DESCRIPTION:დაწყება: 14:00 (Europe/Madrid) · 3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20180225-fc-carl-zeiss-jena-rot-wei-erfurt@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20180225T130000Z
 DTEND:20180225T144500Z
 SUMMARY:FC Carl Zeiss Jena 1-0 Rot-Weiß Erfurt
@@ -2229,7 +3040,7 @@ LOCATION:Ernst-Abbe-Sportfeld\, Jena
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20180310-preu-en-munster-fc-carl-zeiss-jena-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20180310
 DTEND;VALUE=DATE:20180311
 SUMMARY:JENA | 3. ლიგა | ტ29 | ✈️ | Preußen Münster 🇩
@@ -2239,7 +3050,7 @@ DESCRIPTION:დაწყება: 14:00 (Europe/Madrid) · 3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20180310-preu-en-munster-fc-carl-zeiss-jena@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20180310T130000Z
 DTEND:20180310T144500Z
 SUMMARY:Preußen Münster 2-2 FC Carl Zeiss Jena
@@ -2248,7 +3059,7 @@ LOCATION:Preußenstadion\, Münster
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20180324-hansa-rostock-fc-carl-zeiss-jena-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20180324
 DTEND;VALUE=DATE:20180325
 SUMMARY:JENA | 3. ლიგა | ტ31 | ✈️ | Hansa Rostock 🇩🇪
@@ -2257,7 +3068,7 @@ DESCRIPTION:დაწყება: 14:00 (Europe/Madrid) · 3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20180324-hansa-rostock-fc-carl-zeiss-jena@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20180324T130000Z
 DTEND:20180324T144500Z
 SUMMARY:Hansa Rostock 0-0 FC Carl Zeiss Jena
@@ -2266,7 +3077,7 @@ LOCATION:Ostseestadion\, Rostock
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20180327-fc-carl-zeiss-jena-wurzburger-kickers-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20180327
 DTEND;VALUE=DATE:20180328
 SUMMARY:JENA | 3. ლიგა | ტ28 | 🏟️ | Würzburger Kickers 🇩
@@ -2276,7 +3087,7 @@ DESCRIPTION:დაწყება: 19:00 (Europe/Madrid) · 3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20180327-fc-carl-zeiss-jena-wurzburger-kickers@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20180327T170000Z
 DTEND:20180327T184500Z
 SUMMARY:FC Carl Zeiss Jena 1-2 Würzburger Kickers
@@ -2285,7 +3096,7 @@ LOCATION:Ernst-Abbe-Sportfeld\, Jena
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20180331-fc-carl-zeiss-jena-fsv-zwickau-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20180331
 DTEND;VALUE=DATE:20180401
 SUMMARY:JENA | 3. ლიგა | ტ32 | 🏟️ | FSV Zwickau 🇩🇪
@@ -2294,7 +3105,7 @@ DESCRIPTION:დაწყება: 14:00 (Europe/Madrid) · 3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20180331-fc-carl-zeiss-jena-fsv-zwickau@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20180331T120000Z
 DTEND:20180331T134500Z
 SUMMARY:FC Carl Zeiss Jena 2-1 FSV Zwickau
@@ -2303,7 +3114,7 @@ LOCATION:Ernst-Abbe-Sportfeld\, Jena
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20180404-sv-meppen-fc-carl-zeiss-jena-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20180404
 DTEND;VALUE=DATE:20180405
 SUMMARY:JENA | 3. ლიგა | ტ27 | ✈️ | SV Meppen 🇩🇪
@@ -2312,7 +3123,7 @@ DESCRIPTION:დაწყება: 19:00 (Europe/Madrid) · 3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20180404-sv-meppen-fc-carl-zeiss-jena@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20180404T170000Z
 DTEND:20180404T184500Z
 SUMMARY:SV Meppen 2-1 FC Carl Zeiss Jena
@@ -2321,7 +3132,7 @@ LOCATION:Hänsch-Arena\, Meppen
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20180407-sc-paderborn-fc-carl-zeiss-jena-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20180407
 DTEND;VALUE=DATE:20180408
 SUMMARY:JENA | 3. ლიგა | ტ33 | ✈️ | SC Paderborn 🇩🇪
@@ -2330,7 +3141,7 @@ DESCRIPTION:დაწყება: 14:00 (Europe/Madrid) · 3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20180407-sc-paderborn-fc-carl-zeiss-jena@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20180407T120000Z
 DTEND:20180407T134500Z
 SUMMARY:SC Paderborn 6-0 FC Carl Zeiss Jena
@@ -2339,7 +3150,7 @@ LOCATION:Benteler Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20180411-fc-carl-zeiss-jena-1-fc-magdeburg-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20180411
 DTEND;VALUE=DATE:20180412
 SUMMARY:JENA | 3. ლიგა | ტ30 | 🏟️ | 1.FC Magdeburg 🇩🇪
@@ -2348,7 +3159,7 @@ DESCRIPTION:დაწყება: 19:00 (Europe/Madrid) · 3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20180411-fc-carl-zeiss-jena-1-fc-magdeburg@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20180411T170000Z
 DTEND:20180411T184500Z
 SUMMARY:FC Carl Zeiss Jena 1-5 1.FC Magdeburg
@@ -2357,7 +3168,7 @@ LOCATION:Ernst-Abbe-Sportfeld\, Jena
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20180414-fc-carl-zeiss-jena-vfr-aalen-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20180414
 DTEND;VALUE=DATE:20180415
 SUMMARY:JENA | 3. ლიგა | ტ34 | 🏟️ | VfR Aalen 🇩🇪
@@ -2366,7 +3177,7 @@ DESCRIPTION:დაწყება: 14:00 (Europe/Madrid) · 3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20180414-fc-carl-zeiss-jena-vfr-aalen@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20180414T120000Z
 DTEND:20180414T134500Z
 SUMMARY:FC Carl Zeiss Jena 3-2 VfR Aalen
@@ -2375,7 +3186,7 @@ LOCATION:Ernst-Abbe-Sportfeld\, Jena
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20180421-werder-bremen-ii-fc-carl-zeiss-jena-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20180421
 DTEND;VALUE=DATE:20180422
 SUMMARY:JENA | 3. ლიგა | ტ35 | ✈️ | Werder Bremen II 🇩🇪
@@ -2384,7 +3195,7 @@ DESCRIPTION:დაწყება: 14:00 (Europe/Madrid) · 3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20180421-werder-bremen-ii-fc-carl-zeiss-jena@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20180421T120000Z
 DTEND:20180421T134500Z
 SUMMARY:Werder Bremen II 2-4 FC Carl Zeiss Jena
@@ -2393,7 +3204,7 @@ LOCATION:Weserstadion - Platz 11\, Östliche Vorstadt
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20180428-vfl-osnabruck-fc-carl-zeiss-jena-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20180428
 DTEND;VALUE=DATE:20180429
 SUMMARY:JENA | 3. ლიგა | ტ36 | ✈️ | VfL Osnabrück 🇩🇪
@@ -2402,7 +3213,7 @@ DESCRIPTION:დაწყება: 14:00 (Europe/Madrid) · 3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20180428-vfl-osnabruck-fc-carl-zeiss-jena@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20180428T120000Z
 DTEND:20180428T134500Z
 SUMMARY:VfL Osnabrück 1-2 FC Carl Zeiss Jena
@@ -2411,7 +3222,7 @@ LOCATION:Bremer Brücke\, Osnabrück
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20180505-fc-carl-zeiss-jena-spvgg-unterhaching-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20180505
 DTEND;VALUE=DATE:20180506
 SUMMARY:JENA | 3. ლიგა | ტ37 | 🏟️ | SpVgg Unterhaching 🇩
@@ -2421,7 +3232,7 @@ DESCRIPTION:დაწყება: 13:30 (Europe/Madrid) · 3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20180505-fc-carl-zeiss-jena-spvgg-unterhaching@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20180505T113000Z
 DTEND:20180505T131500Z
 SUMMARY:FC Carl Zeiss Jena 2-1 SpVgg Unterhaching
@@ -2430,7 +3241,7 @@ LOCATION:Ernst-Abbe-Sportfeld\, Jena
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20180512-karlsruher-sc-fc-carl-zeiss-jena-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20180512
 DTEND;VALUE=DATE:20180513
 SUMMARY:JENA | 3. ლიგა | ტ38 | ✈️ | Karlsruher SC 🇩🇪
@@ -2439,7 +3250,7 @@ DESCRIPTION:დაწყება: 13:30 (Europe/Madrid) · 3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20180512-karlsruher-sc-fc-carl-zeiss-jena@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20180512T113000Z
 DTEND:20180512T131500Z
 SUMMARY:Karlsruher SC 2-3 FC Carl Zeiss Jena
@@ -2449,7 +3260,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20180728-fc-carl-zeiss-jena-sg-sonnenhof-gro-aspach-dia@spo
  rtcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20180728
 DTEND;VALUE=DATE:20180729
 SUMMARY:JENA | 3. ლიგა | ტ1 | 🏟️ | SG Sonnenhof Großaspach 
@@ -2459,7 +3270,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20180728-fc-carl-zeiss-jena-sg-sonnenhof-gro-aspach@sportca
  l
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20180728T120000Z
 DTEND:20180728T134500Z
 SUMMARY:FC Carl Zeiss Jena 3-2 SG Sonnenhof Großaspach
@@ -2467,7 +3278,7 @@ DESCRIPTION:3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20180804-preu-en-munster-fc-carl-zeiss-jena-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20180804
 DTEND;VALUE=DATE:20180805
 SUMMARY:JENA | 3. ლიგა | ტ2 | ✈️ | Preußen Münster 🇩🇪
@@ -2476,7 +3287,7 @@ DESCRIPTION:დაწყება: 14:00 (Europe/Madrid) · 3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20180804-preu-en-munster-fc-carl-zeiss-jena@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20180804T120000Z
 DTEND:20180804T134500Z
 SUMMARY:Preußen Münster 1-2 FC Carl Zeiss Jena
@@ -2485,7 +3296,7 @@ LOCATION:Preußenstadion\, Münster
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20180807-fc-carl-zeiss-jena-hallescher-fc-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20180807
 DTEND;VALUE=DATE:20180808
 SUMMARY:JENA | 3. ლიგა | ტ3 | 🏟️ | Hallescher FC 🇩🇪
@@ -2493,7 +3304,7 @@ DESCRIPTION:დაწყება: 19:00 (Europe/Madrid) · 3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20180807-fc-carl-zeiss-jena-hallescher-fc@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20180807T170000Z
 DTEND:20180807T184500Z
 SUMMARY:FC Carl Zeiss Jena 0-3 Hallescher FC
@@ -2501,7 +3312,7 @@ DESCRIPTION:3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20180810-karlsruher-sc-fc-carl-zeiss-jena-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20180810
 DTEND;VALUE=DATE:20180811
 SUMMARY:JENA | 3. ლიგა | ტ4 | ✈️ | Karlsruher SC 🇩🇪
@@ -2509,7 +3320,7 @@ DESCRIPTION:დაწყება: 19:00 (Europe/Madrid) · 3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20180810-karlsruher-sc-fc-carl-zeiss-jena@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20180810T170000Z
 DTEND:20180810T184500Z
 SUMMARY:Karlsruher SC 1-1 FC Carl Zeiss Jena
@@ -2517,7 +3328,7 @@ DESCRIPTION:3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:dfbpokal-20180819-carl-zeiss-jena-union-berlin-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20180819
 DTEND;VALUE=DATE:20180820
 SUMMARY:CARL ZEISS JENA | დფბ-პოკალი | Პირველ
@@ -2527,7 +3338,7 @@ DESCRIPTION:დაწყება: 18:30 (Europe/Madrid) · დფბ-პ
 END:VEVENT
 BEGIN:VEVENT
 UID:dfbpokal-20180819-carl-zeiss-jena-union-berlin@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20180819T163000Z
 DTEND:20180819T181500Z
 SUMMARY:Carl Zeiss Jena 2-4 Union Berlin
@@ -2536,7 +3347,7 @@ LOCATION:Ernst-Abbe-Sportfeld\, Jena
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20180827-fc-carl-zeiss-jena-fsv-zwickau-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20180827
 DTEND;VALUE=DATE:20180828
 SUMMARY:JENA | 3. ლიგა | ტ5 | 🏟️ | FSV Zwickau 🇩🇪
@@ -2544,7 +3355,7 @@ DESCRIPTION:დაწყება: 19:00 (Europe/Madrid) · 3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20180827-fc-carl-zeiss-jena-fsv-zwickau@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20180827T170000Z
 DTEND:20180827T184500Z
 SUMMARY:FC Carl Zeiss Jena 2-1 FSV Zwickau
@@ -2552,7 +3363,7 @@ DESCRIPTION:3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20180902-fortuna-koln-fc-carl-zeiss-jena-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20180902
 DTEND;VALUE=DATE:20180903
 SUMMARY:JENA | 3. ლიგა | ტ6 | ✈️ | Fortuna Köln 🇩🇪
@@ -2561,7 +3372,7 @@ DESCRIPTION:დაწყება: 14:00 (Europe/Madrid) · 3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20180902-fortuna-koln-fc-carl-zeiss-jena@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20180902T120000Z
 DTEND:20180902T134500Z
 SUMMARY:Fortuna Köln 2-0 FC Carl Zeiss Jena
@@ -2571,7 +3382,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20180914-eintracht-braunschweig-fc-carl-zeiss-jena-dia@spor
  tcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20180914
 DTEND;VALUE=DATE:20180915
 SUMMARY:JENA | 3. ლიგა | ტ7 | ✈️ | Eintracht Braunschweig 
@@ -2580,7 +3391,7 @@ DESCRIPTION:დაწყება: 19:00 (Europe/Madrid) · 3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20180914-eintracht-braunschweig-fc-carl-zeiss-jena@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20180914T170000Z
 DTEND:20180914T184500Z
 SUMMARY:Eintracht Braunschweig 2-0 FC Carl Zeiss Jena
@@ -2589,7 +3400,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20180922-fc-carl-zeiss-jena-1-fc-kaiserslautern-dia@sportca
  l
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20180922
 DTEND;VALUE=DATE:20180923
 SUMMARY:JENA | 3. ლიგა | ტ8 | 🏟️ | 1. FC Kaiserslautern 🇩
@@ -2598,7 +3409,7 @@ DESCRIPTION:დაწყება: 14:00 (Europe/Madrid) · 3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20180922-fc-carl-zeiss-jena-1-fc-kaiserslautern@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20180922T120000Z
 DTEND:20180922T134500Z
 SUMMARY:FC Carl Zeiss Jena 3-3 1. FC Kaiserslautern
@@ -2606,7 +3417,7 @@ DESCRIPTION:3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20180925-sportfreunde-lotte-fc-carl-zeiss-jena-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20180925
 DTEND;VALUE=DATE:20180926
 SUMMARY:JENA | 3. ლიგა | ტ9 | ✈️ | Sportfreunde Lotte 🇩
@@ -2615,7 +3426,7 @@ DESCRIPTION:დაწყება: 19:00 (Europe/Madrid) · 3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20180925-sportfreunde-lotte-fc-carl-zeiss-jena@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20180925T170000Z
 DTEND:20180925T184500Z
 SUMMARY:Sportfreunde Lotte 2-0 FC Carl Zeiss Jena
@@ -2623,7 +3434,7 @@ DESCRIPTION:3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20180930-fc-carl-zeiss-jena-vfl-osnabruck-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20180930
 DTEND;VALUE=DATE:20181001
 SUMMARY:JENA | 3. ლიგა | ტ10 | 🏟️ | VfL Osnabrück 🇩🇪
@@ -2631,7 +3442,7 @@ DESCRIPTION:დაწყება: 13:00 (Europe/Madrid) · 3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20180930-fc-carl-zeiss-jena-vfl-osnabruck@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20180930T110000Z
 DTEND:20180930T124500Z
 SUMMARY:FC Carl Zeiss Jena 0-0 VfL Osnabrück
@@ -2639,7 +3450,7 @@ DESCRIPTION:3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20181006-kfc-uerdingen-fc-carl-zeiss-jena-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20181006
 DTEND;VALUE=DATE:20181007
 SUMMARY:JENA | 3. ლიგა | ტ11 | ✈️ | KFC Uerdingen 🇩🇪
@@ -2647,7 +3458,7 @@ DESCRIPTION:დაწყება: 14:00 (Europe/Madrid) · 3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20181006-kfc-uerdingen-fc-carl-zeiss-jena@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20181006T120000Z
 DTEND:20181006T134500Z
 SUMMARY:KFC Uerdingen 2-1 FC Carl Zeiss Jena
@@ -2655,7 +3466,7 @@ DESCRIPTION:3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20181019-fc-carl-zeiss-jena-vfr-aalen-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20181019
 DTEND;VALUE=DATE:20181020
 SUMMARY:JENA | 3. ლიგა | ტ12 | 🏟️ | VfR Aalen 🇩🇪
@@ -2663,7 +3474,7 @@ DESCRIPTION:დაწყება: 19:00 (Europe/Madrid) · 3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20181019-fc-carl-zeiss-jena-vfr-aalen@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20181019T170000Z
 DTEND:20181019T184500Z
 SUMMARY:FC Carl Zeiss Jena 0-0 VfR Aalen
@@ -2671,7 +3482,7 @@ DESCRIPTION:3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20181027-energie-cottbus-fc-carl-zeiss-jena-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20181027
 DTEND;VALUE=DATE:20181028
 SUMMARY:JENA | 3. ლიგა | ტ13 | ✈️ | Energie Cottbus 🇩🇪
@@ -2679,7 +3490,7 @@ DESCRIPTION:დაწყება: 14:00 (Europe/Madrid) · 3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20181027-energie-cottbus-fc-carl-zeiss-jena@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20181027T120000Z
 DTEND:20181027T134500Z
 SUMMARY:Energie Cottbus 2-1 FC Carl Zeiss Jena
@@ -2687,7 +3498,7 @@ DESCRIPTION:3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20181103-fc-carl-zeiss-jena-hansa-rostock-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20181103
 DTEND;VALUE=DATE:20181104
 SUMMARY:JENA | 3. ლიგა | ტ14 | 🏟️ | Hansa Rostock 🇩🇪
@@ -2695,7 +3506,7 @@ DESCRIPTION:დაწყება: 14:00 (Europe/Madrid) · 3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20181103-fc-carl-zeiss-jena-hansa-rostock@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20181103T130000Z
 DTEND:20181103T144500Z
 SUMMARY:FC Carl Zeiss Jena 1-1 Hansa Rostock
@@ -2703,7 +3514,7 @@ DESCRIPTION:3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20181112-sv-wehen-wiesbaden-fc-carl-zeiss-jena-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20181112
 DTEND;VALUE=DATE:20181113
 SUMMARY:JENA | 3. ლიგა | ტ15 | ✈️ | SV Wehen Wiesbaden 🇩
@@ -2713,7 +3524,7 @@ DESCRIPTION:დაწყება: 19:00 (Europe/Madrid) · 3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20181112-sv-wehen-wiesbaden-fc-carl-zeiss-jena@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20181112T180000Z
 DTEND:20181112T194500Z
 SUMMARY:SV Wehen Wiesbaden 2-3 FC Carl Zeiss Jena
@@ -2722,7 +3533,7 @@ LOCATION:BRITA-Arena\, Wiesbaden
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20181124-fc-carl-zeiss-jena-spvgg-unterhaching-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20181124
 DTEND;VALUE=DATE:20181125
 SUMMARY:JENA | 3. ლიგა | ტ16 | 🏟️ | SpVgg Unterhaching 🇩
@@ -2731,7 +3542,7 @@ DESCRIPTION:დაწყება: 14:00 (Europe/Madrid) · 3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20181124-fc-carl-zeiss-jena-spvgg-unterhaching@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20181124T130000Z
 DTEND:20181124T144500Z
 SUMMARY:FC Carl Zeiss Jena 4-5 SpVgg Unterhaching
@@ -2739,7 +3550,7 @@ DESCRIPTION:3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20181201-wurzburger-kickers-fc-carl-zeiss-jena-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20181201
 DTEND;VALUE=DATE:20181202
 SUMMARY:JENA | 3. ლიგა | ტ17 | ✈️ | Würzburger Kickers 🇩
@@ -2749,7 +3560,7 @@ DESCRIPTION:დაწყება: 14:00 (Europe/Madrid) · 3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20181201-wurzburger-kickers-fc-carl-zeiss-jena@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20181201T130000Z
 DTEND:20181201T144500Z
 SUMMARY:Würzburger Kickers 5-2 FC Carl Zeiss Jena
@@ -2758,7 +3569,7 @@ LOCATION:flyeralarm Arena\, Würzburg
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20181207-fc-carl-zeiss-jena-sv-meppen-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20181207
 DTEND;VALUE=DATE:20181208
 SUMMARY:JENA | 3. ლიგა | ტ18 | 🏟️ | SV Meppen 🇩🇪
@@ -2766,7 +3577,7 @@ DESCRIPTION:დაწყება: 19:00 (Europe/Madrid) · 3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20181207-fc-carl-zeiss-jena-sv-meppen@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20181207T180000Z
 DTEND:20181207T194500Z
 SUMMARY:FC Carl Zeiss Jena 1-2 SV Meppen
@@ -2774,7 +3585,7 @@ DESCRIPTION:3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20181216-tsv-1860-munchen-fc-carl-zeiss-jena-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20181216
 DTEND;VALUE=DATE:20181217
 SUMMARY:JENA | 3. ლიგა | ტ19 | ✈️ | TSV 1860 München 🇩
@@ -2783,7 +3594,7 @@ DESCRIPTION:დაწყება: 13:00 (Europe/Madrid) · 3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20181216-tsv-1860-munchen-fc-carl-zeiss-jena@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20181216T120000Z
 DTEND:20181216T134500Z
 SUMMARY:TSV 1860 München 1-3 FC Carl Zeiss Jena
@@ -2792,7 +3603,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20181223-sg-sonnenhof-gro-aspach-fc-carl-zeiss-jena-dia@spo
  rtcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20181223
 DTEND;VALUE=DATE:20181224
 SUMMARY:JENA | 3. ლიგა | ტ20 | ✈️ | SG Sonnenhof Großaspach 
@@ -2803,7 +3614,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20181223-sg-sonnenhof-gro-aspach-fc-carl-zeiss-jena@sportca
  l
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20181223T130000Z
 DTEND:20181223T144500Z
 SUMMARY:SG Sonnenhof Großaspach 0-0 FC Carl Zeiss Jena
@@ -2812,7 +3623,7 @@ LOCATION:WIRmachenDRUCK Arena\, Aspach
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20190126-fc-carl-zeiss-jena-preu-en-munster-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20190126
 DTEND;VALUE=DATE:20190127
 SUMMARY:JENA | 3. ლიგა | ტ21 | 🏟️ | Preußen Münster 🇩
@@ -2821,7 +3632,7 @@ DESCRIPTION:დაწყება: 14:00 (Europe/Madrid) · 3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20190126-fc-carl-zeiss-jena-preu-en-munster@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20190126T130000Z
 DTEND:20190126T144500Z
 SUMMARY:FC Carl Zeiss Jena 0-0 Preußen Münster
@@ -2829,7 +3640,7 @@ DESCRIPTION:3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20190202-hallescher-fc-fc-carl-zeiss-jena-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20190202
 DTEND;VALUE=DATE:20190203
 SUMMARY:JENA | 3. ლიგა | ტ22 | ✈️ | Hallescher FC 🇩🇪
@@ -2837,7 +3648,7 @@ DESCRIPTION:დაწყება: 14:00 (Europe/Madrid) · 3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20190202-hallescher-fc-fc-carl-zeiss-jena@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20190202T130000Z
 DTEND:20190202T144500Z
 SUMMARY:Hallescher FC 0-0 FC Carl Zeiss Jena
@@ -2845,7 +3656,7 @@ DESCRIPTION:3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20190209-fc-carl-zeiss-jena-karlsruher-sc-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20190209
 DTEND;VALUE=DATE:20190210
 SUMMARY:JENA | 3. ლიგა | ტ23 | 🏟️ | Karlsruher SC 🇩🇪
@@ -2853,7 +3664,7 @@ DESCRIPTION:დაწყება: 14:00 (Europe/Madrid) · 3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20190209-fc-carl-zeiss-jena-karlsruher-sc@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20190209T130000Z
 DTEND:20190209T144500Z
 SUMMARY:FC Carl Zeiss Jena 1-1 Karlsruher SC
@@ -2861,7 +3672,7 @@ DESCRIPTION:3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20190217-fsv-zwickau-fc-carl-zeiss-jena-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20190217
 DTEND;VALUE=DATE:20190218
 SUMMARY:JENA | 3. ლიგა | ტ24 | ✈️ | FSV Zwickau 🇩🇪
@@ -2869,7 +3680,7 @@ DESCRIPTION:დაწყება: 14:00 (Europe/Madrid) · 3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20190217-fsv-zwickau-fc-carl-zeiss-jena@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20190217T130000Z
 DTEND:20190217T144500Z
 SUMMARY:FSV Zwickau 2-0 FC Carl Zeiss Jena
@@ -2877,7 +3688,7 @@ DESCRIPTION:3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20190223-fc-carl-zeiss-jena-fortuna-koln-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20190223
 DTEND;VALUE=DATE:20190224
 SUMMARY:JENA | 3. ლიგა | ტ25 | 🏟️ | Fortuna Köln 🇩🇪
@@ -2885,7 +3696,7 @@ DESCRIPTION:დაწყება: 14:00 (Europe/Madrid) · 3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20190223-fc-carl-zeiss-jena-fortuna-koln@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20190223T130000Z
 DTEND:20190223T144500Z
 SUMMARY:FC Carl Zeiss Jena 0-1 Fortuna Köln
@@ -2894,7 +3705,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20190303-fc-carl-zeiss-jena-eintracht-braunschweig-dia@spor
  tcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20190303
 DTEND;VALUE=DATE:20190304
 SUMMARY:JENA | 3. ლიგა | ტ26 | 🏟️ | Eintracht Braunschweig 
@@ -2903,7 +3714,7 @@ DESCRIPTION:დაწყება: 14:00 (Europe/Madrid) · 3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20190303-fc-carl-zeiss-jena-eintracht-braunschweig@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20190303T130000Z
 DTEND:20190303T144500Z
 SUMMARY:FC Carl Zeiss Jena 0-0 Eintracht Braunschweig
@@ -2912,7 +3723,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20190310-1-fc-kaiserslautern-fc-carl-zeiss-jena-dia@sportca
  l
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20190310
 DTEND;VALUE=DATE:20190311
 SUMMARY:JENA | 3. ლიგა | ტ27 | ✈️ | 1. FC Kaiserslautern 🇩
@@ -2921,7 +3732,7 @@ DESCRIPTION:დაწყება: 13:00 (Europe/Madrid) · 3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20190310-1-fc-kaiserslautern-fc-carl-zeiss-jena@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20190310T120000Z
 DTEND:20190310T134500Z
 SUMMARY:1. FC Kaiserslautern 4-1 FC Carl Zeiss Jena
@@ -2929,7 +3740,7 @@ DESCRIPTION:3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20190313-fc-carl-zeiss-jena-sportfreunde-lotte-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20190313
 DTEND;VALUE=DATE:20190314
 SUMMARY:JENA | 3. ლიგა | ტ28 | 🏟️ | Sportfreunde Lotte 🇩
@@ -2938,7 +3749,7 @@ DESCRIPTION:დაწყება: 19:00 (Europe/Madrid) · 3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20190313-fc-carl-zeiss-jena-sportfreunde-lotte@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20190313T180000Z
 DTEND:20190313T194500Z
 SUMMARY:FC Carl Zeiss Jena 1-1 Sportfreunde Lotte
@@ -2946,7 +3757,7 @@ DESCRIPTION:3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20190316-vfl-osnabruck-fc-carl-zeiss-jena-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20190316
 DTEND;VALUE=DATE:20190317
 SUMMARY:JENA | 3. ლიგა | ტ29 | ✈️ | VfL Osnabrück 🇩🇪
@@ -2954,7 +3765,7 @@ DESCRIPTION:დაწყება: 14:00 (Europe/Madrid) · 3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20190316-vfl-osnabruck-fc-carl-zeiss-jena@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20190316T130000Z
 DTEND:20190316T144500Z
 SUMMARY:VfL Osnabrück 3-1 FC Carl Zeiss Jena
@@ -2962,7 +3773,7 @@ DESCRIPTION:3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20190323-fc-carl-zeiss-jena-kfc-uerdingen-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20190323
 DTEND;VALUE=DATE:20190324
 SUMMARY:JENA | 3. ლიგა | ტ30 | 🏟️ | KFC Uerdingen 🇩🇪
@@ -2970,7 +3781,7 @@ DESCRIPTION:დაწყება: 14:00 (Europe/Madrid) · 3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20190323-fc-carl-zeiss-jena-kfc-uerdingen@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20190323T130000Z
 DTEND:20190323T144500Z
 SUMMARY:FC Carl Zeiss Jena 0-0 KFC Uerdingen
@@ -2978,7 +3789,7 @@ DESCRIPTION:3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20190331-vfr-aalen-fc-carl-zeiss-jena-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20190331
 DTEND;VALUE=DATE:20190401
 SUMMARY:JENA | 3. ლიგა | ტ31 | ✈️ | VfR Aalen 🇩🇪
@@ -2986,7 +3797,7 @@ DESCRIPTION:დაწყება: 13:00 (Europe/Madrid) · 3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20190331-vfr-aalen-fc-carl-zeiss-jena@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20190331T110000Z
 DTEND:20190331T124500Z
 SUMMARY:VfR Aalen 1-1 FC Carl Zeiss Jena
@@ -2994,7 +3805,7 @@ DESCRIPTION:3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20190406-fc-carl-zeiss-jena-energie-cottbus-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20190406
 DTEND;VALUE=DATE:20190407
 SUMMARY:JENA | 3. ლიგა | ტ32 | 🏟️ | Energie Cottbus 🇩🇪
@@ -3002,7 +3813,7 @@ DESCRIPTION:დაწყება: 14:00 (Europe/Madrid) · 3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20190406-fc-carl-zeiss-jena-energie-cottbus@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20190406T120000Z
 DTEND:20190406T134500Z
 SUMMARY:FC Carl Zeiss Jena 2-1 Energie Cottbus
@@ -3010,7 +3821,7 @@ DESCRIPTION:3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20190413-hansa-rostock-fc-carl-zeiss-jena-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20190413
 DTEND;VALUE=DATE:20190414
 SUMMARY:JENA | 3. ლიგა | ტ33 | ✈️ | Hansa Rostock 🇩🇪
@@ -3019,7 +3830,7 @@ DESCRIPTION:დაწყება: 14:00 (Europe/Madrid) · 3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20190413-hansa-rostock-fc-carl-zeiss-jena@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20190413T120000Z
 DTEND:20190413T134500Z
 SUMMARY:Hansa Rostock 1-2 FC Carl Zeiss Jena
@@ -3028,7 +3839,7 @@ LOCATION:Ostseestadion\, Rostock
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20190420-fc-carl-zeiss-jena-sv-wehen-wiesbaden-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20190420
 DTEND;VALUE=DATE:20190421
 SUMMARY:JENA | 3. ლიგა | ტ34 | 🏟️ | SV Wehen Wiesbaden 🇩
@@ -3037,7 +3848,7 @@ DESCRIPTION:დაწყება: 14:00 (Europe/Madrid) · 3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20190420-fc-carl-zeiss-jena-sv-wehen-wiesbaden@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20190420T120000Z
 DTEND:20190420T134500Z
 SUMMARY:FC Carl Zeiss Jena 3-1 SV Wehen Wiesbaden
@@ -3045,7 +3856,7 @@ DESCRIPTION:3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20190428-spvgg-unterhaching-fc-carl-zeiss-jena-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20190428
 DTEND;VALUE=DATE:20190429
 SUMMARY:JENA | 3. ლიგა | ტ35 | ✈️ | SpVgg Unterhaching 🇩
@@ -3054,7 +3865,7 @@ DESCRIPTION:დაწყება: 13:00 (Europe/Madrid) · 3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20190428-spvgg-unterhaching-fc-carl-zeiss-jena@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20190428T110000Z
 DTEND:20190428T124500Z
 SUMMARY:SpVgg Unterhaching 0-1 FC Carl Zeiss Jena
@@ -3062,7 +3873,7 @@ DESCRIPTION:3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20190504-fc-carl-zeiss-jena-wurzburger-kickers-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20190504
 DTEND;VALUE=DATE:20190505
 SUMMARY:JENA | 3. ლიგა | ტ36 | 🏟️ | Würzburger Kickers 🇩
@@ -3071,7 +3882,7 @@ DESCRIPTION:დაწყება: 14:00 (Europe/Madrid) · 3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20190504-fc-carl-zeiss-jena-wurzburger-kickers@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20190504T120000Z
 DTEND:20190504T134500Z
 SUMMARY:FC Carl Zeiss Jena 3-4 Würzburger Kickers
@@ -3079,7 +3890,7 @@ DESCRIPTION:3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20190511-sv-meppen-fc-carl-zeiss-jena-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20190511
 DTEND;VALUE=DATE:20190512
 SUMMARY:JENA | 3. ლიგა | ტ37 | ✈️ | SV Meppen 🇩🇪
@@ -3088,7 +3899,7 @@ DESCRIPTION:დაწყება: 13:30 (Europe/Madrid) · 3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20190511-sv-meppen-fc-carl-zeiss-jena@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20190511T113000Z
 DTEND:20190511T131500Z
 SUMMARY:SV Meppen 0-1 FC Carl Zeiss Jena
@@ -3097,7 +3908,7 @@ LOCATION:Hänsch-Arena\, Meppen
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20190518-fc-carl-zeiss-jena-tsv-1860-munchen-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20190518
 DTEND;VALUE=DATE:20190519
 SUMMARY:JENA | 3. ლიგა | ტ38 | 🏟️ | TSV 1860 München 🇩
@@ -3106,7 +3917,7 @@ DESCRIPTION:დაწყება: 13:30 (Europe/Madrid) · 3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20190518-fc-carl-zeiss-jena-tsv-1860-munchen@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20190518T113000Z
 DTEND:20190518T131500Z
 SUMMARY:FC Carl Zeiss Jena 4-0 TSV 1860 München
@@ -3114,7 +3925,7 @@ DESCRIPTION:3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20190722-fc-carl-zeiss-jena-fc-ingolstadt-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20190722
 DTEND;VALUE=DATE:20190723
 SUMMARY:JENA | 3. ლიგა | ტ1 | 🏟️ | FC Ingolstadt 🇩🇪
@@ -3122,7 +3933,7 @@ DESCRIPTION:დაწყება: 19:00 (Europe/Madrid) · 3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20190722-fc-carl-zeiss-jena-fc-ingolstadt@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20190722T170000Z
 DTEND:20190722T184500Z
 SUMMARY:FC Carl Zeiss Jena 1-2 FC Ingolstadt
@@ -3130,7 +3941,7 @@ DESCRIPTION:3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20190727-preu-en-munster-fc-carl-zeiss-jena-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20190727
 DTEND;VALUE=DATE:20190728
 SUMMARY:JENA | 3. ლიგა | ტ2 | ✈️ | Preußen Münster 🇩🇪
@@ -3139,7 +3950,7 @@ DESCRIPTION:დაწყება: 14:00 (Europe/Madrid) · 3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20190727-preu-en-munster-fc-carl-zeiss-jena@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20190727T120000Z
 DTEND:20190727T134500Z
 SUMMARY:Preußen Münster 2-0 FC Carl Zeiss Jena
@@ -3149,7 +3960,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20190730-fc-carl-zeiss-jena-eintracht-braunschweig-dia@spor
  tcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20190730
 DTEND;VALUE=DATE:20190731
 SUMMARY:JENA | 3. ლიგა | ტ3 | 🏟️ | Eintracht Braunschweig 
@@ -3158,7 +3969,7 @@ DESCRIPTION:დაწყება: 19:00 (Europe/Madrid) · 3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20190730-fc-carl-zeiss-jena-eintracht-braunschweig@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20190730T170000Z
 DTEND:20190730T184500Z
 SUMMARY:FC Carl Zeiss Jena 0-2 Eintracht Braunschweig
@@ -3166,7 +3977,7 @@ DESCRIPTION:3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20190804-fsv-zwickau-fc-carl-zeiss-jena-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20190804
 DTEND;VALUE=DATE:20190805
 SUMMARY:JENA | 3. ლიგა | ტ4 | ✈️ | FSV Zwickau 🇩🇪
@@ -3174,7 +3985,7 @@ DESCRIPTION:დაწყება: 14:00 (Europe/Madrid) · 3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20190804-fsv-zwickau-fc-carl-zeiss-jena@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20190804T120000Z
 DTEND:20190804T134500Z
 SUMMARY:FSV Zwickau 2-0 FC Carl Zeiss Jena
@@ -3183,7 +3994,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20190818-fc-carl-zeiss-jena-sv-waldhof-mannheim-dia@sportca
  l
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20190818
 DTEND;VALUE=DATE:20190819
 SUMMARY:JENA | 3. ლიგა | ტ5 | 🏟️ | SV Waldhof Mannheim 🇩
@@ -3193,7 +4004,7 @@ DESCRIPTION:დაწყება: 14:00 (Europe/Madrid) · 3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20190818-fc-carl-zeiss-jena-sv-waldhof-mannheim@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20190818T120000Z
 DTEND:20190818T134500Z
 SUMMARY:FC Carl Zeiss Jena 1-2 SV Waldhof Mannheim
@@ -3202,7 +4013,7 @@ LOCATION:Ernst-Abbe-Sportfeld\, Jena
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20190824-sv-meppen-fc-carl-zeiss-jena-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20190824
 DTEND;VALUE=DATE:20190825
 SUMMARY:JENA | 3. ლიგა | ტ6 | ✈️ | SV Meppen 🇩🇪
@@ -3211,7 +4022,7 @@ DESCRIPTION:დაწყება: 14:00 (Europe/Madrid) · 3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20190824-sv-meppen-fc-carl-zeiss-jena@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20190824T120000Z
 DTEND:20190824T134500Z
 SUMMARY:SV Meppen 3-0 FC Carl Zeiss Jena
@@ -3220,7 +4031,7 @@ LOCATION:Hänsch-Arena\, Meppen
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20190902-fc-carl-zeiss-jena-1-fc-magdeburg-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20190902
 DTEND;VALUE=DATE:20190903
 SUMMARY:JENA | 3. ლიგა | ტ7 | 🏟️ | 1.FC Magdeburg 🇩🇪
@@ -3228,7 +4039,7 @@ DESCRIPTION:დაწყება: 19:00 (Europe/Madrid) · 3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20190902-fc-carl-zeiss-jena-1-fc-magdeburg@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20190902T170000Z
 DTEND:20190902T184500Z
 SUMMARY:FC Carl Zeiss Jena 1-1 1.FC Magdeburg
@@ -3236,7 +4047,7 @@ DESCRIPTION:3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20190914-tsv-1860-munchen-fc-carl-zeiss-jena-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20190914
 DTEND;VALUE=DATE:20190915
 SUMMARY:JENA | 3. ლიგა | ტ8 | ✈️ | TSV 1860 München 🇩🇪
@@ -3244,7 +4055,7 @@ DESCRIPTION:დაწყება: 14:00 (Europe/Madrid) · 3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20190914-tsv-1860-munchen-fc-carl-zeiss-jena@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20190914T120000Z
 DTEND:20190914T134500Z
 SUMMARY:TSV 1860 München 3-1 FC Carl Zeiss Jena
@@ -3252,7 +4063,7 @@ DESCRIPTION:3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20190921-chemnitzer-fc-fc-carl-zeiss-jena-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20190921
 DTEND;VALUE=DATE:20190922
 SUMMARY:JENA | 3. ლიგა | ტ9 | ✈️ | Chemnitzer FC 🇩🇪
@@ -3260,7 +4071,7 @@ DESCRIPTION:დაწყება: 14:00 (Europe/Madrid) · 3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20190921-chemnitzer-fc-fc-carl-zeiss-jena@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20190921T120000Z
 DTEND:20190921T134500Z
 SUMMARY:Chemnitzer FC 3-2 FC Carl Zeiss Jena
@@ -3268,7 +4079,7 @@ DESCRIPTION:3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20190928-fc-carl-zeiss-jena-msv-duisburg-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20190928
 DTEND;VALUE=DATE:20190929
 SUMMARY:JENA | 3. ლიგა | ტ10 | 🏟️ | MSV Duisburg 🇩🇪
@@ -3276,7 +4087,7 @@ DESCRIPTION:დაწყება: 14:00 (Europe/Madrid) · 3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20190928-fc-carl-zeiss-jena-msv-duisburg@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20190928T120000Z
 DTEND:20190928T134500Z
 SUMMARY:FC Carl Zeiss Jena 1-2 MSV Duisburg
@@ -3285,7 +4096,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20191005-1-fc-kaiserslautern-fc-carl-zeiss-jena-dia@sportca
  l
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20191005
 DTEND;VALUE=DATE:20191006
 SUMMARY:JENA | 3. ლიგა | ტ11 | ✈️ | 1. FC Kaiserslautern 🇩
@@ -3294,7 +4105,7 @@ DESCRIPTION:დაწყება: 14:00 (Europe/Madrid) · 3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20191005-1-fc-kaiserslautern-fc-carl-zeiss-jena@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20191005T120000Z
 DTEND:20191005T134500Z
 SUMMARY:1. FC Kaiserslautern 3-1 FC Carl Zeiss Jena
@@ -3302,7 +4113,7 @@ DESCRIPTION:3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20191020-fc-carl-zeiss-jena-wurzburger-kickers-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20191020
 DTEND;VALUE=DATE:20191021
 SUMMARY:JENA | 3. ლიგა | ტ12 | 🏟️ | Würzburger Kickers 🇩
@@ -3311,7 +4122,7 @@ DESCRIPTION:დაწყება: 14:00 (Europe/Madrid) · 3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20191020-fc-carl-zeiss-jena-wurzburger-kickers@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20191020T120000Z
 DTEND:20191020T134500Z
 SUMMARY:FC Carl Zeiss Jena 1-1 Würzburger Kickers
@@ -3319,7 +4130,7 @@ DESCRIPTION:3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20191026-kfc-uerdingen-fc-carl-zeiss-jena-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20191026
 DTEND;VALUE=DATE:20191027
 SUMMARY:JENA | 3. ლიგა | ტ13 | ✈️ | KFC Uerdingen 🇩🇪
@@ -3327,7 +4138,7 @@ DESCRIPTION:დაწყება: 14:00 (Europe/Madrid) · 3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20191026-kfc-uerdingen-fc-carl-zeiss-jena@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20191026T120000Z
 DTEND:20191026T134500Z
 SUMMARY:KFC Uerdingen 2-0 FC Carl Zeiss Jena
@@ -3335,7 +4146,7 @@ DESCRIPTION:3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20191103-fc-carl-zeiss-jena-hansa-rostock-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20191103
 DTEND;VALUE=DATE:20191104
 SUMMARY:JENA | 3. ლიგა | ტ14 | 🏟️ | Hansa Rostock 🇩🇪
@@ -3343,7 +4154,7 @@ DESCRIPTION:დაწყება: 14:00 (Europe/Madrid) · 3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20191103-fc-carl-zeiss-jena-hansa-rostock@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20191103T130000Z
 DTEND:20191103T144500Z
 SUMMARY:FC Carl Zeiss Jena 3-1 Hansa Rostock
@@ -3351,7 +4162,7 @@ DESCRIPTION:3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20191108-viktoria-koln-fc-carl-zeiss-jena-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20191108
 DTEND;VALUE=DATE:20191109
 SUMMARY:JENA | 3. ლიგა | ტ15 | ✈️ | Viktoria Köln 🇩🇪
@@ -3360,7 +4171,7 @@ DESCRIPTION:დაწყება: 19:00 (Europe/Madrid) · 3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20191108-viktoria-koln-fc-carl-zeiss-jena@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20191108T180000Z
 DTEND:20191108T194500Z
 SUMMARY:Viktoria Köln 2-2 FC Carl Zeiss Jena
@@ -3369,7 +4180,7 @@ LOCATION:Sportpark Höhenberg\, Höhenberg
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20191122-fc-carl-zeiss-jena-hallescher-fc-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20191122
 DTEND;VALUE=DATE:20191123
 SUMMARY:JENA | 3. ლიგა | ტ16 | 🏟️ | Hallescher FC 🇩🇪
@@ -3377,7 +4188,7 @@ DESCRIPTION:დაწყება: 19:00 (Europe/Madrid) · 3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20191122-fc-carl-zeiss-jena-hallescher-fc@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20191122T180000Z
 DTEND:20191122T194500Z
 SUMMARY:FC Carl Zeiss Jena 0-3 Hallescher FC
@@ -3386,7 +4197,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20191129-fc-bayern-munchen-ii-fc-carl-zeiss-jena-dia@sportc
  al
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20191129
 DTEND;VALUE=DATE:20191130
 SUMMARY:JENA | 3. ლიგა | ტ17 | ✈️ | FC Bayern München II 
@@ -3395,7 +4206,7 @@ DESCRIPTION:დაწყება: 19:00 (Europe/Madrid) · 3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20191129-fc-bayern-munchen-ii-fc-carl-zeiss-jena@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20191129T180000Z
 DTEND:20191129T194500Z
 SUMMARY:FC Bayern München II 2-3 FC Carl Zeiss Jena
@@ -3403,7 +4214,7 @@ DESCRIPTION:3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20191207-fc-carl-zeiss-jena-spvgg-unterhaching-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20191207
 DTEND;VALUE=DATE:20191208
 SUMMARY:JENA | 3. ლიგა | ტ18 | 🏟️ | SpVgg Unterhaching 🇩
@@ -3412,7 +4223,7 @@ DESCRIPTION:დაწყება: 14:00 (Europe/Madrid) · 3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20191207-fc-carl-zeiss-jena-spvgg-unterhaching@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20191207T130000Z
 DTEND:20191207T144500Z
 SUMMARY:FC Carl Zeiss Jena 0-3 SpVgg Unterhaching
@@ -3421,7 +4232,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20191215-sg-sonnenhof-gro-aspach-fc-carl-zeiss-jena-dia@spo
  rtcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20191215
 DTEND;VALUE=DATE:20191216
 SUMMARY:JENA | 3. ლიგა | ტ19 | ✈️ | SG Sonnenhof Großaspach 
@@ -3432,7 +4243,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20191215-sg-sonnenhof-gro-aspach-fc-carl-zeiss-jena@sportca
  l
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20191215T120000Z
 DTEND:20191215T134500Z
 SUMMARY:SG Sonnenhof Großaspach 1-2 FC Carl Zeiss Jena
@@ -3441,7 +4252,7 @@ LOCATION:WIRmachenDRUCK Arena\, Aspach
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20191222-fc-ingolstadt-fc-carl-zeiss-jena-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20191222
 DTEND;VALUE=DATE:20191223
 SUMMARY:JENA | 3. ლიგა | ტ20 | ✈️ | FC Ingolstadt 🇩🇪
@@ -3449,7 +4260,7 @@ DESCRIPTION:დაწყება: 14:00 (Europe/Madrid) · 3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20191222-fc-ingolstadt-fc-carl-zeiss-jena@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20191222T130000Z
 DTEND:20191222T144500Z
 SUMMARY:FC Ingolstadt 5-1 FC Carl Zeiss Jena
@@ -3457,7 +4268,7 @@ DESCRIPTION:3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20200125-fc-carl-zeiss-jena-preu-en-munster-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20200125
 DTEND;VALUE=DATE:20200126
 SUMMARY:JENA | 3. ლიგა | ტ21 | 🏟️ | Preußen Münster 🇩
@@ -3466,7 +4277,7 @@ DESCRIPTION:დაწყება: 14:00 (Europe/Madrid) · 3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20200125-fc-carl-zeiss-jena-preu-en-munster@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20200125T130000Z
 DTEND:20200125T144500Z
 SUMMARY:FC Carl Zeiss Jena 1-2 Preußen Münster
@@ -3475,7 +4286,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20200201-eintracht-braunschweig-fc-carl-zeiss-jena-dia@spor
  tcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20200201
 DTEND;VALUE=DATE:20200202
 SUMMARY:JENA | 3. ლიგა | ტ22 | ✈️ | Eintracht Braunschweig 
@@ -3484,7 +4295,7 @@ DESCRIPTION:დაწყება: 14:00 (Europe/Madrid) · 3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20200201-eintracht-braunschweig-fc-carl-zeiss-jena@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20200201T130000Z
 DTEND:20200201T144500Z
 SUMMARY:Eintracht Braunschweig 1-1 FC Carl Zeiss Jena
@@ -3492,7 +4303,7 @@ DESCRIPTION:3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20200210-fc-carl-zeiss-jena-fsv-zwickau-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20200210
 DTEND;VALUE=DATE:20200211
 SUMMARY:JENA | 3. ლიგა | ტ23 | 🏟️ | FSV Zwickau 🇩🇪
@@ -3500,7 +4311,7 @@ DESCRIPTION:დაწყება: 19:00 (Europe/Madrid) · 3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20200210-fc-carl-zeiss-jena-fsv-zwickau@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20200210T180000Z
 DTEND:20200210T194500Z
 SUMMARY:FC Carl Zeiss Jena 2-1 FSV Zwickau
@@ -3509,7 +4320,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20200216-sv-waldhof-mannheim-fc-carl-zeiss-jena-dia@sportca
  l
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20200216
 DTEND;VALUE=DATE:20200217
 SUMMARY:JENA | 3. ლიგა | ტ24 | ✈️ | SV Waldhof Mannheim 🇩
@@ -3519,7 +4330,7 @@ DESCRIPTION:დაწყება: 14:00 (Europe/Madrid) · 3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20200216-sv-waldhof-mannheim-fc-carl-zeiss-jena@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20200216T130000Z
 DTEND:20200216T144500Z
 SUMMARY:SV Waldhof Mannheim 1-1 FC Carl Zeiss Jena
@@ -3528,7 +4339,7 @@ LOCATION:Carl-Benz-Stadion\, Mannheim
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20200222-fc-carl-zeiss-jena-sv-meppen-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20200222
 DTEND;VALUE=DATE:20200223
 SUMMARY:JENA | 3. ლიგა | ტ25 | 🏟️ | SV Meppen 🇩🇪
@@ -3536,7 +4347,7 @@ DESCRIPTION:დაწყება: 14:00 (Europe/Madrid) · 3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20200222-fc-carl-zeiss-jena-sv-meppen@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20200222T130000Z
 DTEND:20200222T144500Z
 SUMMARY:FC Carl Zeiss Jena 0-2 SV Meppen
@@ -3544,7 +4355,7 @@ DESCRIPTION:3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20200229-1-fc-magdeburg-fc-carl-zeiss-jena-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20200229
 DTEND;VALUE=DATE:20200301
 SUMMARY:JENA | 3. ლიგა | ტ26 | ✈️ | 1.FC Magdeburg 🇩🇪
@@ -3552,7 +4363,7 @@ DESCRIPTION:დაწყება: 14:00 (Europe/Madrid) · 3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20200229-1-fc-magdeburg-fc-carl-zeiss-jena@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20200229T130000Z
 DTEND:20200229T144500Z
 SUMMARY:1.FC Magdeburg 6-2 FC Carl Zeiss Jena
@@ -3560,7 +4371,7 @@ DESCRIPTION:3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20200307-fc-carl-zeiss-jena-tsv-1860-munchen-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20200307
 DTEND;VALUE=DATE:20200308
 SUMMARY:JENA | 3. ლიგა | ტ27 | 🏟️ | TSV 1860 München 🇩
@@ -3569,7 +4380,7 @@ DESCRIPTION:დაწყება: 14:00 (Europe/Madrid) · 3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20200307-fc-carl-zeiss-jena-tsv-1860-munchen@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20200307T130000Z
 DTEND:20200307T144500Z
 SUMMARY:FC Carl Zeiss Jena 0-3 TSV 1860 München
@@ -3577,7 +4388,7 @@ DESCRIPTION:3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20200531-fc-carl-zeiss-jena-chemnitzer-fc-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20200531
 DTEND;VALUE=DATE:20200601
 SUMMARY:JENA | 3. ლიგა | ტ28 | 🏟️ | Chemnitzer FC 🇩🇪
@@ -3585,7 +4396,7 @@ DESCRIPTION:დაწყება: 17:00 (Europe/Madrid) · 3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20200531-fc-carl-zeiss-jena-chemnitzer-fc@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20200531T150000Z
 DTEND:20200531T164500Z
 SUMMARY:FC Carl Zeiss Jena 0-1 Chemnitzer FC
@@ -3593,7 +4404,7 @@ DESCRIPTION:3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20200603-msv-duisburg-fc-carl-zeiss-jena-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20200603
 DTEND;VALUE=DATE:20200604
 SUMMARY:JENA | 3. ლიგა | ტ29 | ✈️ | MSV Duisburg 🇩🇪
@@ -3602,7 +4413,7 @@ DESCRIPTION:დაწყება: 19:00 (Europe/Madrid) · 3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20200603-msv-duisburg-fc-carl-zeiss-jena@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20200603T170000Z
 DTEND:20200603T184500Z
 SUMMARY:MSV Duisburg 1-1 FC Carl Zeiss Jena
@@ -3612,7 +4423,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20200607-fc-carl-zeiss-jena-1-fc-kaiserslautern-dia@sportca
  l
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20200607
 DTEND;VALUE=DATE:20200608
 SUMMARY:JENA | 3. ლიგა | ტ30 | 🏟️ | 1. FC Kaiserslautern 
@@ -3621,7 +4432,7 @@ DESCRIPTION:დაწყება: 14:00 (Europe/Madrid) · 3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20200607-fc-carl-zeiss-jena-1-fc-kaiserslautern@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20200607T120000Z
 DTEND:20200607T134500Z
 SUMMARY:FC Carl Zeiss Jena 1-2 1. FC Kaiserslautern
@@ -3629,7 +4440,7 @@ DESCRIPTION:3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20200610-wurzburger-kickers-fc-carl-zeiss-jena-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20200610
 DTEND;VALUE=DATE:20200611
 SUMMARY:JENA | 3. ლიგა | ტ31 | ✈️ | Würzburger Kickers 🇩
@@ -3639,7 +4450,7 @@ DESCRIPTION:დაწყება: 19:00 (Europe/Madrid) · 3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20200610-wurzburger-kickers-fc-carl-zeiss-jena@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20200610T170000Z
 DTEND:20200610T184500Z
 SUMMARY:Würzburger Kickers 4-2 FC Carl Zeiss Jena
@@ -3648,7 +4459,7 @@ LOCATION:flyeralarm Arena\, Würzburg
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20200614-fc-carl-zeiss-jena-kfc-uerdingen-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20200614
 DTEND;VALUE=DATE:20200615
 SUMMARY:JENA | 3. ლიგა | ტ32 | 🏟️ | KFC Uerdingen 🇩🇪
@@ -3656,7 +4467,7 @@ DESCRIPTION:დაწყება: 13:00 (Europe/Madrid) · 3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20200614-fc-carl-zeiss-jena-kfc-uerdingen@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20200614T110000Z
 DTEND:20200614T124500Z
 SUMMARY:FC Carl Zeiss Jena 0-0 KFC Uerdingen
@@ -3664,7 +4475,7 @@ DESCRIPTION:3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20200617-hansa-rostock-fc-carl-zeiss-jena-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20200617
 DTEND;VALUE=DATE:20200618
 SUMMARY:JENA | 3. ლიგა | ტ33 | ✈️ | Hansa Rostock 🇩🇪
@@ -3673,7 +4484,7 @@ DESCRIPTION:დაწყება: 20:30 (Europe/Madrid) · 3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20200617-hansa-rostock-fc-carl-zeiss-jena@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20200617T183000Z
 DTEND:20200617T201500Z
 SUMMARY:Hansa Rostock 4-0 FC Carl Zeiss Jena
@@ -3682,7 +4493,7 @@ LOCATION:DKB-Arena\, Rostock
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20200620-fc-carl-zeiss-jena-viktoria-koln-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20200620
 DTEND;VALUE=DATE:20200621
 SUMMARY:JENA | 3. ლიგა | ტ34 | 🏟️ | Viktoria Köln 🇩🇪
@@ -3690,7 +4501,7 @@ DESCRIPTION:დაწყება: 14:00 (Europe/Madrid) · 3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20200620-fc-carl-zeiss-jena-viktoria-koln@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20200620T120000Z
 DTEND:20200620T134500Z
 SUMMARY:FC Carl Zeiss Jena 2-3 Viktoria Köln
@@ -3698,7 +4509,7 @@ DESCRIPTION:3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20200624-hallescher-fc-fc-carl-zeiss-jena-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20200624
 DTEND;VALUE=DATE:20200625
 SUMMARY:JENA | 3. ლიგა | ტ35 | ✈️ | Hallescher FC 🇩🇪
@@ -3706,7 +4517,7 @@ DESCRIPTION:დაწყება: 19:00 (Europe/Madrid) · 3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20200624-hallescher-fc-fc-carl-zeiss-jena@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20200624T170000Z
 DTEND:20200624T184500Z
 SUMMARY:Hallescher FC 5-3 FC Carl Zeiss Jena
@@ -3715,7 +4526,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20200626-fc-carl-zeiss-jena-fc-bayern-munchen-ii-dia@sportc
  al
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20200626
 DTEND;VALUE=DATE:20200627
 SUMMARY:JENA | 3. ლიგა | ტ36 | 🏟️ | FC Bayern München II 
@@ -3724,7 +4535,7 @@ DESCRIPTION:დაწყება: 14:00 (Europe/Madrid) · 3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20200626-fc-carl-zeiss-jena-fc-bayern-munchen-ii@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20200626T120000Z
 DTEND:20200626T134500Z
 SUMMARY:FC Carl Zeiss Jena 1-2 FC Bayern München II
@@ -3732,7 +4543,7 @@ DESCRIPTION:3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20200701-spvgg-unterhaching-fc-carl-zeiss-jena-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20200701
 DTEND;VALUE=DATE:20200702
 SUMMARY:JENA | 3. ლიგა | ტ37 | ✈️ | SpVgg Unterhaching 🇩
@@ -3741,7 +4552,7 @@ DESCRIPTION:დაწყება: 19:00 (Europe/Madrid) · 3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20200701-spvgg-unterhaching-fc-carl-zeiss-jena@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20200701T170000Z
 DTEND:20200701T184500Z
 SUMMARY:SpVgg Unterhaching 2-2 FC Carl Zeiss Jena
@@ -3750,7 +4561,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20200704-fc-carl-zeiss-jena-sg-sonnenhof-gro-aspach-dia@spo
  rtcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20200704
 DTEND;VALUE=DATE:20200705
 SUMMARY:JENA | 3. ლიგა | ტ38 | 🏟️ | SG Sonnenhof Großaspach
@@ -3760,7 +4571,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga3-20200704-fc-carl-zeiss-jena-sg-sonnenhof-gro-aspach@sportca
  l
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20200704T120000Z
 DTEND:20200704T134500Z
 SUMMARY:FC Carl Zeiss Jena 1-0 SG Sonnenhof Großaspach
@@ -3768,7 +4579,7 @@ DESCRIPTION:3. ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:dfbpokal-20200912-carl-zeiss-jena-sv-werder-bremen-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20200912
 DTEND;VALUE=DATE:20200913
 SUMMARY:CARL ZEISS JENA | დფბ-პოკალი | Პირველ
@@ -3778,7 +4589,7 @@ DESCRIPTION:დაწყება: 20:45 (Europe/Madrid) · დფბ-პ
 END:VEVENT
 BEGIN:VEVENT
 UID:dfbpokal-20200912-carl-zeiss-jena-sv-werder-bremen@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20200912T184500Z
 DTEND:20200912T203000Z
 SUMMARY:Carl Zeiss Jena 0-2 Werder Bremen
@@ -3787,7 +4598,7 @@ LOCATION:Ernst-Abbe-Sportfeld\, Jena
 END:VEVENT
 BEGIN:VEVENT
 UID:dfbpokal-20210808-carl-zeiss-jena-1-fc-koln-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20210808
 DTEND;VALUE=DATE:20210809
 SUMMARY:CARL ZEISS JENA | დფბ-პოკალი | Პირველ
@@ -3797,7 +4608,7 @@ DESCRIPTION:დაწყება: 15:30 (Europe/Madrid) · დფბ-პ
 END:VEVENT
 BEGIN:VEVENT
 UID:dfbpokal-20210808-carl-zeiss-jena-1-fc-koln@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20210808T133000Z
 DTEND:20210808T151500Z
 SUMMARY:Carl Zeiss Jena 1-1 1. FC Köln
@@ -3807,7 +4618,7 @@ LOCATION:Ernst-Abbe-Sportfeld\, Jena
 END:VEVENT
 BEGIN:VEVENT
 UID:dfbpokal-20220730-carl-zeiss-jena-vfl-wolfsburg-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20220730
 DTEND;VALUE=DATE:20220731
 SUMMARY:CARL ZEISS JENA | დფბ-პოკალი | Პირველ
@@ -3817,7 +4628,7 @@ DESCRIPTION:დაწყება: 18:01 (Europe/Madrid) · დფბ-პ
 END:VEVENT
 BEGIN:VEVENT
 UID:dfbpokal-20220730-carl-zeiss-jena-vfl-wolfsburg@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20220730T160100Z
 DTEND:20220730T174600Z
 SUMMARY:Carl Zeiss Jena 0-1 VfL Wolfsburg
@@ -3826,7 +4637,7 @@ LOCATION:Ernst-Abbe-Sportfeld\, Jena
 END:VEVENT
 BEGIN:VEVENT
 UID:dfbpokal-20230812-carl-zeiss-jena-hertha-bsc-dfb-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20230812
 DTEND;VALUE=DATE:20230813
 SUMMARY:CARL ZEISS JENA | დფბ-პოკალი | Პირველ
@@ -3836,7 +4647,7 @@ DESCRIPTION:დაწყება: 13:00 (Europe/Madrid) · დფბ-პ
 END:VEVENT
 BEGIN:VEVENT
 UID:dfbpokal-20230812-carl-zeiss-jena-hertha-bsc-dfb@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20230812T110000Z
 DTEND:20230812T124500Z
 SUMMARY:Carl Zeiss Jena 0-5 Hertha BSC
@@ -3845,7 +4656,7 @@ LOCATION:Ernst-Abbe-Sportfeld\, Jena
 END:VEVENT
 BEGIN:VEVENT
 UID:dfbpokal-20240828-carl-zeiss-jena-bayer-leverkusen-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20240828
 DTEND;VALUE=DATE:20240829
 SUMMARY:CARL ZEISS JENA | დფბ-პოკალი | Პირველ
@@ -3855,7 +4666,7 @@ DESCRIPTION:დაწყება: 18:00 (Europe/Madrid) · დფბ-პ
 END:VEVENT
 BEGIN:VEVENT
 UID:dfbpokal-20240828-carl-zeiss-jena-bayer-leverkusen@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20240828T160000Z
 DTEND:20240828T174500Z
 SUMMARY:Carl Zeiss Jena 0-1 Bayer Leverkusen
@@ -3865,7 +4676,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:regionalliga-nordost-20260725-fc-carl-zeiss-jena-fsv-zwickau-dia@sportc
  al
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260725
 DTEND;VALUE=DATE:20260726
 SUMMARY:JENA | რეგიონალლიგა ნორდოსტ
@@ -3876,7 +4687,7 @@ DESCRIPTION:დაწყება: 14:00 (Europe/Madrid) · რეგიო
 END:VEVENT
 BEGIN:VEVENT
 UID:regionalliga-nordost-20260725-fc-carl-zeiss-jena-fsv-zwickau@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20260725T120000Z
 DTEND:20260725T134500Z
 SUMMARY:FC Carl Zeiss Jena 1-2 FSV Zwickau
@@ -3886,7 +4697,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:regionalliga-nordost-20260731-sv-babelsberg-03-fc-carl-zeiss-jena-dia@s
  portcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260731
 DTEND;VALUE=DATE:20260801
 SUMMARY:JENA | რეგიონალლიგა ნორდოსტ
@@ -3898,7 +4709,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:regionalliga-nordost-20260731-sv-babelsberg-03-fc-carl-zeiss-jena@sport
  cal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20260731T170000Z
 DTEND:20260731T184500Z
 SUMMARY:SV Babelsberg 03 0-1 FC Carl Zeiss Jena
@@ -3908,7 +4719,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:regionalliga-nordost-20260804-fc-carl-zeiss-jena-rsv-eintracht-1949-dia
  @sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260804
 DTEND;VALUE=DATE:20260805
 SUMMARY:JENA | რეგიონალლიგა ნორდოსტ
@@ -3920,7 +4731,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:regionalliga-nordost-20260804-fc-carl-zeiss-jena-rsv-eintracht-1949@spo
  rtcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20260804T120000Z
 DTEND:20260804T134500Z
 SUMMARY:FC Carl Zeiss Jena 4-0 RSV Eintracht 1949
@@ -3930,7 +4741,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:regionalliga-nordost-20260809-fc-carl-zeiss-jena-rot-wei-erfurt-dia@spo
  rtcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260809
 DTEND;VALUE=DATE:20260810
 SUMMARY:JENA | რეგიონალლიგა ნორდოსტ
@@ -3942,7 +4753,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:regionalliga-nordost-20260809-fc-carl-zeiss-jena-rot-wei-erfurt@sportca
  l
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20260809T120000Z
 DTEND:20260809T134500Z
 SUMMARY:FC Carl Zeiss Jena 1-2 Rot-Weiß Erfurt
@@ -3952,7 +4763,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:regionalliga-nordost-20260814-bsg-chemie-leipzig-fc-carl-zeiss-jena-dia
  @sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260814
 DTEND;VALUE=DATE:20260815
 SUMMARY:JENA | რეგიონალლიგა ნორდოსტ
@@ -3964,7 +4775,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:regionalliga-nordost-20260814-bsg-chemie-leipzig-fc-carl-zeiss-jena@spo
  rtcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20260814T170000Z
 DTEND:20260814T184500Z
 SUMMARY:BSG Chemie Leipzig 0-1 FC Carl Zeiss Jena
@@ -3974,7 +4785,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:regionalliga-nordost-20260828-chemnitzer-fc-fc-carl-zeiss-jena-dia@spor
  tcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260828
 DTEND;VALUE=DATE:20260829
 SUMMARY:JENA | რეგიონალლიგა ნორდოსტ
@@ -3985,7 +4796,7 @@ DESCRIPTION:დაწყება: 19:00 (Europe/Madrid) · რეგიო
 END:VEVENT
 BEGIN:VEVENT
 UID:regionalliga-nordost-20260828-chemnitzer-fc-fc-carl-zeiss-jena@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20260828T170000Z
 DTEND:20260828T184500Z
 SUMMARY:Chemnitzer FC 1-1 FC Carl Zeiss Jena
@@ -3995,7 +4806,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:regionalliga-nordost-20260902-fc-carl-zeiss-jena-vsg-altglienicke-berli
  n-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260902
 DTEND;VALUE=DATE:20260903
 SUMMARY:JENA | რეგიონალლიგა ნორდოსტ
@@ -4007,7 +4818,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:regionalliga-nordost-20260902-fc-carl-zeiss-jena-vsg-altglienicke-berli
  n@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20260902T170000Z
 DTEND:20260902T184500Z
 SUMMARY:FC Carl Zeiss Jena 1-0 VSG Altglienicke Berlin
@@ -4017,7 +4828,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:regionalliga-nordost-20260912-fc-carl-zeiss-jena-hertha-bsc-ii-dia@spor
  tcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260912
 DTEND;VALUE=DATE:20260913
 SUMMARY:JENA | რეგიონალლიგა ნორდოსტ
@@ -4028,7 +4839,7 @@ DESCRIPTION:დაწყება: 14:00 (Europe/Madrid) · რეგიო
 END:VEVENT
 BEGIN:VEVENT
 UID:regionalliga-nordost-20260912-fc-carl-zeiss-jena-hertha-bsc-ii@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20260912T120000Z
 DTEND:20260912T134500Z
 SUMMARY:FC Carl Zeiss Jena 3-0 Hertha BSC II
@@ -4038,7 +4849,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:regionalliga-nordost-20260915-hallescher-fc-fc-carl-zeiss-jena-dia@spor
  tcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260915
 DTEND;VALUE=DATE:20260916
 SUMMARY:JENA | რეგიონალლიგა ნორდოსტ
@@ -4049,7 +4860,7 @@ DESCRIPTION:დაწყება: 19:00 (Europe/Madrid) · რეგიო
 END:VEVENT
 BEGIN:VEVENT
 UID:regionalliga-nordost-20260915-hallescher-fc-fc-carl-zeiss-jena@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20260915T170000Z
 DTEND:20260915T184500Z
 SUMMARY:Hallescher FC 2-0 FC Carl Zeiss Jena
@@ -4059,7 +4870,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:regionalliga-nordost-20260920-fc-carl-zeiss-jena-1-fc-lok-leipzig-dia@s
  portcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20260921
 SUMMARY:JENA | რეგიონალლიგა ნორდოსტ
@@ -4071,7 +4882,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:regionalliga-nordost-20260920-fc-carl-zeiss-jena-1-fc-lok-leipzig@sport
  cal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20260920T120000Z
 DTEND:20260920T134500Z
 SUMMARY:FC Carl Zeiss Jena 1-2 1.FC Lok Leipzig
@@ -4081,7 +4892,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:regionalliga-nordost-20260925-tasmania-berlin-fc-carl-zeiss-jena-dia@sp
  ortcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260925
 DTEND;VALUE=DATE:20260926
 SUMMARY:JENA | რეგიონალლიგა ნორდოსტ
@@ -4093,7 +4904,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:regionalliga-nordost-20260925-tasmania-berlin-fc-carl-zeiss-jena@sportc
  al
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20260925T170000Z
 DTEND:20260925T184500Z
 SUMMARY:Tasmania Berlin 1-5 FC Carl Zeiss Jena
@@ -4103,7 +4914,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:regionalliga-nordost-20261010-fc-carl-zeiss-jena-1-fc-magdeburg-ii-dia@
  sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20261010
 DTEND;VALUE=DATE:20261011
 SUMMARY:JENA | რეგიონალლიგა ნორდოსტ
@@ -4115,7 +4926,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:regionalliga-nordost-20261010-fc-carl-zeiss-jena-1-fc-magdeburg-ii@spor
  tcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20261010T120000Z
 DTEND:20261010T134500Z
 SUMMARY:FC Carl Zeiss Jena 2-1 1.FC Magdeburg II
@@ -4125,7 +4936,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:regionalliga-nordost-20261017-fsv-63-luckenwalde-fc-carl-zeiss-jena-dia
  @sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20261017
 DTEND;VALUE=DATE:20261018
 SUMMARY:JENA | რეგიონალლიგა ნორდოსტ
@@ -4137,7 +4948,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:regionalliga-nordost-20261017-fsv-63-luckenwalde-fc-carl-zeiss-jena@spo
  rtcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20261017T120000Z
 DTEND:20261017T134500Z
 SUMMARY:FSV 63 Luckenwalde 1-2 FC Carl Zeiss Jena
@@ -4147,7 +4958,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:regionalliga-nordost-20261023-fc-carl-zeiss-jena-bfc-dynamo-dia@sportca
  l
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20261023
 DTEND;VALUE=DATE:20261024
 SUMMARY:JENA | რეგიონალლიგა ნორდოსტ
@@ -4158,7 +4969,7 @@ DESCRIPTION:დაწყება: 19:00 (Europe/Madrid) · რეგიო
 END:VEVENT
 BEGIN:VEVENT
 UID:regionalliga-nordost-20261023-fc-carl-zeiss-jena-bfc-dynamo@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20261023T170000Z
 DTEND:20261023T184500Z
 SUMMARY:FC Carl Zeiss Jena 0-0 BFC Dynamo
@@ -4168,7 +4979,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:regionalliga-nordost-20261031-erzgebirge-aue-fc-carl-zeiss-jena-dia@spo
  rtcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20261031
 DTEND;VALUE=DATE:20261101
 SUMMARY:JENA | რეგიონალლიგა ნორდოსტ
@@ -4180,7 +4991,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:regionalliga-nordost-20261031-erzgebirge-aue-fc-carl-zeiss-jena@sportca
  l
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20261031T133000Z
 DTEND:20261031T151500Z
 SUMMARY:Erzgebirge Aue 1-0 FC Carl Zeiss Jena
@@ -4190,7 +5001,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:regionalliga-nordost-20261107-fc-carl-zeiss-jena-bfc-preussen-dia@sport
  cal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20261107
 DTEND;VALUE=DATE:20261108
 SUMMARY:JENA | რეგიონალლიგა ნორდოსტ
@@ -4201,7 +5012,7 @@ DESCRIPTION:დაწყება: 13:00 (Europe/Madrid) · რეგიო
 END:VEVENT
 BEGIN:VEVENT
 UID:regionalliga-nordost-20261107-fc-carl-zeiss-jena-bfc-preussen@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20261107T120000Z
 DTEND:20261107T134500Z
 SUMMARY:FC Carl Zeiss Jena 1-1 BFC Preussen
@@ -4211,7 +5022,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:regionalliga-nordost-20261121-greifswalder-fc-fc-carl-zeiss-jena-dia@sp
  ortcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20261121
 DTEND;VALUE=DATE:20261122
 SUMMARY:JENA | რეგიონალლიგა ნორდოსტ
@@ -4223,7 +5034,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:regionalliga-nordost-20261121-greifswalder-fc-fc-carl-zeiss-jena@sportc
  al
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20261121T120000Z
 DTEND:20261121T134500Z
 SUMMARY:Greifswalder FC 3-1 FC Carl Zeiss Jena
@@ -4233,7 +5044,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:regionalliga-nordost-20270213-rot-wei-erfurt-fc-carl-zeiss-jena-dia@spo
  rtcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 SUMMARY:JENA | რეგიონალლიგა ნორდოსტ
@@ -4245,7 +5056,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:regionalliga-nordost-20270213-rot-wei-erfurt-fc-carl-zeiss-jena@sportca
  l
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20270213T120000Z
 DTEND:20270213T134500Z
 SUMMARY:Rot-Weiß Erfurt - FC Carl Zeiss Jena
@@ -4255,7 +5066,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:regionalliga-nordost-20270220-fc-carl-zeiss-jena-bsg-chemie-leipzig-dia
  @sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:JENA | რეგიონალლიგა ნორდოსტ
@@ -4267,7 +5078,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:regionalliga-nordost-20270220-fc-carl-zeiss-jena-bsg-chemie-leipzig@spo
  rtcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20270220T120000Z
 DTEND:20270220T134500Z
 SUMMARY:FC Carl Zeiss Jena - BSG Chemie Leipzig
@@ -4277,7 +5088,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:regionalliga-nordost-20270227-vsg-altglienicke-berlin-fc-carl-zeiss-jen
  a-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:JENA | რეგიონალლიგა ნორდოსტ
@@ -4289,7 +5100,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:regionalliga-nordost-20270227-vsg-altglienicke-berlin-fc-carl-zeiss-jen
  a@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20270227T120000Z
 DTEND:20270227T134500Z
 SUMMARY:VSG Altglienicke Berlin - FC Carl Zeiss Jena
@@ -4299,7 +5110,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:regionalliga-nordost-20270306-fc-carl-zeiss-jena-chemnitzer-fc-dia@spor
  tcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20270307
 SUMMARY:JENA | რეგიონალლიგა ნორდოსტ
@@ -4310,7 +5121,7 @@ DESCRIPTION:დაწყება: 13:00 (Europe/Madrid) · რეგიო
 END:VEVENT
 BEGIN:VEVENT
 UID:regionalliga-nordost-20270306-fc-carl-zeiss-jena-chemnitzer-fc@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20270306T120000Z
 DTEND:20270306T134500Z
 SUMMARY:FC Carl Zeiss Jena - Chemnitzer FC
@@ -4320,7 +5131,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:regionalliga-nordost-20270313-hertha-bsc-ii-fc-carl-zeiss-jena-dia@spor
  tcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
 SUMMARY:JENA | რეგიონალლიგა ნორდოსტ
@@ -4331,7 +5142,7 @@ DESCRIPTION:დაწყება: 13:00 (Europe/Madrid) · რეგიო
 END:VEVENT
 BEGIN:VEVENT
 UID:regionalliga-nordost-20270313-hertha-bsc-ii-fc-carl-zeiss-jena@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20270313T120000Z
 DTEND:20270313T134500Z
 SUMMARY:Hertha BSC II - FC Carl Zeiss Jena
@@ -4341,7 +5152,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:regionalliga-nordost-20270320-fc-carl-zeiss-jena-hallescher-fc-dia@spor
  tcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 SUMMARY:JENA | რეგიონალლიგა ნორდოსტ
@@ -4352,7 +5163,7 @@ DESCRIPTION:დაწყება: 13:00 (Europe/Madrid) · რეგიო
 END:VEVENT
 BEGIN:VEVENT
 UID:regionalliga-nordost-20270320-fc-carl-zeiss-jena-hallescher-fc@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20270320T120000Z
 DTEND:20270320T134500Z
 SUMMARY:FC Carl Zeiss Jena - Hallescher FC
@@ -4362,7 +5173,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:regionalliga-nordost-20270403-1-fc-lok-leipzig-fc-carl-zeiss-jena-dia@s
  portcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270403
 DTEND;VALUE=DATE:20270404
 SUMMARY:JENA | რეგიონალლიგა ნორდოსტ
@@ -4374,7 +5185,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:regionalliga-nordost-20270403-1-fc-lok-leipzig-fc-carl-zeiss-jena@sport
  cal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20270403T110000Z
 DTEND:20270403T124500Z
 SUMMARY:1.FC Lok Leipzig - FC Carl Zeiss Jena
@@ -4384,7 +5195,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:regionalliga-nordost-20270406-fc-carl-zeiss-jena-tasmania-berlin-dia@sp
  ortcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270406
 DTEND;VALUE=DATE:20270407
 SUMMARY:JENA | რეგიონალლიგა ნორდოსტ
@@ -4396,7 +5207,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:regionalliga-nordost-20270406-fc-carl-zeiss-jena-tasmania-berlin@sportc
  al
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20270406T170000Z
 DTEND:20270406T184500Z
 SUMMARY:FC Carl Zeiss Jena - Tasmania Berlin
@@ -4406,7 +5217,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:regionalliga-nordost-20270410-1-fc-magdeburg-ii-fc-carl-zeiss-jena-dia@
  sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
 SUMMARY:JENA | რეგიონალლიგა ნორდოსტ
@@ -4418,7 +5229,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:regionalliga-nordost-20270410-1-fc-magdeburg-ii-fc-carl-zeiss-jena@spor
  tcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20270410T110000Z
 DTEND:20270410T124500Z
 SUMMARY:1.FC Magdeburg II - FC Carl Zeiss Jena
@@ -4428,7 +5239,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:regionalliga-nordost-20270417-fc-carl-zeiss-jena-fsv-63-luckenwalde-dia
  @sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270418
 SUMMARY:JENA | რეგიონალლიგა ნორდოსტ
@@ -4440,7 +5251,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:regionalliga-nordost-20270417-fc-carl-zeiss-jena-fsv-63-luckenwalde@spo
  rtcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20270417T110000Z
 DTEND:20270417T124500Z
 SUMMARY:FC Carl Zeiss Jena - FSV 63 Luckenwalde
@@ -4450,7 +5261,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:regionalliga-nordost-20270424-bfc-dynamo-fc-carl-zeiss-jena-dia@sportca
  l
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270425
 SUMMARY:JENA | რეგიონალლიგა ნორდოსტ
@@ -4461,7 +5272,7 @@ DESCRIPTION:დაწყება: 13:00 (Europe/Madrid) · რეგიო
 END:VEVENT
 BEGIN:VEVENT
 UID:regionalliga-nordost-20270424-bfc-dynamo-fc-carl-zeiss-jena@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20270424T110000Z
 DTEND:20270424T124500Z
 SUMMARY:BFC Dynamo - FC Carl Zeiss Jena
@@ -4471,7 +5282,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:regionalliga-nordost-20270508-fc-carl-zeiss-jena-erzgebirge-aue-dia@spo
  rtcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270508
 DTEND;VALUE=DATE:20270509
 SUMMARY:JENA | რეგიონალლიგა ნორდოსტ
@@ -4483,7 +5294,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:regionalliga-nordost-20270508-fc-carl-zeiss-jena-erzgebirge-aue@sportca
  l
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20270508T110000Z
 DTEND:20270508T124500Z
 SUMMARY:FC Carl Zeiss Jena - Erzgebirge Aue
@@ -4493,7 +5304,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:regionalliga-nordost-20270515-bfc-preussen-fc-carl-zeiss-jena-dia@sport
  cal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270515
 DTEND;VALUE=DATE:20270516
 SUMMARY:JENA | რეგიონალლიგა ნორდოსტ
@@ -4504,7 +5315,7 @@ DESCRIPTION:დაწყება: 13:00 (Europe/Madrid) · რეგიო
 END:VEVENT
 BEGIN:VEVENT
 UID:regionalliga-nordost-20270515-bfc-preussen-fc-carl-zeiss-jena@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20270515T110000Z
 DTEND:20270515T124500Z
 SUMMARY:BFC Preussen - FC Carl Zeiss Jena
@@ -4514,7 +5325,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:regionalliga-nordost-20270522-fc-carl-zeiss-jena-greifswalder-fc-dia@sp
  ortcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270522
 DTEND;VALUE=DATE:20270523
 SUMMARY:JENA | რეგიონალლიგა ნორდოსტ
@@ -4526,7 +5337,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:regionalliga-nordost-20270522-fc-carl-zeiss-jena-greifswalder-fc@sportc
  al
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20270522T110000Z
 DTEND:20270522T124500Z
 SUMMARY:FC Carl Zeiss Jena - Greifswalder FC

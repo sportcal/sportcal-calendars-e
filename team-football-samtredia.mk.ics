@@ -4,12 +4,50 @@ PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:FC Samtredia · Totes les competicions
-X-WR-CALDESC:Totes les competicions: Erovnuli Liga\, Georgian Cup\, Georgia
- n Super Cup.
-X-SPORTCAL-COMBINED:erovnulilige,georgiancup,georgiansupercup
+X-WR-CALDESC:Totes les competicions: Erovnuli Liga\, Europa League\, Georgi
+ an Cup\, Georgian Super Cup.
+X-SPORTCAL-COMBINED:erovnulilige,europa,georgiancup,georgiansupercup
+BEGIN:VEVENT
+UID:europa-19950808-vardar-samtredia-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19950808
+DTEND;VALUE=DATE:19950809
+SUMMARY:SAMTREDIA | Лига Европа | Прелиминарно кол
+ о | ✈️ | Vardar
+DESCRIPTION:Почеток: 20:00 (Europe/Madrid) · Лига Европа 
+ на УЕФА\nСтадион: Stadion Gradski Park\, Skopje
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19950808-vardar-samtredia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19950808T180000Z
+DTEND:19950808T194500Z
+SUMMARY:Vardar 1-0 Samtredia
+DESCRIPTION:Лига Европа на УЕФА
+LOCATION:Stadion Gradski Park\, Skopje
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19950822-samtredia-vardar-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19950822
+DTEND;VALUE=DATE:19950823
+SUMMARY:SAMTREDIA | Лига Европа | Прелиминарно кол
+ о | 🏟️ | Vardar
+DESCRIPTION:Почеток: 15:00 (Europe/Madrid) · Лига Европа 
+ на УЕФА\nСтадион: Central Stadium\, Batumi
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19950822-samtredia-vardar@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19950822T130000Z
+DTEND:19950822T144500Z
+SUMMARY:Samtredia 0-2 Vardar
+DESCRIPTION:Лига Европа на УЕФА
+LOCATION:Central Stadium\, Batumi
+END:VEVENT
 BEGIN:VEVENT
 UID:georgiancup-20150818-fc-samtredia-matchakhela-khelvachauri-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20150818
 DTEND;VALUE=DATE:20150819
 SUMMARY:FC SAMTREDIA | Куп Грузија | First legs | 🏟️ | Match
@@ -19,7 +57,7 @@ DESCRIPTION:Куп Грузија\nСтадион: Erosi Manjgaladze Stadiu
 END:VEVENT
 BEGIN:VEVENT
 UID:georgiancup-20150818-fc-samtredia-matchakhela-khelvachauri@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20150818
 DTEND;VALUE=DATE:20150819
 SUMMARY:FC Samtredia 2-0 Matchakhela Khelvachauri
@@ -28,7 +66,7 @@ LOCATION:Erosi Manjgaladze Stadium\, Samtredia
 END:VEVENT
 BEGIN:VEVENT
 UID:georgiancup-20150826-matchakhela-khelvachauri-fc-samtredia-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20150826
 DTEND;VALUE=DATE:20150827
 SUMMARY:FC SAMTREDIA | Куп Грузија | Second legs | ✈️ | Match
@@ -38,7 +76,7 @@ DESCRIPTION:Куп Грузија\nСтадион: Tsentraluri Stadioni\, K
 END:VEVENT
 BEGIN:VEVENT
 UID:georgiancup-20150826-matchakhela-khelvachauri-fc-samtredia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20150826
 DTEND;VALUE=DATE:20150827
 SUMMARY:Matchakhela Khelvachauri 0-3 FC Samtredia
@@ -47,7 +85,7 @@ LOCATION:Tsentraluri Stadioni\, Khelvachauri
 END:VEVENT
 BEGIN:VEVENT
 UID:georgiancup-20150916-fc-samtredia-liakhvi-achabeti-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20150916
 DTEND;VALUE=DATE:20150917
 SUMMARY:FC SAMTREDIA | Куп Грузија | First legs | 🏟️ | Liakh
@@ -57,7 +95,7 @@ DESCRIPTION:Куп Грузија\nСтадион: Erosi Manjgaladze Stadiu
 END:VEVENT
 BEGIN:VEVENT
 UID:georgiancup-20150916-fc-samtredia-liakhvi-achabeti@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20150916
 DTEND;VALUE=DATE:20150917
 SUMMARY:FC Samtredia 3-0 Liakhvi Achabeti
@@ -66,7 +104,7 @@ LOCATION:Erosi Manjgaladze Stadium\, Samtredia
 END:VEVENT
 BEGIN:VEVENT
 UID:georgiancup-20151027-liakhvi-achabeti-fc-samtredia-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20151027
 DTEND;VALUE=DATE:20151028
 SUMMARY:FC SAMTREDIA | Куп Грузија | Second legs | ✈️ | Liakh
@@ -76,7 +114,7 @@ DESCRIPTION:Куп Грузија\nСтадион: Tengiz Burjanadze Stadiu
 END:VEVENT
 BEGIN:VEVENT
 UID:georgiancup-20151027-liakhvi-achabeti-fc-samtredia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20151027
 DTEND;VALUE=DATE:20151028
 SUMMARY:Liakhvi Achabeti 1-4 FC Samtredia
@@ -85,7 +123,7 @@ LOCATION:Tengiz Burjanadze Stadium\, Gori
 END:VEVENT
 BEGIN:VEVENT
 UID:georgiancup-20151202-fc-samtredia-sioni-bolnisi-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20151202
 DTEND;VALUE=DATE:20151203
 SUMMARY:FC SAMTREDIA | Куп Грузија | First legs | 🏟️ | Sioni
@@ -95,7 +133,7 @@ DESCRIPTION:Куп Грузија\nСтадион: Erosi Manjgaladze Stadiu
 END:VEVENT
 BEGIN:VEVENT
 UID:georgiancup-20151202-fc-samtredia-sioni-bolnisi@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20151202
 DTEND;VALUE=DATE:20151203
 SUMMARY:FC Samtredia 0-0 Sioni Bolnisi
@@ -104,7 +142,7 @@ LOCATION:Erosi Manjgaladze Stadium\, Samtredia
 END:VEVENT
 BEGIN:VEVENT
 UID:georgiancup-20151216-sioni-bolnisi-fc-samtredia-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20151216
 DTEND;VALUE=DATE:20151217
 SUMMARY:FC SAMTREDIA | Куп Грузија | Second legs | ✈️ | Sioni
@@ -114,7 +152,7 @@ DESCRIPTION:Куп Грузија\nСтадион: Tamaz Stepania Stadium\,
 END:VEVENT
 BEGIN:VEVENT
 UID:georgiancup-20151216-sioni-bolnisi-fc-samtredia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20151216
 DTEND;VALUE=DATE:20151217
 SUMMARY:Sioni Bolnisi 0-0 FC Samtredia
@@ -123,7 +161,7 @@ LOCATION:Tamaz Stepania Stadium\, Bolnisi
 END:VEVENT
 BEGIN:VEVENT
 UID:georgiansupercup-20170226-samtredia-torpedo-kutaisi-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20170226
 DTEND;VALUE=DATE:20170227
 SUMMARY:SAMTREDIA | Суперкуп Грузија | Match details | 🏟
@@ -133,7 +171,7 @@ DESCRIPTION:Почеток: 11:00 (Europe/Madrid) · Суперкуп Гр
 END:VEVENT
 BEGIN:VEVENT
 UID:georgiansupercup-20170226-samtredia-torpedo-kutaisi@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20170226T100000Z
 DTEND:20170226T114500Z
 SUMMARY:Samtredia 2-1 Torpedo Kutaisi
@@ -142,7 +180,7 @@ LOCATION:Murtaz Khurtsilava Stadium\, Martvili
 END:VEVENT
 BEGIN:VEVENT
 UID:erovnulilige-20261208-samtredia-spaeri-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:SAMTREDIA | Erovnuli Liga | К37 | 🏟️ | Spaeri 🇬🇪
@@ -150,7 +188,7 @@ DESCRIPTION:Erovnuli Liga\nСтадион: Erosi Manjgaladze Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:erovnulilige-20261208-samtredia-spaeri@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:Samtredia 2-3 Spaeri

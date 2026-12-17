@@ -5,12 +5,88 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Viking FK · Totes les competicions
 X-WR-CALDESC:Totes les competicions: Champions\, Cup Winners' Cup\, 1. divi
- sjon\, Eliteserien\, Norwegian Cup.
-X-SPORTCAL-COMBINED:champions,cupwinnerscup,divisjon1no,eliteserienno,norwe
- giancup
+ sjon\, Eliteserien\, Europa League\, Norwegian Cup.
+X-SPORTCAL-COMBINED:champions,cupwinnerscup,divisjon1no,eliteserienno,europ
+ a,norwegiancup
+BEGIN:VEVENT
+UID:europa-19720913-viking-ibv-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19720913
+DTEND;VALUE=DATE:19720914
+SUMMARY:VIKING | Եվրոպա լիգա | Առաջին փուլ | 🏟️ | 
+ ÍBV
+DESCRIPTION:ՈւԵՖԱ-ի Եվրոպա լիգա\nՄարզադաշտ: Stavan
+ ger Stadion\, Stavanger
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19720913-viking-ibv@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19720913
+DTEND;VALUE=DATE:19720914
+SUMMARY:Viking 1-0 ÍBV
+DESCRIPTION:ՈւԵՖԱ-ի Եվրոպա լիգա
+LOCATION:Stavanger Stadion\, Stavanger
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19720927-ibv-viking-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19720927
+DTEND;VALUE=DATE:19720928
+SUMMARY:VIKING | Եվրոպա լիգա | Առաջին փուլ | ✈️ | 
+ ÍBV
+DESCRIPTION:ՈւԵՖԱ-ի Եվրոպա լիգա\nՄարզադաշտ: Háste
+ insvöllur\, Vestmannaeyjar
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19720927-ibv-viking@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19720927
+DTEND;VALUE=DATE:19720928
+SUMMARY:ÍBV 0-0 Viking
+DESCRIPTION:ՈւԵՖԱ-ի Եվրոպա լիգա
+LOCATION:Hásteinsvöllur\, Vestmannaeyjar
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19721024-viking-1-fc-koln-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19721024
+DTEND;VALUE=DATE:19721025
+SUMMARY:VIKING | Եվրոպա լիգա | Երկրորդ փուլ | 🏟️ 
+ | 1. FC Köln
+DESCRIPTION:ՈւԵՖԱ-ի Եվրոպա լիգա\nՄարզադաշտ: Stavan
+ ger Stadion\, Stavanger
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19721024-viking-1-fc-koln@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19721024
+DTEND;VALUE=DATE:19721025
+SUMMARY:Viking 1-0 1. FC Köln
+DESCRIPTION:ՈւԵՖԱ-ի Եվրոպա լիգա
+LOCATION:Stavanger Stadion\, Stavanger
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19721107-1-fc-koln-viking-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19721107
+DTEND;VALUE=DATE:19721108
+SUMMARY:VIKING | Եվրոպա լիգա | Երկրորդ փուլ | ✈️ |
+  1. FC Köln
+DESCRIPTION:ՈւԵՖԱ-ի Եվրոպա լիգա\nՄարզադաշտ: Münge
+ rsdorfer Stadion\, Cologne
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19721107-1-fc-koln-viking@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19721107
+DTEND;VALUE=DATE:19721108
+SUMMARY:1. FC Köln 9-1 Viking
+DESCRIPTION:ՈւԵՖԱ-ի Եվրոպա լիգա
+LOCATION:Müngersdorfer Stadion\, Cologne
+END:VEVENT
 BEGIN:VEVENT
 UID:champions-19730919-viking-spartak-trnava-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19730919
 DTEND;VALUE=DATE:19730920
 SUMMARY:VIKING | Չեմպիոնների լիգա | Առաջին փուլ | 
@@ -20,7 +96,7 @@ DESCRIPTION:ՈւԵՖԱ-ի Չեմպիոնների լիգա\nՄարզադաշ
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19730919-viking-spartak-trnava@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19730919
 DTEND;VALUE=DATE:19730920
 SUMMARY:Viking 1-2 Spartak Trnava
@@ -29,7 +105,7 @@ LOCATION:Stavanger Stadion\, Stavanger
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19731003-spartak-trnava-viking-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19731003
 DTEND;VALUE=DATE:19731004
 SUMMARY:VIKING | Չեմպիոնների լիգա | Առաջին փուլ | 
@@ -39,7 +115,7 @@ DESCRIPTION:ՈւԵՖԱ-ի Չեմպիոնների լիգա\nՄարզադաշ
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19731003-spartak-trnava-viking@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19731003
 DTEND;VALUE=DATE:19731004
 SUMMARY:Spartak Trnava 1-0 Viking
@@ -48,7 +124,7 @@ LOCATION:Stadion Spartak\, Trnava
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19740918-viking-ararat-yerevan-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19740918
 DTEND;VALUE=DATE:19740919
 SUMMARY:VIKING | Չեմպիոնների լիգա | Առաջին փուլ | 
@@ -58,7 +134,7 @@ DESCRIPTION:ՈւԵՖԱ-ի Չեմպիոնների լիգա\nՄարզադաշ
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19740918-viking-ararat-yerevan@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19740918
 DTEND;VALUE=DATE:19740919
 SUMMARY:Viking 0-2 Ararat Yerevan
@@ -67,7 +143,7 @@ LOCATION:Stavanger Stadion\, Stavanger
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19741002-ararat-yerevan-viking-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19741002
 DTEND;VALUE=DATE:19741003
 SUMMARY:VIKING | Չեմպիոնների լիգա | Առաջին փուլ | 
@@ -77,7 +153,7 @@ DESCRIPTION:ՈւԵՖԱ-ի Չեմպիոնների լիգա\nՄարզադաշ
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19741002-ararat-yerevan-viking@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19741002
 DTEND;VALUE=DATE:19741003
 SUMMARY:Ararat Yerevan 4-2 Viking
@@ -86,7 +162,7 @@ LOCATION:Hrazdan Stadium\, Yerevan
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19750917-molenbeek-viking-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19750917
 DTEND;VALUE=DATE:19750918
 SUMMARY:VIKING | Չեմպիոնների լիգա | Առաջին փուլ | 
@@ -96,7 +172,7 @@ DESCRIPTION:ՈւԵՖԱ-ի Չեմպիոնների լիգա\nՄարզադաշ
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19750917-molenbeek-viking@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19750917
 DTEND;VALUE=DATE:19750918
 SUMMARY:Molenbeek 3-2 Viking
@@ -105,7 +181,7 @@ LOCATION:Edmond Machtensstadion\, Molenbeek-Saint-Jean
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19751001-viking-molenbeek-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19751001
 DTEND;VALUE=DATE:19751002
 SUMMARY:VIKING | Չեմպիոնների լիգա | Առաջին փուլ | 
@@ -115,7 +191,7 @@ DESCRIPTION:ՈւԵՖԱ-ի Չեմպիոնների լիգա\nՄարզադաշ
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19751001-viking-molenbeek@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19751001
 DTEND;VALUE=DATE:19751002
 SUMMARY:Viking 0-1 Molenbeek
@@ -124,7 +200,7 @@ LOCATION:Stavanger Stadion\, Stavanger
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19760915-viking-banik-ostrava-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19760915
 DTEND;VALUE=DATE:19760916
 SUMMARY:VIKING | Չեմպիոնների լիգա | Առաջին փուլ | 
@@ -134,7 +210,7 @@ DESCRIPTION:ՈւԵՖԱ-ի Չեմպիոնների լիգա\nՄարզադաշ
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19760915-viking-banik-ostrava@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19760915
 DTEND;VALUE=DATE:19760916
 SUMMARY:Viking 2-1 Baník Ostrava
@@ -143,7 +219,7 @@ LOCATION:Stavanger Stadion\, Stavanger
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19760929-banik-ostrava-viking-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19760929
 DTEND;VALUE=DATE:19760930
 SUMMARY:VIKING | Չեմպիոնների լիգա | Առաջին փուլ | 
@@ -153,7 +229,7 @@ DESCRIPTION:ՈւԵՖԱ-ի Չեմպիոնների լիգա\nՄարզադաշ
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19760929-banik-ostrava-viking@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19760929
 DTEND;VALUE=DATE:19760930
 SUMMARY:Baník Ostrava 2-0 Viking
@@ -161,8 +237,46 @@ DESCRIPTION:ՈւԵՖԱ-ի Չեմպիոնների լիգա
 LOCATION:Bazaly\, Ostrava
 END:VEVENT
 BEGIN:VEVENT
+UID:europa-19790919-borussia-monchengladbach-viking-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19790919
+DTEND;VALUE=DATE:19790920
+SUMMARY:VIKING | Եվրոպա լիգա | Առաջին փուլ | ✈️ | B
+ orussia Mönchengladbach
+DESCRIPTION:ՈւԵՖԱ-ի Եվրոպա լիգա\nՄարզադաշտ: Bökel
+ bergstadion\, Mönchengladbach
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19790919-borussia-monchengladbach-viking@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19790919
+DTEND;VALUE=DATE:19790920
+SUMMARY:Borussia Mönchengladbach 3-0 Viking
+DESCRIPTION:ՈւԵՖԱ-ի Եվրոպա լիգա
+LOCATION:Bökelbergstadion\, Mönchengladbach
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19791003-viking-borussia-monchengladbach-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19791003
+DTEND;VALUE=DATE:19791004
+SUMMARY:VIKING | Եվրոպա լիգա | Առաջին փուլ | 🏟️ | 
+ Borussia Mönchengladbach
+DESCRIPTION:ՈւԵՖԱ-ի Եվրոպա լիգա\nՄարզադաշտ: Stavan
+ ger Stadion\, Stavanger
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19791003-viking-borussia-monchengladbach@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19791003
+DTEND;VALUE=DATE:19791004
+SUMMARY:Viking 1-1 Borussia Mönchengladbach
+DESCRIPTION:ՈւԵՖԱ-ի Եվրոպա լիգա
+LOCATION:Stavanger Stadion\, Stavanger
+END:VEVENT
+BEGIN:VEVENT
 UID:champions-19800917-viking-red-star-belgrade-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19800917
 DTEND;VALUE=DATE:19800918
 SUMMARY:VIKING | Չեմպիոնների լիգա | Առաջին փուլ | 
@@ -172,7 +286,7 @@ DESCRIPTION:ՈւԵՖԱ-ի Չեմպիոնների լիգա\nՄարզադաշ
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19800917-viking-red-star-belgrade@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19800917
 DTEND;VALUE=DATE:19800918
 SUMMARY:Viking 2-3 Red Star Belgrade
@@ -181,7 +295,7 @@ LOCATION:Stavanger Stadion\, Stavanger
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19801001-red-star-belgrade-viking-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19801001
 DTEND;VALUE=DATE:19801002
 SUMMARY:VIKING | Չեմպիոնների լիգա | Առաջին փուլ | 
@@ -191,7 +305,7 @@ DESCRIPTION:ՈւԵՖԱ-ի Չեմպիոնների լիգա\nՄարզադաշ
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19801001-red-star-belgrade-viking@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19801001
 DTEND;VALUE=DATE:19801002
 SUMMARY:Red Star Belgrade 4-1 Viking
@@ -199,8 +313,84 @@ DESCRIPTION:ՈւԵՖԱ-ի Չեմպիոնների լիգա
 LOCATION:Marakana\, Belgrade
 END:VEVENT
 BEGIN:VEVENT
+UID:europa-19820915-viking-lokomotive-leipzig-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19820915
+DTEND;VALUE=DATE:19820916
+SUMMARY:VIKING | Եվրոպա լիգա | Առաջին փուլ | 🏟️ | 
+ Lokomotive Leipzig
+DESCRIPTION:Սկիզբ: 19:00 (Europe/Madrid) · ՈւԵՖԱ-ի Եվրոպա
+  լիգա\nՄարզադաշտ: Stavanger Stadion\, Stavanger
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19820915-viking-lokomotive-leipzig@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19820915T170000Z
+DTEND:19820915T184500Z
+SUMMARY:Viking 1-0 Lokomotive Leipzig
+DESCRIPTION:ՈւԵՖԱ-ի Եվրոպա լիգա
+LOCATION:Stavanger Stadion\, Stavanger
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19820929-lokomotive-leipzig-viking-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19820929
+DTEND;VALUE=DATE:19820930
+SUMMARY:VIKING | Եվրոպա լիգա | Առաջին փուլ | ✈️ | L
+ okomotive Leipzig
+DESCRIPTION:Սկիզբ: 16:00 (Europe/Madrid) · ՈւԵՖԱ-ի Եվրոպա
+  լիգա\nՄարզադաշտ: Zentralstadion\, Leipzig
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19820929-lokomotive-leipzig-viking@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19820929T150000Z
+DTEND:19820929T164500Z
+SUMMARY:Lokomotive Leipzig 3-2 Viking
+DESCRIPTION:ՈւԵՖԱ-ի Եվրոպա լիգա
+LOCATION:Zentralstadion\, Leipzig
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19821020-viking-dundee-united-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19821020
+DTEND;VALUE=DATE:19821021
+SUMMARY:VIKING | Եվրոպա լիգա | Երկրորդ փուլ | 🏟️ 
+ | Dundee United
+DESCRIPTION:Սկիզբ: 18:00 (Europe/Madrid) · ՈւԵՖԱ-ի Եվրոպա
+  լիգա\nՄարզադաշտ: Stavanger Stadion\, Stavanger
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19821020-viking-dundee-united@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19821020T170000Z
+DTEND:19821020T184500Z
+SUMMARY:Viking 1-3 Dundee United
+DESCRIPTION:ՈւԵՖԱ-ի Եվրոպա լիգա
+LOCATION:Stavanger Stadion\, Stavanger
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19821103-dundee-united-viking-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19821103
+DTEND;VALUE=DATE:19821104
+SUMMARY:VIKING | Եվրոպա լիգա | Երկրորդ փուլ | ✈️ |
+  Dundee United
+DESCRIPTION:Սկիզբ: 20:30 (Europe/Madrid) · ՈւԵՖԱ-ի Եվրոպա
+  լիգա\nՄարզադաշտ: Tannadice Park\, Dundee
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19821103-dundee-united-viking@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19821103T193000Z
+DTEND:19821103T211500Z
+SUMMARY:Dundee United 0-0 Viking
+DESCRIPTION:ՈւԵՖԱ-ի Եվրոպա լիգա
+LOCATION:Tannadice Park\, Dundee
+END:VEVENT
+BEGIN:VEVENT
 UID:champions-19830914-partizan-belgrade-viking-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19830914
 DTEND;VALUE=DATE:19830915
 SUMMARY:VIKING | Չեմպիոնների լիգա | Առաջին փուլ | 
@@ -210,7 +400,7 @@ DESCRIPTION:ՈւԵՖԱ-ի Չեմպիոնների լիգա\nՄարզադաշ
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19830914-partizan-belgrade-viking@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19830914
 DTEND;VALUE=DATE:19830915
 SUMMARY:Partizan Belgrade 5-1 Viking
@@ -219,7 +409,7 @@ LOCATION:Stadion JNA\, Belgrade
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19830928-viking-partizan-belgrade-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19830928
 DTEND;VALUE=DATE:19830929
 SUMMARY:VIKING | Չեմպիոնների լիգա | Առաջին փուլ | 
@@ -229,7 +419,7 @@ DESCRIPTION:ՈւԵՖԱ-ի Չեմպիոնների լիգա\nՄարզադաշ
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19830928-viking-partizan-belgrade@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19830928
 DTEND;VALUE=DATE:19830929
 SUMMARY:Viking 0-0 Partizan Belgrade
@@ -237,8 +427,46 @@ DESCRIPTION:ՈւԵՖԱ-ի Չեմպիոնների լիգա
 LOCATION:Stavanger Stadion\, Stavanger
 END:VEVENT
 BEGIN:VEVENT
+UID:europa-19850918-legia-warszawa-viking-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19850918
+DTEND;VALUE=DATE:19850919
+SUMMARY:VIKING | Եվրոպա լիգա | Առաջին փուլ | ✈️ | L
+ egia Warszawa
+DESCRIPTION:ՈւԵՖԱ-ի Եվրոպա լիգա\nՄարզադաշտ: Stadio
+ n Wojska Polskiego\, Warsaw
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19850918-legia-warszawa-viking@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19850918
+DTEND;VALUE=DATE:19850919
+SUMMARY:Legia Warszawa 3-0 Viking
+DESCRIPTION:ՈւԵՖԱ-ի Եվրոպա լիգա
+LOCATION:Stadion Wojska Polskiego\, Warsaw
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19851002-viking-legia-warszawa-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19851002
+DTEND;VALUE=DATE:19851003
+SUMMARY:VIKING | Եվրոպա լիգա | Առաջին փուլ | 🏟️ | 
+ Legia Warszawa
+DESCRIPTION:ՈւԵՖԱ-ի Եվրոպա լիգա\nՄարզադաշտ: Stavan
+ ger Stadion\, Stavanger
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19851002-viking-legia-warszawa@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19851002
+DTEND;VALUE=DATE:19851003
+SUMMARY:Viking 1-1 Legia Warszawa
+DESCRIPTION:ՈւԵՖԱ-ի Եվրոպա լիգա
+LOCATION:Stavanger Stadion\, Stavanger
+END:VEVENT
+BEGIN:VEVENT
 UID:cupwinnerscup-19900919-viking-fk-rfc-liege-dia@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19900919
 DTEND;VALUE=DATE:19900920
 SUMMARY:VIKING | Cup Winners' Cup | Առաջին փուլ | 🏟️ | RFC L
@@ -248,7 +476,7 @@ DESCRIPTION:European Cup Winners' Cup\nՄարզադաշտ: Stavanger Stadio
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19900919-viking-fk-rfc-liege@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19900919
 DTEND;VALUE=DATE:19900920
 SUMMARY:Viking FK 0-2 RFC Liège
@@ -257,7 +485,7 @@ LOCATION:Stavanger Stadion\, Stavanger
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19901003-rfc-liege-viking-fk-dia@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19901003
 DTEND;VALUE=DATE:19901004
 SUMMARY:VIKING | Cup Winners' Cup | Առաջին փուլ | ✈️ | RFC Li
@@ -267,7 +495,7 @@ DESCRIPTION:European Cup Winners' Cup\nՄարզադաշտ: Stade Vélodrome
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19901003-rfc-liege-viking-fk@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19901003
 DTEND;VALUE=DATE:19901004
 SUMMARY:RFC Liège 3-0 Viking FK
@@ -276,7 +504,7 @@ LOCATION:Stade Vélodrome de Rocourt\, Liège
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19920916-fc-barcelona-viking-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19920916
 DTEND;VALUE=DATE:19920917
 SUMMARY:VIKING | Չեմպիոնների լիգա | Առաջին փուլ | 
@@ -287,7 +515,7 @@ DESCRIPTION:Սկիզբ: 20:45 (Europe/Madrid) · ՈւԵՖԱ-ի Չեմպիո
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19920916-fc-barcelona-viking@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:19920916T184500Z
 DTEND:19920916T203000Z
 SUMMARY:FC Barcelona 1-0 Viking
@@ -296,7 +524,7 @@ LOCATION:Estadi del Futbol Club Barcelona\, Barcelona
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19920930-viking-fc-barcelona-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19920930
 DTEND;VALUE=DATE:19921001
 SUMMARY:VIKING | Չեմպիոնների լիգա | Առաջին փուլ | 
@@ -306,7 +534,7 @@ DESCRIPTION:Սկիզբ: 19:30 (Europe/Madrid) · ՈւԵՖԱ-ի Չեմպիո
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19920930-viking-fc-barcelona@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:19920930T183000Z
 DTEND:19920930T201500Z
 SUMMARY:Viking 0-0 FC Barcelona
@@ -314,8 +542,423 @@ DESCRIPTION:ՈւԵՖԱ-ի Չեմպիոնների լիգա
 LOCATION:Stavanger Stadion\, Stavanger
 END:VEVENT
 BEGIN:VEVENT
+UID:europa-19950808-tpv-viking-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19950808
+DTEND;VALUE=DATE:19950809
+SUMMARY:VIKING | Եվրոպա լիգա | Նախնական փուլ | ✈️
+  | TPV
+DESCRIPTION:Սկիզբ: 17:30 (Europe/Madrid) · ՈւԵՖԱ-ի Եվրոպա
+  լիգա\nՄարզադաշտ: Tammelan Stadion\, Tampere
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19950808-tpv-viking@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19950808T153000Z
+DTEND:19950808T171500Z
+SUMMARY:TPV 0-4 Viking
+DESCRIPTION:ՈւԵՖԱ-ի Եվրոպա լիգա
+LOCATION:Tammelan Stadion\, Tampere
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19950822-viking-tpv-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19950822
+DTEND;VALUE=DATE:19950823
+SUMMARY:VIKING | Եվրոպա լիգա | Նախնական փուլ | 🏟
+ ️ | TPV
+DESCRIPTION:Սկիզբ: 19:00 (Europe/Madrid) · ՈւԵՖԱ-ի Եվրոպա
+  լիգա\nՄարզադաշտ: Stavanger stadion\, Stavanger
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19950822-viking-tpv@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19950822T170000Z
+DTEND:19950822T184500Z
+SUMMARY:Viking 3-1 TPV
+DESCRIPTION:ՈւԵՖԱ-ի Եվրոպա լիգա
+LOCATION:Stavanger stadion\, Stavanger
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19950912-viking-auxerre-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19950912
+DTEND;VALUE=DATE:19950913
+SUMMARY:VIKING | Եվրոպա լիգա | Առաջին փուլ | 🏟️ | 
+ Auxerre
+DESCRIPTION:Սկիզբ: 18:00 (Europe/Madrid) · ՈւԵՖԱ-ի Եվրոպա
+  լիգա\nՄարզադաշտ: Stavanger stadion\, Stavanger
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19950912-viking-auxerre@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19950912T160000Z
+DTEND:19950912T174500Z
+SUMMARY:Viking 1-1 Auxerre
+DESCRIPTION:ՈւԵՖԱ-ի Եվրոպա լիգա
+LOCATION:Stavanger stadion\, Stavanger
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19950926-auxerre-viking-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19950926
+DTEND;VALUE=DATE:19950927
+SUMMARY:VIKING | Եվրոպա լիգա | Առաջին փուլ | ✈️ | A
+ uxerre
+DESCRIPTION:Սկիզբ: 19:30 (Europe/Madrid) · ՈւԵՖԱ-ի Եվրոպա
+  լիգա\nՄարզադաշտ: Stade de l'Abbé-Deschamps\, Auxerre
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19950926-auxerre-viking@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19950926T183000Z
+DTEND:19950926T201500Z
+SUMMARY:Auxerre 1-0 Viking
+DESCRIPTION:ՈւԵՖԱ-ի Եվրոպա լիգա
+LOCATION:Stade de l'Abbé-Deschamps\, Auxerre
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19990916-viking-sporting-portugal-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19990916
+DTEND;VALUE=DATE:19990917
+SUMMARY:VIKING | Եվրոպա լիգա | Առաջին փուլ | 🏟️ | 
+ Sporting Portugal 🇵🇹
+DESCRIPTION:Սկիզբ: 20:00 (Europe/Madrid) · ՈւԵՖԱ-ի Եվրոպա
+  լիգա\nՄարզադաշտ: Stavanger Stadion\, Stavanger
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19990916-viking-sporting-portugal@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19990916T180000Z
+DTEND:19990916T194500Z
+SUMMARY:Viking 3-0 Sporting Portugal
+DESCRIPTION:ՈւԵՖԱ-ի Եվրոպա լիգա
+LOCATION:Stavanger Stadion\, Stavanger
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19990930-sporting-portugal-viking-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19990930
+DTEND;VALUE=DATE:19991001
+SUMMARY:VIKING | Եվրոպա լիգա | Առաջին փուլ | ✈️ | S
+ porting Portugal 🇵🇹
+DESCRIPTION:Սկիզբ: 20:00 (Europe/Madrid) · ՈւԵՖԱ-ի Եվրոպա
+  լիգա\nՄարզադաշտ: Estádio José Alvalade\, Lisbon
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19990930-sporting-portugal-viking@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19990930T180000Z
+DTEND:19990930T194500Z
+SUMMARY:Sporting Portugal 1-0 Viking
+DESCRIPTION:ՈւԵՖԱ-ի Եվրոպա լիգա
+LOCATION:Estádio José Alvalade\, Lisbon
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19991021-werder-bremen-viking-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19991021
+DTEND;VALUE=DATE:19991022
+SUMMARY:VIKING | Եվրոպա լիգա | Երկրորդ փուլ | ✈️ |
+  Werder Bremen
+DESCRIPTION:Սկիզբ: 18:15 (Europe/Madrid) · ՈւԵՖԱ-ի Եվրոպա
+  լիգա\nՄարզադաշտ: Weserstadion\, Bremen
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19991021-werder-bremen-viking@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19991021T161500Z
+DTEND:19991021T180000Z
+SUMMARY:Werder Bremen 0-0 Viking
+DESCRIPTION:ՈւԵՖԱ-ի Եվրոպա լիգա
+LOCATION:Weserstadion\, Bremen
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19991104-viking-werder-bremen-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19991104
+DTEND;VALUE=DATE:19991105
+SUMMARY:VIKING | Եվրոպա լիգա | Երկրորդ փուլ | 🏟️ 
+ | Werder Bremen
+DESCRIPTION:Սկիզբ: 18:00 (Europe/Madrid) · ՈւԵՖԱ-ի Եվրոպա
+  լիգա\nՄարզադաշտ: Stavanger Stadion\, Stavanger
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19991104-viking-werder-bremen@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19991104T170000Z
+DTEND:19991104T184500Z
+SUMMARY:Viking 2-2 Werder Bremen
+DESCRIPTION:ՈւԵՖԱ-ի Եվրոպա լիգա
+LOCATION:Stavanger Stadion\, Stavanger
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20010920-kilmarnock-viking-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20010920
+DTEND;VALUE=DATE:20010921
+SUMMARY:VIKING | Եվրոպա լիգա | Առաջին փուլ | ✈️ | K
+ ilmarnock
+DESCRIPTION:Սկիզբ: 20:45 (Europe/Madrid) · ՈւԵՖԱ-ի Եվրոպա
+  լիգա\nՄարզադաշտ: Rugby Park\, Kilmarnock
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20010920-kilmarnock-viking@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20010920T184500Z
+DTEND:20010920T203000Z
+SUMMARY:Kilmarnock 1-1 Viking
+DESCRIPTION:ՈւԵՖԱ-ի Եվրոպա լիգա
+LOCATION:Rugby Park\, Kilmarnock
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20010927-viking-kilmarnock-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20010927
+DTEND;VALUE=DATE:20010928
+SUMMARY:VIKING | Եվրոպա լիգա | Առաջին փուլ | 🏟️ | 
+ Kilmarnock
+DESCRIPTION:Սկիզբ: 19:00 (Europe/Madrid) · ՈւԵՖԱ-ի Եվրոպա
+  լիգա\nՄարզադաշտ: Stavanger Stadion\, Stavanger
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20010927-viking-kilmarnock@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20010927T170000Z
+DTEND:20010927T184500Z
+SUMMARY:Viking 2-0 Kilmarnock
+DESCRIPTION:ՈւԵՖԱ-ի Եվրոպա լիգա
+LOCATION:Stavanger Stadion\, Stavanger
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20011016-viking-hertha-berlin-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20011016
+DTEND;VALUE=DATE:20011017
+SUMMARY:VIKING | Եվրոպա լիգա | Երկրորդ փուլ | 🏟️ 
+ | Hertha Berlin
+DESCRIPTION:Սկիզբ: 17:00 (Europe/Madrid) · ՈւԵՖԱ-ի Եվրոպա
+  լիգա\nՄարզադաշտ: Stavanger Stadion\, Stavanger
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20011016-viking-hertha-berlin@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20011016T150000Z
+DTEND:20011016T164500Z
+SUMMARY:Viking 0-1 Hertha Berlin
+DESCRIPTION:ՈւԵՖԱ-ի Եվրոպա լիգա
+LOCATION:Stavanger Stadion\, Stavanger
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20011101-hertha-berlin-viking-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20011101
+DTEND;VALUE=DATE:20011102
+SUMMARY:VIKING | Եվրոպա լիգա | Երկրորդ փուլ | ✈️ |
+  Hertha Berlin
+DESCRIPTION:Սկիզբ: 18:00 (Europe/Madrid) · ՈւԵՖԱ-ի Եվրոպա
+  լիգա\nՄարզադաշտ: Friedrich-Ludwig-Jahn-Sportpark\, Berlin
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20011101-hertha-berlin-viking@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20011101T170000Z
+DTEND:20011101T184500Z
+SUMMARY:Hertha Berlin 2-0 Viking
+DESCRIPTION:ՈւԵՖԱ-ի Եվրոպա լիգա
+LOCATION:Friedrich-Ludwig-Jahn-Sportpark\, Berlin
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20020919-chelsea-viking-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20020919
+DTEND;VALUE=DATE:20020920
+SUMMARY:VIKING | Եվրոպա լիգա | Առաջին փուլ | ✈️ | C
+ helsea
+DESCRIPTION:Սկիզբ: 20:45 (Europe/Madrid) · ՈւԵՖԱ-ի Եվրոպա
+  լիգա\nՄարզադաշտ: Stamford Bridge\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20020919-chelsea-viking@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20020919T184500Z
+DTEND:20020919T203000Z
+SUMMARY:Chelsea 2-1 Viking
+DESCRIPTION:ՈւԵՖԱ-ի Եվրոպա լիգա
+LOCATION:Stamford Bridge\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20021003-viking-chelsea-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20021003
+DTEND;VALUE=DATE:20021004
+SUMMARY:VIKING | Եվրոպա լիգա | Առաջին փուլ | 🏟️ | 
+ Chelsea
+DESCRIPTION:Սկիզբ: 21:00 (Europe/Madrid) · ՈւԵՖԱ-ի Եվրոպա
+  լիգա\nՄարզադաշտ: Stavanger Stadion\, Stavanger
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20021003-viking-chelsea@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20021003T190000Z
+DTEND:20021003T204500Z
+SUMMARY:Viking 4-2 Chelsea
+DESCRIPTION:ՈւԵՖԱ-ի Եվրոպա լիգա
+LOCATION:Stavanger Stadion\, Stavanger
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20021031-celta-de-vigo-viking-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20021031
+DTEND;VALUE=DATE:20021101
+SUMMARY:VIKING | Եվրոպա լիգա | Երկրորդ փուլ | ✈️ |
+  Celta de Vigo 🇪🇸
+DESCRIPTION:Սկիզբ: 21:30 (Europe/Madrid) · ՈւԵՖԱ-ի Եվրոպա
+  լիգա\nՄարզադաշտ: Balaídos\, Vigo
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20021031-celta-de-vigo-viking@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20021031T203000Z
+DTEND:20021031T221500Z
+SUMMARY:Celta de Vigo 3-0 Viking
+DESCRIPTION:ՈւԵՖԱ-ի Եվրոպա լիգա
+LOCATION:Balaídos\, Vigo
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20021114-viking-celta-de-vigo-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20021114
+DTEND;VALUE=DATE:20021115
+SUMMARY:VIKING | Եվրոպա լիգա | Երկրորդ փուլ | 🏟️ 
+ | Celta de Vigo 🇪🇸
+DESCRIPTION:Սկիզբ: 19:00 (Europe/Madrid) · ՈւԵՖԱ-ի Եվրոպա
+  լիգա\nՄարզադաշտ: Stavanger Stadion\, Stavanger
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20021114-viking-celta-de-vigo@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20021114T180000Z
+DTEND:20021114T194500Z
+SUMMARY:Viking 1-1 Celta de Vigo
+DESCRIPTION:ՈւԵՖԱ-ի Եվրոպա լիգա
+LOCATION:Stavanger Stadion\, Stavanger
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20050915-viking-austria-wien-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20050915
+DTEND;VALUE=DATE:20050916
+SUMMARY:VIKING | Եվրոպա լիգա | Առաջին փուլ | 🏟️ | 
+ Austria Wien
+DESCRIPTION:Սկիզբ: 18:45 (Europe/Madrid) · ՈւԵՖԱ-ի Եվրոպա
+  լիգա\nՄարզադաշտ: Viking Stadion\, Stavanger
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20050915-viking-austria-wien@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20050915T164500Z
+DTEND:20050915T183000Z
+SUMMARY:Viking 1-0 Austria Wien
+DESCRIPTION:ՈւԵՖԱ-ի Եվրոպա լիգա
+LOCATION:Viking Stadion\, Stavanger
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20050929-austria-wien-viking-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20050929
+DTEND;VALUE=DATE:20050930
+SUMMARY:VIKING | Եվրոպա լիգա | Առաջին փուլ | ✈️ | A
+ ustria Wien
+DESCRIPTION:Սկիզբ: 20:45 (Europe/Madrid) · ՈւԵՖԱ-ի Եվրոպա
+  լիգա\nՄարզադաշտ: Franz Horr Stadium\, Vienna
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20050929-austria-wien-viking@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20050929T184500Z
+DTEND:20050929T203000Z
+SUMMARY:Austria Wien 2-1 Viking
+DESCRIPTION:ՈւԵՖԱ-ի Եվրոպա լիգա
+LOCATION:Franz Horr Stadium\, Vienna
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20051020-viking-as-monaco-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20051020
+DTEND;VALUE=DATE:20051021
+SUMMARY:VIKING | Եվրոպա լիգա | Տ1 | 🏟️ | AS Monaco 🇲🇨
+DESCRIPTION:Սկիզբ: 18:00 (Europe/Madrid) · ՈւԵՖԱ-ի Եվրոպա
+  լիգա\nՄարզադաշտ: Viking Stadion\, Stavanger
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20051020-viking-as-monaco@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20051020T160000Z
+DTEND:20051020T174500Z
+SUMMARY:Viking 1-0 AS Monaco
+DESCRIPTION:ՈւԵՖԱ-ի Եվրոպա լիգա
+LOCATION:Viking Stadion\, Stavanger
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20051103-hamburger-sv-viking-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20051103
+DTEND;VALUE=DATE:20051104
+SUMMARY:VIKING | Եվրոպա լիգա | Տ2 | ✈️ | Hamburger SV
+DESCRIPTION:Սկիզբ: 18:30 (Europe/Madrid) · ՈւԵՖԱ-ի Եվրոպա
+  լիգա\nՄարզադաշտ: Volksparkstadion\, Hamburg
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20051103-hamburger-sv-viking@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20051103T173000Z
+DTEND:20051103T191500Z
+SUMMARY:Hamburger SV 2-0 Viking
+DESCRIPTION:ՈւԵՖԱ-ի Եվրոպա լիգա
+LOCATION:Volksparkstadion\, Hamburg
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20051124-viking-sk-slavia-praha-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20051124
+DTEND;VALUE=DATE:20051125
+SUMMARY:VIKING | Եվրոպա լիգա | Տ3 | 🏟️ | SK Slavia Praha 
+ 🇨🇿
+DESCRIPTION:Սկիզբ: 18:00 (Europe/Madrid) · ՈւԵՖԱ-ի Եվրոպա
+  լիգա\nՄարզադաշտ: Viking Stadion\, Stavanger
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20051124-viking-sk-slavia-praha@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20051124T170000Z
+DTEND:20051124T184500Z
+SUMMARY:Viking 2-2 SK Slavia Praha
+DESCRIPTION:ՈւԵՖԱ-ի Եվրոպա լիգա
+LOCATION:Viking Stadion\, Stavanger
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20051130-cska-sofia-viking-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20051130
+DTEND;VALUE=DATE:20051201
+SUMMARY:VIKING | Եվրոպա լիգա | Տ4 | ✈️ | CSKA Sofia 🇧🇬
+DESCRIPTION:Սկիզբ: 20:45 (Europe/Madrid) · ՈւԵՖԱ-ի Եվրոպա
+  լիգա\nՄարզադաշտ: Balgarska Armiya Stadium\, Sofia
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20051130-cska-sofia-viking@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20051130T194500Z
+DTEND:20051130T213000Z
+SUMMARY:CSKA Sofia 2-0 Viking
+DESCRIPTION:ՈւԵՖԱ-ի Եվրոպա լիգա
+LOCATION:Balgarska Armiya Stadium\, Sofia
+END:VEVENT
+BEGIN:VEVENT
 UID:norwegiancup-20120501-flekkefjord-viking-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20120501
 DTEND;VALUE=DATE:20120502
 SUMMARY:VIKING | Նորվեգիայի գավաթ | Առաջին փուլ | 
@@ -325,7 +968,7 @@ DESCRIPTION:Սկիզբ: 18:00 (Europe/Madrid) · Նորվեգիայի գա
 END:VEVENT
 BEGIN:VEVENT
 UID:norwegiancup-20120501-flekkefjord-viking@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20120501T160000Z
 DTEND:20120501T174500Z
 SUMMARY:Flekkefjord 1-4 Viking
@@ -334,7 +977,7 @@ LOCATION:Uenes stadion\, Flekkefjord
 END:VEVENT
 BEGIN:VEVENT
 UID:norwegiancup-20120510-jerv-viking-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20120510
 DTEND;VALUE=DATE:20120511
 SUMMARY:VIKING | Նորվեգիայի գավաթ | Երկրորդ փուլ 
@@ -344,7 +987,7 @@ DESCRIPTION:Սկիզբ: 18:00 (Europe/Madrid) · Նորվեգիայի գա
 END:VEVENT
 BEGIN:VEVENT
 UID:norwegiancup-20120510-jerv-viking@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20120510T160000Z
 DTEND:20120510T174500Z
 SUMMARY:Jerv 1-4 Viking
@@ -353,7 +996,7 @@ LOCATION:Levermyr Stadion\, Grimstad
 END:VEVENT
 BEGIN:VEVENT
 UID:norwegiancup-20120620-asane-viking-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20120620
 DTEND;VALUE=DATE:20120621
 SUMMARY:VIKING | Նորվեգիայի գավաթ | Երրորդ փուլ | 
@@ -363,7 +1006,7 @@ DESCRIPTION:Սկիզբ: 18:00 (Europe/Madrid) · Նորվեգիայի գա
 END:VEVENT
 BEGIN:VEVENT
 UID:norwegiancup-20120620-asane-viking@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20120620T160000Z
 DTEND:20120620T174500Z
 SUMMARY:Åsane 0-2 Viking
@@ -372,7 +1015,7 @@ LOCATION:Åsane Idrettspark\, Bergen
 END:VEVENT
 BEGIN:VEVENT
 UID:norwegiancup-20120704-viking-sk-brann-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20120704
 DTEND;VALUE=DATE:20120705
 SUMMARY:VIKING | Նորվեգիայի գավաթ | Չորրորդ փուլ 
@@ -382,7 +1025,7 @@ DESCRIPTION:Սկիզբ: 18:00 (Europe/Madrid) · Նորվեգիայի գա
 END:VEVENT
 BEGIN:VEVENT
 UID:norwegiancup-20120704-viking-sk-brann@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20120704T160000Z
 DTEND:20120704T174500Z
 SUMMARY:Viking 2-3 SK Brann
@@ -391,7 +1034,7 @@ LOCATION:Viking Stadion\, Stavanger
 END:VEVENT
 BEGIN:VEVENT
 UID:norwegiancup-20130417-vaulen-viking-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20130417
 DTEND;VALUE=DATE:20130418
 SUMMARY:VIKING | Նորվեգիայի գավաթ | Առաջին փուլ | 
@@ -401,7 +1044,7 @@ DESCRIPTION:Սկիզբ: 18:00 (Europe/Madrid) · Նորվեգիայի գա
 END:VEVENT
 BEGIN:VEVENT
 UID:norwegiancup-20130417-vaulen-viking@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20130417T160000Z
 DTEND:20130417T174500Z
 SUMMARY:Vaulen 0-4 Viking
@@ -410,7 +1053,7 @@ LOCATION:Vaulenbanen\, Vaulen
 END:VEVENT
 BEGIN:VEVENT
 UID:norwegiancup-20130501-vidar-viking-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20130501
 DTEND;VALUE=DATE:20130502
 SUMMARY:VIKING | Նորվեգիայի գավաթ | Երկրորդ փուլ 
@@ -420,7 +1063,7 @@ DESCRIPTION:Սկիզբ: 18:00 (Europe/Madrid) · Նորվեգիայի գա
 END:VEVENT
 BEGIN:VEVENT
 UID:norwegiancup-20130501-vidar-viking@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20130501T160000Z
 DTEND:20130501T174500Z
 SUMMARY:Vidar 0-3 Viking
@@ -429,7 +1072,7 @@ LOCATION:Lassa Idrettspark\, Stavanger
 END:VEVENT
 BEGIN:VEVENT
 UID:norwegiancup-20130529-viking-bryne-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20130529
 DTEND;VALUE=DATE:20130530
 SUMMARY:VIKING | Նորվեգիայի գավաթ | Երրորդ փուլ | 
@@ -439,7 +1082,7 @@ DESCRIPTION:Սկիզբ: 18:00 (Europe/Madrid) · Նորվեգիայի գա
 END:VEVENT
 BEGIN:VEVENT
 UID:norwegiancup-20130529-viking-bryne@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20130529T160000Z
 DTEND:20130529T174500Z
 SUMMARY:Viking 2-4 Bryne
@@ -448,7 +1091,7 @@ LOCATION:Viking Stadion\, Stavanger
 END:VEVENT
 BEGIN:VEVENT
 UID:norwegiancup-20140424-brodd-viking-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20140424
 DTEND;VALUE=DATE:20140425
 SUMMARY:VIKING | Նորվեգիայի գավաթ | Առաջին փուլ | 
@@ -458,7 +1101,7 @@ DESCRIPTION:Սկիզբ: 18:00 (Europe/Madrid) · Նորվեգիայի գա
 END:VEVENT
 BEGIN:VEVENT
 UID:norwegiancup-20140424-brodd-viking@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20140424T160000Z
 DTEND:20140424T174500Z
 SUMMARY:Brodd 0-3 Viking
@@ -467,7 +1110,7 @@ LOCATION:Midjord kunstgrasbane\, Stavanger
 END:VEVENT
 BEGIN:VEVENT
 UID:norwegiancup-20140508-sola-viking-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20140508
 DTEND;VALUE=DATE:20140509
 SUMMARY:VIKING | Նորվեգիայի գավաթ | Երկրորդ փուլ 
@@ -477,7 +1120,7 @@ DESCRIPTION:Սկիզբ: 18:00 (Europe/Madrid) · Նորվեգիայի գա
 END:VEVENT
 BEGIN:VEVENT
 UID:norwegiancup-20140508-sola-viking@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20140508T160000Z
 DTEND:20140508T174500Z
 SUMMARY:Sola 1-7 Viking
@@ -486,7 +1129,7 @@ LOCATION:Sola Stadium\, Sola
 END:VEVENT
 BEGIN:VEVENT
 UID:norwegiancup-20140604-egersund-viking-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20140604
 DTEND;VALUE=DATE:20140605
 SUMMARY:VIKING | Նորվեգիայի գավաթ | Երրորդ փուլ | 
@@ -496,7 +1139,7 @@ DESCRIPTION:Սկիզբ: 18:00 (Europe/Madrid) · Նորվեգիայի գա
 END:VEVENT
 BEGIN:VEVENT
 UID:norwegiancup-20140604-egersund-viking@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20140604T160000Z
 DTEND:20140604T174500Z
 SUMMARY:Egersund 0-3 Viking
@@ -505,7 +1148,7 @@ LOCATION:Idrettsparken\, Egersund
 END:VEVENT
 BEGIN:VEVENT
 UID:norwegiancup-20140627-viking-sogndal-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20140627
 DTEND;VALUE=DATE:20140628
 SUMMARY:VIKING | Նորվեգիայի գավաթ | Չորրորդ փուլ 
@@ -515,7 +1158,7 @@ DESCRIPTION:Սկիզբ: 19:00 (Europe/Madrid) · Նորվեգիայի գա
 END:VEVENT
 BEGIN:VEVENT
 UID:norwegiancup-20140627-viking-sogndal@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20140627T170000Z
 DTEND:20140627T184500Z
 SUMMARY:Viking 4-1 Sogndal
@@ -524,7 +1167,7 @@ LOCATION:Viking Stadion\, Stavanger
 END:VEVENT
 BEGIN:VEVENT
 UID:norwegiancup-20140813-molde-viking-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20140813
 DTEND;VALUE=DATE:20140814
 SUMMARY:VIKING | Նորվեգիայի գավաթ | Քառորդ եզրափ
@@ -534,7 +1177,7 @@ DESCRIPTION:Սկիզբ: 20:00 (Europe/Madrid) · Նորվեգիայի գա
 END:VEVENT
 BEGIN:VEVENT
 UID:norwegiancup-20140813-molde-viking@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20140813T180000Z
 DTEND:20140813T194500Z
 SUMMARY:Molde 5-1 Viking
@@ -543,7 +1186,7 @@ LOCATION:Aker Stadion\, Molde
 END:VEVENT
 BEGIN:VEVENT
 UID:norwegiancup-20150422-algard-viking-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20150422
 DTEND;VALUE=DATE:20150423
 SUMMARY:VIKING | Նորվեգիայի գավաթ | Առաջին փուլ | 
@@ -553,7 +1196,7 @@ DESCRIPTION:Սկիզբ: 18:00 (Europe/Madrid) · Նորվեգիայի գա
 END:VEVENT
 BEGIN:VEVENT
 UID:norwegiancup-20150422-algard-viking@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20150422T160000Z
 DTEND:20150422T174500Z
 SUMMARY:Ålgård 0-7 Viking
@@ -562,7 +1205,7 @@ LOCATION:Ålgård Stadion\, Ålgård
 END:VEVENT
 BEGIN:VEVENT
 UID:norwegiancup-20150507-varegg-viking-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20150507
 DTEND;VALUE=DATE:20150508
 SUMMARY:VIKING | Նորվեգիայի գավաթ | Երկրորդ փուլ 
@@ -572,7 +1215,7 @@ DESCRIPTION:Սկիզբ: 18:00 (Europe/Madrid) · Նորվեգիայի գա
 END:VEVENT
 BEGIN:VEVENT
 UID:norwegiancup-20150507-varegg-viking@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20150507T160000Z
 DTEND:20150507T174500Z
 SUMMARY:Varegg 0-9 Viking
@@ -581,7 +1224,7 @@ LOCATION:Stemmemyren Idrettsplass\, Bergen
 END:VEVENT
 BEGIN:VEVENT
 UID:norwegiancup-20150603-arendal-viking-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20150603
 DTEND;VALUE=DATE:20150604
 SUMMARY:VIKING | Նորվեգիայի գավաթ | Երրորդ փուլ | 
@@ -591,7 +1234,7 @@ DESCRIPTION:Սկիզբ: 18:00 (Europe/Madrid) · Նորվեգիայի գա
 END:VEVENT
 BEGIN:VEVENT
 UID:norwegiancup-20150603-arendal-viking@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20150603T160000Z
 DTEND:20150603T174500Z
 SUMMARY:Arendal 3-5 Viking
@@ -600,7 +1243,7 @@ LOCATION:Bjønnes Stadium\, Arendal
 END:VEVENT
 BEGIN:VEVENT
 UID:norwegiancup-20150624-kristiansund-viking-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20150624
 DTEND;VALUE=DATE:20150625
 SUMMARY:VIKING | Նորվեգիայի գավաթ | Չորրորդ փուլ 
@@ -610,7 +1253,7 @@ DESCRIPTION:Սկիզբ: 19:00 (Europe/Madrid) · Նորվեգիայի գա
 END:VEVENT
 BEGIN:VEVENT
 UID:norwegiancup-20150624-kristiansund-viking@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20150624T170000Z
 DTEND:20150624T184500Z
 SUMMARY:Kristiansund 2-2 Viking
@@ -619,7 +1262,7 @@ LOCATION:Atlanten Stadion\, Kristiansund
 END:VEVENT
 BEGIN:VEVENT
 UID:norwegiancup-20150812-viking-molde-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20150812
 DTEND;VALUE=DATE:20150813
 SUMMARY:VIKING | Նորվեգիայի գավաթ | Քառորդ եզրափ
@@ -629,7 +1272,7 @@ DESCRIPTION:Սկիզբ: 20:00 (Europe/Madrid) · Նորվեգիայի գա
 END:VEVENT
 BEGIN:VEVENT
 UID:norwegiancup-20150812-viking-molde@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20150812T180000Z
 DTEND:20150812T194500Z
 SUMMARY:Viking 3-0 Molde
@@ -638,7 +1281,7 @@ LOCATION:Viking Stadion\, Stavanger
 END:VEVENT
 BEGIN:VEVENT
 UID:norwegiancup-20150924-viking-sarpsborg-08-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20150924
 DTEND;VALUE=DATE:20150925
 SUMMARY:VIKING | Նորվեգիայի գավաթ | Կիսաեզրափակի
@@ -648,7 +1291,7 @@ DESCRIPTION:Սկիզբ: 20:00 (Europe/Madrid) · Նորվեգիայի գա
 END:VEVENT
 BEGIN:VEVENT
 UID:norwegiancup-20150924-viking-sarpsborg-08@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20150924T180000Z
 DTEND:20150924T194500Z
 SUMMARY:Viking 0-1 Sarpsborg 08
@@ -657,7 +1300,7 @@ LOCATION:Viking Stadion\, Stavanger
 END:VEVENT
 BEGIN:VEVENT
 UID:norwegiancup-20160413-vardeneset-viking-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20160413
 DTEND;VALUE=DATE:20160414
 SUMMARY:VIKING | Նորվեգիայի գավաթ | Առաջին փուլ | 
@@ -667,7 +1310,7 @@ DESCRIPTION:Սկիզբ: 18:00 (Europe/Madrid) · Նորվեգիայի գա
 END:VEVENT
 BEGIN:VEVENT
 UID:norwegiancup-20160413-vardeneset-viking@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20160413T160000Z
 DTEND:20160413T174500Z
 SUMMARY:Vardeneset 1-5 Viking
@@ -676,7 +1319,7 @@ LOCATION:Modenabanen\, Stavanger
 END:VEVENT
 BEGIN:VEVENT
 UID:norwegiancup-20160427-vard-haugesund-viking-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20160427
 DTEND;VALUE=DATE:20160428
 SUMMARY:VIKING | Նորվեգիայի գավաթ | Երկրորդ փուլ 
@@ -686,7 +1329,7 @@ DESCRIPTION:Սկիզբ: 18:00 (Europe/Madrid) · Նորվեգիայի գա
 END:VEVENT
 BEGIN:VEVENT
 UID:norwegiancup-20160427-vard-haugesund-viking@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20160427T160000Z
 DTEND:20160427T174500Z
 SUMMARY:Vard Haugesund 0-3 Viking
@@ -695,7 +1338,7 @@ LOCATION:Haugesund Stadion\, Haugesund
 END:VEVENT
 BEGIN:VEVENT
 UID:norwegiancup-20160504-vidar-viking-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20160504
 DTEND;VALUE=DATE:20160505
 SUMMARY:VIKING | Նորվեգիայի գավաթ | Երրորդ փուլ | 
@@ -705,7 +1348,7 @@ DESCRIPTION:Սկիզբ: 18:00 (Europe/Madrid) · Նորվեգիայի գա
 END:VEVENT
 BEGIN:VEVENT
 UID:norwegiancup-20160504-vidar-viking@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20160504T160000Z
 DTEND:20160504T174500Z
 SUMMARY:Vidar 2-1 Viking
@@ -714,7 +1357,7 @@ LOCATION:Lassa Idrettspark\, Stavanger
 END:VEVENT
 BEGIN:VEVENT
 UID:norwegiancup-20170426-riska-viking-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20170426
 DTEND;VALUE=DATE:20170427
 SUMMARY:VIKING | Նորվեգիայի գավաթ | Առաջին փուլ | 
@@ -724,7 +1367,7 @@ DESCRIPTION:Սկիզբ: 18:00 (Europe/Madrid) · Նորվեգիայի գա
 END:VEVENT
 BEGIN:VEVENT
 UID:norwegiancup-20170426-riska-viking@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20170426T160000Z
 DTEND:20170426T174500Z
 SUMMARY:Riska 1-4 Viking
@@ -733,7 +1376,7 @@ LOCATION:Riska stadion\, Riska
 END:VEVENT
 BEGIN:VEVENT
 UID:norwegiancup-20170525-egersund-viking-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20170525
 DTEND;VALUE=DATE:20170526
 SUMMARY:VIKING | Նորվեգիայի գավաթ | Երկրորդ փուլ 
@@ -743,7 +1386,7 @@ DESCRIPTION:Սկիզբ: 18:00 (Europe/Madrid) · Նորվեգիայի գա
 END:VEVENT
 BEGIN:VEVENT
 UID:norwegiancup-20170525-egersund-viking@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20170525T160000Z
 DTEND:20170525T174500Z
 SUMMARY:Egersund 3-1 Viking
@@ -752,7 +1395,7 @@ LOCATION:Idrettsparken\, Egersund
 END:VEVENT
 BEGIN:VEVENT
 UID:divisjon1no-20180402-kongsvinger-viking-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20180402
 DTEND;VALUE=DATE:20180403
 SUMMARY:VIKING | 1. divisjon | Տ1 | ✈️ | Kongsvinger 🇳🇴
@@ -760,7 +1403,7 @@ DESCRIPTION:Norwegian First Division
 END:VEVENT
 BEGIN:VEVENT
 UID:divisjon1no-20180402-kongsvinger-viking@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20180402
 DTEND;VALUE=DATE:20180403
 SUMMARY:Kongsvinger 0-2 Viking
@@ -768,7 +1411,7 @@ DESCRIPTION:Norwegian First Division
 END:VEVENT
 BEGIN:VEVENT
 UID:divisjon1no-20180410-viking-mj-ndalen-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20180410
 DTEND;VALUE=DATE:20180411
 SUMMARY:VIKING | 1. divisjon | Տ2 | 🏟️ | Mjøndalen 🇳🇴
@@ -776,7 +1419,7 @@ DESCRIPTION:Norwegian First Division
 END:VEVENT
 BEGIN:VEVENT
 UID:divisjon1no-20180410-viking-mj-ndalen@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20180410
 DTEND;VALUE=DATE:20180411
 SUMMARY:Viking 0-2 Mjøndalen
@@ -784,7 +1427,7 @@ DESCRIPTION:Norwegian First Division
 END:VEVENT
 BEGIN:VEVENT
 UID:divisjon1no-20180415-tromsdalen-viking-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20180415
 DTEND;VALUE=DATE:20180416
 SUMMARY:VIKING | 1. divisjon | Տ3 | ✈️ | Tromsdalen 🇳🇴
@@ -792,7 +1435,7 @@ DESCRIPTION:Norwegian First Division
 END:VEVENT
 BEGIN:VEVENT
 UID:divisjon1no-20180415-tromsdalen-viking@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20180415
 DTEND;VALUE=DATE:20180416
 SUMMARY:Tromsdalen 0-2 Viking
@@ -800,7 +1443,7 @@ DESCRIPTION:Norwegian First Division
 END:VEVENT
 BEGIN:VEVENT
 UID:norwegiancup-20180418-madla-viking-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20180418
 DTEND;VALUE=DATE:20180419
 SUMMARY:VIKING | Նորվեգիայի գավաթ | Առաջին փուլ | 
@@ -810,7 +1453,7 @@ DESCRIPTION:Սկիզբ: 18:00 (Europe/Madrid) · Նորվեգիայի գա
 END:VEVENT
 BEGIN:VEVENT
 UID:norwegiancup-20180418-madla-viking@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20180418T160000Z
 DTEND:20180418T174500Z
 SUMMARY:Madla 0-2 Viking
@@ -819,7 +1462,7 @@ LOCATION:ISS Stadion\, Stavanger
 END:VEVENT
 BEGIN:VEVENT
 UID:divisjon1no-20180422-viking-asane-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20180422
 DTEND;VALUE=DATE:20180423
 SUMMARY:VIKING | 1. divisjon | Տ4 | 🏟️ | Åsane 🇳🇴
@@ -827,7 +1470,7 @@ DESCRIPTION:Norwegian First Division
 END:VEVENT
 BEGIN:VEVENT
 UID:divisjon1no-20180422-viking-asane@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20180422
 DTEND;VALUE=DATE:20180423
 SUMMARY:Viking 4-0 Åsane
@@ -835,7 +1478,7 @@ DESCRIPTION:Norwegian First Division
 END:VEVENT
 BEGIN:VEVENT
 UID:divisjon1no-20180429-ull-kisa-viking-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20180429
 DTEND;VALUE=DATE:20180430
 SUMMARY:VIKING | 1. divisjon | Տ5 | ✈️ | Ull/Kisa 🇳🇴
@@ -843,7 +1486,7 @@ DESCRIPTION:Norwegian First Division
 END:VEVENT
 BEGIN:VEVENT
 UID:divisjon1no-20180429-ull-kisa-viking@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20180429
 DTEND;VALUE=DATE:20180430
 SUMMARY:Ull/Kisa 4-5 Viking
@@ -851,7 +1494,7 @@ DESCRIPTION:Norwegian First Division
 END:VEVENT
 BEGIN:VEVENT
 UID:norwegiancup-20180502-bryne-viking-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20180502
 DTEND;VALUE=DATE:20180503
 SUMMARY:VIKING | Նորվեգիայի գավաթ | Երկրորդ փուլ 
@@ -861,7 +1504,7 @@ DESCRIPTION:Սկիզբ: 19:00 (Europe/Madrid) · Նորվեգիայի գա
 END:VEVENT
 BEGIN:VEVENT
 UID:norwegiancup-20180502-bryne-viking@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20180502T170000Z
 DTEND:20180502T184500Z
 SUMMARY:Bryne 1-0 Viking
@@ -870,7 +1513,7 @@ LOCATION:Bryne Stadion\, Bryne
 END:VEVENT
 BEGIN:VEVENT
 UID:divisjon1no-20180506-viking-notodden-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20180506
 DTEND;VALUE=DATE:20180507
 SUMMARY:VIKING | 1. divisjon | Տ6 | 🏟️ | Notodden 🇳🇴
@@ -878,7 +1521,7 @@ DESCRIPTION:Norwegian First Division
 END:VEVENT
 BEGIN:VEVENT
 UID:divisjon1no-20180506-viking-notodden@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20180506
 DTEND;VALUE=DATE:20180507
 SUMMARY:Viking 3-1 Notodden
@@ -886,7 +1529,7 @@ DESCRIPTION:Norwegian First Division
 END:VEVENT
 BEGIN:VEVENT
 UID:divisjon1no-20180513-levanger-viking-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20180513
 DTEND;VALUE=DATE:20180514
 SUMMARY:VIKING | 1. divisjon | Տ7 | ✈️ | Levanger 🇳🇴
@@ -894,7 +1537,7 @@ DESCRIPTION:Norwegian First Division
 END:VEVENT
 BEGIN:VEVENT
 UID:divisjon1no-20180513-levanger-viking@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20180513
 DTEND;VALUE=DATE:20180514
 SUMMARY:Levanger 0-0 Viking
@@ -902,7 +1545,7 @@ DESCRIPTION:Norwegian First Division
 END:VEVENT
 BEGIN:VEVENT
 UID:divisjon1no-20180516-viking-sandnes-ulf-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20180516
 DTEND;VALUE=DATE:20180517
 SUMMARY:VIKING | 1. divisjon | Տ8 | 🏟️ | Sandnes Ulf 🇳🇴
@@ -910,7 +1553,7 @@ DESCRIPTION:Norwegian First Division
 END:VEVENT
 BEGIN:VEVENT
 UID:divisjon1no-20180516-viking-sandnes-ulf@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20180516
 DTEND;VALUE=DATE:20180517
 SUMMARY:Viking 5-2 Sandnes Ulf
@@ -918,7 +1561,7 @@ DESCRIPTION:Norwegian First Division
 END:VEVENT
 BEGIN:VEVENT
 UID:divisjon1no-20180522-viking-aalesund-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20180522
 DTEND;VALUE=DATE:20180523
 SUMMARY:VIKING | 1. divisjon | Տ9 | 🏟️ | Aalesund 🇳🇴
@@ -926,7 +1569,7 @@ DESCRIPTION:Norwegian First Division
 END:VEVENT
 BEGIN:VEVENT
 UID:divisjon1no-20180522-viking-aalesund@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20180522
 DTEND;VALUE=DATE:20180523
 SUMMARY:Viking 0-2 Aalesund
@@ -934,7 +1577,7 @@ DESCRIPTION:Norwegian First Division
 END:VEVENT
 BEGIN:VEVENT
 UID:divisjon1no-20180527-jerv-viking-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20180527
 DTEND;VALUE=DATE:20180528
 SUMMARY:VIKING | 1. divisjon | Տ10 | ✈️ | Jerv 🇳🇴
@@ -942,7 +1585,7 @@ DESCRIPTION:Norwegian First Division
 END:VEVENT
 BEGIN:VEVENT
 UID:divisjon1no-20180527-jerv-viking@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20180527
 DTEND;VALUE=DATE:20180528
 SUMMARY:Jerv 3-2 Viking
@@ -950,7 +1593,7 @@ DESCRIPTION:Norwegian First Division
 END:VEVENT
 BEGIN:VEVENT
 UID:divisjon1no-20180609-sogndal-viking-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20180609
 DTEND;VALUE=DATE:20180610
 SUMMARY:VIKING | 1. divisjon | Տ12 | ✈️ | Sogndal 🇳🇴
@@ -958,7 +1601,7 @@ DESCRIPTION:Norwegian First Division
 END:VEVENT
 BEGIN:VEVENT
 UID:divisjon1no-20180609-sogndal-viking@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20180609
 DTEND;VALUE=DATE:20180610
 SUMMARY:Sogndal 1-0 Viking
@@ -966,7 +1609,7 @@ DESCRIPTION:Norwegian First Division
 END:VEVENT
 BEGIN:VEVENT
 UID:divisjon1no-20180616-nest-sotra-viking-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20180616
 DTEND;VALUE=DATE:20180617
 SUMMARY:VIKING | 1. divisjon | Տ13 | ✈️ | Nest-Sotra 🇳🇴
@@ -974,7 +1617,7 @@ DESCRIPTION:Norwegian First Division
 END:VEVENT
 BEGIN:VEVENT
 UID:divisjon1no-20180616-nest-sotra-viking@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20180616
 DTEND;VALUE=DATE:20180617
 SUMMARY:Nest-Sotra 5-0 Viking
@@ -982,7 +1625,7 @@ DESCRIPTION:Norwegian First Division
 END:VEVENT
 BEGIN:VEVENT
 UID:divisjon1no-20180620-viking-flor-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20180620
 DTEND;VALUE=DATE:20180621
 SUMMARY:VIKING | 1. divisjon | Տ11 | 🏟️ | Florø 🇳🇴
@@ -990,7 +1633,7 @@ DESCRIPTION:Norwegian First Division
 END:VEVENT
 BEGIN:VEVENT
 UID:divisjon1no-20180620-viking-flor@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20180620
 DTEND;VALUE=DATE:20180621
 SUMMARY:Viking 2-1 Florø
@@ -998,7 +1641,7 @@ DESCRIPTION:Norwegian First Division
 END:VEVENT
 BEGIN:VEVENT
 UID:divisjon1no-20180624-viking-hamkam-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20180624
 DTEND;VALUE=DATE:20180625
 SUMMARY:VIKING | 1. divisjon | Տ14 | 🏟️ | HamKam 🇳🇴
@@ -1006,7 +1649,7 @@ DESCRIPTION:Norwegian First Division
 END:VEVENT
 BEGIN:VEVENT
 UID:divisjon1no-20180624-viking-hamkam@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20180624
 DTEND;VALUE=DATE:20180625
 SUMMARY:Viking 2-0 HamKam
@@ -1014,7 +1657,7 @@ DESCRIPTION:Norwegian First Division
 END:VEVENT
 BEGIN:VEVENT
 UID:divisjon1no-20180701-str-mmen-viking-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20180701
 DTEND;VALUE=DATE:20180702
 SUMMARY:VIKING | 1. divisjon | Տ15 | ✈️ | Strømmen 🇳🇴
@@ -1022,7 +1665,7 @@ DESCRIPTION:Norwegian First Division
 END:VEVENT
 BEGIN:VEVENT
 UID:divisjon1no-20180701-str-mmen-viking@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20180701
 DTEND;VALUE=DATE:20180702
 SUMMARY:Strømmen 1-6 Viking
@@ -1030,7 +1673,7 @@ DESCRIPTION:Norwegian First Division
 END:VEVENT
 BEGIN:VEVENT
 UID:divisjon1no-20180722-viking-jerv-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20180722
 DTEND;VALUE=DATE:20180723
 SUMMARY:VIKING | 1. divisjon | Տ16 | 🏟️ | Jerv 🇳🇴
@@ -1038,7 +1681,7 @@ DESCRIPTION:Norwegian First Division
 END:VEVENT
 BEGIN:VEVENT
 UID:divisjon1no-20180722-viking-jerv@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20180722
 DTEND;VALUE=DATE:20180723
 SUMMARY:Viking 4-1 Jerv
@@ -1046,7 +1689,7 @@ DESCRIPTION:Norwegian First Division
 END:VEVENT
 BEGIN:VEVENT
 UID:divisjon1no-20180731-hamkam-viking-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20180731
 DTEND;VALUE=DATE:20180801
 SUMMARY:VIKING | 1. divisjon | Տ17 | ✈️ | HamKam 🇳🇴
@@ -1054,7 +1697,7 @@ DESCRIPTION:Norwegian First Division
 END:VEVENT
 BEGIN:VEVENT
 UID:divisjon1no-20180731-hamkam-viking@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20180731
 DTEND;VALUE=DATE:20180801
 SUMMARY:HamKam 2-3 Viking
@@ -1062,7 +1705,7 @@ DESCRIPTION:Norwegian First Division
 END:VEVENT
 BEGIN:VEVENT
 UID:divisjon1no-20180805-viking-nest-sotra-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20180805
 DTEND;VALUE=DATE:20180806
 SUMMARY:VIKING | 1. divisjon | Տ18 | 🏟️ | Nest-Sotra 🇳🇴
@@ -1070,7 +1713,7 @@ DESCRIPTION:Norwegian First Division
 END:VEVENT
 BEGIN:VEVENT
 UID:divisjon1no-20180805-viking-nest-sotra@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20180805
 DTEND;VALUE=DATE:20180806
 SUMMARY:Viking 2-3 Nest-Sotra
@@ -1078,7 +1721,7 @@ DESCRIPTION:Norwegian First Division
 END:VEVENT
 BEGIN:VEVENT
 UID:divisjon1no-20180812-asane-viking-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20180812
 DTEND;VALUE=DATE:20180813
 SUMMARY:VIKING | 1. divisjon | Տ19 | ✈️ | Åsane 🇳🇴
@@ -1086,7 +1729,7 @@ DESCRIPTION:Norwegian First Division
 END:VEVENT
 BEGIN:VEVENT
 UID:divisjon1no-20180812-asane-viking@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20180812
 DTEND;VALUE=DATE:20180813
 SUMMARY:Åsane 1-2 Viking
@@ -1094,7 +1737,7 @@ DESCRIPTION:Norwegian First Division
 END:VEVENT
 BEGIN:VEVENT
 UID:divisjon1no-20180819-viking-str-mmen-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20180819
 DTEND;VALUE=DATE:20180820
 SUMMARY:VIKING | 1. divisjon | Տ20 | 🏟️ | Strømmen 🇳🇴
@@ -1102,7 +1745,7 @@ DESCRIPTION:Norwegian First Division
 END:VEVENT
 BEGIN:VEVENT
 UID:divisjon1no-20180819-viking-str-mmen@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20180819
 DTEND;VALUE=DATE:20180820
 SUMMARY:Viking 2-0 Strømmen
@@ -1110,7 +1753,7 @@ DESCRIPTION:Norwegian First Division
 END:VEVENT
 BEGIN:VEVENT
 UID:divisjon1no-20180825-sandnes-ulf-viking-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20180825
 DTEND;VALUE=DATE:20180826
 SUMMARY:VIKING | 1. divisjon | Տ21 | ✈️ | Sandnes Ulf 🇳🇴
@@ -1118,7 +1761,7 @@ DESCRIPTION:Norwegian First Division
 END:VEVENT
 BEGIN:VEVENT
 UID:divisjon1no-20180825-sandnes-ulf-viking@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20180825
 DTEND;VALUE=DATE:20180826
 SUMMARY:Sandnes Ulf 3-0 Viking
@@ -1126,7 +1769,7 @@ DESCRIPTION:Norwegian First Division
 END:VEVENT
 BEGIN:VEVENT
 UID:divisjon1no-20180902-viking-levanger-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20180902
 DTEND;VALUE=DATE:20180903
 SUMMARY:VIKING | 1. divisjon | Տ22 | 🏟️ | Levanger 🇳🇴
@@ -1134,7 +1777,7 @@ DESCRIPTION:Norwegian First Division
 END:VEVENT
 BEGIN:VEVENT
 UID:divisjon1no-20180902-viking-levanger@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20180902
 DTEND;VALUE=DATE:20180903
 SUMMARY:Viking 3-0 Levanger
@@ -1142,7 +1785,7 @@ DESCRIPTION:Norwegian First Division
 END:VEVENT
 BEGIN:VEVENT
 UID:divisjon1no-20180918-notodden-viking-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20180918
 DTEND;VALUE=DATE:20180919
 SUMMARY:VIKING | 1. divisjon | Տ23 | ✈️ | Notodden 🇳🇴
@@ -1150,7 +1793,7 @@ DESCRIPTION:Norwegian First Division
 END:VEVENT
 BEGIN:VEVENT
 UID:divisjon1no-20180918-notodden-viking@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20180918
 DTEND;VALUE=DATE:20180919
 SUMMARY:Notodden 1-2 Viking
@@ -1158,7 +1801,7 @@ DESCRIPTION:Norwegian First Division
 END:VEVENT
 BEGIN:VEVENT
 UID:divisjon1no-20180923-viking-sogndal-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20180923
 DTEND;VALUE=DATE:20180924
 SUMMARY:VIKING | 1. divisjon | Տ24 | 🏟️ | Sogndal 🇳🇴
@@ -1166,7 +1809,7 @@ DESCRIPTION:Norwegian First Division
 END:VEVENT
 BEGIN:VEVENT
 UID:divisjon1no-20180923-viking-sogndal@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20180923
 DTEND;VALUE=DATE:20180924
 SUMMARY:Viking 2-0 Sogndal
@@ -1174,7 +1817,7 @@ DESCRIPTION:Norwegian First Division
 END:VEVENT
 BEGIN:VEVENT
 UID:divisjon1no-20180930-flor-viking-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20180930
 DTEND;VALUE=DATE:20181001
 SUMMARY:VIKING | 1. divisjon | Տ25 | ✈️ | Florø 🇳🇴
@@ -1182,7 +1825,7 @@ DESCRIPTION:Norwegian First Division
 END:VEVENT
 BEGIN:VEVENT
 UID:divisjon1no-20180930-flor-viking@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20180930
 DTEND;VALUE=DATE:20181001
 SUMMARY:Florø 3-2 Viking
@@ -1190,7 +1833,7 @@ DESCRIPTION:Norwegian First Division
 END:VEVENT
 BEGIN:VEVENT
 UID:divisjon1no-20181007-viking-tromsdalen-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20181007
 DTEND;VALUE=DATE:20181008
 SUMMARY:VIKING | 1. divisjon | Տ26 | 🏟️ | Tromsdalen 🇳🇴
@@ -1198,7 +1841,7 @@ DESCRIPTION:Norwegian First Division
 END:VEVENT
 BEGIN:VEVENT
 UID:divisjon1no-20181007-viking-tromsdalen@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20181007
 DTEND;VALUE=DATE:20181008
 SUMMARY:Viking 2-4 Tromsdalen
@@ -1206,7 +1849,7 @@ DESCRIPTION:Norwegian First Division
 END:VEVENT
 BEGIN:VEVENT
 UID:divisjon1no-20181023-aalesund-viking-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20181023
 DTEND;VALUE=DATE:20181024
 SUMMARY:VIKING | 1. divisjon | Տ27 | ✈️ | Aalesund 🇳🇴
@@ -1214,7 +1857,7 @@ DESCRIPTION:Norwegian First Division
 END:VEVENT
 BEGIN:VEVENT
 UID:divisjon1no-20181023-aalesund-viking@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20181023
 DTEND;VALUE=DATE:20181024
 SUMMARY:Aalesund 1-3 Viking
@@ -1222,7 +1865,7 @@ DESCRIPTION:Norwegian First Division
 END:VEVENT
 BEGIN:VEVENT
 UID:divisjon1no-20181028-viking-ull-kisa-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20181028
 DTEND;VALUE=DATE:20181029
 SUMMARY:VIKING | 1. divisjon | Տ28 | 🏟️ | Ull/Kisa 🇳🇴
@@ -1230,7 +1873,7 @@ DESCRIPTION:Norwegian First Division
 END:VEVENT
 BEGIN:VEVENT
 UID:divisjon1no-20181028-viking-ull-kisa@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20181028
 DTEND;VALUE=DATE:20181029
 SUMMARY:Viking 1-0 Ull/Kisa
@@ -1238,7 +1881,7 @@ DESCRIPTION:Norwegian First Division
 END:VEVENT
 BEGIN:VEVENT
 UID:divisjon1no-20181104-mj-ndalen-viking-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20181104
 DTEND;VALUE=DATE:20181105
 SUMMARY:VIKING | 1. divisjon | Տ29 | ✈️ | Mjøndalen 🇳🇴
@@ -1246,7 +1889,7 @@ DESCRIPTION:Norwegian First Division
 END:VEVENT
 BEGIN:VEVENT
 UID:divisjon1no-20181104-mj-ndalen-viking@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20181104
 DTEND;VALUE=DATE:20181105
 SUMMARY:Mjøndalen 2-4 Viking
@@ -1254,7 +1897,7 @@ DESCRIPTION:Norwegian First Division
 END:VEVENT
 BEGIN:VEVENT
 UID:divisjon1no-20181111-viking-kongsvinger-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20181111
 DTEND;VALUE=DATE:20181112
 SUMMARY:VIKING | 1. divisjon | Տ30 | 🏟️ | Kongsvinger 🇳🇴
@@ -1262,7 +1905,7 @@ DESCRIPTION:Norwegian First Division
 END:VEVENT
 BEGIN:VEVENT
 UID:divisjon1no-20181111-viking-kongsvinger@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20181111
 DTEND;VALUE=DATE:20181112
 SUMMARY:Viking 3-1 Kongsvinger
@@ -1270,7 +1913,7 @@ DESCRIPTION:Norwegian First Division
 END:VEVENT
 BEGIN:VEVENT
 UID:norwegiancup-20190502-fr-yland-viking-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20190502
 DTEND;VALUE=DATE:20190503
 SUMMARY:VIKING | Նորվեգիայի գավաթ | Առաջին փուլ | 
@@ -1280,7 +1923,7 @@ DESCRIPTION:Սկիզբ: 18:00 (Europe/Madrid) · Նորվեգիայի գա
 END:VEVENT
 BEGIN:VEVENT
 UID:norwegiancup-20190502-fr-yland-viking@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20190502T160000Z
 DTEND:20190502T174500Z
 SUMMARY:Frøyland 1-3 Viking
@@ -1289,7 +1932,7 @@ LOCATION:Frøyland Stadion\, Kvernaland
 END:VEVENT
 BEGIN:VEVENT
 UID:norwegiancup-20190523-hinna-viking-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20190523
 DTEND;VALUE=DATE:20190524
 SUMMARY:VIKING | Նորվեգիայի գավաթ | Երկրորդ փուլ 
@@ -1299,7 +1942,7 @@ DESCRIPTION:Սկիզբ: 18:00 (Europe/Madrid) · Նորվեգիայի գա
 END:VEVENT
 BEGIN:VEVENT
 UID:norwegiancup-20190523-hinna-viking@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20190523T160000Z
 DTEND:20190523T174500Z
 SUMMARY:Hinna 1-4 Viking
@@ -1308,7 +1951,7 @@ LOCATION:Wintershallbanen\, Stavanger
 END:VEVENT
 BEGIN:VEVENT
 UID:norwegiancup-20190619-sandnes-ulf-viking-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20190619
 DTEND;VALUE=DATE:20190620
 SUMMARY:VIKING | Նորվեգիայի գավաթ | Երրորդ փուլ | 
@@ -1318,7 +1961,7 @@ DESCRIPTION:Սկիզբ: 18:00 (Europe/Madrid) · Նորվեգիայի գա
 END:VEVENT
 BEGIN:VEVENT
 UID:norwegiancup-20190619-sandnes-ulf-viking@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20190619T160000Z
 DTEND:20190619T174500Z
 SUMMARY:Sandnes Ulf 1-2 Viking
@@ -1327,7 +1970,7 @@ LOCATION:Sandnes Stadion\, Sandnes
 END:VEVENT
 BEGIN:VEVENT
 UID:norwegiancup-20190626-viking-stab-k-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20190626
 DTEND;VALUE=DATE:20190627
 SUMMARY:VIKING | Նորվեգիայի գավաթ | Չորրորդ փուլ 
@@ -1337,7 +1980,7 @@ DESCRIPTION:Սկիզբ: 18:00 (Europe/Madrid) · Նորվեգիայի գա
 END:VEVENT
 BEGIN:VEVENT
 UID:norwegiancup-20190626-viking-stab-k@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20190626T160000Z
 DTEND:20190626T174500Z
 SUMMARY:Viking 5-2 Stabæk
@@ -1346,7 +1989,7 @@ LOCATION:Viking Stadion\, Stavanger
 END:VEVENT
 BEGIN:VEVENT
 UID:norwegiancup-20190926-aalesund-viking-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20190926
 DTEND;VALUE=DATE:20190927
 SUMMARY:VIKING | Նորվեգիայի գավաթ | Քառորդ եզրափ
@@ -1356,7 +1999,7 @@ DESCRIPTION:Սկիզբ: 20:00 (Europe/Madrid) · Նորվեգիայի գա
 END:VEVENT
 BEGIN:VEVENT
 UID:norwegiancup-20190926-aalesund-viking@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20190926T180000Z
 DTEND:20190926T194500Z
 SUMMARY:Aalesund 1-1 Viking
@@ -1365,7 +2008,7 @@ LOCATION:Color Line Stadion\, Ålesund
 END:VEVENT
 BEGIN:VEVENT
 UID:norwegiancup-20191030-viking-ranheim-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20191030
 DTEND;VALUE=DATE:20191031
 SUMMARY:VIKING | Նորվեգիայի գավաթ | Կիսաեզրափակի
@@ -1375,7 +2018,7 @@ DESCRIPTION:Սկիզբ: 20:00 (Europe/Madrid) · Նորվեգիայի գա
 END:VEVENT
 BEGIN:VEVENT
 UID:norwegiancup-20191030-viking-ranheim@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20191030T190000Z
 DTEND:20191030T204500Z
 SUMMARY:Viking 3-0 Ranheim
@@ -1384,7 +2027,7 @@ LOCATION:Viking Stadion\, Stavanger
 END:VEVENT
 BEGIN:VEVENT
 UID:norwegiancup-20191208-haugesund-viking-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20191208
 DTEND;VALUE=DATE:20191209
 SUMMARY:VIKING | Նորվեգիայի գավաթ | Եզրափակիչ | ✈
@@ -1394,7 +2037,7 @@ DESCRIPTION:Սկիզբ: 13:15 (Europe/Madrid) · Նորվեգիայի գա
 END:VEVENT
 BEGIN:VEVENT
 UID:norwegiancup-20191208-haugesund-viking@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20191208T121500Z
 DTEND:20191208T140000Z
 SUMMARY:Haugesund 0-1 Viking
@@ -1403,7 +2046,7 @@ LOCATION:Ullevaal Stadion\, Oslo
 END:VEVENT
 BEGIN:VEVENT
 UID:norwegiancup-20210725-staal-j-rpeland-viking-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20210725
 DTEND;VALUE=DATE:20210726
 SUMMARY:VIKING | Նորվեգիայի գավաթ | Առաջին փուլ | 
@@ -1413,7 +2056,7 @@ DESCRIPTION:Սկիզբ: 18:00 (Europe/Madrid) · Նորվեգիայի գա
 END:VEVENT
 BEGIN:VEVENT
 UID:norwegiancup-20210725-staal-j-rpeland-viking@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20210725T160000Z
 DTEND:20210725T174500Z
 SUMMARY:Staal Jørpeland 2-3 Viking
@@ -1422,7 +2065,7 @@ LOCATION:Jørpeland Stadion\, Jørpeland
 END:VEVENT
 BEGIN:VEVENT
 UID:norwegiancup-20210801-djerv-1919-viking-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20210801
 DTEND;VALUE=DATE:20210802
 SUMMARY:VIKING | Նորվեգիայի գավաթ | Երկրորդ փուլ 
@@ -1432,7 +2075,7 @@ DESCRIPTION:Սկիզբ: 16:00 (Europe/Madrid) · Նորվեգիայի գա
 END:VEVENT
 BEGIN:VEVENT
 UID:norwegiancup-20210801-djerv-1919-viking@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20210801T140000Z
 DTEND:20210801T154500Z
 SUMMARY:Djerv 1919 0-2 Viking
@@ -1441,7 +2084,7 @@ LOCATION:Djervbanen\, Haugesund
 END:VEVENT
 BEGIN:VEVENT
 UID:norwegiancup-20210922-viking-rosenborg-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20210922
 DTEND;VALUE=DATE:20210923
 SUMMARY:VIKING | Նորվեգիայի գավաթ | Երրորդ փուլ | 
@@ -1451,7 +2094,7 @@ DESCRIPTION:Սկիզբ: 20:10 (Europe/Madrid) · Նորվեգիայի գա
 END:VEVENT
 BEGIN:VEVENT
 UID:norwegiancup-20210922-viking-rosenborg@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20210922T181000Z
 DTEND:20210922T195500Z
 SUMMARY:Viking 3-1 Rosenborg
@@ -1460,7 +2103,7 @@ LOCATION:Viking Stadion\, Stavanger
 END:VEVENT
 BEGIN:VEVENT
 UID:norwegiancup-20220312-kongsvinger-viking-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20220312
 DTEND;VALUE=DATE:20220313
 SUMMARY:VIKING | Նորվեգիայի գավաթ | Չորրորդ փուլ 
@@ -1470,7 +2113,7 @@ DESCRIPTION:Սկիզբ: 15:00 (Europe/Madrid) · Նորվեգիայի գա
 END:VEVENT
 BEGIN:VEVENT
 UID:norwegiancup-20220312-kongsvinger-viking@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20220312T140000Z
 DTEND:20220312T154500Z
 SUMMARY:Kongsvinger 0-2 Viking
@@ -1479,7 +2122,7 @@ LOCATION:Gjemselund Stadion\, Kongsvinger
 END:VEVENT
 BEGIN:VEVENT
 UID:norwegiancup-20220319-kfum-oslo-viking-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20220319
 DTEND;VALUE=DATE:20220320
 SUMMARY:VIKING | Նորվեգիայի գավաթ | Քառորդ եզրափ
@@ -1489,7 +2132,7 @@ DESCRIPTION:Սկիզբ: 16:15 (Europe/Madrid) · Նորվեգիայի գա
 END:VEVENT
 BEGIN:VEVENT
 UID:norwegiancup-20220319-kfum-oslo-viking@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20220319T151500Z
 DTEND:20220319T170000Z
 SUMMARY:KFUM Oslo 0-5 Viking
@@ -1498,7 +2141,7 @@ LOCATION:Intility Arena\, Oslo
 END:VEVENT
 BEGIN:VEVENT
 UID:norwegiancup-20220421-bod-glimt-viking-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20220421
 DTEND;VALUE=DATE:20220422
 SUMMARY:VIKING | Նորվեգիայի գավաթ | Կիսաեզրափակի
@@ -1508,7 +2151,7 @@ DESCRIPTION:Սկիզբ: 20:10 (Europe/Madrid) · Նորվեգիայի գա
 END:VEVENT
 BEGIN:VEVENT
 UID:norwegiancup-20220421-bod-glimt-viking@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20220421T181000Z
 DTEND:20220421T195500Z
 SUMMARY:Bodø/Glimt 2-1 Viking
@@ -1517,7 +2160,7 @@ LOCATION:Aspmyra Stadion\, Bodø
 END:VEVENT
 BEGIN:VEVENT
 UID:norwegiancup-20220519-rosseland-viking-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20220519
 DTEND;VALUE=DATE:20220520
 SUMMARY:VIKING | Նորվեգիայի գավաթ | Առաջին փուլ | 
@@ -1527,7 +2170,7 @@ DESCRIPTION:Սկիզբ: 18:00 (Europe/Madrid) · Նորվեգիայի գա
 END:VEVENT
 BEGIN:VEVENT
 UID:norwegiancup-20220519-rosseland-viking@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20220519T160000Z
 DTEND:20220519T174500Z
 SUMMARY:Rosseland 1-6 Viking
@@ -1536,7 +2179,7 @@ LOCATION:Rosseland Kunstgress\, Bryne
 END:VEVENT
 BEGIN:VEVENT
 UID:norwegiancup-20220622-vard-haugesund-viking-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20220622
 DTEND;VALUE=DATE:20220623
 SUMMARY:VIKING | Նորվեգիայի գավաթ | Երկրորդ փուլ 
@@ -1546,7 +2189,7 @@ DESCRIPTION:Սկիզբ: 18:00 (Europe/Madrid) · Նորվեգիայի գա
 END:VEVENT
 BEGIN:VEVENT
 UID:norwegiancup-20220622-vard-haugesund-viking@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20220622T160000Z
 DTEND:20220622T174500Z
 SUMMARY:Vard Haugesund 1-2 Viking
@@ -1555,7 +2198,7 @@ LOCATION:Haugesund Stadion\, Haugesund
 END:VEVENT
 BEGIN:VEVENT
 UID:norwegiancup-20221012-viking-kristiansund-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20221012
 DTEND;VALUE=DATE:20221013
 SUMMARY:VIKING | Նորվեգիայի գավաթ | Երրորդ փուլ | 
@@ -1565,7 +2208,7 @@ DESCRIPTION:Սկիզբ: 18:00 (Europe/Madrid) · Նորվեգիայի գա
 END:VEVENT
 BEGIN:VEVENT
 UID:norwegiancup-20221012-viking-kristiansund@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20221012T160000Z
 DTEND:20221012T174500Z
 SUMMARY:Viking 1-0 Kristiansund
@@ -1574,7 +2217,7 @@ LOCATION:Viking Stadion\, Stavanger
 END:VEVENT
 BEGIN:VEVENT
 UID:norwegiancup-20230312-viking-rosenborg-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20230312
 DTEND;VALUE=DATE:20230313
 SUMMARY:VIKING | Նորվեգիայի գավաթ | Չորրորդ փուլ 
@@ -1584,7 +2227,7 @@ DESCRIPTION:Սկիզբ: 20:15 (Europe/Madrid) · Նորվեգիայի գա
 END:VEVENT
 BEGIN:VEVENT
 UID:norwegiancup-20230312-viking-rosenborg@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20230312T191500Z
 DTEND:20230312T210000Z
 SUMMARY:Viking 2-0 Rosenborg
@@ -1593,7 +2236,7 @@ LOCATION:Viking Stadion\, Stavanger
 END:VEVENT
 BEGIN:VEVENT
 UID:norwegiancup-20230318-bod-glimt-viking-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20230318
 DTEND;VALUE=DATE:20230319
 SUMMARY:VIKING | Նորվեգիայի գավաթ | Քառորդ եզրափ
@@ -1603,7 +2246,7 @@ DESCRIPTION:Սկիզբ: 16:15 (Europe/Madrid) · Նորվեգիայի գա
 END:VEVENT
 BEGIN:VEVENT
 UID:norwegiancup-20230318-bod-glimt-viking@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20230318T151500Z
 DTEND:20230318T170000Z
 SUMMARY:Bodø/Glimt 5-3 Viking
@@ -1612,7 +2255,7 @@ LOCATION:Aspmyra Stadion\, Bodø
 END:VEVENT
 BEGIN:VEVENT
 UID:norwegiancup-20230524-forus-og-gausel-viking-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20230524
 DTEND;VALUE=DATE:20230525
 SUMMARY:VIKING | Նորվեգիայի գավաթ | Առաջին փուլ | 
@@ -1622,7 +2265,7 @@ DESCRIPTION:Սկիզբ: 18:00 (Europe/Madrid) · Նորվեգիայի գա
 END:VEVENT
 BEGIN:VEVENT
 UID:norwegiancup-20230524-forus-og-gausel-viking@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20230524T160000Z
 DTEND:20230524T174500Z
 SUMMARY:Forus og Gausel 0-5 Viking
@@ -1631,7 +2274,7 @@ LOCATION:XL-Bygg-banen\, Stavanger
 END:VEVENT
 BEGIN:VEVENT
 UID:norwegiancup-20230601-vidar-viking-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20230601
 DTEND;VALUE=DATE:20230602
 SUMMARY:VIKING | Նորվեգիայի գավաթ | Երկրորդ փուլ 
@@ -1641,7 +2284,7 @@ DESCRIPTION:Սկիզբ: 18:00 (Europe/Madrid) · Նորվեգիայի գա
 END:VEVENT
 BEGIN:VEVENT
 UID:norwegiancup-20230601-vidar-viking@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20230601T160000Z
 DTEND:20230601T174500Z
 SUMMARY:Vidar 0-2 Viking
@@ -1650,7 +2293,7 @@ LOCATION:Lassa Idrettspark\, Stavanger
 END:VEVENT
 BEGIN:VEVENT
 UID:norwegiancup-20230607-fredrikstad-viking-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20230607
 DTEND;VALUE=DATE:20230608
 SUMMARY:VIKING | Նորվեգիայի գավաթ | Երրորդ փուլ | 
@@ -1660,7 +2303,7 @@ DESCRIPTION:Սկիզբ: 20:00 (Europe/Madrid) · Նորվեգիայի գա
 END:VEVENT
 BEGIN:VEVENT
 UID:norwegiancup-20230607-fredrikstad-viking@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20230607T180000Z
 DTEND:20230607T194500Z
 SUMMARY:Fredrikstad 1-2 Viking
@@ -1669,7 +2312,7 @@ LOCATION:Fredrikstad Stadion\, Fredrikstad
 END:VEVENT
 BEGIN:VEVENT
 UID:norwegiancup-20230628-raufoss-viking-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20230628
 DTEND;VALUE=DATE:20230629
 SUMMARY:VIKING | Նորվեգիայի գավաթ | Չորրորդ փուլ 
@@ -1679,7 +2322,7 @@ DESCRIPTION:Սկիզբ: 18:00 (Europe/Madrid) · Նորվեգիայի գա
 END:VEVENT
 BEGIN:VEVENT
 UID:norwegiancup-20230628-raufoss-viking@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20230628T160000Z
 DTEND:20230628T174500Z
 SUMMARY:Raufoss 4-4 Viking
@@ -1689,7 +2332,7 @@ LOCATION:Nammo Stadion\, Raufoss
 END:VEVENT
 BEGIN:VEVENT
 UID:norwegiancup-20240410-varhaug-viking-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20240410
 DTEND;VALUE=DATE:20240411
 SUMMARY:VIKING | Նորվեգիայի գավաթ | Առաջին փուլ | 
@@ -1699,7 +2342,7 @@ DESCRIPTION:Սկիզբ: 18:00 (Europe/Madrid) · Նորվեգիայի գա
 END:VEVENT
 BEGIN:VEVENT
 UID:norwegiancup-20240410-varhaug-viking@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20240410T160000Z
 DTEND:20240410T174500Z
 SUMMARY:Varhaug 0-5 Viking
@@ -1708,7 +2351,7 @@ LOCATION:Varhaug Stadion\, Varhaug
 END:VEVENT
 BEGIN:VEVENT
 UID:norwegiancup-20240424-torvastad-viking-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20240424
 DTEND;VALUE=DATE:20240425
 SUMMARY:VIKING | Նորվեգիայի գավաթ | Երկրորդ փուլ 
@@ -1718,7 +2361,7 @@ DESCRIPTION:Սկիզբ: 18:00 (Europe/Madrid) · Նորվեգիայի գա
 END:VEVENT
 BEGIN:VEVENT
 UID:norwegiancup-20240424-torvastad-viking@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20240424T160000Z
 DTEND:20240424T174500Z
 SUMMARY:Torvastad 3-4 Viking
@@ -1727,7 +2370,7 @@ LOCATION:Torvastad idrettssenter\, Torvastad
 END:VEVENT
 BEGIN:VEVENT
 UID:norwegiancup-20240501-tromsdalen-viking-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20240501
 DTEND;VALUE=DATE:20240502
 SUMMARY:VIKING | Նորվեգիայի գավաթ | Երրորդ փուլ | 
@@ -1737,7 +2380,7 @@ DESCRIPTION:Սկիզբ: 16:00 (Europe/Madrid) · Նորվեգիայի գա
 END:VEVENT
 BEGIN:VEVENT
 UID:norwegiancup-20240501-tromsdalen-viking@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20240501T140000Z
 DTEND:20240501T154500Z
 SUMMARY:Tromsdalen 0-4 Viking
@@ -1746,7 +2389,7 @@ LOCATION:TUIL Arena\, Tromsø
 END:VEVENT
 BEGIN:VEVENT
 UID:norwegiancup-20240508-levanger-viking-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20240508
 DTEND;VALUE=DATE:20240509
 SUMMARY:VIKING | Նորվեգիայի գավաթ | Չորրորդ փուլ 
@@ -1756,7 +2399,7 @@ DESCRIPTION:Սկիզբ: 19:05 (Europe/Madrid) · Նորվեգիայի գա
 END:VEVENT
 BEGIN:VEVENT
 UID:norwegiancup-20240508-levanger-viking@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20240508T170500Z
 DTEND:20240508T185000Z
 SUMMARY:Levanger 4-2 Viking
@@ -1765,7 +2408,7 @@ LOCATION:Moan Fritidspark\, Levanger
 END:VEVENT
 BEGIN:VEVENT
 UID:norwegiancup-20250413-hana-viking-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20250413
 DTEND;VALUE=DATE:20250414
 SUMMARY:VIKING | Նորվեգիայի գավաթ | Առաջին փուլ | 
@@ -1775,7 +2418,7 @@ DESCRIPTION:Սկիզբ: 16:00 (Europe/Madrid) · Նորվեգիայի գա
 END:VEVENT
 BEGIN:VEVENT
 UID:norwegiancup-20250413-hana-viking@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20250413T140000Z
 DTEND:20250413T154500Z
 SUMMARY:Hana 0-6 Viking
@@ -1784,7 +2427,7 @@ LOCATION:Hanabanen\, Sandnes
 END:VEVENT
 BEGIN:VEVENT
 UID:norwegiancup-20250424-fl-y-viking-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20250424
 DTEND;VALUE=DATE:20250425
 SUMMARY:VIKING | Նորվեգիայի գավաթ | Երկրորդ փուլ 
@@ -1794,7 +2437,7 @@ DESCRIPTION:Սկիզբ: 18:00 (Europe/Madrid) · Նորվեգիայի գա
 END:VEVENT
 BEGIN:VEVENT
 UID:norwegiancup-20250424-fl-y-viking@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20250424T160000Z
 DTEND:20250424T174500Z
 SUMMARY:Fløy 0-3 Viking
@@ -1803,7 +2446,7 @@ LOCATION:Cemo Arena\, Flekkerøy
 END:VEVENT
 BEGIN:VEVENT
 UID:norwegiancup-20250507-moss-viking-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20250507
 DTEND;VALUE=DATE:20250508
 SUMMARY:VIKING | Նորվեգիայի գավաթ | Երրորդ փուլ | 
@@ -1813,7 +2456,7 @@ DESCRIPTION:Սկիզբ: 19:05 (Europe/Madrid) · Նորվեգիայի գա
 END:VEVENT
 BEGIN:VEVENT
 UID:norwegiancup-20250507-moss-viking@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20250507T170500Z
 DTEND:20250507T185000Z
 SUMMARY:Moss 0-1 Viking
@@ -1822,7 +2465,7 @@ LOCATION:Melløs Stadion\, Moss
 END:VEVENT
 BEGIN:VEVENT
 UID:norwegiancup-20250520-asane-viking-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20250520
 DTEND;VALUE=DATE:20250521
 SUMMARY:VIKING | Նորվեգիայի գավաթ | Չորրորդ փուլ 
@@ -1832,7 +2475,7 @@ DESCRIPTION:Սկիզբ: 18:00 (Europe/Madrid) · Նորվեգիայի գա
 END:VEVENT
 BEGIN:VEVENT
 UID:norwegiancup-20250520-asane-viking@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20250520T160000Z
 DTEND:20250520T174500Z
 SUMMARY:Åsane 0-7 Viking
@@ -1841,7 +2484,7 @@ LOCATION:Åsane Arena\, Bergen
 END:VEVENT
 BEGIN:VEVENT
 UID:norwegiancup-20250625-aalesund-viking-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20250625
 DTEND;VALUE=DATE:20250626
 SUMMARY:VIKING | Նորվեգիայի գավաթ | Քառորդ եզրափ
@@ -1851,7 +2494,7 @@ DESCRIPTION:Սկիզբ: 18:00 (Europe/Madrid) · Նորվեգիայի գա
 END:VEVENT
 BEGIN:VEVENT
 UID:norwegiancup-20250625-aalesund-viking@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20250625T160000Z
 DTEND:20250625T174500Z
 SUMMARY:Aalesund 0-1 Viking
@@ -1860,7 +2503,7 @@ LOCATION:Color Line Stadion\, Ålesund
 END:VEVENT
 BEGIN:VEVENT
 UID:norwegiancup-20250709-sarpsborg-08-viking-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20250709
 DTEND;VALUE=DATE:20250710
 SUMMARY:VIKING | Նորվեգիայի գավաթ | Կիսաեզրափակի
@@ -1870,7 +2513,7 @@ DESCRIPTION:Սկիզբ: 20:00 (Europe/Madrid) · Նորվեգիայի գա
 END:VEVENT
 BEGIN:VEVENT
 UID:norwegiancup-20250709-sarpsborg-08-viking@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20250709T180000Z
 DTEND:20250709T194500Z
 SUMMARY:Sarpsborg 08 1-0 Viking
@@ -1879,7 +2522,7 @@ LOCATION:Sarpsborg Stadion\, Sarpsborg
 END:VEVENT
 BEGIN:VEVENT
 UID:eliteserienno-20260314-hamkam-viking-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260314
 DTEND;VALUE=DATE:20260315
 SUMMARY:VIKING | Էլիտեսերիեն | Տ1 | ✈️ | HamKam 🇳🇴
@@ -1888,7 +2531,7 @@ DESCRIPTION:Սկիզբ: 16:00 (Europe/Madrid) · Նորվեգիայի Էլ
 END:VEVENT
 BEGIN:VEVENT
 UID:eliteserienno-20260314-hamkam-viking@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20260314T150000Z
 DTEND:20260314T164500Z
 SUMMARY:HamKam 2-1 Viking
@@ -1897,7 +2540,7 @@ LOCATION:Briskeby Arena\, Hamar
 END:VEVENT
 BEGIN:VEVENT
 UID:eliteserienno-20260321-viking-molde-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260321
 DTEND;VALUE=DATE:20260322
 SUMMARY:VIKING | Էլիտեսերիեն | Տ2 | 🏟️ | Molde 🇳🇴
@@ -1906,7 +2549,7 @@ DESCRIPTION:Սկիզբ: 18:00 (Europe/Madrid) · Նորվեգիայի Էլ
 END:VEVENT
 BEGIN:VEVENT
 UID:eliteserienno-20260321-viking-molde@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20260321T170000Z
 DTEND:20260321T184500Z
 SUMMARY:Viking 4-1 Molde
@@ -1915,7 +2558,7 @@ LOCATION:Øster Hus Arena\, Sandnes
 END:VEVENT
 BEGIN:VEVENT
 UID:eliteserienno-20260406-valerenga-viking-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260406
 DTEND;VALUE=DATE:20260407
 SUMMARY:VIKING | Էլիտեսերիեն | Տ3 | ✈️ | Vålerenga 🇳
@@ -1925,7 +2568,7 @@ DESCRIPTION:Սկիզբ: 14:30 (Europe/Madrid) · Նորվեգիայի Էլ
 END:VEVENT
 BEGIN:VEVENT
 UID:eliteserienno-20260406-valerenga-viking@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20260406T123000Z
 DTEND:20260406T141500Z
 SUMMARY:Vålerenga 0-1 Viking
@@ -1934,7 +2577,7 @@ LOCATION:Intility Arena\, Oslo
 END:VEVENT
 BEGIN:VEVENT
 UID:eliteserienno-20260411-viking-bod-glimt-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260411
 DTEND;VALUE=DATE:20260412
 SUMMARY:VIKING | Էլիտեսերիեն | Տ4 | 🏟️ | Bodø/Glimt 🇳
@@ -1944,7 +2587,7 @@ DESCRIPTION:Սկիզբ: 18:00 (Europe/Madrid) · Նորվեգիայի Էլ
 END:VEVENT
 BEGIN:VEVENT
 UID:eliteserienno-20260411-viking-bod-glimt@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20260411T160000Z
 DTEND:20260411T174500Z
 SUMMARY:Viking 5-0 Bodø/Glimt
@@ -1953,7 +2596,7 @@ LOCATION:Øster Hus Arena\, Sandnes
 END:VEVENT
 BEGIN:VEVENT
 UID:eliteserienno-20260418-viking-sk-brann-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260418
 DTEND;VALUE=DATE:20260419
 SUMMARY:VIKING | Էլիտեսերիեն | Տ5 | 🏟️ | SK Brann 🇳🇴
@@ -1962,7 +2605,7 @@ DESCRIPTION:Սկիզբ: 18:00 (Europe/Madrid) · Նորվեգիայի Էլ
 END:VEVENT
 BEGIN:VEVENT
 UID:eliteserienno-20260418-viking-sk-brann@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20260418T160000Z
 DTEND:20260418T174500Z
 SUMMARY:Viking 3-2 SK Brann
@@ -1971,7 +2614,7 @@ LOCATION:Øster Hus Arena\, Sandnes
 END:VEVENT
 BEGIN:VEVENT
 UID:eliteserienno-20260425-fredrikstad-viking-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260425
 DTEND;VALUE=DATE:20260426
 SUMMARY:VIKING | Էլիտեսերիեն | Տ6 | ✈️ | Fredrikstad 🇳
@@ -1981,7 +2624,7 @@ DESCRIPTION:Սկիզբ: 16:00 (Europe/Madrid) · Նորվեգիայի Էլ
 END:VEVENT
 BEGIN:VEVENT
 UID:eliteserienno-20260425-fredrikstad-viking@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20260425T140000Z
 DTEND:20260425T154500Z
 SUMMARY:Fredrikstad 1-2 Viking
@@ -1990,7 +2633,7 @@ LOCATION:Fredrikstad Stadion\, Fredrikstad
 END:VEVENT
 BEGIN:VEVENT
 UID:eliteserienno-20260501-viking-rosenborg-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260501
 DTEND;VALUE=DATE:20260502
 SUMMARY:VIKING | Էլիտեսերիեն | Տ7 | 🏟️ | Rosenborg 🇳
@@ -2000,7 +2643,7 @@ DESCRIPTION:Սկիզբ: 18:00 (Europe/Madrid) · Նորվեգիայի Էլ
 END:VEVENT
 BEGIN:VEVENT
 UID:eliteserienno-20260501-viking-rosenborg@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20260501T160000Z
 DTEND:20260501T174500Z
 SUMMARY:Viking 3-0 Rosenborg
@@ -2009,7 +2652,7 @@ LOCATION:Øster Hus Arena\, Sandnes
 END:VEVENT
 BEGIN:VEVENT
 UID:eliteserienno-20260510-kfum-oslo-viking-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260510
 DTEND;VALUE=DATE:20260511
 SUMMARY:VIKING | Էլիտեսերիեն | Տ8 | ✈️ | KFUM Oslo 🇳🇴
@@ -2018,7 +2661,7 @@ DESCRIPTION:Սկիզբ: 17:00 (Europe/Madrid) · Նորվեգիայի Էլ
 END:VEVENT
 BEGIN:VEVENT
 UID:eliteserienno-20260510-kfum-oslo-viking@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20260510T150000Z
 DTEND:20260510T164500Z
 SUMMARY:KFUM Oslo 0-2 Viking
@@ -2027,7 +2670,7 @@ LOCATION:KFUM Arena\, Oslo
 END:VEVENT
 BEGIN:VEVENT
 UID:eliteserienno-20260516-viking-start-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260516
 DTEND;VALUE=DATE:20260517
 SUMMARY:VIKING | Էլիտեսերիեն | Տ9 | 🏟️ | Start 🇳🇴
@@ -2036,7 +2679,7 @@ DESCRIPTION:Սկիզբ: 16:00 (Europe/Madrid) · Նորվեգիայի Էլ
 END:VEVENT
 BEGIN:VEVENT
 UID:eliteserienno-20260516-viking-start@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20260516T140000Z
 DTEND:20260516T154500Z
 SUMMARY:Viking 6-3 Start
@@ -2045,7 +2688,7 @@ LOCATION:Øster Hus Arena\, Sandnes
 END:VEVENT
 BEGIN:VEVENT
 UID:eliteserienno-20260524-kristiansund-viking-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260524
 DTEND;VALUE=DATE:20260525
 SUMMARY:VIKING | Էլիտեսերիեն | Տ10 | ✈️ | Kristiansund 🇳
@@ -2056,7 +2699,7 @@ DESCRIPTION:Սկիզբ: 18:00 (Europe/Madrid) · Նորվեգիայի Էլ
 END:VEVENT
 BEGIN:VEVENT
 UID:eliteserienno-20260524-kristiansund-viking@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20260524T160000Z
 DTEND:20260524T174500Z
 SUMMARY:Kristiansund 1-2 Viking
@@ -2065,7 +2708,7 @@ LOCATION:Kristiansund Stadion\, Kristiansund
 END:VEVENT
 BEGIN:VEVENT
 UID:eliteserienno-20260712-sarpsborg-08-viking-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260712
 DTEND;VALUE=DATE:20260713
 SUMMARY:VIKING | Էլիտեսերիեն | Տ13 | ✈️ | Sarpsborg 08 🇳
@@ -2075,7 +2718,7 @@ DESCRIPTION:Սկիզբ: 19:15 (Europe/Madrid) · Նորվեգիայի Էլ
 END:VEVENT
 BEGIN:VEVENT
 UID:eliteserienno-20260712-sarpsborg-08-viking@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20260712T171500Z
 DTEND:20260712T190000Z
 SUMMARY:Sarpsborg 08 1-0 Viking
@@ -2084,7 +2727,7 @@ LOCATION:Sarpsborg Stadion\, Sarpsborg
 END:VEVENT
 BEGIN:VEVENT
 UID:eliteserienno-20260718-viking-sandefjord-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260718
 DTEND;VALUE=DATE:20260719
 SUMMARY:VIKING | Էլիտեսերիեն | Տ14 | 🏟️ | Sandefjord 🇳
@@ -2094,7 +2737,7 @@ DESCRIPTION:Սկիզբ: 18:00 (Europe/Madrid) · Նորվեգիայի Էլ
 END:VEVENT
 BEGIN:VEVENT
 UID:eliteserienno-20260718-viking-sandefjord@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20260718T160000Z
 DTEND:20260718T174500Z
 SUMMARY:Viking 2-1 Sandefjord
@@ -2103,7 +2746,7 @@ LOCATION:Øster Hus Arena\, Sandnes
 END:VEVENT
 BEGIN:VEVENT
 UID:eliteserienno-20260722-lillestr-m-viking-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260722
 DTEND;VALUE=DATE:20260723
 SUMMARY:VIKING | Էլիտեսերիեն | Տ11 | ✈️ | Lillestrøm 🇳
@@ -2113,7 +2756,7 @@ DESCRIPTION:Սկիզբ: 19:00 (Europe/Madrid) · Նորվեգիայի Էլ
 END:VEVENT
 BEGIN:VEVENT
 UID:eliteserienno-20260722-lillestr-m-viking@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20260722T170000Z
 DTEND:20260722T184500Z
 SUMMARY:Lillestrøm 1-2 Viking
@@ -2122,7 +2765,7 @@ LOCATION:Åråsen Stadion\, Lillestrøm
 END:VEVENT
 BEGIN:VEVENT
 UID:eliteserienno-20260726-aalesund-viking-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260726
 DTEND;VALUE=DATE:20260727
 SUMMARY:VIKING | Էլիտեսերիեն | Տ15 | ✈️ | Aalesund 🇳🇴
@@ -2131,7 +2774,7 @@ DESCRIPTION:Սկիզբ: 19:15 (Europe/Madrid) · Նորվեգիայի Էլ
 END:VEVENT
 BEGIN:VEVENT
 UID:eliteserienno-20260726-aalesund-viking@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20260726T171500Z
 DTEND:20260726T190000Z
 SUMMARY:Aalesund 1-1 Viking
@@ -2140,7 +2783,7 @@ LOCATION:Color Line Stadion\, Ålesund
 END:VEVENT
 BEGIN:VEVENT
 UID:eliteserienno-20260801-start-viking-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260801
 DTEND;VALUE=DATE:20260802
 SUMMARY:VIKING | Էլիտեսերիեն | Տ16 | ✈️ | Start 🇳🇴
@@ -2149,7 +2792,7 @@ DESCRIPTION:Սկիզբ: 18:00 (Europe/Madrid) · Նորվեգիայի Էլ
 END:VEVENT
 BEGIN:VEVENT
 UID:eliteserienno-20260801-start-viking@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20260801T160000Z
 DTEND:20260801T174500Z
 SUMMARY:Start 0-3 Viking
@@ -2158,7 +2801,7 @@ LOCATION:Sør Arena\, Kristiansand
 END:VEVENT
 BEGIN:VEVENT
 UID:eliteserienno-20260808-viking-sarpsborg-08-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260808
 DTEND;VALUE=DATE:20260809
 SUMMARY:VIKING | Էլիտեսերիեն | Տ17 | 🏟️ | Sarpsborg 08 
@@ -2168,7 +2811,7 @@ DESCRIPTION:Սկիզբ: 16:00 (Europe/Madrid) · Նորվեգիայի Էլ
 END:VEVENT
 BEGIN:VEVENT
 UID:eliteserienno-20260808-viking-sarpsborg-08@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20260808T140000Z
 DTEND:20260808T154500Z
 SUMMARY:Viking 2-1 Sarpsborg 08
@@ -2177,7 +2820,7 @@ LOCATION:Øster Hus Arena\, Sandnes
 END:VEVENT
 BEGIN:VEVENT
 UID:eliteserienno-20260814-rosenborg-viking-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260814
 DTEND;VALUE=DATE:20260815
 SUMMARY:VIKING | Էլիտեսերիեն | Տ18 | ✈️ | Rosenborg 🇳
@@ -2187,7 +2830,7 @@ DESCRIPTION:Սկիզբ: 19:00 (Europe/Madrid) · Նորվեգիայի Էլ
 END:VEVENT
 BEGIN:VEVENT
 UID:eliteserienno-20260814-rosenborg-viking@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20260814T170000Z
 DTEND:20260814T184500Z
 SUMMARY:Rosenborg 2-1 Viking
@@ -2196,7 +2839,7 @@ LOCATION:Lerkendal Stadion\, Trondheim
 END:VEVENT
 BEGIN:VEVENT
 UID:eliteserienno-20260830-viking-aalesund-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260830
 DTEND;VALUE=DATE:20260831
 SUMMARY:VIKING | Էլիտեսերիեն | Տ19 | 🏟️ | Aalesund 🇳
@@ -2206,7 +2849,7 @@ DESCRIPTION:Սկիզբ: 17:00 (Europe/Madrid) · Նորվեգիայի Էլ
 END:VEVENT
 BEGIN:VEVENT
 UID:eliteserienno-20260830-viking-aalesund@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20260830T150000Z
 DTEND:20260830T164500Z
 SUMMARY:Viking 2-1 Aalesund
@@ -2215,7 +2858,7 @@ LOCATION:Øster Hus Arena\, Sandnes
 END:VEVENT
 BEGIN:VEVENT
 UID:norwegiancup-20260902-brodd-viking-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260902
 DTEND;VALUE=DATE:20260903
 SUMMARY:VIKING | Նորվեգիայի գավաթ | Առաջին փուլ | 
@@ -2225,7 +2868,7 @@ DESCRIPTION:Սկիզբ: 18:00 (Europe/Madrid) · Նորվեգիայի գա
 END:VEVENT
 BEGIN:VEVENT
 UID:norwegiancup-20260902-brodd-viking@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20260902T160000Z
 DTEND:20260902T174500Z
 SUMMARY:Brodd 1-3 Viking
@@ -2234,7 +2877,7 @@ LOCATION:Midjord idrettspark\, Stavanger
 END:VEVENT
 BEGIN:VEVENT
 UID:eliteserienno-20260904-sandefjord-viking-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260904
 DTEND;VALUE=DATE:20260905
 SUMMARY:VIKING | Էլիտեսերիեն | Տ20 | ✈️ | Sandefjord 🇳
@@ -2244,7 +2887,7 @@ DESCRIPTION:Սկիզբ: 21:00 (Europe/Madrid) · Նորվեգիայի Էլ
 END:VEVENT
 BEGIN:VEVENT
 UID:eliteserienno-20260904-sandefjord-viking@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20260904T190000Z
 DTEND:20260904T204500Z
 SUMMARY:Sandefjord 1-1 Viking
@@ -2253,7 +2896,7 @@ LOCATION:Jotun Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:eliteserienno-20260913-viking-kristiansund-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260913
 DTEND;VALUE=DATE:20260914
 SUMMARY:VIKING | Էլիտեսերիեն | Տ21 | 🏟️ | Kristiansund 
@@ -2263,7 +2906,7 @@ DESCRIPTION:Սկիզբ: 14:30 (Europe/Madrid) · Նորվեգիայի Էլ
 END:VEVENT
 BEGIN:VEVENT
 UID:eliteserienno-20260913-viking-kristiansund@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20260913T123000Z
 DTEND:20260913T141500Z
 SUMMARY:Viking 8-1 Kristiansund
@@ -2272,7 +2915,7 @@ LOCATION:Øster Hus Arena\, Sandnes
 END:VEVENT
 BEGIN:VEVENT
 UID:eliteserienno-20260920-viking-lillestr-m-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20260921
 SUMMARY:VIKING | Էլիտեսերիեն | Տ22 | 🏟️ | Lillestrøm 🇳
@@ -2282,7 +2925,7 @@ DESCRIPTION:Սկիզբ: 17:00 (Europe/Madrid) · Նորվեգիայի Էլ
 END:VEVENT
 BEGIN:VEVENT
 UID:eliteserienno-20260920-viking-lillestr-m@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20260920T150000Z
 DTEND:20260920T164500Z
 SUMMARY:Viking 3-0 Lillestrøm
@@ -2291,7 +2934,7 @@ LOCATION:Øster Hus Arena\, Sandnes
 END:VEVENT
 BEGIN:VEVENT
 UID:norwegiancup-20261001-madla-viking-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20261001
 DTEND;VALUE=DATE:20261002
 SUMMARY:VIKING | Նորվեգիայի գավաթ | Երկրորդ փուլ 
@@ -2301,7 +2944,7 @@ DESCRIPTION:Սկիզբ: 18:00 (Europe/Madrid) · Նորվեգիայի գա
 END:VEVENT
 BEGIN:VEVENT
 UID:norwegiancup-20261001-madla-viking@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20261001T160000Z
 DTEND:20261001T174500Z
 SUMMARY:Madla 0-3 Viking
@@ -2310,7 +2953,7 @@ LOCATION:Madla Handelslag stadion\, Stavanger
 END:VEVENT
 BEGIN:VEVENT
 UID:eliteserienno-20261009-sk-brann-viking-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20261009
 DTEND;VALUE=DATE:20261010
 SUMMARY:VIKING | Էլիտեսերիեն | Տ23 | ✈️ | SK Brann 🇳🇴
@@ -2319,7 +2962,7 @@ DESCRIPTION:Սկիզբ: 19:00 (Europe/Madrid) · Նորվեգիայի Էլ
 END:VEVENT
 BEGIN:VEVENT
 UID:eliteserienno-20261009-sk-brann-viking@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20261009T170000Z
 DTEND:20261009T184500Z
 SUMMARY:SK Brann 0-2 Viking
@@ -2328,7 +2971,7 @@ LOCATION:Brann Stadion\, Bergen
 END:VEVENT
 BEGIN:VEVENT
 UID:eliteserienno-20261017-viking-fredrikstad-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20261017
 DTEND;VALUE=DATE:20261018
 SUMMARY:VIKING | Էլիտեսերիեն | Տ24 | 🏟️ | Fredrikstad 🇳
@@ -2338,7 +2981,7 @@ DESCRIPTION:Սկիզբ: 18:00 (Europe/Madrid) · Նորվեգիայի Էլ
 END:VEVENT
 BEGIN:VEVENT
 UID:eliteserienno-20261017-viking-fredrikstad@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20261017T160000Z
 DTEND:20261017T174500Z
 SUMMARY:Viking 3-2 Fredrikstad
@@ -2347,7 +2990,7 @@ LOCATION:Øster Hus Arena\, Sandnes
 END:VEVENT
 BEGIN:VEVENT
 UID:eliteserienno-20261025-viking-troms-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20261025
 DTEND;VALUE=DATE:20261026
 SUMMARY:VIKING | Էլիտեսերիեն | Տ12 | 🏟️ | Tromsø 🇳🇴
@@ -2356,7 +2999,7 @@ DESCRIPTION:Սկիզբ: 14:30 (Europe/Madrid) · Նորվեգիայի Էլ
 END:VEVENT
 BEGIN:VEVENT
 UID:eliteserienno-20261025-viking-troms@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20261025T133000Z
 DTEND:20261025T151500Z
 SUMMARY:Viking 3-1 Tromsø
@@ -2365,7 +3008,7 @@ LOCATION:Øster Hus Arena\, Sandnes
 END:VEVENT
 BEGIN:VEVENT
 UID:eliteserienno-20261030-bod-glimt-viking-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20261030
 DTEND;VALUE=DATE:20261031
 SUMMARY:VIKING | Էլիտեսերիեն | Տ25 | ✈️ | Bodø/Glimt 🇳
@@ -2375,7 +3018,7 @@ DESCRIPTION:Սկիզբ: 19:00 (Europe/Madrid) · Նորվեգիայի Էլ
 END:VEVENT
 BEGIN:VEVENT
 UID:eliteserienno-20261030-bod-glimt-viking@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20261030T180000Z
 DTEND:20261030T194500Z
 SUMMARY:Bodø/Glimt 3-2 Viking
@@ -2384,7 +3027,7 @@ LOCATION:Aspmyra Stadion\, Bodø
 END:VEVENT
 BEGIN:VEVENT
 UID:eliteserienno-20261108-viking-kfum-oslo-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20261108
 DTEND;VALUE=DATE:20261109
 SUMMARY:VIKING | Էլիտեսերիեն | Տ26 | 🏟️ | KFUM Oslo 🇳
@@ -2394,7 +3037,7 @@ DESCRIPTION:Սկիզբ: 17:00 (Europe/Madrid) · Նորվեգիայի Էլ
 END:VEVENT
 BEGIN:VEVENT
 UID:eliteserienno-20261108-viking-kfum-oslo@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20261108T160000Z
 DTEND:20261108T174500Z
 SUMMARY:Viking 5-1 KFUM Oslo
@@ -2403,7 +3046,7 @@ LOCATION:Øster Hus Arena\, Sandnes
 END:VEVENT
 BEGIN:VEVENT
 UID:eliteserienno-20261121-troms-viking-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20261121
 DTEND;VALUE=DATE:20261122
 SUMMARY:VIKING | Էլիտեսերիեն | Տ27 | ✈️ | Tromsø 🇳🇴
@@ -2412,7 +3055,7 @@ DESCRIPTION:Սկիզբ: 14:00 (Europe/Madrid) · Նորվեգիայի Էլ
 END:VEVENT
 BEGIN:VEVENT
 UID:eliteserienno-20261121-troms-viking@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20261121T130000Z
 DTEND:20261121T144500Z
 SUMMARY:Tromsø 3-2 Viking
@@ -2421,7 +3064,7 @@ LOCATION:Romssa Arena\, Tromsø
 END:VEVENT
 BEGIN:VEVENT
 UID:eliteserienno-20261129-viking-valerenga-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20261129
 DTEND;VALUE=DATE:20261130
 SUMMARY:VIKING | Էլիտեսերիեն | Տ28 | 🏟️ | Vålerenga 🇳
@@ -2431,7 +3074,7 @@ DESCRIPTION:Սկիզբ: 19:15 (Europe/Madrid) · Նորվեգիայի Էլ
 END:VEVENT
 BEGIN:VEVENT
 UID:eliteserienno-20261129-viking-valerenga@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20261129T181500Z
 DTEND:20261129T200000Z
 SUMMARY:Viking 7-2 Vålerenga
@@ -2440,7 +3083,7 @@ LOCATION:Øster Hus Arena\, Sandnes
 END:VEVENT
 BEGIN:VEVENT
 UID:eliteserienno-20261204-molde-viking-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:VIKING | Էլիտեսերիեն | Տ29 | ✈️ | Molde 🇳🇴
@@ -2449,7 +3092,7 @@ DESCRIPTION:Սկիզբ: 19:00 (Europe/Madrid) · Նորվեգիայի Էլ
 END:VEVENT
 BEGIN:VEVENT
 UID:eliteserienno-20261204-molde-viking@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20261204T180000Z
 DTEND:20261204T194500Z
 SUMMARY:Molde 3-5 Viking
@@ -2458,7 +3101,7 @@ LOCATION:Aker Stadion\, Molde
 END:VEVENT
 BEGIN:VEVENT
 UID:eliteserienno-20261213-viking-hamkam-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:VIKING | Էլիտեսերիեն | Տ30 | 🏟️ | HamKam 🇳🇴
@@ -2467,7 +3110,7 @@ DESCRIPTION:Սկիզբ: 17:00 (Europe/Madrid) · Նորվեգիայի Էլ
 END:VEVENT
 BEGIN:VEVENT
 UID:eliteserienno-20261213-viking-hamkam@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20261213T160000Z
 DTEND:20261213T174500Z
 SUMMARY:Viking 3-0 HamKam
@@ -2476,7 +3119,7 @@ LOCATION:Øster Hus Arena\, Sandnes
 END:VEVENT
 BEGIN:VEVENT
 UID:norwegiancup-20270228-viking-kfum-oslo-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:VIKING | Նորվեգիայի գավաթ | Երրորդ փուլ | 
@@ -2486,7 +3129,7 @@ DESCRIPTION:Ժամը սպասում է հաստատման · Նորվեգի
 END:VEVENT
 BEGIN:VEVENT
 UID:norwegiancup-20270228-viking-kfum-oslo@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:Viking - KFUM Oslo · TBD

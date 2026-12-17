@@ -4,13 +4,50 @@ PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Universitatea Cluj · Totes les competicions
-X-WR-CALDESC:Totes les competicions: Cupa României\, Liga I\, Supercupa Ro
- mâniei.
-X-SPORTCAL-COMBINED:cuparomaniei,liga1ro,supercuparomaniei
+X-WR-CALDESC:Totes les competicions: Cupa României\, Europa League\, Liga 
+ I\, Supercupa României.
+X-SPORTCAL-COMBINED:cuparomaniei,europa,liga1ro,supercuparomaniei
+BEGIN:VEVENT
+UID:europa-19720913-universitatea-cluj-pfc-levski-sofia-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19720913
+DTEND;VALUE=DATE:19720914
+SUMMARY:U CLUJ | Liga e Evropës | Raundi i parë | 🏟️ | PFC Levski So
+ fia 🇧🇬
+DESCRIPTION:Liga e Evropës e UEFA-s\nStadiumi: Stadionul Municipal\, Cluj-
+ Napoca
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19720913-universitatea-cluj-pfc-levski-sofia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19720913
+DTEND;VALUE=DATE:19720914
+SUMMARY:Universitatea Cluj 4-1 PFC Levski Sofia
+DESCRIPTION:Liga e Evropës e UEFA-s
+LOCATION:Stadionul Municipal\, Cluj-Napoca
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19721004-pfc-levski-sofia-universitatea-cluj-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19721004
+DTEND;VALUE=DATE:19721005
+SUMMARY:U CLUJ | Liga e Evropës | Raundi i parë | ✈️ | PFC Levski Sof
+ ia 🇧🇬
+DESCRIPTION:Liga e Evropës e UEFA-s\nStadiumi: Levski Stadium\, Sofia
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19721004-pfc-levski-sofia-universitatea-cluj@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19721004
+DTEND;VALUE=DATE:19721005
+SUMMARY:PFC Levski Sofia 5-1 Universitatea Cluj
+DESCRIPTION:Liga e Evropës e UEFA-s
+LOCATION:Levski Stadium\, Sofia
+END:VEVENT
 BEGIN:VEVENT
 UID:supercuparomaniei-20260712-cs-universitatea-craiova-universitatea-cluj-
  dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260712
 DTEND;VALUE=DATE:20260713
 SUMMARY:U CLUJ | Superkupa e Rumanisë | Finalja | ✈️ | CS Universitate
@@ -21,7 +58,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:supercuparomaniei-20260712-cs-universitatea-craiova-universitatea-cluj@
  sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261217T075950Z
 DTSTART:20260712T173000Z
 DTEND:20260712T191500Z
 SUMMARY:CS Universitatea Craiova 1-1 Universitatea Cluj
@@ -31,7 +68,7 @@ LOCATION:Ion Oblemenco Stadium\, Craiova
 END:VEVENT
 BEGIN:VEVENT
 UID:liga1ro-20260719-universitatea-cluj-farul-constanta-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260719
 DTEND;VALUE=DATE:20260720
 SUMMARY:U CLUJ | Liga I | J1 | 🏟️ | Farul Constanța 🇷🇴
@@ -40,7 +77,7 @@ DESCRIPTION:Fillimi: 16:00 (Europe/Madrid) · Liga I rumune\nStadiumi: Cluj
 END:VEVENT
 BEGIN:VEVENT
 UID:liga1ro-20260719-universitatea-cluj-farul-constanta@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261217T075950Z
 DTSTART:20260719T140000Z
 DTEND:20260719T154500Z
 SUMMARY:Universitatea Cluj 2-1 Farul Constanța
@@ -49,7 +86,7 @@ LOCATION:Cluj Arena\, Cluj-Napoca
 END:VEVENT
 BEGIN:VEVENT
 UID:liga1ro-20260726-sepsi-sfantu-gheorghe-universitatea-cluj-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260726
 DTEND;VALUE=DATE:20260727
 SUMMARY:U CLUJ | Liga I | J2 | ✈️ | Sepsi Sfântu Gheorghe 🇷🇴
@@ -58,7 +95,7 @@ DESCRIPTION:Fillimi: 16:30 (Europe/Madrid) · Liga I rumune\nStadiumi: Seps
 END:VEVENT
 BEGIN:VEVENT
 UID:liga1ro-20260726-sepsi-sfantu-gheorghe-universitatea-cluj@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261217T075950Z
 DTSTART:20260726T143000Z
 DTEND:20260726T161500Z
 SUMMARY:Sepsi Sfântu Gheorghe 1-0 Universitatea Cluj
@@ -67,7 +104,7 @@ LOCATION:Sepsi Arena\, Sfântu Gheorghe
 END:VEVENT
 BEGIN:VEVENT
 UID:liga1ro-20260803-universitatea-cluj-botosani-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260803
 DTEND;VALUE=DATE:20260804
 SUMMARY:U CLUJ | Liga I | J3 | 🏟️ | Botoșani 🇷🇴
@@ -76,7 +113,7 @@ DESCRIPTION:Fillimi: 17:30 (Europe/Madrid) · Liga I rumune\nStadiumi: Cluj
 END:VEVENT
 BEGIN:VEVENT
 UID:liga1ro-20260803-universitatea-cluj-botosani@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261217T075950Z
 DTSTART:20260803T153000Z
 DTEND:20260803T171500Z
 SUMMARY:Universitatea Cluj 2-1 Botoșani
@@ -85,7 +122,7 @@ LOCATION:Cluj Arena\, Cluj-Napoca
 END:VEVENT
 BEGIN:VEVENT
 UID:liga1ro-20260817-universitatea-cluj-uta-arad-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260817
 DTEND;VALUE=DATE:20260818
 SUMMARY:U CLUJ | Liga I | J5 | 🏟️ | UTA Arad 🇷🇴
@@ -94,7 +131,7 @@ DESCRIPTION:Fillimi: 17:30 (Europe/Madrid) · Liga I rumune\nStadiumi: Cluj
 END:VEVENT
 BEGIN:VEVENT
 UID:liga1ro-20260817-universitatea-cluj-uta-arad@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261217T075950Z
 DTSTART:20260817T153000Z
 DTEND:20260817T171500Z
 SUMMARY:Universitatea Cluj 2-1 UTA Arad
@@ -103,7 +140,7 @@ LOCATION:Cluj Arena\, Cluj-Napoca
 END:VEVENT
 BEGIN:VEVENT
 UID:liga1ro-20260822-dinamo-bucuresti-universitatea-cluj-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260822
 DTEND;VALUE=DATE:20260823
 SUMMARY:U CLUJ | Liga I | J6 | ✈️ | Dinamo București 🇷🇴
@@ -112,7 +149,7 @@ DESCRIPTION:Fillimi: 20:30 (Europe/Madrid) · Liga I rumune\nStadiumi: Stad
 END:VEVENT
 BEGIN:VEVENT
 UID:liga1ro-20260822-dinamo-bucuresti-universitatea-cluj@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261217T075950Z
 DTSTART:20260822T183000Z
 DTEND:20260822T201500Z
 SUMMARY:Dinamo București 2-1 Universitatea Cluj
@@ -121,7 +158,7 @@ LOCATION:Stadionul Dinamo\, Bucharest
 END:VEVENT
 BEGIN:VEVENT
 UID:liga1ro-20260828-universitatea-cluj-petrolul-ploiesti-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260828
 DTEND;VALUE=DATE:20260829
 SUMMARY:U CLUJ | Liga I | J7 | 🏟️ | Petrolul Ploiești 🇷🇴
@@ -130,7 +167,7 @@ DESCRIPTION:Fillimi: 20:00 (Europe/Madrid) · Liga I rumune\nStadiumi: Cluj
 END:VEVENT
 BEGIN:VEVENT
 UID:liga1ro-20260828-universitatea-cluj-petrolul-ploiesti@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261217T075950Z
 DTSTART:20260828T180000Z
 DTEND:20260828T194500Z
 SUMMARY:Universitatea Cluj 2-3 Petrolul Ploiești
@@ -139,7 +176,7 @@ LOCATION:Cluj Arena\, Cluj-Napoca
 END:VEVENT
 BEGIN:VEVENT
 UID:cuparomaniei-20260901-universitatea-cluj-petrolul-ploiesti-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260901
 DTEND;VALUE=DATE:20260902
 SUMMARY:U CLUJ | Cupa României | Faza e grupeve - Grupi B | 🏟️ | Petr
@@ -149,7 +186,7 @@ DESCRIPTION:Fillimi: 20:00 (Europe/Madrid) · Cupa României\nStadiumi: Clu
 END:VEVENT
 BEGIN:VEVENT
 UID:cuparomaniei-20260901-universitatea-cluj-petrolul-ploiesti@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261217T075950Z
 DTSTART:20260901T180000Z
 DTEND:20260901T194500Z
 SUMMARY:Universitatea Cluj 1-0 Petrolul Ploiești
@@ -159,7 +196,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:liga1ro-20260907-cs-universitatea-craiova-universitatea-cluj-dia@sportc
  al
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260907
 DTEND;VALUE=DATE:20260908
 SUMMARY:U CLUJ | Liga I | J8 | ✈️ | CS Universitatea Craiova 🇷🇴
@@ -168,7 +205,7 @@ DESCRIPTION:Fillimi: 19:30 (Europe/Madrid) · Liga I rumune\nStadiumi: Ion
 END:VEVENT
 BEGIN:VEVENT
 UID:liga1ro-20260907-cs-universitatea-craiova-universitatea-cluj@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261217T075950Z
 DTSTART:20260907T173000Z
 DTEND:20260907T191500Z
 SUMMARY:CS Universitatea Craiova 4-0 Universitatea Cluj
@@ -177,7 +214,7 @@ LOCATION:Ion Oblemenco\, Craiova
 END:VEVENT
 BEGIN:VEVENT
 UID:liga1ro-20260914-universitatea-cluj-otelul-galati-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260914
 DTEND;VALUE=DATE:20260915
 SUMMARY:U CLUJ | Liga I | J9 | 🏟️ | Oțelul Galați 🇷🇴
@@ -186,7 +223,7 @@ DESCRIPTION:Fillimi: 17:00 (Europe/Madrid) · Liga I rumune\nStadiumi: Cluj
 END:VEVENT
 BEGIN:VEVENT
 UID:liga1ro-20260914-universitatea-cluj-otelul-galati@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261217T075950Z
 DTSTART:20260914T150000Z
 DTEND:20260914T164500Z
 SUMMARY:Universitatea Cluj 3-0 Oțelul Galați
@@ -195,7 +232,7 @@ LOCATION:Cluj Arena\, Cluj-Napoca
 END:VEVENT
 BEGIN:VEVENT
 UID:liga1ro-20260920-voluntari-universitatea-cluj-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20260921
 SUMMARY:U CLUJ | Liga I | J10 | ✈️ | Voluntari 🇷🇴
@@ -204,7 +241,7 @@ DESCRIPTION:Fillimi: 13:00 (Europe/Madrid) · Liga I rumune\nStadiumi: Angh
 END:VEVENT
 BEGIN:VEVENT
 UID:liga1ro-20260920-voluntari-universitatea-cluj@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261217T075950Z
 DTSTART:20260920T110000Z
 DTEND:20260920T124500Z
 SUMMARY:Voluntari 0-2 Universitatea Cluj
@@ -213,7 +250,7 @@ LOCATION:Anghel Iordănescu\, Voluntari
 END:VEVENT
 BEGIN:VEVENT
 UID:liga1ro-20261008-cfr-cluj-universitatea-cluj-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20261008
 DTEND;VALUE=DATE:20261009
 SUMMARY:U CLUJ | Liga I | J4 | ✈️ | CFR Cluj 🇷🇴
@@ -222,7 +259,7 @@ DESCRIPTION:Fillimi: 19:30 (Europe/Madrid) · Liga I rumune\nStadiumi: Dr.
 END:VEVENT
 BEGIN:VEVENT
 UID:liga1ro-20261008-cfr-cluj-universitatea-cluj@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261217T075950Z
 DTSTART:20261008T173000Z
 DTEND:20261008T191500Z
 SUMMARY:CFR Cluj 1-3 Universitatea Cluj
@@ -231,7 +268,7 @@ LOCATION:Dr. Constantin Rădulescu\, Cluj-Napoca
 END:VEVENT
 BEGIN:VEVENT
 UID:liga1ro-20261012-universitatea-cluj-rapid-bucuresti-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20261012
 DTEND;VALUE=DATE:20261013
 SUMMARY:U CLUJ | Liga I | J11 | 🏟️ | Rapid București 🇷🇴
@@ -240,7 +277,7 @@ DESCRIPTION:Fillimi: 20:00 (Europe/Madrid) · Liga I rumune\nStadiumi: Cluj
 END:VEVENT
 BEGIN:VEVENT
 UID:liga1ro-20261012-universitatea-cluj-rapid-bucuresti@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261217T075950Z
 DTSTART:20261012T180000Z
 DTEND:20261012T194500Z
 SUMMARY:Universitatea Cluj 3-4 Rapid București
@@ -249,7 +286,7 @@ LOCATION:Cluj Arena\, Cluj-Napoca
 END:VEVENT
 BEGIN:VEVENT
 UID:liga1ro-20261019-universitatea-cluj-arges-pitesti-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20261019
 DTEND;VALUE=DATE:20261020
 SUMMARY:U CLUJ | Liga I | J12 | 🏟️ | Argeș Pitești 🇷🇴
@@ -258,7 +295,7 @@ DESCRIPTION:Fillimi: 17:00 (Europe/Madrid) · Liga I rumune\nStadiumi: Cluj
 END:VEVENT
 BEGIN:VEVENT
 UID:liga1ro-20261019-universitatea-cluj-arges-pitesti@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261217T075950Z
 DTSTART:20261019T150000Z
 DTEND:20261019T164500Z
 SUMMARY:Universitatea Cluj 2-2 Argeș Pitești
@@ -267,7 +304,7 @@ LOCATION:Cluj Arena\, Cluj-Napoca
 END:VEVENT
 BEGIN:VEVENT
 UID:liga1ro-20261023-corvinul-hunedoara-universitatea-cluj-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20261023
 DTEND;VALUE=DATE:20261024
 SUMMARY:U CLUJ | Liga I | J13 | ✈️ | Corvinul Hunedoara 🇷🇴
@@ -276,7 +313,7 @@ DESCRIPTION:Fillimi: 20:00 (Europe/Madrid) · Liga I rumune\nStadiumi: Petr
 END:VEVENT
 BEGIN:VEVENT
 UID:liga1ro-20261023-corvinul-hunedoara-universitatea-cluj@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261217T075950Z
 DTSTART:20261023T180000Z
 DTEND:20261023T194500Z
 SUMMARY:Corvinul Hunedoara 0-3 Universitatea Cluj
@@ -285,7 +322,7 @@ LOCATION:Petre Libardi\, Petroșani
 END:VEVENT
 BEGIN:VEVENT
 UID:cuparomaniei-20261028-cfr-cluj-universitatea-cluj-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20261028
 DTEND;VALUE=DATE:20261029
 SUMMARY:U CLUJ | Cupa României | Faza e grupeve - Grupi B | ✈️ | CFR C
@@ -295,7 +332,7 @@ DESCRIPTION:Fillimi: 20:30 (Europe/Madrid) · Cupa României\nStadiumi: Dr.
 END:VEVENT
 BEGIN:VEVENT
 UID:cuparomaniei-20261028-cfr-cluj-universitatea-cluj@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261217T075950Z
 DTSTART:20261028T193000Z
 DTEND:20261028T211500Z
 SUMMARY:CFR Cluj 1-3 Universitatea Cluj
@@ -304,7 +341,7 @@ LOCATION:Dr. Constantin Rădulescu\, Cluj-Napoca
 END:VEVENT
 BEGIN:VEVENT
 UID:liga1ro-20261102-universitatea-cluj-fcsb-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20261102
 DTEND;VALUE=DATE:20261103
 SUMMARY:U CLUJ | Liga I | J14 | 🏟️ | FCSB 🇷🇴
@@ -313,7 +350,7 @@ DESCRIPTION:Fillimi: 19:30 (Europe/Madrid) · Liga I rumune\nStadiumi: Cluj
 END:VEVENT
 BEGIN:VEVENT
 UID:liga1ro-20261102-universitatea-cluj-fcsb@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261217T075950Z
 DTSTART:20261102T183000Z
 DTEND:20261102T201500Z
 SUMMARY:Universitatea Cluj 1-0 FCSB
@@ -323,7 +360,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:liga1ro-20261107-csikszereda-miercurea-ciuc-universitatea-cluj-dia@spor
  tcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20261107
 DTEND;VALUE=DATE:20261108
 SUMMARY:U CLUJ | Liga I | J15 | ✈️ | Csíkszereda Miercurea Ciuc 🇷
@@ -333,7 +370,7 @@ DESCRIPTION:Fillimi: 14:00 (Europe/Madrid) · Liga I rumune\nStadiumi: Muni
 END:VEVENT
 BEGIN:VEVENT
 UID:liga1ro-20261107-csikszereda-miercurea-ciuc-universitatea-cluj@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261217T075950Z
 DTSTART:20261107T130000Z
 DTEND:20261107T144500Z
 SUMMARY:Csíkszereda Miercurea Ciuc 0-0 Universitatea Cluj
@@ -342,7 +379,7 @@ LOCATION:Municipal\, Miercurea Ciuc
 END:VEVENT
 BEGIN:VEVENT
 UID:liga1ro-20261120-farul-constanta-universitatea-cluj-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20261120
 DTEND;VALUE=DATE:20261121
 SUMMARY:U CLUJ | Liga I | J16 | ✈️ | Farul Constanța 🇷🇴
@@ -351,7 +388,7 @@ DESCRIPTION:Fillimi: 19:30 (Europe/Madrid) · Liga I rumune\nStadiumi: Stad
 END:VEVENT
 BEGIN:VEVENT
 UID:liga1ro-20261120-farul-constanta-universitatea-cluj@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261217T075950Z
 DTSTART:20261120T183000Z
 DTEND:20261120T201500Z
 SUMMARY:Farul Constanța 2-3 Universitatea Cluj
@@ -360,7 +397,7 @@ LOCATION:Stadionul Farul\, Constanța
 END:VEVENT
 BEGIN:VEVENT
 UID:liga1ro-20261127-universitatea-cluj-sepsi-sfantu-gheorghe-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20261127
 DTEND;VALUE=DATE:20261128
 SUMMARY:U CLUJ | Liga I | J17 | 🏟️ | Sepsi Sfântu Gheorghe 🇷🇴
@@ -369,7 +406,7 @@ DESCRIPTION:Fillimi: 16:30 (Europe/Madrid) · Liga I rumune\nStadiumi: Cluj
 END:VEVENT
 BEGIN:VEVENT
 UID:liga1ro-20261127-universitatea-cluj-sepsi-sfantu-gheorghe@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261217T075950Z
 DTSTART:20261127T153000Z
 DTEND:20261127T171500Z
 SUMMARY:Universitatea Cluj 0-1 Sepsi Sfântu Gheorghe
@@ -379,7 +416,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:cuparomaniei-20261201-progresul-spartac-bucuresti-universitatea-cluj-di
  a@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
 SUMMARY:U CLUJ | Cupa României | Faza e grupeve - Grupi B | ✈️ | Progr
@@ -390,7 +427,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:cuparomaniei-20261201-progresul-spartac-bucuresti-universitatea-cluj@sp
  ortcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261217T075950Z
 DTSTART:20261201T170000Z
 DTEND:20261201T184500Z
 SUMMARY:Progresul Spartac București 0-9 Universitatea Cluj
@@ -399,7 +436,7 @@ LOCATION:Cluj Arena\, Cluj-Napoca
 END:VEVENT
 BEGIN:VEVENT
 UID:liga1ro-20261206-botosani-universitatea-cluj-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:U CLUJ | Liga I | J18 | ✈️ | Botoșani 🇷🇴
@@ -408,7 +445,7 @@ DESCRIPTION:Fillimi: 16:00 (Europe/Madrid) · Liga I rumune\nStadiumi: Muni
 END:VEVENT
 BEGIN:VEVENT
 UID:liga1ro-20261206-botosani-universitatea-cluj@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261217T075950Z
 DTSTART:20261206T150000Z
 DTEND:20261206T164500Z
 SUMMARY:Botoșani 1-4 Universitatea Cluj
@@ -417,7 +454,7 @@ LOCATION:Municipal\, Botoșani
 END:VEVENT
 BEGIN:VEVENT
 UID:liga1ro-20261211-universitatea-cluj-cfr-cluj-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:U CLUJ | Liga I | J19 | 🏟️ | CFR Cluj 🇷🇴
@@ -426,7 +463,7 @@ DESCRIPTION:Fillimi: 19:00 (Europe/Madrid) · Liga I rumune\nStadiumi: Cluj
 END:VEVENT
 BEGIN:VEVENT
 UID:liga1ro-20261211-universitatea-cluj-cfr-cluj@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261217T075950Z
 DTSTART:20261211T180000Z
 DTEND:20261211T194500Z
 SUMMARY:Universitatea Cluj 2-0 CFR Cluj
@@ -435,7 +472,7 @@ LOCATION:Cluj Arena\, Cluj-Napoca
 END:VEVENT
 BEGIN:VEVENT
 UID:liga1ro-20261220-uta-arad-universitatea-cluj-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:U CLUJ | Liga I | J20 | ✈️ | UTA Arad 🇷🇴
@@ -444,7 +481,7 @@ DESCRIPTION:Fillimi: 16:00 (Europe/Madrid) · Liga I rumune\nStadiumi: Fran
 END:VEVENT
 BEGIN:VEVENT
 UID:liga1ro-20261220-uta-arad-universitatea-cluj@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261217T075950Z
 DTSTART:20261220T150000Z
 DTEND:20261220T164500Z
 SUMMARY:UTA Arad - Universitatea Cluj
@@ -453,7 +490,7 @@ LOCATION:Francisc von Neuman\, Arad
 END:VEVENT
 BEGIN:VEVENT
 UID:liga1ro-20270116-universitatea-cluj-dinamo-bucuresti-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:U CLUJ | Liga I | J21 | 🏟️ | Dinamo București 🇷🇴
@@ -461,7 +498,7 @@ DESCRIPTION:Ora në pritje të konfirmimit · Liga I rumune
 END:VEVENT
 BEGIN:VEVENT
 UID:liga1ro-20270116-universitatea-cluj-dinamo-bucuresti@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:Universitatea Cluj - Dinamo București · TBD
@@ -471,7 +508,7 @@ LOCATION:Cluj Arena\, Cluj-Napoca
 END:VEVENT
 BEGIN:VEVENT
 UID:liga1ro-20270123-petrolul-ploiesti-universitatea-cluj-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
 SUMMARY:U CLUJ | Liga I | J22 | ✈️ | Petrolul Ploiești 🇷🇴
@@ -479,7 +516,7 @@ DESCRIPTION:Ora në pritje të konfirmimit · Liga I rumune
 END:VEVENT
 BEGIN:VEVENT
 UID:liga1ro-20270123-petrolul-ploiesti-universitatea-cluj@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
 SUMMARY:Petrolul Ploiești - Universitatea Cluj · TBD
@@ -490,7 +527,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:liga1ro-20270130-universitatea-cluj-cs-universitatea-craiova-dia@sportc
  al
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:U CLUJ | Liga I | J23 | 🏟️ | CS Universitatea Craiova 🇷🇴
@@ -498,7 +535,7 @@ DESCRIPTION:Ora në pritje të konfirmimit · Liga I rumune
 END:VEVENT
 BEGIN:VEVENT
 UID:liga1ro-20270130-universitatea-cluj-cs-universitatea-craiova@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:Universitatea Cluj - CS Universitatea Craiova · TBD
@@ -508,7 +545,7 @@ LOCATION:Cluj Arena\, Cluj-Napoca
 END:VEVENT
 BEGIN:VEVENT
 UID:liga1ro-20270206-otelul-galati-universitatea-cluj-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:U CLUJ | Liga I | J24 | ✈️ | Oțelul Galați 🇷🇴
@@ -516,7 +553,7 @@ DESCRIPTION:Ora në pritje të konfirmimit · Liga I rumune
 END:VEVENT
 BEGIN:VEVENT
 UID:liga1ro-20270206-otelul-galati-universitatea-cluj@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:Oțelul Galați - Universitatea Cluj · TBD
@@ -526,7 +563,7 @@ LOCATION:Stadionul Oțelul\, Galați
 END:VEVENT
 BEGIN:VEVENT
 UID:liga1ro-20270210-universitatea-cluj-voluntari-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270210
 DTEND;VALUE=DATE:20270211
 SUMMARY:U CLUJ | Liga I | J25 | 🏟️ | Voluntari 🇷🇴
@@ -534,7 +571,7 @@ DESCRIPTION:Ora në pritje të konfirmimit · Liga I rumune
 END:VEVENT
 BEGIN:VEVENT
 UID:liga1ro-20270210-universitatea-cluj-voluntari@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270210
 DTEND;VALUE=DATE:20270211
 SUMMARY:Universitatea Cluj - Voluntari · TBD
@@ -544,7 +581,7 @@ LOCATION:Cluj Arena\, Cluj-Napoca
 END:VEVENT
 BEGIN:VEVENT
 UID:liga1ro-20270213-rapid-bucuresti-universitatea-cluj-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 SUMMARY:U CLUJ | Liga I | J26 | ✈️ | Rapid București 🇷🇴
@@ -552,7 +589,7 @@ DESCRIPTION:Ora në pritje të konfirmimit · Liga I rumune
 END:VEVENT
 BEGIN:VEVENT
 UID:liga1ro-20270213-rapid-bucuresti-universitatea-cluj@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 SUMMARY:Rapid București - Universitatea Cluj · TBD
@@ -562,7 +599,7 @@ LOCATION:Rapid-Giulești\, Bucharest
 END:VEVENT
 BEGIN:VEVENT
 UID:liga1ro-20270220-arges-pitesti-universitatea-cluj-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:U CLUJ | Liga I | J27 | ✈️ | Argeș Pitești 🇷🇴
@@ -570,7 +607,7 @@ DESCRIPTION:Ora në pritje të konfirmimit · Liga I rumune
 END:VEVENT
 BEGIN:VEVENT
 UID:liga1ro-20270220-arges-pitesti-universitatea-cluj@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:Argeș Pitești - Universitatea Cluj · TBD
@@ -580,7 +617,7 @@ LOCATION:Orășenesc\, Mioveni
 END:VEVENT
 BEGIN:VEVENT
 UID:liga1ro-20270227-universitatea-cluj-corvinul-hunedoara-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:U CLUJ | Liga I | J28 | 🏟️ | Corvinul Hunedoara 🇷🇴
@@ -588,7 +625,7 @@ DESCRIPTION:Ora në pritje të konfirmimit · Liga I rumune
 END:VEVENT
 BEGIN:VEVENT
 UID:liga1ro-20270227-universitatea-cluj-corvinul-hunedoara@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:Universitatea Cluj - Corvinul Hunedoara · TBD
@@ -598,7 +635,7 @@ LOCATION:Cluj Arena\, Cluj-Napoca
 END:VEVENT
 BEGIN:VEVENT
 UID:liga1ro-20270306-fcsb-universitatea-cluj-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20270307
 SUMMARY:U CLUJ | Liga I | J29 | ✈️ | FCSB 🇷🇴
@@ -606,7 +643,7 @@ DESCRIPTION:Ora në pritje të konfirmimit · Liga I rumune
 END:VEVENT
 BEGIN:VEVENT
 UID:liga1ro-20270306-fcsb-universitatea-cluj@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20270307
 SUMMARY:FCSB - Universitatea Cluj · TBD
@@ -617,7 +654,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:liga1ro-20270313-universitatea-cluj-csikszereda-miercurea-ciuc-dia@spor
  tcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
 SUMMARY:U CLUJ | Liga I | J30 | 🏟️ | Csíkszereda Miercurea Ciuc 🇷
@@ -626,7 +663,7 @@ DESCRIPTION:Ora në pritje të konfirmimit · Liga I rumune
 END:VEVENT
 BEGIN:VEVENT
 UID:liga1ro-20270313-universitatea-cluj-csikszereda-miercurea-ciuc@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
 SUMMARY:Universitatea Cluj - Csíkszereda Miercurea Ciuc · TBD

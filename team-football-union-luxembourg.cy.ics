@@ -4,12 +4,12 @@ PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Union Luxembourg · Totes les competicions
-X-WR-CALDESC:Totes les competicions: Champions\, Cup Winners' Cup\, Fairs C
- up.
-X-SPORTCAL-COMBINED:champions,cupwinnerscup,fairscup
+X-WR-CALDESC:Totes les competicions: Champions\, Cup Winners' Cup\, Europa 
+ League\, Fairs Cup.
+X-SPORTCAL-COMBINED:champions,cupwinnerscup,europa,fairscup
 BEGIN:VEVENT
 UID:champions-19620912-ac-milan-union-luxembourg-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19620912
 DTEND;VALUE=DATE:19620913
 SUMMARY:UNION LUXEMBOURG | Cynghrair y Pencampwyr | Rownd ragarweiniol | 
@@ -19,7 +19,7 @@ DESCRIPTION:Cic gyntaf: 22:30 (Europe/Madrid) · Cynghrair Pencampwyr UEFA\
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19620912-ac-milan-union-luxembourg@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:19620912T213000Z
 DTEND:19620912T231500Z
 SUMMARY:AC Milan 8-0 Union Luxembourg
@@ -28,7 +28,7 @@ LOCATION:San Siro\, Milan
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19620919-union-luxembourg-ac-milan-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19620919
 DTEND;VALUE=DATE:19620920
 SUMMARY:UNION LUXEMBOURG | Cynghrair y Pencampwyr | Rownd ragarweiniol | 
@@ -38,7 +38,7 @@ DESCRIPTION:Cynghrair Pencampwyr UEFA\nStadiwm: Stade Municipal\, Luxembour
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19620919-union-luxembourg-ac-milan@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19620919
 DTEND;VALUE=DATE:19620920
 SUMMARY:Union Luxembourg 0-6 AC Milan
@@ -47,7 +47,7 @@ LOCATION:Stade Municipal\, Luxembourg
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19640902-union-luxembourg-1860-munchen-dia@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19640902
 DTEND;VALUE=DATE:19640903
 SUMMARY:UNION LUXEMBOURG | Cup Winners' Cup | Rownd gyntaf | 🏟️ | 1860
@@ -57,7 +57,7 @@ DESCRIPTION:European Cup Winners' Cup\nStadiwm: Stade Municipal\, Luxembour
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19640902-union-luxembourg-1860-munchen@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19640902
 DTEND;VALUE=DATE:19640903
 SUMMARY:Union Luxembourg 0-4 1860 München
@@ -66,7 +66,7 @@ LOCATION:Stade Municipal\, Luxembourg City
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19640909-1860-munchen-union-luxembourg-dia@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19640909
 DTEND;VALUE=DATE:19640910
 SUMMARY:UNION LUXEMBOURG | Cup Winners' Cup | Rownd gyntaf | ✈️ | 1860 
@@ -76,7 +76,7 @@ DESCRIPTION:European Cup Winners' Cup\nStadiwm: Stadion an der Grünwalder
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19640909-1860-munchen-union-luxembourg@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19640909
 DTEND;VALUE=DATE:19640910
 SUMMARY:1860 München 6-0 Union Luxembourg
@@ -85,7 +85,7 @@ LOCATION:Stadion an der Grünwalder Straße\, Munich
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19650908-union-luxembourg-1-fc-koln-dia@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19650908
 DTEND;VALUE=DATE:19650909
 SUMMARY:UNION LUXEMBOURG | Fairs Cup | Rownd gyntaf | 🏟️ | 1. FC Köln
@@ -94,7 +94,7 @@ DESCRIPTION:Inter-Cities Fairs Cup\nStadiwm: Stade Municipale\, Luxembourg
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19650908-union-luxembourg-1-fc-koln@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19650908
 DTEND;VALUE=DATE:19650909
 SUMMARY:Union Luxembourg 0-4 1. FC Köln
@@ -103,7 +103,7 @@ LOCATION:Stade Municipale\, Luxembourg City
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19651005-1-fc-koln-union-luxembourg-dia@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19651005
 DTEND;VALUE=DATE:19651006
 SUMMARY:UNION LUXEMBOURG | Fairs Cup | Rownd gyntaf | ✈️ | 1. FC Köln
@@ -112,7 +112,7 @@ DESCRIPTION:Inter-Cities Fairs Cup\nStadiwm: Müngersdorfer Stadion\, Colog
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19651005-1-fc-koln-union-luxembourg@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19651005
 DTEND;VALUE=DATE:19651006
 SUMMARY:1. FC Köln 13-0 Union Luxembourg
@@ -121,7 +121,7 @@ LOCATION:Müngersdorfer Stadion\, Cologne
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19660921-union-luxembourg-antwerp-dia@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19660921
 DTEND;VALUE=DATE:19660922
 SUMMARY:UNION LUXEMBOURG | Fairs Cup | Rownd gyntaf | 🏟️ | Antwerp
@@ -130,7 +130,7 @@ DESCRIPTION:Inter-Cities Fairs Cup\nStadiwm: Stade Municipal\, Luxembourg C
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19660921-union-luxembourg-antwerp@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19660921
 DTEND;VALUE=DATE:19660922
 SUMMARY:Union Luxembourg 0-1 Antwerp
@@ -139,7 +139,7 @@ LOCATION:Stade Municipal\, Luxembourg City
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19660928-antwerp-union-luxembourg-dia@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19660928
 DTEND;VALUE=DATE:19660929
 SUMMARY:UNION LUXEMBOURG | Fairs Cup | Rownd gyntaf | ✈️ | Antwerp
@@ -147,7 +147,7 @@ DESCRIPTION:Inter-Cities Fairs Cup\nStadiwm: Bosuilstadion\, Antwerp
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19660928-antwerp-union-luxembourg@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19660928
 DTEND;VALUE=DATE:19660929
 SUMMARY:Antwerp 1-0 Union Luxembourg
@@ -156,7 +156,7 @@ LOCATION:Bosuilstadion\, Antwerp
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19700916-goztepe-union-luxembourg-dia@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19700916
 DTEND;VALUE=DATE:19700917
 SUMMARY:UNION LUXEMBOURG | Cup Winners' Cup | Rownd gyntaf | ✈️ | Gözt
@@ -166,7 +166,7 @@ DESCRIPTION:European Cup Winners' Cup\nStadiwm: Alsancak Mustafa Denizli St
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19700916-goztepe-union-luxembourg@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19700916
 DTEND;VALUE=DATE:19700917
 SUMMARY:Göztepe 5-0 Union Luxembourg
@@ -175,7 +175,7 @@ LOCATION:Alsancak Mustafa Denizli Stadium\, İzmir
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19700923-union-luxembourg-goztepe-dia@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19700923
 DTEND;VALUE=DATE:19700924
 SUMMARY:UNION LUXEMBOURG | Cup Winners' Cup | Rownd gyntaf | 🏟️ | Göz
@@ -185,7 +185,7 @@ DESCRIPTION:European Cup Winners' Cup\nStadiwm: Stade Josy Barthel\, Luxemb
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19700923-union-luxembourg-goztepe@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19700923
 DTEND;VALUE=DATE:19700924
 SUMMARY:Union Luxembourg 1-0 Göztepe
@@ -194,7 +194,7 @@ LOCATION:Stade Josy Barthel\, Luxembourg City
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19710819-valencia-union-luxembourg-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19710819
 DTEND;VALUE=DATE:19710820
 SUMMARY:UNION LUXEMBOURG | Cynghrair y Pencampwyr | Rownd ragarweiniol | 
@@ -204,7 +204,7 @@ DESCRIPTION:Cynghrair Pencampwyr UEFA\nStadiwm: Estadio Luis Casanova\, Val
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19710819-valencia-union-luxembourg@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19710819
 DTEND;VALUE=DATE:19710820
 SUMMARY:Valencia 3-1 Union Luxembourg
@@ -213,7 +213,7 @@ LOCATION:Estadio Luis Casanova\, Valencia
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19710824-union-luxembourg-valencia-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19710824
 DTEND;VALUE=DATE:19710825
 SUMMARY:UNION LUXEMBOURG | Cynghrair y Pencampwyr | Rownd ragarweiniol | 
@@ -223,7 +223,7 @@ DESCRIPTION:Cynghrair Pencampwyr UEFA\nStadiwm: Stade Achille Hammerel\, Lu
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19710824-union-luxembourg-valencia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19710824
 DTEND;VALUE=DATE:19710825
 SUMMARY:Union Luxembourg 0-1 Valencia
@@ -231,8 +231,82 @@ DESCRIPTION:Cynghrair Pencampwyr UEFA
 LOCATION:Stade Achille Hammerel\, Luxembourg
 END:VEVENT
 BEGIN:VEVENT
+UID:europa-19730918-union-luxembourg-olympique-marseille-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19730918
+DTEND;VALUE=DATE:19730919
+SUMMARY:UNION LUXEMBOURG | Cynghrair Europa | Rownd gyntaf | 🏟️ | Olym
+ pique Marseille 🇫🇷
+DESCRIPTION:Cynghrair Europa UEFA\nStadiwm: Stade Josy Barthel\, Luxembourg
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19730918-union-luxembourg-olympique-marseille@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19730918
+DTEND;VALUE=DATE:19730919
+SUMMARY:Union Luxembourg 0-5 Olympique Marseille
+DESCRIPTION:Cynghrair Europa UEFA
+LOCATION:Stade Josy Barthel\, Luxembourg
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19731003-olympique-marseille-union-luxembourg-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19731003
+DTEND;VALUE=DATE:19731004
+SUMMARY:UNION LUXEMBOURG | Cynghrair Europa | Rownd gyntaf | ✈️ | Olymp
+ ique Marseille 🇫🇷
+DESCRIPTION:Cynghrair Europa UEFA\nStadiwm: Stade Vélodrome\, Marseille
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19731003-olympique-marseille-union-luxembourg@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19731003
+DTEND;VALUE=DATE:19731004
+SUMMARY:Olympique Marseille 7-1 Union Luxembourg
+DESCRIPTION:Cynghrair Europa UEFA
+LOCATION:Stade Vélodrome\, Marseille
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19880907-union-luxembourg-rfc-liege-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19880907
+DTEND;VALUE=DATE:19880908
+SUMMARY:UNION LUXEMBOURG | Cynghrair Europa | Rownd gyntaf | 🏟️ | RFC 
+ Liège
+DESCRIPTION:Cynghrair Europa UEFA\nStadiwm: Stade Achille-Hammerel\, Luxemb
+ ourg City
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19880907-union-luxembourg-rfc-liege@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19880907
+DTEND;VALUE=DATE:19880908
+SUMMARY:Union Luxembourg 1-7 RFC Liège
+DESCRIPTION:Cynghrair Europa UEFA
+LOCATION:Stade Achille-Hammerel\, Luxembourg City
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19881005-rfc-liege-union-luxembourg-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19881005
+DTEND;VALUE=DATE:19881006
+SUMMARY:UNION LUXEMBOURG | Cynghrair Europa | Rownd gyntaf | ✈️ | RFC L
+ iège
+DESCRIPTION:Cynghrair Europa UEFA\nStadiwm: Stade Vélodrome de Rocourt\, L
+ iège
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19881005-rfc-liege-union-luxembourg@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19881005
+DTEND;VALUE=DATE:19881006
+SUMMARY:RFC Liège 4-0 Union Luxembourg
+DESCRIPTION:Cynghrair Europa UEFA
+LOCATION:Stade Vélodrome de Rocourt\, Liège
+END:VEVENT
+BEGIN:VEVENT
 UID:cupwinnerscup-19890912-union-luxembourg-djurgarden-dia@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19890912
 DTEND;VALUE=DATE:19890913
 SUMMARY:UNION LUXEMBOURG | Cup Winners' Cup | Rownd gyntaf | 🏟️ | Djur
@@ -242,7 +316,7 @@ DESCRIPTION:European Cup Winners' Cup\nStadiwm: Stade Achille Hammerel\, Lu
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19890912-union-luxembourg-djurgarden@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19890912
 DTEND;VALUE=DATE:19890913
 SUMMARY:Union Luxembourg 0-0 Djurgården
@@ -251,7 +325,7 @@ LOCATION:Stade Achille Hammerel\, Luxembourg
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19890927-djurgarden-union-luxembourg-dia@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19890927
 DTEND;VALUE=DATE:19890928
 SUMMARY:UNION LUXEMBOURG | Cup Winners' Cup | Rownd gyntaf | ✈️ | Djurg
@@ -260,7 +334,7 @@ DESCRIPTION:European Cup Winners' Cup\nStadiwm: Råsunda\, Solna
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19890927-djurgarden-union-luxembourg@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19890927
 DTEND;VALUE=DATE:19890928
 SUMMARY:Djurgården 5-0 Union Luxembourg
@@ -269,7 +343,7 @@ LOCATION:Råsunda\, Solna
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19900919-union-luxembourg-dynamo-dresden-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19900919
 DTEND;VALUE=DATE:19900920
 SUMMARY:UNION LUXEMBOURG | Cynghrair y Pencampwyr | Rownd gyntaf | 🏟️ 
@@ -279,7 +353,7 @@ DESCRIPTION:Cic gyntaf: 19:00 (Europe/Madrid) · Cynghrair Pencampwyr UEFA\
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19900919-union-luxembourg-dynamo-dresden@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:19900919T170000Z
 DTEND:19900919T184500Z
 SUMMARY:Union Luxembourg 1-3 Dynamo Dresden
@@ -288,7 +362,7 @@ LOCATION:Stade Achille Hammerel\, Luxembourg
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19901003-dynamo-dresden-union-luxembourg-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19901003
 DTEND;VALUE=DATE:19901004
 SUMMARY:UNION LUXEMBOURG | Cynghrair y Pencampwyr | Rownd gyntaf | ✈️ |
@@ -298,7 +372,7 @@ DESCRIPTION:Cic gyntaf: 20:00 (Europe/Madrid) · Cynghrair Pencampwyr UEFA\
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19901003-dynamo-dresden-union-luxembourg@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:19901003T190000Z
 DTEND:19901003T204500Z
 SUMMARY:Dynamo Dresden 3-0 Union Luxembourg
@@ -307,7 +381,7 @@ LOCATION:Rudolf-Harbig-Stadion\, Dresden
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19910918-union-luxembourg-olympique-marseille-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19910918
 DTEND;VALUE=DATE:19910919
 SUMMARY:UNION LUXEMBOURG | Cynghrair y Pencampwyr | Rownd gyntaf | 🏟️ 
@@ -317,7 +391,7 @@ DESCRIPTION:Cic gyntaf: 20:30 (Europe/Madrid) · Cynghrair Pencampwyr UEFA\
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19910918-union-luxembourg-olympique-marseille@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:19910918T183000Z
 DTEND:19910918T201500Z
 SUMMARY:Union Luxembourg 0-5 Olympique Marseille
@@ -326,7 +400,7 @@ LOCATION:Stade Josy Barthel\, Luxembourg City
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19911002-olympique-marseille-union-luxembourg-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19911002
 DTEND;VALUE=DATE:19911003
 SUMMARY:UNION LUXEMBOURG | Cynghrair y Pencampwyr | Rownd gyntaf | ✈️ |
@@ -336,7 +410,7 @@ DESCRIPTION:Cic gyntaf: 18:00 (Europe/Madrid) · Cynghrair Pencampwyr UEFA\
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19911002-olympique-marseille-union-luxembourg@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:19911002T170000Z
 DTEND:19911002T184500Z
 SUMMARY:Olympique Marseille 5-0 Union Luxembourg
@@ -345,7 +419,7 @@ LOCATION:Stade Vélodrome\, Marseille
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19920916-union-luxembourg-fc-porto-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19920916
 DTEND;VALUE=DATE:19920917
 SUMMARY:UNION LUXEMBOURG | Cynghrair y Pencampwyr | Rownd gyntaf | 🏟️ 
@@ -355,7 +429,7 @@ DESCRIPTION:Cic gyntaf: 20:30 (Europe/Madrid) · Cynghrair Pencampwyr UEFA\
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19920916-union-luxembourg-fc-porto@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:19920916T183000Z
 DTEND:19920916T201500Z
 SUMMARY:Union Luxembourg 1-4 FC Porto
@@ -364,7 +438,7 @@ LOCATION:Stade Achille Hammerel\, Luxembourg City
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19920930-fc-porto-union-luxembourg-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19920930
 DTEND;VALUE=DATE:19921001
 SUMMARY:UNION LUXEMBOURG | Cynghrair y Pencampwyr | Rownd gyntaf | ✈️ |
@@ -374,7 +448,7 @@ DESCRIPTION:Cic gyntaf: 20:30 (Europe/Madrid) · Cynghrair Pencampwyr UEFA\
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19920930-fc-porto-union-luxembourg@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:19920930T193000Z
 DTEND:19920930T211500Z
 SUMMARY:FC Porto 5-0 Union Luxembourg
@@ -382,8 +456,46 @@ DESCRIPTION:Cynghrair Pencampwyr UEFA
 LOCATION:Estádio das Antas\, Porto
 END:VEVENT
 BEGIN:VEVENT
+UID:europa-19930914-union-luxembourg-boavista-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19930914
+DTEND;VALUE=DATE:19930915
+SUMMARY:UNION LUXEMBOURG | Cynghrair Europa | Rownd gyntaf | 🏟️ | Boav
+ ista
+DESCRIPTION:Cic gyntaf: 20:45 (Europe/Madrid) · Cynghrair Europa UEFA\nSta
+ diwm: Stade Josy Barthel\, Luxembourg
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19930914-union-luxembourg-boavista@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19930914T184500Z
+DTEND:19930914T203000Z
+SUMMARY:Union Luxembourg 0-1 Boavista
+DESCRIPTION:Cynghrair Europa UEFA
+LOCATION:Stade Josy Barthel\, Luxembourg
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19930928-boavista-union-luxembourg-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19930928
+DTEND;VALUE=DATE:19930929
+SUMMARY:UNION LUXEMBOURG | Cynghrair Europa | Rownd gyntaf | ✈️ | Boavi
+ sta
+DESCRIPTION:Cic gyntaf: 18:30 (Europe/Madrid) · Cynghrair Europa UEFA\nSta
+ diwm: Estádio do Bessa\, Porto
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19930928-boavista-union-luxembourg@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19930928T173000Z
+DTEND:19930928T191500Z
+SUMMARY:Boavista 4-0 Union Luxembourg
+DESCRIPTION:Cynghrair Europa UEFA
+LOCATION:Estádio do Bessa\, Porto
+END:VEVENT
+BEGIN:VEVENT
 UID:cupwinnerscup-19960808-varteks-union-luxembourg-dia@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19960808
 DTEND;VALUE=DATE:19960809
 SUMMARY:UNION LUXEMBOURG | Cup Winners' Cup | Rownd gymhwyso | ✈️ | Var
@@ -393,7 +505,7 @@ DESCRIPTION:Cic gyntaf: 17:30 (Europe/Madrid) · European Cup Winners' Cup\
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19960808-varteks-union-luxembourg@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART:19960808T153000Z
 DTEND:19960808T171500Z
 SUMMARY:Varteks 2-1 Union Luxembourg
@@ -402,7 +514,7 @@ LOCATION:Stadion Varteks\, Varaždin
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19960822-union-luxembourg-varteks-dia@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19960822
 DTEND;VALUE=DATE:19960823
 SUMMARY:UNION LUXEMBOURG | Cup Winners' Cup | Rownd gymhwyso | 🏟️ | Va
@@ -412,7 +524,7 @@ DESCRIPTION:Cic gyntaf: 20:00 (Europe/Madrid) · European Cup Winners' Cup\
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19960822-union-luxembourg-varteks@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART:19960822T180000Z
 DTEND:19960822T194500Z
 SUMMARY:Union Luxembourg 0-3 Varteks
@@ -421,7 +533,7 @@ LOCATION:Stade Achille Hammerel\, Luxembourg
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19970814-primorje-union-luxembourg-dia@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19970814
 DTEND;VALUE=DATE:19970815
 SUMMARY:UNION LUXEMBOURG | Cup Winners' Cup | Rownd gymhwyso | ✈️ | Pri
@@ -431,7 +543,7 @@ DESCRIPTION:Cic gyntaf: 17:30 (Europe/Madrid) · European Cup Winners' Cup\
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19970814-primorje-union-luxembourg@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART:19970814T153000Z
 DTEND:19970814T171500Z
 SUMMARY:Primorje 2-0 Union Luxembourg
@@ -440,7 +552,7 @@ LOCATION:Mestni stadion Ajdovščina\, Ajdovščina
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19970828-union-luxembourg-primorje-dia@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19970828
 DTEND;VALUE=DATE:19970829
 SUMMARY:UNION LUXEMBOURG | Cup Winners' Cup | Rownd gymhwyso | 🏟️ | Pr
@@ -450,7 +562,7 @@ DESCRIPTION:Cic gyntaf: 20:00 (Europe/Madrid) · European Cup Winners' Cup\
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19970828-union-luxembourg-primorje@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART:19970828T180000Z
 DTEND:19970828T194500Z
 SUMMARY:Union Luxembourg 0-1 Primorje

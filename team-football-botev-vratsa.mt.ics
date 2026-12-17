@@ -4,11 +4,48 @@ PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Botev Vratsa · Totes les competicions
-X-WR-CALDESC:Totes les competicions: Bulgarian Cup\, First League.
-X-SPORTCAL-COMBINED:bulgariancup,firstleaguebg
+X-WR-CALDESC:Totes les competicions: Bulgarian Cup\, Europa League\, First 
+ League.
+X-SPORTCAL-COMBINED:bulgariancup,europa,firstleaguebg
+BEGIN:VEVENT
+UID:europa-19710915-dinamo-zagreb-botev-vratsa-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19710915
+DTEND;VALUE=DATE:19710916
+SUMMARY:BOTEV VRATSA | Lig Ewropa | L-ewwel rawnd | ✈️ | Dinamo Zagreb 
+ 🇭🇷
+DESCRIPTION:Lig Ewropa tal-UEFA\nStadjum: Stadion Maksimir\, Zagreb
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19710915-dinamo-zagreb-botev-vratsa@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19710915
+DTEND;VALUE=DATE:19710916
+SUMMARY:Dinamo Zagreb 6-1 Botev Vratsa
+DESCRIPTION:Lig Ewropa tal-UEFA
+LOCATION:Stadion Maksimir\, Zagreb
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19710929-botev-vratsa-dinamo-zagreb-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19710929
+DTEND;VALUE=DATE:19710930
+SUMMARY:BOTEV VRATSA | Lig Ewropa | L-ewwel rawnd | 🏟️ | Dinamo Zagreb
+  🇭🇷
+DESCRIPTION:Lig Ewropa tal-UEFA\nStadjum: Stadion Hristo Botev\, Vratsa
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19710929-botev-vratsa-dinamo-zagreb@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19710929
+DTEND;VALUE=DATE:19710930
+SUMMARY:Botev Vratsa 1-2 Dinamo Zagreb
+DESCRIPTION:Lig Ewropa tal-UEFA
+LOCATION:Stadion Hristo Botev\, Vratsa
+END:VEVENT
 BEGIN:VEVENT
 UID:bulgariancup-20101027-belitsa-botev-vratsa-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20101027
 DTEND;VALUE=DATE:20101028
 SUMMARY:BOTEV VRATSA | Tazza tal-Bulgarija | L-ewwel rawnd | ✈️ | Belit
@@ -18,7 +55,7 @@ DESCRIPTION:Bidu tal-logħba: 13:00 (Europe/Madrid) · Tazza tal-Bulgarija\
 END:VEVENT
 BEGIN:VEVENT
 UID:bulgariancup-20101027-belitsa-botev-vratsa@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART:20101027T110000Z
 DTEND:20101027T124500Z
 SUMMARY:Belitsa 0-6 Botev Vratsa
@@ -27,7 +64,7 @@ LOCATION:Louis Ayer\, Silistra
 END:VEVENT
 BEGIN:VEVENT
 UID:bulgariancup-20101120-dobrudzha-botev-vratsa-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20101120
 DTEND;VALUE=DATE:20101121
 SUMMARY:BOTEV VRATSA | Tazza tal-Bulgarija | It-tieni rawnd | ✈️ | Dobr
@@ -37,7 +74,7 @@ DESCRIPTION:Bidu tal-logħba: 12:30 (Europe/Madrid) · Tazza tal-Bulgarija\
 END:VEVENT
 BEGIN:VEVENT
 UID:bulgariancup-20101120-dobrudzha-botev-vratsa@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART:20101120T113000Z
 DTEND:20101120T131500Z
 SUMMARY:Dobrudzha 1-0 Botev Vratsa
@@ -46,7 +83,7 @@ LOCATION:Druzhba\, Dobrich
 END:VEVENT
 BEGIN:VEVENT
 UID:bulgariancup-20111123-botev-plovdiv-botev-vratsa-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20111123
 DTEND;VALUE=DATE:20111124
 SUMMARY:BOTEV VRATSA | Tazza tal-Bulgarija | It-tieni rawnd | ✈️ | Bote
@@ -56,7 +93,7 @@ DESCRIPTION:Bidu tal-logħba: 12:30 (Europe/Madrid) · Tazza tal-Bulgarija\
 END:VEVENT
 BEGIN:VEVENT
 UID:bulgariancup-20111123-botev-plovdiv-botev-vratsa@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART:20111123T113000Z
 DTEND:20111123T131500Z
 SUMMARY:Botev Plovdiv 1-0 Botev Vratsa
@@ -65,7 +102,7 @@ LOCATION:Hristo Botev\, Plovdiv
 END:VEVENT
 BEGIN:VEVENT
 UID:bulgariancup-20121031-botev-vratsa-neftochimic-burgas-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20121031
 DTEND;VALUE=DATE:20121101
 SUMMARY:BOTEV VRATSA | Tazza tal-Bulgarija | First legs | 🏟️ | Neftoch
@@ -75,7 +112,7 @@ DESCRIPTION:Bidu tal-logħba: 14:00 (Europe/Madrid) · Tazza tal-Bulgarija\
 END:VEVENT
 BEGIN:VEVENT
 UID:bulgariancup-20121031-botev-vratsa-neftochimic-burgas@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART:20121031T130000Z
 DTEND:20121031T144500Z
 SUMMARY:Botev Vratsa 1-1 Neftochimic Burgas
@@ -84,7 +121,7 @@ LOCATION:Hristo Botev\, Vratsa
 END:VEVENT
 BEGIN:VEVENT
 UID:bulgariancup-20121124-neftochimic-burgas-botev-vratsa-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20121124
 DTEND;VALUE=DATE:20121125
 SUMMARY:BOTEV VRATSA | Tazza tal-Bulgarija | Second legs | ✈️ | Neftoch
@@ -94,7 +131,7 @@ DESCRIPTION:Bidu tal-logħba: 15:30 (Europe/Madrid) · Tazza tal-Bulgarija\
 END:VEVENT
 BEGIN:VEVENT
 UID:bulgariancup-20121124-neftochimic-burgas-botev-vratsa@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART:20121124T143000Z
 DTEND:20121124T161500Z
 SUMMARY:Neftochimic Burgas 1-0 Botev Vratsa
@@ -103,7 +140,7 @@ LOCATION:Cherveno Zname\, Dolno Ezerovo
 END:VEVENT
 BEGIN:VEVENT
 UID:bulgariancup-20130918-botev-vratsa-montana-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20130918
 DTEND;VALUE=DATE:20130919
 SUMMARY:BOTEV VRATSA | Tazza tal-Bulgarija | First legs | 🏟️ | Montana
@@ -113,7 +150,7 @@ DESCRIPTION:Bidu tal-logħba: 16:00 (Europe/Madrid) · Tazza tal-Bulgarija\
 END:VEVENT
 BEGIN:VEVENT
 UID:bulgariancup-20130918-botev-vratsa-montana@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART:20130918T140000Z
 DTEND:20130918T154500Z
 SUMMARY:Botev Vratsa 1-0 Montana
@@ -122,7 +159,7 @@ LOCATION:Hristo Botev\, Vratsa
 END:VEVENT
 BEGIN:VEVENT
 UID:bulgariancup-20131012-montana-botev-vratsa-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20131012
 DTEND;VALUE=DATE:20131013
 SUMMARY:BOTEV VRATSA | Tazza tal-Bulgarija | Second legs | ✈️ | Montana
@@ -132,7 +169,7 @@ DESCRIPTION:Bidu tal-logħba: 14:00 (Europe/Madrid) · Tazza tal-Bulgarija\
 END:VEVENT
 BEGIN:VEVENT
 UID:bulgariancup-20131012-montana-botev-vratsa@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART:20131012T120000Z
 DTEND:20131012T134500Z
 SUMMARY:Montana 1-0 Botev Vratsa
@@ -141,7 +178,7 @@ LOCATION:Ogosta\, Montana
 END:VEVENT
 BEGIN:VEVENT
 UID:bulgariancup-20140924-botev-vratsa-ludogorets-razgrad-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20140924
 DTEND;VALUE=DATE:20140925
 SUMMARY:BOTEV VRATSA | Tazza tal-Bulgarija | L-ewwel rawnd | 🏟️ | Ludo
@@ -151,7 +188,7 @@ DESCRIPTION:Bidu tal-logħba: 17:45 (Europe/Madrid) · Tazza tal-Bulgarija\
 END:VEVENT
 BEGIN:VEVENT
 UID:bulgariancup-20140924-botev-vratsa-ludogorets-razgrad@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART:20140924T154500Z
 DTEND:20140924T173000Z
 SUMMARY:Botev Vratsa 1-5 Ludogorets Razgrad
@@ -160,7 +197,7 @@ LOCATION:Ludogorets Arena\, Razgrad
 END:VEVENT
 BEGIN:VEVENT
 UID:bulgariancup-20160920-botev-vratsa-ludogorets-razgrad-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20160920
 DTEND;VALUE=DATE:20160921
 SUMMARY:BOTEV VRATSA | Tazza tal-Bulgarija | Sedicesimi tal-finali | 🏟
@@ -170,7 +207,7 @@ DESCRIPTION:Bidu tal-logħba: 15:00 (Europe/Madrid) · Tazza tal-Bulgarija\
 END:VEVENT
 BEGIN:VEVENT
 UID:bulgariancup-20160920-botev-vratsa-ludogorets-razgrad@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART:20160920T130000Z
 DTEND:20160920T144500Z
 SUMMARY:Botev Vratsa 0-4 Ludogorets Razgrad
@@ -179,7 +216,7 @@ LOCATION:Stadion Hristo Botev\, Vratsa
 END:VEVENT
 BEGIN:VEVENT
 UID:bulgariancup-20170920-botev-vratsa-pirin-blagoevgrad-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20170920
 DTEND;VALUE=DATE:20170921
 SUMMARY:BOTEV VRATSA | Tazza tal-Bulgarija | Sedicesimi tal-finali | 🏟
@@ -189,7 +226,7 @@ DESCRIPTION:Bidu tal-logħba: 15:00 (Europe/Madrid) · Tazza tal-Bulgarija\
 END:VEVENT
 BEGIN:VEVENT
 UID:bulgariancup-20170920-botev-vratsa-pirin-blagoevgrad@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART:20170920T130000Z
 DTEND:20170920T144500Z
 SUMMARY:Botev Vratsa 3-1 Pirin Blagoevgrad
@@ -198,7 +235,7 @@ LOCATION:Stadion Hristo Botev\, Vratsa
 END:VEVENT
 BEGIN:VEVENT
 UID:bulgariancup-20171024-cska-sofia-botev-vratsa-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20171024
 DTEND;VALUE=DATE:20171025
 SUMMARY:BOTEV VRATSA | Tazza tal-Bulgarija | Ottavi tal-finali | ✈️ | C
@@ -208,7 +245,7 @@ DESCRIPTION:Bidu tal-logħba: 17:00 (Europe/Madrid) · Tazza tal-Bulgarija\
 END:VEVENT
 BEGIN:VEVENT
 UID:bulgariancup-20171024-cska-sofia-botev-vratsa@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART:20171024T150000Z
 DTEND:20171024T164500Z
 SUMMARY:CSKA Sofia 3-1 Botev Vratsa
@@ -217,7 +254,7 @@ LOCATION:Stadion Balgarska Armiya\, Sofia
 END:VEVENT
 BEGIN:VEVENT
 UID:bulgariancup-20180926-chernomorets-balchik-botev-vratsa-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20180926
 DTEND;VALUE=DATE:20180927
 SUMMARY:BOTEV VRATSA | Tazza tal-Bulgarija | Sedicesimi tal-finali | ✈️
@@ -227,7 +264,7 @@ DESCRIPTION:Bidu tal-logħba: 17:00 (Europe/Madrid) · Tazza tal-Bulgarija\
 END:VEVENT
 BEGIN:VEVENT
 UID:bulgariancup-20180926-chernomorets-balchik-botev-vratsa@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART:20180926T150000Z
 DTEND:20180926T164500Z
 SUMMARY:Chernomorets Balchik 1-0 Botev Vratsa
@@ -236,7 +273,7 @@ LOCATION:Gradski stadion\, Balchik
 END:VEVENT
 BEGIN:VEVENT
 UID:bulgariancup-20190925-dobrudzha-dobrich-botev-vratsa-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20190925
 DTEND;VALUE=DATE:20190926
 SUMMARY:BOTEV VRATSA | Tazza tal-Bulgarija | Sedicesimi tal-finali | ✈️
@@ -246,7 +283,7 @@ DESCRIPTION:Bidu tal-logħba: 15:00 (Europe/Madrid) · Tazza tal-Bulgarija\
 END:VEVENT
 BEGIN:VEVENT
 UID:bulgariancup-20190925-dobrudzha-dobrich-botev-vratsa@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART:20190925T130000Z
 DTEND:20190925T144500Z
 SUMMARY:Dobrudzha Dobrich 0-4 Botev Vratsa
@@ -255,7 +292,7 @@ LOCATION:Stadion Druzhba\, Dobrich
 END:VEVENT
 BEGIN:VEVENT
 UID:bulgariancup-20191204-botev-vratsa-kariana-erden-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20191204
 DTEND;VALUE=DATE:20191205
 SUMMARY:BOTEV VRATSA | Tazza tal-Bulgarija | Ottavi tal-finali | 🏟️ | 
@@ -265,7 +302,7 @@ DESCRIPTION:Bidu tal-logħba: 15:00 (Europe/Madrid) · Tazza tal-Bulgarija\
 END:VEVENT
 BEGIN:VEVENT
 UID:bulgariancup-20191204-botev-vratsa-kariana-erden@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART:20191204T140000Z
 DTEND:20191204T154500Z
 SUMMARY:Botev Vratsa 4-0 Kariana Erden
@@ -274,7 +311,7 @@ LOCATION:Stadion Hristo Botev\, Vratsa
 END:VEVENT
 BEGIN:VEVENT
 UID:bulgariancup-20200303-cska-sofia-botev-vratsa-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20200303
 DTEND;VALUE=DATE:20200304
 SUMMARY:BOTEV VRATSA | Tazza tal-Bulgarija | Kwarti tal-finali | ✈️ | C
@@ -284,7 +321,7 @@ DESCRIPTION:Bidu tal-logħba: 17:00 (Europe/Madrid) · Tazza tal-Bulgarija\
 END:VEVENT
 BEGIN:VEVENT
 UID:bulgariancup-20200303-cska-sofia-botev-vratsa@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART:20200303T160000Z
 DTEND:20200303T174500Z
 SUMMARY:CSKA Sofia 2-1 Botev Vratsa
@@ -293,7 +330,7 @@ LOCATION:Stadion Balgarska Armia\, Sofia
 END:VEVENT
 BEGIN:VEVENT
 UID:bulgariancup-20201022-nadezhda-dobroslavtsi-botev-vratsa-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20201022
 DTEND;VALUE=DATE:20201023
 SUMMARY:BOTEV VRATSA | Tazza tal-Bulgarija | Sedicesimi tal-finali | ✈️
@@ -303,7 +340,7 @@ DESCRIPTION:Bidu tal-logħba: 14:00 (Europe/Madrid) · Tazza tal-Bulgarija\
 END:VEVENT
 BEGIN:VEVENT
 UID:bulgariancup-20201022-nadezhda-dobroslavtsi-botev-vratsa@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART:20201022T120000Z
 DTEND:20201022T134500Z
 SUMMARY:Nadezhda Dobroslavtsi 0-2 Botev Vratsa
@@ -312,7 +349,7 @@ LOCATION:Stadion Nadezhda\, Dobroslavtsi
 END:VEVENT
 BEGIN:VEVENT
 UID:bulgariancup-20210304-botev-vratsa-chernomorets-balchik-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20210304
 DTEND;VALUE=DATE:20210305
 SUMMARY:BOTEV VRATSA | Tazza tal-Bulgarija | Ottavi tal-finali | 🏟️ | 
@@ -322,7 +359,7 @@ DESCRIPTION:Bidu tal-logħba: 13:00 (Europe/Madrid) · Tazza tal-Bulgarija\
 END:VEVENT
 BEGIN:VEVENT
 UID:bulgariancup-20210304-botev-vratsa-chernomorets-balchik@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART:20210304T120000Z
 DTEND:20210304T134500Z
 SUMMARY:Botev Vratsa 3-0 Chernomorets Balchik
@@ -331,7 +368,7 @@ LOCATION:Stadion Hristo Botev\, Vratsa
 END:VEVENT
 BEGIN:VEVENT
 UID:bulgariancup-20210318-cska-sofia-botev-vratsa-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20210318
 DTEND;VALUE=DATE:20210319
 SUMMARY:BOTEV VRATSA | Tazza tal-Bulgarija | Kwarti tal-finali | ✈️ | C
@@ -341,7 +378,7 @@ DESCRIPTION:Bidu tal-logħba: 16:00 (Europe/Madrid) · Tazza tal-Bulgarija\
 END:VEVENT
 BEGIN:VEVENT
 UID:bulgariancup-20210318-cska-sofia-botev-vratsa@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART:20210318T150000Z
 DTEND:20210318T164500Z
 SUMMARY:CSKA Sofia 4-0 Botev Vratsa
@@ -351,7 +388,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:bulgariancup-20210923-lokomotiv-gorna-oryahovitsa-botev-vratsa-dia@spor
  tcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20210923
 DTEND;VALUE=DATE:20210924
 SUMMARY:BOTEV VRATSA | Tazza tal-Bulgarija | Sedicesimi tal-finali | ✈️
@@ -361,7 +398,7 @@ DESCRIPTION:Bidu tal-logħba: 18:00 (Europe/Madrid) · Tazza tal-Bulgarija\
 END:VEVENT
 BEGIN:VEVENT
 UID:bulgariancup-20210923-lokomotiv-gorna-oryahovitsa-botev-vratsa@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART:20210923T160000Z
 DTEND:20210923T174500Z
 SUMMARY:Lokomotiv Gorna Oryahovitsa 3-2 Botev Vratsa
@@ -370,7 +407,7 @@ LOCATION:Stadion Lokomotiv\, Gorna Oryahovitsa
 END:VEVENT
 BEGIN:VEVENT
 UID:bulgariancup-20221119-vitosha-bistritsa-botev-vratsa-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20221119
 DTEND;VALUE=DATE:20221120
 SUMMARY:BOTEV VRATSA | Tazza tal-Bulgarija | Sedicesimi tal-finali | ✈️
@@ -380,7 +417,7 @@ DESCRIPTION:Bidu tal-logħba: 12:30 (Europe/Madrid) · Tazza tal-Bulgarija\
 END:VEVENT
 BEGIN:VEVENT
 UID:bulgariancup-20221119-vitosha-bistritsa-botev-vratsa@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART:20221119T113000Z
 DTEND:20221119T131500Z
 SUMMARY:Vitosha Bistritsa 1-0 Botev Vratsa
@@ -389,7 +426,7 @@ LOCATION:Stadion Bistritsa\, Bistritsa
 END:VEVENT
 BEGIN:VEVENT
 UID:bulgariancup-20231101-septemvri-sofia-botev-vratsa-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20231101
 DTEND;VALUE=DATE:20231102
 SUMMARY:BOTEV VRATSA | Tazza tal-Bulgarija | Sedicesimi tal-finali | ✈️
@@ -399,7 +436,7 @@ DESCRIPTION:Bidu tal-logħba: 12:30 (Europe/Madrid) · Tazza tal-Bulgarija\
 END:VEVENT
 BEGIN:VEVENT
 UID:bulgariancup-20231101-septemvri-sofia-botev-vratsa@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART:20231101T113000Z
 DTEND:20231101T131500Z
 SUMMARY:Septemvri Sofia 5-5 Botev Vratsa
@@ -408,7 +445,7 @@ LOCATION:Stadion DIT\, Sofia
 END:VEVENT
 BEGIN:VEVENT
 UID:bulgariancup-20231118-pirin-blagoevgrad-botev-vratsa-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20231118
 DTEND;VALUE=DATE:20231119
 SUMMARY:BOTEV VRATSA | Tazza tal-Bulgarija | Ottavi tal-finali | ✈️ | P
@@ -418,7 +455,7 @@ DESCRIPTION:Bidu tal-logħba: 13:30 (Europe/Madrid) · Tazza tal-Bulgarija\
 END:VEVENT
 BEGIN:VEVENT
 UID:bulgariancup-20231118-pirin-blagoevgrad-botev-vratsa@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART:20231118T123000Z
 DTEND:20231118T141500Z
 SUMMARY:Pirin Blagoevgrad 2-1 Botev Vratsa
@@ -427,7 +464,7 @@ LOCATION:Stadion Hristo Botev\, Blagoevgrad
 END:VEVENT
 BEGIN:VEVENT
 UID:bulgariancup-20241029-sportist-svoge-botev-vratsa-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20241029
 DTEND;VALUE=DATE:20241030
 SUMMARY:BOTEV VRATSA | Tazza tal-Bulgarija | Sedicesimi tal-finali | ✈️
@@ -437,7 +474,7 @@ DESCRIPTION:Bidu tal-logħba: 12:30 (Europe/Madrid) · Tazza tal-Bulgarija\
 END:VEVENT
 BEGIN:VEVENT
 UID:bulgariancup-20241029-sportist-svoge-botev-vratsa@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART:20241029T113000Z
 DTEND:20241029T131500Z
 SUMMARY:Sportist Svoge 0-2 Botev Vratsa
@@ -446,7 +483,7 @@ LOCATION:Stadion Chavdar Tsvetkov\, Svoge
 END:VEVENT
 BEGIN:VEVENT
 UID:bulgariancup-20241213-lokomotiv-mezdra-botev-vratsa-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20241213
 DTEND;VALUE=DATE:20241214
 SUMMARY:BOTEV VRATSA | Tazza tal-Bulgarija | Ottavi tal-finali | ✈️ | L
@@ -456,7 +493,7 @@ DESCRIPTION:Bidu tal-logħba: 12:00 (Europe/Madrid) · Tazza tal-Bulgarija\
 END:VEVENT
 BEGIN:VEVENT
 UID:bulgariancup-20241213-lokomotiv-mezdra-botev-vratsa@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART:20241213T110000Z
 DTEND:20241213T124500Z
 SUMMARY:Lokomotiv Mezdra 0-1 Botev Vratsa
@@ -465,7 +502,7 @@ LOCATION:Stadion Lokomotiv\, Mezdra
 END:VEVENT
 BEGIN:VEVENT
 UID:bulgariancup-20250225-botev-vratsa-beroe-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20250225
 DTEND;VALUE=DATE:20250226
 SUMMARY:BOTEV VRATSA | Tazza tal-Bulgarija | Kwarti tal-finali | 🏟️ | 
@@ -475,7 +512,7 @@ DESCRIPTION:Bidu tal-logħba: 17:00 (Europe/Madrid) · Tazza tal-Bulgarija\
 END:VEVENT
 BEGIN:VEVENT
 UID:bulgariancup-20250225-botev-vratsa-beroe@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART:20250225T160000Z
 DTEND:20250225T174500Z
 SUMMARY:Botev Vratsa 0-0 Beroe
@@ -484,7 +521,7 @@ LOCATION:Stadion Hristo Botev\, Vratsa
 END:VEVENT
 BEGIN:VEVENT
 UID:bulgariancup-20250410-botev-vratsa-ludogorets-razgrad-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20250410
 DTEND;VALUE=DATE:20250411
 SUMMARY:BOTEV VRATSA | Tazza tal-Bulgarija | First legs | 🏟️ | Ludogor
@@ -494,7 +531,7 @@ DESCRIPTION:Bidu tal-logħba: 18:00 (Europe/Madrid) · Tazza tal-Bulgarija\
 END:VEVENT
 BEGIN:VEVENT
 UID:bulgariancup-20250410-botev-vratsa-ludogorets-razgrad@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART:20250410T160000Z
 DTEND:20250410T174500Z
 SUMMARY:Botev Vratsa 0-1 Ludogorets Razgrad
@@ -503,7 +540,7 @@ LOCATION:Stadion Hristo Botev\, Vratsa
 END:VEVENT
 BEGIN:VEVENT
 UID:bulgariancup-20250423-ludogorets-razgrad-botev-vratsa-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20250423
 DTEND;VALUE=DATE:20250424
 SUMMARY:BOTEV VRATSA | Tazza tal-Bulgarija | Second legs | ✈️ | Ludogor
@@ -513,7 +550,7 @@ DESCRIPTION:Bidu tal-logħba: 18:00 (Europe/Madrid) · Tazza tal-Bulgarija\
 END:VEVENT
 BEGIN:VEVENT
 UID:bulgariancup-20250423-ludogorets-razgrad-botev-vratsa@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART:20250423T160000Z
 DTEND:20250423T174500Z
 SUMMARY:Ludogorets Razgrad 2-0 Botev Vratsa
@@ -522,7 +559,7 @@ LOCATION:Huvepharma Arena\, Razgrad
 END:VEVENT
 BEGIN:VEVENT
 UID:bulgariancup-20251029-zagorets-botev-vratsa-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20251029
 DTEND;VALUE=DATE:20251030
 SUMMARY:BOTEV VRATSA | Tazza tal-Bulgarija | Sedicesimi tal-finali | ✈️
@@ -532,7 +569,7 @@ DESCRIPTION:Bidu tal-logħba: 12:30 (Europe/Madrid) · Tazza tal-Bulgarija\
 END:VEVENT
 BEGIN:VEVENT
 UID:bulgariancup-20251029-zagorets-botev-vratsa@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART:20251029T113000Z
 DTEND:20251029T131500Z
 SUMMARY:Zagorets 1-4 Botev Vratsa
@@ -541,7 +578,7 @@ LOCATION:Stadion Zagorets\, Nova Zagora
 END:VEVENT
 BEGIN:VEVENT
 UID:bulgariancup-20251214-dobrudzha-botev-vratsa-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20251214
 DTEND;VALUE=DATE:20251215
 SUMMARY:BOTEV VRATSA | Tazza tal-Bulgarija | Ottavi tal-finali | ✈️ | D
@@ -551,7 +588,7 @@ DESCRIPTION:Bidu tal-logħba: 12:00 (Europe/Madrid) · Tazza tal-Bulgarija\
 END:VEVENT
 BEGIN:VEVENT
 UID:bulgariancup-20251214-dobrudzha-botev-vratsa@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART:20251214T110000Z
 DTEND:20251214T124500Z
 SUMMARY:Dobrudzha 0-0 Botev Vratsa
@@ -560,7 +597,7 @@ LOCATION:Stadion Druzhba\, Dobrich
 END:VEVENT
 BEGIN:VEVENT
 UID:bulgariancup-20260211-botev-vratsa-arda-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260211
 DTEND;VALUE=DATE:20260212
 SUMMARY:BOTEV VRATSA | Tazza tal-Bulgarija | Kwarti tal-finali | 🏟️ | 
@@ -570,7 +607,7 @@ DESCRIPTION:Bidu tal-logħba: 14:00 (Europe/Madrid) · Tazza tal-Bulgarija\
 END:VEVENT
 BEGIN:VEVENT
 UID:bulgariancup-20260211-botev-vratsa-arda@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART:20260211T130000Z
 DTEND:20260211T144500Z
 SUMMARY:Botev Vratsa 2-3 Arda
@@ -579,7 +616,7 @@ LOCATION:Stadion Hristo Botev\, Vratsa
 END:VEVENT
 BEGIN:VEVENT
 UID:firstleaguebg-20260719-botev-vratsa-cherno-more-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260719
 DTEND;VALUE=DATE:20260720
 SUMMARY:BOTEV VRATSA | L-Ewwel Lig tal-Bulgarija | Ġ1 | 🏟️ | Cherno M
@@ -589,7 +626,7 @@ DESCRIPTION:Bidu tal-logħba: 18:30 (Europe/Madrid) · L-Ewwel Lig tal-Bulg
 END:VEVENT
 BEGIN:VEVENT
 UID:firstleaguebg-20260719-botev-vratsa-cherno-more@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART:20260719T163000Z
 DTEND:20260719T181500Z
 SUMMARY:Botev Vratsa 1-1 Cherno More
@@ -598,7 +635,7 @@ LOCATION:Hristo Botev Stadium\, Vratsa
 END:VEVENT
 BEGIN:VEVENT
 UID:firstleaguebg-20260725-cska-1948-botev-vratsa-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260725
 DTEND;VALUE=DATE:20260726
 SUMMARY:BOTEV VRATSA | L-Ewwel Lig tal-Bulgarija | Ġ2 | ✈️ | CSKA 1948
@@ -608,7 +645,7 @@ DESCRIPTION:Bidu tal-logħba: 18:00 (Europe/Madrid) · L-Ewwel Lig tal-Bulg
 END:VEVENT
 BEGIN:VEVENT
 UID:firstleaguebg-20260725-cska-1948-botev-vratsa@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART:20260725T160000Z
 DTEND:20260725T174500Z
 SUMMARY:CSKA 1948 2-1 Botev Vratsa
@@ -617,7 +654,7 @@ LOCATION:Stadion Bistritsa\, Bistritsa
 END:VEVENT
 BEGIN:VEVENT
 UID:firstleaguebg-20260802-ludogorets-botev-vratsa-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260802
 DTEND;VALUE=DATE:20260803
 SUMMARY:BOTEV VRATSA | L-Ewwel Lig tal-Bulgarija | Ġ3 | ✈️ | Ludogoret
@@ -627,7 +664,7 @@ DESCRIPTION:Bidu tal-logħba: 18:00 (Europe/Madrid) · L-Ewwel Lig tal-Bulg
 END:VEVENT
 BEGIN:VEVENT
 UID:firstleaguebg-20260802-ludogorets-botev-vratsa@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART:20260802T160000Z
 DTEND:20260802T174500Z
 SUMMARY:Ludogorets 2-1 Botev Vratsa
@@ -636,7 +673,7 @@ LOCATION:Huvepharma Arena\, Razgrad
 END:VEVENT
 BEGIN:VEVENT
 UID:firstleaguebg-20260810-botev-vratsa-slavia-sofia-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260810
 DTEND;VALUE=DATE:20260811
 SUMMARY:BOTEV VRATSA | L-Ewwel Lig tal-Bulgarija | Ġ4 | 🏟️ | Slavia S
@@ -646,7 +683,7 @@ DESCRIPTION:Bidu tal-logħba: 18:00 (Europe/Madrid) · L-Ewwel Lig tal-Bulg
 END:VEVENT
 BEGIN:VEVENT
 UID:firstleaguebg-20260810-botev-vratsa-slavia-sofia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART:20260810T160000Z
 DTEND:20260810T174500Z
 SUMMARY:Botev Vratsa 0-3 Slavia Sofia
@@ -655,7 +692,7 @@ LOCATION:Hristo Botev Stadium\, Vratsa
 END:VEVENT
 BEGIN:VEVENT
 UID:firstleaguebg-20260816-cska-sofia-botev-vratsa-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260816
 DTEND;VALUE=DATE:20260817
 SUMMARY:BOTEV VRATSA | L-Ewwel Lig tal-Bulgarija | Ġ5 | ✈️ | CSKA Sofi
@@ -665,7 +702,7 @@ DESCRIPTION:Bidu tal-logħba: 18:00 (Europe/Madrid) · L-Ewwel Lig tal-Bulg
 END:VEVENT
 BEGIN:VEVENT
 UID:firstleaguebg-20260816-cska-sofia-botev-vratsa@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART:20260816T160000Z
 DTEND:20260816T174500Z
 SUMMARY:CSKA Sofia 5-0 Botev Vratsa
@@ -674,7 +711,7 @@ LOCATION:Vasil Levski National Stadium\, Sofia
 END:VEVENT
 BEGIN:VEVENT
 UID:firstleaguebg-20260824-botev-vratsa-botev-plovdiv-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260824
 DTEND;VALUE=DATE:20260825
 SUMMARY:BOTEV VRATSA | L-Ewwel Lig tal-Bulgarija | Ġ6 | 🏟️ | Botev Pl
@@ -684,7 +721,7 @@ DESCRIPTION:Bidu tal-logħba: 18:00 (Europe/Madrid) · L-Ewwel Lig tal-Bulg
 END:VEVENT
 BEGIN:VEVENT
 UID:firstleaguebg-20260824-botev-vratsa-botev-plovdiv@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART:20260824T160000Z
 DTEND:20260824T174500Z
 SUMMARY:Botev Vratsa 1-0 Botev Plovdiv
@@ -693,7 +730,7 @@ LOCATION:Hristo Botev Stadium\, Vratsa
 END:VEVENT
 BEGIN:VEVENT
 UID:firstleaguebg-20260831-arda-botev-vratsa-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260831
 DTEND;VALUE=DATE:20260901
 SUMMARY:BOTEV VRATSA | L-Ewwel Lig tal-Bulgarija | Ġ7 | ✈️ | Arda 🇧
@@ -703,7 +740,7 @@ DESCRIPTION:Bidu tal-logħba: 20:15 (Europe/Madrid) · L-Ewwel Lig tal-Bulg
 END:VEVENT
 BEGIN:VEVENT
 UID:firstleaguebg-20260831-arda-botev-vratsa@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART:20260831T181500Z
 DTEND:20260831T200000Z
 SUMMARY:Arda 2-0 Botev Vratsa
@@ -712,7 +749,7 @@ LOCATION:Arena Arda\, Kardzhali
 END:VEVENT
 BEGIN:VEVENT
 UID:firstleaguebg-20260904-septemvri-sofia-botev-vratsa-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260904
 DTEND;VALUE=DATE:20260905
 SUMMARY:BOTEV VRATSA | L-Ewwel Lig tal-Bulgarija | Ġ8 | ✈️ | Septemvri
@@ -722,7 +759,7 @@ DESCRIPTION:Bidu tal-logħba: 18:00 (Europe/Madrid) · L-Ewwel Lig tal-Bulg
 END:VEVENT
 BEGIN:VEVENT
 UID:firstleaguebg-20260904-septemvri-sofia-botev-vratsa@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART:20260904T160000Z
 DTEND:20260904T174500Z
 SUMMARY:Septemvri Sofia 2-3 Botev Vratsa
@@ -731,7 +768,7 @@ LOCATION:Septemvri Stadium (Sofia)\, Sofia
 END:VEVENT
 BEGIN:VEVENT
 UID:firstleaguebg-20260913-botev-vratsa-pfc-levski-sofia-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260913
 DTEND;VALUE=DATE:20260914
 SUMMARY:BOTEV VRATSA | L-Ewwel Lig tal-Bulgarija | Ġ9 | 🏟️ | PFC Levs
@@ -741,7 +778,7 @@ DESCRIPTION:Bidu tal-logħba: 16:45 (Europe/Madrid) · L-Ewwel Lig tal-Bulg
 END:VEVENT
 BEGIN:VEVENT
 UID:firstleaguebg-20260913-botev-vratsa-pfc-levski-sofia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART:20260913T144500Z
 DTEND:20260913T163000Z
 SUMMARY:Botev Vratsa 0-0 PFC Levski Sofia
@@ -750,7 +787,7 @@ LOCATION:Hristo Botev Stadium\, Vratsa
 END:VEVENT
 BEGIN:VEVENT
 UID:firstleaguebg-20260919-dunav-ruse-botev-vratsa-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260919
 DTEND;VALUE=DATE:20260920
 SUMMARY:BOTEV VRATSA | L-Ewwel Lig tal-Bulgarija | Ġ10 | ✈️ | Dunav Ru
@@ -760,7 +797,7 @@ DESCRIPTION:Bidu tal-logħba: 13:00 (Europe/Madrid) · L-Ewwel Lig tal-Bulg
 END:VEVENT
 BEGIN:VEVENT
 UID:firstleaguebg-20260919-dunav-ruse-botev-vratsa@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART:20260919T110000Z
 DTEND:20260919T124500Z
 SUMMARY:Dunav Ruse 2-2 Botev Vratsa
@@ -769,7 +806,7 @@ LOCATION:Gradski stadion\, Ruse
 END:VEVENT
 BEGIN:VEVENT
 UID:firstleaguebg-20261010-botev-vratsa-spartak-varna-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20261010
 DTEND;VALUE=DATE:20261011
 SUMMARY:BOTEV VRATSA | L-Ewwel Lig tal-Bulgarija | Ġ11 | 🏟️ | Spartak
@@ -779,7 +816,7 @@ DESCRIPTION:Bidu tal-logħba: 14:00 (Europe/Madrid) · L-Ewwel Lig tal-Bulg
 END:VEVENT
 BEGIN:VEVENT
 UID:firstleaguebg-20261010-botev-vratsa-spartak-varna@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART:20261010T120000Z
 DTEND:20261010T134500Z
 SUMMARY:Botev Vratsa 0-1 Spartak Varna
@@ -788,7 +825,7 @@ LOCATION:Hristo Botev Stadium\, Vratsa
 END:VEVENT
 BEGIN:VEVENT
 UID:bulgariancup-20261018-fratria-varna-botev-vratsa-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20261018
 DTEND;VALUE=DATE:20261019
 SUMMARY:BOTEV VRATSA | Tazza tal-Bulgarija | Sedicesimi tal-finali | ✈️
@@ -798,7 +835,7 @@ DESCRIPTION:Bidu tal-logħba: 14:00 (Europe/Madrid) · Tazza tal-Bulgarija\
 END:VEVENT
 BEGIN:VEVENT
 UID:bulgariancup-20261018-fratria-varna-botev-vratsa@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART:20261018T120000Z
 DTEND:20261018T134500Z
 SUMMARY:Fratria Varna 1-2 Botev Vratsa
@@ -807,7 +844,7 @@ LOCATION:Stadion Spartak\, Varna
 END:VEVENT
 BEGIN:VEVENT
 UID:firstleaguebg-20261024-lokomotiv-sofia-botev-vratsa-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20261024
 DTEND;VALUE=DATE:20261025
 SUMMARY:BOTEV VRATSA | L-Ewwel Lig tal-Bulgarija | Ġ12 | ✈️ | Lokomoti
@@ -817,7 +854,7 @@ DESCRIPTION:Bidu tal-logħba: 15:30 (Europe/Madrid) · L-Ewwel Lig tal-Bulg
 END:VEVENT
 BEGIN:VEVENT
 UID:firstleaguebg-20261024-lokomotiv-sofia-botev-vratsa@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART:20261024T133000Z
 DTEND:20261024T151500Z
 SUMMARY:Lokomotiv Sofia 1-1 Botev Vratsa
@@ -826,7 +863,7 @@ LOCATION:Lokomotiv Stadium\, Sofia
 END:VEVENT
 BEGIN:VEVENT
 UID:firstleaguebg-20261102-cherno-more-botev-vratsa-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20261102
 DTEND;VALUE=DATE:20261103
 SUMMARY:BOTEV VRATSA | L-Ewwel Lig tal-Bulgarija | Ġ14 | ✈️ | Cherno M
@@ -836,7 +873,7 @@ DESCRIPTION:Bidu tal-logħba: 17:30 (Europe/Madrid) · L-Ewwel Lig tal-Bulg
 END:VEVENT
 BEGIN:VEVENT
 UID:firstleaguebg-20261102-cherno-more-botev-vratsa@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART:20261102T163000Z
 DTEND:20261102T181500Z
 SUMMARY:Cherno More 1-0 Botev Vratsa
@@ -845,7 +882,7 @@ LOCATION:Stadion Ticha\, Varna
 END:VEVENT
 BEGIN:VEVENT
 UID:firstleaguebg-20261107-botev-vratsa-lokomotiv-plovdiv-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20261107
 DTEND;VALUE=DATE:20261108
 SUMMARY:BOTEV VRATSA | L-Ewwel Lig tal-Bulgarija | Ġ13 | 🏟️ | Lokomot
@@ -855,7 +892,7 @@ DESCRIPTION:Bidu tal-logħba: 12:30 (Europe/Madrid) · L-Ewwel Lig tal-Bulg
 END:VEVENT
 BEGIN:VEVENT
 UID:firstleaguebg-20261107-botev-vratsa-lokomotiv-plovdiv@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART:20261107T113000Z
 DTEND:20261107T131500Z
 SUMMARY:Botev Vratsa 1-2 Lokomotiv Plovdiv
@@ -864,7 +901,7 @@ LOCATION:Hristo Botev Stadium\, Vratsa
 END:VEVENT
 BEGIN:VEVENT
 UID:firstleaguebg-20261122-botev-vratsa-cska-1948-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20261122
 DTEND;VALUE=DATE:20261123
 SUMMARY:BOTEV VRATSA | L-Ewwel Lig tal-Bulgarija | Ġ15 | 🏟️ | CSKA 19
@@ -874,7 +911,7 @@ DESCRIPTION:Bidu tal-logħba: 12:00 (Europe/Madrid) · L-Ewwel Lig tal-Bulg
 END:VEVENT
 BEGIN:VEVENT
 UID:firstleaguebg-20261122-botev-vratsa-cska-1948@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART:20261122T110000Z
 DTEND:20261122T124500Z
 SUMMARY:Botev Vratsa 1-1 CSKA 1948
@@ -883,7 +920,7 @@ LOCATION:Hristo Botev Stadium\, Vratsa
 END:VEVENT
 BEGIN:VEVENT
 UID:firstleaguebg-20261204-slavia-sofia-botev-vratsa-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:BOTEV VRATSA | L-Ewwel Lig tal-Bulgarija | Ġ17 | ✈️ | Slavia S
@@ -893,7 +930,7 @@ DESCRIPTION:Bidu tal-logħba: 11:30 (Europe/Madrid) · L-Ewwel Lig tal-Bulg
 END:VEVENT
 BEGIN:VEVENT
 UID:firstleaguebg-20261204-slavia-sofia-botev-vratsa@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART:20261204T103000Z
 DTEND:20261204T121500Z
 SUMMARY:Slavia Sofia 0-1 Botev Vratsa
@@ -902,7 +939,7 @@ LOCATION:Stadion Aleksandar Shalamanov\, Sofia
 END:VEVENT
 BEGIN:VEVENT
 UID:bulgariancup-20261213-cska-1948-botev-vratsa-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:BOTEV VRATSA | Tazza tal-Bulgarija | Ottavi tal-finali | ✈️ | C
@@ -912,7 +949,7 @@ DESCRIPTION:Bidu tal-logħba: 14:00 (Europe/Madrid) · Tazza tal-Bulgarija\
 END:VEVENT
 BEGIN:VEVENT
 UID:bulgariancup-20261213-cska-1948-botev-vratsa@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART:20261213T130000Z
 DTEND:20261213T144500Z
 SUMMARY:CSKA 1948 4-2 Botev Vratsa
@@ -921,7 +958,7 @@ LOCATION:Stadion Bistritsa\, Bistritsa
 END:VEVENT
 BEGIN:VEVENT
 UID:firstleaguebg-20270213-botev-vratsa-cska-sofia-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 SUMMARY:BOTEV VRATSA | L-Ewwel Lig tal-Bulgarija | Ġ18 | 🏟️ | CSKA So
@@ -930,7 +967,7 @@ DESCRIPTION:Ħin għad irid jiġi kkonfermat · L-Ewwel Lig tal-Bulgarija
 END:VEVENT
 BEGIN:VEVENT
 UID:firstleaguebg-20270213-botev-vratsa-cska-sofia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 SUMMARY:Botev Vratsa - CSKA Sofia · TBD
@@ -940,7 +977,7 @@ LOCATION:Hristo Botev Stadium\, Vratsa
 END:VEVENT
 BEGIN:VEVENT
 UID:firstleaguebg-20270220-botev-plovdiv-botev-vratsa-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:BOTEV VRATSA | L-Ewwel Lig tal-Bulgarija | Ġ19 | ✈️ | Botev Pl
@@ -949,7 +986,7 @@ DESCRIPTION:Ħin għad irid jiġi kkonfermat · L-Ewwel Lig tal-Bulgarija
 END:VEVENT
 BEGIN:VEVENT
 UID:firstleaguebg-20270220-botev-plovdiv-botev-vratsa@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:Botev Plovdiv - Botev Vratsa · TBD
@@ -959,7 +996,7 @@ LOCATION:Hristo Botev Stadium\, Plovdiv
 END:VEVENT
 BEGIN:VEVENT
 UID:firstleaguebg-20270227-botev-vratsa-arda-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:BOTEV VRATSA | L-Ewwel Lig tal-Bulgarija | Ġ20 | 🏟️ | Arda 
@@ -968,7 +1005,7 @@ DESCRIPTION:Ħin għad irid jiġi kkonfermat · L-Ewwel Lig tal-Bulgarija
 END:VEVENT
 BEGIN:VEVENT
 UID:firstleaguebg-20270227-botev-vratsa-arda@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:Botev Vratsa - Arda · TBD
@@ -978,7 +1015,7 @@ LOCATION:Hristo Botev Stadium\, Vratsa
 END:VEVENT
 BEGIN:VEVENT
 UID:firstleaguebg-20270306-botev-vratsa-septemvri-sofia-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20270307
 SUMMARY:BOTEV VRATSA | L-Ewwel Lig tal-Bulgarija | Ġ21 | 🏟️ | Septemv
@@ -987,7 +1024,7 @@ DESCRIPTION:Ħin għad irid jiġi kkonfermat · L-Ewwel Lig tal-Bulgarija
 END:VEVENT
 BEGIN:VEVENT
 UID:firstleaguebg-20270306-botev-vratsa-septemvri-sofia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20270307
 SUMMARY:Botev Vratsa - Septemvri Sofia · TBD
@@ -997,7 +1034,7 @@ LOCATION:Hristo Botev Stadium\, Vratsa
 END:VEVENT
 BEGIN:VEVENT
 UID:firstleaguebg-20270313-pfc-levski-sofia-botev-vratsa-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
 SUMMARY:BOTEV VRATSA | L-Ewwel Lig tal-Bulgarija | Ġ22 | ✈️ | PFC Levs
@@ -1006,7 +1043,7 @@ DESCRIPTION:Ħin għad irid jiġi kkonfermat · L-Ewwel Lig tal-Bulgarija
 END:VEVENT
 BEGIN:VEVENT
 UID:firstleaguebg-20270313-pfc-levski-sofia-botev-vratsa@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
 SUMMARY:PFC Levski Sofia - Botev Vratsa · TBD
@@ -1016,7 +1053,7 @@ LOCATION:Stadion Georgi Asparuhov\, Sofia
 END:VEVENT
 BEGIN:VEVENT
 UID:firstleaguebg-20270320-botev-vratsa-dunav-ruse-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 SUMMARY:BOTEV VRATSA | L-Ewwel Lig tal-Bulgarija | Ġ23 | 🏟️ | Dunav R
@@ -1025,7 +1062,7 @@ DESCRIPTION:Ħin għad irid jiġi kkonfermat · L-Ewwel Lig tal-Bulgarija
 END:VEVENT
 BEGIN:VEVENT
 UID:firstleaguebg-20270320-botev-vratsa-dunav-ruse@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 SUMMARY:Botev Vratsa - Dunav Ruse · TBD
@@ -1035,7 +1072,7 @@ LOCATION:Hristo Botev Stadium\, Vratsa
 END:VEVENT
 BEGIN:VEVENT
 UID:firstleaguebg-20270403-spartak-varna-botev-vratsa-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270403
 DTEND;VALUE=DATE:20270404
 SUMMARY:BOTEV VRATSA | L-Ewwel Lig tal-Bulgarija | Ġ24 | ✈️ | Spartak 
@@ -1044,7 +1081,7 @@ DESCRIPTION:Ħin għad irid jiġi kkonfermat · L-Ewwel Lig tal-Bulgarija
 END:VEVENT
 BEGIN:VEVENT
 UID:firstleaguebg-20270403-spartak-varna-botev-vratsa@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270403
 DTEND;VALUE=DATE:20270404
 SUMMARY:Spartak Varna - Botev Vratsa · TBD
@@ -1054,7 +1091,7 @@ LOCATION:Stadion Spartak\, Varna
 END:VEVENT
 BEGIN:VEVENT
 UID:firstleaguebg-20270410-botev-vratsa-lokomotiv-sofia-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
 SUMMARY:BOTEV VRATSA | L-Ewwel Lig tal-Bulgarija | Ġ25 | 🏟️ | Lokomot
@@ -1063,7 +1100,7 @@ DESCRIPTION:Ħin għad irid jiġi kkonfermat · L-Ewwel Lig tal-Bulgarija
 END:VEVENT
 BEGIN:VEVENT
 UID:firstleaguebg-20270410-botev-vratsa-lokomotiv-sofia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
 SUMMARY:Botev Vratsa - Lokomotiv Sofia · TBD
@@ -1073,7 +1110,7 @@ LOCATION:Hristo Botev Stadium\, Vratsa
 END:VEVENT
 BEGIN:VEVENT
 UID:firstleaguebg-20270417-lokomotiv-plovdiv-botev-vratsa-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270418
 SUMMARY:BOTEV VRATSA | L-Ewwel Lig tal-Bulgarija | Ġ26 | ✈️ | Lokomoti
@@ -1082,7 +1119,7 @@ DESCRIPTION:Ħin għad irid jiġi kkonfermat · L-Ewwel Lig tal-Bulgarija
 END:VEVENT
 BEGIN:VEVENT
 UID:firstleaguebg-20270417-lokomotiv-plovdiv-botev-vratsa@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270418
 SUMMARY:Lokomotiv Plovdiv - Botev Vratsa · TBD

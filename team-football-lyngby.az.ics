@@ -4,11 +4,48 @@ PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Lyngby · Totes les competicions
-X-WR-CALDESC:Totes les competicions: Champions\, Cup Winners' Cup.
-X-SPORTCAL-COMBINED:champions,cupwinnerscup
+X-WR-CALDESC:Totes les competicions: Champions\, Cup Winners' Cup\, Europa 
+ League.
+X-SPORTCAL-COMBINED:champions,cupwinnerscup,europa
+BEGIN:VEVENT
+UID:europa-19820916-lyngby-brage-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19820916
+DTEND;VALUE=DATE:19820917
+SUMMARY:LYNGBY | Avropa Liqası | Birinci mərhələ | 🏟️ | Brage
+DESCRIPTION:Başlanğıc: 19:30 (Europe/Madrid) · UEFA Avropa Liqası\nSta
+ dion: Lyngby Stadion\, Kongens Lyngby
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19820916-lyngby-brage@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19820916T173000Z
+DTEND:19820916T191500Z
+SUMMARY:Lyngby 1-2 Brage
+DESCRIPTION:UEFA Avropa Liqası
+LOCATION:Lyngby Stadion\, Kongens Lyngby
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19820929-brage-lyngby-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19820929
+DTEND;VALUE=DATE:19820930
+SUMMARY:LYNGBY | Avropa Liqası | Birinci mərhələ | ✈️ | Brage
+DESCRIPTION:Başlanğıc: 18:00 (Europe/Madrid) · UEFA Avropa Liqası\nSta
+ dion: Domnarvsvallen\, Borlänge
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19820929-brage-lyngby@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19820929T170000Z
+DTEND:19820929T184500Z
+SUMMARY:Brage 2-2 Lyngby
+DESCRIPTION:UEFA Avropa Liqası
+LOCATION:Domnarvsvallen\, Borlänge
+END:VEVENT
 BEGIN:VEVENT
 UID:champions-19840919-labinoti-lyngby-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19840919
 DTEND;VALUE=DATE:19840920
 SUMMARY:LYNGBY | Çempionlar Liqası | Birinci mərhələ | ✈️ | Labino
@@ -18,7 +55,7 @@ DESCRIPTION:Başlanğıc: 16:15 (Europe/Madrid) · UEFA Çempionlar Liqası
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19840919-labinoti-lyngby@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:19840919T141500Z
 DTEND:19840919T160000Z
 SUMMARY:Labinoti 0-3 Lyngby
@@ -27,7 +64,7 @@ LOCATION:Stadiumi Ruzhdi Bizhuta\, Elbasan
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19841003-lyngby-labinoti-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19841003
 DTEND;VALUE=DATE:19841004
 SUMMARY:LYNGBY | Çempionlar Liqası | Birinci mərhələ | 🏟️ | Labin
@@ -37,7 +74,7 @@ DESCRIPTION:Başlanğıc: 18:00 (Europe/Madrid) · UEFA Çempionlar Liqası
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19841003-lyngby-labinoti@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:19841003T170000Z
 DTEND:19841003T184500Z
 SUMMARY:Lyngby 3-0 Labinoti
@@ -46,7 +83,7 @@ LOCATION:Lyngby Stadion\, Kongens Lyngby
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19841024-sparta-praag-lyngby-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19841024
 DTEND;VALUE=DATE:19841025
 SUMMARY:LYNGBY | Çempionlar Liqası | Ikinci mərhələ | ✈️ | Sparta 
@@ -56,7 +93,7 @@ DESCRIPTION:Başlanğıc: 16:00 (Europe/Madrid) · UEFA Çempionlar Liqası
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19841024-sparta-praag-lyngby@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:19841024T150000Z
 DTEND:19841024T164500Z
 SUMMARY:Sparta Praag 0-0 Lyngby
@@ -65,7 +102,7 @@ LOCATION:Stadion Letná\, Prague
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19841107-lyngby-sparta-praag-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19841107
 DTEND;VALUE=DATE:19841108
 SUMMARY:LYNGBY | Çempionlar Liqası | Ikinci mərhələ | 🏟️ | Sparta
@@ -75,7 +112,7 @@ DESCRIPTION:Başlanğıc: 19:00 (Europe/Madrid) · UEFA Çempionlar Liqası
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19841107-lyngby-sparta-praag@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:19841107T180000Z
 DTEND:19841107T194500Z
 SUMMARY:Lyngby 1-2 Sparta Praag
@@ -83,8 +120,46 @@ DESCRIPTION:UEFA Çempionlar Liqası
 LOCATION:Idrætsparken\, Copenhagen
 END:VEVENT
 BEGIN:VEVENT
+UID:europa-19860916-neuchatel-xamax-lyngby-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19860916
+DTEND;VALUE=DATE:19860917
+SUMMARY:LYNGBY | Avropa Liqası | Birinci mərhələ | ✈️ | Neuchâtel 
+ Xamax
+DESCRIPTION:Başlanğıc: 20:00 (Europe/Madrid) · UEFA Avropa Liqası\nSta
+ dion: Stade de la Maladière\, Neuchâtel
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19860916-neuchatel-xamax-lyngby@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19860916T180000Z
+DTEND:19860916T194500Z
+SUMMARY:Neuchâtel Xamax 2-0 Lyngby
+DESCRIPTION:UEFA Avropa Liqası
+LOCATION:Stade de la Maladière\, Neuchâtel
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19861001-lyngby-neuchatel-xamax-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19861001
+DTEND;VALUE=DATE:19861002
+SUMMARY:LYNGBY | Avropa Liqası | Birinci mərhələ | 🏟️ | Neuchâtel
+  Xamax
+DESCRIPTION:Başlanğıc: 18:00 (Europe/Madrid) · UEFA Avropa Liqası\nSta
+ dion: Lyngby Stadium\, Kongens Lyngby
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19861001-lyngby-neuchatel-xamax@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19861001T170000Z
+DTEND:19861001T184500Z
+SUMMARY:Lyngby 1-3 Neuchâtel Xamax
+DESCRIPTION:UEFA Avropa Liqası
+LOCATION:Lyngby Stadium\, Kongens Lyngby
+END:VEVENT
+BEGIN:VEVENT
 UID:cupwinnerscup-19900919-wrexham-afc-lyngby-dia@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19900919
 DTEND;VALUE=DATE:19900920
 SUMMARY:LYNGBY | Cup Winners' Cup | Birinci mərhələ | ✈️ | Wrexham A
@@ -93,7 +168,7 @@ DESCRIPTION:European Cup Winners' Cup\nStadion: Racecourse Ground\, Wrexham
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19900919-wrexham-afc-lyngby@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19900919
 DTEND;VALUE=DATE:19900920
 SUMMARY:Wrexham AFC 0-0 Lyngby
@@ -102,7 +177,7 @@ LOCATION:Racecourse Ground\, Wrexham
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19901003-lyngby-wrexham-afc-dia@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19901003
 DTEND;VALUE=DATE:19901004
 SUMMARY:LYNGBY | Cup Winners' Cup | Birinci mərhələ | 🏟️ | Wrexham 
@@ -112,7 +187,7 @@ DESCRIPTION:European Cup Winners' Cup\nStadion: Lyngby Stadion\, Kongens Ly
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19901003-lyngby-wrexham-afc@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19901003
 DTEND;VALUE=DATE:19901004
 SUMMARY:Lyngby 0-1 Wrexham AFC
@@ -121,7 +196,7 @@ LOCATION:Lyngby Stadion\, Kongens Lyngby
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19920916-rangers-lyngby-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19920916
 DTEND;VALUE=DATE:19920917
 SUMMARY:LYNGBY | Çempionlar Liqası | Birinci mərhələ | ✈️ | Ranger
@@ -131,7 +206,7 @@ DESCRIPTION:Başlanğıc: 20:30 (Europe/Madrid) · UEFA Çempionlar Liqası
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19920916-rangers-lyngby@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:19920916T183000Z
 DTEND:19920916T201500Z
 SUMMARY:Rangers 2-0 Lyngby
@@ -140,7 +215,7 @@ LOCATION:Ibrox Park\, Glasgow
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19920930-lyngby-rangers-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19920930
 DTEND;VALUE=DATE:19921001
 SUMMARY:LYNGBY | Çempionlar Liqası | Birinci mərhələ | 🏟️ | Range
@@ -150,11 +225,87 @@ DESCRIPTION:Başlanğıc: 18:00 (Europe/Madrid) · UEFA Çempionlar Liqası
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19920930-lyngby-rangers@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:19920930T170000Z
 DTEND:19920930T184500Z
 SUMMARY:Lyngby 0-1 Rangers
 DESCRIPTION:UEFA Çempionlar Liqası
 LOCATION:Lyngby Stadion\, Kongens Lyngby
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19960910-club-brugge-kv-lyngby-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19960910
+DTEND;VALUE=DATE:19960911
+SUMMARY:LYNGBY | Avropa Liqası | Birinci mərhələ | ✈️ | Club Brugge
+  KV 🇧🇪
+DESCRIPTION:Başlanğıc: 20:00 (Europe/Madrid) · UEFA Avropa Liqası\nSta
+ dion: Olympiastadion\, Bruges
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19960910-club-brugge-kv-lyngby@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19960910T180000Z
+DTEND:19960910T194500Z
+SUMMARY:Club Brugge KV 1-1 Lyngby
+DESCRIPTION:UEFA Avropa Liqası
+LOCATION:Olympiastadion\, Bruges
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19960924-lyngby-club-brugge-kv-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19960924
+DTEND;VALUE=DATE:19960925
+SUMMARY:LYNGBY | Avropa Liqası | Birinci mərhələ | 🏟️ | Club Brugg
+ e KV 🇧🇪
+DESCRIPTION:Başlanğıc: 20:00 (Europe/Madrid) · UEFA Avropa Liqası\nSta
+ dion: Lyngby Stadion\, Kongens Lyngby
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19960924-lyngby-club-brugge-kv@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19960924T180000Z
+DTEND:19960924T194500Z
+SUMMARY:Lyngby 0-2 Club Brugge KV
+DESCRIPTION:UEFA Avropa Liqası
+LOCATION:Lyngby Stadion\, Kongens Lyngby
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19990916-lyngby-lokomotiv-moscow-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19990916
+DTEND;VALUE=DATE:19990917
+SUMMARY:LYNGBY | Avropa Liqası | Birinci mərhələ | 🏟️ | Lokomotiv 
+ Moscow
+DESCRIPTION:Başlanğıc: 18:30 (Europe/Madrid) · UEFA Avropa Liqası\nSta
+ dion: Lyngby Stadium\, Lyngby
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19990916-lyngby-lokomotiv-moscow@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19990916T163000Z
+DTEND:19990916T181500Z
+SUMMARY:Lyngby 1-2 Lokomotiv Moscow
+DESCRIPTION:UEFA Avropa Liqası
+LOCATION:Lyngby Stadium\, Lyngby
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19990930-lokomotiv-moscow-lyngby-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19990930
+DTEND;VALUE=DATE:19991001
+SUMMARY:LYNGBY | Avropa Liqası | Birinci mərhələ | ✈️ | Lokomotiv M
+ oscow
+DESCRIPTION:Başlanğıc: 18:00 (Europe/Madrid) · UEFA Avropa Liqası\nSta
+ dion: Lokomotiv Stadium\, Moscow
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19990930-lokomotiv-moscow-lyngby@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19990930T160000Z
+DTEND:19990930T174500Z
+SUMMARY:Lokomotiv Moscow 3-0 Lyngby
+DESCRIPTION:UEFA Avropa Liqası
+LOCATION:Lokomotiv Stadium\, Moscow
 END:VEVENT
 END:VCALENDAR

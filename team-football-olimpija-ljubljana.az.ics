@@ -5,12 +5,12 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Olimpija Ljubljana · Totes les competicions
 X-WR-CALDESC:Totes les competicions: Champions\, Conference League\, Cup Wi
- nners' Cup\, PrvaLiga\, Slovenian Cup.
-X-SPORTCAL-COMBINED:champions,conference,cupwinnerscup,prvaligasi,slovenian
- cup
+ nners' Cup\, Europa League\, PrvaLiga\, Slovenian Cup.
+X-SPORTCAL-COMBINED:champions,conference,cupwinnerscup,europa,prvaligasi,sl
+ oveniancup
 BEGIN:VEVENT
 UID:cupwinnerscup-19700916-olimpija-ljubljana-benfica-dia@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19700916
 DTEND;VALUE=DATE:19700917
 SUMMARY:OLIMPIJA | Cup Winners' Cup | Birinci mərhələ | 🏟️ | Benfic
@@ -20,7 +20,7 @@ DESCRIPTION:European Cup Winners' Cup\nStadion: Bežigrad Stadium\, Ljublja
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19700916-olimpija-ljubljana-benfica@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19700916
 DTEND;VALUE=DATE:19700917
 SUMMARY:Olimpija Ljubljana 1-1 Benfica
@@ -29,7 +29,7 @@ LOCATION:Bežigrad Stadium\, Ljubljana
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19700930-benfica-olimpija-ljubljana-dia@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19700930
 DTEND;VALUE=DATE:19701001
 SUMMARY:OLIMPIJA | Cup Winners' Cup | Birinci mərhələ | ✈️ | Benfica
@@ -38,7 +38,7 @@ DESCRIPTION:European Cup Winners' Cup\nStadion: Estádio da Luz\, Lisbon
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19700930-benfica-olimpija-ljubljana@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19700930
 DTEND;VALUE=DATE:19701001
 SUMMARY:Benfica 8-1 Olimpija Ljubljana
@@ -47,7 +47,7 @@ LOCATION:Estádio da Luz\, Lisbon
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19920819-olimpija-ljubljana-norma-tallinn-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19920819
 DTEND;VALUE=DATE:19920820
 SUMMARY:OLIMPIJA | Çempionlar Liqası | İlkin mərhələ | 🏟️ | Norm
@@ -57,7 +57,7 @@ DESCRIPTION:Başlanğıc: 18:15 (Europe/Madrid) · UEFA Çempionlar Liqası
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19920819-olimpija-ljubljana-norma-tallinn@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:19920819T161500Z
 DTEND:19920819T180000Z
 SUMMARY:Olimpija Ljubljana 3-0 Norma Tallinn
@@ -66,7 +66,7 @@ LOCATION:Stadion Bežigrad\, Ljubljana
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19920902-norma-tallinn-olimpija-ljubljana-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19920902
 DTEND;VALUE=DATE:19920903
 SUMMARY:OLIMPIJA | Çempionlar Liqası | İlkin mərhələ | ✈️ | Norma
@@ -76,7 +76,7 @@ DESCRIPTION:Başlanğıc: 16:00 (Europe/Madrid) · UEFA Çempionlar Liqası
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19920902-norma-tallinn-olimpija-ljubljana@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:19920902T140000Z
 DTEND:19920902T154500Z
 SUMMARY:Norma Tallinn 0-2 Olimpija Ljubljana
@@ -85,7 +85,7 @@ LOCATION:Rannavärava staadion\, Tallinn
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19920916-ac-milan-olimpija-ljubljana-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19920916
 DTEND;VALUE=DATE:19920917
 SUMMARY:OLIMPIJA | Çempionlar Liqası | Birinci mərhələ | ✈️ | AC M
@@ -95,7 +95,7 @@ DESCRIPTION:Başlanğıc: 20:30 (Europe/Madrid) · UEFA Çempionlar Liqası
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19920916-ac-milan-olimpija-ljubljana@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:19920916T183000Z
 DTEND:19920916T201500Z
 SUMMARY:AC Milan 4-0 Olimpija Ljubljana
@@ -104,7 +104,7 @@ LOCATION:Stadio Giuseppe Meazza\, Milan
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19920930-olimpija-ljubljana-ac-milan-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19920930
 DTEND;VALUE=DATE:19921001
 SUMMARY:OLIMPIJA | Çempionlar Liqası | Birinci mərhələ | 🏟️ | AC 
@@ -114,7 +114,7 @@ DESCRIPTION:Başlanğıc: 19:30 (Europe/Madrid) · UEFA Çempionlar Liqası
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19920930-olimpija-ljubljana-ac-milan@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:19920930T183000Z
 DTEND:19920930T201500Z
 SUMMARY:Olimpija Ljubljana 0-3 AC Milan
@@ -123,7 +123,7 @@ LOCATION:Bežigrad Stadium\, Ljubljana
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19930818-skonto-olimpija-ljubljana-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19930818
 DTEND;VALUE=DATE:19930819
 SUMMARY:OLIMPIJA | Çempionlar Liqası | İlkin mərhələ | ✈️ | Skont
@@ -133,7 +133,7 @@ DESCRIPTION:Başlanğıc: 17:00 (Europe/Madrid) · UEFA Çempionlar Liqası
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19930818-skonto-olimpija-ljubljana@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:19930818T150000Z
 DTEND:19930818T164500Z
 SUMMARY:Skonto 0-1 Olimpija Ljubljana
@@ -142,7 +142,7 @@ LOCATION:Daugavas stadions\, Rīga
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19930901-olimpija-ljubljana-skonto-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19930901
 DTEND;VALUE=DATE:19930902
 SUMMARY:OLIMPIJA | Çempionlar Liqası | İlkin mərhələ | 🏟️ | Skon
@@ -152,7 +152,7 @@ DESCRIPTION:Başlanğıc: 20:15 (Europe/Madrid) · UEFA Çempionlar Liqası
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19930901-olimpija-ljubljana-skonto@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:19930901T181500Z
 DTEND:19930901T200000Z
 SUMMARY:Olimpija Ljubljana 0-1 Skonto
@@ -160,8 +160,158 @@ DESCRIPTION:UEFA Çempionlar Liqası
 LOCATION:Bežigrad Stadium\, Ljubljana
 END:VEVENT
 BEGIN:VEVENT
+UID:europa-19940809-olimpija-ljubljana-pfc-levski-sofia-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19940809
+DTEND;VALUE=DATE:19940810
+SUMMARY:OLIMPIJA | Avropa Liqası | İlkin mərhələ | 🏟️ | PFC Levsk
+ i Sofia 🇧🇬
+DESCRIPTION:Başlanğıc: 20:15 (Europe/Madrid) · UEFA Avropa Liqası\nSta
+ dion: Bežigrad Stadium\, Ljubljana
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19940809-olimpija-ljubljana-pfc-levski-sofia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19940809T181500Z
+DTEND:19940809T200000Z
+SUMMARY:Olimpija Ljubljana 3-2 PFC Levski Sofia
+DESCRIPTION:UEFA Avropa Liqası
+LOCATION:Bežigrad Stadium\, Ljubljana
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19940823-pfc-levski-sofia-olimpija-ljubljana-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19940823
+DTEND;VALUE=DATE:19940824
+SUMMARY:OLIMPIJA | Avropa Liqası | İlkin mərhələ | ✈️ | PFC Levski
+  Sofia 🇧🇬
+DESCRIPTION:Başlanğıc: 19:00 (Europe/Madrid) · UEFA Avropa Liqası\nSta
+ dion: Stadion Georgi Asparuhov\, Sofia
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19940823-pfc-levski-sofia-olimpija-ljubljana@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19940823T170000Z
+DTEND:19940823T184500Z
+SUMMARY:PFC Levski Sofia 1-2 Olimpija Ljubljana
+DESCRIPTION:UEFA Avropa Liqası
+LOCATION:Stadion Georgi Asparuhov\, Sofia
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19940915-olimpija-ljubljana-eintracht-frankfurt-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19940915
+DTEND;VALUE=DATE:19940916
+SUMMARY:OLIMPIJA | Avropa Liqası | Birinci mərhələ | 🏟️ | Eintrach
+ t Frankfurt 🇩🇪
+DESCRIPTION:Başlanğıc: 20:20 (Europe/Madrid) · UEFA Avropa Liqası\nSta
+ dion: Bežigrad Stadium\, Ljubljana
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19940915-olimpija-ljubljana-eintracht-frankfurt@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19940915T182000Z
+DTEND:19940915T200500Z
+SUMMARY:Olimpija Ljubljana 1-1 Eintracht Frankfurt
+DESCRIPTION:UEFA Avropa Liqası
+LOCATION:Bežigrad Stadium\, Ljubljana
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19940927-eintracht-frankfurt-olimpija-ljubljana-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19940927
+DTEND;VALUE=DATE:19940928
+SUMMARY:OLIMPIJA | Avropa Liqası | Birinci mərhələ | ✈️ | Eintracht
+  Frankfurt 🇩🇪
+DESCRIPTION:Başlanğıc: 16:00 (Europe/Madrid) · UEFA Avropa Liqası\nSta
+ dion: Waldstadion\, Frankfurt am Main
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19940927-eintracht-frankfurt-olimpija-ljubljana@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19940927T150000Z
+DTEND:19940927T164500Z
+SUMMARY:Eintracht Frankfurt 2-0 Olimpija Ljubljana
+DESCRIPTION:UEFA Avropa Liqası
+LOCATION:Waldstadion\, Frankfurt am Main
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19950808-apollon-smyrnis-olimpija-ljubljana-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19950808
+DTEND;VALUE=DATE:19950809
+SUMMARY:OLIMPIJA | Avropa Liqası | İlkin mərhələ | ✈️ | Apollon Sm
+ yrnis
+DESCRIPTION:Başlanğıc: 20:15 (Europe/Madrid) · UEFA Avropa Liqası\nSta
+ dion: Nikos Goumas Stadium\, Athens
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19950808-apollon-smyrnis-olimpija-ljubljana@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19950808T181500Z
+DTEND:19950808T200000Z
+SUMMARY:Apollon Smyrnis 1-0 Olimpija Ljubljana
+DESCRIPTION:UEFA Avropa Liqası
+LOCATION:Nikos Goumas Stadium\, Athens
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19950822-olimpija-ljubljana-apollon-smyrnis-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19950822
+DTEND;VALUE=DATE:19950823
+SUMMARY:OLIMPIJA | Avropa Liqası | İlkin mərhələ | 🏟️ | Apollon S
+ myrnis
+DESCRIPTION:Başlanğıc: 17:30 (Europe/Madrid) · UEFA Avropa Liqası\nSta
+ dion: Stadion Bežigrad\, Ljubljana
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19950822-olimpija-ljubljana-apollon-smyrnis@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19950822T153000Z
+DTEND:19950822T171500Z
+SUMMARY:Olimpija Ljubljana 3-1 Apollon Smyrnis
+DESCRIPTION:UEFA Avropa Liqası
+LOCATION:Stadion Bežigrad\, Ljubljana
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19950912-roda-jc-olimpija-ljubljana-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19950912
+DTEND;VALUE=DATE:19950913
+SUMMARY:OLIMPIJA | Avropa Liqası | Birinci mərhələ | ✈️ | Roda JC
+DESCRIPTION:Başlanğıc: 20:30 (Europe/Madrid) · UEFA Avropa Liqası\nSta
+ dion: Gemeentelijk Sportpark Kaalheide\, Kerkrade
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19950912-roda-jc-olimpija-ljubljana@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19950912T183000Z
+DTEND:19950912T201500Z
+SUMMARY:Roda JC 5-0 Olimpija Ljubljana
+DESCRIPTION:UEFA Avropa Liqası
+LOCATION:Gemeentelijk Sportpark Kaalheide\, Kerkrade
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19950926-olimpija-ljubljana-roda-jc-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19950926
+DTEND;VALUE=DATE:19950927
+SUMMARY:OLIMPIJA | Avropa Liqası | Birinci mərhələ | 🏟️ | Roda JC
+DESCRIPTION:Başlanğıc: 17:00 (Europe/Madrid) · UEFA Avropa Liqası\nSta
+ dion: Stadion Bežigrad\, Ljubljana
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19950926-olimpija-ljubljana-roda-jc@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19950926T160000Z
+DTEND:19950926T174500Z
+SUMMARY:Olimpija Ljubljana 2-0 Roda JC
+DESCRIPTION:UEFA Avropa Liqası
+LOCATION:Stadion Bežigrad\, Ljubljana
+END:VEVENT
+BEGIN:VEVENT
 UID:cupwinnerscup-19960808-olimpija-ljubljana-pfc-levski-sofia-dia@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19960808
 DTEND;VALUE=DATE:19960809
 SUMMARY:OLIMPIJA | Cup Winners' Cup | Təsnifat mərhələsi | 🏟️ | PF
@@ -171,7 +321,7 @@ DESCRIPTION:Başlanğıc: 20:15 (Europe/Madrid) · European Cup Winners' Cu
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19960808-olimpija-ljubljana-pfc-levski-sofia@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART:19960808T181500Z
 DTEND:19960808T200000Z
 SUMMARY:Olimpija Ljubljana 1-0 PFC Levski Sofia
@@ -180,7 +330,7 @@ LOCATION:Stadion Bežigrad\, Ljubljana
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19960822-pfc-levski-sofia-olimpija-ljubljana-dia@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19960822
 DTEND;VALUE=DATE:19960823
 SUMMARY:OLIMPIJA | Cup Winners' Cup | Təsnifat mərhələsi | ✈️ | PFC
@@ -190,7 +340,7 @@ DESCRIPTION:Başlanğıc: 20:00 (Europe/Madrid) · European Cup Winners' Cu
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19960822-pfc-levski-sofia-olimpija-ljubljana@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART:19960822T180000Z
 DTEND:19960822T194500Z
 SUMMARY:PFC Levski Sofia 1-0 Olimpija Ljubljana
@@ -199,7 +349,7 @@ LOCATION:Stadion Georgi Asparuhov\, Sofia
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19960912-agf-aarhus-olimpija-ljubljana-dia@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19960912
 DTEND;VALUE=DATE:19960913
 SUMMARY:OLIMPIJA | Cup Winners' Cup | Birinci mərhələ | ✈️ | AGF Aar
@@ -209,7 +359,7 @@ DESCRIPTION:Başlanğıc: 19:30 (Europe/Madrid) · European Cup Winners' Cu
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19960912-agf-aarhus-olimpija-ljubljana@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART:19960912T173000Z
 DTEND:19960912T191500Z
 SUMMARY:AGF Aarhus 1-1 Olimpija Ljubljana
@@ -218,7 +368,7 @@ LOCATION:Aarhus Idrætspark\, Århus
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19960926-olimpija-ljubljana-agf-aarhus-dia@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19960926
 DTEND;VALUE=DATE:19960927
 SUMMARY:OLIMPIJA | Cup Winners' Cup | Birinci mərhələ | 🏟️ | AGF Aa
@@ -228,7 +378,7 @@ DESCRIPTION:Başlanğıc: 20:00 (Europe/Madrid) · European Cup Winners' Cu
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19960926-olimpija-ljubljana-agf-aarhus@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART:19960926T180000Z
 DTEND:19960926T194500Z
 SUMMARY:Olimpija Ljubljana 0-0 AGF Aarhus
@@ -237,7 +387,7 @@ LOCATION:Stadion Bežigrad\, Ljubljana
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19961017-olimpija-ljubljana-aek-athene-dia@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19961017
 DTEND;VALUE=DATE:19961018
 SUMMARY:OLIMPIJA | Cup Winners' Cup | Ikinci mərhələ | 🏟️ | AEK Ath
@@ -247,7 +397,7 @@ DESCRIPTION:Başlanğıc: 18:00 (Europe/Madrid) · European Cup Winners' Cu
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19961017-olimpija-ljubljana-aek-athene@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART:19961017T160000Z
 DTEND:19961017T174500Z
 SUMMARY:Olimpija Ljubljana 0-2 AEK Athene
@@ -256,7 +406,7 @@ LOCATION:Stadion Bežigrad\, Ljubljana
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19961031-aek-athene-olimpija-ljubljana-dia@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19961031
 DTEND;VALUE=DATE:19961101
 SUMMARY:OLIMPIJA | Cup Winners' Cup | Ikinci mərhələ | ✈️ | AEK Athe
@@ -266,7 +416,7 @@ DESCRIPTION:Başlanğıc: 21:00 (Europe/Madrid) · European Cup Winners' Cu
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19961031-aek-athene-olimpija-ljubljana@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART:19961031T200000Z
 DTEND:19961031T214500Z
 SUMMARY:AEK Athene 4-0 Olimpija Ljubljana
@@ -274,8 +424,156 @@ DESCRIPTION:European Cup Winners' Cup
 LOCATION:Nikos Goumas Stadium\, Athens
 END:VEVENT
 BEGIN:VEVENT
+UID:europa-19990916-rsc-anderlecht-olimpija-ljubljana-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19990916
+DTEND;VALUE=DATE:19990917
+SUMMARY:OLIMPIJA | Avropa Liqası | Birinci mərhələ | ✈️ | RSC Ander
+ lecht 🇧🇪
+DESCRIPTION:Başlanğıc: 20:00 (Europe/Madrid) · UEFA Avropa Liqası\nSta
+ dion: Constant Vanden Stock Stadium\, Brussels
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19990916-rsc-anderlecht-olimpija-ljubljana@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19990916T180000Z
+DTEND:19990916T194500Z
+SUMMARY:RSC Anderlecht 3-1 Olimpija Ljubljana
+DESCRIPTION:UEFA Avropa Liqası
+LOCATION:Constant Vanden Stock Stadium\, Brussels
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19990930-olimpija-ljubljana-rsc-anderlecht-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19990930
+DTEND;VALUE=DATE:19991001
+SUMMARY:OLIMPIJA | Avropa Liqası | Birinci mərhələ | 🏟️ | RSC Ande
+ rlecht 🇧🇪
+DESCRIPTION:Başlanğıc: 20:00 (Europe/Madrid) · UEFA Avropa Liqası\nSta
+ dion: Bežigrad Stadium\, Ljubljana
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19990930-olimpija-ljubljana-rsc-anderlecht@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19990930T180000Z
+DTEND:19990930T194500Z
+SUMMARY:Olimpija Ljubljana 0-3 RSC Anderlecht
+DESCRIPTION:UEFA Avropa Liqası
+LOCATION:Bežigrad Stadium\, Ljubljana
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20000914-olimpija-ljubljana-espanyol-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20000914
+DTEND;VALUE=DATE:20000915
+SUMMARY:OLIMPIJA | Avropa Liqası | Birinci mərhələ | 🏟️ | Espanyol
+DESCRIPTION:Başlanğıc: 17:45 (Europe/Madrid) · UEFA Avropa Liqası\nSta
+ dion: Bežigrad Stadium\, Ljubljana
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20000914-olimpija-ljubljana-espanyol@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20000914T154500Z
+DTEND:20000914T173000Z
+SUMMARY:Olimpija Ljubljana 2-1 Espanyol
+DESCRIPTION:UEFA Avropa Liqası
+LOCATION:Bežigrad Stadium\, Ljubljana
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20000928-espanyol-olimpija-ljubljana-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20000928
+DTEND;VALUE=DATE:20000929
+SUMMARY:OLIMPIJA | Avropa Liqası | Birinci mərhələ | ✈️ | Espanyol
+DESCRIPTION:Başlanğıc: 21:15 (Europe/Madrid) · UEFA Avropa Liqası\nSta
+ dion: Estadi Olímpic de Montjuïc\, Barcelona
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20000928-espanyol-olimpija-ljubljana@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20000928T191500Z
+DTEND:20000928T210000Z
+SUMMARY:Espanyol 2-0 Olimpija Ljubljana
+DESCRIPTION:UEFA Avropa Liqası
+LOCATION:Estadi Olímpic de Montjuïc\, Barcelona
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20010920-olimpija-ljubljana-br-ndby-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20010920
+DTEND;VALUE=DATE:20010921
+SUMMARY:OLIMPIJA | Avropa Liqası | Birinci mərhələ | 🏟️ | Brøndby
+DESCRIPTION:Başlanğıc: 20:00 (Europe/Madrid) · UEFA Avropa Liqası\nSta
+ dion: Bežigrad Stadium\, Ljubljana
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20010920-olimpija-ljubljana-br-ndby@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20010920T180000Z
+DTEND:20010920T194500Z
+SUMMARY:Olimpija Ljubljana 2-4 Brøndby
+DESCRIPTION:UEFA Avropa Liqası
+LOCATION:Bežigrad Stadium\, Ljubljana
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20010927-br-ndby-olimpija-ljubljana-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20010927
+DTEND;VALUE=DATE:20010928
+SUMMARY:OLIMPIJA | Avropa Liqası | Birinci mərhələ | ✈️ | Brøndby
+DESCRIPTION:Başlanğıc: 20:45 (Europe/Madrid) · UEFA Avropa Liqası\nSta
+ dion: Brøndby Stadium\, Brøndbyvester
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20010927-br-ndby-olimpija-ljubljana@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20010927T184500Z
+DTEND:20010927T203000Z
+SUMMARY:Brøndby 0-0 Olimpija Ljubljana
+DESCRIPTION:UEFA Avropa Liqası
+LOCATION:Brøndby Stadium\, Brøndbyvester
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20030924-olimpija-ljubljana-liverpool-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20030924
+DTEND;VALUE=DATE:20030925
+SUMMARY:OLIMPIJA | Avropa Liqası | Birinci mərhələ | 🏟️ | Liverpoo
+ l 🇬🇧
+DESCRIPTION:Başlanğıc: 20:15 (Europe/Madrid) · UEFA Avropa Liqası\nSta
+ dion: Bežigrad Stadium\, Ljubljana
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20030924-olimpija-ljubljana-liverpool@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20030924T181500Z
+DTEND:20030924T200000Z
+SUMMARY:Olimpija Ljubljana 1-1 Liverpool
+DESCRIPTION:UEFA Avropa Liqası
+LOCATION:Bežigrad Stadium\, Ljubljana
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20031015-liverpool-olimpija-ljubljana-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20031015
+DTEND;VALUE=DATE:20031016
+SUMMARY:OLIMPIJA | Avropa Liqası | Birinci mərhələ | ✈️ | Liverpool
+  🇬🇧
+DESCRIPTION:Başlanğıc: 21:00 (Europe/Madrid) · UEFA Avropa Liqası\nSta
+ dion: Anfield\, Liverpool
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20031015-liverpool-olimpija-ljubljana@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20031015T190000Z
+DTEND:20031015T204500Z
+SUMMARY:Liverpool 3-0 Olimpija Ljubljana
+DESCRIPTION:UEFA Avropa Liqası
+LOCATION:Anfield\, Liverpool
+END:VEVENT
+BEGIN:VEVENT
 UID:sloveniancup-20170919-radomlje-olimpija-ljubljana-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20170919
 DTEND;VALUE=DATE:20170920
 SUMMARY:OLIMPIJA | Sloveniya Kuboku | 1/8 final | ✈️ | Radomlje 🇸
@@ -285,7 +583,7 @@ DESCRIPTION:Başlanğıc: 20:00 (Europe/Madrid) · Sloveniya Kuboku\nStadio
 END:VEVENT
 BEGIN:VEVENT
 UID:sloveniancup-20170919-radomlje-olimpija-ljubljana@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20170919T180000Z
 DTEND:20170919T194500Z
 SUMMARY:Radomlje 1-6 Olimpija Ljubljana
@@ -294,7 +592,7 @@ LOCATION:Domžale Sports Park\, Domžale
 END:VEVENT
 BEGIN:VEVENT
 UID:sloveniancup-20171111-olimpija-ljubljana-maribor-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20171111
 DTEND;VALUE=DATE:20171112
 SUMMARY:OLIMPIJA | Sloveniya Kuboku | 1/4 final - İlk oyun | 🏟️ | Mar
@@ -304,7 +602,7 @@ DESCRIPTION:Başlanğıc: 17:15 (Europe/Madrid) · Sloveniya Kuboku\nStadio
 END:VEVENT
 BEGIN:VEVENT
 UID:sloveniancup-20171111-olimpija-ljubljana-maribor@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20171111T161500Z
 DTEND:20171111T180000Z
 SUMMARY:Olimpija Ljubljana 3-0 Maribor
@@ -313,7 +611,7 @@ LOCATION:Stožice Stadium\, Ljubljana
 END:VEVENT
 BEGIN:VEVENT
 UID:sloveniancup-20171129-maribor-olimpija-ljubljana-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20171129
 DTEND;VALUE=DATE:20171130
 SUMMARY:OLIMPIJA | Sloveniya Kuboku | 1/4 final - Cavab oyunu | ✈️ | Ma
@@ -323,7 +621,7 @@ DESCRIPTION:Başlanğıc: 20:15 (Europe/Madrid) · Sloveniya Kuboku\nStadio
 END:VEVENT
 BEGIN:VEVENT
 UID:sloveniancup-20171129-maribor-olimpija-ljubljana@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20171129T191500Z
 DTEND:20171129T210000Z
 SUMMARY:Maribor 1-1 Olimpija Ljubljana
@@ -332,7 +630,7 @@ LOCATION:Ljudski vrt\, Maribor
 END:VEVENT
 BEGIN:VEVENT
 UID:sloveniancup-20180404-olimpija-ljubljana-celje-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20180404
 DTEND;VALUE=DATE:20180405
 SUMMARY:OLIMPIJA | Sloveniya Kuboku | Yarımfinal - İlk oyun | 🏟️ | C
@@ -342,7 +640,7 @@ DESCRIPTION:Başlanğıc: 18:00 (Europe/Madrid) · Sloveniya Kuboku\nStadio
 END:VEVENT
 BEGIN:VEVENT
 UID:sloveniancup-20180404-olimpija-ljubljana-celje@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20180404T160000Z
 DTEND:20180404T174500Z
 SUMMARY:Olimpija Ljubljana 2-1 Celje
@@ -351,7 +649,7 @@ LOCATION:Stožice Stadium\, Ljubljana
 END:VEVENT
 BEGIN:VEVENT
 UID:sloveniancup-20180411-celje-olimpija-ljubljana-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20180411
 DTEND;VALUE=DATE:20180412
 SUMMARY:OLIMPIJA | Sloveniya Kuboku | Yarımfinal - Cavab oyunu | ✈️ | 
@@ -361,7 +659,7 @@ DESCRIPTION:Başlanğıc: 17:15 (Europe/Madrid) · Sloveniya Kuboku\nStadio
 END:VEVENT
 BEGIN:VEVENT
 UID:sloveniancup-20180411-celje-olimpija-ljubljana@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20180411T151500Z
 DTEND:20180411T170000Z
 SUMMARY:Celje 0-1 Olimpija Ljubljana
@@ -370,7 +668,7 @@ LOCATION:Stadion Z'dežele\, Celje
 END:VEVENT
 BEGIN:VEVENT
 UID:sloveniancup-20180530-aluminij-olimpija-ljubljana-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20180530
 DTEND;VALUE=DATE:20180531
 SUMMARY:OLIMPIJA | Sloveniya Kuboku | Final | ✈️ | Aluminij 🇸🇮
@@ -379,7 +677,7 @@ DESCRIPTION:Başlanğıc: 20:15 (Europe/Madrid) · Sloveniya Kuboku\nStadio
 END:VEVENT
 BEGIN:VEVENT
 UID:sloveniancup-20180530-aluminij-olimpija-ljubljana@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20180530T181500Z
 DTEND:20180530T200000Z
 SUMMARY:Aluminij 1-6 Olimpija Ljubljana
@@ -388,7 +686,7 @@ LOCATION:Stožice Stadium\, Ljubljana
 END:VEVENT
 BEGIN:VEVENT
 UID:sloveniancup-20180920-olimpija-ljubljana-triglav-kranj-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20180920
 DTEND;VALUE=DATE:20180921
 SUMMARY:OLIMPIJA | Sloveniya Kuboku | 1/8 final | 🏟️ | Triglav Kranj 
@@ -398,7 +696,7 @@ DESCRIPTION:Başlanğıc: 18:00 (Europe/Madrid) · Sloveniya Kuboku\nStadio
 END:VEVENT
 BEGIN:VEVENT
 UID:sloveniancup-20180920-olimpija-ljubljana-triglav-kranj@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20180920T160000Z
 DTEND:20180920T174500Z
 SUMMARY:Olimpija Ljubljana 2-1 Triglav Kranj
@@ -407,7 +705,7 @@ LOCATION:Stožice Stadium\, Ljubljana
 END:VEVENT
 BEGIN:VEVENT
 UID:sloveniancup-20181017-koper-olimpija-ljubljana-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20181017
 DTEND;VALUE=DATE:20181018
 SUMMARY:OLIMPIJA | Sloveniya Kuboku | 1/4 final - İlk oyun | ✈️ | Kope
@@ -417,7 +715,7 @@ DESCRIPTION:Başlanğıc: 20:00 (Europe/Madrid) · Sloveniya Kuboku\nStadio
 END:VEVENT
 BEGIN:VEVENT
 UID:sloveniancup-20181017-koper-olimpija-ljubljana@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20181017T180000Z
 DTEND:20181017T194500Z
 SUMMARY:Koper 0-5 Olimpija Ljubljana
@@ -426,7 +724,7 @@ LOCATION:Bonifika Stadium\, Koper
 END:VEVENT
 BEGIN:VEVENT
 UID:sloveniancup-20181031-olimpija-ljubljana-koper-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20181031
 DTEND;VALUE=DATE:20181101
 SUMMARY:OLIMPIJA | Sloveniya Kuboku | 1/4 final - Cavab oyunu | 🏟️ | K
@@ -436,7 +734,7 @@ DESCRIPTION:Başlanğıc: 20:00 (Europe/Madrid) · Sloveniya Kuboku\nStadio
 END:VEVENT
 BEGIN:VEVENT
 UID:sloveniancup-20181031-olimpija-ljubljana-koper@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20181031T190000Z
 DTEND:20181031T204500Z
 SUMMARY:Olimpija Ljubljana 1-1 Koper
@@ -445,7 +743,7 @@ LOCATION:Stožice Stadium\, Ljubljana
 END:VEVENT
 BEGIN:VEVENT
 UID:sloveniancup-20190404-aluminij-olimpija-ljubljana-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20190404
 DTEND;VALUE=DATE:20190405
 SUMMARY:OLIMPIJA | Sloveniya Kuboku | Yarımfinal - İlk oyun | ✈️ | Al
@@ -455,7 +753,7 @@ DESCRIPTION:Başlanğıc: 20:00 (Europe/Madrid) · Sloveniya Kuboku\nStadio
 END:VEVENT
 BEGIN:VEVENT
 UID:sloveniancup-20190404-aluminij-olimpija-ljubljana@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20190404T180000Z
 DTEND:20190404T194500Z
 SUMMARY:Aluminij 1-2 Olimpija Ljubljana
@@ -464,7 +762,7 @@ LOCATION:Aluminij Sports Park\, Kidričevo
 END:VEVENT
 BEGIN:VEVENT
 UID:sloveniancup-20190423-olimpija-ljubljana-aluminij-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20190423
 DTEND;VALUE=DATE:20190424
 SUMMARY:OLIMPIJA | Sloveniya Kuboku | Yarımfinal - Cavab oyunu | 🏟️ |
@@ -474,7 +772,7 @@ DESCRIPTION:Başlanğıc: 20:00 (Europe/Madrid) · Sloveniya Kuboku\nStadio
 END:VEVENT
 BEGIN:VEVENT
 UID:sloveniancup-20190423-olimpija-ljubljana-aluminij@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20190423T180000Z
 DTEND:20190423T194500Z
 SUMMARY:Olimpija Ljubljana 4-0 Aluminij
@@ -483,7 +781,7 @@ LOCATION:Stožice Stadium\, Ljubljana
 END:VEVENT
 BEGIN:VEVENT
 UID:sloveniancup-20190530-olimpija-ljubljana-maribor-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20190530
 DTEND;VALUE=DATE:20190531
 SUMMARY:OLIMPIJA | Sloveniya Kuboku | Final | 🏟️ | Maribor 🇸🇮
@@ -492,7 +790,7 @@ DESCRIPTION:Başlanğıc: 20:15 (Europe/Madrid) · Sloveniya Kuboku\nStadio
 END:VEVENT
 BEGIN:VEVENT
 UID:sloveniancup-20190530-olimpija-ljubljana-maribor@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20190530T181500Z
 DTEND:20190530T200000Z
 SUMMARY:Olimpija Ljubljana 2-1 Maribor
@@ -501,7 +799,7 @@ LOCATION:Stadion Z'dežele\, Celje
 END:VEVENT
 BEGIN:VEVENT
 UID:sloveniancup-20190919-olimpija-ljubljana-rudar-velenje-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20190919
 DTEND;VALUE=DATE:20190920
 SUMMARY:OLIMPIJA | Sloveniya Kuboku | 1/8 final | 🏟️ | Rudar Velenje 
@@ -511,7 +809,7 @@ DESCRIPTION:Başlanğıc: 16:30 (Europe/Madrid) · Sloveniya Kuboku\nStadio
 END:VEVENT
 BEGIN:VEVENT
 UID:sloveniancup-20190919-olimpija-ljubljana-rudar-velenje@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20190919T143000Z
 DTEND:20190919T161500Z
 SUMMARY:Olimpija Ljubljana 0-1 Rudar Velenje
@@ -520,7 +818,7 @@ LOCATION:Stožice Stadium\, Ljubljana
 END:VEVENT
 BEGIN:VEVENT
 UID:sloveniancup-20201021-brezice-olimpija-ljubljana-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20201021
 DTEND;VALUE=DATE:20201022
 SUMMARY:OLIMPIJA | Sloveniya Kuboku | 1/8 final | ✈️ | Brežice 🇸
@@ -530,7 +828,7 @@ DESCRIPTION:Başlanğıc: 16:00 (Europe/Madrid) · Sloveniya Kuboku\nStadio
 END:VEVENT
 BEGIN:VEVENT
 UID:sloveniancup-20201021-brezice-olimpija-ljubljana@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20201021T140000Z
 DTEND:20201021T154500Z
 SUMMARY:Brežice 3-3 Olimpija Ljubljana
@@ -539,7 +837,7 @@ LOCATION:Brežice Stadium\, Brežice
 END:VEVENT
 BEGIN:VEVENT
 UID:sloveniancup-20210428-nafta-1903-olimpija-ljubljana-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20210428
 DTEND;VALUE=DATE:20210429
 SUMMARY:OLIMPIJA | Sloveniya Kuboku | 1/4 final | ✈️ | Nafta 1903 🇸
@@ -549,7 +847,7 @@ DESCRIPTION:Başlanğıc: 17:30 (Europe/Madrid) · Sloveniya Kuboku\nStadio
 END:VEVENT
 BEGIN:VEVENT
 UID:sloveniancup-20210428-nafta-1903-olimpija-ljubljana@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20210428T153000Z
 DTEND:20210428T171500Z
 SUMMARY:Nafta 1903 0-1 Olimpija Ljubljana
@@ -558,7 +856,7 @@ LOCATION:Lendava Sports Park\, Lendava
 END:VEVENT
 BEGIN:VEVENT
 UID:sloveniancup-20210512-domzale-olimpija-ljubljana-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20210512
 DTEND;VALUE=DATE:20210513
 SUMMARY:OLIMPIJA | Sloveniya Kuboku | Yarımfinal | ✈️ | Domžale 🇸
@@ -568,7 +866,7 @@ DESCRIPTION:Başlanğıc: 18:00 (Europe/Madrid) · Sloveniya Kuboku\nStadio
 END:VEVENT
 BEGIN:VEVENT
 UID:sloveniancup-20210512-domzale-olimpija-ljubljana@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20210512T160000Z
 DTEND:20210512T174500Z
 SUMMARY:Domžale 0-1 Olimpija Ljubljana
@@ -577,7 +875,7 @@ LOCATION:Domžale Sports Park\, Domžale
 END:VEVENT
 BEGIN:VEVENT
 UID:sloveniancup-20210525-celje-olimpija-ljubljana-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20210525
 DTEND;VALUE=DATE:20210526
 SUMMARY:OLIMPIJA | Sloveniya Kuboku | Final | ✈️ | Celje 🇸🇮
@@ -586,7 +884,7 @@ DESCRIPTION:Başlanğıc: 20:45 (Europe/Madrid) · Sloveniya Kuboku\nStadio
 END:VEVENT
 BEGIN:VEVENT
 UID:sloveniancup-20210525-celje-olimpija-ljubljana@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20210525T184500Z
 DTEND:20210525T203000Z
 SUMMARY:Celje 1-2 Olimpija Ljubljana
@@ -595,7 +893,7 @@ LOCATION:Bonifika\, Koper
 END:VEVENT
 BEGIN:VEVENT
 UID:sloveniancup-20211027-olimpija-ljubljana-koper-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20211027
 DTEND;VALUE=DATE:20211028
 SUMMARY:OLIMPIJA | Sloveniya Kuboku | 1/4 final | 🏟️ | Koper 🇸🇮
@@ -604,7 +902,7 @@ DESCRIPTION:Başlanğıc: 20:15 (Europe/Madrid) · Sloveniya Kuboku\nStadio
 END:VEVENT
 BEGIN:VEVENT
 UID:sloveniancup-20211027-olimpija-ljubljana-koper@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20211027T181500Z
 DTEND:20211027T200000Z
 SUMMARY:Olimpija Ljubljana 0-1 Koper
@@ -613,7 +911,7 @@ LOCATION:Stožice Stadium\, Ljubljana
 END:VEVENT
 BEGIN:VEVENT
 UID:sloveniancup-20221019-olimpija-ljubljana-ivancna-gorica-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20221019
 DTEND;VALUE=DATE:20221020
 SUMMARY:OLIMPIJA | Sloveniya Kuboku | MNZ Ljubljana | 🏟️ | Ivančna Go
@@ -623,7 +921,7 @@ DESCRIPTION:Başlanğıc: 17:30 (Europe/Madrid) · Sloveniya Kuboku\nStadio
 END:VEVENT
 BEGIN:VEVENT
 UID:sloveniancup-20221019-olimpija-ljubljana-ivancna-gorica@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20221019T153000Z
 DTEND:20221019T171500Z
 SUMMARY:Olimpija Ljubljana 5-0 Ivančna Gorica
@@ -632,7 +930,7 @@ LOCATION:Stožice Stadium\, Ljubljana
 END:VEVENT
 BEGIN:VEVENT
 UID:sloveniancup-20221109-olimpija-ljubljana-ljutomer-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20221109
 DTEND;VALUE=DATE:20221110
 SUMMARY:OLIMPIJA | Sloveniya Kuboku | 1/16 final | 🏟️ | Ljutomer 🇸
@@ -642,7 +940,7 @@ DESCRIPTION:Başlanğıc: 18:00 (Europe/Madrid) · Sloveniya Kuboku\nStadio
 END:VEVENT
 BEGIN:VEVENT
 UID:sloveniancup-20221109-olimpija-ljubljana-ljutomer@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20221109T170000Z
 DTEND:20221109T184500Z
 SUMMARY:Olimpija Ljubljana 4-1 Ljutomer
@@ -651,7 +949,7 @@ LOCATION:Stožice Stadium\, Ljubljana
 END:VEVENT
 BEGIN:VEVENT
 UID:sloveniancup-20230308-nafta-1903-olimpija-ljubljana-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20230308
 DTEND;VALUE=DATE:20230309
 SUMMARY:OLIMPIJA | Sloveniya Kuboku | 1/8 final | ✈️ | Nafta 1903 🇸
@@ -661,7 +959,7 @@ DESCRIPTION:Başlanğıc: 18:00 (Europe/Madrid) · Sloveniya Kuboku\nStadio
 END:VEVENT
 BEGIN:VEVENT
 UID:sloveniancup-20230308-nafta-1903-olimpija-ljubljana@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20230308T170000Z
 DTEND:20230308T184500Z
 SUMMARY:Nafta 1903 1-3 Olimpija Ljubljana
@@ -670,7 +968,7 @@ LOCATION:Lendava Sports Park\, Lendava
 END:VEVENT
 BEGIN:VEVENT
 UID:sloveniancup-20230406-olimpija-ljubljana-celje-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20230406
 DTEND;VALUE=DATE:20230407
 SUMMARY:OLIMPIJA | Sloveniya Kuboku | 1/4 final | 🏟️ | Celje 🇸🇮
@@ -679,7 +977,7 @@ DESCRIPTION:Başlanğıc: 20:15 (Europe/Madrid) · Sloveniya Kuboku\nStadio
 END:VEVENT
 BEGIN:VEVENT
 UID:sloveniancup-20230406-olimpija-ljubljana-celje@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20230406T181500Z
 DTEND:20230406T200000Z
 SUMMARY:Olimpija Ljubljana 0-0 Celje
@@ -688,7 +986,7 @@ LOCATION:Stožice Stadium\, Ljubljana
 END:VEVENT
 BEGIN:VEVENT
 UID:sloveniancup-20230426-olimpija-ljubljana-aluminij-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20230426
 DTEND;VALUE=DATE:20230427
 SUMMARY:OLIMPIJA | Sloveniya Kuboku | Yarımfinal | 🏟️ | Aluminij 🇸
@@ -698,7 +996,7 @@ DESCRIPTION:Başlanğıc: 17:30 (Europe/Madrid) · Sloveniya Kuboku\nStadio
 END:VEVENT
 BEGIN:VEVENT
 UID:sloveniancup-20230426-olimpija-ljubljana-aluminij@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20230426T153000Z
 DTEND:20230426T171500Z
 SUMMARY:Olimpija Ljubljana 2-1 Aluminij
@@ -707,7 +1005,7 @@ LOCATION:Stožice Stadium\, Ljubljana
 END:VEVENT
 BEGIN:VEVENT
 UID:sloveniancup-20230506-olimpija-ljubljana-maribor-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20230506
 DTEND;VALUE=DATE:20230507
 SUMMARY:OLIMPIJA | Sloveniya Kuboku | Final | 🏟️ | Maribor 🇸🇮
@@ -716,7 +1014,7 @@ DESCRIPTION:Başlanğıc: 20:30 (Europe/Madrid) · Sloveniya Kuboku\nStadio
 END:VEVENT
 BEGIN:VEVENT
 UID:sloveniancup-20230506-olimpija-ljubljana-maribor@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20230506T183000Z
 DTEND:20230506T201500Z
 SUMMARY:Olimpija Ljubljana 2-1 Maribor
@@ -725,7 +1023,7 @@ LOCATION:Stadion Z'dežele\, Celje
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20230920-lille-olimpija-ljubljana-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20230920
 DTEND;VALUE=DATE:20230921
 SUMMARY:OLIMPIJA | Konfrans Liqası | T1 | ✈️ | Lille 🇫🇷
@@ -733,7 +1031,7 @@ DESCRIPTION:Başlanğıc: 16:30 (Europe/Madrid) · UEFA Konfrans Liqası
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20230920-lille-olimpija-ljubljana@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20230920T143000Z
 DTEND:20230920T161500Z
 SUMMARY:Lille 2-0 Olimpija Ljubljana
@@ -742,7 +1040,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:conference-20231005-olimpija-ljubljana-sk-slovan-bratislava-dia@sportca
  l
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20231005
 DTEND;VALUE=DATE:20231006
 SUMMARY:OLIMPIJA | Konfrans Liqası | T3 | 🏟️ | SK Slovan Bratislava 
@@ -751,7 +1049,7 @@ DESCRIPTION:Başlanğıc: 18:45 (Europe/Madrid) · UEFA Konfrans Liqası
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20231005-olimpija-ljubljana-sk-slovan-bratislava@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20231005T164500Z
 DTEND:20231005T183000Z
 SUMMARY:Olimpija Ljubljana 0-1 SK Slovan Bratislava
@@ -759,7 +1057,7 @@ DESCRIPTION:UEFA Konfrans Liqası
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20231026-ki-klaksvik-olimpija-ljubljana-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20231026
 DTEND;VALUE=DATE:20231027
 SUMMARY:OLIMPIJA | Konfrans Liqası | T4 | ✈️ | KÍ Klaksvík
@@ -767,7 +1065,7 @@ DESCRIPTION:Başlanğıc: 18:45 (Europe/Madrid) · UEFA Konfrans Liqası
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20231026-ki-klaksvik-olimpija-ljubljana@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20231026T164500Z
 DTEND:20231026T183000Z
 SUMMARY:KÍ Klaksvík 3-0 Olimpija Ljubljana
@@ -775,7 +1073,7 @@ DESCRIPTION:UEFA Konfrans Liqası
 END:VEVENT
 BEGIN:VEVENT
 UID:sloveniancup-20231102-brinje-grosuplje-olimpija-ljubljana-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20231102
 DTEND;VALUE=DATE:20231103
 SUMMARY:OLIMPIJA | Sloveniya Kuboku | Ikinci mərhələ | ✈️ | Brinje G
@@ -784,7 +1082,7 @@ DESCRIPTION:Sloveniya Kuboku\nStadion: Brinje Football Park
 END:VEVENT
 BEGIN:VEVENT
 UID:sloveniancup-20231102-brinje-grosuplje-olimpija-ljubljana@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20231102
 DTEND;VALUE=DATE:20231103
 SUMMARY:Brinje Grosuplje 0-0 Olimpija Ljubljana
@@ -793,7 +1091,7 @@ LOCATION:Brinje Football Park
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20231109-olimpija-ljubljana-ki-klaksvik-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20231109
 DTEND;VALUE=DATE:20231110
 SUMMARY:OLIMPIJA | Konfrans Liqası | T5 | 🏟️ | KÍ Klaksvík
@@ -801,7 +1099,7 @@ DESCRIPTION:Başlanğıc: 21:00 (Europe/Madrid) · UEFA Konfrans Liqası
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20231109-olimpija-ljubljana-ki-klaksvik@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20231109T200000Z
 DTEND:20231109T214500Z
 SUMMARY:Olimpija Ljubljana 2-0 KÍ Klaksvík
@@ -809,7 +1107,7 @@ DESCRIPTION:UEFA Konfrans Liqası
 END:VEVENT
 BEGIN:VEVENT
 UID:sloveniancup-20231122-olimpija-ljubljana-rudar-velenje-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20231122
 DTEND;VALUE=DATE:20231123
 SUMMARY:OLIMPIJA | Sloveniya Kuboku | 1/16 final | 🏟️ | Rudar Velenje 
@@ -818,7 +1116,7 @@ DESCRIPTION:Sloveniya Kuboku
 END:VEVENT
 BEGIN:VEVENT
 UID:sloveniancup-20231122-olimpija-ljubljana-rudar-velenje@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20231122
 DTEND;VALUE=DATE:20231123
 SUMMARY:Olimpija Ljubljana 4-1 Rudar Velenje
@@ -826,7 +1124,7 @@ DESCRIPTION:Sloveniya Kuboku
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20231130-olimpija-ljubljana-lille-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20231130
 DTEND;VALUE=DATE:20231201
 SUMMARY:OLIMPIJA | Konfrans Liqası | T2 | 🏟️ | Lille 🇫🇷
@@ -834,7 +1132,7 @@ DESCRIPTION:Başlanğıc: 18:45 (Europe/Madrid) · UEFA Konfrans Liqası
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20231130-olimpija-ljubljana-lille@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20231130T174500Z
 DTEND:20231130T193000Z
 SUMMARY:Olimpija Ljubljana 0-2 Lille
@@ -843,7 +1141,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:conference-20231214-sk-slovan-bratislava-olimpija-ljubljana-dia@sportca
  l
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20231214
 DTEND;VALUE=DATE:20231215
 SUMMARY:OLIMPIJA | Konfrans Liqası | T6 | ✈️ | SK Slovan Bratislava 
@@ -852,7 +1150,7 @@ DESCRIPTION:Başlanğıc: 21:00 (Europe/Madrid) · UEFA Konfrans Liqası
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20231214-sk-slovan-bratislava-olimpija-ljubljana@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20231214T200000Z
 DTEND:20231214T214500Z
 SUMMARY:SK Slovan Bratislava 1-2 Olimpija Ljubljana
@@ -860,7 +1158,7 @@ DESCRIPTION:UEFA Konfrans Liqası
 END:VEVENT
 BEGIN:VEVENT
 UID:sloveniancup-20240307-olimpija-ljubljana-koper-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20240307
 DTEND;VALUE=DATE:20240308
 SUMMARY:OLIMPIJA | Sloveniya Kuboku | 1/8 final | 🏟️ | Koper 🇸🇮
@@ -868,7 +1166,7 @@ DESCRIPTION:Sloveniya Kuboku
 END:VEVENT
 BEGIN:VEVENT
 UID:sloveniancup-20240307-olimpija-ljubljana-koper@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20240307
 DTEND;VALUE=DATE:20240308
 SUMMARY:Olimpija Ljubljana 2-4 Koper
@@ -876,7 +1174,7 @@ DESCRIPTION:Sloveniya Kuboku
 END:VEVENT
 BEGIN:VEVENT
 UID:sloveniancup-20240925-domzale-olimpija-ljubljana-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20240925
 DTEND;VALUE=DATE:20240926
 SUMMARY:OLIMPIJA | Sloveniya Kuboku | Ikinci mərhələ | ✈️ | Domžale
@@ -885,7 +1183,7 @@ DESCRIPTION:Sloveniya Kuboku
 END:VEVENT
 BEGIN:VEVENT
 UID:sloveniancup-20240925-domzale-olimpija-ljubljana@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20240925
 DTEND;VALUE=DATE:20240926
 SUMMARY:Domžale 0-3 Olimpija Ljubljana
@@ -893,7 +1191,7 @@ DESCRIPTION:Sloveniya Kuboku
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20241003-1-fc-heidenheim-olimpija-ljubljana-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20241003
 DTEND;VALUE=DATE:20241004
 SUMMARY:OLIMPIJA | Konfrans Liqası | T1 | ✈️ | 1. FC Heidenheim
@@ -901,7 +1199,7 @@ DESCRIPTION:Başlanğıc: 18:45 (Europe/Madrid) · UEFA Konfrans Liqası
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20241003-1-fc-heidenheim-olimpija-ljubljana@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20241003T164500Z
 DTEND:20241003T183000Z
 SUMMARY:1. FC Heidenheim 2-1 Olimpija Ljubljana
@@ -909,7 +1207,7 @@ DESCRIPTION:UEFA Konfrans Liqası
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20241024-olimpija-ljubljana-lask-linz-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20241024
 DTEND;VALUE=DATE:20241025
 SUMMARY:OLIMPIJA | Konfrans Liqası | T2 | 🏟️ | LASK Linz 🇦🇹
@@ -917,7 +1215,7 @@ DESCRIPTION:Başlanğıc: 21:00 (Europe/Madrid) · UEFA Konfrans Liqası
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20241024-olimpija-ljubljana-lask-linz@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20241024T190000Z
 DTEND:20241024T204500Z
 SUMMARY:Olimpija Ljubljana 2-0 LASK Linz
@@ -925,7 +1223,7 @@ DESCRIPTION:UEFA Konfrans Liqası
 END:VEVENT
 BEGIN:VEVENT
 UID:sloveniancup-20241030-radomlje-olimpija-ljubljana-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20241030
 DTEND;VALUE=DATE:20241031
 SUMMARY:OLIMPIJA | Sloveniya Kuboku | 1/16 final | ✈️ | Radomlje 🇸
@@ -934,7 +1232,7 @@ DESCRIPTION:Sloveniya Kuboku\nStadion: Športni park Domžale\, Domžale
 END:VEVENT
 BEGIN:VEVENT
 UID:sloveniancup-20241030-radomlje-olimpija-ljubljana@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20241030
 DTEND;VALUE=DATE:20241031
 SUMMARY:Radomlje 1-2 Olimpija Ljubljana
@@ -943,7 +1241,7 @@ LOCATION:Športni park Domžale\, Domžale
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20241107-hjk-olimpija-ljubljana-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20241107
 DTEND;VALUE=DATE:20241108
 SUMMARY:OLIMPIJA | Konfrans Liqası | T3 | ✈️ | HJK
@@ -951,7 +1249,7 @@ DESCRIPTION:Başlanğıc: 18:45 (Europe/Madrid) · UEFA Konfrans Liqası
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20241107-hjk-olimpija-ljubljana@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20241107T174500Z
 DTEND:20241107T193000Z
 SUMMARY:HJK 0-2 Olimpija Ljubljana
@@ -959,7 +1257,7 @@ DESCRIPTION:UEFA Konfrans Liqası
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20241128-olimpija-ljubljana-larne-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20241128
 DTEND;VALUE=DATE:20241129
 SUMMARY:OLIMPIJA | Konfrans Liqası | T4 | 🏟️ | Larne
@@ -967,7 +1265,7 @@ DESCRIPTION:Başlanğıc: 21:00 (Europe/Madrid) · UEFA Konfrans Liqası
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20241128-olimpija-ljubljana-larne@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20241128T200000Z
 DTEND:20241128T214500Z
 SUMMARY:Olimpija Ljubljana 1-0 Larne
@@ -975,7 +1273,7 @@ DESCRIPTION:UEFA Konfrans Liqası
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20241212-olimpija-ljubljana-cercle-brugge-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20241212
 DTEND;VALUE=DATE:20241213
 SUMMARY:OLIMPIJA | Konfrans Liqası | T5 | 🏟️ | Cercle Brugge
@@ -983,7 +1281,7 @@ DESCRIPTION:Başlanğıc: 18:45 (Europe/Madrid) · UEFA Konfrans Liqası
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20241212-olimpija-ljubljana-cercle-brugge@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20241212T174500Z
 DTEND:20241212T193000Z
 SUMMARY:Olimpija Ljubljana 1-4 Cercle Brugge
@@ -992,7 +1290,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:conference-20241219-jagiellonia-bia-ystok-olimpija-ljubljana-dia@sportc
  al
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20241219
 DTEND;VALUE=DATE:20241220
 SUMMARY:OLIMPIJA | Konfrans Liqası | T6 | ✈️ | Jagiellonia Białystok 
@@ -1001,7 +1299,7 @@ DESCRIPTION:Başlanğıc: 21:00 (Europe/Madrid) · UEFA Konfrans Liqası
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20241219-jagiellonia-bia-ystok-olimpija-ljubljana@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20241219T200000Z
 DTEND:20241219T214500Z
 SUMMARY:Jagiellonia Białystok 0-0 Olimpija Ljubljana
@@ -1009,7 +1307,7 @@ DESCRIPTION:UEFA Konfrans Liqası
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20250213-borac-banja-luka-olimpija-ljubljana-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20250213
 DTEND;VALUE=DATE:20250214
 SUMMARY:OLIMPIJA | Konfrans Liqası | Pley-off | ✈️ | Borac Banja Luka 
@@ -1019,7 +1317,7 @@ DESCRIPTION:Başlanğıc: 21:00 (Europe/Madrid) · UEFA Konfrans Liqası\nS
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20250213-borac-banja-luka-olimpija-ljubljana@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20250213T200000Z
 DTEND:20250213T214500Z
 SUMMARY:Borac Banja Luka 1-0 Olimpija Ljubljana
@@ -1028,7 +1326,7 @@ LOCATION:Gradski stadion Banja Luka\, Banja Luka
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20250220-olimpija-ljubljana-borac-banja-luka-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20250220
 DTEND;VALUE=DATE:20250221
 SUMMARY:OLIMPIJA | Konfrans Liqası | Pley-off | 🏟️ | Borac Banja Luka
@@ -1037,7 +1335,7 @@ DESCRIPTION:Başlanğıc: 18:45 (Europe/Madrid) · UEFA Konfrans Liqası
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20250220-olimpija-ljubljana-borac-banja-luka@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20250220T174500Z
 DTEND:20250220T193000Z
 SUMMARY:Olimpija Ljubljana 0-0 Borac Banja Luka
@@ -1045,7 +1343,7 @@ DESCRIPTION:UEFA Konfrans Liqası
 END:VEVENT
 BEGIN:VEVENT
 UID:sloveniancup-20250226-olimpija-ljubljana-ilirija-1911-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20250226
 DTEND;VALUE=DATE:20250227
 SUMMARY:OLIMPIJA | Sloveniya Kuboku | 1/8 final | 🏟️ | Ilirija 1911 
@@ -1054,7 +1352,7 @@ DESCRIPTION:Sloveniya Kuboku
 END:VEVENT
 BEGIN:VEVENT
 UID:sloveniancup-20250226-olimpija-ljubljana-ilirija-1911@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20250226
 DTEND;VALUE=DATE:20250227
 SUMMARY:Olimpija Ljubljana 3-0 Ilirija 1911
@@ -1062,7 +1360,7 @@ DESCRIPTION:Sloveniya Kuboku
 END:VEVENT
 BEGIN:VEVENT
 UID:sloveniancup-20250403-olimpija-ljubljana-beltinci-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20250403
 DTEND;VALUE=DATE:20250404
 SUMMARY:OLIMPIJA | Sloveniya Kuboku | 1/4 final | 🏟️ | Beltinci 🇸
@@ -1072,7 +1370,7 @@ DESCRIPTION:Başlanğıc: 16:00 (Europe/Madrid) · Sloveniya Kuboku\nStadio
 END:VEVENT
 BEGIN:VEVENT
 UID:sloveniancup-20250403-olimpija-ljubljana-beltinci@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20250403T140000Z
 DTEND:20250403T154500Z
 SUMMARY:Olimpija Ljubljana 5-2 Beltinci
@@ -1081,7 +1379,7 @@ LOCATION:Stožice Stadium\, Ljubljana
 END:VEVENT
 BEGIN:VEVENT
 UID:sloveniancup-20250424-celje-olimpija-ljubljana-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20250424
 DTEND;VALUE=DATE:20250425
 SUMMARY:OLIMPIJA | Sloveniya Kuboku | Yarımfinal | ✈️ | Celje 🇸🇮
@@ -1090,7 +1388,7 @@ DESCRIPTION:Başlanğıc: 18:00 (Europe/Madrid) · Sloveniya Kuboku\nStadio
 END:VEVENT
 BEGIN:VEVENT
 UID:sloveniancup-20250424-celje-olimpija-ljubljana@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20250424T160000Z
 DTEND:20250424T174500Z
 SUMMARY:Celje 2-1 Olimpija Ljubljana
@@ -1099,7 +1397,7 @@ LOCATION:Stadion Z'dežele\, Celje
 END:VEVENT
 BEGIN:VEVENT
 UID:sloveniancup-20250924-olimpija-ljubljana-domzale-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20250924
 DTEND;VALUE=DATE:20250925
 SUMMARY:OLIMPIJA | Sloveniya Kuboku | MNZ Ljubljana | 🏟️ | Domžale 
@@ -1108,7 +1406,7 @@ DESCRIPTION:Sloveniya Kuboku
 END:VEVENT
 BEGIN:VEVENT
 UID:sloveniancup-20250924-olimpija-ljubljana-domzale@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20250924
 DTEND;VALUE=DATE:20250925
 SUMMARY:Olimpija Ljubljana 1-0 Domžale
@@ -1116,7 +1414,7 @@ DESCRIPTION:Sloveniya Kuboku
 END:VEVENT
 BEGIN:VEVENT
 UID:sloveniancup-20251029-sencur-olimpija-ljubljana-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20251029
 DTEND;VALUE=DATE:20251030
 SUMMARY:OLIMPIJA | Sloveniya Kuboku | 1/16 final | ✈️ | Šenčur 🇸
@@ -1125,7 +1423,7 @@ DESCRIPTION:Sloveniya Kuboku\nStadion: Šenčur Sports Hall
 END:VEVENT
 BEGIN:VEVENT
 UID:sloveniancup-20251029-sencur-olimpija-ljubljana@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20251029
 DTEND;VALUE=DATE:20251030
 SUMMARY:Šenčur 1-2 Olimpija Ljubljana
@@ -1134,7 +1432,7 @@ LOCATION:Šenčur Sports Hall
 END:VEVENT
 BEGIN:VEVENT
 UID:sloveniancup-20251204-olimpija-ljubljana-celje-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20251204
 DTEND;VALUE=DATE:20251205
 SUMMARY:OLIMPIJA | Sloveniya Kuboku | 1/8 final | 🏟️ | Celje 🇸🇮
@@ -1142,7 +1440,7 @@ DESCRIPTION:Sloveniya Kuboku
 END:VEVENT
 BEGIN:VEVENT
 UID:sloveniancup-20251204-olimpija-ljubljana-celje@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20251204
 DTEND;VALUE=DATE:20251205
 SUMMARY:Olimpija Ljubljana 1-0 Celje
@@ -1150,7 +1448,7 @@ DESCRIPTION:Sloveniya Kuboku
 END:VEVENT
 BEGIN:VEVENT
 UID:sloveniancup-20260304-brinje-grosuplje-olimpija-ljubljana-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260304
 DTEND;VALUE=DATE:20260305
 SUMMARY:OLIMPIJA | Sloveniya Kuboku | 1/4 final | ✈️ | Brinje Grosuplje
@@ -1159,7 +1457,7 @@ DESCRIPTION:Sloveniya Kuboku\nStadion: Brinje Football Park
 END:VEVENT
 BEGIN:VEVENT
 UID:sloveniancup-20260304-brinje-grosuplje-olimpija-ljubljana@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260304
 DTEND;VALUE=DATE:20260305
 SUMMARY:Brinje Grosuplje 1-0 Olimpija Ljubljana
@@ -1168,7 +1466,7 @@ LOCATION:Brinje Football Park
 END:VEVENT
 BEGIN:VEVENT
 UID:prvaligasi-20260718-olimpija-ljubljana-bravo-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260718
 DTEND;VALUE=DATE:20260719
 SUMMARY:OLIMPIJA | PrvaLiga | T1 | 🏟️ | Bravo 🇸🇮
@@ -1177,7 +1475,7 @@ DESCRIPTION:Başlanğıc: 20:15 (Europe/Madrid) · Sloveniya PrvaLiqası\nS
 END:VEVENT
 BEGIN:VEVENT
 UID:prvaligasi-20260718-olimpija-ljubljana-bravo@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20260718T181500Z
 DTEND:20260718T200000Z
 SUMMARY:Olimpija Ljubljana 0-2 Bravo
@@ -1186,7 +1484,7 @@ LOCATION:Stožice Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:prvaligasi-20260725-mura-olimpija-ljubljana-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260725
 DTEND;VALUE=DATE:20260726
 SUMMARY:OLIMPIJA | PrvaLiga | T2 | ✈️ | Mura 🇸🇮
@@ -1195,7 +1493,7 @@ DESCRIPTION:Başlanğıc: 18:00 (Europe/Madrid) · Sloveniya PrvaLiqası\nS
 END:VEVENT
 BEGIN:VEVENT
 UID:prvaligasi-20260725-mura-olimpija-ljubljana@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20260725T160000Z
 DTEND:20260725T174500Z
 SUMMARY:Mura 1-0 Olimpija Ljubljana
@@ -1204,7 +1502,7 @@ LOCATION:Fazanerija City Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:prvaligasi-20260802-olimpija-ljubljana-aluminij-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260802
 DTEND;VALUE=DATE:20260803
 SUMMARY:OLIMPIJA | PrvaLiga | T3 | 🏟️ | Aluminij 🇸🇮
@@ -1213,7 +1511,7 @@ DESCRIPTION:Başlanğıc: 20:15 (Europe/Madrid) · Sloveniya PrvaLiqası\nS
 END:VEVENT
 BEGIN:VEVENT
 UID:prvaligasi-20260802-olimpija-ljubljana-aluminij@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20260802T181500Z
 DTEND:20260802T200000Z
 SUMMARY:Olimpija Ljubljana 1-0 Aluminij
@@ -1222,7 +1520,7 @@ LOCATION:Stožice Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:prvaligasi-20260808-celje-olimpija-ljubljana-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260808
 DTEND;VALUE=DATE:20260809
 SUMMARY:OLIMPIJA | PrvaLiga | T4 | ✈️ | Celje 🇸🇮
@@ -1231,7 +1529,7 @@ DESCRIPTION:Başlanğıc: 20:15 (Europe/Madrid) · Sloveniya PrvaLiqası\nS
 END:VEVENT
 BEGIN:VEVENT
 UID:prvaligasi-20260808-celje-olimpija-ljubljana@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20260808T181500Z
 DTEND:20260808T200000Z
 SUMMARY:Celje 1-0 Olimpija Ljubljana
@@ -1240,7 +1538,7 @@ LOCATION:Stadion Z'dežele
 END:VEVENT
 BEGIN:VEVENT
 UID:prvaligasi-20260815-olimpija-ljubljana-maribor-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260815
 DTEND;VALUE=DATE:20260816
 SUMMARY:OLIMPIJA | PrvaLiga | T5 | 🏟️ | Maribor 🇸🇮
@@ -1249,7 +1547,7 @@ DESCRIPTION:Başlanğıc: 20:15 (Europe/Madrid) · Sloveniya PrvaLiqası\nS
 END:VEVENT
 BEGIN:VEVENT
 UID:prvaligasi-20260815-olimpija-ljubljana-maribor@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20260815T181500Z
 DTEND:20260815T200000Z
 SUMMARY:Olimpija Ljubljana 1-1 Maribor
@@ -1258,7 +1556,7 @@ LOCATION:Stožice Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:prvaligasi-20260821-olimpija-ljubljana-nafta-1903-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260821
 DTEND;VALUE=DATE:20260822
 SUMMARY:OLIMPIJA | PrvaLiga | T6 | 🏟️ | Nafta 1903 🇸🇮
@@ -1267,7 +1565,7 @@ DESCRIPTION:Başlanğıc: 20:15 (Europe/Madrid) · Sloveniya PrvaLiqası\nS
 END:VEVENT
 BEGIN:VEVENT
 UID:prvaligasi-20260821-olimpija-ljubljana-nafta-1903@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20260821T181500Z
 DTEND:20260821T200000Z
 SUMMARY:Olimpija Ljubljana 1-0 Nafta 1903
@@ -1276,7 +1574,7 @@ LOCATION:Stožice Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:sloveniancup-20260826-rudar-trbovlje-olimpija-ljubljana-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260826
 DTEND;VALUE=DATE:20260827
 SUMMARY:OLIMPIJA | Sloveniya Kuboku | Birinci mərhələ | ✈️ | Rudar T
@@ -1286,7 +1584,7 @@ DESCRIPTION:Başlanğıc: 17:00 (Europe/Madrid) · Sloveniya Kuboku\nStadio
 END:VEVENT
 BEGIN:VEVENT
 UID:sloveniancup-20260826-rudar-trbovlje-olimpija-ljubljana@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20260826T150000Z
 DTEND:20260826T164500Z
 SUMMARY:Rudar Trbovlje 1-0 Olimpija Ljubljana
@@ -1295,7 +1593,7 @@ LOCATION:Športni park Rudar Trbovlje\, Trbovlje
 END:VEVENT
 BEGIN:VEVENT
 UID:prvaligasi-20260829-radomlje-olimpija-ljubljana-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260829
 DTEND;VALUE=DATE:20260830
 SUMMARY:OLIMPIJA | PrvaLiga | T7 | ✈️ | Radomlje 🇸🇮
@@ -1304,7 +1602,7 @@ DESCRIPTION:Başlanğıc: 17:30 (Europe/Madrid) · Sloveniya PrvaLiqası\nS
 END:VEVENT
 BEGIN:VEVENT
 UID:prvaligasi-20260829-radomlje-olimpija-ljubljana@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20260829T153000Z
 DTEND:20260829T171500Z
 SUMMARY:Radomlje 0-0 Olimpija Ljubljana
@@ -1313,7 +1611,7 @@ LOCATION:Športni park Domžale
 END:VEVENT
 BEGIN:VEVENT
 UID:prvaligasi-20260905-olimpija-ljubljana-brinje-grosuplje-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260905
 DTEND;VALUE=DATE:20260906
 SUMMARY:OLIMPIJA | PrvaLiga | T8 | 🏟️ | Brinje Grosuplje 🇸🇮
@@ -1322,7 +1620,7 @@ DESCRIPTION:Başlanğıc: 20:15 (Europe/Madrid) · Sloveniya PrvaLiqası\nS
 END:VEVENT
 BEGIN:VEVENT
 UID:prvaligasi-20260905-olimpija-ljubljana-brinje-grosuplje@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20260905T181500Z
 DTEND:20260905T200000Z
 SUMMARY:Olimpija Ljubljana 3-0 Brinje Grosuplje
@@ -1331,7 +1629,7 @@ LOCATION:Stožice Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:prvaligasi-20260912-koper-olimpija-ljubljana-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260912
 DTEND;VALUE=DATE:20260913
 SUMMARY:OLIMPIJA | PrvaLiga | T9 | ✈️ | Koper 🇸🇮
@@ -1340,7 +1638,7 @@ DESCRIPTION:Başlanğıc: 17:30 (Europe/Madrid) · Sloveniya PrvaLiqası\nS
 END:VEVENT
 BEGIN:VEVENT
 UID:prvaligasi-20260912-koper-olimpija-ljubljana@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20260912T153000Z
 DTEND:20260912T171500Z
 SUMMARY:Koper 1-3 Olimpija Ljubljana
@@ -1349,7 +1647,7 @@ LOCATION:Bonifika
 END:VEVENT
 BEGIN:VEVENT
 UID:prvaligasi-20260920-bravo-olimpija-ljubljana-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20260921
 SUMMARY:OLIMPIJA | PrvaLiga | T10 | ✈️ | Bravo 🇸🇮
@@ -1358,7 +1656,7 @@ DESCRIPTION:Başlanğıc: 15:00 (Europe/Madrid) · Sloveniya PrvaLiqası\nS
 END:VEVENT
 BEGIN:VEVENT
 UID:prvaligasi-20260920-bravo-olimpija-ljubljana@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20260920T130000Z
 DTEND:20260920T144500Z
 SUMMARY:Bravo 2-1 Olimpija Ljubljana
@@ -1367,7 +1665,7 @@ LOCATION:Stožice Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:prvaligasi-20261010-olimpija-ljubljana-mura-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20261010
 DTEND;VALUE=DATE:20261011
 SUMMARY:OLIMPIJA | PrvaLiga | T11 | 🏟️ | Mura 🇸🇮
@@ -1376,7 +1674,7 @@ DESCRIPTION:Başlanğıc: 20:15 (Europe/Madrid) · Sloveniya PrvaLiqası\nS
 END:VEVENT
 BEGIN:VEVENT
 UID:prvaligasi-20261010-olimpija-ljubljana-mura@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20261010T181500Z
 DTEND:20261010T200000Z
 SUMMARY:Olimpija Ljubljana 3-3 Mura
@@ -1385,7 +1683,7 @@ LOCATION:Stožice Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:prvaligasi-20261016-aluminij-olimpija-ljubljana-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20261016
 DTEND;VALUE=DATE:20261017
 SUMMARY:OLIMPIJA | PrvaLiga | T12 | ✈️ | Aluminij 🇸🇮
@@ -1394,7 +1692,7 @@ DESCRIPTION:Başlanğıc: 17:30 (Europe/Madrid) · Sloveniya PrvaLiqası\nS
 END:VEVENT
 BEGIN:VEVENT
 UID:prvaligasi-20261016-aluminij-olimpija-ljubljana@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20261016T153000Z
 DTEND:20261016T171500Z
 SUMMARY:Aluminij 0-1 Olimpija Ljubljana
@@ -1403,7 +1701,7 @@ LOCATION:Kidričevo Sports Park
 END:VEVENT
 BEGIN:VEVENT
 UID:prvaligasi-20261028-olimpija-ljubljana-celje-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20261028
 DTEND;VALUE=DATE:20261029
 SUMMARY:OLIMPIJA | PrvaLiga | T13 | 🏟️ | Celje 🇸🇮
@@ -1412,7 +1710,7 @@ DESCRIPTION:Başlanğıc: 19:30 (Europe/Madrid) · Sloveniya PrvaLiqası\nS
 END:VEVENT
 BEGIN:VEVENT
 UID:prvaligasi-20261028-olimpija-ljubljana-celje@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20261028T183000Z
 DTEND:20261028T201500Z
 SUMMARY:Olimpija Ljubljana 1-1 Celje
@@ -1421,7 +1719,7 @@ LOCATION:Stožice Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:prvaligasi-20261031-maribor-olimpija-ljubljana-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20261031
 DTEND;VALUE=DATE:20261101
 SUMMARY:OLIMPIJA | PrvaLiga | T14 | ✈️ | Maribor 🇸🇮
@@ -1430,7 +1728,7 @@ DESCRIPTION:Başlanğıc: 16:00 (Europe/Madrid) · Sloveniya PrvaLiqası\nS
 END:VEVENT
 BEGIN:VEVENT
 UID:prvaligasi-20261031-maribor-olimpija-ljubljana@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20261031T150000Z
 DTEND:20261031T164500Z
 SUMMARY:Maribor 0-1 Olimpija Ljubljana
@@ -1439,7 +1737,7 @@ LOCATION:Ljudski vrt
 END:VEVENT
 BEGIN:VEVENT
 UID:prvaligasi-20261106-nafta-1903-olimpija-ljubljana-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20261106
 DTEND;VALUE=DATE:20261107
 SUMMARY:OLIMPIJA | PrvaLiga | T15 | ✈️ | Nafta 1903 🇸🇮
@@ -1448,7 +1746,7 @@ DESCRIPTION:Başlanğıc: 17:30 (Europe/Madrid) · Sloveniya PrvaLiqası\nS
 END:VEVENT
 BEGIN:VEVENT
 UID:prvaligasi-20261106-nafta-1903-olimpija-ljubljana@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20261106T163000Z
 DTEND:20261106T181500Z
 SUMMARY:Nafta 1903 1-1 Olimpija Ljubljana
@@ -1457,7 +1755,7 @@ LOCATION:Lendava Sports Park
 END:VEVENT
 BEGIN:VEVENT
 UID:prvaligasi-20261121-olimpija-ljubljana-radomlje-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20261121
 DTEND;VALUE=DATE:20261122
 SUMMARY:OLIMPIJA | PrvaLiga | T16 | 🏟️ | Radomlje 🇸🇮
@@ -1466,7 +1764,7 @@ DESCRIPTION:Başlanğıc: 15:00 (Europe/Madrid) · Sloveniya PrvaLiqası\nS
 END:VEVENT
 BEGIN:VEVENT
 UID:prvaligasi-20261121-olimpija-ljubljana-radomlje@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20261121T140000Z
 DTEND:20261121T154500Z
 SUMMARY:Olimpija Ljubljana 1-0 Radomlje
@@ -1475,7 +1773,7 @@ LOCATION:Stožice Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:prvaligasi-20261129-brinje-grosuplje-olimpija-ljubljana-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20261129
 DTEND;VALUE=DATE:20261130
 SUMMARY:OLIMPIJA | PrvaLiga | T17 | ✈️ | Brinje Grosuplje 🇸🇮
@@ -1484,7 +1782,7 @@ DESCRIPTION:Başlanğıc: 15:00 (Europe/Madrid) · Sloveniya PrvaLiqası\nS
 END:VEVENT
 BEGIN:VEVENT
 UID:prvaligasi-20261129-brinje-grosuplje-olimpija-ljubljana@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20261129T140000Z
 DTEND:20261129T154500Z
 SUMMARY:Brinje Grosuplje 0-1 Olimpija Ljubljana
@@ -1493,7 +1791,7 @@ LOCATION:Brinje Football Park
 END:VEVENT
 BEGIN:VEVENT
 UID:prvaligasi-20261205-olimpija-ljubljana-koper-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:OLIMPIJA | PrvaLiga | T18 | 🏟️ | Koper 🇸🇮
@@ -1502,7 +1800,7 @@ DESCRIPTION:Başlanğıc: 15:00 (Europe/Madrid) · Sloveniya PrvaLiqası\nS
 END:VEVENT
 BEGIN:VEVENT
 UID:prvaligasi-20261205-olimpija-ljubljana-koper@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20261205T140000Z
 DTEND:20261205T154500Z
 SUMMARY:Olimpija Ljubljana 0-1 Koper
@@ -1511,7 +1809,7 @@ LOCATION:Stožice Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:prvaligasi-20270130-olimpija-ljubljana-bravo-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:OLIMPIJA | PrvaLiga | T19 | 🏟️ | Bravo 🇸🇮
@@ -1519,7 +1817,7 @@ DESCRIPTION:Vaxt təsdiq gözləyir · Sloveniya PrvaLiqası
 END:VEVENT
 BEGIN:VEVENT
 UID:prvaligasi-20270130-olimpija-ljubljana-bravo@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:Olimpija Ljubljana - Bravo · TBD
@@ -1529,7 +1827,7 @@ LOCATION:Stožice Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:prvaligasi-20270206-mura-olimpija-ljubljana-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:OLIMPIJA | PrvaLiga | T20 | ✈️ | Mura 🇸🇮
@@ -1537,7 +1835,7 @@ DESCRIPTION:Vaxt təsdiq gözləyir · Sloveniya PrvaLiqası
 END:VEVENT
 BEGIN:VEVENT
 UID:prvaligasi-20270206-mura-olimpija-ljubljana@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:Mura - Olimpija Ljubljana · TBD
@@ -1547,7 +1845,7 @@ LOCATION:Fazanerija City Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:prvaligasi-20270210-olimpija-ljubljana-aluminij-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270210
 DTEND;VALUE=DATE:20270211
 SUMMARY:OLIMPIJA | PrvaLiga | T21 | 🏟️ | Aluminij 🇸🇮
@@ -1555,7 +1853,7 @@ DESCRIPTION:Vaxt təsdiq gözləyir · Sloveniya PrvaLiqası
 END:VEVENT
 BEGIN:VEVENT
 UID:prvaligasi-20270210-olimpija-ljubljana-aluminij@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270210
 DTEND;VALUE=DATE:20270211
 SUMMARY:Olimpija Ljubljana - Aluminij · TBD
@@ -1565,7 +1863,7 @@ LOCATION:Stožice Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:prvaligasi-20270213-celje-olimpija-ljubljana-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 SUMMARY:OLIMPIJA | PrvaLiga | T22 | ✈️ | Celje 🇸🇮
@@ -1573,7 +1871,7 @@ DESCRIPTION:Vaxt təsdiq gözləyir · Sloveniya PrvaLiqası
 END:VEVENT
 BEGIN:VEVENT
 UID:prvaligasi-20270213-celje-olimpija-ljubljana@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 SUMMARY:Celje - Olimpija Ljubljana · TBD
@@ -1583,7 +1881,7 @@ LOCATION:Stadion Z'dežele
 END:VEVENT
 BEGIN:VEVENT
 UID:prvaligasi-20270220-olimpija-ljubljana-maribor-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:OLIMPIJA | PrvaLiga | T23 | 🏟️ | Maribor 🇸🇮
@@ -1591,7 +1889,7 @@ DESCRIPTION:Vaxt təsdiq gözləyir · Sloveniya PrvaLiqası
 END:VEVENT
 BEGIN:VEVENT
 UID:prvaligasi-20270220-olimpija-ljubljana-maribor@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:Olimpija Ljubljana - Maribor · TBD
@@ -1601,7 +1899,7 @@ LOCATION:Stožice Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:prvaligasi-20270227-olimpija-ljubljana-nafta-1903-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:OLIMPIJA | PrvaLiga | T24 | 🏟️ | Nafta 1903 🇸🇮
@@ -1609,7 +1907,7 @@ DESCRIPTION:Vaxt təsdiq gözləyir · Sloveniya PrvaLiqası
 END:VEVENT
 BEGIN:VEVENT
 UID:prvaligasi-20270227-olimpija-ljubljana-nafta-1903@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:Olimpija Ljubljana - Nafta 1903 · TBD
@@ -1619,7 +1917,7 @@ LOCATION:Stožice Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:prvaligasi-20270306-radomlje-olimpija-ljubljana-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20270307
 SUMMARY:OLIMPIJA | PrvaLiga | T25 | ✈️ | Radomlje 🇸🇮
@@ -1627,7 +1925,7 @@ DESCRIPTION:Vaxt təsdiq gözləyir · Sloveniya PrvaLiqası
 END:VEVENT
 BEGIN:VEVENT
 UID:prvaligasi-20270306-radomlje-olimpija-ljubljana@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20270307
 SUMMARY:Radomlje - Olimpija Ljubljana · TBD
@@ -1637,7 +1935,7 @@ LOCATION:Športni park Domžale
 END:VEVENT
 BEGIN:VEVENT
 UID:prvaligasi-20270313-olimpija-ljubljana-brinje-grosuplje-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
 SUMMARY:OLIMPIJA | PrvaLiga | T26 | 🏟️ | Brinje Grosuplje 🇸🇮
@@ -1645,7 +1943,7 @@ DESCRIPTION:Vaxt təsdiq gözləyir · Sloveniya PrvaLiqası
 END:VEVENT
 BEGIN:VEVENT
 UID:prvaligasi-20270313-olimpija-ljubljana-brinje-grosuplje@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
 SUMMARY:Olimpija Ljubljana - Brinje Grosuplje · TBD
@@ -1655,7 +1953,7 @@ LOCATION:Stožice Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:prvaligasi-20270320-koper-olimpija-ljubljana-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 SUMMARY:OLIMPIJA | PrvaLiga | T27 | ✈️ | Koper 🇸🇮
@@ -1663,7 +1961,7 @@ DESCRIPTION:Vaxt təsdiq gözləyir · Sloveniya PrvaLiqası
 END:VEVENT
 BEGIN:VEVENT
 UID:prvaligasi-20270320-koper-olimpija-ljubljana@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 SUMMARY:Koper - Olimpija Ljubljana · TBD
@@ -1673,7 +1971,7 @@ LOCATION:Bonifika
 END:VEVENT
 BEGIN:VEVENT
 UID:prvaligasi-20270403-bravo-olimpija-ljubljana-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270403
 DTEND;VALUE=DATE:20270404
 SUMMARY:OLIMPIJA | PrvaLiga | T28 | ✈️ | Bravo 🇸🇮
@@ -1681,7 +1979,7 @@ DESCRIPTION:Vaxt təsdiq gözləyir · Sloveniya PrvaLiqası
 END:VEVENT
 BEGIN:VEVENT
 UID:prvaligasi-20270403-bravo-olimpija-ljubljana@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270403
 DTEND;VALUE=DATE:20270404
 SUMMARY:Bravo - Olimpija Ljubljana · TBD
@@ -1691,7 +1989,7 @@ LOCATION:Stožice Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:prvaligasi-20270410-olimpija-ljubljana-mura-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
 SUMMARY:OLIMPIJA | PrvaLiga | T29 | 🏟️ | Mura 🇸🇮
@@ -1699,7 +1997,7 @@ DESCRIPTION:Vaxt təsdiq gözləyir · Sloveniya PrvaLiqası
 END:VEVENT
 BEGIN:VEVENT
 UID:prvaligasi-20270410-olimpija-ljubljana-mura@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
 SUMMARY:Olimpija Ljubljana - Mura · TBD
@@ -1709,7 +2007,7 @@ LOCATION:Stožice Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:prvaligasi-20270414-aluminij-olimpija-ljubljana-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270414
 DTEND;VALUE=DATE:20270415
 SUMMARY:OLIMPIJA | PrvaLiga | T30 | ✈️ | Aluminij 🇸🇮
@@ -1717,7 +2015,7 @@ DESCRIPTION:Vaxt təsdiq gözləyir · Sloveniya PrvaLiqası
 END:VEVENT
 BEGIN:VEVENT
 UID:prvaligasi-20270414-aluminij-olimpija-ljubljana@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270414
 DTEND;VALUE=DATE:20270415
 SUMMARY:Aluminij - Olimpija Ljubljana · TBD
@@ -1727,7 +2025,7 @@ LOCATION:Kidričevo Sports Park
 END:VEVENT
 BEGIN:VEVENT
 UID:prvaligasi-20270417-olimpija-ljubljana-celje-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270418
 SUMMARY:OLIMPIJA | PrvaLiga | T31 | 🏟️ | Celje 🇸🇮
@@ -1735,7 +2033,7 @@ DESCRIPTION:Vaxt təsdiq gözləyir · Sloveniya PrvaLiqası
 END:VEVENT
 BEGIN:VEVENT
 UID:prvaligasi-20270417-olimpija-ljubljana-celje@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270418
 SUMMARY:Olimpija Ljubljana - Celje · TBD
@@ -1745,7 +2043,7 @@ LOCATION:Stožice Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:prvaligasi-20270424-maribor-olimpija-ljubljana-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270425
 SUMMARY:OLIMPIJA | PrvaLiga | T32 | ✈️ | Maribor 🇸🇮
@@ -1753,7 +2051,7 @@ DESCRIPTION:Vaxt təsdiq gözləyir · Sloveniya PrvaLiqası
 END:VEVENT
 BEGIN:VEVENT
 UID:prvaligasi-20270424-maribor-olimpija-ljubljana@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270425
 SUMMARY:Maribor - Olimpija Ljubljana · TBD
@@ -1763,7 +2061,7 @@ LOCATION:Ljudski vrt
 END:VEVENT
 BEGIN:VEVENT
 UID:prvaligasi-20270501-nafta-1903-olimpija-ljubljana-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
 SUMMARY:OLIMPIJA | PrvaLiga | T33 | ✈️ | Nafta 1903 🇸🇮
@@ -1771,7 +2069,7 @@ DESCRIPTION:Vaxt təsdiq gözləyir · Sloveniya PrvaLiqası
 END:VEVENT
 BEGIN:VEVENT
 UID:prvaligasi-20270501-nafta-1903-olimpija-ljubljana@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
 SUMMARY:Nafta 1903 - Olimpija Ljubljana · TBD
@@ -1781,7 +2079,7 @@ LOCATION:Lendava Sports Park
 END:VEVENT
 BEGIN:VEVENT
 UID:prvaligasi-20270508-olimpija-ljubljana-radomlje-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270508
 DTEND;VALUE=DATE:20270509
 SUMMARY:OLIMPIJA | PrvaLiga | T34 | 🏟️ | Radomlje 🇸🇮
@@ -1789,7 +2087,7 @@ DESCRIPTION:Vaxt təsdiq gözləyir · Sloveniya PrvaLiqası
 END:VEVENT
 BEGIN:VEVENT
 UID:prvaligasi-20270508-olimpija-ljubljana-radomlje@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270508
 DTEND;VALUE=DATE:20270509
 SUMMARY:Olimpija Ljubljana - Radomlje · TBD
@@ -1799,7 +2097,7 @@ LOCATION:Stožice Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:prvaligasi-20270515-brinje-grosuplje-olimpija-ljubljana-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270515
 DTEND;VALUE=DATE:20270516
 SUMMARY:OLIMPIJA | PrvaLiga | T35 | ✈️ | Brinje Grosuplje 🇸🇮
@@ -1807,7 +2105,7 @@ DESCRIPTION:Vaxt təsdiq gözləyir · Sloveniya PrvaLiqası
 END:VEVENT
 BEGIN:VEVENT
 UID:prvaligasi-20270515-brinje-grosuplje-olimpija-ljubljana@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270515
 DTEND;VALUE=DATE:20270516
 SUMMARY:Brinje Grosuplje - Olimpija Ljubljana · TBD
@@ -1817,7 +2115,7 @@ LOCATION:Brinje Football Park
 END:VEVENT
 BEGIN:VEVENT
 UID:prvaligasi-20270522-olimpija-ljubljana-koper-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270522
 DTEND;VALUE=DATE:20270523
 SUMMARY:OLIMPIJA | PrvaLiga | T36 | 🏟️ | Koper 🇸🇮
@@ -1825,7 +2123,7 @@ DESCRIPTION:Vaxt təsdiq gözləyir · Sloveniya PrvaLiqası
 END:VEVENT
 BEGIN:VEVENT
 UID:prvaligasi-20270522-olimpija-ljubljana-koper@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270522
 DTEND;VALUE=DATE:20270523
 SUMMARY:Olimpija Ljubljana - Koper · TBD

@@ -4,11 +4,12 @@ PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Stal Mielec · Totes les competicions
-X-WR-CALDESC:Totes les competicions: Champions\, Ekstraklasa\, Polish Cup.
-X-SPORTCAL-COMBINED:champions,ekstraklasa,pucharpolski
+X-WR-CALDESC:Totes les competicions: Champions\, Ekstraklasa\, Europa Leagu
+ e\, Polish Cup.
+X-SPORTCAL-COMBINED:champions,ekstraklasa,europa,pucharpolski
 BEGIN:VEVENT
 UID:champions-19730919-red-star-belgrade-stal-mielec-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19730919
 DTEND;VALUE=DATE:19730920
 SUMMARY:STAL MIELEC | Liga e Kampionëve | Raundi i parë | ✈️ | Red St
@@ -18,7 +19,7 @@ DESCRIPTION:Liga e Kampionëve e UEFA-s\nStadiumi: Stadion Crvena Zvezda\,
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19730919-red-star-belgrade-stal-mielec@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19730919
 DTEND;VALUE=DATE:19730920
 SUMMARY:Red Star Belgrade 2-1 Stal Mielec
@@ -27,7 +28,7 @@ LOCATION:Stadion Crvena Zvezda\, Belgrade
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19731003-stal-mielec-red-star-belgrade-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19731003
 DTEND;VALUE=DATE:19731004
 SUMMARY:STAL MIELEC | Liga e Kampionëve | Raundi i parë | 🏟️ | Red S
@@ -37,7 +38,7 @@ DESCRIPTION:Liga e Kampionëve e UEFA-s\nStadiumi: Cracovia Stadium\, Krak
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19731003-stal-mielec-red-star-belgrade@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19731003
 DTEND;VALUE=DATE:19731004
 SUMMARY:Stal Mielec 0-1 Red Star Belgrade
@@ -45,8 +46,152 @@ DESCRIPTION:Liga e Kampionëve e UEFA-s
 LOCATION:Cracovia Stadium\, Kraków
 END:VEVENT
 BEGIN:VEVENT
+UID:europa-19750917-holb-k-b-i-stal-mielec-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19750917
+DTEND;VALUE=DATE:19750918
+SUMMARY:STAL MIELEC | Liga e Evropës | Raundi i parë | ✈️ | Holbæk B
+ &I
+DESCRIPTION:Liga e Evropës e UEFA-s\nStadiumi: Holbæk Stadium\, Holbæk
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19750917-holb-k-b-i-stal-mielec@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19750917
+DTEND;VALUE=DATE:19750918
+SUMMARY:Holbæk B&I 0-1 Stal Mielec
+DESCRIPTION:Liga e Evropës e UEFA-s
+LOCATION:Holbæk Stadium\, Holbæk
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19751001-stal-mielec-holb-k-b-i-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19751001
+DTEND;VALUE=DATE:19751002
+SUMMARY:STAL MIELEC | Liga e Evropës | Raundi i parë | 🏟️ | Holbæk 
+ B&I
+DESCRIPTION:Liga e Evropës e UEFA-s\nStadiumi: Stadion Miejski\, Mielec
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19751001-stal-mielec-holb-k-b-i@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19751001
+DTEND;VALUE=DATE:19751002
+SUMMARY:Stal Mielec 2-1 Holbæk B&I
+DESCRIPTION:Liga e Evropës e UEFA-s
+LOCATION:Stadion Miejski\, Mielec
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19751022-carl-zeiss-jena-stal-mielec-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19751022
+DTEND;VALUE=DATE:19751023
+SUMMARY:STAL MIELEC | Liga e Evropës | Raundi i dytë | ✈️ | Carl Zeis
+ s Jena
+DESCRIPTION:Liga e Evropës e UEFA-s\nStadiumi: Ernst-Abbe-Sportfeld\, Jena
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19751022-carl-zeiss-jena-stal-mielec@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19751022
+DTEND;VALUE=DATE:19751023
+SUMMARY:Carl Zeiss Jena 1-0 Stal Mielec
+DESCRIPTION:Liga e Evropës e UEFA-s
+LOCATION:Ernst-Abbe-Sportfeld\, Jena
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19751105-stal-mielec-carl-zeiss-jena-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19751105
+DTEND;VALUE=DATE:19751106
+SUMMARY:STAL MIELEC | Liga e Evropës | Raundi i dytë | 🏟️ | Carl Zei
+ ss Jena
+DESCRIPTION:Liga e Evropës e UEFA-s\nStadiumi: Stadion Miejski\, Mielec
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19751105-stal-mielec-carl-zeiss-jena@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19751105
+DTEND;VALUE=DATE:19751106
+SUMMARY:Stal Mielec 1-0 Carl Zeiss Jena
+DESCRIPTION:Liga e Evropës e UEFA-s
+LOCATION:Stadion Miejski\, Mielec
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19751126-inter-bratislava-stal-mielec-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19751126
+DTEND;VALUE=DATE:19751127
+SUMMARY:STAL MIELEC | Liga e Evropës | Raundi i tretë | ✈️ | Inter Br
+ atislava
+DESCRIPTION:Liga e Evropës e UEFA-s\nStadiumi: Tehelné pole\, Bratislava
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19751126-inter-bratislava-stal-mielec@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19751126
+DTEND;VALUE=DATE:19751127
+SUMMARY:Inter Bratislava 1-0 Stal Mielec
+DESCRIPTION:Liga e Evropës e UEFA-s
+LOCATION:Tehelné pole\, Bratislava
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19751210-stal-mielec-inter-bratislava-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19751210
+DTEND;VALUE=DATE:19751211
+SUMMARY:STAL MIELEC | Liga e Evropës | Raundi i tretë | 🏟️ | Inter B
+ ratislava
+DESCRIPTION:Liga e Evropës e UEFA-s\nStadiumi: Stadion Miejski\, Mielec
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19751210-stal-mielec-inter-bratislava@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19751210
+DTEND;VALUE=DATE:19751211
+SUMMARY:Stal Mielec 2-0 Inter Bratislava
+DESCRIPTION:Liga e Evropës e UEFA-s
+LOCATION:Stadion Miejski\, Mielec
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19760303-hamburger-sv-stal-mielec-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19760303
+DTEND;VALUE=DATE:19760304
+SUMMARY:STAL MIELEC | Liga e Evropës | Çerekfinalet | ✈️ | Hamburger 
+ SV
+DESCRIPTION:Liga e Evropës e UEFA-s\nStadiumi: Volksparkstadion\, Hamburg
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19760303-hamburger-sv-stal-mielec@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19760303
+DTEND;VALUE=DATE:19760304
+SUMMARY:Hamburger SV 1-1 Stal Mielec
+DESCRIPTION:Liga e Evropës e UEFA-s
+LOCATION:Volksparkstadion\, Hamburg
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19760317-stal-mielec-hamburger-sv-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19760317
+DTEND;VALUE=DATE:19760318
+SUMMARY:STAL MIELEC | Liga e Evropës | Çerekfinalet | 🏟️ | Hamburger
+  SV
+DESCRIPTION:Liga e Evropës e UEFA-s\nStadiumi: Stadion Miejski\, Mielec
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19760317-stal-mielec-hamburger-sv@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19760317
+DTEND;VALUE=DATE:19760318
+SUMMARY:Stal Mielec 0-1 Hamburger SV
+DESCRIPTION:Liga e Evropës e UEFA-s
+LOCATION:Stadion Miejski\, Mielec
+END:VEVENT
+BEGIN:VEVENT
 UID:champions-19760915-stal-mielec-real-madrid-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19760915
 DTEND;VALUE=DATE:19760916
 SUMMARY:STAL MIELEC | Liga e Kampionëve | Raundi i parë | 🏟️ | Real 
@@ -55,7 +200,7 @@ DESCRIPTION:Liga e Kampionëve e UEFA-s\nStadiumi: Stadion Miejski\, Mielec
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19760915-stal-mielec-real-madrid@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19760915
 DTEND;VALUE=DATE:19760916
 SUMMARY:Stal Mielec 1-2 Real Madrid
@@ -64,7 +209,7 @@ LOCATION:Stadion Miejski\, Mielec
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19760929-real-madrid-stal-mielec-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19760929
 DTEND;VALUE=DATE:19760930
 SUMMARY:STAL MIELEC | Liga e Kampionëve | Raundi i parë | ✈️ | Real M
@@ -73,7 +218,7 @@ DESCRIPTION:Liga e Kampionëve e UEFA-s\nStadiumi: Mestalla\, Valencia
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19760929-real-madrid-stal-mielec@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19760929
 DTEND;VALUE=DATE:19760930
 SUMMARY:Real Madrid 1-0 Stal Mielec
@@ -81,8 +226,78 @@ DESCRIPTION:Liga e Kampionëve e UEFA-s
 LOCATION:Mestalla\, Valencia
 END:VEVENT
 BEGIN:VEVENT
+UID:europa-19790919-agf-stal-mielec-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19790919
+DTEND;VALUE=DATE:19790920
+SUMMARY:STAL MIELEC | Liga e Evropës | Raundi i parë | ✈️ | AGF
+DESCRIPTION:Liga e Evropës e UEFA-s\nStadiumi: Aarhus Stadium\, Aarhus
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19790919-agf-stal-mielec@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19790919
+DTEND;VALUE=DATE:19790920
+SUMMARY:AGF 1-1 Stal Mielec
+DESCRIPTION:Liga e Evropës e UEFA-s
+LOCATION:Aarhus Stadium\, Aarhus
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19791003-stal-mielec-agf-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19791003
+DTEND;VALUE=DATE:19791004
+SUMMARY:STAL MIELEC | Liga e Evropës | Raundi i parë | 🏟️ | AGF
+DESCRIPTION:Liga e Evropës e UEFA-s\nStadiumi: Stadion Miejski\, Mielec
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19791003-stal-mielec-agf@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19791003
+DTEND;VALUE=DATE:19791004
+SUMMARY:Stal Mielec 0-1 AGF
+DESCRIPTION:Liga e Evropës e UEFA-s
+LOCATION:Stadion Miejski\, Mielec
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19820915-stal-mielec-lokeren-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19820915
+DTEND;VALUE=DATE:19820916
+SUMMARY:STAL MIELEC | Liga e Evropës | Raundi i parë | 🏟️ | Lokeren
+DESCRIPTION:Fillimi: 19:30 (Europe/Madrid) · Liga e Evropës e UEFA-s\nSta
+ diumi: Stadion Stali Mielec\, Mielec
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19820915-stal-mielec-lokeren@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19820915T173000Z
+DTEND:19820915T191500Z
+SUMMARY:Stal Mielec 1-1 Lokeren
+DESCRIPTION:Liga e Evropës e UEFA-s
+LOCATION:Stadion Stali Mielec\, Mielec
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19820928-lokeren-stal-mielec-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19820928
+DTEND;VALUE=DATE:19820929
+SUMMARY:STAL MIELEC | Liga e Evropës | Raundi i parë | ✈️ | Lokeren
+DESCRIPTION:Fillimi: 19:00 (Europe/Madrid) · Liga e Evropës e UEFA-s\nSta
+ diumi: Daknamstadion\, Lokeren
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19820928-lokeren-stal-mielec@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19820928T180000Z
+DTEND:19820928T194500Z
+SUMMARY:Lokeren 0-0 Stal Mielec
+DESCRIPTION:Liga e Evropës e UEFA-s
+LOCATION:Daknamstadion\, Lokeren
+END:VEVENT
+BEGIN:VEVENT
 UID:pucharpolski-20140719-sparta-jazgarzew-stal-mielec-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20140719
 DTEND;VALUE=DATE:20140720
 SUMMARY:STAL MIELEC | Kupa e Polonisë | Raundi paraprak i parë | ✈️ |
@@ -91,7 +306,7 @@ DESCRIPTION:Kupa e Polonisë
 END:VEVENT
 BEGIN:VEVENT
 UID:pucharpolski-20140719-sparta-jazgarzew-stal-mielec@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20140719
 DTEND;VALUE=DATE:20140720
 SUMMARY:Sparta Jazgarzew 4-1 Stal Mielec
@@ -99,7 +314,7 @@ DESCRIPTION:Kupa e Polonisë
 END:VEVENT
 BEGIN:VEVENT
 UID:pucharpolski-20150718-stal-mielec-rozwoj-katowice-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20150718
 DTEND;VALUE=DATE:20150719
 SUMMARY:STAL MIELEC | Kupa e Polonisë | Raundi paraprak | 🏟️ | Rozwó
@@ -108,7 +323,7 @@ DESCRIPTION:Kupa e Polonisë
 END:VEVENT
 BEGIN:VEVENT
 UID:pucharpolski-20150718-stal-mielec-rozwoj-katowice@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20150718
 DTEND;VALUE=DATE:20150719
 SUMMARY:Stal Mielec 0-2 Rozwój Katowice
@@ -117,7 +332,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:pucharpolski-20160716-lechia-tomaszow-mazowiecki-stal-mielec-dia@sportc
  al
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20160716
 DTEND;VALUE=DATE:20160717
 SUMMARY:STAL MIELEC | Kupa e Polonisë | Raundi paraprak | ✈️ | Lechia 
@@ -127,7 +342,7 @@ DESCRIPTION:Fillimi: 17:00 (Europe/Madrid) · Kupa e Polonisë\nStadiumi: S
 END:VEVENT
 BEGIN:VEVENT
 UID:pucharpolski-20160716-lechia-tomaszow-mazowiecki-stal-mielec@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20160716T150000Z
 DTEND:20160716T164500Z
 SUMMARY:Lechia Tomaszów Mazowiecki 0-2 Stal Mielec
@@ -136,7 +351,7 @@ LOCATION:Stadion Miejski\, Tomaszów Mazowiecki
 END:VEVENT
 BEGIN:VEVENT
 UID:pucharpolski-20160727-stal-mielec-wis-a-p-ock-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20160727
 DTEND;VALUE=DATE:20160728
 SUMMARY:STAL MIELEC | Kupa e Polonisë | Raundi i parë | 🏟️ | Wisła 
@@ -146,7 +361,7 @@ DESCRIPTION:Fillimi: 19:00 (Europe/Madrid) · Kupa e Polonisë\nStadiumi: S
 END:VEVENT
 BEGIN:VEVENT
 UID:pucharpolski-20160727-stal-mielec-wis-a-p-ock@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20160727T170000Z
 DTEND:20160727T184500Z
 SUMMARY:Stal Mielec 4-3 Wisła Płock
@@ -155,7 +370,7 @@ LOCATION:Stadion Stali\, Mielec
 END:VEVENT
 BEGIN:VEVENT
 UID:pucharpolski-20160810-chojniczanka-chojnice-stal-mielec-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20160810
 DTEND;VALUE=DATE:20160811
 SUMMARY:STAL MIELEC | Kupa e Polonisë | 1/16 e finales | ✈️ | Chojnicz
@@ -165,7 +380,7 @@ DESCRIPTION:Fillimi: 20:00 (Europe/Madrid) · Kupa e Polonisë\nStadiumi: S
 END:VEVENT
 BEGIN:VEVENT
 UID:pucharpolski-20160810-chojniczanka-chojnice-stal-mielec@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20160810T180000Z
 DTEND:20160810T194500Z
 SUMMARY:Chojniczanka Chojnice 2-0 Stal Mielec
@@ -175,7 +390,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:pucharpolski-20170722-kszo-ostrowiec-swietokrzyski-stal-mielec-dia@spor
  tcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20170722
 DTEND;VALUE=DATE:20170723
 SUMMARY:STAL MIELEC | Kupa e Polonisë | Raundi i parë | ✈️ | KSZO Ost
@@ -185,7 +400,7 @@ DESCRIPTION:Fillimi: 17:00 (Europe/Madrid) · Kupa e Polonisë\nStadiumi: M
 END:VEVENT
 BEGIN:VEVENT
 UID:pucharpolski-20170722-kszo-ostrowiec-swietokrzyski-stal-mielec@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20170722T150000Z
 DTEND:20170722T164500Z
 SUMMARY:KSZO Ostrowiec Świętokrzyski 0-1 Stal Mielec
@@ -194,7 +409,7 @@ LOCATION:Miejski Stadion Sportowy "KSZO"\, Ostrowiec Świętokrzyski
 END:VEVENT
 BEGIN:VEVENT
 UID:pucharpolski-20170808-stal-mielec-piast-gliwice-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20170808
 DTEND;VALUE=DATE:20170809
 SUMMARY:STAL MIELEC | Kupa e Polonisë | 1/16 e finales | 🏟️ | Piast G
@@ -204,7 +419,7 @@ DESCRIPTION:Fillimi: 19:00 (Europe/Madrid) · Kupa e Polonisë\nStadiumi: S
 END:VEVENT
 BEGIN:VEVENT
 UID:pucharpolski-20170808-stal-mielec-piast-gliwice@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20170808T170000Z
 DTEND:20170808T184500Z
 SUMMARY:Stal Mielec 0-2 Piast Gliwice
@@ -213,7 +428,7 @@ LOCATION:Stadion Stali\, Mielec
 END:VEVENT
 BEGIN:VEVENT
 UID:pucharpolski-20180925-pogon-siedlce-stal-mielec-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20180925
 DTEND;VALUE=DATE:20180926
 SUMMARY:STAL MIELEC | Kupa e Polonisë | 1/32 e finales | ✈️ | Pogoń S
@@ -222,7 +437,7 @@ DESCRIPTION:Kupa e Polonisë
 END:VEVENT
 BEGIN:VEVENT
 UID:pucharpolski-20180925-pogon-siedlce-stal-mielec@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20180925
 DTEND;VALUE=DATE:20180926
 SUMMARY:Pogoń Siedlce 2-1 Stal Mielec
@@ -230,7 +445,7 @@ DESCRIPTION:Kupa e Polonisë
 END:VEVENT
 BEGIN:VEVENT
 UID:pucharpolski-20190925-olimpia-grudziadz-stal-mielec-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20190925
 DTEND;VALUE=DATE:20190926
 SUMMARY:STAL MIELEC | Kupa e Polonisë | 1/32 e finales | ✈️ | Olimpia 
@@ -239,7 +454,7 @@ DESCRIPTION:Kupa e Polonisë
 END:VEVENT
 BEGIN:VEVENT
 UID:pucharpolski-20190925-olimpia-grudziadz-stal-mielec@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20190925
 DTEND;VALUE=DATE:20190926
 SUMMARY:Olimpia Grudziądz 0-3 Stal Mielec
@@ -247,7 +462,7 @@ DESCRIPTION:Kupa e Polonisë
 END:VEVENT
 BEGIN:VEVENT
 UID:pucharpolski-20191030-stal-mielec-pogon-szczecin-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20191030
 DTEND;VALUE=DATE:20191031
 SUMMARY:STAL MIELEC | Kupa e Polonisë | 1/16 e finales | 🏟️ | Pogoń 
@@ -256,7 +471,7 @@ DESCRIPTION:Kupa e Polonisë
 END:VEVENT
 BEGIN:VEVENT
 UID:pucharpolski-20191030-stal-mielec-pogon-szczecin@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20191030
 DTEND;VALUE=DATE:20191031
 SUMMARY:Stal Mielec 2-0 Pogoń Szczecin
@@ -264,7 +479,7 @@ DESCRIPTION:Kupa e Polonisë
 END:VEVENT
 BEGIN:VEVENT
 UID:pucharpolski-20191205-b-ekitni-stargard-stal-mielec-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20191205
 DTEND;VALUE=DATE:20191206
 SUMMARY:STAL MIELEC | Kupa e Polonisë | 1/8 e finales | ✈️ | Błękitn
@@ -273,7 +488,7 @@ DESCRIPTION:Kupa e Polonisë
 END:VEVENT
 BEGIN:VEVENT
 UID:pucharpolski-20191205-b-ekitni-stargard-stal-mielec@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20191205
 DTEND;VALUE=DATE:20191206
 SUMMARY:Błękitni Stargard 1-2 Stal Mielec
@@ -281,7 +496,7 @@ DESCRIPTION:Kupa e Polonisë
 END:VEVENT
 BEGIN:VEVENT
 UID:pucharpolski-20200311-stal-mielec-lech-poznan-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20200311
 DTEND;VALUE=DATE:20200312
 SUMMARY:STAL MIELEC | Kupa e Polonisë | Çerekfinalet | 🏟️ | Lech Poz
@@ -290,7 +505,7 @@ DESCRIPTION:Kupa e Polonisë
 END:VEVENT
 BEGIN:VEVENT
 UID:pucharpolski-20200311-stal-mielec-lech-poznan@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20200311
 DTEND;VALUE=DATE:20200312
 SUMMARY:Stal Mielec 1-3 Lech Poznań
@@ -298,7 +513,7 @@ DESCRIPTION:Kupa e Polonisë
 END:VEVENT
 BEGIN:VEVENT
 UID:pucharpolski-20200527-stal-mielec-lech-poznan-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20200527
 DTEND;VALUE=DATE:20200528
 SUMMARY:STAL MIELEC | Kupa e Polonisë | Çerekfinalet | 🏟️ | Lech Poz
@@ -308,7 +523,7 @@ DESCRIPTION:Fillimi: 21:10 (Europe/Madrid) · Kupa e Polonisë\nStadiumi: S
 END:VEVENT
 BEGIN:VEVENT
 UID:pucharpolski-20200527-stal-mielec-lech-poznan@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20200527T191000Z
 DTEND:20200527T205500Z
 SUMMARY:Stal Mielec 1-3 Lech Poznań
@@ -317,7 +532,7 @@ LOCATION:Stadion Stali Mielec\, Mielec
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20200823-wis-a-p-ock-stal-mielec-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20200823
 DTEND;VALUE=DATE:20200824
 SUMMARY:STAL MIELEC | Ekstraklasa | J1 | ✈️ | Wisła Płock 🇵🇱
@@ -326,7 +541,7 @@ DESCRIPTION:Fillimi: 12:30 (Europe/Madrid) · Ekstraklasa\nStadiumi: Stadio
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20200823-wis-a-p-ock-stal-mielec@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20200823T103000Z
 DTEND:20200823T121500Z
 SUMMARY:Wisła Płock 1-1 Stal Mielec
@@ -335,7 +550,7 @@ LOCATION:Stadion im. Kazimierza Górskiego\, Płock
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20200828-stal-mielec-gornik-zabrze-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20200828
 DTEND;VALUE=DATE:20200829
 SUMMARY:STAL MIELEC | Ekstraklasa | J2 | 🏟️ | Górnik Zabrze 🇵🇱
@@ -344,7 +559,7 @@ DESCRIPTION:Fillimi: 20:00 (Europe/Madrid) · Ekstraklasa\nStadiumi: Stadio
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20200828-stal-mielec-gornik-zabrze@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20200828T180000Z
 DTEND:20200828T194500Z
 SUMMARY:Stal Mielec 0-2 Górnik Zabrze
@@ -353,7 +568,7 @@ LOCATION:Stadion Miejskiego Ośrodka Sportu i Rekreacji w Mielcu\, Mielec
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20200912-cracovia-stal-mielec-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20200912
 DTEND;VALUE=DATE:20200913
 SUMMARY:STAL MIELEC | Ekstraklasa | J3 | ✈️ | Cracovia 🇵🇱
@@ -362,7 +577,7 @@ DESCRIPTION:Fillimi: 15:00 (Europe/Madrid) · Ekstraklasa\nStadiumi: Stadio
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20200912-cracovia-stal-mielec@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20200912T130000Z
 DTEND:20200912T144500Z
 SUMMARY:Cracovia 1-1 Stal Mielec
@@ -371,7 +586,7 @@ LOCATION:Stadion Cracovii im. Józefa Piłsudskiego\, Kraków
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20200919-lechia-gdansk-stal-mielec-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20200919
 DTEND;VALUE=DATE:20200920
 SUMMARY:STAL MIELEC | Ekstraklasa | J4 | ✈️ | Lechia Gdańsk 🇵🇱
@@ -380,7 +595,7 @@ DESCRIPTION:Fillimi: 15:00 (Europe/Madrid) · Ekstraklasa\nStadiumi: Polsat
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20200919-lechia-gdansk-stal-mielec@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20200919T130000Z
 DTEND:20200919T144500Z
 SUMMARY:Lechia Gdańsk 4-2 Stal Mielec
@@ -389,7 +604,7 @@ LOCATION:Polsat Plus Arena Gdańsk\, Gdańsk
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20200928-stal-mielec-piast-gliwice-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20200928
 DTEND;VALUE=DATE:20200929
 SUMMARY:STAL MIELEC | Ekstraklasa | J5 | 🏟️ | Piast Gliwice 🇵🇱
@@ -398,7 +613,7 @@ DESCRIPTION:Fillimi: 18:00 (Europe/Madrid) · Ekstraklasa\nStadiumi: Stadio
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20200928-stal-mielec-piast-gliwice@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20200928T160000Z
 DTEND:20200928T174500Z
 SUMMARY:Stal Mielec 3-2 Piast Gliwice
@@ -408,7 +623,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20201003-podbeskidzie-bielsko-bia-a-stal-mielec-dia@sportca
  l
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20201003
 DTEND;VALUE=DATE:20201004
 SUMMARY:STAL MIELEC | Ekstraklasa | J6 | ✈️ | Podbeskidzie Bielsko-Bia
@@ -418,7 +633,7 @@ DESCRIPTION:Fillimi: 15:00 (Europe/Madrid) · Ekstraklasa\nStadiumi: Stadio
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20201003-podbeskidzie-bielsko-bia-a-stal-mielec@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20201003T130000Z
 DTEND:20201003T144500Z
 SUMMARY:Podbeskidzie Bielsko-Biała 1-0 Stal Mielec
@@ -427,7 +642,7 @@ LOCATION:Stadion Miejski\, Bielsko-Biała
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20201018-stal-mielec-wis-a-krakow-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20201018
 DTEND;VALUE=DATE:20201019
 SUMMARY:STAL MIELEC | Ekstraklasa | J7 | 🏟️ | Wisła Kraków 🇵🇱
@@ -436,7 +651,7 @@ DESCRIPTION:Fillimi: 15:00 (Europe/Madrid) · Ekstraklasa\nStadiumi: Stadio
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20201018-stal-mielec-wis-a-krakow@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20201018T130000Z
 DTEND:20201018T144500Z
 SUMMARY:Stal Mielec 0-6 Wisła Kraków
@@ -445,7 +660,7 @@ LOCATION:Stadion Miejskiego Ośrodka Sportu i Rekreacji w Mielcu\, Mielec
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20201025-rakow-czestochowa-stal-mielec-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20201025
 DTEND;VALUE=DATE:20201026
 SUMMARY:STAL MIELEC | Ekstraklasa | J8 | ✈️ | Raków Częstochowa 🇵
@@ -455,7 +670,7 @@ DESCRIPTION:Fillimi: 15:00 (Europe/Madrid) · Ekstraklasa\nStadiumi: GIEKSA
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20201025-rakow-czestochowa-stal-mielec@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20201025T140000Z
 DTEND:20201025T154500Z
 SUMMARY:Raków Częstochowa 2-1 Stal Mielec
@@ -464,7 +679,7 @@ LOCATION:GIEKSA Arena\, Bełchatów
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20201107-stal-mielec-warta-poznan-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20201107
 DTEND;VALUE=DATE:20201108
 SUMMARY:STAL MIELEC | Ekstraklasa | J9 | 🏟️ | Warta Poznań 🇵🇱
@@ -473,7 +688,7 @@ DESCRIPTION:Fillimi: 15:00 (Europe/Madrid) · Ekstraklasa\nStadiumi: Stadio
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20201107-stal-mielec-warta-poznan@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20201107T140000Z
 DTEND:20201107T154500Z
 SUMMARY:Stal Mielec 0-1 Warta Poznań
@@ -482,7 +697,7 @@ LOCATION:Stadion Miejskiego Ośrodka Sportu i Rekreacji w Mielcu\, Mielec
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20201121-zag-ebie-lubin-stal-mielec-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20201121
 DTEND;VALUE=DATE:20201122
 SUMMARY:STAL MIELEC | Ekstraklasa | J10 | ✈️ | Zagłębie Lubin 🇵
@@ -492,7 +707,7 @@ DESCRIPTION:Fillimi: 17:30 (Europe/Madrid) · Ekstraklasa\nStadiumi: Stadio
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20201121-zag-ebie-lubin-stal-mielec@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20201121T163000Z
 DTEND:20201121T181500Z
 SUMMARY:Zagłębie Lubin 2-2 Stal Mielec
@@ -501,7 +716,7 @@ LOCATION:Stadion Zagłębia Lubin\, Lubin
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20201128-stal-mielec-jagiellonia-bia-ystok-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20201128
 DTEND;VALUE=DATE:20201129
 SUMMARY:STAL MIELEC | Ekstraklasa | J11 | 🏟️ | Jagiellonia Białystok 
@@ -511,7 +726,7 @@ DESCRIPTION:Fillimi: 15:00 (Europe/Madrid) · Ekstraklasa\nStadiumi: Stadio
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20201128-stal-mielec-jagiellonia-bia-ystok@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20201128T140000Z
 DTEND:20201128T154500Z
 SUMMARY:Stal Mielec 3-1 Jagiellonia Białystok
@@ -520,7 +735,7 @@ LOCATION:Stadion Miejskiego Ośrodka Sportu i Rekreacji w Mielcu\, Mielec
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20201207-pogon-szczecin-stal-mielec-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20201207
 DTEND;VALUE=DATE:20201208
 SUMMARY:STAL MIELEC | Ekstraklasa | J12 | ✈️ | Pogoń Szczecin 🇵🇱
@@ -529,7 +744,7 @@ DESCRIPTION:Fillimi: 18:00 (Europe/Madrid) · Ekstraklasa\nStadiumi: Stadio
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20201207-pogon-szczecin-stal-mielec@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20201207T170000Z
 DTEND:20201207T184500Z
 SUMMARY:Pogoń Szczecin 2-0 Stal Mielec
@@ -538,7 +753,7 @@ LOCATION:Stadion Miejski im. Floriana Krygiera\, Szczecin
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20201213-stal-mielec-lech-poznan-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20201213
 DTEND;VALUE=DATE:20201214
 SUMMARY:STAL MIELEC | Ekstraklasa | J13 | 🏟️ | Lech Poznań 🇵🇱
@@ -547,7 +762,7 @@ DESCRIPTION:Fillimi: 15:00 (Europe/Madrid) · Ekstraklasa\nStadiumi: Stadio
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20201213-stal-mielec-lech-poznan@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20201213T140000Z
 DTEND:20201213T154500Z
 SUMMARY:Stal Mielec 1-1 Lech Poznań
@@ -556,7 +771,7 @@ LOCATION:Stadion Miejskiego Ośrodka Sportu i Rekreacji w Mielcu\, Mielec
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20201218-legia-warsaw-stal-mielec-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20201218
 DTEND;VALUE=DATE:20201219
 SUMMARY:STAL MIELEC | Ekstraklasa | J14 | ✈️ | Legia Warsaw 🇵🇱
@@ -565,7 +780,7 @@ DESCRIPTION:Fillimi: 20:30 (Europe/Madrid) · Ekstraklasa\nStadiumi: Stadio
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20201218-legia-warsaw-stal-mielec@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20201218T193000Z
 DTEND:20201218T211500Z
 SUMMARY:Legia Warsaw 2-3 Stal Mielec
@@ -575,7 +790,7 @@ LOCATION:Stadion Miejski Legii Warszawa im. Marszałka Józefa Piłsudskieg
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20210201-stal-mielec-slask-wroc-aw-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20210201
 DTEND;VALUE=DATE:20210202
 SUMMARY:STAL MIELEC | Ekstraklasa | J15 | 🏟️ | Śląsk Wrocław 🇵
@@ -585,7 +800,7 @@ DESCRIPTION:Fillimi: 18:00 (Europe/Madrid) · Ekstraklasa\nStadiumi: Stadio
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20210201-stal-mielec-slask-wroc-aw@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20210201T170000Z
 DTEND:20210201T184500Z
 SUMMARY:Stal Mielec 0-0 Śląsk Wrocław
@@ -594,7 +809,7 @@ LOCATION:Stadion Miejskiego Ośrodka Sportu i Rekreacji w Mielcu\, Mielec
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20210215-gornik-zabrze-stal-mielec-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20210215
 DTEND;VALUE=DATE:20210216
 SUMMARY:STAL MIELEC | Ekstraklasa | J17 | ✈️ | Górnik Zabrze 🇵🇱
@@ -603,7 +818,7 @@ DESCRIPTION:Fillimi: 20:30 (Europe/Madrid) · Ekstraklasa\nStadiumi: Stadio
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20210215-gornik-zabrze-stal-mielec@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20210215T193000Z
 DTEND:20210215T211500Z
 SUMMARY:Górnik Zabrze 2-1 Stal Mielec
@@ -612,7 +827,7 @@ LOCATION:Stadion im. Ernesta Pohla\, Zabrze
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20210219-stal-mielec-cracovia-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20210219
 DTEND;VALUE=DATE:20210220
 SUMMARY:STAL MIELEC | Ekstraklasa | J18 | 🏟️ | Cracovia 🇵🇱
@@ -621,7 +836,7 @@ DESCRIPTION:Fillimi: 18:00 (Europe/Madrid) · Ekstraklasa\nStadiumi: Stadio
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20210219-stal-mielec-cracovia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20210219T170000Z
 DTEND:20210219T184500Z
 SUMMARY:Stal Mielec 0-0 Cracovia
@@ -630,7 +845,7 @@ LOCATION:Stadion Miejskiego Ośrodka Sportu i Rekreacji w Mielcu\, Mielec
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20210227-stal-mielec-lechia-gdansk-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20210227
 DTEND;VALUE=DATE:20210228
 SUMMARY:STAL MIELEC | Ekstraklasa | J19 | 🏟️ | Lechia Gdańsk 🇵🇱
@@ -639,7 +854,7 @@ DESCRIPTION:Fillimi: 15:00 (Europe/Madrid) · Ekstraklasa\nStadiumi: Stadio
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20210227-stal-mielec-lechia-gdansk@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20210227T140000Z
 DTEND:20210227T154500Z
 SUMMARY:Stal Mielec 0-1 Lechia Gdańsk
@@ -648,7 +863,7 @@ LOCATION:Stadion Miejskiego Ośrodka Sportu i Rekreacji w Mielcu\, Mielec
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20210304-stal-mielec-wis-a-p-ock-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20210304
 DTEND;VALUE=DATE:20210305
 SUMMARY:STAL MIELEC | Ekstraklasa | J16 | 🏟️ | Wisła Płock 🇵🇱
@@ -657,7 +872,7 @@ DESCRIPTION:Fillimi: 20:30 (Europe/Madrid) · Ekstraklasa\nStadiumi: Stadio
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20210304-stal-mielec-wis-a-p-ock@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20210304T193000Z
 DTEND:20210304T211500Z
 SUMMARY:Stal Mielec 2-2 Wisła Płock
@@ -666,7 +881,7 @@ LOCATION:Stadion Miejskiego Ośrodka Sportu i Rekreacji w Mielcu\, Mielec
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20210307-piast-gliwice-stal-mielec-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20210307
 DTEND;VALUE=DATE:20210308
 SUMMARY:STAL MIELEC | Ekstraklasa | J20 | ✈️ | Piast Gliwice 🇵🇱
@@ -675,7 +890,7 @@ DESCRIPTION:Fillimi: 12:30 (Europe/Madrid) · Ekstraklasa\nStadiumi: Stadio
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20210307-piast-gliwice-stal-mielec@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20210307T113000Z
 DTEND:20210307T131500Z
 SUMMARY:Piast Gliwice 2-1 Stal Mielec
@@ -685,7 +900,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20210315-stal-mielec-podbeskidzie-bielsko-bia-a-dia@sportca
  l
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20210315
 DTEND;VALUE=DATE:20210316
 SUMMARY:STAL MIELEC | Ekstraklasa | J21 | 🏟️ | Podbeskidzie Bielsko-Bi
@@ -695,7 +910,7 @@ DESCRIPTION:Fillimi: 18:00 (Europe/Madrid) · Ekstraklasa\nStadiumi: Stadio
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20210315-stal-mielec-podbeskidzie-bielsko-bia-a@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20210315T170000Z
 DTEND:20210315T184500Z
 SUMMARY:Stal Mielec 2-1 Podbeskidzie Bielsko-Biała
@@ -704,7 +919,7 @@ LOCATION:Stadion Miejskiego Ośrodka Sportu i Rekreacji w Mielcu\, Mielec
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20210321-wis-a-krakow-stal-mielec-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20210321
 DTEND;VALUE=DATE:20210322
 SUMMARY:STAL MIELEC | Ekstraklasa | J22 | ✈️ | Wisła Kraków 🇵🇱
@@ -713,7 +928,7 @@ DESCRIPTION:Fillimi: 15:00 (Europe/Madrid) · Ekstraklasa\nStadiumi: Stadio
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20210321-wis-a-krakow-stal-mielec@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20210321T140000Z
 DTEND:20210321T154500Z
 SUMMARY:Wisła Kraków 3-1 Stal Mielec
@@ -722,7 +937,7 @@ LOCATION:Stadion Miejski im. Henryka Reymana\, Kraków
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20210410-warta-poznan-stal-mielec-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20210410
 DTEND;VALUE=DATE:20210411
 SUMMARY:STAL MIELEC | Ekstraklasa | J24 | ✈️ | Warta Poznań 🇵🇱
@@ -731,7 +946,7 @@ DESCRIPTION:Fillimi: 17:30 (Europe/Madrid) · Ekstraklasa\nStadiumi: Stadio
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20210410-warta-poznan-stal-mielec@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20210410T153000Z
 DTEND:20210410T171500Z
 SUMMARY:Warta Poznań 0-0 Stal Mielec
@@ -740,7 +955,7 @@ LOCATION:Stadion Dyskobolii Grodzisk Wielkopolski\, Grodzisk Wielkopolski
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20210418-stal-mielec-zag-ebie-lubin-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20210418
 DTEND;VALUE=DATE:20210419
 SUMMARY:STAL MIELEC | Ekstraklasa | J25 | 🏟️ | Zagłębie Lubin 🇵
@@ -750,7 +965,7 @@ DESCRIPTION:Fillimi: 12:30 (Europe/Madrid) · Ekstraklasa\nStadiumi: Stadio
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20210418-stal-mielec-zag-ebie-lubin@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20210418T103000Z
 DTEND:20210418T121500Z
 SUMMARY:Stal Mielec 0-2 Zagłębie Lubin
@@ -759,7 +974,7 @@ LOCATION:Stadion Miejskiego Ośrodka Sportu i Rekreacji w Mielcu\, Mielec
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20210421-jagiellonia-bia-ystok-stal-mielec-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20210421
 DTEND;VALUE=DATE:20210422
 SUMMARY:STAL MIELEC | Ekstraklasa | J26 | ✈️ | Jagiellonia Białystok 
@@ -769,7 +984,7 @@ DESCRIPTION:Fillimi: 18:00 (Europe/Madrid) · Ekstraklasa\nStadiumi: Stadio
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20210421-jagiellonia-bia-ystok-stal-mielec@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20210421T160000Z
 DTEND:20210421T174500Z
 SUMMARY:Jagiellonia Białystok 3-3 Stal Mielec
@@ -778,7 +993,7 @@ LOCATION:Stadion Miejski\, Białystok
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20210425-stal-mielec-pogon-szczecin-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20210425
 DTEND;VALUE=DATE:20210426
 SUMMARY:STAL MIELEC | Ekstraklasa | J27 | 🏟️ | Pogoń Szczecin 🇵
@@ -788,7 +1003,7 @@ DESCRIPTION:Fillimi: 15:00 (Europe/Madrid) · Ekstraklasa\nStadiumi: Stadio
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20210425-stal-mielec-pogon-szczecin@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20210425T130000Z
 DTEND:20210425T144500Z
 SUMMARY:Stal Mielec 1-0 Pogoń Szczecin
@@ -797,7 +1012,7 @@ LOCATION:Stadion Miejskiego Ośrodka Sportu i Rekreacji w Mielcu\, Mielec
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20210501-lech-poznan-stal-mielec-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20210501
 DTEND;VALUE=DATE:20210502
 SUMMARY:STAL MIELEC | Ekstraklasa | J28 | ✈️ | Lech Poznań 🇵🇱
@@ -806,7 +1021,7 @@ DESCRIPTION:Fillimi: 20:00 (Europe/Madrid) · Ekstraklasa\nStadiumi: Stadio
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20210501-lech-poznan-stal-mielec@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20210501T180000Z
 DTEND:20210501T194500Z
 SUMMARY:Lech Poznań 1-2 Stal Mielec
@@ -815,7 +1030,7 @@ LOCATION:Stadion Miejski\, Poznań
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20210505-stal-mielec-rakow-czestochowa-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20210505
 DTEND;VALUE=DATE:20210506
 SUMMARY:STAL MIELEC | Ekstraklasa | J23 | 🏟️ | Raków Częstochowa 
@@ -825,7 +1040,7 @@ DESCRIPTION:Fillimi: 19:00 (Europe/Madrid) · Ekstraklasa\nStadiumi: Stadio
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20210505-stal-mielec-rakow-czestochowa@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20210505T170000Z
 DTEND:20210505T184500Z
 SUMMARY:Stal Mielec 0-1 Raków Częstochowa
@@ -834,7 +1049,7 @@ LOCATION:Stadion Miejskiego Ośrodka Sportu i Rekreacji w Mielcu\, Mielec
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20210509-stal-mielec-legia-warsaw-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20210509
 DTEND;VALUE=DATE:20210510
 SUMMARY:STAL MIELEC | Ekstraklasa | J29 | 🏟️ | Legia Warsaw 🇵🇱
@@ -843,7 +1058,7 @@ DESCRIPTION:Fillimi: 17:30 (Europe/Madrid) · Ekstraklasa\nStadiumi: Stadio
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20210509-stal-mielec-legia-warsaw@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20210509T153000Z
 DTEND:20210509T171500Z
 SUMMARY:Stal Mielec 0-0 Legia Warsaw
@@ -852,7 +1067,7 @@ LOCATION:Stadion Miejskiego Ośrodka Sportu i Rekreacji w Mielcu\, Mielec
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20210516-slask-wroc-aw-stal-mielec-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20210516
 DTEND;VALUE=DATE:20210517
 SUMMARY:STAL MIELEC | Ekstraklasa | J30 | ✈️ | Śląsk Wrocław 🇵
@@ -862,7 +1077,7 @@ DESCRIPTION:Fillimi: 17:30 (Europe/Madrid) · Ekstraklasa\nStadiumi: Stadio
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20210516-slask-wroc-aw-stal-mielec@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20210516T153000Z
 DTEND:20210516T171500Z
 SUMMARY:Śląsk Wrocław 1-1 Stal Mielec
@@ -872,7 +1087,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20210723-bruk-bet-termalica-nieciecza-stal-mielec-dia@sport
  cal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20210723
 DTEND;VALUE=DATE:20210724
 SUMMARY:STAL MIELEC | Ekstraklasa | J1 | ✈️ | Bruk-Bet Termalica Niecie
@@ -882,7 +1097,7 @@ DESCRIPTION:Fillimi: 18:00 (Europe/Madrid) · Ekstraklasa\nStadiumi: Stadio
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20210723-bruk-bet-termalica-nieciecza-stal-mielec@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20210723T160000Z
 DTEND:20210723T174500Z
 SUMMARY:Bruk-Bet Termalica Nieciecza 1-1 Stal Mielec
@@ -891,7 +1106,7 @@ LOCATION:Stadion Nieciecza KS\, Nieciecza
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20210731-stal-mielec-piast-gliwice-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20210731
 DTEND;VALUE=DATE:20210801
 SUMMARY:STAL MIELEC | Ekstraklasa | J2 | 🏟️ | Piast Gliwice 🇵🇱
@@ -900,7 +1115,7 @@ DESCRIPTION:Fillimi: 15:00 (Europe/Madrid) · Ekstraklasa\nStadiumi: Stadio
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20210731-stal-mielec-piast-gliwice@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20210731T130000Z
 DTEND:20210731T144500Z
 SUMMARY:Stal Mielec 0-2 Piast Gliwice
@@ -909,7 +1124,7 @@ LOCATION:Stadion Miejskiego Ośrodka Sportu i Rekreacji w Mielcu\, Mielec
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20210807-gornik-zabrze-stal-mielec-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20210807
 DTEND;VALUE=DATE:20210808
 SUMMARY:STAL MIELEC | Ekstraklasa | J3 | ✈️ | Górnik Zabrze 🇵🇱
@@ -918,7 +1133,7 @@ DESCRIPTION:Fillimi: 17:30 (Europe/Madrid) · Ekstraklasa\nStadiumi: Stadio
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20210807-gornik-zabrze-stal-mielec@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20210807T153000Z
 DTEND:20210807T171500Z
 SUMMARY:Górnik Zabrze 1-0 Stal Mielec
@@ -927,7 +1142,7 @@ LOCATION:Stadion im. Ernesta Pohla\, Zabrze
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20210813-stal-mielec-wis-a-krakow-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20210813
 DTEND;VALUE=DATE:20210814
 SUMMARY:STAL MIELEC | Ekstraklasa | J4 | 🏟️ | Wisła Kraków 🇵🇱
@@ -936,7 +1151,7 @@ DESCRIPTION:Fillimi: 20:30 (Europe/Madrid) · Ekstraklasa\nStadiumi: Stadio
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20210813-stal-mielec-wis-a-krakow@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20210813T183000Z
 DTEND:20210813T201500Z
 SUMMARY:Stal Mielec 2-1 Wisła Kraków
@@ -945,7 +1160,7 @@ LOCATION:Stadion Miejskiego Ośrodka Sportu i Rekreacji w Mielcu\, Mielec
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20210821-pogon-szczecin-stal-mielec-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20210821
 DTEND;VALUE=DATE:20210822
 SUMMARY:STAL MIELEC | Ekstraklasa | J5 | ✈️ | Pogoń Szczecin 🇵🇱
@@ -954,7 +1169,7 @@ DESCRIPTION:Fillimi: 15:00 (Europe/Madrid) · Ekstraklasa\nStadiumi: Stadio
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20210821-pogon-szczecin-stal-mielec@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20210821T130000Z
 DTEND:20210821T144500Z
 SUMMARY:Pogoń Szczecin 4-1 Stal Mielec
@@ -963,7 +1178,7 @@ LOCATION:Stadion Miejski im. Floriana Krygiera\, Szczecin
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20210827-stal-mielec-gornik-eczna-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20210827
 DTEND;VALUE=DATE:20210828
 SUMMARY:STAL MIELEC | Ekstraklasa | J6 | 🏟️ | Górnik Łęczna 🇵
@@ -973,7 +1188,7 @@ DESCRIPTION:Fillimi: 18:00 (Europe/Madrid) · Ekstraklasa\nStadiumi: Stadio
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20210827-stal-mielec-gornik-eczna@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20210827T160000Z
 DTEND:20210827T174500Z
 SUMMARY:Stal Mielec 2-0 Górnik Łęczna
@@ -982,7 +1197,7 @@ LOCATION:Stadion Miejskiego Ośrodka Sportu i Rekreacji w Mielcu\, Mielec
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20210911-jagiellonia-bia-ystok-stal-mielec-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20210911
 DTEND;VALUE=DATE:20210912
 SUMMARY:STAL MIELEC | Ekstraklasa | J7 | ✈️ | Jagiellonia Białystok 
@@ -992,7 +1207,7 @@ DESCRIPTION:Fillimi: 17:30 (Europe/Madrid) · Ekstraklasa\nStadiumi: Stadio
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20210911-jagiellonia-bia-ystok-stal-mielec@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20210911T153000Z
 DTEND:20210911T171500Z
 SUMMARY:Jagiellonia Białystok 1-1 Stal Mielec
@@ -1001,7 +1216,7 @@ LOCATION:Stadion Miejski\, Białystok
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20210919-stal-mielec-rakow-czestochowa-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20210919
 DTEND;VALUE=DATE:20210920
 SUMMARY:STAL MIELEC | Ekstraklasa | J8 | 🏟️ | Raków Częstochowa 🇵
@@ -1011,7 +1226,7 @@ DESCRIPTION:Fillimi: 12:30 (Europe/Madrid) · Ekstraklasa\nStadiumi: Stadio
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20210919-stal-mielec-rakow-czestochowa@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20210919T103000Z
 DTEND:20210919T121500Z
 SUMMARY:Stal Mielec 0-3 Raków Częstochowa
@@ -1020,7 +1235,7 @@ LOCATION:Stadion Miejskiego Ośrodka Sportu i Rekreacji w Mielcu\, Mielec
 END:VEVENT
 BEGIN:VEVENT
 UID:pucharpolski-20210922-stal-mielec-wis-a-krakow-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20210922
 DTEND;VALUE=DATE:20210923
 SUMMARY:STAL MIELEC | Kupa e Polonisë | 1/32 e finales | 🏟️ | Wisła 
@@ -1030,7 +1245,7 @@ DESCRIPTION:Fillimi: 20:30 (Europe/Madrid) · Kupa e Polonisë\nStadiumi: S
 END:VEVENT
 BEGIN:VEVENT
 UID:pucharpolski-20210922-stal-mielec-wis-a-krakow@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20210922T183000Z
 DTEND:20210922T201500Z
 SUMMARY:Stal Mielec 1-3 Wisła Kraków
@@ -1039,7 +1254,7 @@ LOCATION:Stadion Miejski\, Mielec
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20210925-stal-mielec-radomiak-radom-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20210925
 DTEND;VALUE=DATE:20210926
 SUMMARY:STAL MIELEC | Ekstraklasa | J9 | 🏟️ | Radomiak Radom 🇵🇱
@@ -1048,7 +1263,7 @@ DESCRIPTION:Fillimi: 15:00 (Europe/Madrid) · Ekstraklasa\nStadiumi: Stadio
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20210925-stal-mielec-radomiak-radom@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20210925T130000Z
 DTEND:20210925T144500Z
 SUMMARY:Stal Mielec 1-0 Radomiak Radom
@@ -1057,7 +1272,7 @@ LOCATION:Stadion Miejskiego Ośrodka Sportu i Rekreacji w Mielcu\, Mielec
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20211002-cracovia-stal-mielec-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20211002
 DTEND;VALUE=DATE:20211003
 SUMMARY:STAL MIELEC | Ekstraklasa | J10 | ✈️ | Cracovia 🇵🇱
@@ -1066,7 +1281,7 @@ DESCRIPTION:Fillimi: 15:00 (Europe/Madrid) · Ekstraklasa\nStadiumi: Stadio
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20211002-cracovia-stal-mielec@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20211002T130000Z
 DTEND:20211002T144500Z
 SUMMARY:Cracovia 3-3 Stal Mielec
@@ -1075,7 +1290,7 @@ LOCATION:Stadion Cracovii im. Józefa Piłsudskiego\, Kraków
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20211018-stal-mielec-zag-ebie-lubin-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20211018
 DTEND;VALUE=DATE:20211019
 SUMMARY:STAL MIELEC | Ekstraklasa | J11 | 🏟️ | Zagłębie Lubin 🇵
@@ -1085,7 +1300,7 @@ DESCRIPTION:Fillimi: 18:00 (Europe/Madrid) · Ekstraklasa\nStadiumi: Stadio
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20211018-stal-mielec-zag-ebie-lubin@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20211018T160000Z
 DTEND:20211018T174500Z
 SUMMARY:Stal Mielec 4-2 Zagłębie Lubin
@@ -1094,7 +1309,7 @@ LOCATION:Stadion Miejskiego Ośrodka Sportu i Rekreacji w Mielcu\, Mielec
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20211024-warta-poznan-stal-mielec-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20211024
 DTEND;VALUE=DATE:20211025
 SUMMARY:STAL MIELEC | Ekstraklasa | J12 | ✈️ | Warta Poznań 🇵🇱
@@ -1103,7 +1318,7 @@ DESCRIPTION:Fillimi: 17:30 (Europe/Madrid) · Ekstraklasa\nStadiumi: Stadio
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20211024-warta-poznan-stal-mielec@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20211024T153000Z
 DTEND:20211024T171500Z
 SUMMARY:Warta Poznań 0-0 Stal Mielec
@@ -1112,7 +1327,7 @@ LOCATION:Stadion Dyskobolii Grodzisk Wielkopolski\, Grodzisk Wielkopolski
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20211029-stal-mielec-lech-poznan-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20211029
 DTEND;VALUE=DATE:20211030
 SUMMARY:STAL MIELEC | Ekstraklasa | J13 | 🏟️ | Lech Poznań 🇵🇱
@@ -1121,7 +1336,7 @@ DESCRIPTION:Fillimi: 20:30 (Europe/Madrid) · Ekstraklasa\nStadiumi: Stadio
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20211029-stal-mielec-lech-poznan@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20211029T183000Z
 DTEND:20211029T201500Z
 SUMMARY:Stal Mielec 0-0 Lech Poznań
@@ -1130,7 +1345,7 @@ LOCATION:Stadion Miejskiego Ośrodka Sportu i Rekreacji w Mielcu\, Mielec
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20211107-legia-warsaw-stal-mielec-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20211107
 DTEND;VALUE=DATE:20211108
 SUMMARY:STAL MIELEC | Ekstraklasa | J14 | ✈️ | Legia Warsaw 🇵🇱
@@ -1139,7 +1354,7 @@ DESCRIPTION:Fillimi: 17:30 (Europe/Madrid) · Ekstraklasa\nStadiumi: Stadio
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20211107-legia-warsaw-stal-mielec@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20211107T163000Z
 DTEND:20211107T181500Z
 SUMMARY:Legia Warsaw 1-3 Stal Mielec
@@ -1149,7 +1364,7 @@ LOCATION:Stadion Miejski Legii Warszawa im. Marszałka Józefa Piłsudskieg
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20211120-stal-mielec-lechia-gdansk-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20211120
 DTEND;VALUE=DATE:20211121
 SUMMARY:STAL MIELEC | Ekstraklasa | J15 | 🏟️ | Lechia Gdańsk 🇵🇱
@@ -1158,7 +1373,7 @@ DESCRIPTION:Fillimi: 17:30 (Europe/Madrid) · Ekstraklasa\nStadiumi: Stadio
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20211120-stal-mielec-lechia-gdansk@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20211120T163000Z
 DTEND:20211120T181500Z
 SUMMARY:Stal Mielec 3-3 Lechia Gdańsk
@@ -1167,7 +1382,7 @@ LOCATION:Stadion Miejskiego Ośrodka Sportu i Rekreacji w Mielcu\, Mielec
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20211127-slask-wroc-aw-stal-mielec-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20211127
 DTEND;VALUE=DATE:20211128
 SUMMARY:STAL MIELEC | Ekstraklasa | J16 | ✈️ | Śląsk Wrocław 🇵
@@ -1177,7 +1392,7 @@ DESCRIPTION:Fillimi: 15:00 (Europe/Madrid) · Ekstraklasa\nStadiumi: Tarczy
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20211127-slask-wroc-aw-stal-mielec@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20211127T140000Z
 DTEND:20211127T154500Z
 SUMMARY:Śląsk Wrocław 2-1 Stal Mielec
@@ -1186,7 +1401,7 @@ LOCATION:Tarczyński Arena\, Wrocław
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20211203-stal-mielec-wis-a-p-ock-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20211203
 DTEND;VALUE=DATE:20211204
 SUMMARY:STAL MIELEC | Ekstraklasa | J17 | 🏟️ | Wisła Płock 🇵🇱
@@ -1195,7 +1410,7 @@ DESCRIPTION:Fillimi: 18:00 (Europe/Madrid) · Ekstraklasa\nStadiumi: Stadio
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20211203-stal-mielec-wis-a-p-ock@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20211203T170000Z
 DTEND:20211203T184500Z
 SUMMARY:Stal Mielec 2-1 Wisła Płock
@@ -1205,7 +1420,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20211210-stal-mielec-bruk-bet-termalica-nieciecza-dia@sport
  cal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20211210
 DTEND;VALUE=DATE:20211211
 SUMMARY:STAL MIELEC | Ekstraklasa | J18 | 🏟️ | Bruk-Bet Termalica Niec
@@ -1215,7 +1430,7 @@ DESCRIPTION:Fillimi: 18:00 (Europe/Madrid) · Ekstraklasa\nStadiumi: Stadio
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20211210-stal-mielec-bruk-bet-termalica-nieciecza@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20211210T170000Z
 DTEND:20211210T184500Z
 SUMMARY:Stal Mielec 1-0 Bruk-Bet Termalica Nieciecza
@@ -1224,7 +1439,7 @@ LOCATION:Stadion Miejskiego Ośrodka Sportu i Rekreacji w Mielcu\, Mielec
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20211218-piast-gliwice-stal-mielec-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20211218
 DTEND;VALUE=DATE:20211219
 SUMMARY:STAL MIELEC | Ekstraklasa | J19 | ✈️ | Piast Gliwice 🇵🇱
@@ -1233,7 +1448,7 @@ DESCRIPTION:Fillimi: 12:30 (Europe/Madrid) · Ekstraklasa\nStadiumi: Stadio
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20211218-piast-gliwice-stal-mielec@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20211218T113000Z
 DTEND:20211218T131500Z
 SUMMARY:Piast Gliwice 1-1 Stal Mielec
@@ -1242,7 +1457,7 @@ LOCATION:Stadion Miejski im. Piotra Wieczorka\, Gliwice
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20220205-stal-mielec-gornik-zabrze-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20220205
 DTEND;VALUE=DATE:20220206
 SUMMARY:STAL MIELEC | Ekstraklasa | J20 | 🏟️ | Górnik Zabrze 🇵🇱
@@ -1251,7 +1466,7 @@ DESCRIPTION:Fillimi: 15:00 (Europe/Madrid) · Ekstraklasa\nStadiumi: Stadio
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20220205-stal-mielec-gornik-zabrze@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20220205T140000Z
 DTEND:20220205T154500Z
 SUMMARY:Stal Mielec 1-2 Górnik Zabrze
@@ -1260,7 +1475,7 @@ LOCATION:Stadion Miejskiego Ośrodka Sportu i Rekreacji w Mielcu\, Mielec
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20220212-wis-a-krakow-stal-mielec-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20220212
 DTEND;VALUE=DATE:20220213
 SUMMARY:STAL MIELEC | Ekstraklasa | J21 | ✈️ | Wisła Kraków 🇵🇱
@@ -1269,7 +1484,7 @@ DESCRIPTION:Fillimi: 15:00 (Europe/Madrid) · Ekstraklasa\nStadiumi: Stadio
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20220212-wis-a-krakow-stal-mielec@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20220212T140000Z
 DTEND:20220212T154500Z
 SUMMARY:Wisła Kraków 0-1 Stal Mielec
@@ -1278,7 +1493,7 @@ LOCATION:Stadion Miejski im. Henryka Reymana\, Kraków
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20220218-stal-mielec-pogon-szczecin-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20220218
 DTEND;VALUE=DATE:20220219
 SUMMARY:STAL MIELEC | Ekstraklasa | J22 | 🏟️ | Pogoń Szczecin 🇵
@@ -1288,7 +1503,7 @@ DESCRIPTION:Fillimi: 20:30 (Europe/Madrid) · Ekstraklasa\nStadiumi: Stadio
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20220218-stal-mielec-pogon-szczecin@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20220218T193000Z
 DTEND:20220218T211500Z
 SUMMARY:Stal Mielec 0-1 Pogoń Szczecin
@@ -1297,7 +1512,7 @@ LOCATION:Stadion Miejskiego Ośrodka Sportu i Rekreacji w Mielcu\, Mielec
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20220226-gornik-eczna-stal-mielec-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20220226
 DTEND;VALUE=DATE:20220227
 SUMMARY:STAL MIELEC | Ekstraklasa | J23 | ✈️ | Górnik Łęczna 🇵
@@ -1307,7 +1522,7 @@ DESCRIPTION:Fillimi: 17:30 (Europe/Madrid) · Ekstraklasa\nStadiumi: Stadio
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20220226-gornik-eczna-stal-mielec@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20220226T163000Z
 DTEND:20220226T181500Z
 SUMMARY:Górnik Łęczna 2-0 Stal Mielec
@@ -1316,7 +1531,7 @@ LOCATION:Stadion Górnika Łęczna\, Łęczna
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20220304-stal-mielec-jagiellonia-bia-ystok-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20220304
 DTEND;VALUE=DATE:20220305
 SUMMARY:STAL MIELEC | Ekstraklasa | J24 | 🏟️ | Jagiellonia Białystok 
@@ -1326,7 +1541,7 @@ DESCRIPTION:Fillimi: 18:00 (Europe/Madrid) · Ekstraklasa\nStadiumi: Stadio
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20220304-stal-mielec-jagiellonia-bia-ystok@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20220304T170000Z
 DTEND:20220304T184500Z
 SUMMARY:Stal Mielec 1-1 Jagiellonia Białystok
@@ -1335,7 +1550,7 @@ LOCATION:Stadion Miejskiego Ośrodka Sportu i Rekreacji w Mielcu\, Mielec
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20220314-rakow-czestochowa-stal-mielec-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20220314
 DTEND;VALUE=DATE:20220315
 SUMMARY:STAL MIELEC | Ekstraklasa | J25 | ✈️ | Raków Częstochowa 🇵
@@ -1345,7 +1560,7 @@ DESCRIPTION:Fillimi: 18:00 (Europe/Madrid) · Ekstraklasa\nStadiumi: Miejsk
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20220314-rakow-czestochowa-stal-mielec@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20220314T170000Z
 DTEND:20220314T184500Z
 SUMMARY:Raków Częstochowa 2-1 Stal Mielec
@@ -1354,7 +1569,7 @@ LOCATION:Miejski Stadion Piłkarski "Raków"\, Częstochowa
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20220320-radomiak-radom-stal-mielec-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20220320
 DTEND;VALUE=DATE:20220321
 SUMMARY:STAL MIELEC | Ekstraklasa | J26 | ✈️ | Radomiak Radom 🇵🇱
@@ -1363,7 +1578,7 @@ DESCRIPTION:Fillimi: 12:30 (Europe/Madrid) · Ekstraklasa\nStadiumi: Stadio
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20220320-radomiak-radom-stal-mielec@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20220320T113000Z
 DTEND:20220320T131500Z
 SUMMARY:Radomiak Radom 1-1 Stal Mielec
@@ -1373,7 +1588,7 @@ LOCATION:Stadion Lekkoatletyczno-Piłkarski im. Marszałka Józefa Piłsuds
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20220401-stal-mielec-cracovia-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20220401
 DTEND;VALUE=DATE:20220402
 SUMMARY:STAL MIELEC | Ekstraklasa | J27 | 🏟️ | Cracovia 🇵🇱
@@ -1382,7 +1597,7 @@ DESCRIPTION:Fillimi: 18:00 (Europe/Madrid) · Ekstraklasa\nStadiumi: Stadio
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20220401-stal-mielec-cracovia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20220401T160000Z
 DTEND:20220401T174500Z
 SUMMARY:Stal Mielec 1-2 Cracovia
@@ -1391,7 +1606,7 @@ LOCATION:Stadion Miejskiego Ośrodka Sportu i Rekreacji w Mielcu\, Mielec
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20220408-zag-ebie-lubin-stal-mielec-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20220408
 DTEND;VALUE=DATE:20220409
 SUMMARY:STAL MIELEC | Ekstraklasa | J28 | ✈️ | Zagłębie Lubin 🇵
@@ -1401,7 +1616,7 @@ DESCRIPTION:Fillimi: 18:00 (Europe/Madrid) · Ekstraklasa\nStadiumi: Stadio
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20220408-zag-ebie-lubin-stal-mielec@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20220408T160000Z
 DTEND:20220408T174500Z
 SUMMARY:Zagłębie Lubin 3-1 Stal Mielec
@@ -1410,7 +1625,7 @@ LOCATION:Stadion Zagłębia Lubin\, Lubin
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20220416-stal-mielec-warta-poznan-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20220416
 DTEND;VALUE=DATE:20220417
 SUMMARY:STAL MIELEC | Ekstraklasa | J29 | 🏟️ | Warta Poznań 🇵🇱
@@ -1419,7 +1634,7 @@ DESCRIPTION:Fillimi: 12:30 (Europe/Madrid) · Ekstraklasa\nStadiumi: Stadio
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20220416-stal-mielec-warta-poznan@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20220416T103000Z
 DTEND:20220416T121500Z
 SUMMARY:Stal Mielec 0-1 Warta Poznań
@@ -1428,7 +1643,7 @@ LOCATION:Stadion Miejskiego Ośrodka Sportu i Rekreacji w Mielcu\, Mielec
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20220424-lech-poznan-stal-mielec-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20220424
 DTEND;VALUE=DATE:20220425
 SUMMARY:STAL MIELEC | Ekstraklasa | J30 | ✈️ | Lech Poznań 🇵🇱
@@ -1437,7 +1652,7 @@ DESCRIPTION:Fillimi: 12:30 (Europe/Madrid) · Ekstraklasa\nStadiumi: Stadio
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20220424-lech-poznan-stal-mielec@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20220424T103000Z
 DTEND:20220424T121500Z
 SUMMARY:Lech Poznań 3-1 Stal Mielec
@@ -1446,7 +1661,7 @@ LOCATION:Stadion Poznań\, Poznań
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20220430-stal-mielec-legia-warsaw-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20220430
 DTEND;VALUE=DATE:20220501
 SUMMARY:STAL MIELEC | Ekstraklasa | J31 | 🏟️ | Legia Warsaw 🇵🇱
@@ -1455,7 +1670,7 @@ DESCRIPTION:Fillimi: 20:00 (Europe/Madrid) · Ekstraklasa\nStadiumi: Stadio
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20220430-stal-mielec-legia-warsaw@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20220430T180000Z
 DTEND:20220430T194500Z
 SUMMARY:Stal Mielec 2-1 Legia Warsaw
@@ -1464,7 +1679,7 @@ LOCATION:Stadion Miejskiego Ośrodka Sportu i Rekreacji w Mielcu\, Mielec
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20220508-lechia-gdansk-stal-mielec-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20220508
 DTEND;VALUE=DATE:20220509
 SUMMARY:STAL MIELEC | Ekstraklasa | J32 | ✈️ | Lechia Gdańsk 🇵🇱
@@ -1473,7 +1688,7 @@ DESCRIPTION:Fillimi: 12:30 (Europe/Madrid) · Ekstraklasa\nStadiumi: Polsat
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20220508-lechia-gdansk-stal-mielec@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20220508T103000Z
 DTEND:20220508T121500Z
 SUMMARY:Lechia Gdańsk 3-2 Stal Mielec
@@ -1482,7 +1697,7 @@ LOCATION:Polsat Plus Arena Gdańsk\, Gdańsk
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20220515-stal-mielec-slask-wroc-aw-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20220515
 DTEND;VALUE=DATE:20220516
 SUMMARY:STAL MIELEC | Ekstraklasa | J33 | 🏟️ | Śląsk Wrocław 🇵
@@ -1492,7 +1707,7 @@ DESCRIPTION:Fillimi: 12:30 (Europe/Madrid) · Ekstraklasa\nStadiumi: Stadio
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20220515-stal-mielec-slask-wroc-aw@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20220515T103000Z
 DTEND:20220515T121500Z
 SUMMARY:Stal Mielec 1-1 Śląsk Wrocław
@@ -1501,7 +1716,7 @@ LOCATION:Stadion Miejskiego Ośrodka Sportu i Rekreacji w Mielcu\, Mielec
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20220521-wis-a-p-ock-stal-mielec-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20220521
 DTEND;VALUE=DATE:20220522
 SUMMARY:STAL MIELEC | Ekstraklasa | J34 | ✈️ | Wisła Płock 🇵🇱
@@ -1510,7 +1725,7 @@ DESCRIPTION:Fillimi: 17:30 (Europe/Madrid) · Ekstraklasa\nStadiumi: Stadio
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20220521-wis-a-p-ock-stal-mielec@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20220521T153000Z
 DTEND:20220521T171500Z
 SUMMARY:Wisła Płock 3-0 Stal Mielec
@@ -1519,7 +1734,7 @@ LOCATION:Stadion im. Kazimierza Górskiego\, Płock
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20220716-lech-poznan-stal-mielec-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20220716
 DTEND;VALUE=DATE:20220717
 SUMMARY:STAL MIELEC | Ekstraklasa | J1 | ✈️ | Lech Poznań 🇵🇱
@@ -1528,7 +1743,7 @@ DESCRIPTION:Fillimi: 15:00 (Europe/Madrid) · Ekstraklasa\nStadiumi: Stadio
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20220716-lech-poznan-stal-mielec@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20220716T130000Z
 DTEND:20220716T144500Z
 SUMMARY:Lech Poznań 0-2 Stal Mielec
@@ -1537,7 +1752,7 @@ LOCATION:Stadion Poznań\, Poznań
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20220725-stal-mielec-radomiak-radom-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20220725
 DTEND;VALUE=DATE:20220726
 SUMMARY:STAL MIELEC | Ekstraklasa | J2 | 🏟️ | Radomiak Radom 🇵🇱
@@ -1546,7 +1761,7 @@ DESCRIPTION:Fillimi: 19:00 (Europe/Madrid) · Ekstraklasa\nStadiumi: Stadio
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20220725-stal-mielec-radomiak-radom@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20220725T170000Z
 DTEND:20220725T184500Z
 SUMMARY:Stal Mielec 1-1 Radomiak Radom
@@ -1555,7 +1770,7 @@ LOCATION:Stadion Miejskiego Ośrodka Sportu i Rekreacji w Mielcu\, Mielec
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20220731-rakow-czestochowa-stal-mielec-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20220731
 DTEND;VALUE=DATE:20220801
 SUMMARY:STAL MIELEC | Ekstraklasa | J3 | ✈️ | Raków Częstochowa 🇵
@@ -1565,7 +1780,7 @@ DESCRIPTION:Fillimi: 17:30 (Europe/Madrid) · Ekstraklasa\nStadiumi: Miejsk
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20220731-rakow-czestochowa-stal-mielec@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20220731T153000Z
 DTEND:20220731T171500Z
 SUMMARY:Raków Częstochowa 3-2 Stal Mielec
@@ -1574,7 +1789,7 @@ LOCATION:Miejski Stadion Piłkarski Raków w Częstochowie\, Częstochowa
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20220805-stal-mielec-cracovia-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20220805
 DTEND;VALUE=DATE:20220806
 SUMMARY:STAL MIELEC | Ekstraklasa | J4 | 🏟️ | Cracovia 🇵🇱
@@ -1583,7 +1798,7 @@ DESCRIPTION:Fillimi: 18:00 (Europe/Madrid) · Ekstraklasa\nStadiumi: Stadio
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20220805-stal-mielec-cracovia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20220805T160000Z
 DTEND:20220805T174500Z
 SUMMARY:Stal Mielec 2-0 Cracovia
@@ -1592,7 +1807,7 @@ LOCATION:Stadion Miejskiego Ośrodka Sportu i Rekreacji w Mielcu\, Mielec
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20220813-gornik-zabrze-stal-mielec-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20220813
 DTEND;VALUE=DATE:20220814
 SUMMARY:STAL MIELEC | Ekstraklasa | J5 | ✈️ | Górnik Zabrze 🇵🇱
@@ -1601,7 +1816,7 @@ DESCRIPTION:Fillimi: 17:30 (Europe/Madrid) · Ekstraklasa\nStadiumi: Stadio
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20220813-gornik-zabrze-stal-mielec@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20220813T153000Z
 DTEND:20220813T171500Z
 SUMMARY:Górnik Zabrze 1-3 Stal Mielec
@@ -1610,7 +1825,7 @@ LOCATION:Stadion im. Ernesta Pohla\, Zabrze
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20220821-piast-gliwice-stal-mielec-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20220821
 DTEND;VALUE=DATE:20220822
 SUMMARY:STAL MIELEC | Ekstraklasa | J6 | ✈️ | Piast Gliwice 🇵🇱
@@ -1619,7 +1834,7 @@ DESCRIPTION:Fillimi: 17:30 (Europe/Madrid) · Ekstraklasa\nStadiumi: Stadio
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20220821-piast-gliwice-stal-mielec@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20220821T153000Z
 DTEND:20220821T171500Z
 SUMMARY:Piast Gliwice 4-0 Stal Mielec
@@ -1628,7 +1843,7 @@ LOCATION:Stadion Miejski\, Gliwice
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20220826-stal-mielec-legia-warsaw-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20220826
 DTEND;VALUE=DATE:20220827
 SUMMARY:STAL MIELEC | Ekstraklasa | J7 | 🏟️ | Legia Warsaw 🇵🇱
@@ -1637,7 +1852,7 @@ DESCRIPTION:Fillimi: 20:30 (Europe/Madrid) · Ekstraklasa\nStadiumi: Stadio
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20220826-stal-mielec-legia-warsaw@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20220826T183000Z
 DTEND:20220826T201500Z
 SUMMARY:Stal Mielec 0-1 Legia Warsaw
@@ -1646,7 +1861,7 @@ LOCATION:Stadion Miejskiego Ośrodka Sportu i Rekreacji w Mielcu\, Mielec
 END:VEVENT
 BEGIN:VEVENT
 UID:pucharpolski-20220831-ks-odz-stal-mielec-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20220831
 DTEND;VALUE=DATE:20220901
 SUMMARY:STAL MIELEC | Kupa e Polonisë | Raundi i parë | ✈️ | ŁKS Ł
@@ -1655,7 +1870,7 @@ DESCRIPTION:Kupa e Polonisë
 END:VEVENT
 BEGIN:VEVENT
 UID:pucharpolski-20220831-ks-odz-stal-mielec@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20220831
 DTEND;VALUE=DATE:20220901
 SUMMARY:ŁKS Łódź 2-2 Stal Mielec
@@ -1664,7 +1879,7 @@ DESCRIPTION:Kupa e Polonisë\nStal Mielec won 4–3 on penalties. After ext
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20220903-stal-mielec-slask-wroc-aw-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20220903
 DTEND;VALUE=DATE:20220904
 SUMMARY:STAL MIELEC | Ekstraklasa | J8 | 🏟️ | Śląsk Wrocław 🇵
@@ -1674,7 +1889,7 @@ DESCRIPTION:Fillimi: 15:00 (Europe/Madrid) · Ekstraklasa\nStadiumi: Stadio
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20220903-stal-mielec-slask-wroc-aw@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20220903T130000Z
 DTEND:20220903T144500Z
 SUMMARY:Stal Mielec 2-0 Śląsk Wrocław
@@ -1683,7 +1898,7 @@ LOCATION:Stadion Miejskiego Ośrodka Sportu i Rekreacji w Mielcu\, Mielec
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20220912-jagiellonia-bia-ystok-stal-mielec-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20220912
 DTEND;VALUE=DATE:20220913
 SUMMARY:STAL MIELEC | Ekstraklasa | J9 | ✈️ | Jagiellonia Białystok 
@@ -1693,7 +1908,7 @@ DESCRIPTION:Fillimi: 19:00 (Europe/Madrid) · Ekstraklasa\nStadiumi: Stadio
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20220912-jagiellonia-bia-ystok-stal-mielec@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20220912T170000Z
 DTEND:20220912T184500Z
 SUMMARY:Jagiellonia Białystok 4-0 Stal Mielec
@@ -1702,7 +1917,7 @@ LOCATION:Stadion Miejski\, Białystok
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20220917-stal-mielec-widzew-odz-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20220917
 DTEND;VALUE=DATE:20220918
 SUMMARY:STAL MIELEC | Ekstraklasa | J10 | 🏟️ | Widzew Łódź 🇵🇱
@@ -1711,7 +1926,7 @@ DESCRIPTION:Fillimi: 12:30 (Europe/Madrid) · Ekstraklasa\nStadiumi: Stadio
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20220917-stal-mielec-widzew-odz@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20220917T103000Z
 DTEND:20220917T121500Z
 SUMMARY:Stal Mielec 0-3 Widzew Łódź
@@ -1720,7 +1935,7 @@ LOCATION:Stadion Miejskiego Ośrodka Sportu i Rekreacji w Mielcu\, Mielec
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20221002-miedz-legnica-stal-mielec-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20221002
 DTEND;VALUE=DATE:20221003
 SUMMARY:STAL MIELEC | Ekstraklasa | J11 | ✈️ | Miedź Legnica 🇵🇱
@@ -1729,7 +1944,7 @@ DESCRIPTION:Fillimi: 12:30 (Europe/Madrid) · Ekstraklasa\nStadiumi: Stadio
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20221002-miedz-legnica-stal-mielec@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20221002T103000Z
 DTEND:20221002T121500Z
 SUMMARY:Miedź Legnica 0-2 Stal Mielec
@@ -1738,7 +1953,7 @@ LOCATION:Stadion Miejski w Legnicy\, Legnica
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20221007-stal-mielec-pogon-szczecin-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20221007
 DTEND;VALUE=DATE:20221008
 SUMMARY:STAL MIELEC | Ekstraklasa | J12 | 🏟️ | Pogoń Szczecin 🇵
@@ -1748,7 +1963,7 @@ DESCRIPTION:Fillimi: 17:30 (Europe/Madrid) · Ekstraklasa\nStadiumi: Stadio
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20221007-stal-mielec-pogon-szczecin@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20221007T153000Z
 DTEND:20221007T171500Z
 SUMMARY:Stal Mielec 4-2 Pogoń Szczecin
@@ -1757,7 +1972,7 @@ LOCATION:Stadion Miejskiego Ośrodka Sportu i Rekreacji w Mielcu\, Mielec
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20221014-korona-kielce-stal-mielec-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20221014
 DTEND;VALUE=DATE:20221015
 SUMMARY:STAL MIELEC | Ekstraklasa | J13 | ✈️ | Korona Kielce 🇵🇱
@@ -1766,7 +1981,7 @@ DESCRIPTION:Fillimi: 18:00 (Europe/Madrid) · Ekstraklasa\nStadiumi: Suzuki
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20221014-korona-kielce-stal-mielec@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20221014T160000Z
 DTEND:20221014T174500Z
 SUMMARY:Korona Kielce 0-2 Stal Mielec
@@ -1775,7 +1990,7 @@ LOCATION:Suzuki Arena\, Kielce
 END:VEVENT
 BEGIN:VEVENT
 UID:pucharpolski-20221018-stal-mielec-piast-gliwice-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20221018
 DTEND;VALUE=DATE:20221019
 SUMMARY:STAL MIELEC | Kupa e Polonisë | 1/16 e finales | 🏟️ | Piast G
@@ -1784,7 +1999,7 @@ DESCRIPTION:Kupa e Polonisë
 END:VEVENT
 BEGIN:VEVENT
 UID:pucharpolski-20221018-stal-mielec-piast-gliwice@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20221018
 DTEND;VALUE=DATE:20221019
 SUMMARY:Stal Mielec 0-3 Piast Gliwice
@@ -1792,7 +2007,7 @@ DESCRIPTION:Kupa e Polonisë\nPas kohës shtesë.
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20221022-stal-mielec-wis-a-p-ock-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20221022
 DTEND;VALUE=DATE:20221023
 SUMMARY:STAL MIELEC | Ekstraklasa | J14 | 🏟️ | Wisła Płock 🇵🇱
@@ -1801,7 +2016,7 @@ DESCRIPTION:Fillimi: 15:00 (Europe/Madrid) · Ekstraklasa\nStadiumi: Stadio
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20221022-stal-mielec-wis-a-p-ock@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20221022T130000Z
 DTEND:20221022T144500Z
 SUMMARY:Stal Mielec 1-1 Wisła Płock
@@ -1810,7 +2025,7 @@ LOCATION:Stadion Miejskiego Ośrodka Sportu i Rekreacji w Mielcu\, Mielec
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20221030-lechia-gdansk-stal-mielec-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20221030
 DTEND;VALUE=DATE:20221031
 SUMMARY:STAL MIELEC | Ekstraklasa | J15 | ✈️ | Lechia Gdańsk 🇵🇱
@@ -1819,7 +2034,7 @@ DESCRIPTION:Fillimi: 15:00 (Europe/Madrid) · Ekstraklasa\nStadiumi: Polsat
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20221030-lechia-gdansk-stal-mielec@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20221030T140000Z
 DTEND:20221030T154500Z
 SUMMARY:Lechia Gdańsk 1-0 Stal Mielec
@@ -1828,7 +2043,7 @@ LOCATION:Polsat Plus Arena Gdańsk\, Gdańsk
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20221104-stal-mielec-zag-ebie-lubin-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20221104
 DTEND;VALUE=DATE:20221105
 SUMMARY:STAL MIELEC | Ekstraklasa | J16 | 🏟️ | Zagłębie Lubin 🇵
@@ -1838,7 +2053,7 @@ DESCRIPTION:Fillimi: 18:00 (Europe/Madrid) · Ekstraklasa\nStadiumi: Stadio
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20221104-stal-mielec-zag-ebie-lubin@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20221104T170000Z
 DTEND:20221104T184500Z
 SUMMARY:Stal Mielec 3-0 Zagłębie Lubin
@@ -1847,7 +2062,7 @@ LOCATION:Stadion Miejskiego Ośrodka Sportu i Rekreacji w Mielcu\, Mielec
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20221111-warta-poznan-stal-mielec-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20221111
 DTEND;VALUE=DATE:20221112
 SUMMARY:STAL MIELEC | Ekstraklasa | J17 | ✈️ | Warta Poznań 🇵🇱
@@ -1856,7 +2071,7 @@ DESCRIPTION:Fillimi: 18:00 (Europe/Madrid) · Ekstraklasa\nStadiumi: Stadio
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20221111-warta-poznan-stal-mielec@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20221111T170000Z
 DTEND:20221111T184500Z
 SUMMARY:Warta Poznań 1-1 Stal Mielec
@@ -1865,7 +2080,7 @@ LOCATION:Stadion Dyskobolii Grodzisk Wielkopolski\, Grodzisk Wielkopolski
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20230127-stal-mielec-lech-poznan-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20230127
 DTEND;VALUE=DATE:20230128
 SUMMARY:STAL MIELEC | Ekstraklasa | J18 | 🏟️ | Lech Poznań 🇵🇱
@@ -1874,7 +2089,7 @@ DESCRIPTION:Fillimi: 20:30 (Europe/Madrid) · Ekstraklasa\nStadiumi: Stadio
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20230127-stal-mielec-lech-poznan@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20230127T193000Z
 DTEND:20230127T211500Z
 SUMMARY:Stal Mielec 0-0 Lech Poznań
@@ -1883,7 +2098,7 @@ LOCATION:Stadion Miejskiego Ośrodka Sportu i Rekreacji w Mielcu\, Mielec
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20230205-radomiak-radom-stal-mielec-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20230205
 DTEND;VALUE=DATE:20230206
 SUMMARY:STAL MIELEC | Ekstraklasa | J19 | ✈️ | Radomiak Radom 🇵🇱
@@ -1892,7 +2107,7 @@ DESCRIPTION:Fillimi: 12:30 (Europe/Madrid) · Ekstraklasa\nStadiumi: Stadio
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20230205-radomiak-radom-stal-mielec@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20230205T113000Z
 DTEND:20230205T131500Z
 SUMMARY:Radomiak Radom 1-0 Stal Mielec
@@ -1902,7 +2117,7 @@ LOCATION:Stadion Lekkoatletyczno-Piłkarski im. Marszałka Józefa Piłsuds
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20230210-stal-mielec-rakow-czestochowa-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20230210
 DTEND;VALUE=DATE:20230211
 SUMMARY:STAL MIELEC | Ekstraklasa | J20 | 🏟️ | Raków Częstochowa 
@@ -1912,7 +2127,7 @@ DESCRIPTION:Fillimi: 18:00 (Europe/Madrid) · Ekstraklasa\nStadiumi: Stadio
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20230210-stal-mielec-rakow-czestochowa@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20230210T170000Z
 DTEND:20230210T184500Z
 SUMMARY:Stal Mielec 0-0 Raków Częstochowa
@@ -1921,7 +2136,7 @@ LOCATION:Stadion Miejskiego Ośrodka Sportu i Rekreacji w Mielcu\, Mielec
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20230217-cracovia-stal-mielec-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20230217
 DTEND;VALUE=DATE:20230218
 SUMMARY:STAL MIELEC | Ekstraklasa | J21 | ✈️ | Cracovia 🇵🇱
@@ -1930,7 +2145,7 @@ DESCRIPTION:Fillimi: 18:00 (Europe/Madrid) · Ekstraklasa\nStadiumi: Stadio
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20230217-cracovia-stal-mielec@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20230217T170000Z
 DTEND:20230217T184500Z
 SUMMARY:Cracovia 2-1 Stal Mielec
@@ -1939,7 +2154,7 @@ LOCATION:Stadion Cracovii im. Józefa Piłsudskiego\, Kraków
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20230226-stal-mielec-gornik-zabrze-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20230226
 DTEND;VALUE=DATE:20230227
 SUMMARY:STAL MIELEC | Ekstraklasa | J22 | 🏟️ | Górnik Zabrze 🇵🇱
@@ -1948,7 +2163,7 @@ DESCRIPTION:Fillimi: 12:30 (Europe/Madrid) · Ekstraklasa\nStadiumi: Stadio
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20230226-stal-mielec-gornik-zabrze@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20230226T113000Z
 DTEND:20230226T131500Z
 SUMMARY:Stal Mielec 0-1 Górnik Zabrze
@@ -1957,7 +2172,7 @@ LOCATION:Stadion Miejskiego Ośrodka Sportu i Rekreacji w Mielcu\, Mielec
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20230303-stal-mielec-piast-gliwice-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20230303
 DTEND;VALUE=DATE:20230304
 SUMMARY:STAL MIELEC | Ekstraklasa | J23 | 🏟️ | Piast Gliwice 🇵🇱
@@ -1966,7 +2181,7 @@ DESCRIPTION:Fillimi: 18:00 (Europe/Madrid) · Ekstraklasa\nStadiumi: Stadio
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20230303-stal-mielec-piast-gliwice@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20230303T170000Z
 DTEND:20230303T184500Z
 SUMMARY:Stal Mielec 0-2 Piast Gliwice
@@ -1975,7 +2190,7 @@ LOCATION:Stadion Miejskiego Ośrodka Sportu i Rekreacji w Mielcu\, Mielec
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20230312-legia-warsaw-stal-mielec-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20230312
 DTEND;VALUE=DATE:20230313
 SUMMARY:STAL MIELEC | Ekstraklasa | J24 | ✈️ | Legia Warsaw 🇵🇱
@@ -1984,7 +2199,7 @@ DESCRIPTION:Fillimi: 17:30 (Europe/Madrid) · Ekstraklasa\nStadiumi: Stadio
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20230312-legia-warsaw-stal-mielec@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20230312T163000Z
 DTEND:20230312T181500Z
 SUMMARY:Legia Warsaw 2-0 Stal Mielec
@@ -1994,7 +2209,7 @@ LOCATION:Stadion Miejski Legii Warszawa im. Marszałka Józefa Piłsudskieg
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20230318-slask-wroc-aw-stal-mielec-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20230318
 DTEND;VALUE=DATE:20230319
 SUMMARY:STAL MIELEC | Ekstraklasa | J25 | ✈️ | Śląsk Wrocław 🇵
@@ -2004,7 +2219,7 @@ DESCRIPTION:Fillimi: 12:30 (Europe/Madrid) · Ekstraklasa\nStadiumi: Tarczy
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20230318-slask-wroc-aw-stal-mielec@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20230318T113000Z
 DTEND:20230318T131500Z
 SUMMARY:Śląsk Wrocław 1-1 Stal Mielec
@@ -2013,7 +2228,7 @@ LOCATION:Tarczyński Arena\, Wrocław
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20230403-stal-mielec-jagiellonia-bia-ystok-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20230403
 DTEND;VALUE=DATE:20230404
 SUMMARY:STAL MIELEC | Ekstraklasa | J26 | 🏟️ | Jagiellonia Białystok 
@@ -2023,7 +2238,7 @@ DESCRIPTION:Fillimi: 19:00 (Europe/Madrid) · Ekstraklasa\nStadiumi: Stadio
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20230403-stal-mielec-jagiellonia-bia-ystok@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20230403T170000Z
 DTEND:20230403T184500Z
 SUMMARY:Stal Mielec 1-1 Jagiellonia Białystok
@@ -2032,7 +2247,7 @@ LOCATION:Stadion Miejskiego Ośrodka Sportu i Rekreacji w Mielcu\, Mielec
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20230408-widzew-odz-stal-mielec-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20230408
 DTEND;VALUE=DATE:20230409
 SUMMARY:STAL MIELEC | Ekstraklasa | J27 | ✈️ | Widzew Łódź 🇵🇱
@@ -2041,7 +2256,7 @@ DESCRIPTION:Fillimi: 15:00 (Europe/Madrid) · Ekstraklasa\nStadiumi: Stadio
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20230408-widzew-odz-stal-mielec@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20230408T130000Z
 DTEND:20230408T144500Z
 SUMMARY:Widzew Łódź 0-2 Stal Mielec
@@ -2050,7 +2265,7 @@ LOCATION:Stadion Widzewa Łódź\, Łódź
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20230417-stal-mielec-miedz-legnica-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20230417
 DTEND;VALUE=DATE:20230418
 SUMMARY:STAL MIELEC | Ekstraklasa | J28 | 🏟️ | Miedź Legnica 🇵🇱
@@ -2059,7 +2274,7 @@ DESCRIPTION:Fillimi: 19:00 (Europe/Madrid) · Ekstraklasa\nStadiumi: Stadio
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20230417-stal-mielec-miedz-legnica@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20230417T170000Z
 DTEND:20230417T184500Z
 SUMMARY:Stal Mielec 1-1 Miedź Legnica
@@ -2068,7 +2283,7 @@ LOCATION:Stadion Miejskiego Ośrodka Sportu i Rekreacji w Mielcu\, Mielec
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20230422-pogon-szczecin-stal-mielec-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20230422
 DTEND;VALUE=DATE:20230423
 SUMMARY:STAL MIELEC | Ekstraklasa | J29 | ✈️ | Pogoń Szczecin 🇵🇱
@@ -2077,7 +2292,7 @@ DESCRIPTION:Fillimi: 20:00 (Europe/Madrid) · Ekstraklasa\nStadiumi: Stadio
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20230422-pogon-szczecin-stal-mielec@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20230422T180000Z
 DTEND:20230422T194500Z
 SUMMARY:Pogoń Szczecin 4-2 Stal Mielec
@@ -2086,7 +2301,7 @@ LOCATION:Stadion Miejski im. Floriana Krygiera\, Szczecin
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20230430-stal-mielec-korona-kielce-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20230430
 DTEND;VALUE=DATE:20230501
 SUMMARY:STAL MIELEC | Ekstraklasa | J30 | 🏟️ | Korona Kielce 🇵🇱
@@ -2095,7 +2310,7 @@ DESCRIPTION:Fillimi: 15:00 (Europe/Madrid) · Ekstraklasa\nStadiumi: Stadio
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20230430-stal-mielec-korona-kielce@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20230430T130000Z
 DTEND:20230430T144500Z
 SUMMARY:Stal Mielec 2-1 Korona Kielce
@@ -2104,7 +2319,7 @@ LOCATION:Stadion Miejskiego Ośrodka Sportu i Rekreacji w Mielcu\, Mielec
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20230507-wis-a-p-ock-stal-mielec-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20230507
 DTEND;VALUE=DATE:20230508
 SUMMARY:STAL MIELEC | Ekstraklasa | J31 | ✈️ | Wisła Płock 🇵🇱
@@ -2113,7 +2328,7 @@ DESCRIPTION:Fillimi: 12:30 (Europe/Madrid) · Ekstraklasa\nStadiumi: Stadio
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20230507-wis-a-p-ock-stal-mielec@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20230507T103000Z
 DTEND:20230507T121500Z
 SUMMARY:Wisła Płock 0-0 Stal Mielec
@@ -2122,7 +2337,7 @@ LOCATION:Stadion im. Kazimierza Górskiego\, Płock
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20230514-stal-mielec-lechia-gdansk-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20230514
 DTEND;VALUE=DATE:20230515
 SUMMARY:STAL MIELEC | Ekstraklasa | J32 | 🏟️ | Lechia Gdańsk 🇵🇱
@@ -2131,7 +2346,7 @@ DESCRIPTION:Fillimi: 12:30 (Europe/Madrid) · Ekstraklasa\nStadiumi: Stadio
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20230514-stal-mielec-lechia-gdansk@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20230514T103000Z
 DTEND:20230514T121500Z
 SUMMARY:Stal Mielec 0-0 Lechia Gdańsk
@@ -2140,7 +2355,7 @@ LOCATION:Stadion Miejskiego Ośrodka Sportu i Rekreacji w Mielcu\, Mielec
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20230519-zag-ebie-lubin-stal-mielec-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20230519
 DTEND;VALUE=DATE:20230520
 SUMMARY:STAL MIELEC | Ekstraklasa | J33 | ✈️ | Zagłębie Lubin 🇵
@@ -2150,7 +2365,7 @@ DESCRIPTION:Fillimi: 18:00 (Europe/Madrid) · Ekstraklasa\nStadiumi: Stadio
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20230519-zag-ebie-lubin-stal-mielec@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20230519T160000Z
 DTEND:20230519T174500Z
 SUMMARY:Zagłębie Lubin 2-0 Stal Mielec
@@ -2159,7 +2374,7 @@ LOCATION:Stadion Zagłębia Lubin\, Lubin
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20230527-stal-mielec-warta-poznan-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20230527
 DTEND;VALUE=DATE:20230528
 SUMMARY:STAL MIELEC | Ekstraklasa | J34 | 🏟️ | Warta Poznań 🇵🇱
@@ -2168,7 +2383,7 @@ DESCRIPTION:Fillimi: 17:30 (Europe/Madrid) · Ekstraklasa\nStadiumi: Stadio
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20230527-stal-mielec-warta-poznan@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20230527T153000Z
 DTEND:20230527T171500Z
 SUMMARY:Stal Mielec 1-0 Warta Poznań
@@ -2177,7 +2392,7 @@ LOCATION:Stadion Miejskiego Ośrodka Sportu i Rekreacji w Mielcu\, Mielec
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20230722-stal-mielec-cracovia-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20230722
 DTEND;VALUE=DATE:20230723
 SUMMARY:STAL MIELEC | Ekstraklasa | J1 | 🏟️ | Cracovia 🇵🇱
@@ -2186,7 +2401,7 @@ DESCRIPTION:Fillimi: 15:00 (Europe/Madrid) · Ekstraklasa\nStadiumi: Stadio
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20230722-stal-mielec-cracovia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20230722T130000Z
 DTEND:20230722T144500Z
 SUMMARY:Stal Mielec 2-2 Cracovia
@@ -2195,7 +2410,7 @@ LOCATION:Stadion Miejskiego Ośrodka Sportu i Rekreacji w Mielcu\, Mielec
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20230730-stal-mielec-piast-gliwice-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20230730
 DTEND;VALUE=DATE:20230731
 SUMMARY:STAL MIELEC | Ekstraklasa | J2 | 🏟️ | Piast Gliwice 🇵🇱
@@ -2204,7 +2419,7 @@ DESCRIPTION:Fillimi: 15:00 (Europe/Madrid) · Ekstraklasa\nStadiumi: Stadio
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20230730-stal-mielec-piast-gliwice@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20230730T130000Z
 DTEND:20230730T144500Z
 SUMMARY:Stal Mielec 0-0 Piast Gliwice
@@ -2213,7 +2428,7 @@ LOCATION:Stadion Miejskiego Ośrodka Sportu i Rekreacji w Mielcu\, Mielec
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20230807-puszcza-niepo-omice-stal-mielec-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20230807
 DTEND;VALUE=DATE:20230808
 SUMMARY:STAL MIELEC | Ekstraklasa | J3 | ✈️ | Puszcza Niepołomice 🇵
@@ -2223,7 +2438,7 @@ DESCRIPTION:Fillimi: 19:00 (Europe/Madrid) · Ekstraklasa\nStadiumi: Stadio
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20230807-puszcza-niepo-omice-stal-mielec@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20230807T170000Z
 DTEND:20230807T184500Z
 SUMMARY:Puszcza Niepołomice 1-0 Stal Mielec
@@ -2232,7 +2447,7 @@ LOCATION:Stadion Cracovii im. Józefa Piłsudskiego\, Kraków
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20230812-stal-mielec-slask-wroc-aw-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20230812
 DTEND;VALUE=DATE:20230813
 SUMMARY:STAL MIELEC | Ekstraklasa | J4 | 🏟️ | Śląsk Wrocław 🇵
@@ -2242,7 +2457,7 @@ DESCRIPTION:Fillimi: 15:00 (Europe/Madrid) · Ekstraklasa\nStadiumi: Stadio
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20230812-stal-mielec-slask-wroc-aw@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20230812T130000Z
 DTEND:20230812T144500Z
 SUMMARY:Stal Mielec 3-1 Śląsk Wrocław
@@ -2251,7 +2466,7 @@ LOCATION:Stadion Miejskiego Ośrodka Sportu i Rekreacji w Mielcu\, Mielec
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20230819-rakow-czestochowa-stal-mielec-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20230819
 DTEND;VALUE=DATE:20230820
 SUMMARY:STAL MIELEC | Ekstraklasa | J5 | ✈️ | Raków Częstochowa 🇵
@@ -2261,7 +2476,7 @@ DESCRIPTION:Fillimi: 17:30 (Europe/Madrid) · Ekstraklasa\nStadiumi: Miejsk
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20230819-rakow-czestochowa-stal-mielec@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20230819T153000Z
 DTEND:20230819T171500Z
 SUMMARY:Raków Częstochowa 2-0 Stal Mielec
@@ -2270,7 +2485,7 @@ LOCATION:Miejski Stadion Piłkarski Raków w Częstochowie\, Częstochowa
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20230825-stal-mielec-radomiak-radom-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20230825
 DTEND;VALUE=DATE:20230826
 SUMMARY:STAL MIELEC | Ekstraklasa | J6 | 🏟️ | Radomiak Radom 🇵🇱
@@ -2279,7 +2494,7 @@ DESCRIPTION:Fillimi: 18:00 (Europe/Madrid) · Ekstraklasa\nStadiumi: Stadio
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20230825-stal-mielec-radomiak-radom@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20230825T160000Z
 DTEND:20230825T174500Z
 SUMMARY:Stal Mielec 2-0 Radomiak Radom
@@ -2288,7 +2503,7 @@ LOCATION:Stadion Miejskiego Ośrodka Sportu i Rekreacji w Mielcu\, Mielec
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20230901-ruch-chorzow-stal-mielec-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20230901
 DTEND;VALUE=DATE:20230902
 SUMMARY:STAL MIELEC | Ekstraklasa | J7 | ✈️ | Ruch Chorzów 🇵🇱
@@ -2297,7 +2512,7 @@ DESCRIPTION:Fillimi: 20:30 (Europe/Madrid) · Ekstraklasa\nStadiumi: Stadio
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20230901-ruch-chorzow-stal-mielec@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20230901T183000Z
 DTEND:20230901T201500Z
 SUMMARY:Ruch Chorzów 1-1 Stal Mielec
@@ -2306,7 +2521,7 @@ LOCATION:Stadion Miejski\, Gliwice
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20230918-stal-mielec-zag-ebie-lubin-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20230918
 DTEND;VALUE=DATE:20230919
 SUMMARY:STAL MIELEC | Ekstraklasa | J8 | 🏟️ | Zagłębie Lubin 🇵
@@ -2316,7 +2531,7 @@ DESCRIPTION:Fillimi: 19:00 (Europe/Madrid) · Ekstraklasa\nStadiumi: Stadio
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20230918-stal-mielec-zag-ebie-lubin@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20230918T170000Z
 DTEND:20230918T184500Z
 SUMMARY:Stal Mielec 4-2 Zagłębie Lubin
@@ -2325,7 +2540,7 @@ LOCATION:Stadion Miejskiego Ośrodka Sportu i Rekreacji w Mielcu\, Mielec
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20230923-lech-poznan-stal-mielec-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20230923
 DTEND;VALUE=DATE:20230924
 SUMMARY:STAL MIELEC | Ekstraklasa | J9 | ✈️ | Lech Poznań 🇵🇱
@@ -2334,7 +2549,7 @@ DESCRIPTION:Fillimi: 20:00 (Europe/Madrid) · Ekstraklasa\nStadiumi: Stadio
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20230923-lech-poznan-stal-mielec@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20230923T180000Z
 DTEND:20230923T194500Z
 SUMMARY:Lech Poznań 2-1 Stal Mielec
@@ -2343,7 +2558,7 @@ LOCATION:Stadion Poznań\, Poznań
 END:VEVENT
 BEGIN:VEVENT
 UID:pucharpolski-20230926-odra-opole-stal-mielec-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20230926
 DTEND;VALUE=DATE:20230927
 SUMMARY:STAL MIELEC | Kupa e Polonisë | Raundi i parë | ✈️ | Odra Opo
@@ -2352,7 +2567,7 @@ DESCRIPTION:Kupa e Polonisë
 END:VEVENT
 BEGIN:VEVENT
 UID:pucharpolski-20230926-odra-opole-stal-mielec@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20230926
 DTEND;VALUE=DATE:20230927
 SUMMARY:Odra Opole 1-2 Stal Mielec
@@ -2360,7 +2575,7 @@ DESCRIPTION:Kupa e Polonisë
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20230929-stal-mielec-korona-kielce-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20230929
 DTEND;VALUE=DATE:20230930
 SUMMARY:STAL MIELEC | Ekstraklasa | J10 | 🏟️ | Korona Kielce 🇵🇱
@@ -2369,7 +2584,7 @@ DESCRIPTION:Fillimi: 18:00 (Europe/Madrid) · Ekstraklasa\nStadiumi: Stadio
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20230929-stal-mielec-korona-kielce@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20230929T160000Z
 DTEND:20230929T174500Z
 SUMMARY:Stal Mielec 2-3 Korona Kielce
@@ -2378,7 +2593,7 @@ LOCATION:Stadion Miejskiego Ośrodka Sportu i Rekreacji w Mielcu\, Mielec
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20231007-widzew-odz-stal-mielec-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20231007
 DTEND;VALUE=DATE:20231008
 SUMMARY:STAL MIELEC | Ekstraklasa | J11 | ✈️ | Widzew Łódź 🇵🇱
@@ -2387,7 +2602,7 @@ DESCRIPTION:Fillimi: 15:00 (Europe/Madrid) · Ekstraklasa\nStadiumi: Stadio
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20231007-widzew-odz-stal-mielec@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20231007T130000Z
 DTEND:20231007T144500Z
 SUMMARY:Widzew Łódź 1-0 Stal Mielec
@@ -2396,7 +2611,7 @@ LOCATION:Stadion Widzewa Łódź\, Łódź
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20231023-stal-mielec-warta-poznan-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20231023
 DTEND;VALUE=DATE:20231024
 SUMMARY:STAL MIELEC | Ekstraklasa | J12 | 🏟️ | Warta Poznań 🇵🇱
@@ -2405,7 +2620,7 @@ DESCRIPTION:Fillimi: 19:00 (Europe/Madrid) · Ekstraklasa\nStadiumi: Stadio
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20231023-stal-mielec-warta-poznan@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20231023T170000Z
 DTEND:20231023T184500Z
 SUMMARY:Stal Mielec 0-1 Warta Poznań
@@ -2414,7 +2629,7 @@ LOCATION:Stadion Miejskiego Ośrodka Sportu i Rekreacji w Mielcu\, Mielec
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20231029-legia-warsaw-stal-mielec-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20231029
 DTEND;VALUE=DATE:20231030
 SUMMARY:STAL MIELEC | Ekstraklasa | J13 | ✈️ | Legia Warsaw 🇵🇱
@@ -2423,7 +2638,7 @@ DESCRIPTION:Fillimi: 15:00 (Europe/Madrid) · Ekstraklasa\nStadiumi: Stadio
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20231029-legia-warsaw-stal-mielec@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20231029T140000Z
 DTEND:20231029T154500Z
 SUMMARY:Legia Warsaw 1-3 Stal Mielec
@@ -2433,7 +2648,7 @@ LOCATION:Stadion Miejski Legii Warszawa im. Marszałka Józefa Piłsudskieg
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20231103-jagiellonia-bia-ystok-stal-mielec-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20231103
 DTEND;VALUE=DATE:20231104
 SUMMARY:STAL MIELEC | Ekstraklasa | J14 | ✈️ | Jagiellonia Białystok 
@@ -2443,7 +2658,7 @@ DESCRIPTION:Fillimi: 20:30 (Europe/Madrid) · Ekstraklasa\nStadiumi: Stadio
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20231103-jagiellonia-bia-ystok-stal-mielec@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20231103T193000Z
 DTEND:20231103T211500Z
 SUMMARY:Jagiellonia Białystok 4-0 Stal Mielec
@@ -2452,7 +2667,7 @@ LOCATION:Stadion Miejski\, Białystok
 END:VEVENT
 BEGIN:VEVENT
 UID:pucharpolski-20231108-garbarnia-krakow-stal-mielec-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20231108
 DTEND;VALUE=DATE:20231109
 SUMMARY:STAL MIELEC | Kupa e Polonisë | 1/16 e finales | ✈️ | Garbarni
@@ -2461,7 +2676,7 @@ DESCRIPTION:Kupa e Polonisë
 END:VEVENT
 BEGIN:VEVENT
 UID:pucharpolski-20231108-garbarnia-krakow-stal-mielec@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20231108
 DTEND;VALUE=DATE:20231109
 SUMMARY:Garbarnia Kraków 2-4 Stal Mielec
@@ -2469,7 +2684,7 @@ DESCRIPTION:Kupa e Polonisë\nPas kohës shtesë.
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20231112-stal-mielec-gornik-zabrze-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20231112
 DTEND;VALUE=DATE:20231113
 SUMMARY:STAL MIELEC | Ekstraklasa | J15 | 🏟️ | Górnik Zabrze 🇵🇱
@@ -2478,7 +2693,7 @@ DESCRIPTION:Fillimi: 12:30 (Europe/Madrid) · Ekstraklasa\nStadiumi: Stadio
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20231112-stal-mielec-gornik-zabrze@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20231112T113000Z
 DTEND:20231112T131500Z
 SUMMARY:Stal Mielec 2-1 Górnik Zabrze
@@ -2487,7 +2702,7 @@ LOCATION:Stadion Miejskiego Ośrodka Sportu i Rekreacji w Mielcu\, Mielec
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20231125-pogon-szczecin-stal-mielec-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20231125
 DTEND;VALUE=DATE:20231126
 SUMMARY:STAL MIELEC | Ekstraklasa | J16 | ✈️ | Pogoń Szczecin 🇵🇱
@@ -2496,7 +2711,7 @@ DESCRIPTION:Fillimi: 17:30 (Europe/Madrid) · Ekstraklasa\nStadiumi: Stadio
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20231125-pogon-szczecin-stal-mielec@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20231125T163000Z
 DTEND:20231125T181500Z
 SUMMARY:Pogoń Szczecin 2-3 Stal Mielec
@@ -2505,7 +2720,7 @@ LOCATION:Stadion Miejski im. Floriana Krygiera\, Szczecin
 END:VEVENT
 BEGIN:VEVENT
 UID:pucharpolski-20231206-stal-mielec-widzew-odz-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20231206
 DTEND;VALUE=DATE:20231207
 SUMMARY:STAL MIELEC | Kupa e Polonisë | 1/8 e finales | 🏟️ | Widzew 
@@ -2514,7 +2729,7 @@ DESCRIPTION:Kupa e Polonisë
 END:VEVENT
 BEGIN:VEVENT
 UID:pucharpolski-20231206-stal-mielec-widzew-odz@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20231206
 DTEND;VALUE=DATE:20231207
 SUMMARY:Stal Mielec 1-2 Widzew Łódź
@@ -2522,7 +2737,7 @@ DESCRIPTION:Kupa e Polonisë
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20231209-cracovia-stal-mielec-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20231209
 DTEND;VALUE=DATE:20231210
 SUMMARY:STAL MIELEC | Ekstraklasa | J18 | ✈️ | Cracovia 🇵🇱
@@ -2531,7 +2746,7 @@ DESCRIPTION:Fillimi: 15:00 (Europe/Madrid) · Ekstraklasa\nStadiumi: Stadio
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20231209-cracovia-stal-mielec@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20231209T140000Z
 DTEND:20231209T154500Z
 SUMMARY:Cracovia 2-2 Stal Mielec
@@ -2540,7 +2755,7 @@ LOCATION:Stadion Cracovii im. Józefa Piłsudskiego\, Kraków
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20231218-piast-gliwice-stal-mielec-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20231218
 DTEND;VALUE=DATE:20231219
 SUMMARY:STAL MIELEC | Ekstraklasa | J19 | ✈️ | Piast Gliwice 🇵🇱
@@ -2549,7 +2764,7 @@ DESCRIPTION:Fillimi: 19:00 (Europe/Madrid) · Ekstraklasa\nStadiumi: Stadio
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20231218-piast-gliwice-stal-mielec@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20231218T180000Z
 DTEND:20231218T194500Z
 SUMMARY:Piast Gliwice 3-0 Stal Mielec
@@ -2558,7 +2773,7 @@ LOCATION:Stadion Miejski\, Gliwice
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20240209-stal-mielec-puszcza-niepo-omice-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20240209
 DTEND;VALUE=DATE:20240210
 SUMMARY:STAL MIELEC | Ekstraklasa | J20 | 🏟️ | Puszcza Niepołomice 
@@ -2568,7 +2783,7 @@ DESCRIPTION:Fillimi: 18:00 (Europe/Madrid) · Ekstraklasa\nStadiumi: Stadio
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20240209-stal-mielec-puszcza-niepo-omice@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20240209T170000Z
 DTEND:20240209T184500Z
 SUMMARY:Stal Mielec 2-1 Puszcza Niepołomice
@@ -2577,7 +2792,7 @@ LOCATION:Stadion Miejskiego Ośrodka Sportu i Rekreacji w Mielcu\, Mielec
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20240216-slask-wroc-aw-stal-mielec-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20240216
 DTEND;VALUE=DATE:20240217
 SUMMARY:STAL MIELEC | Ekstraklasa | J21 | ✈️ | Śląsk Wrocław 🇵
@@ -2587,7 +2802,7 @@ DESCRIPTION:Fillimi: 20:30 (Europe/Madrid) · Ekstraklasa\nStadiumi: Tarczy
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20240216-slask-wroc-aw-stal-mielec@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20240216T193000Z
 DTEND:20240216T211500Z
 SUMMARY:Śląsk Wrocław 0-1 Stal Mielec
@@ -2596,7 +2811,7 @@ LOCATION:Tarczyński Arena\, Wrocław
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20240224-stal-mielec-rakow-czestochowa-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20240224
 DTEND;VALUE=DATE:20240225
 SUMMARY:STAL MIELEC | Ekstraklasa | J22 | 🏟️ | Raków Częstochowa 
@@ -2606,7 +2821,7 @@ DESCRIPTION:Fillimi: 20:00 (Europe/Madrid) · Ekstraklasa\nStadiumi: Stadio
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20240224-stal-mielec-rakow-czestochowa@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20240224T190000Z
 DTEND:20240224T204500Z
 SUMMARY:Stal Mielec 0-0 Raków Częstochowa
@@ -2615,7 +2830,7 @@ LOCATION:Stadion Miejskiego Ośrodka Sportu i Rekreacji w Mielcu\, Mielec
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20240228-stal-mielec-ks-odz-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20240228
 DTEND;VALUE=DATE:20240229
 SUMMARY:STAL MIELEC | Ekstraklasa | J17 | 🏟️ | ŁKS Łódź 🇵🇱
@@ -2624,7 +2839,7 @@ DESCRIPTION:Fillimi: 18:30 (Europe/Madrid) · Ekstraklasa\nStadiumi: Stadio
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20240228-stal-mielec-ks-odz@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20240228T173000Z
 DTEND:20240228T191500Z
 SUMMARY:Stal Mielec 1-0 ŁKS Łódź
@@ -2633,7 +2848,7 @@ LOCATION:Stadion Miejskiego Ośrodka Sportu i Rekreacji w Mielcu\, Mielec
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20240304-radomiak-radom-stal-mielec-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20240304
 DTEND;VALUE=DATE:20240305
 SUMMARY:STAL MIELEC | Ekstraklasa | J23 | ✈️ | Radomiak Radom 🇵🇱
@@ -2642,7 +2857,7 @@ DESCRIPTION:Fillimi: 19:00 (Europe/Madrid) · Ekstraklasa\nStadiumi: Stadio
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20240304-radomiak-radom-stal-mielec@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20240304T180000Z
 DTEND:20240304T194500Z
 SUMMARY:Radomiak Radom 2-1 Stal Mielec
@@ -2651,7 +2866,7 @@ LOCATION:Stadion im. Braci Czachorów\, Radom
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20240310-stal-mielec-ruch-chorzow-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20240310
 DTEND;VALUE=DATE:20240311
 SUMMARY:STAL MIELEC | Ekstraklasa | J24 | 🏟️ | Ruch Chorzów 🇵🇱
@@ -2660,7 +2875,7 @@ DESCRIPTION:Fillimi: 12:30 (Europe/Madrid) · Ekstraklasa\nStadiumi: Stadio
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20240310-stal-mielec-ruch-chorzow@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20240310T113000Z
 DTEND:20240310T131500Z
 SUMMARY:Stal Mielec 3-1 Ruch Chorzów
@@ -2669,7 +2884,7 @@ LOCATION:Stadion Miejskiego Ośrodka Sportu i Rekreacji w Mielcu\, Mielec
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20240315-zag-ebie-lubin-stal-mielec-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20240315
 DTEND;VALUE=DATE:20240316
 SUMMARY:STAL MIELEC | Ekstraklasa | J25 | ✈️ | Zagłębie Lubin 🇵
@@ -2679,7 +2894,7 @@ DESCRIPTION:Fillimi: 18:00 (Europe/Madrid) · Ekstraklasa\nStadiumi: Stadio
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20240315-zag-ebie-lubin-stal-mielec@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20240315T170000Z
 DTEND:20240315T184500Z
 SUMMARY:Zagłębie Lubin 0-0 Stal Mielec
@@ -2688,7 +2903,7 @@ LOCATION:Stadion Zagłębia Lubin\, Lubin
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20240401-stal-mielec-lech-poznan-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20240401
 DTEND;VALUE=DATE:20240402
 SUMMARY:STAL MIELEC | Ekstraklasa | J26 | 🏟️ | Lech Poznań 🇵🇱
@@ -2697,7 +2912,7 @@ DESCRIPTION:Fillimi: 15:00 (Europe/Madrid) · Ekstraklasa\nStadiumi: Stadio
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20240401-stal-mielec-lech-poznan@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20240401T130000Z
 DTEND:20240401T144500Z
 SUMMARY:Stal Mielec 0-0 Lech Poznań
@@ -2706,7 +2921,7 @@ LOCATION:Stadion Miejskiego Ośrodka Sportu i Rekreacji w Mielcu\, Mielec
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20240406-korona-kielce-stal-mielec-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20240406
 DTEND;VALUE=DATE:20240407
 SUMMARY:STAL MIELEC | Ekstraklasa | J27 | ✈️ | Korona Kielce 🇵🇱
@@ -2715,7 +2930,7 @@ DESCRIPTION:Fillimi: 15:00 (Europe/Madrid) · Ekstraklasa\nStadiumi: Suzuki
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20240406-korona-kielce-stal-mielec@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20240406T130000Z
 DTEND:20240406T144500Z
 SUMMARY:Korona Kielce 1-0 Stal Mielec
@@ -2724,7 +2939,7 @@ LOCATION:Suzuki Arena\, Kielce
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20240413-stal-mielec-widzew-odz-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20240413
 DTEND;VALUE=DATE:20240414
 SUMMARY:STAL MIELEC | Ekstraklasa | J28 | 🏟️ | Widzew Łódź 🇵🇱
@@ -2733,7 +2948,7 @@ DESCRIPTION:Fillimi: 15:00 (Europe/Madrid) · Ekstraklasa\nStadiumi: Stadio
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20240413-stal-mielec-widzew-odz@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20240413T130000Z
 DTEND:20240413T144500Z
 SUMMARY:Stal Mielec 0-0 Widzew Łódź
@@ -2742,7 +2957,7 @@ LOCATION:Stadion Miejskiego Ośrodka Sportu i Rekreacji w Mielcu\, Mielec
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20240422-warta-poznan-stal-mielec-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20240422
 DTEND;VALUE=DATE:20240423
 SUMMARY:STAL MIELEC | Ekstraklasa | J29 | ✈️ | Warta Poznań 🇵🇱
@@ -2751,7 +2966,7 @@ DESCRIPTION:Fillimi: 19:00 (Europe/Madrid) · Ekstraklasa\nStadiumi: Stadio
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20240422-warta-poznan-stal-mielec@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20240422T170000Z
 DTEND:20240422T184500Z
 SUMMARY:Warta Poznań 5-2 Stal Mielec
@@ -2760,7 +2975,7 @@ LOCATION:Stadion Dyskobolii Grodzisk Wielkopolski\, Grodzisk Wielkopolski
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20240428-stal-mielec-legia-warsaw-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20240428
 DTEND;VALUE=DATE:20240429
 SUMMARY:STAL MIELEC | Ekstraklasa | J30 | 🏟️ | Legia Warsaw 🇵🇱
@@ -2769,7 +2984,7 @@ DESCRIPTION:Fillimi: 15:00 (Europe/Madrid) · Ekstraklasa\nStadiumi: Stadio
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20240428-stal-mielec-legia-warsaw@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20240428T130000Z
 DTEND:20240428T144500Z
 SUMMARY:Stal Mielec 1-3 Legia Warsaw
@@ -2778,7 +2993,7 @@ LOCATION:Stadion Miejskiego Ośrodka Sportu i Rekreacji w Mielcu\, Mielec
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20240504-stal-mielec-jagiellonia-bia-ystok-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20240504
 DTEND;VALUE=DATE:20240505
 SUMMARY:STAL MIELEC | Ekstraklasa | J31 | 🏟️ | Jagiellonia Białystok 
@@ -2788,7 +3003,7 @@ DESCRIPTION:Fillimi: 20:00 (Europe/Madrid) · Ekstraklasa\nStadiumi: Stadio
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20240504-stal-mielec-jagiellonia-bia-ystok@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20240504T180000Z
 DTEND:20240504T194500Z
 SUMMARY:Stal Mielec 3-2 Jagiellonia Białystok
@@ -2797,7 +3012,7 @@ LOCATION:Stadion Miejskiego Ośrodka Sportu i Rekreacji w Mielcu\, Mielec
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20240511-gornik-zabrze-stal-mielec-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20240511
 DTEND;VALUE=DATE:20240512
 SUMMARY:STAL MIELEC | Ekstraklasa | J32 | ✈️ | Górnik Zabrze 🇵🇱
@@ -2806,7 +3021,7 @@ DESCRIPTION:Fillimi: 15:00 (Europe/Madrid) · Ekstraklasa\nStadiumi: Stadio
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20240511-gornik-zabrze-stal-mielec@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20240511T130000Z
 DTEND:20240511T144500Z
 SUMMARY:Górnik Zabrze 1-1 Stal Mielec
@@ -2815,7 +3030,7 @@ LOCATION:Stadion im. Ernesta Pohla\, Zabrze
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20240517-stal-mielec-pogon-szczecin-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20240517
 DTEND;VALUE=DATE:20240518
 SUMMARY:STAL MIELEC | Ekstraklasa | J33 | 🏟️ | Pogoń Szczecin 🇵
@@ -2825,7 +3040,7 @@ DESCRIPTION:Fillimi: 17:30 (Europe/Madrid) · Ekstraklasa\nStadiumi: Stadio
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20240517-stal-mielec-pogon-szczecin@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20240517T153000Z
 DTEND:20240517T171500Z
 SUMMARY:Stal Mielec 0-0 Pogoń Szczecin
@@ -2834,7 +3049,7 @@ LOCATION:Stadion Miejskiego Ośrodka Sportu i Rekreacji w Mielcu\, Mielec
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20240525-ks-odz-stal-mielec-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20240525
 DTEND;VALUE=DATE:20240526
 SUMMARY:STAL MIELEC | Ekstraklasa | J34 | ✈️ | ŁKS Łódź 🇵🇱
@@ -2843,7 +3058,7 @@ DESCRIPTION:Fillimi: 17:30 (Europe/Madrid) · Ekstraklasa\nStadiumi: Stadio
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20240525-ks-odz-stal-mielec@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20240525T153000Z
 DTEND:20240525T171500Z
 SUMMARY:ŁKS Łódź 3-2 Stal Mielec
@@ -2852,7 +3067,7 @@ LOCATION:Stadion Miejski w Łodzi\, Łódź
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20240722-stal-mielec-widzew-odz-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20240722
 DTEND;VALUE=DATE:20240723
 SUMMARY:STAL MIELEC | Ekstraklasa | J1 | 🏟️ | Widzew Łódź 🇵🇱
@@ -2861,7 +3076,7 @@ DESCRIPTION:Fillimi: 19:00 (Europe/Madrid) · Ekstraklasa\nStadiumi: Stadio
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20240722-stal-mielec-widzew-odz@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20240722T170000Z
 DTEND:20240722T184500Z
 SUMMARY:Stal Mielec 1-1 Widzew Łódź
@@ -2870,7 +3085,7 @@ LOCATION:Stadion Miejskiego Ośrodka Sportu i Rekreacji w Mielcu\, Mielec
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20240727-stal-mielec-gks-katowice-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20240727
 DTEND;VALUE=DATE:20240728
 SUMMARY:STAL MIELEC | Ekstraklasa | J2 | 🏟️ | GKS Katowice 🇵🇱
@@ -2879,7 +3094,7 @@ DESCRIPTION:Fillimi: 14:45 (Europe/Madrid) · Ekstraklasa\nStadiumi: Stadio
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20240727-stal-mielec-gks-katowice@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20240727T124500Z
 DTEND:20240727T143000Z
 SUMMARY:Stal Mielec 0-1 GKS Katowice
@@ -2888,7 +3103,7 @@ LOCATION:Stadion Miejskiego Ośrodka Sportu i Rekreacji w Mielcu\, Mielec
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20240803-jagiellonia-bia-ystok-stal-mielec-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20240803
 DTEND;VALUE=DATE:20240804
 SUMMARY:STAL MIELEC | Ekstraklasa | J3 | ✈️ | Jagiellonia Białystok 
@@ -2898,7 +3113,7 @@ DESCRIPTION:Fillimi: 17:30 (Europe/Madrid) · Ekstraklasa\nStadiumi: Stadio
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20240803-jagiellonia-bia-ystok-stal-mielec@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20240803T153000Z
 DTEND:20240803T171500Z
 SUMMARY:Jagiellonia Białystok 2-0 Stal Mielec
@@ -2907,7 +3122,7 @@ LOCATION:Stadion Miejski\, Białystok
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20240810-pogon-szczecin-stal-mielec-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20240810
 DTEND;VALUE=DATE:20240811
 SUMMARY:STAL MIELEC | Ekstraklasa | J4 | ✈️ | Pogoń Szczecin 🇵🇱
@@ -2916,7 +3131,7 @@ DESCRIPTION:Fillimi: 20:15 (Europe/Madrid) · Ekstraklasa\nStadiumi: Stadio
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20240810-pogon-szczecin-stal-mielec@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20240810T181500Z
 DTEND:20240810T200000Z
 SUMMARY:Pogoń Szczecin 1-0 Stal Mielec
@@ -2925,7 +3140,7 @@ LOCATION:Stadion Miejski im. Floriana Krygiera\, Szczecin
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20240819-stal-mielec-piast-gliwice-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20240819
 DTEND;VALUE=DATE:20240820
 SUMMARY:STAL MIELEC | Ekstraklasa | J5 | 🏟️ | Piast Gliwice 🇵🇱
@@ -2934,7 +3149,7 @@ DESCRIPTION:Fillimi: 19:00 (Europe/Madrid) · Ekstraklasa\nStadiumi: Stadio
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20240819-stal-mielec-piast-gliwice@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20240819T170000Z
 DTEND:20240819T184500Z
 SUMMARY:Stal Mielec 2-0 Piast Gliwice
@@ -2943,7 +3158,7 @@ LOCATION:Stadion Miejskiego Ośrodka Sportu i Rekreacji w Mielcu\, Mielec
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20240826-korona-kielce-stal-mielec-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20240826
 DTEND;VALUE=DATE:20240827
 SUMMARY:STAL MIELEC | Ekstraklasa | J6 | ✈️ | Korona Kielce 🇵🇱
@@ -2952,7 +3167,7 @@ DESCRIPTION:Fillimi: 19:00 (Europe/Madrid) · Ekstraklasa\nStadiumi: Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20240826-korona-kielce-stal-mielec@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20240826T170000Z
 DTEND:20240826T184500Z
 SUMMARY:Korona Kielce 2-1 Stal Mielec
@@ -2961,7 +3176,7 @@ LOCATION:Arena Kielce\, Kielce
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20240830-stal-mielec-lech-poznan-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20240830
 DTEND;VALUE=DATE:20240831
 SUMMARY:STAL MIELEC | Ekstraklasa | J7 | 🏟️ | Lech Poznań 🇵🇱
@@ -2970,7 +3185,7 @@ DESCRIPTION:Fillimi: 20:30 (Europe/Madrid) · Ekstraklasa\nStadiumi: Stadio
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20240830-stal-mielec-lech-poznan@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20240830T183000Z
 DTEND:20240830T201500Z
 SUMMARY:Stal Mielec 0-2 Lech Poznań
@@ -2979,7 +3194,7 @@ LOCATION:Stadion Miejskiego Ośrodka Sportu i Rekreacji w Mielcu\, Mielec
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20240922-stal-mielec-motor-lublin-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20240922
 DTEND;VALUE=DATE:20240923
 SUMMARY:STAL MIELEC | Ekstraklasa | J9 | 🏟️ | Motor Lublin 🇵🇱
@@ -2988,7 +3203,7 @@ DESCRIPTION:Fillimi: 12:15 (Europe/Madrid) · Ekstraklasa\nStadiumi: Stadio
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20240922-stal-mielec-motor-lublin@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20240922T101500Z
 DTEND:20240922T120000Z
 SUMMARY:Stal Mielec 1-0 Motor Lublin
@@ -2997,7 +3212,7 @@ LOCATION:Stadion Miejskiego Ośrodka Sportu i Rekreacji w Mielcu\, Mielec
 END:VEVENT
 BEGIN:VEVENT
 UID:pucharpolski-20240925-korona-kielce-stal-mielec-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20240925
 DTEND;VALUE=DATE:20240926
 SUMMARY:STAL MIELEC | Kupa e Polonisë | Raundi i parë | ✈️ | Korona K
@@ -3007,7 +3222,7 @@ DESCRIPTION:Fillimi: 17:30 (Europe/Madrid) · Kupa e Polonisë\nStadiumi: E
 END:VEVENT
 BEGIN:VEVENT
 UID:pucharpolski-20240925-korona-kielce-stal-mielec@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20240925T153000Z
 DTEND:20240925T171500Z
 SUMMARY:Korona Kielce 1-1 Stal Mielec
@@ -3016,7 +3231,7 @@ LOCATION:Exbud Arena\, Kielce
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20240930-cracovia-stal-mielec-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20240930
 DTEND;VALUE=DATE:20241001
 SUMMARY:STAL MIELEC | Ekstraklasa | J10 | ✈️ | Cracovia 🇵🇱
@@ -3025,7 +3240,7 @@ DESCRIPTION:Fillimi: 19:00 (Europe/Madrid) · Ekstraklasa\nStadiumi: Stadio
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20240930-cracovia-stal-mielec@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20240930T170000Z
 DTEND:20240930T184500Z
 SUMMARY:Cracovia 1-1 Stal Mielec
@@ -3034,7 +3249,7 @@ LOCATION:Stadion Cracovii im. Józefa Piłsudskiego\, Kraków
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20241005-stal-mielec-lechia-gdansk-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20241005
 DTEND;VALUE=DATE:20241006
 SUMMARY:STAL MIELEC | Ekstraklasa | J11 | 🏟️ | Lechia Gdańsk 🇵🇱
@@ -3043,7 +3258,7 @@ DESCRIPTION:Fillimi: 12:15 (Europe/Madrid) · Ekstraklasa\nStadiumi: Stadio
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20241005-stal-mielec-lechia-gdansk@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20241005T101500Z
 DTEND:20241005T120000Z
 SUMMARY:Stal Mielec 2-1 Lechia Gdańsk
@@ -3052,7 +3267,7 @@ LOCATION:Stadion Miejskiego Ośrodka Sportu i Rekreacji w Mielcu\, Mielec
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20241020-gornik-zabrze-stal-mielec-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20241020
 DTEND;VALUE=DATE:20241021
 SUMMARY:STAL MIELEC | Ekstraklasa | J12 | ✈️ | Górnik Zabrze 🇵🇱
@@ -3061,7 +3276,7 @@ DESCRIPTION:Fillimi: 14:45 (Europe/Madrid) · Ekstraklasa\nStadiumi: Stadio
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20241020-gornik-zabrze-stal-mielec@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20241020T124500Z
 DTEND:20241020T143000Z
 SUMMARY:Górnik Zabrze 3-1 Stal Mielec
@@ -3070,7 +3285,7 @@ LOCATION:Stadion im. Ernesta Pohla\, Zabrze
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20241023-slask-wroc-aw-stal-mielec-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20241023
 DTEND;VALUE=DATE:20241024
 SUMMARY:STAL MIELEC | Ekstraklasa | J8 | ✈️ | Śląsk Wrocław 🇵🇱
@@ -3079,7 +3294,7 @@ DESCRIPTION:Fillimi: 18:30 (Europe/Madrid) · Ekstraklasa\nStadiumi: Tarczy
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20241023-slask-wroc-aw-stal-mielec@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20241023T163000Z
 DTEND:20241023T181500Z
 SUMMARY:Śląsk Wrocław 2-1 Stal Mielec
@@ -3088,7 +3303,7 @@ LOCATION:Tarczyński Arena\, Wrocław
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20241027-stal-mielec-zag-ebie-lubin-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20241027
 DTEND;VALUE=DATE:20241028
 SUMMARY:STAL MIELEC | Ekstraklasa | J13 | 🏟️ | Zagłębie Lubin 🇵
@@ -3098,7 +3313,7 @@ DESCRIPTION:Fillimi: 12:15 (Europe/Madrid) · Ekstraklasa\nStadiumi: Stadio
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20241027-stal-mielec-zag-ebie-lubin@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20241027T111500Z
 DTEND:20241027T130000Z
 SUMMARY:Stal Mielec 2-2 Zagłębie Lubin
@@ -3107,7 +3322,7 @@ LOCATION:Stadion Miejskiego Ośrodka Sportu i Rekreacji w Mielcu\, Mielec
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20241102-rakow-czestochowa-stal-mielec-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20241102
 DTEND;VALUE=DATE:20241103
 SUMMARY:STAL MIELEC | Ekstraklasa | J14 | ✈️ | Raków Częstochowa 🇵
@@ -3117,7 +3332,7 @@ DESCRIPTION:Fillimi: 14:45 (Europe/Madrid) · Ekstraklasa\nStadiumi: Miejsk
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20241102-rakow-czestochowa-stal-mielec@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20241102T134500Z
 DTEND:20241102T153000Z
 SUMMARY:Raków Częstochowa 1-0 Stal Mielec
@@ -3126,7 +3341,7 @@ LOCATION:Miejski Stadion Piłkarski Raków w Częstochowie\, Częstochowa
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20241110-stal-mielec-puszcza-niepo-omice-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20241110
 DTEND;VALUE=DATE:20241111
 SUMMARY:STAL MIELEC | Ekstraklasa | J15 | 🏟️ | Puszcza Niepołomice 
@@ -3136,7 +3351,7 @@ DESCRIPTION:Fillimi: 12:15 (Europe/Madrid) · Ekstraklasa\nStadiumi: Stadio
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20241110-stal-mielec-puszcza-niepo-omice@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20241110T111500Z
 DTEND:20241110T130000Z
 SUMMARY:Stal Mielec 2-0 Puszcza Niepołomice
@@ -3145,7 +3360,7 @@ LOCATION:Stadion Miejskiego Ośrodka Sportu i Rekreacji w Mielcu\, Mielec
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20241124-radomiak-radom-stal-mielec-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20241124
 DTEND;VALUE=DATE:20241125
 SUMMARY:STAL MIELEC | Ekstraklasa | J16 | ✈️ | Radomiak Radom 🇵🇱
@@ -3154,7 +3369,7 @@ DESCRIPTION:Fillimi: 12:15 (Europe/Madrid) · Ekstraklasa\nStadiumi: Stadio
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20241124-radomiak-radom-stal-mielec@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20241124T111500Z
 DTEND:20241124T130000Z
 SUMMARY:Radomiak Radom 1-2 Stal Mielec
@@ -3163,7 +3378,7 @@ LOCATION:Stadion im. Braci Czachorów\, Radom
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20241201-stal-mielec-legia-warsaw-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20241201
 DTEND;VALUE=DATE:20241202
 SUMMARY:STAL MIELEC | Ekstraklasa | J17 | 🏟️ | Legia Warsaw 🇵🇱
@@ -3172,7 +3387,7 @@ DESCRIPTION:Fillimi: 17:30 (Europe/Madrid) · Ekstraklasa\nStadiumi: Stadio
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20241201-stal-mielec-legia-warsaw@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20241201T163000Z
 DTEND:20241201T181500Z
 SUMMARY:Stal Mielec 2-2 Legia Warsaw
@@ -3181,7 +3396,7 @@ LOCATION:Stadion Miejskiego Ośrodka Sportu i Rekreacji w Mielcu\, Mielec
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20241207-widzew-odz-stal-mielec-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20241207
 DTEND;VALUE=DATE:20241208
 SUMMARY:STAL MIELEC | Ekstraklasa | J18 | ✈️ | Widzew Łódź 🇵🇱
@@ -3190,7 +3405,7 @@ DESCRIPTION:Fillimi: 17:30 (Europe/Madrid) · Ekstraklasa\nStadiumi: Stadio
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20241207-widzew-odz-stal-mielec@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20241207T163000Z
 DTEND:20241207T181500Z
 SUMMARY:Widzew Łódź 2-1 Stal Mielec
@@ -3199,7 +3414,7 @@ LOCATION:Stadion Widzewa Łódź\, Łódź
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20250131-gks-katowice-stal-mielec-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20250131
 DTEND;VALUE=DATE:20250201
 SUMMARY:STAL MIELEC | Ekstraklasa | J19 | ✈️ | GKS Katowice 🇵🇱
@@ -3208,7 +3423,7 @@ DESCRIPTION:Fillimi: 18:00 (Europe/Madrid) · Ekstraklasa\nStadiumi: Stadio
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20250131-gks-katowice-stal-mielec@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20250131T170000Z
 DTEND:20250131T184500Z
 SUMMARY:GKS Katowice 1-0 Stal Mielec
@@ -3217,7 +3432,7 @@ LOCATION:Stadion GKS Katowice\, Katowice
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20250207-stal-mielec-jagiellonia-bia-ystok-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20250207
 DTEND;VALUE=DATE:20250208
 SUMMARY:STAL MIELEC | Ekstraklasa | J20 | 🏟️ | Jagiellonia Białystok 
@@ -3227,7 +3442,7 @@ DESCRIPTION:Fillimi: 18:00 (Europe/Madrid) · Ekstraklasa\nStadiumi: Stadio
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20250207-stal-mielec-jagiellonia-bia-ystok@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20250207T170000Z
 DTEND:20250207T184500Z
 SUMMARY:Stal Mielec 2-1 Jagiellonia Białystok
@@ -3236,7 +3451,7 @@ LOCATION:Stadion Miejskiego Ośrodka Sportu i Rekreacji w Mielcu\, Mielec
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20250216-stal-mielec-pogon-szczecin-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20250216
 DTEND;VALUE=DATE:20250217
 SUMMARY:STAL MIELEC | Ekstraklasa | J21 | 🏟️ | Pogoń Szczecin 🇵
@@ -3246,7 +3461,7 @@ DESCRIPTION:Fillimi: 12:15 (Europe/Madrid) · Ekstraklasa\nStadiumi: Stadio
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20250216-stal-mielec-pogon-szczecin@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20250216T111500Z
 DTEND:20250216T130000Z
 SUMMARY:Stal Mielec 1-2 Pogoń Szczecin
@@ -3255,7 +3470,7 @@ LOCATION:Stadion Miejskiego Ośrodka Sportu i Rekreacji w Mielcu\, Mielec
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20250221-piast-gliwice-stal-mielec-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20250221
 DTEND;VALUE=DATE:20250222
 SUMMARY:STAL MIELEC | Ekstraklasa | J22 | ✈️ | Piast Gliwice 🇵🇱
@@ -3264,7 +3479,7 @@ DESCRIPTION:Fillimi: 18:00 (Europe/Madrid) · Ekstraklasa\nStadiumi: Stadio
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20250221-piast-gliwice-stal-mielec@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20250221T170000Z
 DTEND:20250221T184500Z
 SUMMARY:Piast Gliwice 2-2 Stal Mielec
@@ -3273,7 +3488,7 @@ LOCATION:Stadion Miejski\, Gliwice
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20250301-stal-mielec-korona-kielce-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20250301
 DTEND;VALUE=DATE:20250302
 SUMMARY:STAL MIELEC | Ekstraklasa | J23 | 🏟️ | Korona Kielce 🇵🇱
@@ -3282,7 +3497,7 @@ DESCRIPTION:Fillimi: 14:45 (Europe/Madrid) · Ekstraklasa\nStadiumi: Stadio
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20250301-stal-mielec-korona-kielce@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20250301T134500Z
 DTEND:20250301T153000Z
 SUMMARY:Stal Mielec 0-1 Korona Kielce
@@ -3291,7 +3506,7 @@ LOCATION:Stadion Miejskiego Ośrodka Sportu i Rekreacji w Mielcu\, Mielec
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20250308-lech-poznan-stal-mielec-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20250308
 DTEND;VALUE=DATE:20250309
 SUMMARY:STAL MIELEC | Ekstraklasa | J24 | ✈️ | Lech Poznań 🇵🇱
@@ -3300,7 +3515,7 @@ DESCRIPTION:Fillimi: 20:15 (Europe/Madrid) · Ekstraklasa\nStadiumi: Stadio
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20250308-lech-poznan-stal-mielec@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20250308T191500Z
 DTEND:20250308T210000Z
 SUMMARY:Lech Poznań 3-1 Stal Mielec
@@ -3309,7 +3524,7 @@ LOCATION:Stadion Poznań\, Poznań
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20250315-stal-mielec-slask-wroc-aw-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20250315
 DTEND;VALUE=DATE:20250316
 SUMMARY:STAL MIELEC | Ekstraklasa | J25 | 🏟️ | Śląsk Wrocław 🇵
@@ -3319,7 +3534,7 @@ DESCRIPTION:Fillimi: 14:45 (Europe/Madrid) · Ekstraklasa\nStadiumi: Stadio
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20250315-stal-mielec-slask-wroc-aw@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20250315T134500Z
 DTEND:20250315T153000Z
 SUMMARY:Stal Mielec 1-4 Śląsk Wrocław
@@ -3328,7 +3543,7 @@ LOCATION:Stadion Miejskiego Ośrodka Sportu i Rekreacji w Mielcu\, Mielec
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20250330-motor-lublin-stal-mielec-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20250330
 DTEND;VALUE=DATE:20250331
 SUMMARY:STAL MIELEC | Ekstraklasa | J26 | ✈️ | Motor Lublin 🇵🇱
@@ -3337,7 +3552,7 @@ DESCRIPTION:Fillimi: 14:45 (Europe/Madrid) · Ekstraklasa\nStadiumi: Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20250330-motor-lublin-stal-mielec@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20250330T124500Z
 DTEND:20250330T143000Z
 SUMMARY:Motor Lublin 4-1 Stal Mielec
@@ -3346,7 +3561,7 @@ LOCATION:Arena Lublin\, Lublin
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20250404-stal-mielec-cracovia-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20250404
 DTEND;VALUE=DATE:20250405
 SUMMARY:STAL MIELEC | Ekstraklasa | J27 | 🏟️ | Cracovia 🇵🇱
@@ -3355,7 +3570,7 @@ DESCRIPTION:Fillimi: 18:00 (Europe/Madrid) · Ekstraklasa\nStadiumi: Stadio
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20250404-stal-mielec-cracovia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20250404T160000Z
 DTEND:20250404T174500Z
 SUMMARY:Stal Mielec 1-1 Cracovia
@@ -3364,7 +3579,7 @@ LOCATION:Stadion Miejskiego Ośrodka Sportu i Rekreacji w Mielcu\, Mielec
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20250414-lechia-gdansk-stal-mielec-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20250414
 DTEND;VALUE=DATE:20250415
 SUMMARY:STAL MIELEC | Ekstraklasa | J28 | ✈️ | Lechia Gdańsk 🇵🇱
@@ -3373,7 +3588,7 @@ DESCRIPTION:Fillimi: 19:00 (Europe/Madrid) · Ekstraklasa\nStadiumi: Polsat
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20250414-lechia-gdansk-stal-mielec@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20250414T170000Z
 DTEND:20250414T184500Z
 SUMMARY:Lechia Gdańsk 3-2 Stal Mielec
@@ -3382,7 +3597,7 @@ LOCATION:Polsat Plus Arena Gdańsk\, Gdańsk
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20250422-stal-mielec-gornik-zabrze-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20250422
 DTEND;VALUE=DATE:20250423
 SUMMARY:STAL MIELEC | Ekstraklasa | J29 | 🏟️ | Górnik Zabrze 🇵🇱
@@ -3391,7 +3606,7 @@ DESCRIPTION:Fillimi: 19:00 (Europe/Madrid) · Ekstraklasa\nStadiumi: Stadio
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20250422-stal-mielec-gornik-zabrze@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20250422T170000Z
 DTEND:20250422T184500Z
 SUMMARY:Stal Mielec 0-0 Górnik Zabrze
@@ -3400,7 +3615,7 @@ LOCATION:Stadion Miejskiego Ośrodka Sportu i Rekreacji w Mielcu\, Mielec
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20250428-zag-ebie-lubin-stal-mielec-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20250428
 DTEND;VALUE=DATE:20250429
 SUMMARY:STAL MIELEC | Ekstraklasa | J30 | ✈️ | Zagłębie Lubin 🇵
@@ -3410,7 +3625,7 @@ DESCRIPTION:Fillimi: 19:00 (Europe/Madrid) · Ekstraklasa\nStadiumi: Stadio
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20250428-zag-ebie-lubin-stal-mielec@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20250428T170000Z
 DTEND:20250428T184500Z
 SUMMARY:Zagłębie Lubin 2-2 Stal Mielec
@@ -3419,7 +3634,7 @@ LOCATION:Stadion Zagłębia Lubin\, Lubin
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20250503-stal-mielec-rakow-czestochowa-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20250503
 DTEND;VALUE=DATE:20250504
 SUMMARY:STAL MIELEC | Ekstraklasa | J31 | 🏟️ | Raków Częstochowa 
@@ -3429,7 +3644,7 @@ DESCRIPTION:Fillimi: 14:45 (Europe/Madrid) · Ekstraklasa\nStadiumi: Stadio
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20250503-stal-mielec-rakow-czestochowa@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20250503T124500Z
 DTEND:20250503T143000Z
 SUMMARY:Stal Mielec 0-2 Raków Częstochowa
@@ -3438,7 +3653,7 @@ LOCATION:Stadion Miejskiego Ośrodka Sportu i Rekreacji w Mielcu\, Mielec
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20250512-puszcza-niepo-omice-stal-mielec-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20250512
 DTEND;VALUE=DATE:20250513
 SUMMARY:STAL MIELEC | Ekstraklasa | J32 | ✈️ | Puszcza Niepołomice 
@@ -3448,7 +3663,7 @@ DESCRIPTION:Fillimi: 19:00 (Europe/Madrid) · Ekstraklasa\nStadiumi: Stadio
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20250512-puszcza-niepo-omice-stal-mielec@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20250512T170000Z
 DTEND:20250512T184500Z
 SUMMARY:Puszcza Niepołomice 2-3 Stal Mielec
@@ -3457,7 +3672,7 @@ LOCATION:Stadion Cracovii im. Józefa Piłsudskiego\, Kraków
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20250516-stal-mielec-radomiak-radom-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20250516
 DTEND;VALUE=DATE:20250517
 SUMMARY:STAL MIELEC | Ekstraklasa | J33 | 🏟️ | Radomiak Radom 🇵🇱
@@ -3466,7 +3681,7 @@ DESCRIPTION:Fillimi: 18:00 (Europe/Madrid) · Ekstraklasa\nStadiumi: Stadio
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20250516-stal-mielec-radomiak-radom@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20250516T160000Z
 DTEND:20250516T174500Z
 SUMMARY:Stal Mielec 2-2 Radomiak Radom
@@ -3475,7 +3690,7 @@ LOCATION:Stadion Miejskiego Ośrodka Sportu i Rekreacji w Mielcu\, Mielec
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20250524-legia-warsaw-stal-mielec-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20250524
 DTEND;VALUE=DATE:20250525
 SUMMARY:STAL MIELEC | Ekstraklasa | J34 | ✈️ | Legia Warsaw 🇵🇱
@@ -3484,7 +3699,7 @@ DESCRIPTION:Fillimi: 17:30 (Europe/Madrid) · Ekstraklasa\nStadiumi: Stadio
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20250524-legia-warsaw-stal-mielec@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20250524T153000Z
 DTEND:20250524T171500Z
 SUMMARY:Legia Warsaw 2-2 Stal Mielec
@@ -3494,7 +3709,7 @@ LOCATION:Stadion Miejski Legii Warszawa im. Marszałka Józefa Piłsudskieg
 END:VEVENT
 BEGIN:VEVENT
 UID:pucharpolski-20260902-gornik-eczna-stal-mielec-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260902
 DTEND;VALUE=DATE:20260903
 SUMMARY:STAL MIELEC | Kupa e Polonisë | Raundi i parë | ✈️ | Górnik 
@@ -3504,7 +3719,7 @@ DESCRIPTION:Fillimi: 17:00 (Europe/Madrid) · Kupa e Polonisë\nStadiumi: S
 END:VEVENT
 BEGIN:VEVENT
 UID:pucharpolski-20260902-gornik-eczna-stal-mielec@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261217T075950Z
 DTSTART:20260902T150000Z
 DTEND:20260902T164500Z
 SUMMARY:Górnik Łęczna 3-3 Stal Mielec

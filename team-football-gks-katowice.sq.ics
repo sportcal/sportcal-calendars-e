@@ -4,12 +4,12 @@ PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:GKS Katowice · Totes les competicions
-X-WR-CALDESC:Totes les competicions: Cup Winners' Cup\, Ekstraklasa\, Fairs
-  Cup\, Polish Cup.
-X-SPORTCAL-COMBINED:cupwinnerscup,ekstraklasa,fairscup,pucharpolski
+X-WR-CALDESC:Totes les competicions: Cup Winners' Cup\, Ekstraklasa\, Europ
+ a League\, Fairs Cup\, Polish Cup.
+X-SPORTCAL-COMBINED:cupwinnerscup,ekstraklasa,europa,fairscup,pucharpolski
 BEGIN:VEVENT
 UID:fairscup-19700916-gks-katowice-fc-barcelona-dia@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19700916
 DTEND;VALUE=DATE:19700917
 SUMMARY:GKS KATOWICE | Fairs Cup | Raundi i parë | 🏟️ | FC Barcelona 
@@ -19,7 +19,7 @@ DESCRIPTION:Fillimi: 16:00 (Europe/Madrid) · Inter-Cities Fairs Cup\nStadi
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19700916-gks-katowice-fc-barcelona@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T075950Z
 DTSTART:19700916T150000Z
 DTEND:19700916T164500Z
 SUMMARY:GKS Katowice 0-1 FC Barcelona
@@ -28,7 +28,7 @@ LOCATION:Stadion Śląski\, Chorzów
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19700923-fc-barcelona-gks-katowice-dia@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19700923
 DTEND;VALUE=DATE:19700924
 SUMMARY:GKS KATOWICE | Fairs Cup | Raundi i parë | ✈️ | FC Barcelona 
@@ -38,7 +38,7 @@ DESCRIPTION:Fillimi: 21:30 (Europe/Madrid) · Inter-Cities Fairs Cup\nStadi
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19700923-fc-barcelona-gks-katowice@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T075950Z
 DTSTART:19700923T203000Z
 DTEND:19700923T221500Z
 SUMMARY:FC Barcelona 3-2 GKS Katowice
@@ -46,8 +46,189 @@ DESCRIPTION:Inter-Cities Fairs Cup
 LOCATION:Camp Nou\, Barcelona
 END:VEVENT
 BEGIN:VEVENT
+UID:europa-19870916-sportul-studentesc-gks-katowice-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19870916
+DTEND;VALUE=DATE:19870917
+SUMMARY:GKS KATOWICE | Liga e Evropës | Raundi i parë | ✈️ | Sportul 
+ Studențesc
+DESCRIPTION:Liga e Evropës e UEFA-s\nStadiumi: Stadionul Regie\, Bucharest
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19870916-sportul-studentesc-gks-katowice@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19870916
+DTEND;VALUE=DATE:19870917
+SUMMARY:Sportul Studențesc 1-0 GKS Katowice
+DESCRIPTION:Liga e Evropës e UEFA-s
+LOCATION:Stadionul Regie\, Bucharest
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19870930-gks-katowice-sportul-studentesc-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19870930
+DTEND;VALUE=DATE:19871001
+SUMMARY:GKS KATOWICE | Liga e Evropës | Raundi i parë | 🏟️ | Sportul
+  Studențesc
+DESCRIPTION:Liga e Evropës e UEFA-s\nStadiumi: Stadion Śląski\, Chorzów
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19870930-gks-katowice-sportul-studentesc@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19870930
+DTEND;VALUE=DATE:19871001
+SUMMARY:GKS Katowice 1-2 Sportul Studențesc
+DESCRIPTION:Liga e Evropës e UEFA-s
+LOCATION:Stadion Śląski\, Chorzów
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19880907-rangers-gks-katowice-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19880907
+DTEND;VALUE=DATE:19880908
+SUMMARY:GKS KATOWICE | Liga e Evropës | Raundi i parë | ✈️ | Rangers
+DESCRIPTION:Liga e Evropës e UEFA-s\nStadiumi: Ibrox Park\, Glasgow
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19880907-rangers-gks-katowice@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19880907
+DTEND;VALUE=DATE:19880908
+SUMMARY:Rangers 1-0 GKS Katowice
+DESCRIPTION:Liga e Evropës e UEFA-s
+LOCATION:Ibrox Park\, Glasgow
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19881005-gks-katowice-rangers-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19881005
+DTEND;VALUE=DATE:19881006
+SUMMARY:GKS KATOWICE | Liga e Evropës | Raundi i parë | 🏟️ | Rangers
+DESCRIPTION:Liga e Evropës e UEFA-s\nStadiumi: Stadion GKS Katowice\, Kato
+ wice
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19881005-gks-katowice-rangers@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19881005
+DTEND;VALUE=DATE:19881006
+SUMMARY:GKS Katowice 2-4 Rangers
+DESCRIPTION:Liga e Evropës e UEFA-s
+LOCATION:Stadion GKS Katowice\, Katowice
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19890912-rops-gks-katowice-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19890912
+DTEND;VALUE=DATE:19890913
+SUMMARY:GKS KATOWICE | Liga e Evropës | Raundi i parë | ✈️ | RoPS
+DESCRIPTION:Liga e Evropës e UEFA-s\nStadiumi: Rovaniemen keskuskenttä\, 
+ Rovaniemi
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19890912-rops-gks-katowice@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19890912
+DTEND;VALUE=DATE:19890913
+SUMMARY:RoPS 1-1 GKS Katowice
+DESCRIPTION:Liga e Evropës e UEFA-s
+LOCATION:Rovaniemen keskuskenttä\, Rovaniemi
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19890926-gks-katowice-rops-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19890926
+DTEND;VALUE=DATE:19890927
+SUMMARY:GKS KATOWICE | Liga e Evropës | Raundi i parë | 🏟️ | RoPS
+DESCRIPTION:Liga e Evropës e UEFA-s\nStadiumi: Stadion GKS Katowice\, Kato
+ wice
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19890926-gks-katowice-rops@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19890926
+DTEND;VALUE=DATE:19890927
+SUMMARY:GKS Katowice 0-1 RoPS
+DESCRIPTION:Liga e Evropës e UEFA-s
+LOCATION:Stadion GKS Katowice\, Katowice
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19900919-gks-katowice-tps-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19900919
+DTEND;VALUE=DATE:19900920
+SUMMARY:GKS KATOWICE | Liga e Evropës | Raundi i parë | 🏟️ | TPS
+DESCRIPTION:Fillimi: 17:30 (Europe/Madrid) · Liga e Evropës e UEFA-s\nSta
+ diumi: Stadion GKS Katowice\, Katowice
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19900919-gks-katowice-tps@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19900919T153000Z
+DTEND:19900919T171500Z
+SUMMARY:GKS Katowice 3-0 TPS
+DESCRIPTION:Liga e Evropës e UEFA-s
+LOCATION:Stadion GKS Katowice\, Katowice
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19901003-tps-gks-katowice-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19901003
+DTEND;VALUE=DATE:19901004
+SUMMARY:GKS KATOWICE | Liga e Evropës | Raundi i parë | ✈️ | TPS
+DESCRIPTION:Fillimi: 17:00 (Europe/Madrid) · Liga e Evropës e UEFA-s\nSta
+ diumi: Kupittaan jalkapallostadion\, Turku
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19901003-tps-gks-katowice@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19901003T160000Z
+DTEND:19901003T174500Z
+SUMMARY:TPS 0-1 GKS Katowice
+DESCRIPTION:Liga e Evropës e UEFA-s
+LOCATION:Kupittaan jalkapallostadion\, Turku
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19901024-gks-katowice-bayer-leverkusen-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19901024
+DTEND;VALUE=DATE:19901025
+SUMMARY:GKS KATOWICE | Liga e Evropës | Raundi i dytë | 🏟️ | Bayer L
+ everkusen 🇩🇪
+DESCRIPTION:Fillimi: 16:30 (Europe/Madrid) · Liga e Evropës e UEFA-s\nSta
+ diumi: Stadion GKS Katowice\, Katowice
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19901024-gks-katowice-bayer-leverkusen@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19901024T153000Z
+DTEND:19901024T171500Z
+SUMMARY:GKS Katowice 1-2 Bayer Leverkusen
+DESCRIPTION:Liga e Evropës e UEFA-s
+LOCATION:Stadion GKS Katowice\, Katowice
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19901107-bayer-leverkusen-gks-katowice-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19901107
+DTEND;VALUE=DATE:19901108
+SUMMARY:GKS KATOWICE | Liga e Evropës | Raundi i dytë | ✈️ | Bayer Le
+ verkusen 🇩🇪
+DESCRIPTION:Fillimi: 20:15 (Europe/Madrid) · Liga e Evropës e UEFA-s\nSta
+ diumi: Ulrich-Haberland-Stadion\, Leverkusen
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19901107-bayer-leverkusen-gks-katowice@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19901107T191500Z
+DTEND:19901107T210000Z
+SUMMARY:Bayer Leverkusen 4-0 GKS Katowice
+DESCRIPTION:Liga e Evropës e UEFA-s
+LOCATION:Ulrich-Haberland-Stadion\, Leverkusen
+END:VEVENT
+BEGIN:VEVENT
 UID:cupwinnerscup-19910918-gks-katowice-motherwell-dia@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19910918
 DTEND;VALUE=DATE:19910919
 SUMMARY:GKS KATOWICE | Cup Winners' Cup | Raundi i parë | 🏟️ | Mother
@@ -57,7 +238,7 @@ DESCRIPTION:European Cup Winners' Cup\nStadiumi: Stadion GKS Katowice\, Cho
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19910918-gks-katowice-motherwell@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19910918
 DTEND;VALUE=DATE:19910919
 SUMMARY:GKS Katowice 2-0 Motherwell
@@ -66,7 +247,7 @@ LOCATION:Stadion GKS Katowice\, Chorzów
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19911002-motherwell-gks-katowice-dia@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19911002
 DTEND;VALUE=DATE:19911003
 SUMMARY:GKS KATOWICE | Cup Winners' Cup | Raundi i parë | ✈️ | Motherw
@@ -75,7 +256,7 @@ DESCRIPTION:European Cup Winners' Cup\nStadiumi: Fir Park\, Motherwell
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19911002-motherwell-gks-katowice@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19911002
 DTEND;VALUE=DATE:19911003
 SUMMARY:Motherwell 3-1 GKS Katowice
@@ -84,7 +265,7 @@ LOCATION:Fir Park\, Motherwell
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19911023-gks-katowice-club-brugge-kv-dia@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19911023
 DTEND;VALUE=DATE:19911024
 SUMMARY:GKS KATOWICE | Cup Winners' Cup | Raundi i dytë | 🏟️ | Club B
@@ -94,7 +275,7 @@ DESCRIPTION:European Cup Winners' Cup\nStadiumi: Stadion GKS Katowice\, Cho
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19911023-gks-katowice-club-brugge-kv@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19911023
 DTEND;VALUE=DATE:19911024
 SUMMARY:GKS Katowice 0-1 Club Brugge KV
@@ -103,7 +284,7 @@ LOCATION:Stadion GKS Katowice\, Chorzów
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19911106-club-brugge-kv-gks-katowice-dia@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19911106
 DTEND;VALUE=DATE:19911107
 SUMMARY:GKS KATOWICE | Cup Winners' Cup | Raundi i dytë | ✈️ | Club Br
@@ -112,7 +293,7 @@ DESCRIPTION:European Cup Winners' Cup\nStadiumi: Olympiastadion\, Bruges
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19911106-club-brugge-kv-gks-katowice@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19911106
 DTEND;VALUE=DATE:19911107
 SUMMARY:Club Brugge KV 3-0 GKS Katowice
@@ -120,8 +301,46 @@ DESCRIPTION:European Cup Winners' Cup
 LOCATION:Olympiastadion\, Bruges
 END:VEVENT
 BEGIN:VEVENT
+UID:europa-19920916-gks-katowice-galatasaray-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19920916
+DTEND;VALUE=DATE:19920917
+SUMMARY:GKS KATOWICE | Liga e Evropës | Raundi i parë | 🏟️ | Galatas
+ aray 🇹🇷
+DESCRIPTION:Fillimi: 20:00 (Europe/Madrid) · Liga e Evropës e UEFA-s\nSta
+ diumi: Stadion GKS Katowice\, Chorzów
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19920916-gks-katowice-galatasaray@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19920916T180000Z
+DTEND:19920916T194500Z
+SUMMARY:GKS Katowice 0-0 Galatasaray
+DESCRIPTION:Liga e Evropës e UEFA-s
+LOCATION:Stadion GKS Katowice\, Chorzów
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19920929-galatasaray-gks-katowice-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19920929
+DTEND;VALUE=DATE:19920930
+SUMMARY:GKS KATOWICE | Liga e Evropës | Raundi i parë | ✈️ | Galatasa
+ ray 🇹🇷
+DESCRIPTION:Fillimi: 12:00 (Europe/Madrid) · Liga e Evropës e UEFA-s\nSta
+ diumi: Ali Sami Yen Stadium\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19920929-galatasaray-gks-katowice@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19920929T110000Z
+DTEND:19920929T124500Z
+SUMMARY:Galatasaray 2-1 GKS Katowice
+DESCRIPTION:Liga e Evropës e UEFA-s
+LOCATION:Ali Sami Yen Stadium\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
 UID:cupwinnerscup-19930915-benfica-gks-katowice-dia@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19930915
 DTEND;VALUE=DATE:19930916
 SUMMARY:GKS KATOWICE | Cup Winners' Cup | Raundi i parë | ✈️ | Benfica
@@ -131,7 +350,7 @@ DESCRIPTION:Fillimi: 19:00 (Europe/Madrid) · European Cup Winners' Cup\nSt
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19930915-benfica-gks-katowice@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART:19930915T170000Z
 DTEND:19930915T184500Z
 SUMMARY:Benfica 1-0 GKS Katowice
@@ -140,7 +359,7 @@ LOCATION:Estádio da Luz\, Lisbon
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19930929-gks-katowice-benfica-dia@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19930929
 DTEND;VALUE=DATE:19930930
 SUMMARY:GKS KATOWICE | Cup Winners' Cup | Raundi i parë | 🏟️ | Benfic
@@ -150,7 +369,7 @@ DESCRIPTION:Fillimi: 18:45 (Europe/Madrid) · European Cup Winners' Cup\nSt
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19930929-gks-katowice-benfica@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART:19930929T174500Z
 DTEND:19930929T193000Z
 SUMMARY:GKS Katowice 1-1 Benfica
@@ -158,8 +377,159 @@ DESCRIPTION:European Cup Winners' Cup
 LOCATION:Stadion GKS Katowice\, Chorzów
 END:VEVENT
 BEGIN:VEVENT
+UID:europa-19940809-inter-cardiff-gks-katowice-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19940809
+DTEND;VALUE=DATE:19940810
+SUMMARY:GKS KATOWICE | Liga e Evropës | Raundi paraprak | ✈️ | Inter C
+ ardiff
+DESCRIPTION:Fillimi: 20:30 (Europe/Madrid) · Liga e Evropës e UEFA-s\nSta
+ diumi: Penydarren Park\, Merthyr Tydfil
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19940809-inter-cardiff-gks-katowice@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19940809T183000Z
+DTEND:19940809T201500Z
+SUMMARY:Inter Cardiff 0-2 GKS Katowice
+DESCRIPTION:Liga e Evropës e UEFA-s
+LOCATION:Penydarren Park\, Merthyr Tydfil
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19940823-gks-katowice-inter-cardiff-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19940823
+DTEND;VALUE=DATE:19940824
+SUMMARY:GKS KATOWICE | Liga e Evropës | Raundi paraprak | 🏟️ | Inter 
+ Cardiff
+DESCRIPTION:Fillimi: 18:30 (Europe/Madrid) · Liga e Evropës e UEFA-s\nSta
+ diumi: Stadion GKS Katowice\, Chorzów
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19940823-gks-katowice-inter-cardiff@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19940823T163000Z
+DTEND:19940823T181500Z
+SUMMARY:GKS Katowice 6-0 Inter Cardiff
+DESCRIPTION:Liga e Evropës e UEFA-s
+LOCATION:Stadion GKS Katowice\, Chorzów
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19940913-gks-katowice-aris-thessaloniki-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19940913
+DTEND;VALUE=DATE:19940914
+SUMMARY:GKS KATOWICE | Liga e Evropës | Raundi i parë | 🏟️ | Aris Th
+ essaloniki
+DESCRIPTION:Fillimi: 18:30 (Europe/Madrid) · Liga e Evropës e UEFA-s\nSta
+ diumi: Stadion GKS Katowice\, Chorzów
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19940913-gks-katowice-aris-thessaloniki@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19940913T163000Z
+DTEND:19940913T181500Z
+SUMMARY:GKS Katowice 1-0 Aris Thessaloniki
+DESCRIPTION:Liga e Evropës e UEFA-s
+LOCATION:Stadion GKS Katowice\, Chorzów
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19940927-aris-thessaloniki-gks-katowice-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19940927
+DTEND;VALUE=DATE:19940928
+SUMMARY:GKS KATOWICE | Liga e Evropës | Raundi i parë | ✈️ | Aris The
+ ssaloniki
+DESCRIPTION:Fillimi: 19:00 (Europe/Madrid) · Liga e Evropës e UEFA-s\nSta
+ diumi: Charilaou Stadium\, Thessaloniki
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19940927-aris-thessaloniki-gks-katowice@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19940927T180000Z
+DTEND:19940927T194500Z
+SUMMARY:Aris Thessaloniki 1-0 GKS Katowice
+DESCRIPTION:Liga e Evropës e UEFA-s
+LOCATION:Charilaou Stadium\, Thessaloniki
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19941018-gks-katowice-bordeaux-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19941018
+DTEND;VALUE=DATE:19941019
+SUMMARY:GKS KATOWICE | Liga e Evropës | Raundi i dytë | 🏟️ | Bordeau
+ x
+DESCRIPTION:Fillimi: 16:00 (Europe/Madrid) · Liga e Evropës e UEFA-s\nSta
+ diumi: Stadion GKS Katowice\, Chorzów
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19941018-gks-katowice-bordeaux@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19941018T150000Z
+DTEND:19941018T164500Z
+SUMMARY:GKS Katowice 1-0 Bordeaux
+DESCRIPTION:Liga e Evropës e UEFA-s
+LOCATION:Stadion GKS Katowice\, Chorzów
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19941101-bordeaux-gks-katowice-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19941101
+DTEND;VALUE=DATE:19941102
+SUMMARY:GKS KATOWICE | Liga e Evropës | Raundi i dytë | ✈️ | Bordeaux
+DESCRIPTION:Fillimi: 20:00 (Europe/Madrid) · Liga e Evropës e UEFA-s\nSta
+ diumi: Stade du Parc Lescure\, Bordeaux
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19941101-bordeaux-gks-katowice@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19941101T190000Z
+DTEND:19941101T204500Z
+SUMMARY:Bordeaux 1-1 GKS Katowice
+DESCRIPTION:Liga e Evropës e UEFA-s
+LOCATION:Stade du Parc Lescure\, Bordeaux
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19941122-gks-katowice-bayer-leverkusen-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19941122
+DTEND;VALUE=DATE:19941123
+SUMMARY:GKS KATOWICE | Liga e Evropës | Raundi i tretë | 🏟️ | Bayer 
+ Leverkusen 🇩🇪
+DESCRIPTION:Fillimi: 17:45 (Europe/Madrid) · Liga e Evropës e UEFA-s\nSta
+ diumi: GKS Katowice Stadium\, Chorzów
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19941122-gks-katowice-bayer-leverkusen@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19941122T164500Z
+DTEND:19941122T183000Z
+SUMMARY:GKS Katowice 1-4 Bayer Leverkusen
+DESCRIPTION:Liga e Evropës e UEFA-s
+LOCATION:GKS Katowice Stadium\, Chorzów
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19941206-bayer-leverkusen-gks-katowice-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19941206
+DTEND;VALUE=DATE:19941207
+SUMMARY:GKS KATOWICE | Liga e Evropës | Raundi i tretë | ✈️ | Bayer L
+ everkusen 🇩🇪
+DESCRIPTION:Fillimi: 17:30 (Europe/Madrid) · Liga e Evropës e UEFA-s\nSta
+ diumi: Ulrich-Haberland-Stadion\, Leverkusen
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19941206-bayer-leverkusen-gks-katowice@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19941206T163000Z
+DTEND:19941206T181500Z
+SUMMARY:Bayer Leverkusen 4-0 GKS Katowice
+DESCRIPTION:Liga e Evropës e UEFA-s
+LOCATION:Ulrich-Haberland-Stadion\, Leverkusen
+END:VEVENT
+BEGIN:VEVENT
 UID:cupwinnerscup-19950810-gks-katowice-ararat-yerevan-dia@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19950810
 DTEND;VALUE=DATE:19950811
 SUMMARY:GKS KATOWICE | Cup Winners' Cup | Raundi kualifikues | 🏟️ | Ar
@@ -169,7 +539,7 @@ DESCRIPTION:Fillimi: 17:00 (Europe/Madrid) · European Cup Winners' Cup\nSt
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19950810-gks-katowice-ararat-yerevan@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART:19950810T150000Z
 DTEND:19950810T164500Z
 SUMMARY:GKS Katowice 2-0 Ararat Yerevan
@@ -178,7 +548,7 @@ LOCATION:GKS Katowice Stadium\, Chorzów
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19950824-ararat-yerevan-gks-katowice-dia@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19950824
 DTEND;VALUE=DATE:19950825
 SUMMARY:GKS KATOWICE | Cup Winners' Cup | Raundi kualifikues | ✈️ | Ara
@@ -188,7 +558,7 @@ DESCRIPTION:Fillimi: 19:00 (Europe/Madrid) · European Cup Winners' Cup\nSt
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19950824-ararat-yerevan-gks-katowice@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART:19950824T170000Z
 DTEND:19950824T184500Z
 SUMMARY:Ararat Yerevan 2-0 GKS Katowice
@@ -197,7 +567,7 @@ LOCATION:Hrazdan Stadium\, Yerevan
 END:VEVENT
 BEGIN:VEVENT
 UID:pucharpolski-20100825-ruch-zdzieszowice-gks-katowice-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20100825
 DTEND;VALUE=DATE:20100826
 SUMMARY:GKS KATOWICE | Kupa e Polonisë | Raundi 1 | ✈️ | Ruch Zdzieszo
@@ -206,7 +576,7 @@ DESCRIPTION:Kupa e Polonisë
 END:VEVENT
 BEGIN:VEVENT
 UID:pucharpolski-20100825-ruch-zdzieszowice-gks-katowice@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20100825
 DTEND;VALUE=DATE:20100826
 SUMMARY:Ruch Zdzieszowice 1-0 GKS Katowice
@@ -214,7 +584,7 @@ DESCRIPTION:Kupa e Polonisë
 END:VEVENT
 BEGIN:VEVENT
 UID:pucharpolski-20110816-puszcza-niepo-omice-gks-katowice-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20110816
 DTEND;VALUE=DATE:20110817
 SUMMARY:GKS KATOWICE | Kupa e Polonisë | Raundi 1 | ✈️ | Puszcza Niepo
@@ -223,7 +593,7 @@ DESCRIPTION:Kupa e Polonisë
 END:VEVENT
 BEGIN:VEVENT
 UID:pucharpolski-20110816-puszcza-niepo-omice-gks-katowice@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20110816
 DTEND;VALUE=DATE:20110817
 SUMMARY:Puszcza Niepołomice 0-0 GKS Katowice
@@ -232,7 +602,7 @@ DESCRIPTION:Kupa e Polonisë\nPuszcza Niepołomice won 4–2 on penalties.
 END:VEVENT
 BEGIN:VEVENT
 UID:pucharpolski-20120801-lubonski-ks-gks-katowice-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20120801
 DTEND;VALUE=DATE:20120802
 SUMMARY:GKS KATOWICE | Kupa e Polonisë | Raundi i parë | ✈️ | Lubońs
@@ -241,7 +611,7 @@ DESCRIPTION:Kupa e Polonisë
 END:VEVENT
 BEGIN:VEVENT
 UID:pucharpolski-20120801-lubonski-ks-gks-katowice@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20120801
 DTEND;VALUE=DATE:20120802
 SUMMARY:Luboński KS 4-2 GKS Katowice
@@ -249,7 +619,7 @@ DESCRIPTION:Kupa e Polonisë
 END:VEVENT
 BEGIN:VEVENT
 UID:pucharpolski-20130724-wigry-suwa-ki-gks-katowice-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20130724
 DTEND;VALUE=DATE:20130725
 SUMMARY:GKS KATOWICE | Kupa e Polonisë | Raundi i parë | ✈️ | Wigry S
@@ -258,7 +628,7 @@ DESCRIPTION:Kupa e Polonisë
 END:VEVENT
 BEGIN:VEVENT
 UID:pucharpolski-20130724-wigry-suwa-ki-gks-katowice@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20130724
 DTEND;VALUE=DATE:20130725
 SUMMARY:Wigry Suwałki 0-2 GKS Katowice
@@ -267,7 +637,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:pucharpolski-20130816-gks-katowice-podbeskidzie-bielsko-bia-a-dia@sport
  cal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20130816
 DTEND;VALUE=DATE:20130817
 SUMMARY:GKS KATOWICE | Kupa e Polonisë | 1/16 e finales | 🏟️ | Podbes
@@ -277,7 +647,7 @@ DESCRIPTION:Fillimi: 18:30 (Europe/Madrid) · Kupa e Polonisë\nStadiumi: S
 END:VEVENT
 BEGIN:VEVENT
 UID:pucharpolski-20130816-gks-katowice-podbeskidzie-bielsko-bia-a@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20130816T163000Z
 DTEND:20130816T181500Z
 SUMMARY:GKS Katowice 2-1 Podbeskidzie Bielsko-Biała
@@ -286,7 +656,7 @@ LOCATION:Stadion GKS Katowice\, Katowice
 END:VEVENT
 BEGIN:VEVENT
 UID:pucharpolski-20131016-gks-katowice-zawisza-bydgoszcz-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20131016
 DTEND;VALUE=DATE:20131017
 SUMMARY:GKS KATOWICE | Kupa e Polonisë | 1/8 e finales | 🏟️ | Zawisza
@@ -296,7 +666,7 @@ DESCRIPTION:Fillimi: 18:30 (Europe/Madrid) · Kupa e Polonisë\nStadiumi: S
 END:VEVENT
 BEGIN:VEVENT
 UID:pucharpolski-20131016-gks-katowice-zawisza-bydgoszcz@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20131016T163000Z
 DTEND:20131016T181500Z
 SUMMARY:GKS Katowice 0-1 Zawisza Bydgoszcz
@@ -305,7 +675,7 @@ LOCATION:Stadion GKS Katowice\, Katowice
 END:VEVENT
 BEGIN:VEVENT
 UID:pucharpolski-20140813-gks-katowice-chrobry-g-ogow-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20140813
 DTEND;VALUE=DATE:20140814
 SUMMARY:GKS KATOWICE | Kupa e Polonisë | Raundi i parë | 🏟️ | Chrobr
@@ -314,7 +684,7 @@ DESCRIPTION:Kupa e Polonisë
 END:VEVENT
 BEGIN:VEVENT
 UID:pucharpolski-20140813-gks-katowice-chrobry-g-ogow@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20140813
 DTEND;VALUE=DATE:20140814
 SUMMARY:GKS Katowice 1-2 Chrobry Głogów
@@ -322,7 +692,7 @@ DESCRIPTION:Kupa e Polonisë
 END:VEVENT
 BEGIN:VEVENT
 UID:pucharpolski-20150726-gks-katowice-rozwoj-katowice-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20150726
 DTEND;VALUE=DATE:20150727
 SUMMARY:GKS KATOWICE | Kupa e Polonisë | Raundi i parë | 🏟️ | Rozwó
@@ -331,7 +701,7 @@ DESCRIPTION:Kupa e Polonisë
 END:VEVENT
 BEGIN:VEVENT
 UID:pucharpolski-20150726-gks-katowice-rozwoj-katowice@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20150726
 DTEND;VALUE=DATE:20150727
 SUMMARY:GKS Katowice 2-0 Rozwój Katowice
@@ -339,7 +709,7 @@ DESCRIPTION:Kupa e Polonisë
 END:VEVENT
 BEGIN:VEVENT
 UID:pucharpolski-20150812-wigry-suwa-ki-gks-katowice-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20150812
 DTEND;VALUE=DATE:20150813
 SUMMARY:GKS KATOWICE | Kupa e Polonisë | 1/16 e finales | ✈️ | Wigry S
@@ -349,7 +719,7 @@ DESCRIPTION:Fillimi: 19:00 (Europe/Madrid) · Kupa e Polonisë\nStadiumi: S
 END:VEVENT
 BEGIN:VEVENT
 UID:pucharpolski-20150812-wigry-suwa-ki-gks-katowice@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20150812T170000Z
 DTEND:20150812T184500Z
 SUMMARY:Wigry Suwałki 0-2 GKS Katowice
@@ -358,7 +728,7 @@ LOCATION:Stadion Miejski\, Suwałki
 END:VEVENT
 BEGIN:VEVENT
 UID:pucharpolski-20150922-gks-katowice-cracovia-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20150922
 DTEND;VALUE=DATE:20150923
 SUMMARY:GKS KATOWICE | Kupa e Polonisë | 1/8 e finales | 🏟️ | Cracovi
@@ -368,7 +738,7 @@ DESCRIPTION:Fillimi: 17:45 (Europe/Madrid) · Kupa e Polonisë\nStadiumi: S
 END:VEVENT
 BEGIN:VEVENT
 UID:pucharpolski-20150922-gks-katowice-cracovia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20150922T154500Z
 DTEND:20150922T173000Z
 SUMMARY:GKS Katowice 1-3 Cracovia
@@ -377,7 +747,7 @@ LOCATION:Stadion GKS Katowice\, Katowice
 END:VEVENT
 BEGIN:VEVENT
 UID:pucharpolski-20160722-radomiak-radom-gks-katowice-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20160722
 DTEND;VALUE=DATE:20160723
 SUMMARY:GKS KATOWICE | Kupa e Polonisë | Raundi i parë | ✈️ | Radomia
@@ -387,7 +757,7 @@ DESCRIPTION:Fillimi: 18:30 (Europe/Madrid) · Kupa e Polonisë\nStadiumi: S
 END:VEVENT
 BEGIN:VEVENT
 UID:pucharpolski-20160722-radomiak-radom-gks-katowice@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20160722T163000Z
 DTEND:20160722T181500Z
 SUMMARY:Radomiak Radom 1-0 GKS Katowice
@@ -396,7 +766,7 @@ LOCATION:Stadion MOSiR\, Radom
 END:VEVENT
 BEGIN:VEVENT
 UID:pucharpolski-20170722-siarka-tarnobrzeg-gks-katowice-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20170722
 DTEND;VALUE=DATE:20170723
 SUMMARY:GKS KATOWICE | Kupa e Polonisë | Raundi i parë | ✈️ | Siarka 
@@ -406,7 +776,7 @@ DESCRIPTION:Fillimi: 17:00 (Europe/Madrid) · Kupa e Polonisë\nStadiumi: S
 END:VEVENT
 BEGIN:VEVENT
 UID:pucharpolski-20170722-siarka-tarnobrzeg-gks-katowice@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20170722T150000Z
 DTEND:20170722T164500Z
 SUMMARY:Siarka Tarnobrzeg 1-0 GKS Katowice
@@ -415,7 +785,7 @@ LOCATION:Stadion OSiR\, Tarnobrzeg
 END:VEVENT
 BEGIN:VEVENT
 UID:pucharpolski-20180926-gks-katowice-pogon-szczecin-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20180926
 DTEND;VALUE=DATE:20180927
 SUMMARY:GKS KATOWICE | Kupa e Polonisë | 1/32 e finales | 🏟️ | Pogoń
@@ -424,7 +794,7 @@ DESCRIPTION:Kupa e Polonisë
 END:VEVENT
 BEGIN:VEVENT
 UID:pucharpolski-20180926-gks-katowice-pogon-szczecin@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20180926
 DTEND;VALUE=DATE:20180927
 SUMMARY:GKS Katowice 1-1 Pogoń Szczecin
@@ -433,7 +803,7 @@ DESCRIPTION:Kupa e Polonisë\nGKS Katowice won 4–3 on penalties. After ex
 END:VEVENT
 BEGIN:VEVENT
 UID:pucharpolski-20181031-gks-katowice-jagiellonia-bia-ystok-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20181031
 DTEND;VALUE=DATE:20181101
 SUMMARY:GKS KATOWICE | Kupa e Polonisë | 1/16 e finales | 🏟️ | Jagiel
@@ -442,7 +812,7 @@ DESCRIPTION:Kupa e Polonisë
 END:VEVENT
 BEGIN:VEVENT
 UID:pucharpolski-20181031-gks-katowice-jagiellonia-bia-ystok@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20181031
 DTEND;VALUE=DATE:20181101
 SUMMARY:GKS Katowice 0-1 Jagiellonia Białystok
@@ -450,7 +820,7 @@ DESCRIPTION:Kupa e Polonisë\nPas kohës shtesë.
 END:VEVENT
 BEGIN:VEVENT
 UID:pucharpolski-20190925-gks-katowice-warta-poznan-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20190925
 DTEND;VALUE=DATE:20190926
 SUMMARY:GKS KATOWICE | Kupa e Polonisë | 1/32 e finales | 🏟️ | Warta 
@@ -459,7 +829,7 @@ DESCRIPTION:Kupa e Polonisë
 END:VEVENT
 BEGIN:VEVENT
 UID:pucharpolski-20190925-gks-katowice-warta-poznan@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20190925
 DTEND;VALUE=DATE:20190926
 SUMMARY:GKS Katowice 0-0 Warta Poznań
@@ -468,7 +838,7 @@ DESCRIPTION:Kupa e Polonisë\nGKS Katowice won 5–3 on penalties. After ex
 END:VEVENT
 BEGIN:VEVENT
 UID:pucharpolski-20191030-stal-stalowa-wola-gks-katowice-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20191030
 DTEND;VALUE=DATE:20191031
 SUMMARY:GKS KATOWICE | Kupa e Polonisë | 1/16 e finales | ✈️ | Stal St
@@ -477,7 +847,7 @@ DESCRIPTION:Kupa e Polonisë
 END:VEVENT
 BEGIN:VEVENT
 UID:pucharpolski-20191030-stal-stalowa-wola-gks-katowice@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20191030
 DTEND;VALUE=DATE:20191031
 SUMMARY:Stal Stalowa Wola 1-1 GKS Katowice
@@ -486,7 +856,7 @@ DESCRIPTION:Kupa e Polonisë\nStal Stalowa Wola won 4–3 on penalties. Aft
 END:VEVENT
 BEGIN:VEVENT
 UID:pucharpolski-20210929-olimpia-zambrow-gks-katowice-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20210929
 DTEND;VALUE=DATE:20210930
 SUMMARY:GKS KATOWICE | Kupa e Polonisë | 1/32 e finales | ✈️ | Olimpia
@@ -496,7 +866,7 @@ DESCRIPTION:Fillimi: 15:30 (Europe/Madrid) · Kupa e Polonisë\nStadiumi: S
 END:VEVENT
 BEGIN:VEVENT
 UID:pucharpolski-20210929-olimpia-zambrow-gks-katowice@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20210929T133000Z
 DTEND:20210929T151500Z
 SUMMARY:Olimpia Zambrów 0-1 GKS Katowice
@@ -506,7 +876,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:pucharpolski-20211027-gks-katowice-bruk-bet-termalica-nieciecza-dia@spo
  rtcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20211027
 DTEND;VALUE=DATE:20211028
 SUMMARY:GKS KATOWICE | Kupa e Polonisë | 1/16 e finales | 🏟️ | Bruk-B
@@ -517,7 +887,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:pucharpolski-20211027-gks-katowice-bruk-bet-termalica-nieciecza@sportca
  l
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20211027T173000Z
 DTEND:20211027T191500Z
 SUMMARY:GKS Katowice 1-2 Bruk-Bet Termalica Nieciecza
@@ -526,7 +896,7 @@ LOCATION:Stadion GKS Katowice\, Katowice
 END:VEVENT
 BEGIN:VEVENT
 UID:pucharpolski-20220831-pogon-ii-szczecin-gks-katowice-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20220831
 DTEND;VALUE=DATE:20220901
 SUMMARY:GKS KATOWICE | Kupa e Polonisë | Raundi i parë | ✈️ | Pogoń 
@@ -535,7 +905,7 @@ DESCRIPTION:Kupa e Polonisë
 END:VEVENT
 BEGIN:VEVENT
 UID:pucharpolski-20220831-pogon-ii-szczecin-gks-katowice@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20220831
 DTEND;VALUE=DATE:20220901
 SUMMARY:Pogoń II Szczecin 0-2 GKS Katowice
@@ -543,7 +913,7 @@ DESCRIPTION:Kupa e Polonisë
 END:VEVENT
 BEGIN:VEVENT
 UID:pucharpolski-20221020-gks-katowice-gornik-zabrze-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20221020
 DTEND;VALUE=DATE:20221021
 SUMMARY:GKS KATOWICE | Kupa e Polonisë | 1/16 e finales | 🏟️ | Górni
@@ -552,7 +922,7 @@ DESCRIPTION:Kupa e Polonisë
 END:VEVENT
 BEGIN:VEVENT
 UID:pucharpolski-20221020-gks-katowice-gornik-zabrze@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20221020
 DTEND;VALUE=DATE:20221021
 SUMMARY:GKS Katowice 1-2 Górnik Zabrze
@@ -560,7 +930,7 @@ DESCRIPTION:Kupa e Polonisë
 END:VEVENT
 BEGIN:VEVENT
 UID:pucharpolski-20230927-gks-katowice-gornik-zabrze-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20230927
 DTEND;VALUE=DATE:20230928
 SUMMARY:GKS KATOWICE | Kupa e Polonisë | Raundi i parë | 🏟️ | Górni
@@ -569,7 +939,7 @@ DESCRIPTION:Kupa e Polonisë
 END:VEVENT
 BEGIN:VEVENT
 UID:pucharpolski-20230927-gks-katowice-gornik-zabrze@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20230927
 DTEND;VALUE=DATE:20230928
 SUMMARY:GKS Katowice 0-4 Górnik Zabrze
@@ -577,7 +947,7 @@ DESCRIPTION:Kupa e Polonisë
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20240720-gks-katowice-radomiak-radom-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20240720
 DTEND;VALUE=DATE:20240721
 SUMMARY:GKS KATOWICE | Ekstraklasa | J1 | 🏟️ | Radomiak Radom 🇵🇱
@@ -586,7 +956,7 @@ DESCRIPTION:Fillimi: 14:45 (Europe/Madrid) · Ekstraklasa\nStadiumi: Stadio
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20240720-gks-katowice-radomiak-radom@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20240720T124500Z
 DTEND:20240720T143000Z
 SUMMARY:GKS Katowice 1-2 Radomiak Radom
@@ -595,7 +965,7 @@ LOCATION:Stadion GKS Katowice\, Katowice
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20240727-stal-mielec-gks-katowice-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20240727
 DTEND;VALUE=DATE:20240728
 SUMMARY:GKS KATOWICE | Ekstraklasa | J2 | ✈️ | Stal Mielec 🇵🇱
@@ -604,7 +974,7 @@ DESCRIPTION:Fillimi: 14:45 (Europe/Madrid) · Ekstraklasa\nStadiumi: Stadio
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20240727-stal-mielec-gks-katowice@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20240727T124500Z
 DTEND:20240727T143000Z
 SUMMARY:Stal Mielec 0-1 GKS Katowice
@@ -613,7 +983,7 @@ LOCATION:Stadion Miejskiego Ośrodka Sportu i Rekreacji w Mielcu\, Mielec
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20240803-gks-katowice-rakow-czestochowa-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20240803
 DTEND;VALUE=DATE:20240804
 SUMMARY:GKS KATOWICE | Ekstraklasa | J3 | 🏟️ | Raków Częstochowa 
@@ -623,7 +993,7 @@ DESCRIPTION:Fillimi: 14:45 (Europe/Madrid) · Ekstraklasa\nStadiumi: Stadio
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20240803-gks-katowice-rakow-czestochowa@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20240803T124500Z
 DTEND:20240803T143000Z
 SUMMARY:GKS Katowice 0-1 Raków Częstochowa
@@ -632,7 +1002,7 @@ LOCATION:Stadion GKS Katowice\, Katowice
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20240812-piast-gliwice-gks-katowice-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20240812
 DTEND;VALUE=DATE:20240813
 SUMMARY:GKS KATOWICE | Ekstraklasa | J4 | ✈️ | Piast Gliwice 🇵🇱
@@ -641,7 +1011,7 @@ DESCRIPTION:Fillimi: 19:00 (Europe/Madrid) · Ekstraklasa\nStadiumi: Stadio
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20240812-piast-gliwice-gks-katowice@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20240812T170000Z
 DTEND:20240812T184500Z
 SUMMARY:Piast Gliwice 2-2 GKS Katowice
@@ -650,7 +1020,7 @@ LOCATION:Stadion Miejski\, Gliwice
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20240816-gks-katowice-motor-lublin-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20240816
 DTEND;VALUE=DATE:20240817
 SUMMARY:GKS KATOWICE | Ekstraklasa | J5 | 🏟️ | Motor Lublin 🇵🇱
@@ -659,7 +1029,7 @@ DESCRIPTION:Fillimi: 20:30 (Europe/Madrid) · Ekstraklasa\nStadiumi: Stadio
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20240816-gks-katowice-motor-lublin@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20240816T183000Z
 DTEND:20240816T201500Z
 SUMMARY:GKS Katowice 0-0 Motor Lublin
@@ -668,7 +1038,7 @@ LOCATION:Stadion GKS Katowice\, Katowice
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20240824-gks-katowice-jagiellonia-bia-ystok-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20240824
 DTEND;VALUE=DATE:20240825
 SUMMARY:GKS KATOWICE | Ekstraklasa | J6 | 🏟️ | Jagiellonia Białystok 
@@ -678,7 +1048,7 @@ DESCRIPTION:Fillimi: 14:45 (Europe/Madrid) · Ekstraklasa\nStadiumi: Stadio
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20240824-gks-katowice-jagiellonia-bia-ystok@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20240824T124500Z
 DTEND:20240824T143000Z
 SUMMARY:GKS Katowice 3-1 Jagiellonia Białystok
@@ -687,7 +1057,7 @@ LOCATION:Stadion GKS Katowice\, Katowice
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20240831-zag-ebie-lubin-gks-katowice-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20240831
 DTEND;VALUE=DATE:20240901
 SUMMARY:GKS KATOWICE | Ekstraklasa | J7 | ✈️ | Zagłębie Lubin 🇵
@@ -697,7 +1067,7 @@ DESCRIPTION:Fillimi: 17:30 (Europe/Madrid) · Ekstraklasa\nStadiumi: Stadio
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20240831-zag-ebie-lubin-gks-katowice@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20240831T153000Z
 DTEND:20240831T171500Z
 SUMMARY:Zagłębie Lubin 1-0 GKS Katowice
@@ -706,7 +1076,7 @@ LOCATION:Stadion Zagłębia Lubin\, Lubin
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20240913-gks-katowice-widzew-odz-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20240913
 DTEND;VALUE=DATE:20240914
 SUMMARY:GKS KATOWICE | Ekstraklasa | J8 | 🏟️ | Widzew Łódź 🇵🇱
@@ -715,7 +1085,7 @@ DESCRIPTION:Fillimi: 20:30 (Europe/Madrid) · Ekstraklasa\nStadiumi: Stadio
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20240913-gks-katowice-widzew-odz@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20240913T183000Z
 DTEND:20240913T201500Z
 SUMMARY:GKS Katowice 2-2 Widzew Łódź
@@ -724,7 +1094,7 @@ LOCATION:Stadion GKS Katowice\, Katowice
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20240921-gornik-zabrze-gks-katowice-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20240921
 DTEND;VALUE=DATE:20240922
 SUMMARY:GKS KATOWICE | Ekstraklasa | J9 | ✈️ | Górnik Zabrze 🇵🇱
@@ -733,7 +1103,7 @@ DESCRIPTION:Fillimi: 20:15 (Europe/Madrid) · Ekstraklasa\nStadiumi: Stadio
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20240921-gornik-zabrze-gks-katowice@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20240921T181500Z
 DTEND:20240921T200000Z
 SUMMARY:Górnik Zabrze 3-0 GKS Katowice
@@ -743,7 +1113,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:pucharpolski-20240924-bruk-bet-termalica-nieciecza-gks-katowice-dia@spo
  rtcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20240924
 DTEND;VALUE=DATE:20240925
 SUMMARY:GKS KATOWICE | Kupa e Polonisë | Raundi i parë | ✈️ | Bruk-Be
@@ -754,7 +1124,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:pucharpolski-20240924-bruk-bet-termalica-nieciecza-gks-katowice@sportca
  l
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20240924T172200Z
 DTEND:20240924T190700Z
 SUMMARY:Bruk-Bet Termalica Nieciecza 1-2 GKS Katowice
@@ -763,7 +1133,7 @@ LOCATION:Nieciecza Stadium\, Nieciecza
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20240927-gks-katowice-pogon-szczecin-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20240927
 DTEND;VALUE=DATE:20240928
 SUMMARY:GKS KATOWICE | Ekstraklasa | J10 | 🏟️ | Pogoń Szczecin 🇵
@@ -773,7 +1143,7 @@ DESCRIPTION:Fillimi: 18:00 (Europe/Madrid) · Ekstraklasa\nStadiumi: Stadio
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20240927-gks-katowice-pogon-szczecin@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20240927T160000Z
 DTEND:20240927T174500Z
 SUMMARY:GKS Katowice 3-1 Pogoń Szczecin
@@ -782,7 +1152,7 @@ LOCATION:Stadion GKS Katowice\, Katowice
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20241004-puszcza-niepo-omice-gks-katowice-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20241004
 DTEND;VALUE=DATE:20241005
 SUMMARY:GKS KATOWICE | Ekstraklasa | J11 | ✈️ | Puszcza Niepołomice 
@@ -792,7 +1162,7 @@ DESCRIPTION:Fillimi: 18:00 (Europe/Madrid) · Ekstraklasa\nStadiumi: Stadio
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20241004-puszcza-niepo-omice-gks-katowice@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20241004T160000Z
 DTEND:20241004T174500Z
 SUMMARY:Puszcza Niepołomice 0-6 GKS Katowice
@@ -801,7 +1171,7 @@ LOCATION:Stadion Cracovii im. Józefa Piłsudskiego\, Kraków
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20241020-gks-katowice-slask-wroc-aw-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20241020
 DTEND;VALUE=DATE:20241021
 SUMMARY:GKS KATOWICE | Ekstraklasa | J12 | 🏟️ | Śląsk Wrocław 🇵
@@ -811,7 +1181,7 @@ DESCRIPTION:Fillimi: 12:15 (Europe/Madrid) · Ekstraklasa\nStadiumi: Stadio
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20241020-gks-katowice-slask-wroc-aw@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20241020T101500Z
 DTEND:20241020T120000Z
 SUMMARY:GKS Katowice 0-0 Śląsk Wrocław
@@ -820,7 +1190,7 @@ LOCATION:Stadion GKS Katowice\, Katowice
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20241027-legia-warsaw-gks-katowice-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20241027
 DTEND;VALUE=DATE:20241028
 SUMMARY:GKS KATOWICE | Ekstraklasa | J13 | ✈️ | Legia Warsaw 🇵🇱
@@ -829,7 +1199,7 @@ DESCRIPTION:Fillimi: 20:15 (Europe/Madrid) · Ekstraklasa\nStadiumi: Stadio
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20241027-legia-warsaw-gks-katowice@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20241027T191500Z
 DTEND:20241027T210000Z
 SUMMARY:Legia Warsaw 4-1 GKS Katowice
@@ -839,7 +1209,7 @@ LOCATION:Stadion Miejski Legii Warszawa im. Marszałka Józefa Piłsudskieg
 END:VEVENT
 BEGIN:VEVENT
 UID:pucharpolski-20241030-unia-skierniewice-gks-katowice-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20241030
 DTEND;VALUE=DATE:20241031
 SUMMARY:GKS KATOWICE | Kupa e Polonisë | 1/16 e finales | ✈️ | Unia Sk
@@ -849,7 +1219,7 @@ DESCRIPTION:Fillimi: 19:00 (Europe/Madrid) · Kupa e Polonisë\nStadiumi: S
 END:VEVENT
 BEGIN:VEVENT
 UID:pucharpolski-20241030-unia-skierniewice-gks-katowice@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20241030T180000Z
 DTEND:20241030T194500Z
 SUMMARY:Unia Skierniewice 2-1 GKS Katowice
@@ -858,7 +1228,7 @@ LOCATION:Stadion Miejski\, Skierniewice
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20241104-gks-katowice-korona-kielce-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20241104
 DTEND;VALUE=DATE:20241105
 SUMMARY:GKS KATOWICE | Ekstraklasa | J14 | 🏟️ | Korona Kielce 🇵🇱
@@ -867,7 +1237,7 @@ DESCRIPTION:Fillimi: 18:00 (Europe/Madrid) · Ekstraklasa\nStadiumi: Stadio
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20241104-gks-katowice-korona-kielce@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20241104T170000Z
 DTEND:20241104T184500Z
 SUMMARY:GKS Katowice 1-2 Korona Kielce
@@ -876,7 +1246,7 @@ LOCATION:Stadion GKS Katowice\, Katowice
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20241109-cracovia-gks-katowice-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20241109
 DTEND;VALUE=DATE:20241110
 SUMMARY:GKS KATOWICE | Ekstraklasa | J15 | ✈️ | Cracovia 🇵🇱
@@ -885,7 +1255,7 @@ DESCRIPTION:Fillimi: 14:45 (Europe/Madrid) · Ekstraklasa\nStadiumi: Stadio
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20241109-cracovia-gks-katowice@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20241109T134500Z
 DTEND:20241109T153000Z
 SUMMARY:Cracovia 3-4 GKS Katowice
@@ -894,7 +1264,7 @@ LOCATION:Stadion Cracovii im. Józefa Piłsudskiego\, Kraków
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20241123-lech-poznan-gks-katowice-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20241123
 DTEND;VALUE=DATE:20241124
 SUMMARY:GKS KATOWICE | Ekstraklasa | J16 | ✈️ | Lech Poznań 🇵🇱
@@ -903,7 +1273,7 @@ DESCRIPTION:Fillimi: 17:30 (Europe/Madrid) · Ekstraklasa\nStadiumi: Stadio
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20241123-lech-poznan-gks-katowice@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20241123T163000Z
 DTEND:20241123T181500Z
 SUMMARY:Lech Poznań 2-0 GKS Katowice
@@ -912,7 +1282,7 @@ LOCATION:Stadion Poznań\, Poznań
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20241130-gks-katowice-lechia-gdansk-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20241130
 DTEND;VALUE=DATE:20241201
 SUMMARY:GKS KATOWICE | Ekstraklasa | J17 | 🏟️ | Lechia Gdańsk 🇵
@@ -922,7 +1292,7 @@ DESCRIPTION:Fillimi: 17:30 (Europe/Madrid) · Ekstraklasa\nStadiumi: Stadio
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20241130-gks-katowice-lechia-gdansk@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20241130T163000Z
 DTEND:20241130T181500Z
 SUMMARY:GKS Katowice 2-0 Lechia Gdańsk
@@ -931,7 +1301,7 @@ LOCATION:Stadion GKS Katowice\, Katowice
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20241206-radomiak-radom-gks-katowice-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20241206
 DTEND;VALUE=DATE:20241207
 SUMMARY:GKS KATOWICE | Ekstraklasa | J18 | ✈️ | Radomiak Radom 🇵🇱
@@ -940,7 +1310,7 @@ DESCRIPTION:Fillimi: 18:00 (Europe/Madrid) · Ekstraklasa\nStadiumi: Stadio
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20241206-radomiak-radom-gks-katowice@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20241206T170000Z
 DTEND:20241206T184500Z
 SUMMARY:Radomiak Radom 1-1 GKS Katowice
@@ -949,7 +1319,7 @@ LOCATION:Stadion im. Braci Czachorów\, Radom
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20250131-gks-katowice-stal-mielec-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20250131
 DTEND;VALUE=DATE:20250201
 SUMMARY:GKS KATOWICE | Ekstraklasa | J19 | 🏟️ | Stal Mielec 🇵🇱
@@ -958,7 +1328,7 @@ DESCRIPTION:Fillimi: 18:00 (Europe/Madrid) · Ekstraklasa\nStadiumi: Stadio
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20250131-gks-katowice-stal-mielec@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20250131T170000Z
 DTEND:20250131T184500Z
 SUMMARY:GKS Katowice 1-0 Stal Mielec
@@ -967,7 +1337,7 @@ LOCATION:Stadion GKS Katowice\, Katowice
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20250208-rakow-czestochowa-gks-katowice-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20250208
 DTEND;VALUE=DATE:20250209
 SUMMARY:GKS KATOWICE | Ekstraklasa | J20 | ✈️ | Raków Częstochowa 
@@ -977,7 +1347,7 @@ DESCRIPTION:Fillimi: 17:30 (Europe/Madrid) · Ekstraklasa\nStadiumi: Miejsk
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20250208-rakow-czestochowa-gks-katowice@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20250208T163000Z
 DTEND:20250208T181500Z
 SUMMARY:Raków Częstochowa 1-2 GKS Katowice
@@ -986,7 +1356,7 @@ LOCATION:Miejski Stadion Piłkarski Raków w Częstochowie\, Częstochowa
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20250216-gks-katowice-piast-gliwice-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20250216
 DTEND;VALUE=DATE:20250217
 SUMMARY:GKS KATOWICE | Ekstraklasa | J21 | 🏟️ | Piast Gliwice 🇵🇱
@@ -995,7 +1365,7 @@ DESCRIPTION:Fillimi: 14:45 (Europe/Madrid) · Ekstraklasa\nStadiumi: Stadio
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20250216-gks-katowice-piast-gliwice@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20250216T134500Z
 DTEND:20250216T153000Z
 SUMMARY:GKS Katowice 0-0 Piast Gliwice
@@ -1004,7 +1374,7 @@ LOCATION:Stadion GKS Katowice\, Katowice
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20250224-motor-lublin-gks-katowice-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20250224
 DTEND;VALUE=DATE:20250225
 SUMMARY:GKS KATOWICE | Ekstraklasa | J22 | ✈️ | Motor Lublin 🇵🇱
@@ -1013,7 +1383,7 @@ DESCRIPTION:Fillimi: 19:00 (Europe/Madrid) · Ekstraklasa\nStadiumi: Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20250224-motor-lublin-gks-katowice@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20250224T180000Z
 DTEND:20250224T194500Z
 SUMMARY:Motor Lublin 3-2 GKS Katowice
@@ -1022,7 +1392,7 @@ LOCATION:Arena Lublin\, Lublin
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20250302-jagiellonia-bia-ystok-gks-katowice-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20250302
 DTEND;VALUE=DATE:20250303
 SUMMARY:GKS KATOWICE | Ekstraklasa | J23 | ✈️ | Jagiellonia Białystok 
@@ -1032,7 +1402,7 @@ DESCRIPTION:Fillimi: 17:30 (Europe/Madrid) · Ekstraklasa\nStadiumi: Stadio
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20250302-jagiellonia-bia-ystok-gks-katowice@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20250302T163000Z
 DTEND:20250302T181500Z
 SUMMARY:Jagiellonia Białystok 1-0 GKS Katowice
@@ -1041,7 +1411,7 @@ LOCATION:Stadion Miejski\, Białystok
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20250309-gks-katowice-zag-ebie-lubin-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20250309
 DTEND;VALUE=DATE:20250310
 SUMMARY:GKS KATOWICE | Ekstraklasa | J24 | 🏟️ | Zagłębie Lubin 🇵
@@ -1051,7 +1421,7 @@ DESCRIPTION:Fillimi: 12:15 (Europe/Madrid) · Ekstraklasa\nStadiumi: Stadio
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20250309-gks-katowice-zag-ebie-lubin@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20250309T111500Z
 DTEND:20250309T130000Z
 SUMMARY:GKS Katowice 1-0 Zagłębie Lubin
@@ -1060,7 +1430,7 @@ LOCATION:Stadion GKS Katowice\, Katowice
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20250315-widzew-odz-gks-katowice-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20250315
 DTEND;VALUE=DATE:20250316
 SUMMARY:GKS KATOWICE | Ekstraklasa | J25 | ✈️ | Widzew Łódź 🇵🇱
@@ -1069,7 +1439,7 @@ DESCRIPTION:Fillimi: 20:15 (Europe/Madrid) · Ekstraklasa\nStadiumi: Stadio
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20250315-widzew-odz-gks-katowice@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20250315T191500Z
 DTEND:20250315T210000Z
 SUMMARY:Widzew Łódź 1-0 GKS Katowice
@@ -1078,7 +1448,7 @@ LOCATION:Stadion Widzewa Łódź\, Łódź
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20250330-gks-katowice-gornik-zabrze-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20250330
 DTEND;VALUE=DATE:20250331
 SUMMARY:GKS KATOWICE | Ekstraklasa | J26 | 🏟️ | Górnik Zabrze 🇵
@@ -1088,7 +1458,7 @@ DESCRIPTION:Fillimi: 17:30 (Europe/Madrid) · Ekstraklasa\nStadiumi: Stadio
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20250330-gks-katowice-gornik-zabrze@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20250330T153000Z
 DTEND:20250330T171500Z
 SUMMARY:GKS Katowice 2-1 Górnik Zabrze
@@ -1097,7 +1467,7 @@ LOCATION:Stadion GKS Katowice\, Katowice
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20250406-pogon-szczecin-gks-katowice-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20250406
 DTEND;VALUE=DATE:20250407
 SUMMARY:GKS KATOWICE | Ekstraklasa | J27 | ✈️ | Pogoń Szczecin 🇵
@@ -1107,7 +1477,7 @@ DESCRIPTION:Fillimi: 17:30 (Europe/Madrid) · Ekstraklasa\nStadiumi: Stadio
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20250406-pogon-szczecin-gks-katowice@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20250406T153000Z
 DTEND:20250406T171500Z
 SUMMARY:Pogoń Szczecin 4-0 GKS Katowice
@@ -1116,7 +1486,7 @@ LOCATION:Stadion Miejski im. Floriana Krygiera\, Szczecin
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20250412-gks-katowice-puszcza-niepo-omice-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20250412
 DTEND;VALUE=DATE:20250413
 SUMMARY:GKS KATOWICE | Ekstraklasa | J28 | 🏟️ | Puszcza Niepołomice 
@@ -1126,7 +1496,7 @@ DESCRIPTION:Fillimi: 14:45 (Europe/Madrid) · Ekstraklasa\nStadiumi: Stadio
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20250412-gks-katowice-puszcza-niepo-omice@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20250412T124500Z
 DTEND:20250412T143000Z
 SUMMARY:GKS Katowice 3-1 Puszcza Niepołomice
@@ -1135,7 +1505,7 @@ LOCATION:Stadion GKS Katowice\, Katowice
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20250419-slask-wroc-aw-gks-katowice-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20250419
 DTEND;VALUE=DATE:20250420
 SUMMARY:GKS KATOWICE | Ekstraklasa | J29 | ✈️ | Śląsk Wrocław 🇵
@@ -1145,7 +1515,7 @@ DESCRIPTION:Fillimi: 14:45 (Europe/Madrid) · Ekstraklasa\nStadiumi: Tarczy
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20250419-slask-wroc-aw-gks-katowice@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20250419T124500Z
 DTEND:20250419T143000Z
 SUMMARY:Śląsk Wrocław 0-2 GKS Katowice
@@ -1154,7 +1524,7 @@ LOCATION:Tarczyński Arena\, Wrocław
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20250426-gks-katowice-legia-warsaw-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20250426
 DTEND;VALUE=DATE:20250427
 SUMMARY:GKS KATOWICE | Ekstraklasa | J30 | 🏟️ | Legia Warsaw 🇵🇱
@@ -1163,7 +1533,7 @@ DESCRIPTION:Fillimi: 20:15 (Europe/Madrid) · Ekstraklasa\nStadiumi: Stadio
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20250426-gks-katowice-legia-warsaw@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20250426T181500Z
 DTEND:20250426T200000Z
 SUMMARY:GKS Katowice 1-3 Legia Warsaw
@@ -1172,7 +1542,7 @@ LOCATION:Stadion Miejski w Katowicach\, Katowice
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20250505-korona-kielce-gks-katowice-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20250505
 DTEND;VALUE=DATE:20250506
 SUMMARY:GKS KATOWICE | Ekstraklasa | J31 | ✈️ | Korona Kielce 🇵🇱
@@ -1181,7 +1551,7 @@ DESCRIPTION:Fillimi: 19:00 (Europe/Madrid) · Ekstraklasa\nStadiumi: Exbud
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20250505-korona-kielce-gks-katowice@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20250505T170000Z
 DTEND:20250505T184500Z
 SUMMARY:Korona Kielce 2-1 GKS Katowice
@@ -1190,7 +1560,7 @@ LOCATION:Exbud Arena\, Kielce
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20250511-gks-katowice-cracovia-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20250511
 DTEND;VALUE=DATE:20250512
 SUMMARY:GKS KATOWICE | Ekstraklasa | J32 | 🏟️ | Cracovia 🇵🇱
@@ -1199,7 +1569,7 @@ DESCRIPTION:Fillimi: 14:45 (Europe/Madrid) · Ekstraklasa\nStadiumi: Stadio
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20250511-gks-katowice-cracovia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20250511T124500Z
 DTEND:20250511T143000Z
 SUMMARY:GKS Katowice 2-1 Cracovia
@@ -1208,7 +1578,7 @@ LOCATION:Stadion Miejski w Katowicach\, Katowice
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20250518-gks-katowice-lech-poznan-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20250518
 DTEND;VALUE=DATE:20250519
 SUMMARY:GKS KATOWICE | Ekstraklasa | J33 | 🏟️ | Lech Poznań 🇵🇱
@@ -1217,7 +1587,7 @@ DESCRIPTION:Fillimi: 17:30 (Europe/Madrid) · Ekstraklasa\nStadiumi: Stadio
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20250518-gks-katowice-lech-poznan@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20250518T153000Z
 DTEND:20250518T171500Z
 SUMMARY:GKS Katowice 2-2 Lech Poznań
@@ -1226,7 +1596,7 @@ LOCATION:Stadion GKS Katowice\, Katowice
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20250524-lechia-gdansk-gks-katowice-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20250524
 DTEND;VALUE=DATE:20250525
 SUMMARY:GKS KATOWICE | Ekstraklasa | J34 | ✈️ | Lechia Gdańsk 🇵🇱
@@ -1235,7 +1605,7 @@ DESCRIPTION:Fillimi: 17:30 (Europe/Madrid) · Ekstraklasa\nStadiumi: Polsat
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20250524-lechia-gdansk-gks-katowice@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20250524T153000Z
 DTEND:20250524T171500Z
 SUMMARY:Lechia Gdańsk 2-3 GKS Katowice
@@ -1244,7 +1614,7 @@ LOCATION:Polsat Plus Arena Gdańsk\, Gdańsk
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20260726-wis-a-krakow-gks-katowice-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260726
 DTEND;VALUE=DATE:20260727
 SUMMARY:GKS KATOWICE | Ekstraklasa | J1 | ✈️ | Wisła Kraków 🇵🇱
@@ -1253,7 +1623,7 @@ DESCRIPTION:Fillimi: 20:15 (Europe/Madrid) · Ekstraklasa\nStadiumi: Henryk
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20260726-wis-a-krakow-gks-katowice@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20260726T181500Z
 DTEND:20260726T200000Z
 SUMMARY:Wisła Kraków 2-1 GKS Katowice
@@ -1262,7 +1632,7 @@ LOCATION:Henryk Reyman Municipal Stadium\, Kraków
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20260802-gks-katowice-radomiak-radom-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260802
 DTEND;VALUE=DATE:20260803
 SUMMARY:GKS KATOWICE | Ekstraklasa | J2 | 🏟️ | Radomiak Radom 🇵🇱
@@ -1271,7 +1641,7 @@ DESCRIPTION:Fillimi: 20:15 (Europe/Madrid) · Ekstraklasa\nStadiumi: Stadio
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20260802-gks-katowice-radomiak-radom@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20260802T181500Z
 DTEND:20260802T200000Z
 SUMMARY:GKS Katowice 3-1 Radomiak Radom
@@ -1280,7 +1650,7 @@ LOCATION:Stadion GKS Katowice\, Chorzów
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20260816-motor-lublin-gks-katowice-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260816
 DTEND;VALUE=DATE:20260817
 SUMMARY:GKS KATOWICE | Ekstraklasa | J4 | ✈️ | Motor Lublin 🇵🇱
@@ -1289,7 +1659,7 @@ DESCRIPTION:Fillimi: 14:45 (Europe/Madrid) · Ekstraklasa\nStadiumi: Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20260816-motor-lublin-gks-katowice@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20260816T124500Z
 DTEND:20260816T143000Z
 SUMMARY:Motor Lublin 1-0 GKS Katowice
@@ -1298,7 +1668,7 @@ LOCATION:Arena Lublin\, Lublin
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20260823-gks-katowice-wis-a-p-ock-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260823
 DTEND;VALUE=DATE:20260824
 SUMMARY:GKS KATOWICE | Ekstraklasa | J5 | 🏟️ | Wisła Płock 🇵🇱
@@ -1307,7 +1677,7 @@ DESCRIPTION:Fillimi: 17:30 (Europe/Madrid) · Ekstraklasa\nStadiumi: Stadio
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20260823-gks-katowice-wis-a-p-ock@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20260823T153000Z
 DTEND:20260823T171500Z
 SUMMARY:GKS Katowice 5-0 Wisła Płock
@@ -1316,7 +1686,7 @@ LOCATION:Stadion GKS Katowice\, Chorzów
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20260830-gornik-zabrze-gks-katowice-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260830
 DTEND;VALUE=DATE:20260831
 SUMMARY:GKS KATOWICE | Ekstraklasa | J6 | ✈️ | Górnik Zabrze 🇵🇱
@@ -1325,7 +1695,7 @@ DESCRIPTION:Fillimi: 17:30 (Europe/Madrid) · Ekstraklasa\nStadiumi: Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20260830-gornik-zabrze-gks-katowice@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20260830T153000Z
 DTEND:20260830T171500Z
 SUMMARY:Górnik Zabrze 2-3 GKS Katowice
@@ -1334,7 +1704,7 @@ LOCATION:Arena Zabrze\, Zabrze
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20260904-piast-gliwice-gks-katowice-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260904
 DTEND;VALUE=DATE:20260905
 SUMMARY:GKS KATOWICE | Ekstraklasa | J7 | ✈️ | Piast Gliwice 🇵🇱
@@ -1343,7 +1713,7 @@ DESCRIPTION:Fillimi: 20:30 (Europe/Madrid) · Ekstraklasa\nStadiumi: Stadio
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20260904-piast-gliwice-gks-katowice@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20260904T183000Z
 DTEND:20260904T201500Z
 SUMMARY:Piast Gliwice 3-0 GKS Katowice
@@ -1352,7 +1722,7 @@ LOCATION:Stadion Miejski im. Piotra Wieczorka\, Gliwice
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20260912-zag-ebie-lubin-gks-katowice-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260912
 DTEND;VALUE=DATE:20260913
 SUMMARY:GKS KATOWICE | Ekstraklasa | J8 | ✈️ | Zagłębie Lubin 🇵
@@ -1362,7 +1732,7 @@ DESCRIPTION:Fillimi: 20:15 (Europe/Madrid) · Ekstraklasa\nStadiumi: Stadio
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20260912-zag-ebie-lubin-gks-katowice@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20260912T181500Z
 DTEND:20260912T200000Z
 SUMMARY:Zagłębie Lubin 2-1 GKS Katowice
@@ -1371,7 +1741,7 @@ LOCATION:Stadion Zagłębia Lubin\, Lubin
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20260919-gks-katowice-cracovia-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260919
 DTEND;VALUE=DATE:20260920
 SUMMARY:GKS KATOWICE | Ekstraklasa | J9 | 🏟️ | Cracovia 🇵🇱
@@ -1380,7 +1750,7 @@ DESCRIPTION:Fillimi: 17:30 (Europe/Madrid) · Ekstraklasa\nStadiumi: Stadio
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20260919-gks-katowice-cracovia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20260919T153000Z
 DTEND:20260919T171500Z
 SUMMARY:GKS Katowice 3-2 Cracovia
@@ -1389,7 +1759,7 @@ LOCATION:Stadion GKS Katowice\, Chorzów
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20261009-rakow-czestochowa-gks-katowice-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20261009
 DTEND;VALUE=DATE:20261010
 SUMMARY:GKS KATOWICE | Ekstraklasa | J10 | ✈️ | Raków Częstochowa 
@@ -1399,7 +1769,7 @@ DESCRIPTION:Fillimi: 20:30 (Europe/Madrid) · Ekstraklasa\nStadiumi: Stadio
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20261009-rakow-czestochowa-gks-katowice@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20261009T183000Z
 DTEND:20261009T201500Z
 SUMMARY:Raków Częstochowa 1-4 GKS Katowice
@@ -1408,7 +1778,7 @@ LOCATION:Stadion Miejski\, Częstochowa
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20261012-gks-katowice-wieczysta-krakow-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20261012
 DTEND;VALUE=DATE:20261013
 SUMMARY:GKS KATOWICE | Ekstraklasa | J3 | 🏟️ | Wieczysta Kraków 🇵
@@ -1418,7 +1788,7 @@ DESCRIPTION:Fillimi: 20:30 (Europe/Madrid) · Ekstraklasa\nStadiumi: Stadio
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20261012-gks-katowice-wieczysta-krakow@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20261012T183000Z
 DTEND:20261012T201500Z
 SUMMARY:GKS Katowice 2-1 Wieczysta Kraków
@@ -1427,7 +1797,7 @@ LOCATION:Stadion GKS Katowice\, Chorzów
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20261017-gks-katowice-pogon-szczecin-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20261017
 DTEND;VALUE=DATE:20261018
 SUMMARY:GKS KATOWICE | Ekstraklasa | J11 | 🏟️ | Pogoń Szczecin 🇵
@@ -1437,7 +1807,7 @@ DESCRIPTION:Fillimi: 17:30 (Europe/Madrid) · Ekstraklasa\nStadiumi: Stadio
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20261017-gks-katowice-pogon-szczecin@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20261017T153000Z
 DTEND:20261017T171500Z
 SUMMARY:GKS Katowice 0-1 Pogoń Szczecin
@@ -1446,7 +1816,7 @@ LOCATION:Stadion GKS Katowice\, Chorzów
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20261024-korona-kielce-gks-katowice-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20261024
 DTEND;VALUE=DATE:20261025
 SUMMARY:GKS KATOWICE | Ekstraklasa | J12 | ✈️ | Korona Kielce 🇵🇱
@@ -1455,7 +1825,7 @@ DESCRIPTION:Fillimi: 14:45 (Europe/Madrid) · Ekstraklasa\nStadiumi: Kielce
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20261024-korona-kielce-gks-katowice@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20261024T124500Z
 DTEND:20261024T143000Z
 SUMMARY:Korona Kielce 1-0 GKS Katowice
@@ -1464,7 +1834,7 @@ LOCATION:Kielce City Stadium\, Kielce
 END:VEVENT
 BEGIN:VEVENT
 UID:pucharpolski-20261027-gornik-eczna-gks-katowice-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20261027
 DTEND;VALUE=DATE:20261028
 SUMMARY:GKS KATOWICE | Kupa e Polonisë | 1/16 e finales | ✈️ | Górnik
@@ -1474,7 +1844,7 @@ DESCRIPTION:Fillimi: 12:30 (Europe/Madrid) · Kupa e Polonisë\nStadiumi: S
 END:VEVENT
 BEGIN:VEVENT
 UID:pucharpolski-20261027-gornik-eczna-gks-katowice@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20261027T113000Z
 DTEND:20261027T131500Z
 SUMMARY:Górnik Łęczna 1-0 GKS Katowice
@@ -1483,7 +1853,7 @@ LOCATION:Stadion Miejski\, Łęczna
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20261031-gks-katowice-widzew-odz-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20261031
 DTEND;VALUE=DATE:20261101
 SUMMARY:GKS KATOWICE | Ekstraklasa | J13 | 🏟️ | Widzew Łódź 🇵
@@ -1493,7 +1863,7 @@ DESCRIPTION:Fillimi: 20:15 (Europe/Madrid) · Ekstraklasa\nStadiumi: Stadio
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20261031-gks-katowice-widzew-odz@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20261031T191500Z
 DTEND:20261031T210000Z
 SUMMARY:GKS Katowice 3-2 Widzew Łódź
@@ -1502,7 +1872,7 @@ LOCATION:Stadion GKS Katowice\, Chorzów
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20261108-jagiellonia-bia-ystok-gks-katowice-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20261108
 DTEND;VALUE=DATE:20261109
 SUMMARY:GKS KATOWICE | Ekstraklasa | J14 | ✈️ | Jagiellonia Białystok 
@@ -1512,7 +1882,7 @@ DESCRIPTION:Fillimi: 14:45 (Europe/Madrid) · Ekstraklasa\nStadiumi: Biały
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20261108-jagiellonia-bia-ystok-gks-katowice@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20261108T134500Z
 DTEND:20261108T153000Z
 SUMMARY:Jagiellonia Białystok 1-0 GKS Katowice
@@ -1521,7 +1891,7 @@ LOCATION:Białystok City Stadium\, Białystok
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20261122-gks-katowice-lech-poznan-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20261122
 DTEND;VALUE=DATE:20261123
 SUMMARY:GKS KATOWICE | Ekstraklasa | J15 | 🏟️ | Lech Poznań 🇵🇱
@@ -1530,7 +1900,7 @@ DESCRIPTION:Fillimi: 14:45 (Europe/Madrid) · Ekstraklasa\nStadiumi: Stadio
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20261122-gks-katowice-lech-poznan@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20261122T134500Z
 DTEND:20261122T153000Z
 SUMMARY:GKS Katowice 0-1 Lech Poznań
@@ -1539,7 +1909,7 @@ LOCATION:Stadion GKS Katowice\, Chorzów
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20261128-slask-wroc-aw-gks-katowice-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
 SUMMARY:GKS KATOWICE | Ekstraklasa | J16 | ✈️ | Śląsk Wrocław 🇵
@@ -1549,7 +1919,7 @@ DESCRIPTION:Fillimi: 17:30 (Europe/Madrid) · Ekstraklasa\nStadiumi: Tarczy
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20261128-slask-wroc-aw-gks-katowice@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20261128T163000Z
 DTEND:20261128T181500Z
 SUMMARY:Śląsk Wrocław 0-3 GKS Katowice
@@ -1558,7 +1928,7 @@ LOCATION:Tarczyński Arena Wrocław\, Wrocław
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20261205-gks-katowice-legia-warsaw-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:GKS KATOWICE | Ekstraklasa | J17 | 🏟️ | Legia Warsaw 🇵🇱
@@ -1567,7 +1937,7 @@ DESCRIPTION:Fillimi: 20:15 (Europe/Madrid) · Ekstraklasa\nStadiumi: Stadio
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20261205-gks-katowice-legia-warsaw@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20261205T191500Z
 DTEND:20261205T210000Z
 SUMMARY:GKS Katowice 1-1 Legia Warsaw
@@ -1576,7 +1946,7 @@ LOCATION:Stadion GKS Katowice\, Chorzów
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20261213-gks-katowice-wis-a-krakow-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:GKS KATOWICE | Ekstraklasa | J18 | 🏟️ | Wisła Kraków 🇵
@@ -1586,7 +1956,7 @@ DESCRIPTION:Fillimi: 17:30 (Europe/Madrid) · Ekstraklasa\nStadiumi: Stadio
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20261213-gks-katowice-wis-a-krakow@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20261213T163000Z
 DTEND:20261213T181500Z
 SUMMARY:GKS Katowice 5-3 Wisła Kraków
@@ -1595,7 +1965,7 @@ LOCATION:Stadion GKS Katowice\, Chorzów
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270129-radomiak-radom-gks-katowice-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:GKS KATOWICE | Ekstraklasa | J19 | ✈️ | Radomiak Radom 🇵🇱
@@ -1604,7 +1974,7 @@ DESCRIPTION:Fillimi: 18:00 (Europe/Madrid) · Ekstraklasa\nStadiumi: Stadio
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270129-radomiak-radom-gks-katowice@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20270129T170000Z
 DTEND:20270129T184500Z
 SUMMARY:Radomiak Radom - GKS Katowice
@@ -1613,7 +1983,7 @@ LOCATION:Stadion Lekkoatletyczno-Piłkarski (Radom)\, Radom
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270206-wieczysta-krakow-gks-katowice-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:GKS KATOWICE | Ekstraklasa | J20 | ✈️ | Wieczysta Kraków 🇵
@@ -1622,7 +1992,7 @@ DESCRIPTION:Ora në pritje të konfirmimit · Ekstraklasa
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270206-wieczysta-krakow-gks-katowice@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:Wieczysta Kraków - GKS Katowice · TBD
@@ -1632,7 +2002,7 @@ LOCATION:Henryk Reyman Municipal Stadium\, Kraków
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270213-gks-katowice-motor-lublin-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 SUMMARY:GKS KATOWICE | Ekstraklasa | J21 | 🏟️ | Motor Lublin 🇵🇱
@@ -1640,7 +2010,7 @@ DESCRIPTION:Ora në pritje të konfirmimit · Ekstraklasa
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270213-gks-katowice-motor-lublin@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 SUMMARY:GKS Katowice - Motor Lublin · TBD
@@ -1650,7 +2020,7 @@ LOCATION:Stadion GKS Katowice\, Chorzów
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270220-wis-a-p-ock-gks-katowice-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:GKS KATOWICE | Ekstraklasa | J22 | ✈️ | Wisła Płock 🇵🇱
@@ -1658,7 +2028,7 @@ DESCRIPTION:Ora në pritje të konfirmimit · Ekstraklasa
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270220-wis-a-p-ock-gks-katowice@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:Wisła Płock - GKS Katowice · TBD
@@ -1668,7 +2038,7 @@ LOCATION:Kazimierz Górski Stadium\, Płock
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270227-gks-katowice-gornik-zabrze-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:GKS KATOWICE | Ekstraklasa | J23 | 🏟️ | Górnik Zabrze 🇵
@@ -1677,7 +2047,7 @@ DESCRIPTION:Ora në pritje të konfirmimit · Ekstraklasa
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270227-gks-katowice-gornik-zabrze@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:GKS Katowice - Górnik Zabrze · TBD
@@ -1687,7 +2057,7 @@ LOCATION:Stadion GKS Katowice\, Chorzów
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270306-gks-katowice-piast-gliwice-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20270307
 SUMMARY:GKS KATOWICE | Ekstraklasa | J24 | 🏟️ | Piast Gliwice 🇵🇱
@@ -1695,7 +2065,7 @@ DESCRIPTION:Ora në pritje të konfirmimit · Ekstraklasa
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270306-gks-katowice-piast-gliwice@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20270307
 SUMMARY:GKS Katowice - Piast Gliwice · TBD
@@ -1705,7 +2075,7 @@ LOCATION:Stadion GKS Katowice\, Chorzów
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270313-gks-katowice-zag-ebie-lubin-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
 SUMMARY:GKS KATOWICE | Ekstraklasa | J25 | 🏟️ | Zagłębie Lubin 🇵
@@ -1714,7 +2084,7 @@ DESCRIPTION:Ora në pritje të konfirmimit · Ekstraklasa
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270313-gks-katowice-zag-ebie-lubin@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
 SUMMARY:GKS Katowice - Zagłębie Lubin · TBD
@@ -1724,7 +2094,7 @@ LOCATION:Stadion GKS Katowice\, Chorzów
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270320-cracovia-gks-katowice-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 SUMMARY:GKS KATOWICE | Ekstraklasa | J26 | ✈️ | Cracovia 🇵🇱
@@ -1732,7 +2102,7 @@ DESCRIPTION:Ora në pritje të konfirmimit · Ekstraklasa
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270320-cracovia-gks-katowice@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 SUMMARY:Cracovia - GKS Katowice · TBD
@@ -1742,7 +2112,7 @@ LOCATION:Marshal Józef Piłsudski Stadium\, Kraków
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270403-gks-katowice-rakow-czestochowa-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270403
 DTEND;VALUE=DATE:20270404
 SUMMARY:GKS KATOWICE | Ekstraklasa | J27 | 🏟️ | Raków Częstochowa 
@@ -1751,7 +2121,7 @@ DESCRIPTION:Ora në pritje të konfirmimit · Ekstraklasa
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270403-gks-katowice-rakow-czestochowa@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270403
 DTEND;VALUE=DATE:20270404
 SUMMARY:GKS Katowice - Raków Częstochowa · TBD
@@ -1761,7 +2131,7 @@ LOCATION:Stadion GKS Katowice\, Chorzów
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270410-pogon-szczecin-gks-katowice-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
 SUMMARY:GKS KATOWICE | Ekstraklasa | J28 | ✈️ | Pogoń Szczecin 🇵
@@ -1770,7 +2140,7 @@ DESCRIPTION:Ora në pritje të konfirmimit · Ekstraklasa
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270410-pogon-szczecin-gks-katowice@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
 SUMMARY:Pogoń Szczecin - GKS Katowice · TBD
@@ -1780,7 +2150,7 @@ LOCATION:Stadion Florian Kryger\, Szczecin
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270417-gks-katowice-korona-kielce-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270418
 SUMMARY:GKS KATOWICE | Ekstraklasa | J29 | 🏟️ | Korona Kielce 🇵🇱
@@ -1788,7 +2158,7 @@ DESCRIPTION:Ora në pritje të konfirmimit · Ekstraklasa
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270417-gks-katowice-korona-kielce@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270418
 SUMMARY:GKS Katowice - Korona Kielce · TBD
@@ -1798,7 +2168,7 @@ LOCATION:Stadion GKS Katowice\, Chorzów
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270423-widzew-odz-gks-katowice-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270423
 DTEND;VALUE=DATE:20270424
 SUMMARY:GKS KATOWICE | Ekstraklasa | J30 | ✈️ | Widzew Łódź 🇵🇱
@@ -1806,7 +2176,7 @@ DESCRIPTION:Ora në pritje të konfirmimit · Ekstraklasa
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270423-widzew-odz-gks-katowice@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270423
 DTEND;VALUE=DATE:20270424
 SUMMARY:Widzew Łódź - GKS Katowice · TBD
@@ -1816,7 +2186,7 @@ LOCATION:Widzew Łódź Stadium\, Łódź
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270501-gks-katowice-jagiellonia-bia-ystok-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
 SUMMARY:GKS KATOWICE | Ekstraklasa | J31 | 🏟️ | Jagiellonia Białystok
@@ -1825,7 +2195,7 @@ DESCRIPTION:Ora në pritje të konfirmimit · Ekstraklasa
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270501-gks-katowice-jagiellonia-bia-ystok@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
 SUMMARY:GKS Katowice - Jagiellonia Białystok · TBD
@@ -1835,7 +2205,7 @@ LOCATION:Stadion GKS Katowice\, Chorzów
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270508-lech-poznan-gks-katowice-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270508
 DTEND;VALUE=DATE:20270509
 SUMMARY:GKS KATOWICE | Ekstraklasa | J32 | ✈️ | Lech Poznań 🇵🇱
@@ -1843,7 +2213,7 @@ DESCRIPTION:Ora në pritje të konfirmimit · Ekstraklasa
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270508-lech-poznan-gks-katowice@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270508
 DTEND;VALUE=DATE:20270509
 SUMMARY:Lech Poznań - GKS Katowice · TBD
@@ -1853,7 +2223,7 @@ LOCATION:Enea Stadion\, Poznań
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270515-gks-katowice-slask-wroc-aw-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270515
 DTEND;VALUE=DATE:20270516
 SUMMARY:GKS KATOWICE | Ekstraklasa | J33 | 🏟️ | Śląsk Wrocław 🇵
@@ -1862,7 +2232,7 @@ DESCRIPTION:Ora në pritje të konfirmimit · Ekstraklasa
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270515-gks-katowice-slask-wroc-aw@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270515
 DTEND;VALUE=DATE:20270516
 SUMMARY:GKS Katowice - Śląsk Wrocław · TBD
@@ -1872,7 +2242,7 @@ LOCATION:Stadion GKS Katowice\, Chorzów
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270522-legia-warsaw-gks-katowice-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270522
 DTEND;VALUE=DATE:20270523
 SUMMARY:GKS KATOWICE | Ekstraklasa | J34 | ✈️ | Legia Warsaw 🇵🇱
@@ -1880,7 +2250,7 @@ DESCRIPTION:Ora në pritje të konfirmimit · Ekstraklasa
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270522-legia-warsaw-gks-katowice@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270522
 DTEND;VALUE=DATE:20270523
 SUMMARY:Legia Warsaw - GKS Katowice · TBD

@@ -4,12 +4,87 @@ PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Corvinul Hunedoara · Totes les competicions
-X-WR-CALDESC:Totes les competicions: Cupa României\, Liga I\, Supercupa Ro
- mâniei.
-X-SPORTCAL-COMBINED:cuparomaniei,liga1ro,supercuparomaniei
+X-WR-CALDESC:Totes les competicions: Cupa României\, Europa League\, Liga 
+ I\, Supercupa României.
+X-SPORTCAL-COMBINED:cuparomaniei,europa,liga1ro,supercuparomaniei
+BEGIN:VEVENT
+UID:europa-19820915-gak-corvinul-hunedoara-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19820915
+DTEND;VALUE=DATE:19820916
+SUMMARY:CORVINUL | Лига Европа | Прво коло | ✈️ | GAK
+DESCRIPTION:Почеток: 20:30 (Europe/Madrid) · Лига Европа 
+ на УЕФА\nСтадион: Bundesstadion Graz-Liebenau\, Graz
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19820915-gak-corvinul-hunedoara@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19820915T183000Z
+DTEND:19820915T201500Z
+SUMMARY:GAK 1-1 Corvinul Hunedoara
+DESCRIPTION:Лига Европа на УЕФА
+LOCATION:Bundesstadion Graz-Liebenau\, Graz
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19820929-corvinul-hunedoara-gak-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19820929
+DTEND;VALUE=DATE:19820930
+SUMMARY:CORVINUL | Лига Европа | Прво коло | 🏟️ | GA
+ K
+DESCRIPTION:Почеток: 13:00 (Europe/Madrid) · Лига Европа 
+ на УЕФА\nСтадион: Stadionul Corvinul\, Hunedoara
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19820929-corvinul-hunedoara-gak@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19820929T120000Z
+DTEND:19820929T134500Z
+SUMMARY:Corvinul Hunedoara 3-0 GAK
+DESCRIPTION:Лига Европа на УЕФА
+LOCATION:Stadionul Corvinul\, Hunedoara
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19821020-corvinul-hunedoara-sarajevo-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19821020
+DTEND;VALUE=DATE:19821021
+SUMMARY:CORVINUL | Лига Европа | Второ коло | 🏟️ | 
+ Sarajevo
+DESCRIPTION:Почеток: 13:00 (Europe/Madrid) · Лига Европа 
+ на УЕФА\nСтадион: Stadionul Corvinul\, Hunedoara
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19821020-corvinul-hunedoara-sarajevo@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19821020T120000Z
+DTEND:19821020T134500Z
+SUMMARY:Corvinul Hunedoara 4-4 Sarajevo
+DESCRIPTION:Лига Европа на УЕФА
+LOCATION:Stadionul Corvinul\, Hunedoara
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19821103-sarajevo-corvinul-hunedoara-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19821103
+DTEND;VALUE=DATE:19821104
+SUMMARY:CORVINUL | Лига Европа | Второ коло | ✈️ | S
+ arajevo
+DESCRIPTION:Почеток: 14:30 (Europe/Madrid) · Лига Европа 
+ на УЕФА\nСтадион: Stadion Koševo\, Sarajevo
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19821103-sarajevo-corvinul-hunedoara@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19821103T133000Z
+DTEND:19821103T151500Z
+SUMMARY:Sarajevo 4-0 Corvinul Hunedoara
+DESCRIPTION:Лига Европа на УЕФА
+LOCATION:Stadion Koševo\, Sarajevo
+END:VEVENT
 BEGIN:VEVENT
 UID:supercuparomaniei-20240704-fcsb-corvinul-hunedoara-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20240704
 DTEND;VALUE=DATE:20240705
 SUMMARY:CORVINUL | Суперкупа Романиеи | Финале | ✈
@@ -19,7 +94,7 @@ DESCRIPTION:Почеток: 19:00 (Europe/Madrid) · Суперкупа Р
 END:VEVENT
 BEGIN:VEVENT
 UID:supercuparomaniei-20240704-fcsb-corvinul-hunedoara@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART:20240704T170000Z
 DTEND:20240704T184500Z
 SUMMARY:FCSB 3-0 Corvinul Hunedoara
@@ -29,7 +104,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:liga1ro-20260720-corvinul-hunedoara-csikszereda-miercurea-ciuc-dia@spor
  tcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260720
 DTEND;VALUE=DATE:20260721
 SUMMARY:CORVINUL | Лига I | К1 | 🏟️ | Csíkszereda Miercurea Ciuc
@@ -39,7 +114,7 @@ DESCRIPTION:Почеток: 17:30 (Europe/Madrid) · Романска Ли
 END:VEVENT
 BEGIN:VEVENT
 UID:liga1ro-20260720-corvinul-hunedoara-csikszereda-miercurea-ciuc@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART:20260720T153000Z
 DTEND:20260720T171500Z
 SUMMARY:Corvinul Hunedoara 3-0 Csíkszereda Miercurea Ciuc
@@ -48,7 +123,7 @@ LOCATION:Petre Libardi\, Petroșani
 END:VEVENT
 BEGIN:VEVENT
 UID:liga1ro-20260725-farul-constanta-corvinul-hunedoara-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260725
 DTEND;VALUE=DATE:20260726
 SUMMARY:CORVINUL | Лига I | К2 | ✈️ | Farul Constanța 🇷🇴
@@ -57,7 +132,7 @@ DESCRIPTION:Почеток: 16:30 (Europe/Madrid) · Романска Ли
 END:VEVENT
 BEGIN:VEVENT
 UID:liga1ro-20260725-farul-constanta-corvinul-hunedoara@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART:20260725T143000Z
 DTEND:20260725T161500Z
 SUMMARY:Farul Constanța 2-0 Corvinul Hunedoara
@@ -66,7 +141,7 @@ LOCATION:Stadionul Farul\, Constanța
 END:VEVENT
 BEGIN:VEVENT
 UID:liga1ro-20260802-corvinul-hunedoara-sepsi-sfantu-gheorghe-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260802
 DTEND;VALUE=DATE:20260803
 SUMMARY:CORVINUL | Лига I | К3 | 🏟️ | Sepsi Sfântu Gheorghe 🇷
@@ -76,7 +151,7 @@ DESCRIPTION:Почеток: 17:30 (Europe/Madrid) · Романска Ли
 END:VEVENT
 BEGIN:VEVENT
 UID:liga1ro-20260802-corvinul-hunedoara-sepsi-sfantu-gheorghe@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART:20260802T153000Z
 DTEND:20260802T171500Z
 SUMMARY:Corvinul Hunedoara 1-1 Sepsi Sfântu Gheorghe
@@ -85,7 +160,7 @@ LOCATION:Petre Libardi\, Petroșani
 END:VEVENT
 BEGIN:VEVENT
 UID:liga1ro-20260810-botosani-corvinul-hunedoara-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260810
 DTEND;VALUE=DATE:20260811
 SUMMARY:CORVINUL | Лига I | К4 | ✈️ | Botoșani 🇷🇴
@@ -94,7 +169,7 @@ DESCRIPTION:Почеток: 17:30 (Europe/Madrid) · Романска Ли
 END:VEVENT
 BEGIN:VEVENT
 UID:liga1ro-20260810-botosani-corvinul-hunedoara@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART:20260810T153000Z
 DTEND:20260810T171500Z
 SUMMARY:Botoșani 0-0 Corvinul Hunedoara
@@ -103,7 +178,7 @@ LOCATION:Municipal\, Botoșani
 END:VEVENT
 BEGIN:VEVENT
 UID:liga1ro-20260816-corvinul-hunedoara-cfr-cluj-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260816
 DTEND;VALUE=DATE:20260817
 SUMMARY:CORVINUL | Лига I | К5 | 🏟️ | CFR Cluj 🇷🇴
@@ -112,7 +187,7 @@ DESCRIPTION:Почеток: 20:30 (Europe/Madrid) · Романска Ли
 END:VEVENT
 BEGIN:VEVENT
 UID:liga1ro-20260816-corvinul-hunedoara-cfr-cluj@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART:20260816T183000Z
 DTEND:20260816T201500Z
 SUMMARY:Corvinul Hunedoara 3-0 CFR Cluj
@@ -121,7 +196,7 @@ LOCATION:Petre Libardi\, Petroșani
 END:VEVENT
 BEGIN:VEVENT
 UID:cuparomaniei-20260819-minaur-baia-mare-corvinul-hunedoara-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260819
 DTEND;VALUE=DATE:20260820
 SUMMARY:CORVINUL | Купа Романиеи | Плеј-оф коло | ✈
@@ -131,7 +206,7 @@ DESCRIPTION:Почеток: 16:30 (Europe/Madrid) · Купа Романи
 END:VEVENT
 BEGIN:VEVENT
 UID:cuparomaniei-20260819-minaur-baia-mare-corvinul-hunedoara@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART:20260819T143000Z
 DTEND:20260819T161500Z
 SUMMARY:Minaur Baia Mare 2-3 Corvinul Hunedoara
@@ -140,7 +215,7 @@ LOCATION:Viorel Mateianu\, Baia Mare
 END:VEVENT
 BEGIN:VEVENT
 UID:liga1ro-20260822-uta-arad-corvinul-hunedoara-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260822
 DTEND;VALUE=DATE:20260823
 SUMMARY:CORVINUL | Лига I | К6 | ✈️ | UTA Arad 🇷🇴
@@ -149,7 +224,7 @@ DESCRIPTION:Почеток: 17:30 (Europe/Madrid) · Романска Ли
 END:VEVENT
 BEGIN:VEVENT
 UID:liga1ro-20260822-uta-arad-corvinul-hunedoara@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART:20260822T153000Z
 DTEND:20260822T171500Z
 SUMMARY:UTA Arad 0-0 Corvinul Hunedoara
@@ -158,7 +233,7 @@ LOCATION:Francisc von Neuman\, Arad
 END:VEVENT
 BEGIN:VEVENT
 UID:liga1ro-20260829-corvinul-hunedoara-dinamo-bucuresti-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260829
 DTEND;VALUE=DATE:20260830
 SUMMARY:CORVINUL | Лига I | К7 | 🏟️ | Dinamo București 🇷🇴
@@ -167,7 +242,7 @@ DESCRIPTION:Почеток: 20:30 (Europe/Madrid) · Романска Ли
 END:VEVENT
 BEGIN:VEVENT
 UID:liga1ro-20260829-corvinul-hunedoara-dinamo-bucuresti@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART:20260829T183000Z
 DTEND:20260829T201500Z
 SUMMARY:Corvinul Hunedoara 1-1 Dinamo București
@@ -176,7 +251,7 @@ LOCATION:Petre Libardi\, Petroșani
 END:VEVENT
 BEGIN:VEVENT
 UID:cuparomaniei-20260902-botosani-corvinul-hunedoara-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260902
 DTEND;VALUE=DATE:20260903
 SUMMARY:CORVINUL | Купа Романиеи | Групна фаза - Гр
@@ -186,7 +261,7 @@ DESCRIPTION:Почеток: 15:45 (Europe/Madrid) · Купа Романи
 END:VEVENT
 BEGIN:VEVENT
 UID:cuparomaniei-20260902-botosani-corvinul-hunedoara@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART:20260902T134500Z
 DTEND:20260902T153000Z
 SUMMARY:Botoșani 0-1 Corvinul Hunedoara
@@ -195,7 +270,7 @@ LOCATION:Municipal\, Botoșani
 END:VEVENT
 BEGIN:VEVENT
 UID:liga1ro-20260906-petrolul-ploiesti-corvinul-hunedoara-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260906
 DTEND;VALUE=DATE:20260907
 SUMMARY:CORVINUL | Лига I | К8 | ✈️ | Petrolul Ploiești 🇷🇴
@@ -204,7 +279,7 @@ DESCRIPTION:Почеток: 14:00 (Europe/Madrid) · Романска Ли
 END:VEVENT
 BEGIN:VEVENT
 UID:liga1ro-20260906-petrolul-ploiesti-corvinul-hunedoara@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART:20260906T120000Z
 DTEND:20260906T134500Z
 SUMMARY:Petrolul Ploiești 2-0 Corvinul Hunedoara
@@ -214,7 +289,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:liga1ro-20260913-corvinul-hunedoara-cs-universitatea-craiova-dia@sportc
  al
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260913
 DTEND;VALUE=DATE:20260914
 SUMMARY:CORVINUL | Лига I | К9 | 🏟️ | CS Universitatea Craiova 
@@ -224,7 +299,7 @@ DESCRIPTION:Почеток: 19:30 (Europe/Madrid) · Романска Ли
 END:VEVENT
 BEGIN:VEVENT
 UID:liga1ro-20260913-corvinul-hunedoara-cs-universitatea-craiova@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART:20260913T173000Z
 DTEND:20260913T191500Z
 SUMMARY:Corvinul Hunedoara 0-1 CS Universitatea Craiova
@@ -233,7 +308,7 @@ LOCATION:Petre Libardi\, Petroșani
 END:VEVENT
 BEGIN:VEVENT
 UID:liga1ro-20260921-otelul-galati-corvinul-hunedoara-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260921
 DTEND;VALUE=DATE:20260922
 SUMMARY:CORVINUL | Лига I | К10 | ✈️ | Oțelul Galați 🇷🇴
@@ -242,7 +317,7 @@ DESCRIPTION:Почеток: 17:00 (Europe/Madrid) · Романска Ли
 END:VEVENT
 BEGIN:VEVENT
 UID:liga1ro-20260921-otelul-galati-corvinul-hunedoara@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART:20260921T150000Z
 DTEND:20260921T164500Z
 SUMMARY:Oțelul Galați 2-3 Corvinul Hunedoara
@@ -251,7 +326,7 @@ LOCATION:Stadionul Oțelul\, Galați
 END:VEVENT
 BEGIN:VEVENT
 UID:liga1ro-20261009-corvinul-hunedoara-voluntari-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20261009
 DTEND;VALUE=DATE:20261010
 SUMMARY:CORVINUL | Лига I | К11 | 🏟️ | Voluntari 🇷🇴
@@ -260,7 +335,7 @@ DESCRIPTION:Почеток: 17:00 (Europe/Madrid) · Романска Ли
 END:VEVENT
 BEGIN:VEVENT
 UID:liga1ro-20261009-corvinul-hunedoara-voluntari@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART:20261009T150000Z
 DTEND:20261009T164500Z
 SUMMARY:Corvinul Hunedoara 3-2 Voluntari
@@ -269,7 +344,7 @@ LOCATION:Petre Libardi\, Petroșani
 END:VEVENT
 BEGIN:VEVENT
 UID:liga1ro-20261017-rapid-bucuresti-corvinul-hunedoara-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20261017
 DTEND;VALUE=DATE:20261018
 SUMMARY:CORVINUL | Лига I | К12 | ✈️ | Rapid București 🇷🇴
@@ -278,7 +353,7 @@ DESCRIPTION:Почеток: 20:30 (Europe/Madrid) · Романска Ли
 END:VEVENT
 BEGIN:VEVENT
 UID:liga1ro-20261017-rapid-bucuresti-corvinul-hunedoara@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART:20261017T183000Z
 DTEND:20261017T201500Z
 SUMMARY:Rapid București 2-0 Corvinul Hunedoara
@@ -287,7 +362,7 @@ LOCATION:Rapid-Giulești\, Bucharest
 END:VEVENT
 BEGIN:VEVENT
 UID:liga1ro-20261023-corvinul-hunedoara-universitatea-cluj-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20261023
 DTEND;VALUE=DATE:20261024
 SUMMARY:CORVINUL | Лига I | К13 | 🏟️ | Universitatea Cluj 🇷
@@ -297,7 +372,7 @@ DESCRIPTION:Почеток: 20:00 (Europe/Madrid) · Романска Ли
 END:VEVENT
 BEGIN:VEVENT
 UID:liga1ro-20261023-corvinul-hunedoara-universitatea-cluj@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART:20261023T180000Z
 DTEND:20261023T194500Z
 SUMMARY:Corvinul Hunedoara 0-3 Universitatea Cluj
@@ -306,7 +381,7 @@ LOCATION:Petre Libardi\, Petroșani
 END:VEVENT
 BEGIN:VEVENT
 UID:cuparomaniei-20261027-corvinul-hunedoara-rapid-bucuresti-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20261027
 DTEND;VALUE=DATE:20261028
 SUMMARY:CORVINUL | Купа Романиеи | Групна фаза - Гр
@@ -316,7 +391,7 @@ DESCRIPTION:Почеток: 20:30 (Europe/Madrid) · Купа Романи
 END:VEVENT
 BEGIN:VEVENT
 UID:cuparomaniei-20261027-corvinul-hunedoara-rapid-bucuresti@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART:20261027T193000Z
 DTEND:20261027T211500Z
 SUMMARY:Corvinul Hunedoara 0-0 Rapid București
@@ -325,7 +400,7 @@ LOCATION:Petre Libardi\, Petroșani
 END:VEVENT
 BEGIN:VEVENT
 UID:liga1ro-20261031-corvinul-hunedoara-arges-pitesti-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20261031
 DTEND;VALUE=DATE:20261101
 SUMMARY:CORVINUL | Лига I | К14 | 🏟️ | Argeș Pitești 🇷🇴
@@ -334,7 +409,7 @@ DESCRIPTION:Почеток: 15:00 (Europe/Madrid) · Романска Ли
 END:VEVENT
 BEGIN:VEVENT
 UID:liga1ro-20261031-corvinul-hunedoara-arges-pitesti@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART:20261031T140000Z
 DTEND:20261031T154500Z
 SUMMARY:Corvinul Hunedoara 2-0 Argeș Pitești
@@ -343,7 +418,7 @@ LOCATION:Petre Libardi\, Petroșani
 END:VEVENT
 BEGIN:VEVENT
 UID:liga1ro-20261107-fcsb-corvinul-hunedoara-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20261107
 DTEND;VALUE=DATE:20261108
 SUMMARY:CORVINUL | Лига I | К15 | ✈️ | FCSB 🇷🇴
@@ -352,7 +427,7 @@ DESCRIPTION:Почеток: 19:30 (Europe/Madrid) · Романска Ли
 END:VEVENT
 BEGIN:VEVENT
 UID:liga1ro-20261107-fcsb-corvinul-hunedoara@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART:20261107T183000Z
 DTEND:20261107T201500Z
 SUMMARY:FCSB 0-1 Corvinul Hunedoara
@@ -362,7 +437,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:liga1ro-20261121-csikszereda-miercurea-ciuc-corvinul-hunedoara-dia@spor
  tcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20261121
 DTEND;VALUE=DATE:20261122
 SUMMARY:CORVINUL | Лига I | К16 | ✈️ | Csíkszereda Miercurea Ciuc
@@ -372,7 +447,7 @@ DESCRIPTION:Почеток: 14:00 (Europe/Madrid) · Романска Ли
 END:VEVENT
 BEGIN:VEVENT
 UID:liga1ro-20261121-csikszereda-miercurea-ciuc-corvinul-hunedoara@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART:20261121T130000Z
 DTEND:20261121T144500Z
 SUMMARY:Csíkszereda Miercurea Ciuc 0-4 Corvinul Hunedoara
@@ -381,7 +456,7 @@ LOCATION:Municipal\, Miercurea Ciuc
 END:VEVENT
 BEGIN:VEVENT
 UID:liga1ro-20261128-corvinul-hunedoara-farul-constanta-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
 SUMMARY:CORVINUL | Лига I | К17 | 🏟️ | Farul Constanța 🇷🇴
@@ -390,7 +465,7 @@ DESCRIPTION:Почеток: 16:00 (Europe/Madrid) · Романска Ли
 END:VEVENT
 BEGIN:VEVENT
 UID:liga1ro-20261128-corvinul-hunedoara-farul-constanta@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART:20261128T150000Z
 DTEND:20261128T164500Z
 SUMMARY:Corvinul Hunedoara 2-1 Farul Constanța
@@ -400,7 +475,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:cuparomaniei-20261202-politehnica-timisoara-corvinul-hunedoara-dia@spor
  tcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261203
 SUMMARY:CORVINUL | Купа Романиеи | Групна фаза - Гр
@@ -410,7 +485,7 @@ DESCRIPTION:Почеток: 18:30 (Europe/Madrid) · Купа Романи
 END:VEVENT
 BEGIN:VEVENT
 UID:cuparomaniei-20261202-politehnica-timisoara-corvinul-hunedoara@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART:20261202T173000Z
 DTEND:20261202T191500Z
 SUMMARY:Politehnica Timișoara 1-1 Corvinul Hunedoara
@@ -419,7 +494,7 @@ LOCATION:Municipal\, Drobeta-Turnu Severin
 END:VEVENT
 BEGIN:VEVENT
 UID:liga1ro-20261207-sepsi-sfantu-gheorghe-corvinul-hunedoara-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:CORVINUL | Лига I | К18 | ✈️ | Sepsi Sfântu Gheorghe 🇷
@@ -429,7 +504,7 @@ DESCRIPTION:Почеток: 16:00 (Europe/Madrid) · Романска Ли
 END:VEVENT
 BEGIN:VEVENT
 UID:liga1ro-20261207-sepsi-sfantu-gheorghe-corvinul-hunedoara@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART:20261207T150000Z
 DTEND:20261207T164500Z
 SUMMARY:Sepsi Sfântu Gheorghe 0-2 Corvinul Hunedoara
@@ -438,7 +513,7 @@ LOCATION:Sepsi Arena\, Sfântu Gheorghe
 END:VEVENT
 BEGIN:VEVENT
 UID:liga1ro-20261218-cfr-cluj-corvinul-hunedoara-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:CORVINUL | Лига I | К20 | ✈️ | CFR Cluj 🇷🇴
@@ -447,7 +522,7 @@ DESCRIPTION:Почеток: 19:00 (Europe/Madrid) · Романска Ли
 END:VEVENT
 BEGIN:VEVENT
 UID:liga1ro-20261218-cfr-cluj-corvinul-hunedoara@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART:20261218T180000Z
 DTEND:20261218T194500Z
 SUMMARY:CFR Cluj - Corvinul Hunedoara
@@ -456,7 +531,7 @@ LOCATION:Dr. Constantin Rădulescu\, Cluj-Napoca
 END:VEVENT
 BEGIN:VEVENT
 UID:liga1ro-20270117-corvinul-hunedoara-uta-arad-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 SUMMARY:CORVINUL | Лига I | К21 | 🏟️ | UTA Arad 🇷🇴
@@ -465,7 +540,7 @@ DESCRIPTION:Време што чека потврда · Романска
 END:VEVENT
 BEGIN:VEVENT
 UID:liga1ro-20270117-corvinul-hunedoara-uta-arad@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 SUMMARY:Corvinul Hunedoara - UTA Arad · TBD
@@ -475,7 +550,7 @@ LOCATION:Petre Libardi\, Petroșani
 END:VEVENT
 BEGIN:VEVENT
 UID:liga1ro-20270122-dinamo-bucuresti-corvinul-hunedoara-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
 SUMMARY:CORVINUL | Лига I | К22 | ✈️ | Dinamo București 🇷🇴
@@ -484,7 +559,7 @@ DESCRIPTION:Време што чека потврда · Романска
 END:VEVENT
 BEGIN:VEVENT
 UID:liga1ro-20270122-dinamo-bucuresti-corvinul-hunedoara@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
 SUMMARY:Dinamo București - Corvinul Hunedoara · TBD
@@ -494,7 +569,7 @@ LOCATION:Stadionul Dinamo\, Bucharest
 END:VEVENT
 BEGIN:VEVENT
 UID:liga1ro-20270130-corvinul-hunedoara-petrolul-ploiesti-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:CORVINUL | Лига I | К23 | 🏟️ | Petrolul Ploiești 🇷
@@ -504,7 +579,7 @@ DESCRIPTION:Време што чека потврда · Романска
 END:VEVENT
 BEGIN:VEVENT
 UID:liga1ro-20270130-corvinul-hunedoara-petrolul-ploiesti@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:Corvinul Hunedoara - Petrolul Ploiești · TBD
@@ -515,7 +590,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:liga1ro-20270206-cs-universitatea-craiova-corvinul-hunedoara-dia@sportc
  al
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:CORVINUL | Лига I | К24 | ✈️ | CS Universitatea Craiova 
@@ -525,7 +600,7 @@ DESCRIPTION:Време што чека потврда · Романска
 END:VEVENT
 BEGIN:VEVENT
 UID:liga1ro-20270206-cs-universitatea-craiova-corvinul-hunedoara@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:CS Universitatea Craiova - Corvinul Hunedoara · TBD
@@ -535,7 +610,7 @@ LOCATION:Ion Oblemenco\, Craiova
 END:VEVENT
 BEGIN:VEVENT
 UID:liga1ro-20270210-corvinul-hunedoara-otelul-galati-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270210
 DTEND;VALUE=DATE:20270211
 SUMMARY:CORVINUL | Лига I | К25 | 🏟️ | Oțelul Galați 🇷🇴
@@ -544,7 +619,7 @@ DESCRIPTION:Време што чека потврда · Романска
 END:VEVENT
 BEGIN:VEVENT
 UID:liga1ro-20270210-corvinul-hunedoara-otelul-galati@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270210
 DTEND;VALUE=DATE:20270211
 SUMMARY:Corvinul Hunedoara - Oțelul Galați · TBD
@@ -554,7 +629,7 @@ LOCATION:Petre Libardi\, Petroșani
 END:VEVENT
 BEGIN:VEVENT
 UID:liga1ro-20270213-voluntari-corvinul-hunedoara-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 SUMMARY:CORVINUL | Лига I | К26 | ✈️ | Voluntari 🇷🇴
@@ -563,7 +638,7 @@ DESCRIPTION:Време што чека потврда · Романска
 END:VEVENT
 BEGIN:VEVENT
 UID:liga1ro-20270213-voluntari-corvinul-hunedoara@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 SUMMARY:Voluntari - Corvinul Hunedoara · TBD
@@ -573,7 +648,7 @@ LOCATION:Anghel Iordănescu\, Voluntari
 END:VEVENT
 BEGIN:VEVENT
 UID:liga1ro-20270220-corvinul-hunedoara-rapid-bucuresti-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:CORVINUL | Лига I | К27 | 🏟️ | Rapid București 🇷🇴
@@ -582,7 +657,7 @@ DESCRIPTION:Време што чека потврда · Романска
 END:VEVENT
 BEGIN:VEVENT
 UID:liga1ro-20270220-corvinul-hunedoara-rapid-bucuresti@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:Corvinul Hunedoara - Rapid București · TBD
@@ -592,7 +667,7 @@ LOCATION:Petre Libardi\, Petroșani
 END:VEVENT
 BEGIN:VEVENT
 UID:liga1ro-20270227-universitatea-cluj-corvinul-hunedoara-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:CORVINUL | Лига I | К28 | ✈️ | Universitatea Cluj 🇷🇴
@@ -601,7 +676,7 @@ DESCRIPTION:Време што чека потврда · Романска
 END:VEVENT
 BEGIN:VEVENT
 UID:liga1ro-20270227-universitatea-cluj-corvinul-hunedoara@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:Universitatea Cluj - Corvinul Hunedoara · TBD
@@ -611,7 +686,7 @@ LOCATION:Cluj Arena\, Cluj-Napoca
 END:VEVENT
 BEGIN:VEVENT
 UID:liga1ro-20270306-arges-pitesti-corvinul-hunedoara-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20270307
 SUMMARY:CORVINUL | Лига I | К29 | ✈️ | Argeș Pitești 🇷🇴
@@ -620,7 +695,7 @@ DESCRIPTION:Време што чека потврда · Романска
 END:VEVENT
 BEGIN:VEVENT
 UID:liga1ro-20270306-arges-pitesti-corvinul-hunedoara@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20270307
 SUMMARY:Argeș Pitești - Corvinul Hunedoara · TBD
@@ -630,7 +705,7 @@ LOCATION:Orășenesc\, Mioveni
 END:VEVENT
 BEGIN:VEVENT
 UID:liga1ro-20270313-corvinul-hunedoara-fcsb-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
 SUMMARY:CORVINUL | Лига I | К30 | 🏟️ | FCSB 🇷🇴
@@ -639,7 +714,7 @@ DESCRIPTION:Време што чека потврда · Романска
 END:VEVENT
 BEGIN:VEVENT
 UID:liga1ro-20270313-corvinul-hunedoara-fcsb@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
 SUMMARY:Corvinul Hunedoara - FCSB · TBD

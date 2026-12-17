@@ -4,11 +4,86 @@ PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Enosis Neon Paralimni · Totes les competicions
-X-WR-CALDESC:Totes les competicions: Cup Winners' Cup\, Cypriot Cup.
-X-SPORTCAL-COMBINED:cupwinnerscup,cypriotcup
+X-WR-CALDESC:Totes les competicions: Cup Winners' Cup\, Cypriot Cup\, Europ
+ a League.
+X-SPORTCAL-COMBINED:cupwinnerscup,cypriotcup,europa
+BEGIN:VEVENT
+UID:europa-19750914-msv-duisburg-enosis-neon-paralimni-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19750914
+DTEND;VALUE=DATE:19750915
+SUMMARY:ENOSIS NEON | Cynghrair Europa | Rownd gyntaf | ✈️ | MSV Duisbu
+ rg
+DESCRIPTION:Cynghrair Europa UEFA\nStadiwm: Wedaustadion\, Duisburg
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19750914-msv-duisburg-enosis-neon-paralimni@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19750914
+DTEND;VALUE=DATE:19750915
+SUMMARY:MSV Duisburg 7-1 Enosis Neon Paralimni
+DESCRIPTION:Cynghrair Europa UEFA
+LOCATION:Wedaustadion\, Duisburg
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19750916-enosis-neon-paralimni-msv-duisburg-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19750916
+DTEND;VALUE=DATE:19750917
+SUMMARY:ENOSIS NEON | Cynghrair Europa | Rownd gyntaf | 🏟️ | MSV Duisb
+ urg
+DESCRIPTION:Cynghrair Europa UEFA\nStadiwm: Niederrheinstadion\, Oberhausen
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19750916-enosis-neon-paralimni-msv-duisburg@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19750916
+DTEND;VALUE=DATE:19750917
+SUMMARY:Enosis Neon Paralimni 2-3 MSV Duisburg
+DESCRIPTION:Cynghrair Europa UEFA
+LOCATION:Niederrheinstadion\, Oberhausen
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19760914-enosis-neon-paralimni-kaiserslautern-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19760914
+DTEND;VALUE=DATE:19760915
+SUMMARY:ENOSIS NEON | Cynghrair Europa | Rownd gyntaf | 🏟️ | Kaisersla
+ utern
+DESCRIPTION:Cynghrair Europa UEFA\nStadiwm: Paralimni Municipal Stadium\, P
+ aralimni
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19760914-enosis-neon-paralimni-kaiserslautern@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19760914
+DTEND;VALUE=DATE:19760915
+SUMMARY:Enosis Neon Paralimni 1-3 Kaiserslautern
+DESCRIPTION:Cynghrair Europa UEFA
+LOCATION:Paralimni Municipal Stadium\, Paralimni
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19760928-kaiserslautern-enosis-neon-paralimni-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19760928
+DTEND;VALUE=DATE:19760929
+SUMMARY:ENOSIS NEON | Cynghrair Europa | Rownd gyntaf | ✈️ | Kaiserslau
+ tern
+DESCRIPTION:Cynghrair Europa UEFA\nStadiwm: Betzenbergstadion\, Kaiserslaut
+ ern
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19760928-kaiserslautern-enosis-neon-paralimni@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19760928
+DTEND;VALUE=DATE:19760929
+SUMMARY:Kaiserslautern 8-0 Enosis Neon Paralimni
+DESCRIPTION:Cynghrair Europa UEFA
+LOCATION:Betzenbergstadion\, Kaiserslautern
+END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19810916-enosis-neon-paralimni-vasas-dia@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19810916
 DTEND;VALUE=DATE:19810917
 SUMMARY:ENOSIS NEON | Cup Winners' Cup | Rownd gyntaf | 🏟️ | Vasas
@@ -17,7 +92,7 @@ DESCRIPTION:European Cup Winners' Cup\nStadiwm: Paralimni Municipal Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19810916-enosis-neon-paralimni-vasas@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19810916
 DTEND;VALUE=DATE:19810917
 SUMMARY:Enosis Neon Paralimni 1-0 Vasas
@@ -26,7 +101,7 @@ LOCATION:Paralimni Municipal Stadium\, Paralimni
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19810930-vasas-enosis-neon-paralimni-dia@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19810930
 DTEND;VALUE=DATE:19811001
 SUMMARY:ENOSIS NEON | Cup Winners' Cup | Rownd gyntaf | ✈️ | Vasas
@@ -35,7 +110,7 @@ DESCRIPTION:European Cup Winners' Cup\nStadiwm: Fáy utcai Stadion\, Budape
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19810930-vasas-enosis-neon-paralimni@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19810930
 DTEND;VALUE=DATE:19811001
 SUMMARY:Vasas 8-0 Enosis Neon Paralimni
@@ -45,7 +120,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:cypriotcup-20131023-enosis-neon-paralimni-chalkanoras-idaliou-dia@sport
  cal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20131023
 DTEND;VALUE=DATE:20131024
 SUMMARY:ENOSIS NEON | Cwpan Cyprus | Rownd gyntaf | 🏟️ | Chalkanoras I
@@ -55,7 +130,7 @@ DESCRIPTION:Cic gyntaf: 14:00 (Europe/Madrid) · Cwpan Cyprus\nStadiwm: Tas
 END:VEVENT
 BEGIN:VEVENT
 UID:cypriotcup-20131023-enosis-neon-paralimni-chalkanoras-idaliou@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20131023T120000Z
 DTEND:20131023T134500Z
 SUMMARY:Enosis Neon Paralimni 5-3 Chalkanoras Idaliou
@@ -64,7 +139,7 @@ LOCATION:Tasos Markou Stadium\, Paralimni
 END:VEVENT
 BEGIN:VEVENT
 UID:cypriotcup-20140108-enosis-neon-paralimni-ethnikos-achna-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20140108
 DTEND;VALUE=DATE:20140109
 SUMMARY:ENOSIS NEON | Cwpan Cyprus | Rownd ail - Cymal cyntaf | 🏟️ | E
@@ -74,7 +149,7 @@ DESCRIPTION:Cic gyntaf: 16:00 (Europe/Madrid) · Cwpan Cyprus\nStadiwm: "Ta
 END:VEVENT
 BEGIN:VEVENT
 UID:cypriotcup-20140108-enosis-neon-paralimni-ethnikos-achna@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20140108T150000Z
 DTEND:20140108T164500Z
 SUMMARY:Enosis Neon Paralimni 0-0 Ethnikos Achna
@@ -83,7 +158,7 @@ LOCATION:"Tasos Markou" Stadium\, Paralimni
 END:VEVENT
 BEGIN:VEVENT
 UID:cypriotcup-20140129-ethnikos-achna-enosis-neon-paralimni-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20140129
 DTEND;VALUE=DATE:20140130
 SUMMARY:ENOSIS NEON | Cwpan Cyprus | Rownd ail - Ail gymal | ✈️ | Ethni
@@ -93,7 +168,7 @@ DESCRIPTION:Cic gyntaf: 14:00 (Europe/Madrid) · Cwpan Cyprus\nStadiwm: Das
 END:VEVENT
 BEGIN:VEVENT
 UID:cypriotcup-20140129-ethnikos-achna-enosis-neon-paralimni@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20140129T130000Z
 DTEND:20140129T144500Z
 SUMMARY:Ethnikos Achna 1-1 Enosis Neon Paralimni
@@ -102,7 +177,7 @@ LOCATION:Dasaki Stadium\, Achna
 END:VEVENT
 BEGIN:VEVENT
 UID:cypriotcup-20140212-doxa-katokopias-enosis-neon-paralimni-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20140212
 DTEND;VALUE=DATE:20140213
 SUMMARY:ENOSIS NEON | Cwpan Cyprus | Rownd yr wyth olaf - Cymal cyntaf | 
@@ -112,7 +187,7 @@ DESCRIPTION:Cic gyntaf: 14:00 (Europe/Madrid) · Cwpan Cyprus\nStadiwm: Mak
 END:VEVENT
 BEGIN:VEVENT
 UID:cypriotcup-20140212-doxa-katokopias-enosis-neon-paralimni@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20140212T130000Z
 DTEND:20140212T144500Z
 SUMMARY:Doxa Katokopias 1-0 Enosis Neon Paralimni
@@ -121,7 +196,7 @@ LOCATION:Makario Stadium\, Nicosia
 END:VEVENT
 BEGIN:VEVENT
 UID:cypriotcup-20140219-enosis-neon-paralimni-doxa-katokopias-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20140219
 DTEND;VALUE=DATE:20140220
 SUMMARY:ENOSIS NEON | Cwpan Cyprus | Rownd yr wyth olaf - Ail gymal | 🏟
@@ -131,7 +206,7 @@ DESCRIPTION:Cic gyntaf: 14:00 (Europe/Madrid) · Cwpan Cyprus\nStadiwm: "Ta
 END:VEVENT
 BEGIN:VEVENT
 UID:cypriotcup-20140219-enosis-neon-paralimni-doxa-katokopias@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20140219T130000Z
 DTEND:20140219T144500Z
 SUMMARY:Enosis Neon Paralimni 0-1 Doxa Katokopias
@@ -141,7 +216,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:cypriotcup-20151104-enosis-neon-paralimni-olympiakos-nicosia-dia@sportc
  al
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20151104
 DTEND;VALUE=DATE:20151105
 SUMMARY:ENOSIS NEON | Cwpan Cyprus | Rownd gyntaf | 🏟️ | Olympiakos Ni
@@ -151,7 +226,7 @@ DESCRIPTION:Cic gyntaf: 13:00 (Europe/Madrid) · Cwpan Cyprus\nStadiwm: Tas
 END:VEVENT
 BEGIN:VEVENT
 UID:cypriotcup-20151104-enosis-neon-paralimni-olympiakos-nicosia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20151104T120000Z
 DTEND:20151104T134500Z
 SUMMARY:Enosis Neon Paralimni 0-1 Olympiakos Nicosia
@@ -160,7 +235,7 @@ LOCATION:Tasos Markou Stadium\, Paralimni
 END:VEVENT
 BEGIN:VEVENT
 UID:cypriotcup-20161026-enosis-neon-paralimni-aez-zakakiou-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20161026
 DTEND;VALUE=DATE:20161027
 SUMMARY:ENOSIS NEON | Cwpan Cyprus | Rownd gyntaf | 🏟️ | AEZ Zakakiou 
@@ -170,7 +245,7 @@ DESCRIPTION:Cic gyntaf: 15:00 (Europe/Madrid) · Cwpan Cyprus\nStadiwm: Tas
 END:VEVENT
 BEGIN:VEVENT
 UID:cypriotcup-20161026-enosis-neon-paralimni-aez-zakakiou@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20161026T130000Z
 DTEND:20161026T144500Z
 SUMMARY:Enosis Neon Paralimni 2-4 AEZ Zakakiou
@@ -179,7 +254,7 @@ LOCATION:Tasos Markou\, Paralimni
 END:VEVENT
 BEGIN:VEVENT
 UID:cypriotcup-20171213-alki-oroklini-enosis-neon-paralimni-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20171213
 DTEND;VALUE=DATE:20171214
 SUMMARY:ENOSIS NEON | Cwpan Cyprus | Rownd gyntaf | ✈️ | Alki Oroklini 
@@ -189,7 +264,7 @@ DESCRIPTION:Cic gyntaf: 17:00 (Europe/Madrid) · Cwpan Cyprus\nStadiwm: Amm
 END:VEVENT
 BEGIN:VEVENT
 UID:cypriotcup-20171213-alki-oroklini-enosis-neon-paralimni@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20171213T160000Z
 DTEND:20171213T174500Z
 SUMMARY:Alki Oroklini 0-0 Enosis Neon Paralimni
@@ -198,7 +273,7 @@ LOCATION:Ammochostos Stadium\, Larnaca
 END:VEVENT
 BEGIN:VEVENT
 UID:cypriotcup-20180117-enosis-neon-paralimni-pafos-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20180117
 DTEND;VALUE=DATE:20180118
 SUMMARY:ENOSIS NEON | Cwpan Cyprus | Rownd ail - Cymal cyntaf | 🏟️ | P
@@ -208,7 +283,7 @@ DESCRIPTION:Cic gyntaf: 16:00 (Europe/Madrid) · Cwpan Cyprus\nStadiwm: Par
 END:VEVENT
 BEGIN:VEVENT
 UID:cypriotcup-20180117-enosis-neon-paralimni-pafos@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20180117T150000Z
 DTEND:20180117T164500Z
 SUMMARY:Enosis Neon Paralimni 3-2 Pafos
@@ -217,7 +292,7 @@ LOCATION:Paralimni Stadium\, Paralimni
 END:VEVENT
 BEGIN:VEVENT
 UID:cypriotcup-20180221-pafos-enosis-neon-paralimni-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20180221
 DTEND;VALUE=DATE:20180222
 SUMMARY:ENOSIS NEON | Cwpan Cyprus | Rownd ail - Ail gymal | ✈️ | Pafos
@@ -227,7 +302,7 @@ DESCRIPTION:Cic gyntaf: 16:00 (Europe/Madrid) · Cwpan Cyprus\nStadiwm: Ste
 END:VEVENT
 BEGIN:VEVENT
 UID:cypriotcup-20180221-pafos-enosis-neon-paralimni@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20180221T150000Z
 DTEND:20180221T164500Z
 SUMMARY:Pafos 2-0 Enosis Neon Paralimni
@@ -237,7 +312,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:cypriotcup-20181219-enosis-neon-paralimni-digenis-oroklinis-dia@sportca
  l
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20181219
 DTEND;VALUE=DATE:20181220
 SUMMARY:ENOSIS NEON | Cwpan Cyprus | Rownd gyntaf | 🏟️ | Digenis Orokl
@@ -247,7 +322,7 @@ DESCRIPTION:Cic gyntaf: 13:30 (Europe/Madrid) · Cwpan Cyprus\nStadiwm: Tas
 END:VEVENT
 BEGIN:VEVENT
 UID:cypriotcup-20181219-enosis-neon-paralimni-digenis-oroklinis@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20181219T123000Z
 DTEND:20181219T141500Z
 SUMMARY:Enosis Neon Paralimni 5-1 Digenis Oroklinis
@@ -256,7 +331,7 @@ LOCATION:Tasos Markou Stadium\, Paralimni
 END:VEVENT
 BEGIN:VEVENT
 UID:cypriotcup-20190116-anorthosis-enosis-neon-paralimni-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20190116
 DTEND;VALUE=DATE:20190117
 SUMMARY:ENOSIS NEON | Cwpan Cyprus | Rownd ail - Cymal cyntaf | ✈️ | An
@@ -266,7 +341,7 @@ DESCRIPTION:Cic gyntaf: 13:00 (Europe/Madrid) · Cwpan Cyprus\nStadiwm: Ant
 END:VEVENT
 BEGIN:VEVENT
 UID:cypriotcup-20190116-anorthosis-enosis-neon-paralimni@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20190116T120000Z
 DTEND:20190116T134500Z
 SUMMARY:Anorthosis 2-3 Enosis Neon Paralimni
@@ -275,7 +350,7 @@ LOCATION:Antonis Papadopoulos Stadium\, Larnaca
 END:VEVENT
 BEGIN:VEVENT
 UID:cypriotcup-20190123-enosis-neon-paralimni-anorthosis-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20190123
 DTEND;VALUE=DATE:20190124
 SUMMARY:ENOSIS NEON | Cwpan Cyprus | Rownd ail - Ail gymal | 🏟️ | Anor
@@ -285,7 +360,7 @@ DESCRIPTION:Cic gyntaf: 17:00 (Europe/Madrid) · Cwpan Cyprus\nStadiwm: Par
 END:VEVENT
 BEGIN:VEVENT
 UID:cypriotcup-20190123-enosis-neon-paralimni-anorthosis@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20190123T160000Z
 DTEND:20190123T174500Z
 SUMMARY:Enosis Neon Paralimni 0-0 Anorthosis
@@ -294,7 +369,7 @@ LOCATION:Paralimni Municipal Stadium "Tasos Marcou"\, Paralimni
 END:VEVENT
 BEGIN:VEVENT
 UID:cypriotcup-20190220-pafos-enosis-neon-paralimni-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20190220
 DTEND;VALUE=DATE:20190221
 SUMMARY:ENOSIS NEON | Cwpan Cyprus | Rownd yr wyth olaf - Cymal cyntaf | 
@@ -304,7 +379,7 @@ DESCRIPTION:Cic gyntaf: 14:00 (Europe/Madrid) · Cwpan Cyprus\nStadiwm: Ste
 END:VEVENT
 BEGIN:VEVENT
 UID:cypriotcup-20190220-pafos-enosis-neon-paralimni@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20190220T130000Z
 DTEND:20190220T144500Z
 SUMMARY:Pafos 2-2 Enosis Neon Paralimni
@@ -313,7 +388,7 @@ LOCATION:Stelios Kyriakides Stadium\, Paphos
 END:VEVENT
 BEGIN:VEVENT
 UID:cypriotcup-20190227-enosis-neon-paralimni-pafos-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20190227
 DTEND;VALUE=DATE:20190228
 SUMMARY:ENOSIS NEON | Cwpan Cyprus | Rownd yr wyth olaf - Ail gymal | 🏟
@@ -323,7 +398,7 @@ DESCRIPTION:Cic gyntaf: 14:00 (Europe/Madrid) · Cwpan Cyprus\nStadiwm: Par
 END:VEVENT
 BEGIN:VEVENT
 UID:cypriotcup-20190227-enosis-neon-paralimni-pafos@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20190227T130000Z
 DTEND:20190227T144500Z
 SUMMARY:Enosis Neon Paralimni 1-1 Pafos
@@ -332,7 +407,7 @@ LOCATION:Paralimni Stadium\, Paralimni
 END:VEVENT
 BEGIN:VEVENT
 UID:cypriotcup-20190403-apoel-enosis-neon-paralimni-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20190403
 DTEND;VALUE=DATE:20190404
 SUMMARY:ENOSIS NEON | Cwpan Cyprus | Rowndiau cynderfynol - Cymal cyntaf | 
@@ -342,7 +417,7 @@ DESCRIPTION:Cic gyntaf: 17:00 (Europe/Madrid) · Cwpan Cyprus\nStadiwm: GSP
 END:VEVENT
 BEGIN:VEVENT
 UID:cypriotcup-20190403-apoel-enosis-neon-paralimni@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20190403T150000Z
 DTEND:20190403T164500Z
 SUMMARY:APOEL 1-0 Enosis Neon Paralimni
@@ -351,7 +426,7 @@ LOCATION:GSP Stadium\, Nicosia
 END:VEVENT
 BEGIN:VEVENT
 UID:cypriotcup-20190417-enosis-neon-paralimni-apoel-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20190417
 DTEND;VALUE=DATE:20190418
 SUMMARY:ENOSIS NEON | Cwpan Cyprus | Rowndiau cynderfynol - Ail gymal | 
@@ -361,7 +436,7 @@ DESCRIPTION:Cic gyntaf: 16:00 (Europe/Madrid) · Cwpan Cyprus\nStadiwm: Par
 END:VEVENT
 BEGIN:VEVENT
 UID:cypriotcup-20190417-enosis-neon-paralimni-apoel@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20190417T140000Z
 DTEND:20190417T154500Z
 SUMMARY:Enosis Neon Paralimni 2-2 APOEL
@@ -370,7 +445,7 @@ LOCATION:Paralimni Stadium\, Paralimni
 END:VEVENT
 BEGIN:VEVENT
 UID:cypriotcup-20261209-ael-limassol-enosis-neon-paralimni-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
 SUMMARY:ENOSIS NEON | Cwpan Cyprus | Rownd ail | ✈️ | AEL Limassol 🇨
@@ -379,7 +454,7 @@ DESCRIPTION:Cwpan Cyprus\nStadiwm: GSO Stadium\, Limassol
 END:VEVENT
 BEGIN:VEVENT
 UID:cypriotcup-20261209-ael-limassol-enosis-neon-paralimni@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
 SUMMARY:AEL Limassol 2-1 Enosis Neon Paralimni

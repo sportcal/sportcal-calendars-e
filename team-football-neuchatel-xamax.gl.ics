@@ -4,12 +4,409 @@ PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Neuchâtel Xamax · Totes les competicions
-X-WR-CALDESC:Totes les competicions: Champions\, Cup Winners' Cup\, Swiss C
- up.
-X-SPORTCAL-COMBINED:champions,cupwinnerscup,swisscup
+X-WR-CALDESC:Totes les competicions: Champions\, Cup Winners' Cup\, Europa 
+ League\, Swiss Cup.
+X-SPORTCAL-COMBINED:champions,cupwinnerscup,europa,swisscup
+BEGIN:VEVENT
+UID:europa-19810915-neuchatel-xamax-sparta-praag-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19810915
+DTEND;VALUE=DATE:19810916
+SUMMARY:XAMAX | Liga Europa | Primeira rolda | 🏟️ | Sparta Praag 🇨
+ 🇿
+DESCRIPTION:Inicio: 20:00 (Europe/Madrid) · Liga Europa da UEFA\nEstadio: 
+ Stade de la Maladière\, Neuchâtel
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19810915-neuchatel-xamax-sparta-praag@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19810915T180000Z
+DTEND:19810915T194500Z
+SUMMARY:Neuchâtel Xamax 4-0 Sparta Praag
+DESCRIPTION:Liga Europa da UEFA
+LOCATION:Stade de la Maladière\, Neuchâtel
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19810929-sparta-praag-neuchatel-xamax-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19810929
+DTEND;VALUE=DATE:19810930
+SUMMARY:XAMAX | Liga Europa | Primeira rolda | ✈️ | Sparta Praag 🇨
+ 🇿
+DESCRIPTION:Inicio: 16:00 (Europe/Madrid) · Liga Europa da UEFA\nEstadio: 
+ Stadion Letná\, Prague
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19810929-sparta-praag-neuchatel-xamax@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19810929T150000Z
+DTEND:19810929T164500Z
+SUMMARY:Sparta Praag 3-2 Neuchâtel Xamax
+DESCRIPTION:Liga Europa da UEFA
+LOCATION:Stadion Letná\, Prague
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19811021-malmo-ff-neuchatel-xamax-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19811021
+DTEND;VALUE=DATE:19811022
+SUMMARY:XAMAX | Liga Europa | Segunda rolda | ✈️ | Malmö FF 🇸🇪
+DESCRIPTION:Inicio: 18:00 (Europe/Madrid) · Liga Europa da UEFA\nEstadio: 
+ Malmö IP\, Malmö
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19811021-malmo-ff-neuchatel-xamax@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19811021T170000Z
+DTEND:19811021T184500Z
+SUMMARY:Malmö FF 0-1 Neuchâtel Xamax
+DESCRIPTION:Liga Europa da UEFA
+LOCATION:Malmö IP\, Malmö
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19811103-neuchatel-xamax-malmo-ff-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19811103
+DTEND;VALUE=DATE:19811104
+SUMMARY:XAMAX | Liga Europa | Segunda rolda | 🏟️ | Malmö FF 🇸🇪
+DESCRIPTION:Inicio: 20:00 (Europe/Madrid) · Liga Europa da UEFA\nEstadio: 
+ Stade de la Maladière\, Neuchâtel
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19811103-neuchatel-xamax-malmo-ff@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19811103T190000Z
+DTEND:19811103T204500Z
+SUMMARY:Neuchâtel Xamax 1-0 Malmö FF
+DESCRIPTION:Liga Europa da UEFA
+LOCATION:Stade de la Maladière\, Neuchâtel
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19811125-sporting-portugal-neuchatel-xamax-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19811125
+DTEND;VALUE=DATE:19811126
+SUMMARY:XAMAX | Liga Europa | Terceira rolda | ✈️ | Sporting Portugal 
+ 🇵🇹
+DESCRIPTION:Liga Europa da UEFA\nEstadio: Estádio José Alvalade\, Lisbon
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19811125-sporting-portugal-neuchatel-xamax@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19811125
+DTEND;VALUE=DATE:19811126
+SUMMARY:Sporting Portugal 0-0 Neuchâtel Xamax
+DESCRIPTION:Liga Europa da UEFA
+LOCATION:Estádio José Alvalade\, Lisbon
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19811209-neuchatel-xamax-sporting-portugal-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19811209
+DTEND;VALUE=DATE:19811210
+SUMMARY:XAMAX | Liga Europa | Terceira rolda | 🏟️ | Sporting Portugal 
+ 🇵🇹
+DESCRIPTION:Inicio: 20:00 (Europe/Madrid) · Liga Europa da UEFA\nEstadio: 
+ Stade de la Maladière\, Neuchâtel
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19811209-neuchatel-xamax-sporting-portugal@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19811209T190000Z
+DTEND:19811209T204500Z
+SUMMARY:Neuchâtel Xamax 1-0 Sporting Portugal
+DESCRIPTION:Liga Europa da UEFA
+LOCATION:Stade de la Maladière\, Neuchâtel
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19820303-hamburger-sv-neuchatel-xamax-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19820303
+DTEND;VALUE=DATE:19820304
+SUMMARY:XAMAX | Liga Europa | Cuartos de final | ✈️ | Hamburger SV
+DESCRIPTION:Inicio: 20:00 (Europe/Madrid) · Liga Europa da UEFA\nEstadio: 
+ Volksparkstadion\, Hamburg
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19820303-hamburger-sv-neuchatel-xamax@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19820303T190000Z
+DTEND:19820303T204500Z
+SUMMARY:Hamburger SV 3-2 Neuchâtel Xamax
+DESCRIPTION:Liga Europa da UEFA
+LOCATION:Volksparkstadion\, Hamburg
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19820317-neuchatel-xamax-hamburger-sv-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19820317
+DTEND;VALUE=DATE:19820318
+SUMMARY:XAMAX | Liga Europa | Cuartos de final | 🏟️ | Hamburger SV
+DESCRIPTION:Inicio: 20:00 (Europe/Madrid) · Liga Europa da UEFA\nEstadio: 
+ Stade de la Maladière\, Neuchâtel
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19820317-neuchatel-xamax-hamburger-sv@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19820317T190000Z
+DTEND:19820317T204500Z
+SUMMARY:Neuchâtel Xamax 0-0 Hamburger SV
+DESCRIPTION:Liga Europa da UEFA
+LOCATION:Stade de la Maladière\, Neuchâtel
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19840919-olympiakos-piraeus-neuchatel-xamax-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19840919
+DTEND;VALUE=DATE:19840920
+SUMMARY:XAMAX | Liga Europa | Primeira rolda | ✈️ | Olympiakos Piraeus 
+ 🇬🇷
+DESCRIPTION:Inicio: 19:30 (Europe/Madrid) · Liga Europa da UEFA\nEstadio: 
+ O.A.K.A "Spyros Louis"\, Athens
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19840919-olympiakos-piraeus-neuchatel-xamax@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19840919T173000Z
+DTEND:19840919T191500Z
+SUMMARY:Olympiakos Piraeus 1-0 Neuchâtel Xamax
+DESCRIPTION:Liga Europa da UEFA
+LOCATION:O.A.K.A "Spyros Louis"\, Athens
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19841003-neuchatel-xamax-olympiakos-piraeus-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19841003
+DTEND;VALUE=DATE:19841004
+SUMMARY:XAMAX | Liga Europa | Primeira rolda | 🏟️ | Olympiakos Piraeus
+  🇬🇷
+DESCRIPTION:Inicio: 19:00 (Europe/Madrid) · Liga Europa da UEFA\nEstadio: 
+ Stade de la Maladière\, Neuchâtel
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19841003-neuchatel-xamax-olympiakos-piraeus@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19841003T180000Z
+DTEND:19841003T194500Z
+SUMMARY:Neuchâtel Xamax 2-2 Olympiakos Piraeus
+DESCRIPTION:Liga Europa da UEFA
+LOCATION:Stade de la Maladière\, Neuchâtel
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19850918-neuchatel-xamax-sportul-studentesc-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19850918
+DTEND;VALUE=DATE:19850919
+SUMMARY:XAMAX | Liga Europa | Primeira rolda | 🏟️ | Sportul Studențes
+ c
+DESCRIPTION:Liga Europa da UEFA\nEstadio: Stade de la Maladière\, Neuchât
+ el
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19850918-neuchatel-xamax-sportul-studentesc@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19850918
+DTEND;VALUE=DATE:19850919
+SUMMARY:Neuchâtel Xamax 3-0 Sportul Studențesc
+DESCRIPTION:Liga Europa da UEFA
+LOCATION:Stade de la Maladière\, Neuchâtel
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19851002-sportul-studentesc-neuchatel-xamax-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19851002
+DTEND;VALUE=DATE:19851003
+SUMMARY:XAMAX | Liga Europa | Primeira rolda | ✈️ | Sportul Studențesc
+DESCRIPTION:Liga Europa da UEFA\nEstadio: Stadionul Sportul\, Bucharest
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19851002-sportul-studentesc-neuchatel-xamax@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19851002
+DTEND;VALUE=DATE:19851003
+SUMMARY:Sportul Studențesc 4-4 Neuchâtel Xamax
+DESCRIPTION:Liga Europa da UEFA
+LOCATION:Stadionul Sportul\, Bucharest
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19851023-lokomotiv-sofia-neuchatel-xamax-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19851023
+DTEND;VALUE=DATE:19851024
+SUMMARY:XAMAX | Liga Europa | Segunda rolda | ✈️ | Lokomotiv Sofia
+DESCRIPTION:Liga Europa da UEFA\nEstadio: Lokomotiv Stadium\, Sofia
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19851023-lokomotiv-sofia-neuchatel-xamax@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19851023
+DTEND;VALUE=DATE:19851024
+SUMMARY:Lokomotiv Sofia 1-1 Neuchâtel Xamax
+DESCRIPTION:Liga Europa da UEFA
+LOCATION:Lokomotiv Stadium\, Sofia
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19851106-neuchatel-xamax-lokomotiv-sofia-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19851106
+DTEND;VALUE=DATE:19851107
+SUMMARY:XAMAX | Liga Europa | Segunda rolda | 🏟️ | Lokomotiv Sofia
+DESCRIPTION:Liga Europa da UEFA\nEstadio: La Maladière\, Neuchâtel
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19851106-neuchatel-xamax-lokomotiv-sofia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19851106
+DTEND;VALUE=DATE:19851107
+SUMMARY:Neuchâtel Xamax 0-0 Lokomotiv Sofia
+DESCRIPTION:Liga Europa da UEFA
+LOCATION:La Maladière\, Neuchâtel
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19851127-dundee-united-neuchatel-xamax-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19851127
+DTEND;VALUE=DATE:19851128
+SUMMARY:XAMAX | Liga Europa | Terceira rolda | ✈️ | Dundee United
+DESCRIPTION:Liga Europa da UEFA\nEstadio: Tannadice Park\, Dundee
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19851127-dundee-united-neuchatel-xamax@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19851127
+DTEND;VALUE=DATE:19851128
+SUMMARY:Dundee United 2-1 Neuchâtel Xamax
+DESCRIPTION:Liga Europa da UEFA
+LOCATION:Tannadice Park\, Dundee
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19851211-neuchatel-xamax-dundee-united-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19851211
+DTEND;VALUE=DATE:19851212
+SUMMARY:XAMAX | Liga Europa | Terceira rolda | 🏟️ | Dundee United
+DESCRIPTION:Liga Europa da UEFA\nEstadio: La Maladière\, Neuchâtel
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19851211-neuchatel-xamax-dundee-united@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19851211
+DTEND;VALUE=DATE:19851212
+SUMMARY:Neuchâtel Xamax 3-1 Dundee United
+DESCRIPTION:Liga Europa da UEFA
+LOCATION:La Maladière\, Neuchâtel
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19860305-real-madrid-neuchatel-xamax-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19860305
+DTEND;VALUE=DATE:19860306
+SUMMARY:XAMAX | Liga Europa | Cuartos de final | ✈️ | Real Madrid 🇪
+ 🇸
+DESCRIPTION:Liga Europa da UEFA\nEstadio: Santiago Bernabéu\, Madrid
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19860305-real-madrid-neuchatel-xamax@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19860305
+DTEND;VALUE=DATE:19860306
+SUMMARY:Real Madrid 3-0 Neuchâtel Xamax
+DESCRIPTION:Liga Europa da UEFA
+LOCATION:Santiago Bernabéu\, Madrid
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19860319-neuchatel-xamax-real-madrid-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19860319
+DTEND;VALUE=DATE:19860320
+SUMMARY:XAMAX | Liga Europa | Cuartos de final | 🏟️ | Real Madrid 🇪
+ 🇸
+DESCRIPTION:Liga Europa da UEFA\nEstadio: La Maladière\, Neuchâtel
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19860319-neuchatel-xamax-real-madrid@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19860319
+DTEND;VALUE=DATE:19860320
+SUMMARY:Neuchâtel Xamax 2-0 Real Madrid
+DESCRIPTION:Liga Europa da UEFA
+LOCATION:La Maladière\, Neuchâtel
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19860916-neuchatel-xamax-lyngby-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19860916
+DTEND;VALUE=DATE:19860917
+SUMMARY:XAMAX | Liga Europa | Primeira rolda | 🏟️ | Lyngby
+DESCRIPTION:Inicio: 20:00 (Europe/Madrid) · Liga Europa da UEFA\nEstadio: 
+ Stade de la Maladière\, Neuchâtel
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19860916-neuchatel-xamax-lyngby@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19860916T180000Z
+DTEND:19860916T194500Z
+SUMMARY:Neuchâtel Xamax 2-0 Lyngby
+DESCRIPTION:Liga Europa da UEFA
+LOCATION:Stade de la Maladière\, Neuchâtel
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19861001-lyngby-neuchatel-xamax-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19861001
+DTEND;VALUE=DATE:19861002
+SUMMARY:XAMAX | Liga Europa | Primeira rolda | ✈️ | Lyngby
+DESCRIPTION:Inicio: 18:00 (Europe/Madrid) · Liga Europa da UEFA\nEstadio: 
+ Lyngby Stadium\, Kongens Lyngby
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19861001-lyngby-neuchatel-xamax@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19861001T170000Z
+DTEND:19861001T184500Z
+SUMMARY:Lyngby 1-3 Neuchâtel Xamax
+DESCRIPTION:Liga Europa da UEFA
+LOCATION:Lyngby Stadium\, Kongens Lyngby
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19861022-fc-groningen-neuchatel-xamax-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19861022
+DTEND;VALUE=DATE:19861023
+SUMMARY:XAMAX | Liga Europa | Segunda rolda | ✈️ | FC Groningen
+DESCRIPTION:Inicio: 19:00 (Europe/Madrid) · Liga Europa da UEFA\nEstadio: 
+ Stadion Oosterpark\, Groningen
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19861022-fc-groningen-neuchatel-xamax@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19861022T180000Z
+DTEND:19861022T194500Z
+SUMMARY:FC Groningen 0-0 Neuchâtel Xamax
+DESCRIPTION:Liga Europa da UEFA
+LOCATION:Stadion Oosterpark\, Groningen
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19861105-neuchatel-xamax-fc-groningen-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19861105
+DTEND;VALUE=DATE:19861106
+SUMMARY:XAMAX | Liga Europa | Segunda rolda | 🏟️ | FC Groningen
+DESCRIPTION:Inicio: 20:00 (Europe/Madrid) · Liga Europa da UEFA\nEstadio: 
+ Stade de la Maladière\, Neuchâtel
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19861105-neuchatel-xamax-fc-groningen@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19861105T190000Z
+DTEND:19861105T204500Z
+SUMMARY:Neuchâtel Xamax 1-1 FC Groningen
+DESCRIPTION:Liga Europa da UEFA
+LOCATION:Stade de la Maladière\, Neuchâtel
+END:VEVENT
 BEGIN:VEVENT
 UID:champions-19870916-neuchatel-xamax-kuusysi-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19870916
 DTEND;VALUE=DATE:19870917
 SUMMARY:XAMAX | Liga de Campións | Primeira rolda | 🏟️ | Kuusysi
@@ -18,7 +415,7 @@ DESCRIPTION:Inicio: 20:00 (Europe/Madrid) · Liga de Campións da UEFA\nEst
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19870916-neuchatel-xamax-kuusysi@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:19870916T180000Z
 DTEND:19870916T194500Z
 SUMMARY:Neuchâtel Xamax 5-0 Kuusysi
@@ -27,7 +424,7 @@ LOCATION:Stade de la Maladière\, Neuchâtel
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19870930-kuusysi-neuchatel-xamax-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19870930
 DTEND;VALUE=DATE:19871001
 SUMMARY:XAMAX | Liga de Campións | Primeira rolda | ✈️ | Kuusysi
@@ -36,7 +433,7 @@ DESCRIPTION:Inicio: 18:00 (Europe/Madrid) · Liga de Campións da UEFA\nEst
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19870930-kuusysi-neuchatel-xamax@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:19870930T170000Z
 DTEND:19870930T184500Z
 SUMMARY:Kuusysi 2-1 Neuchâtel Xamax
@@ -45,7 +442,7 @@ LOCATION:Lahti Stadium\, Lahti
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19871021-neuchatel-xamax-bayern-munchen-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19871021
 DTEND;VALUE=DATE:19871022
 SUMMARY:XAMAX | Liga de Campións | Segunda rolda | 🏟️ | Bayern Münch
@@ -55,7 +452,7 @@ DESCRIPTION:Inicio: 19:30 (Europe/Madrid) · Liga de Campións da UEFA\nEst
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19871021-neuchatel-xamax-bayern-munchen@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:19871021T183000Z
 DTEND:19871021T201500Z
 SUMMARY:Neuchâtel Xamax 2-1 Bayern München
@@ -64,7 +461,7 @@ LOCATION:Stade de la Maladière\, Neuchâtel
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19871104-bayern-munchen-neuchatel-xamax-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19871104
 DTEND;VALUE=DATE:19871105
 SUMMARY:XAMAX | Liga de Campións | Segunda rolda | ✈️ | Bayern Münche
@@ -74,7 +471,7 @@ DESCRIPTION:Inicio: 20:00 (Europe/Madrid) · Liga de Campións da UEFA\nEst
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19871104-bayern-munchen-neuchatel-xamax@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:19871104T190000Z
 DTEND:19871104T204500Z
 SUMMARY:Bayern München 2-0 Neuchâtel Xamax
@@ -83,7 +480,7 @@ LOCATION:Olympiastadion\, Munich
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19880907-ael-neuchatel-xamax-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19880907
 DTEND;VALUE=DATE:19880908
 SUMMARY:XAMAX | Liga de Campións | Primeira rolda | ✈️ | AEL
@@ -92,7 +489,7 @@ DESCRIPTION:Inicio: 16:00 (Europe/Madrid) · Liga de Campións da UEFA\nEst
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19880907-ael-neuchatel-xamax@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:19880907T140000Z
 DTEND:19880907T154500Z
 SUMMARY:AEL 2-1 Neuchâtel Xamax
@@ -101,7 +498,7 @@ LOCATION:Alcazar Stadium\, Larissa
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19881005-neuchatel-xamax-ael-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19881005
 DTEND;VALUE=DATE:19881006
 SUMMARY:XAMAX | Liga de Campións | Primeira rolda | 🏟️ | AEL
@@ -110,7 +507,7 @@ DESCRIPTION:Liga de Campións da UEFA\nEstadio: Stade de la Maladière\, Ne
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19881005-neuchatel-xamax-ael@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19881005
 DTEND;VALUE=DATE:19881006
 SUMMARY:Neuchâtel Xamax 2-1 AEL
@@ -119,7 +516,7 @@ LOCATION:Stade de la Maladière\, Neuchâtel
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19881026-neuchatel-xamax-galatasaray-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19881026
 DTEND;VALUE=DATE:19881027
 SUMMARY:XAMAX | Liga de Campións | Segunda rolda | 🏟️ | Galatasaray 
@@ -129,7 +526,7 @@ DESCRIPTION:Liga de Campións da UEFA\nEstadio: Stade de la Maladière\, Ne
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19881026-neuchatel-xamax-galatasaray@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19881026
 DTEND;VALUE=DATE:19881027
 SUMMARY:Neuchâtel Xamax 3-0 Galatasaray
@@ -138,7 +535,7 @@ LOCATION:Stade de la Maladière\, Neuchâtel
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19881109-galatasaray-neuchatel-xamax-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19881109
 DTEND;VALUE=DATE:19881110
 SUMMARY:XAMAX | Liga de Campións | Segunda rolda | ✈️ | Galatasaray 
@@ -148,7 +545,7 @@ DESCRIPTION:Liga de Campións da UEFA\nEstadio: Ali Sami Yen Stadium\, Ista
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19881109-galatasaray-neuchatel-xamax@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19881109
 DTEND;VALUE=DATE:19881110
 SUMMARY:Galatasaray 5-0 Neuchâtel Xamax
@@ -157,7 +554,7 @@ LOCATION:Ali Sami Yen Stadium\, Istanbul
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19900919-estrela-da-amadora-neuchatel-xamax-dia@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19900919
 DTEND;VALUE=DATE:19900920
 SUMMARY:XAMAX | Cup Winners' Cup | Primeira rolda | ✈️ | Estrela da Ama
@@ -167,7 +564,7 @@ DESCRIPTION:European Cup Winners' Cup\nEstadio: Estádio José Gomes\, Amad
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19900919-estrela-da-amadora-neuchatel-xamax@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19900919
 DTEND;VALUE=DATE:19900920
 SUMMARY:Estrela da Amadora 1-1 Neuchâtel Xamax
@@ -176,7 +573,7 @@ LOCATION:Estádio José Gomes\, Amadora
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19901003-neuchatel-xamax-estrela-da-amadora-dia@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19901003
 DTEND;VALUE=DATE:19901004
 SUMMARY:XAMAX | Cup Winners' Cup | Primeira rolda | 🏟️ | Estrela da Am
@@ -186,7 +583,7 @@ DESCRIPTION:European Cup Winners' Cup\nEstadio: Stade de la Maladière\, Ne
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19901003-neuchatel-xamax-estrela-da-amadora@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19901003
 DTEND;VALUE=DATE:19901004
 SUMMARY:Neuchâtel Xamax 1-1 Estrela da Amadora
@@ -195,8 +592,372 @@ DESCRIPTION:European Cup Winners' Cup\nEstrela da Amadora won 4–3 on pena
 LOCATION:Stade de la Maladière\, Neuchâtel
 END:VEVENT
 BEGIN:VEVENT
+UID:europa-19910917-neuchatel-xamax-floriana-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19910917
+DTEND;VALUE=DATE:19910918
+SUMMARY:XAMAX | Liga Europa | Primeira rolda | 🏟️ | Floriana
+DESCRIPTION:Inicio: 20:15 (Europe/Madrid) · Liga Europa da UEFA\nEstadio: 
+ Stade de la Maladière\, Neuchâtel
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19910917-neuchatel-xamax-floriana@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19910917T181500Z
+DTEND:19910917T200000Z
+SUMMARY:Neuchâtel Xamax 2-0 Floriana
+DESCRIPTION:Liga Europa da UEFA
+LOCATION:Stade de la Maladière\, Neuchâtel
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19911001-floriana-neuchatel-xamax-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19911001
+DTEND;VALUE=DATE:19911002
+SUMMARY:XAMAX | Liga Europa | Primeira rolda | ✈️ | Floriana
+DESCRIPTION:Inicio: 14:15 (Europe/Madrid) · Liga Europa da UEFA\nEstadio: 
+ National Stadium\, Ta' Qali
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19911001-floriana-neuchatel-xamax@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19911001T131500Z
+DTEND:19911001T150000Z
+SUMMARY:Floriana 0-0 Neuchâtel Xamax
+DESCRIPTION:Liga Europa da UEFA
+LOCATION:National Stadium\, Ta' Qali
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19911022-neuchatel-xamax-celtic-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19911022
+DTEND;VALUE=DATE:19911023
+SUMMARY:XAMAX | Liga Europa | Segunda rolda | 🏟️ | Celtic 🇬🇧
+DESCRIPTION:Inicio: 19:15 (Europe/Madrid) · Liga Europa da UEFA\nEstadio: 
+ Stade de la Maladière\, Neuchâtel
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19911022-neuchatel-xamax-celtic@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19911022T181500Z
+DTEND:19911022T200000Z
+SUMMARY:Neuchâtel Xamax 5-1 Celtic
+DESCRIPTION:Liga Europa da UEFA
+LOCATION:Stade de la Maladière\, Neuchâtel
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19911106-celtic-neuchatel-xamax-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19911106
+DTEND;VALUE=DATE:19911107
+SUMMARY:XAMAX | Liga Europa | Segunda rolda | ✈️ | Celtic 🇬🇧
+DESCRIPTION:Inicio: 20:10 (Europe/Madrid) · Liga Europa da UEFA\nEstadio: 
+ Celtic Park\, Glasgow
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19911106-celtic-neuchatel-xamax@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19911106T191000Z
+DTEND:19911106T205500Z
+SUMMARY:Celtic 1-0 Neuchâtel Xamax
+DESCRIPTION:Liga Europa da UEFA
+LOCATION:Celtic Park\, Glasgow
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19911127-neuchatel-xamax-real-madrid-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19911127
+DTEND;VALUE=DATE:19911128
+SUMMARY:XAMAX | Liga Europa | Terceira rolda | 🏟️ | Real Madrid 🇪
+ 🇸
+DESCRIPTION:Inicio: 20:30 (Europe/Madrid) · Liga Europa da UEFA\nEstadio: 
+ Stade de la Maladière\, Neuchâtel
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19911127-neuchatel-xamax-real-madrid@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19911127T193000Z
+DTEND:19911127T211500Z
+SUMMARY:Neuchâtel Xamax 1-0 Real Madrid
+DESCRIPTION:Liga Europa da UEFA
+LOCATION:Stade de la Maladière\, Neuchâtel
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19911212-real-madrid-neuchatel-xamax-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19911212
+DTEND;VALUE=DATE:19911213
+SUMMARY:XAMAX | Liga Europa | Terceira rolda | ✈️ | Real Madrid 🇪
+ 🇸
+DESCRIPTION:Inicio: 21:00 (Europe/Madrid) · Liga Europa da UEFA\nEstadio: 
+ Estadio Santiago Bernabéu\, Madrid
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19911212-real-madrid-neuchatel-xamax@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19911212T200000Z
+DTEND:19911212T214500Z
+SUMMARY:Real Madrid 4-0 Neuchâtel Xamax
+DESCRIPTION:Liga Europa da UEFA
+LOCATION:Estadio Santiago Bernabéu\, Madrid
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19920915-neuchatel-xamax-bk-frem-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19920915
+DTEND;VALUE=DATE:19920916
+SUMMARY:XAMAX | Liga Europa | Primeira rolda | 🏟️ | BK Frem
+DESCRIPTION:Inicio: 20:00 (Europe/Madrid) · Liga Europa da UEFA\nEstadio: 
+ Stade de la Maladière\, Neuchâtel
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19920915-neuchatel-xamax-bk-frem@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19920915T180000Z
+DTEND:19920915T194500Z
+SUMMARY:Neuchâtel Xamax 2-2 BK Frem
+DESCRIPTION:Liga Europa da UEFA
+LOCATION:Stade de la Maladière\, Neuchâtel
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19920929-bk-frem-neuchatel-xamax-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19920929
+DTEND;VALUE=DATE:19920930
+SUMMARY:XAMAX | Liga Europa | Primeira rolda | ✈️ | BK Frem
+DESCRIPTION:Inicio: 18:00 (Europe/Madrid) · Liga Europa da UEFA\nEstadio: 
+ Valby Idrætspark\, Copenhagen
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19920929-bk-frem-neuchatel-xamax@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19920929T170000Z
+DTEND:19920929T184500Z
+SUMMARY:BK Frem 4-1 Neuchâtel Xamax
+DESCRIPTION:Liga Europa da UEFA
+LOCATION:Valby Idrætspark\, Copenhagen
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19950808-red-star-belgrade-neuchatel-xamax-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19950808
+DTEND;VALUE=DATE:19950809
+SUMMARY:XAMAX | Liga Europa | Rolda previa | ✈️ | Red Star Belgrade 
+ 🇷🇸
+DESCRIPTION:Inicio: 20:00 (Europe/Madrid) · Liga Europa da UEFA\nEstadio: 
+ Red Star Stadium\, Belgrade
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19950808-red-star-belgrade-neuchatel-xamax@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19950808T180000Z
+DTEND:19950808T194500Z
+SUMMARY:Red Star Belgrade 0-1 Neuchâtel Xamax
+DESCRIPTION:Liga Europa da UEFA
+LOCATION:Red Star Stadium\, Belgrade
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19950822-neuchatel-xamax-red-star-belgrade-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19950822
+DTEND;VALUE=DATE:19950823
+SUMMARY:XAMAX | Liga Europa | Rolda previa | 🏟️ | Red Star Belgrade 
+ 🇷🇸
+DESCRIPTION:Inicio: 20:00 (Europe/Madrid) · Liga Europa da UEFA\nEstadio: 
+ Stade de la Maladière\, Neuchâtel
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19950822-neuchatel-xamax-red-star-belgrade@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19950822T180000Z
+DTEND:19950822T194500Z
+SUMMARY:Neuchâtel Xamax 0-0 Red Star Belgrade
+DESCRIPTION:Liga Europa da UEFA
+LOCATION:Stade de la Maladière\, Neuchâtel
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19950912-neuchatel-xamax-as-roma-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19950912
+DTEND;VALUE=DATE:19950913
+SUMMARY:XAMAX | Liga Europa | Primeira rolda | 🏟️ | AS Roma 🇮🇹
+DESCRIPTION:Inicio: 20:30 (Europe/Madrid) · Liga Europa da UEFA\nEstadio: 
+ Stade de la Maladière\, Neuchâtel
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19950912-neuchatel-xamax-as-roma@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19950912T183000Z
+DTEND:19950912T201500Z
+SUMMARY:Neuchâtel Xamax 1-1 AS Roma
+DESCRIPTION:Liga Europa da UEFA
+LOCATION:Stade de la Maladière\, Neuchâtel
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19950926-as-roma-neuchatel-xamax-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19950926
+DTEND;VALUE=DATE:19950927
+SUMMARY:XAMAX | Liga Europa | Primeira rolda | ✈️ | AS Roma 🇮🇹
+DESCRIPTION:Inicio: 18:00 (Europe/Madrid) · Liga Europa da UEFA\nEstadio: 
+ Stadio Olimpico\, Rome
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19950926-as-roma-neuchatel-xamax@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19950926T170000Z
+DTEND:19950926T184500Z
+SUMMARY:AS Roma 4-0 Neuchâtel Xamax
+DESCRIPTION:Liga Europa da UEFA
+LOCATION:Stadio Olimpico\, Rome
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19960910-dynamo-kyiv-neuchatel-xamax-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19960910
+DTEND;VALUE=DATE:19960911
+SUMMARY:XAMAX | Liga Europa | Primeira rolda | ✈️ | Dynamo Kyiv
+DESCRIPTION:Inicio: 18:00 (Europe/Madrid) · Liga Europa da UEFA\nEstadio: 
+ NSK Olimpiyskyi\, Kyiv
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19960910-dynamo-kyiv-neuchatel-xamax@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19960910T160000Z
+DTEND:19960910T174500Z
+SUMMARY:Dynamo Kyiv 0-0 Neuchâtel Xamax
+DESCRIPTION:Liga Europa da UEFA
+LOCATION:NSK Olimpiyskyi\, Kyiv
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19960924-neuchatel-xamax-dynamo-kyiv-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19960924
+DTEND;VALUE=DATE:19960925
+SUMMARY:XAMAX | Liga Europa | Primeira rolda | 🏟️ | Dynamo Kyiv
+DESCRIPTION:Inicio: 20:00 (Europe/Madrid) · Liga Europa da UEFA\nEstadio: 
+ Stade de la Maladière\, Neuchâtel
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19960924-neuchatel-xamax-dynamo-kyiv@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19960924T180000Z
+DTEND:19960924T194500Z
+SUMMARY:Neuchâtel Xamax 2-1 Dynamo Kyiv
+DESCRIPTION:Liga Europa da UEFA
+LOCATION:Stade de la Maladière\, Neuchâtel
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19961015-helsingborg-neuchatel-xamax-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19961015
+DTEND;VALUE=DATE:19961016
+SUMMARY:XAMAX | Liga Europa | Segunda rolda | ✈️ | Helsingborg
+DESCRIPTION:Inicio: 20:00 (Europe/Madrid) · Liga Europa da UEFA\nEstadio: 
+ Olympia\, Helsingborg
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19961015-helsingborg-neuchatel-xamax@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19961015T180000Z
+DTEND:19961015T194500Z
+SUMMARY:Helsingborg 2-0 Neuchâtel Xamax
+DESCRIPTION:Liga Europa da UEFA
+LOCATION:Olympia\, Helsingborg
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19961029-neuchatel-xamax-helsingborg-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19961029
+DTEND;VALUE=DATE:19961030
+SUMMARY:XAMAX | Liga Europa | Segunda rolda | 🏟️ | Helsingborg
+DESCRIPTION:Inicio: 20:15 (Europe/Madrid) · Liga Europa da UEFA\nEstadio: 
+ Stade de la Maladière\, Neuchâtel
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19961029-neuchatel-xamax-helsingborg@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19961029T191500Z
+DTEND:19961029T210000Z
+SUMMARY:Neuchâtel Xamax 1-1 Helsingborg
+DESCRIPTION:Liga Europa da UEFA
+LOCATION:Stade de la Maladière\, Neuchâtel
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19970916-inter-neuchatel-xamax-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19970916
+DTEND;VALUE=DATE:19970917
+SUMMARY:XAMAX | Liga Europa | Primeira rolda | ✈️ | Inter 🇮🇹
+DESCRIPTION:Inicio: 20:45 (Europe/Madrid) · Liga Europa da UEFA\nEstadio: 
+ Stadio Giuseppe Meazza\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19970916-inter-neuchatel-xamax@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19970916T184500Z
+DTEND:19970916T203000Z
+SUMMARY:Inter 2-0 Neuchâtel Xamax
+DESCRIPTION:Liga Europa da UEFA
+LOCATION:Stadio Giuseppe Meazza\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19970930-neuchatel-xamax-inter-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19970930
+DTEND;VALUE=DATE:19971001
+SUMMARY:XAMAX | Liga Europa | Primeira rolda | 🏟️ | Inter 🇮🇹
+DESCRIPTION:Inicio: 20:45 (Europe/Madrid) · Liga Europa da UEFA\nEstadio: 
+ Stade de la Maladière\, Neuchâtel
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19970930-neuchatel-xamax-inter@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19970930T184500Z
+DTEND:19970930T203000Z
+SUMMARY:Neuchâtel Xamax 0-2 Inter
+DESCRIPTION:Liga Europa da UEFA
+LOCATION:Stade de la Maladière\, Neuchâtel
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20030924-auxerre-neuchatel-xamax-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20030924
+DTEND;VALUE=DATE:20030925
+SUMMARY:XAMAX | Liga Europa | Primeira rolda | ✈️ | Auxerre
+DESCRIPTION:Inicio: 20:45 (Europe/Madrid) · Liga Europa da UEFA\nEstadio: 
+ Stade Abbé-Deschamps\, Auxerre
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20030924-auxerre-neuchatel-xamax@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20030924T184500Z
+DTEND:20030924T203000Z
+SUMMARY:Auxerre 1-0 Neuchâtel Xamax
+DESCRIPTION:Liga Europa da UEFA
+LOCATION:Stade Abbé-Deschamps\, Auxerre
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20031015-neuchatel-xamax-auxerre-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20031015
+DTEND;VALUE=DATE:20031016
+SUMMARY:XAMAX | Liga Europa | Primeira rolda | 🏟️ | Auxerre
+DESCRIPTION:Inicio: 20:15 (Europe/Madrid) · Liga Europa da UEFA\nEstadio: 
+ La Maladière\, Neuchâtel
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20031015-neuchatel-xamax-auxerre@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20031015T181500Z
+DTEND:20031015T200000Z
+SUMMARY:Neuchâtel Xamax 0-1 Auxerre
+DESCRIPTION:Liga Europa da UEFA
+LOCATION:La Maladière\, Neuchâtel
+END:VEVENT
+BEGIN:VEVENT
 UID:swisscup-20100918-fc-uznach-neuchatel-xamax-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20100918
 DTEND;VALUE=DATE:20100919
 SUMMARY:XAMAX | Copa de Suíza | Rolda 1 | ✈️ | FC Uznach 🇨🇭
@@ -204,7 +965,7 @@ DESCRIPTION:Copa de Suíza
 END:VEVENT
 BEGIN:VEVENT
 UID:swisscup-20100918-fc-uznach-neuchatel-xamax@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20100918
 DTEND;VALUE=DATE:20100919
 SUMMARY:FC Uznach 1-3 Neuchâtel Xamax
@@ -212,7 +973,7 @@ DESCRIPTION:Copa de Suíza
 END:VEVENT
 BEGIN:VEVENT
 UID:swisscup-20101016-fc-chiasso-neuchatel-xamax-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20101016
 DTEND;VALUE=DATE:20101017
 SUMMARY:XAMAX | Copa de Suíza | Rolda 2 | ✈️ | FC Chiasso 🇨🇭
@@ -220,7 +981,7 @@ DESCRIPTION:Copa de Suíza
 END:VEVENT
 BEGIN:VEVENT
 UID:swisscup-20101016-fc-chiasso-neuchatel-xamax@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20101016
 DTEND;VALUE=DATE:20101017
 SUMMARY:FC Chiasso 0-0 Neuchâtel Xamax
@@ -228,7 +989,7 @@ DESCRIPTION:Copa de Suíza\nDespois da prórroga.
 END:VEVENT
 BEGIN:VEVENT
 UID:swisscup-20101121-neuchatel-xamax-ac-bellinzona-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20101121
 DTEND;VALUE=DATE:20101122
 SUMMARY:XAMAX | Copa de Suíza | Rolda 3 | 🏟️ | AC Bellinzona 🇨🇭
@@ -236,7 +997,7 @@ DESCRIPTION:Copa de Suíza
 END:VEVENT
 BEGIN:VEVENT
 UID:swisscup-20101121-neuchatel-xamax-ac-bellinzona@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20101121
 DTEND;VALUE=DATE:20101122
 SUMMARY:Neuchâtel Xamax 1-0 AC Bellinzona
@@ -244,7 +1005,7 @@ DESCRIPTION:Copa de Suíza
 END:VEVENT
 BEGIN:VEVENT
 UID:swisscup-20110302-fc-thun-neuchatel-xamax-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20110302
 DTEND;VALUE=DATE:20110303
 SUMMARY:XAMAX | Copa de Suíza | Cuartos de final | ✈️ | FC Thun 🇨
@@ -254,7 +1015,7 @@ DESCRIPTION:Inicio: 19:45 (Europe/Madrid) · Copa de Suíza\nEstadio: Stadi
 END:VEVENT
 BEGIN:VEVENT
 UID:swisscup-20110302-fc-thun-neuchatel-xamax@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20110302T184500Z
 DTEND:20110302T203000Z
 SUMMARY:FC Thun 1-1 Neuchâtel Xamax
@@ -263,7 +1024,7 @@ LOCATION:Stadion Lachen\, Thun
 END:VEVENT
 BEGIN:VEVENT
 UID:swisscup-20110425-fc-zurich-neuchatel-xamax-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20110425
 DTEND;VALUE=DATE:20110426
 SUMMARY:XAMAX | Copa de Suíza | Semifinais | ✈️ | FC Zürich 🇨🇭
@@ -272,7 +1033,7 @@ DESCRIPTION:Inicio: 17:45 (Europe/Madrid) · Copa de Suíza\nEstadio: Letzi
 END:VEVENT
 BEGIN:VEVENT
 UID:swisscup-20110425-fc-zurich-neuchatel-xamax@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20110425T154500Z
 DTEND:20110425T173000Z
 SUMMARY:FC Zürich 1-1 Neuchâtel Xamax
@@ -281,7 +1042,7 @@ LOCATION:Letzigrund\, Zürich
 END:VEVENT
 BEGIN:VEVENT
 UID:swisscup-20110529-neuchatel-xamax-fc-sion-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20110529
 DTEND;VALUE=DATE:20110530
 SUMMARY:XAMAX | Copa de Suíza | Final | 🏟️ | FC Sion 🇨🇭
@@ -290,7 +1051,7 @@ DESCRIPTION:Inicio: 17:30 (Europe/Madrid) · Copa de Suíza\nEstadio: St. J
 END:VEVENT
 BEGIN:VEVENT
 UID:swisscup-20110529-neuchatel-xamax-fc-sion@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20110529T153000Z
 DTEND:20110529T171500Z
 SUMMARY:Neuchâtel Xamax 0-2 FC Sion
@@ -299,7 +1060,7 @@ LOCATION:St. Jakob-Park\, Basel
 END:VEVENT
 BEGIN:VEVENT
 UID:swisscup-20110918-fc-chur-97-neuchatel-xamax-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20110918
 DTEND;VALUE=DATE:20110919
 SUMMARY:XAMAX | Copa de Suíza | Rolda 1 | ✈️ | FC Chur 97 🇨🇭
@@ -307,7 +1068,7 @@ DESCRIPTION:Copa de Suíza
 END:VEVENT
 BEGIN:VEVENT
 UID:swisscup-20110918-fc-chur-97-neuchatel-xamax@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20110918
 DTEND;VALUE=DATE:20110919
 SUMMARY:FC Chur 97 1-2 Neuchâtel Xamax
@@ -315,7 +1076,7 @@ DESCRIPTION:Copa de Suíza
 END:VEVENT
 BEGIN:VEVENT
 UID:swisscup-20111016-sc-kriens-neuchatel-xamax-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20111016
 DTEND;VALUE=DATE:20111017
 SUMMARY:XAMAX | Copa de Suíza | Rolda 2 | ✈️ | SC Kriens 🇨🇭
@@ -323,7 +1084,7 @@ DESCRIPTION:Copa de Suíza
 END:VEVENT
 BEGIN:VEVENT
 UID:swisscup-20111016-sc-kriens-neuchatel-xamax@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20111016
 DTEND;VALUE=DATE:20111017
 SUMMARY:SC Kriens 2-1 Neuchâtel Xamax
@@ -331,7 +1092,7 @@ DESCRIPTION:Copa de Suíza
 END:VEVENT
 BEGIN:VEVENT
 UID:swisscup-20261018-langenthal-neuchatel-xamax-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20261018
 DTEND;VALUE=DATE:20261019
 SUMMARY:XAMAX | Copa de Suíza | Segunda rolda | ✈️ | Langenthal 🇨
@@ -341,7 +1102,7 @@ DESCRIPTION:Inicio: 15:00 (Europe/Madrid) · Copa de Suíza\nEstadio: Rankm
 END:VEVENT
 BEGIN:VEVENT
 UID:swisscup-20261018-langenthal-neuchatel-xamax@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20261018T130000Z
 DTEND:20261018T144500Z
 SUMMARY:Langenthal 2-3 Neuchâtel Xamax
@@ -350,7 +1111,7 @@ LOCATION:Rankmatte\, Langenthal
 END:VEVENT
 BEGIN:VEVENT
 UID:swisscup-20261203-neuchatel-xamax-servette-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20261203
 DTEND;VALUE=DATE:20261204
 SUMMARY:XAMAX | Copa de Suíza | Terceira rolda | 🏟️ | Servette 🇨
@@ -360,7 +1121,7 @@ DESCRIPTION:Inicio: 20:30 (Europe/Madrid) · Copa de Suíza\nEstadio: Stade
 END:VEVENT
 BEGIN:VEVENT
 UID:swisscup-20261203-neuchatel-xamax-servette@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20261203T193000Z
 DTEND:20261203T211500Z
 SUMMARY:Neuchâtel Xamax 0-3 Servette

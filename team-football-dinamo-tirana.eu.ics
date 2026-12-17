@@ -4,12 +4,13 @@ PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Dinamo Tirana · Totes les competicions
-X-WR-CALDESC:Totes les competicions: Champions\, Cup Winners' Cup\, Albania
- n Cup\, Albanian Supercup.
-X-SPORTCAL-COMBINED:champions,cupwinnerscup,kupashqiperise,superkupaal
+X-WR-CALDESC:Totes les competicions: Champions\, Cup Winners' Cup\, Europa 
+ League\, Albanian Cup\, Albanian Supercup.
+X-SPORTCAL-COMBINED:champions,cupwinnerscup,europa,kupashqiperise,superkupa
+ al
 BEGIN:VEVENT
 UID:champions-19800917-dinamo-tirana-ajax-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19800917
 DTEND;VALUE=DATE:19800918
 SUMMARY:DINAMO TIRANA | Txapeldunen Liga | Lehen kanporaketa | 🏟️ | Aj
@@ -19,7 +20,7 @@ DESCRIPTION:UEFA Txapeldunen Liga\nEstadioa: Stadiumi Kombëtar Qemal Stafa
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19800917-dinamo-tirana-ajax@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19800917
 DTEND;VALUE=DATE:19800918
 SUMMARY:Dinamo Tirana 0-2 Ajax
@@ -28,7 +29,7 @@ LOCATION:Stadiumi Kombëtar Qemal Stafa\, Tirana
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19801001-ajax-dinamo-tirana-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19801001
 DTEND;VALUE=DATE:19801002
 SUMMARY:DINAMO TIRANA | Txapeldunen Liga | Lehen kanporaketa | ✈️ | Aja
@@ -37,7 +38,7 @@ DESCRIPTION:UEFA Txapeldunen Liga\nEstadioa: Olympisch Stadion\, Amsterdam
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19801001-ajax-dinamo-tirana@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19801001
 DTEND;VALUE=DATE:19801002
 SUMMARY:Ajax 1-0 Dinamo Tirana
@@ -45,8 +46,46 @@ DESCRIPTION:UEFA Txapeldunen Liga
 LOCATION:Olympisch Stadion\, Amsterdam
 END:VEVENT
 BEGIN:VEVENT
+UID:europa-19810916-dinamo-tirana-carl-zeiss-jena-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19810916
+DTEND;VALUE=DATE:19810917
+SUMMARY:DINAMO TIRANA | Europa Liga | Lehen kanporaketa | 🏟️ | Carl Ze
+ iss Jena
+DESCRIPTION:Hasiera: 16:30 (Europe/Madrid) · UEFA Europa Liga\nEstadioa: S
+ elman Stërmasi Stadium\, Tirana
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19810916-dinamo-tirana-carl-zeiss-jena@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19810916T143000Z
+DTEND:19810916T161500Z
+SUMMARY:Dinamo Tirana 1-0 Carl Zeiss Jena
+DESCRIPTION:UEFA Europa Liga
+LOCATION:Selman Stërmasi Stadium\, Tirana
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19810930-carl-zeiss-jena-dinamo-tirana-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19810930
+DTEND;VALUE=DATE:19811001
+SUMMARY:DINAMO TIRANA | Europa Liga | Lehen kanporaketa | ✈️ | Carl Zei
+ ss Jena
+DESCRIPTION:Hasiera: 19:00 (Europe/Madrid) · UEFA Europa Liga\nEstadioa: E
+ rnst-Abbe-Sportfeld\, Jena
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19810930-carl-zeiss-jena-dinamo-tirana@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19810930T180000Z
+DTEND:19810930T194500Z
+SUMMARY:Carl Zeiss Jena 4-0 Dinamo Tirana
+DESCRIPTION:UEFA Europa Liga
+LOCATION:Ernst-Abbe-Sportfeld\, Jena
+END:VEVENT
+BEGIN:VEVENT
 UID:cupwinnerscup-19820915-aberdeen-dinamo-tirana-dia@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19820915
 DTEND;VALUE=DATE:19820916
 SUMMARY:DINAMO TIRANA | Cup Winners' Cup | Lehen kanporaketa | ✈️ | Abe
@@ -56,7 +95,7 @@ DESCRIPTION:European Cup Winners' Cup\nEstadioa: Pittodrie Stadium\, Aberde
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19820915-aberdeen-dinamo-tirana@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19820915
 DTEND;VALUE=DATE:19820916
 SUMMARY:Aberdeen 1-0 Dinamo Tirana
@@ -65,7 +104,7 @@ LOCATION:Pittodrie Stadium\, Aberdeen
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19820929-dinamo-tirana-aberdeen-dia@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19820929
 DTEND;VALUE=DATE:19820930
 SUMMARY:DINAMO TIRANA | Cup Winners' Cup | Lehen kanporaketa | 🏟️ | Ab
@@ -75,7 +114,7 @@ DESCRIPTION:European Cup Winners' Cup\nEstadioa: Qemal Stafa Stadium\, Tira
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19820929-dinamo-tirana-aberdeen@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19820929
 DTEND;VALUE=DATE:19820930
 SUMMARY:Dinamo Tirana 0-0 Aberdeen
@@ -83,8 +122,80 @@ DESCRIPTION:European Cup Winners' Cup
 LOCATION:Qemal Stafa Stadium\, Tirana
 END:VEVENT
 BEGIN:VEVENT
+UID:europa-19850918-dinamo-tirana-amrun-spartans-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19850918
+DTEND;VALUE=DATE:19850919
+SUMMARY:DINAMO TIRANA | Europa Liga | Lehen kanporaketa | 🏟️ | Ħamrun
+  Spartans
+DESCRIPTION:UEFA Europa Liga\nEstadioa: Qemal Stafa Stadium\, Tirana
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19850918-dinamo-tirana-amrun-spartans@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19850918
+DTEND;VALUE=DATE:19850919
+SUMMARY:Dinamo Tirana 1-0 Ħamrun Spartans
+DESCRIPTION:UEFA Europa Liga
+LOCATION:Qemal Stafa Stadium\, Tirana
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19851002-amrun-spartans-dinamo-tirana-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19851002
+DTEND;VALUE=DATE:19851003
+SUMMARY:DINAMO TIRANA | Europa Liga | Lehen kanporaketa | ✈️ | Ħamrun 
+ Spartans
+DESCRIPTION:UEFA Europa Liga\nEstadioa: Victor Tedesco Stadium\, Hamrun
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19851002-amrun-spartans-dinamo-tirana@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19851002
+DTEND;VALUE=DATE:19851003
+SUMMARY:Ħamrun Spartans 0-0 Dinamo Tirana
+DESCRIPTION:UEFA Europa Liga
+LOCATION:Victor Tedesco Stadium\, Hamrun
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19851023-dinamo-tirana-sporting-portugal-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19851023
+DTEND;VALUE=DATE:19851024
+SUMMARY:DINAMO TIRANA | Europa Liga | Bigarren kanporaketa | 🏟️ | Spor
+ ting Portugal 🇵🇹
+DESCRIPTION:UEFA Europa Liga\nEstadioa: Qemal Stafa Stadium\, Tirana
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19851023-dinamo-tirana-sporting-portugal@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19851023
+DTEND;VALUE=DATE:19851024
+SUMMARY:Dinamo Tirana 0-0 Sporting Portugal
+DESCRIPTION:UEFA Europa Liga
+LOCATION:Qemal Stafa Stadium\, Tirana
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19851106-sporting-portugal-dinamo-tirana-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19851106
+DTEND;VALUE=DATE:19851107
+SUMMARY:DINAMO TIRANA | Europa Liga | Bigarren kanporaketa | ✈️ | Sport
+ ing Portugal 🇵🇹
+DESCRIPTION:UEFA Europa Liga\nEstadioa: José Alvalade\, Lisbon
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19851106-sporting-portugal-dinamo-tirana@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19851106
+DTEND;VALUE=DATE:19851107
+SUMMARY:Sporting Portugal 1-0 Dinamo Tirana
+DESCRIPTION:UEFA Europa Liga
+LOCATION:José Alvalade\, Lisbon
+END:VEVENT
+BEGIN:VEVENT
 UID:champions-19860917-besiktas-dinamo-tirana-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19860917
 DTEND;VALUE=DATE:19860918
 SUMMARY:DINAMO TIRANA | Txapeldunen Liga | Lehen kanporaketa | ✈️ | Be
@@ -94,7 +205,7 @@ DESCRIPTION:Hasiera: 14:30 (Europe/Madrid) · UEFA Txapeldunen Liga\nEstadi
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19860917-besiktas-dinamo-tirana@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:19860917T123000Z
 DTEND:19860917T141500Z
 SUMMARY:Beşiktaş 2-0 Dinamo Tirana
@@ -103,7 +214,7 @@ LOCATION:Ali Sami Yen Stadyumu\, Istanbul
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19861001-dinamo-tirana-besiktas-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19861001
 DTEND;VALUE=DATE:19861002
 SUMMARY:DINAMO TIRANA | Txapeldunen Liga | Lehen kanporaketa | 🏟️ | Be
@@ -113,7 +224,7 @@ DESCRIPTION:Hasiera: 13:30 (Europe/Madrid) · UEFA Txapeldunen Liga\nEstadi
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19861001-dinamo-tirana-besiktas@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:19861001T123000Z
 DTEND:19861001T141500Z
 SUMMARY:Dinamo Tirana 0-1 Beşiktaş
@@ -122,7 +233,7 @@ LOCATION:Qemal Stafa Stadium\, Tirana
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19890816-chernomorets-dinamo-tirana-dia@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19890816
 DTEND;VALUE=DATE:19890817
 SUMMARY:DINAMO TIRANA | Cup Winners' Cup | Aurre-kanporaketa | ✈️ | Che
@@ -131,7 +242,7 @@ DESCRIPTION:European Cup Winners' Cup\nEstadioa: Deveti Septemvri\, Burgas
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19890816-chernomorets-dinamo-tirana@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19890816
 DTEND;VALUE=DATE:19890817
 SUMMARY:Chernomorets 3-1 Dinamo Tirana
@@ -140,7 +251,7 @@ LOCATION:Deveti Septemvri\, Burgas
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19890830-dinamo-tirana-chernomorets-dia@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19890830
 DTEND;VALUE=DATE:19890831
 SUMMARY:DINAMO TIRANA | Cup Winners' Cup | Aurre-kanporaketa | 🏟️ | Ch
@@ -150,7 +261,7 @@ DESCRIPTION:European Cup Winners' Cup\nEstadioa: Qemal Stafa Stadium\, Tira
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19890830-dinamo-tirana-chernomorets@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19890830
 DTEND;VALUE=DATE:19890831
 SUMMARY:Dinamo Tirana 4-0 Chernomorets
@@ -159,7 +270,7 @@ LOCATION:Qemal Stafa Stadium\, Tirana
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19890913-dinamo-tirana-dinamo-bucuresti-dia@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19890913
 DTEND;VALUE=DATE:19890914
 SUMMARY:DINAMO TIRANA | Cup Winners' Cup | Lehen kanporaketa | 🏟️ | Di
@@ -169,7 +280,7 @@ DESCRIPTION:European Cup Winners' Cup\nEstadioa: Qemal Stafa Stadium\, Tira
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19890913-dinamo-tirana-dinamo-bucuresti@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19890913
 DTEND;VALUE=DATE:19890914
 SUMMARY:Dinamo Tirana 1-0 Dinamo București
@@ -178,7 +289,7 @@ LOCATION:Qemal Stafa Stadium\, Tirana
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19890926-dinamo-bucuresti-dinamo-tirana-dia@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19890926
 DTEND;VALUE=DATE:19890927
 SUMMARY:DINAMO TIRANA | Cup Winners' Cup | Lehen kanporaketa | ✈️ | Din
@@ -188,7 +299,7 @@ DESCRIPTION:European Cup Winners' Cup\nEstadioa: Stadionul Dinamo\, Buchare
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19890926-dinamo-bucuresti-dinamo-tirana@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19890926
 DTEND;VALUE=DATE:19890927
 SUMMARY:Dinamo București 2-0 Dinamo Tirana
@@ -197,7 +308,7 @@ LOCATION:Stadionul Dinamo\, Bucharest
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19900919-olympique-marseille-dinamo-tirana-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19900919
 DTEND;VALUE=DATE:19900920
 SUMMARY:DINAMO TIRANA | Txapeldunen Liga | Lehen kanporaketa | ✈️ | Oly
@@ -207,7 +318,7 @@ DESCRIPTION:Hasiera: 20:30 (Europe/Madrid) · UEFA Txapeldunen Liga\nEstadi
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19900919-olympique-marseille-dinamo-tirana@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:19900919T183000Z
 DTEND:19900919T201500Z
 SUMMARY:Olympique Marseille 5-1 Dinamo Tirana
@@ -216,7 +327,7 @@ LOCATION:Stade Vélodrome\, Marseille
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19901003-dinamo-tirana-olympique-marseille-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19901003
 DTEND;VALUE=DATE:19901004
 SUMMARY:DINAMO TIRANA | Txapeldunen Liga | Lehen kanporaketa | 🏟️ | Ol
@@ -226,7 +337,7 @@ DESCRIPTION:Hasiera: 14:30 (Europe/Madrid) · UEFA Txapeldunen Liga\nEstadi
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19901003-dinamo-tirana-olympique-marseille@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:19901003T133000Z
 DTEND:19901003T151500Z
 SUMMARY:Dinamo Tirana 0-0 Olympique Marseille
@@ -235,7 +346,7 @@ LOCATION:Qemal Stafa Stadium\, Tirana
 END:VEVENT
 BEGIN:VEVENT
 UID:superkupaal-20100816-besa-kavaje-dinamo-tirana-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20100816
 DTEND;VALUE=DATE:20100817
 SUMMARY:DINAMO TIRANA | Albania Superkopa | Finala | ✈️ | Besa Kavajë 
@@ -245,7 +356,7 @@ DESCRIPTION:Hasiera: 21:30 (Europe/Madrid) · Albania Superkopa\nEstadioa:
 END:VEVENT
 BEGIN:VEVENT
 UID:superkupaal-20100816-besa-kavaje-dinamo-tirana@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20100816T193000Z
 DTEND:20100816T211500Z
 SUMMARY:Besa Kavajë 3-1 Dinamo Tirana
@@ -254,7 +365,7 @@ LOCATION:Niko Dovana Stadium\, Durrës
 END:VEVENT
 BEGIN:VEVENT
 UID:kupashqiperise-20201101-flamurtari-dinamo-tirana-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20201101
 DTEND;VALUE=DATE:20201102
 SUMMARY:DINAMO TIRANA | Albania Kopa | Lehen kanporaketa | ✈️ | Flamurt
@@ -264,7 +375,7 @@ DESCRIPTION:Hasiera: 13:30 (Europe/Madrid) · Albania Kopa\nEstadioa: Flamu
 END:VEVENT
 BEGIN:VEVENT
 UID:kupashqiperise-20201101-flamurtari-dinamo-tirana@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20201101T123000Z
 DTEND:20201101T141500Z
 SUMMARY:Flamurtari 1-2 Dinamo Tirana
@@ -273,7 +384,7 @@ LOCATION:Flamurtari Stadium\, Vlorë
 END:VEVENT
 BEGIN:VEVENT
 UID:kupashqiperise-20201112-bylis-dinamo-tirana-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20201112
 DTEND;VALUE=DATE:20201113
 SUMMARY:DINAMO TIRANA | Albania Kopa | Bigarren kanporaketa | ✈️ | Byli
@@ -283,7 +394,7 @@ DESCRIPTION:Hasiera: 13:30 (Europe/Madrid) · Albania Kopa\nEstadioa: Adush
 END:VEVENT
 BEGIN:VEVENT
 UID:kupashqiperise-20201112-bylis-dinamo-tirana@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20201112T123000Z
 DTEND:20201112T141500Z
 SUMMARY:Bylis 1-2 Dinamo Tirana
@@ -292,7 +403,7 @@ LOCATION:Adush Muça Stadium\, Ballsh
 END:VEVENT
 BEGIN:VEVENT
 UID:kupashqiperise-20210317-dinamo-tirana-skenderbeu-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20210317
 DTEND;VALUE=DATE:20210318
 SUMMARY:DINAMO TIRANA | Albania Kopa | Final-laurdenak | 🏟️ | Skënder
@@ -302,7 +413,7 @@ DESCRIPTION:Hasiera: 13:00 (Europe/Madrid) · Albania Kopa\nEstadioa: Selma
 END:VEVENT
 BEGIN:VEVENT
 UID:kupashqiperise-20210317-dinamo-tirana-skenderbeu@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20210317T120000Z
 DTEND:20210317T134500Z
 SUMMARY:Dinamo Tirana 1-3 Skënderbeu
@@ -311,7 +422,7 @@ LOCATION:Selman Stërmasi Stadium\, Tirana
 END:VEVENT
 BEGIN:VEVENT
 UID:kupashqiperise-20210922-erzeni-dinamo-tirana-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20210922
 DTEND;VALUE=DATE:20210923
 SUMMARY:DINAMO TIRANA | Albania Kopa | Lehen kanporaketa | ✈️ | Erzeni 
@@ -321,7 +432,7 @@ DESCRIPTION:Hasiera: 16:00 (Europe/Madrid) · Albania Kopa\nEstadioa: Tofik
 END:VEVENT
 BEGIN:VEVENT
 UID:kupashqiperise-20210922-erzeni-dinamo-tirana@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20210922T140000Z
 DTEND:20210922T154500Z
 SUMMARY:Erzeni 1-0 Dinamo Tirana
@@ -330,7 +441,7 @@ LOCATION:Tofik Jashari Stadium\, Shijak
 END:VEVENT
 BEGIN:VEVENT
 UID:kupashqiperise-20211014-dinamo-tirana-erzeni-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20211014
 DTEND;VALUE=DATE:20211015
 SUMMARY:DINAMO TIRANA | Albania Kopa | Lehen kanporaketa | 🏟️ | Erzeni
@@ -340,7 +451,7 @@ DESCRIPTION:Hasiera: 13:30 (Europe/Madrid) · Albania Kopa\nEstadioa: Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:kupashqiperise-20211014-dinamo-tirana-erzeni@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20211014T113000Z
 DTEND:20211014T131500Z
 SUMMARY:Dinamo Tirana 2-0 Erzeni
@@ -349,7 +460,7 @@ LOCATION:Arena Egnatia\, Rrogozhinë
 END:VEVENT
 BEGIN:VEVENT
 UID:kupashqiperise-20211103-dinamo-tirana-tirana-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20211103
 DTEND;VALUE=DATE:20211104
 SUMMARY:DINAMO TIRANA | Albania Kopa | Bigarren kanporaketa | 🏟️ | Tir
@@ -359,7 +470,7 @@ DESCRIPTION:Hasiera: 16:45 (Europe/Madrid) · Albania Kopa\nEstadioa: Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:kupashqiperise-20211103-dinamo-tirana-tirana@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20211103T154500Z
 DTEND:20211103T173000Z
 SUMMARY:Dinamo Tirana 2-0 Tirana
@@ -368,7 +479,7 @@ LOCATION:Arena Kombëtare\, Tirana
 END:VEVENT
 BEGIN:VEVENT
 UID:kupashqiperise-20211118-tirana-dinamo-tirana-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20211118
 DTEND;VALUE=DATE:20211119
 SUMMARY:DINAMO TIRANA | Albania Kopa | Bigarren kanporaketa | ✈️ | Tira
@@ -378,7 +489,7 @@ DESCRIPTION:Hasiera: 19:45 (Europe/Madrid) · Albania Kopa\nEstadioa: Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:kupashqiperise-20211118-tirana-dinamo-tirana@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20211118T184500Z
 DTEND:20211118T203000Z
 SUMMARY:Tirana 2-0 Dinamo Tirana
@@ -387,7 +498,7 @@ LOCATION:Arena Kombëtare\, Tirana
 END:VEVENT
 BEGIN:VEVENT
 UID:kupashqiperise-20220127-dinamo-tirana-partizani-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20220127
 DTEND;VALUE=DATE:20220128
 SUMMARY:DINAMO TIRANA | Albania Kopa | Final-laurdenak | 🏟️ | Partizan
@@ -397,7 +508,7 @@ DESCRIPTION:Hasiera: 16:45 (Europe/Madrid) · Albania Kopa\nEstadioa: Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:kupashqiperise-20220127-dinamo-tirana-partizani@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20220127T154500Z
 DTEND:20220127T173000Z
 SUMMARY:Dinamo Tirana 1-1 Partizani
@@ -406,7 +517,7 @@ LOCATION:Arena Kombëtare\, Tirana
 END:VEVENT
 BEGIN:VEVENT
 UID:kupashqiperise-20220210-partizani-dinamo-tirana-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20220210
 DTEND;VALUE=DATE:20220211
 SUMMARY:DINAMO TIRANA | Albania Kopa | Final-laurdenak | ✈️ | Partizani
@@ -416,7 +527,7 @@ DESCRIPTION:Hasiera: 18:00 (Europe/Madrid) · Albania Kopa\nEstadioa: Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:kupashqiperise-20220210-partizani-dinamo-tirana@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20220210T170000Z
 DTEND:20220210T184500Z
 SUMMARY:Partizani 1-0 Dinamo Tirana
@@ -425,7 +536,7 @@ LOCATION:Arena Kombëtare\, Tirana
 END:VEVENT
 BEGIN:VEVENT
 UID:kupashqiperise-20220928-butrinti-dinamo-tirana-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20220928
 DTEND;VALUE=DATE:20220929
 SUMMARY:DINAMO TIRANA | Albania Kopa | Lehen kanporaketa | ✈️ | Butrint
@@ -435,7 +546,7 @@ DESCRIPTION:Hasiera: 13:00 (Europe/Madrid) · Albania Kopa\nEstadioa: Andon
 END:VEVENT
 BEGIN:VEVENT
 UID:kupashqiperise-20220928-butrinti-dinamo-tirana@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20220928T110000Z
 DTEND:20220928T124500Z
 SUMMARY:Butrinti 0-1 Dinamo Tirana
@@ -444,7 +555,7 @@ LOCATION:Andon Lapa Stadium\, Sarandë
 END:VEVENT
 BEGIN:VEVENT
 UID:kupashqiperise-20221011-dinamo-tirana-butrinti-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20221011
 DTEND;VALUE=DATE:20221012
 SUMMARY:DINAMO TIRANA | Albania Kopa | Lehen kanporaketa | 🏟️ | Butrin
@@ -454,7 +565,7 @@ DESCRIPTION:Hasiera: 14:00 (Europe/Madrid) · Albania Kopa\nEstadioa: Selma
 END:VEVENT
 BEGIN:VEVENT
 UID:kupashqiperise-20221011-dinamo-tirana-butrinti@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20221011T120000Z
 DTEND:20221011T134500Z
 SUMMARY:Dinamo Tirana 3-0 Butrinti
@@ -463,7 +574,7 @@ LOCATION:Selman Stërmasi Stadium\, Tirana
 END:VEVENT
 BEGIN:VEVENT
 UID:kupashqiperise-20230117-dinamo-tirana-kastrioti-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20230117
 DTEND;VALUE=DATE:20230118
 SUMMARY:DINAMO TIRANA | Albania Kopa | Bigarren kanporaketa | 🏟️ | Kas
@@ -473,7 +584,7 @@ DESCRIPTION:Hasiera: 13:00 (Europe/Madrid) · Albania Kopa\nEstadioa: Selma
 END:VEVENT
 BEGIN:VEVENT
 UID:kupashqiperise-20230117-dinamo-tirana-kastrioti@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20230117T120000Z
 DTEND:20230117T134500Z
 SUMMARY:Dinamo Tirana 1-3 Kastrioti
@@ -482,7 +593,7 @@ LOCATION:Selman Stërmasi Stadium\, Tirana
 END:VEVENT
 BEGIN:VEVENT
 UID:kupashqiperise-20230202-kastrioti-dinamo-tirana-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20230202
 DTEND;VALUE=DATE:20230203
 SUMMARY:DINAMO TIRANA | Albania Kopa | Bigarren kanporaketa | ✈️ | Kast
@@ -492,7 +603,7 @@ DESCRIPTION:Hasiera: 13:00 (Europe/Madrid) · Albania Kopa\nEstadioa: Redi
 END:VEVENT
 BEGIN:VEVENT
 UID:kupashqiperise-20230202-kastrioti-dinamo-tirana@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20230202T120000Z
 DTEND:20230202T134500Z
 SUMMARY:Kastrioti 0-0 Dinamo Tirana

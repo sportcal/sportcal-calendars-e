@@ -4,12 +4,88 @@ PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Bohemians · Totes les competicions
-X-WR-CALDESC:Totes les competicions: Champions\, Cup Winners' Cup\, FAI Cup
- \, LOI Premier.
-X-SPORTCAL-COMBINED:champions,cupwinnerscup,faicup,irelandprem
+X-WR-CALDESC:Totes les competicions: Champions\, Cup Winners' Cup\, Europa 
+ League\, FAI Cup\, LOI Premier.
+X-SPORTCAL-COMBINED:champions,cupwinnerscup,europa,faicup,irelandprem
+BEGIN:VEVENT
+UID:europa-19720913-1-fc-koln-bohemians-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19720913
+DTEND;VALUE=DATE:19720914
+SUMMARY:BOHEMIANS | Ліга Еўропы | Першы раўнд | ✈️ 
+ | 1. FC Köln
+DESCRIPTION:Ліга Еўропы УЕФА\nСтадыён: Müngersdorfer 
+ Stadion\, Cologne
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19720913-1-fc-koln-bohemians@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19720913
+DTEND;VALUE=DATE:19720914
+SUMMARY:1. FC Köln 2-1 Bohemians
+DESCRIPTION:Ліга Еўропы УЕФА
+LOCATION:Müngersdorfer Stadion\, Cologne
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19720927-bohemians-1-fc-koln-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19720927
+DTEND;VALUE=DATE:19720928
+SUMMARY:BOHEMIANS | Ліга Еўропы | Першы раўнд | 🏟️
+  | 1. FC Köln
+DESCRIPTION:Ліга Еўропы УЕФА\nСтадыён: Dalymount Park\
+ , Dublin
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19720927-bohemians-1-fc-koln@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19720927
+DTEND;VALUE=DATE:19720928
+SUMMARY:Bohemians 0-3 1. FC Köln
+DESCRIPTION:Ліга Еўропы УЕФА
+LOCATION:Dalymount Park\, Dublin
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19740918-hamburger-sv-bohemians-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19740918
+DTEND;VALUE=DATE:19740919
+SUMMARY:BOHEMIANS | Ліга Еўропы | Першы раўнд | ✈️ 
+ | Hamburger SV
+DESCRIPTION:Ліга Еўропы УЕФА\nСтадыён: Volksparkstadio
+ n\, Hamburg
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19740918-hamburger-sv-bohemians@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19740918
+DTEND;VALUE=DATE:19740919
+SUMMARY:Hamburger SV 3-0 Bohemians
+DESCRIPTION:Ліга Еўропы УЕФА
+LOCATION:Volksparkstadion\, Hamburg
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19741002-bohemians-hamburger-sv-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19741002
+DTEND;VALUE=DATE:19741003
+SUMMARY:BOHEMIANS | Ліга Еўропы | Першы раўнд | 🏟️
+  | Hamburger SV
+DESCRIPTION:Ліга Еўропы УЕФА\nСтадыён: Dalymount Park\
+ , Dublin
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19741002-bohemians-hamburger-sv@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19741002
+DTEND;VALUE=DATE:19741003
+SUMMARY:Bohemians 0-1 Hamburger SV
+DESCRIPTION:Ліга Еўропы УЕФА
+LOCATION:Dalymount Park\, Dublin
+END:VEVENT
 BEGIN:VEVENT
 UID:champions-19750917-rangers-bohemians-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19750917
 DTEND;VALUE=DATE:19750918
 SUMMARY:BOHEMIANS | Ліга чэмпіёнаў | Першы раўнд | 
@@ -19,7 +95,7 @@ DESCRIPTION:Ліга чэмпіёнаў УЕФА\nСтадыён: Ibrox Sta
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19750917-rangers-bohemians@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19750917
 DTEND;VALUE=DATE:19750918
 SUMMARY:Rangers 4-1 Bohemians
@@ -28,7 +104,7 @@ LOCATION:Ibrox Stadium\, Glasgow
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19751001-bohemians-rangers-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19751001
 DTEND;VALUE=DATE:19751002
 SUMMARY:BOHEMIANS | Ліга чэмпіёнаў | Першы раўнд | 
@@ -38,7 +114,7 @@ DESCRIPTION:Ліга чэмпіёнаў УЕФА\nСтадыён: Dalymount
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19751001-bohemians-rangers@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19751001
 DTEND;VALUE=DATE:19751002
 SUMMARY:Bohemians 1-1 Rangers
@@ -46,8 +122,46 @@ DESCRIPTION:Ліга чэмпіёнаў УЕФА
 LOCATION:Dalymount Park\, Dublin
 END:VEVENT
 BEGIN:VEVENT
+UID:europa-19770914-bohemians-newcastle-united-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19770914
+DTEND;VALUE=DATE:19770915
+SUMMARY:BOHEMIANS | Ліга Еўропы | Першы раўнд | 🏟️
+  | Newcastle United
+DESCRIPTION:Ліга Еўропы УЕФА\nСтадыён: Dalymount Park\
+ , Dublin
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19770914-bohemians-newcastle-united@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19770914
+DTEND;VALUE=DATE:19770915
+SUMMARY:Bohemians 0-0 Newcastle United
+DESCRIPTION:Ліга Еўропы УЕФА
+LOCATION:Dalymount Park\, Dublin
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19770928-newcastle-united-bohemians-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19770928
+DTEND;VALUE=DATE:19770929
+SUMMARY:BOHEMIANS | Ліга Еўропы | Першы раўнд | ✈️ 
+ | Newcastle United
+DESCRIPTION:Ліга Еўропы УЕФА\nСтадыён: St James' Park\
+ , Newcastle upon Tyne
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19770928-newcastle-united-bohemians@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19770928
+DTEND;VALUE=DATE:19770929
+SUMMARY:Newcastle United 4-0 Bohemians
+DESCRIPTION:Ліга Еўропы УЕФА
+LOCATION:St James' Park\, Newcastle upon Tyne
+END:VEVENT
+BEGIN:VEVENT
 UID:champions-19780913-omonia-nicosia-bohemians-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19780913
 DTEND;VALUE=DATE:19780914
 SUMMARY:BOHEMIANS | Ліга чэмпіёнаў | Першы раўнд | 
@@ -57,7 +171,7 @@ DESCRIPTION:Ліга чэмпіёнаў УЕФА\nСтадыён: Makario S
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19780913-omonia-nicosia-bohemians@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19780913
 DTEND;VALUE=DATE:19780914
 SUMMARY:Omonia Nicosia 2-1 Bohemians
@@ -66,7 +180,7 @@ LOCATION:Makario Stadium\, Nicosia
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19780927-bohemians-omonia-nicosia-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19780927
 DTEND;VALUE=DATE:19780928
 SUMMARY:BOHEMIANS | Ліга чэмпіёнаў | Першы раўнд | 
@@ -76,7 +190,7 @@ DESCRIPTION:Ліга чэмпіёнаў УЕФА\nСтадыён: Flower Lo
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19780927-bohemians-omonia-nicosia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19780927
 DTEND;VALUE=DATE:19780928
 SUMMARY:Bohemians 1-0 Omonia Nicosia
@@ -85,7 +199,7 @@ LOCATION:Flower Lodge\, Cork
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19781018-bohemians-dynamo-dresden-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19781018
 DTEND;VALUE=DATE:19781019
 SUMMARY:BOHEMIANS | Ліга чэмпіёнаў | Другі раўнд | 
@@ -95,7 +209,7 @@ DESCRIPTION:Ліга чэмпіёнаў УЕФА\nСтадыён: Oriel Par
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19781018-bohemians-dynamo-dresden@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19781018
 DTEND;VALUE=DATE:19781019
 SUMMARY:Bohemians 0-0 Dynamo Dresden
@@ -104,7 +218,7 @@ LOCATION:Oriel Park\, Dundalk
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19781101-dynamo-dresden-bohemians-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19781101
 DTEND;VALUE=DATE:19781102
 SUMMARY:BOHEMIANS | Ліга чэмпіёнаў | Другі раўнд | 
@@ -114,7 +228,7 @@ DESCRIPTION:Ліга чэмпіёнаў УЕФА\nСтадыён: Dynamo-St
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19781101-dynamo-dresden-bohemians@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19781101
 DTEND;VALUE=DATE:19781102
 SUMMARY:Dynamo Dresden 6-0 Bohemians
@@ -122,8 +236,388 @@ DESCRIPTION:Ліга чэмпіёнаў УЕФА
 LOCATION:Dynamo-Stadion\, Dresden
 END:VEVENT
 BEGIN:VEVENT
+UID:europa-19790919-sporting-portugal-bohemians-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19790919
+DTEND;VALUE=DATE:19790920
+SUMMARY:BOHEMIANS | Ліга Еўропы | Першы раўнд | ✈️ 
+ | Sporting Portugal 🇵🇹
+DESCRIPTION:Ліга Еўропы УЕФА\nСтадыён: Estádio José 
+ Alvalade\, Lisbon
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19790919-sporting-portugal-bohemians@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19790919
+DTEND;VALUE=DATE:19790920
+SUMMARY:Sporting Portugal 2-0 Bohemians
+DESCRIPTION:Ліга Еўропы УЕФА
+LOCATION:Estádio José Alvalade\, Lisbon
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19791003-bohemians-sporting-portugal-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19791003
+DTEND;VALUE=DATE:19791004
+SUMMARY:BOHEMIANS | Ліга Еўропы | Першы раўнд | 🏟️
+  | Sporting Portugal 🇵🇹
+DESCRIPTION:Ліга Еўропы УЕФА\nСтадыён: Dalymount Park\
+ , Dublin
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19791003-bohemians-sporting-portugal@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19791003
+DTEND;VALUE=DATE:19791004
+SUMMARY:Bohemians 0-0 Sporting Portugal
+DESCRIPTION:Ліга Еўропы УЕФА
+LOCATION:Dalymount Park\, Dublin
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19810915-bohemians-valencia-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19810915
+DTEND;VALUE=DATE:19810916
+SUMMARY:BOHEMIANS | Ліга Еўропы | Першы раўнд | 🏟️
+  | Valencia
+DESCRIPTION:Пачатак: 17:00 (Europe/Madrid) · Ліга Еўропы 
+ УЕФА\nСтадыён: V Dolicku
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19810915-bohemians-valencia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19810915T150000Z
+DTEND:19810915T164500Z
+SUMMARY:Bohemians 0-1 Valencia
+DESCRIPTION:Ліга Еўропы УЕФА
+LOCATION:V Dolicku
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19810930-valencia-bohemians-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19810930
+DTEND;VALUE=DATE:19811001
+SUMMARY:BOHEMIANS | Ліга Еўропы | Першы раўнд | ✈️ 
+ | Valencia
+DESCRIPTION:Пачатак: 20:00 (Europe/Madrid) · Ліга Еўропы 
+ УЕФА\nСтадыён: Mestalla\, Valencia
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19810930-valencia-bohemians@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19810930T190000Z
+DTEND:19810930T204500Z
+SUMMARY:Valencia 1-0 Bohemians
+DESCRIPTION:Ліга Еўропы УЕФА
+LOCATION:Mestalla\, Valencia
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19820915-bohemians-admira-wacker-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19820915
+DTEND;VALUE=DATE:19820916
+SUMMARY:BOHEMIANS | Ліга Еўропы | Першы раўнд | 🏟️
+  | Admira/Wacker
+DESCRIPTION:Пачатак: 17:00 (Europe/Madrid) · Ліга Еўропы 
+ УЕФА\nСтадыён: Ďolíček\, Prague
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19820915-bohemians-admira-wacker@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19820915T150000Z
+DTEND:19820915T164500Z
+SUMMARY:Bohemians 5-0 Admira/Wacker
+DESCRIPTION:Ліга Еўропы УЕФА
+LOCATION:Ďolíček\, Prague
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19820928-admira-wacker-bohemians-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19820928
+DTEND;VALUE=DATE:19820929
+SUMMARY:BOHEMIANS | Ліга Еўропы | Першы раўнд | ✈️ 
+ | Admira/Wacker
+DESCRIPTION:Пачатак: 18:00 (Europe/Madrid) · Ліга Еўропы 
+ УЕФА\nСтадыён: Bundesstadion Südstadt\, Maria Enzersdorf
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19820928-admira-wacker-bohemians@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19820928T170000Z
+DTEND:19820928T184500Z
+SUMMARY:Admira/Wacker 1-2 Bohemians
+DESCRIPTION:Ліга Еўропы УЕФА
+LOCATION:Bundesstadion Südstadt\, Maria Enzersdorf
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19821020-saint-etienne-bohemians-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19821020
+DTEND;VALUE=DATE:19821021
+SUMMARY:BOHEMIANS | Ліга Еўропы | Другі раўнд | ✈️ 
+ | Saint-Étienne
+DESCRIPTION:Пачатак: 19:30 (Europe/Madrid) · Ліга Еўропы 
+ УЕФА\nСтадыён: Stade Geoffroy-Guichard\, Saint-Étienne
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19821020-saint-etienne-bohemians@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19821020T183000Z
+DTEND:19821020T201500Z
+SUMMARY:Saint-Étienne 0-0 Bohemians
+DESCRIPTION:Ліга Еўропы УЕФА
+LOCATION:Stade Geoffroy-Guichard\, Saint-Étienne
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19821103-bohemians-saint-etienne-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19821103
+DTEND;VALUE=DATE:19821104
+SUMMARY:BOHEMIANS | Ліга Еўропы | Другі раўнд | 🏟️
+  | Saint-Étienne
+DESCRIPTION:Пачатак: 16:30 (Europe/Madrid) · Ліга Еўропы 
+ УЕФА\nСтадыён: Ďolíček\, Prague
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19821103-bohemians-saint-etienne@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19821103T153000Z
+DTEND:19821103T171500Z
+SUMMARY:Bohemians 4-0 Saint-Étienne
+DESCRIPTION:Ліга Еўропы УЕФА
+LOCATION:Ďolíček\, Prague
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19821124-servette-bohemians-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19821124
+DTEND;VALUE=DATE:19821125
+SUMMARY:BOHEMIANS | Ліга Еўропы | Трэці раўнд | ✈️ 
+ | Servette
+DESCRIPTION:Пачатак: 20:00 (Europe/Madrid) · Ліга Еўропы 
+ УЕФА\nСтадыён: Stade des Charmilles\, Geneva
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19821124-servette-bohemians@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19821124T190000Z
+DTEND:19821124T204500Z
+SUMMARY:Servette 2-2 Bohemians
+DESCRIPTION:Ліга Еўропы УЕФА
+LOCATION:Stade des Charmilles\, Geneva
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19821208-bohemians-servette-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19821208
+DTEND;VALUE=DATE:19821209
+SUMMARY:BOHEMIANS | Ліга Еўропы | Трэці раўнд | 🏟️
+  | Servette
+DESCRIPTION:Пачатак: 16:00 (Europe/Madrid) · Ліга Еўропы 
+ УЕФА\nСтадыён: Ďolíček\, Prague
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19821208-bohemians-servette@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19821208T150000Z
+DTEND:19821208T164500Z
+SUMMARY:Bohemians 2-1 Servette
+DESCRIPTION:Ліга Еўропы УЕФА
+LOCATION:Ďolíček\, Prague
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19830302-bohemians-dundee-united-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19830302
+DTEND;VALUE=DATE:19830303
+SUMMARY:BOHEMIANS | Ліга Еўропы | Чвэрцьфіналы | 🏟
+ ️ | Dundee United
+DESCRIPTION:Пачатак: 17:00 (Europe/Madrid) · Ліга Еўропы 
+ УЕФА\nСтадыён: Ďolíček\, Prague
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19830302-bohemians-dundee-united@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19830302T160000Z
+DTEND:19830302T174500Z
+SUMMARY:Bohemians 1-0 Dundee United
+DESCRIPTION:Ліга Еўропы УЕФА
+LOCATION:Ďolíček\, Prague
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19830316-dundee-united-bohemians-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19830316
+DTEND;VALUE=DATE:19830317
+SUMMARY:BOHEMIANS | Ліга Еўропы | Чвэрцьфіналы | ✈
+ ️ | Dundee United
+DESCRIPTION:Пачатак: 20:30 (Europe/Madrid) · Ліга Еўропы 
+ УЕФА\nСтадыён: Tannadice Park\, Dundee
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19830316-dundee-united-bohemians@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19830316T193000Z
+DTEND:19830316T211500Z
+SUMMARY:Dundee United 0-0 Bohemians
+DESCRIPTION:Ліга Еўропы УЕФА
+LOCATION:Tannadice Park\, Dundee
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19830406-bohemians-rsc-anderlecht-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19830406
+DTEND;VALUE=DATE:19830407
+SUMMARY:BOHEMIANS | Ліга Еўропы | Паўфіналы | 🏟️ | 
+ RSC Anderlecht 🇧🇪
+DESCRIPTION:Пачатак: 17:00 (Europe/Madrid) · Ліга Еўропы 
+ УЕФА\nСтадыён: Ďolíček\, Prague
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19830406-bohemians-rsc-anderlecht@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19830406T150000Z
+DTEND:19830406T164500Z
+SUMMARY:Bohemians 0-1 RSC Anderlecht
+DESCRIPTION:Ліга Еўропы УЕФА
+LOCATION:Ďolíček\, Prague
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19830420-rsc-anderlecht-bohemians-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19830420
+DTEND;VALUE=DATE:19830421
+SUMMARY:BOHEMIANS | Ліга Еўропы | Паўфіналы | ✈️ | R
+ SC Anderlecht 🇧🇪
+DESCRIPTION:Пачатак: 20:00 (Europe/Madrid) · Ліга Еўропы 
+ УЕФА\nСтадыён: Heysel Stadium\, Brussels
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19830420-rsc-anderlecht-bohemians@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19830420T180000Z
+DTEND:19830420T194500Z
+SUMMARY:RSC Anderlecht 3-1 Bohemians
+DESCRIPTION:Ліга Еўропы УЕФА
+LOCATION:Heysel Stadium\, Brussels
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19840918-bohemians-rangers-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19840918
+DTEND;VALUE=DATE:19840919
+SUMMARY:BOHEMIANS | Ліга Еўропы | Першы раўнд | 🏟️
+  | Rangers
+DESCRIPTION:Пачатак: 21:00 (Europe/Madrid) · Ліга Еўропы 
+ УЕФА\nСтадыён: Dalymount Park\, Dublin
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19840918-bohemians-rangers@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19840918T190000Z
+DTEND:19840918T204500Z
+SUMMARY:Bohemians 3-2 Rangers
+DESCRIPTION:Ліга Еўропы УЕФА
+LOCATION:Dalymount Park\, Dublin
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19841003-rangers-bohemians-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19841003
+DTEND;VALUE=DATE:19841004
+SUMMARY:BOHEMIANS | Ліга Еўропы | Першы раўнд | ✈️ 
+ | Rangers
+DESCRIPTION:Пачатак: 19:30 (Europe/Madrid) · Ліга Еўропы 
+ УЕФА\nСтадыён: Ibrox Park\, Glasgow
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19841003-rangers-bohemians@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19841003T183000Z
+DTEND:19841003T201500Z
+SUMMARY:Rangers 2-0 Bohemians
+DESCRIPTION:Ліга Еўропы УЕФА
+LOCATION:Ibrox Park\, Glasgow
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19850918-bohemians-dundee-united-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19850918
+DTEND;VALUE=DATE:19850919
+SUMMARY:BOHEMIANS | Ліга Еўропы | Першы раўнд | 🏟️
+  | Dundee United
+DESCRIPTION:Ліга Еўропы УЕФА\nСтадыён: Dalymount Park\
+ , Dublin
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19850918-bohemians-dundee-united@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19850918
+DTEND;VALUE=DATE:19850919
+SUMMARY:Bohemians 2-5 Dundee United
+DESCRIPTION:Ліга Еўропы УЕФА
+LOCATION:Dalymount Park\, Dublin
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19851002-dundee-united-bohemians-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19851002
+DTEND;VALUE=DATE:19851003
+SUMMARY:BOHEMIANS | Ліга Еўропы | Першы раўнд | ✈️ 
+ | Dundee United
+DESCRIPTION:Ліга Еўропы УЕФА\nСтадыён: Tannadice Park\
+ , Dundee
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19851002-dundee-united-bohemians@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19851002
+DTEND;VALUE=DATE:19851003
+SUMMARY:Dundee United 2-2 Bohemians
+DESCRIPTION:Ліга Еўропы УЕФА
+LOCATION:Tannadice Park\, Dundee
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19870916-ksk-beveren-bohemians-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19870916
+DTEND;VALUE=DATE:19870917
+SUMMARY:BOHEMIANS | Ліга Еўропы | Першы раўнд | ✈️ 
+ | KSK Beveren
+DESCRIPTION:Ліга Еўропы УЕФА\nСтадыён: Freethiel\, Bev
+ eren
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19870916-ksk-beveren-bohemians@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19870916
+DTEND;VALUE=DATE:19870917
+SUMMARY:KSK Beveren 2-0 Bohemians
+DESCRIPTION:Ліга Еўропы УЕФА
+LOCATION:Freethiel\, Beveren
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19870930-bohemians-ksk-beveren-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19870930
+DTEND;VALUE=DATE:19871001
+SUMMARY:BOHEMIANS | Ліга Еўропы | Першы раўнд | 🏟️
+  | KSK Beveren
+DESCRIPTION:Ліга Еўропы УЕФА\nСтадыён: Ďolíček\, Pr
+ ague
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19870930-bohemians-ksk-beveren@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19870930
+DTEND;VALUE=DATE:19871001
+SUMMARY:Bohemians 1-0 KSK Beveren
+DESCRIPTION:Ліга Еўропы УЕФА
+LOCATION:Ďolíček\, Prague
+END:VEVENT
+BEGIN:VEVENT
 UID:cupwinnerscup-19920916-bohemians-fcsb-dia@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19920916
 DTEND;VALUE=DATE:19920917
 SUMMARY:BOHEMIANS | Cup Winners' Cup | Першы раўнд | 🏟️ | FC
@@ -133,7 +627,7 @@ DESCRIPTION:Пачатак: 19:30 (Europe/Madrid) · European Cup Winners'
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19920916-bohemians-fcsb@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART:19920916T173000Z
 DTEND:19920916T191500Z
 SUMMARY:Bohemians 0-0 FCSB
@@ -142,7 +636,7 @@ LOCATION:Dalymount Park\, Dublin
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19920929-fcsb-bohemians-dia@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19920929
 DTEND;VALUE=DATE:19920930
 SUMMARY:BOHEMIANS | Cup Winners' Cup | Першы раўнд | ✈️ | FCS
@@ -152,7 +646,7 @@ DESCRIPTION:Пачатак: 17:30 (Europe/Madrid) · European Cup Winners'
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19920929-fcsb-bohemians@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T075950Z
 DTSTART:19920929T163000Z
 DTEND:19920929T181500Z
 SUMMARY:FCSB 4-0 Bohemians
@@ -160,8 +654,122 @@ DESCRIPTION:European Cup Winners' Cup
 LOCATION:Stadionul Steaua\, Bucharest
 END:VEVENT
 BEGIN:VEVENT
+UID:europa-19930914-bohemians-bordeaux-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19930914
+DTEND;VALUE=DATE:19930915
+SUMMARY:BOHEMIANS | Ліга Еўропы | Першы раўнд | 🏟️
+  | Bordeaux
+DESCRIPTION:Пачатак: 20:45 (Europe/Madrid) · Ліга Еўропы 
+ УЕФА\nСтадыён: Dalymount Park\, Dublin
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19930914-bohemians-bordeaux@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19930914T184500Z
+DTEND:19930914T203000Z
+SUMMARY:Bohemians 0-1 Bordeaux
+DESCRIPTION:Ліга Еўропы УЕФА
+LOCATION:Dalymount Park\, Dublin
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19930928-bordeaux-bohemians-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19930928
+DTEND;VALUE=DATE:19930929
+SUMMARY:BOHEMIANS | Ліга Еўропы | Першы раўнд | ✈️ 
+ | Bordeaux
+DESCRIPTION:Пачатак: 17:00 (Europe/Madrid) · Ліга Еўропы 
+ УЕФА\nСтадыён: Stade du Parc Lescure\, Bordeaux
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19930928-bordeaux-bohemians@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19930928T160000Z
+DTEND:19930928T174500Z
+SUMMARY:Bordeaux 5-0 Bohemians
+DESCRIPTION:Ліга Еўропы УЕФА
+LOCATION:Stade du Parc Lescure\, Bordeaux
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19960717-bohemians-dinamo-minsk-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19960717
+DTEND;VALUE=DATE:19960718
+SUMMARY:BOHEMIANS | Ліга Еўропы | Папярэдні раўнд |
+  🏟️ | Dinamo Minsk
+DESCRIPTION:Пачатак: 21:00 (Europe/Madrid) · Ліга Еўропы 
+ УЕФА\nСтадыён: Dalymount Park\, Dublin
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19960717-bohemians-dinamo-minsk@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19960717T190000Z
+DTEND:19960717T204500Z
+SUMMARY:Bohemians 1-1 Dinamo Minsk
+DESCRIPTION:Ліга Еўропы УЕФА
+LOCATION:Dalymount Park\, Dublin
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19960724-dinamo-minsk-bohemians-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19960724
+DTEND;VALUE=DATE:19960725
+SUMMARY:BOHEMIANS | Ліга Еўропы | Папярэдні раўнд |
+  ✈️ | Dinamo Minsk
+DESCRIPTION:Пачатак: 17:00 (Europe/Madrid) · Ліга Еўропы 
+ УЕФА\nСтадыён: City Stadium\, Molodechno
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19960724-dinamo-minsk-bohemians@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19960724T150000Z
+DTEND:19960724T164500Z
+SUMMARY:Dinamo Minsk 0-0 Bohemians
+DESCRIPTION:Ліга Еўропы УЕФА
+LOCATION:City Stadium\, Molodechno
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20000911-bohemians-1-fc-kaiserslautern-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20000911
+DTEND;VALUE=DATE:20000912
+SUMMARY:BOHEMIANS | Ліга Еўропы | Першы раўнд | 🏟️
+  | 1. FC Kaiserslautern
+DESCRIPTION:Пачатак: 18:15 (Europe/Madrid) · Ліга Еўропы 
+ УЕФА\nСтадыён: Tolka Park\, Dublin
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20000911-bohemians-1-fc-kaiserslautern@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20000911T161500Z
+DTEND:20000911T180000Z
+SUMMARY:Bohemians 1-3 1. FC Kaiserslautern
+DESCRIPTION:Ліга Еўропы УЕФА
+LOCATION:Tolka Park\, Dublin
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20000921-1-fc-kaiserslautern-bohemians-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20000921
+DTEND;VALUE=DATE:20000922
+SUMMARY:BOHEMIANS | Ліга Еўропы | Першы раўнд | ✈️ 
+ | 1. FC Kaiserslautern
+DESCRIPTION:Пачатак: 20:45 (Europe/Madrid) · Ліга Еўропы 
+ УЕФА\nСтадыён: Fritz-Walter-Stadion\, Kaiserslautern
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20000921-1-fc-kaiserslautern-bohemians@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20000921T184500Z
+DTEND:20000921T203000Z
+SUMMARY:1. FC Kaiserslautern 0-1 Bohemians
+DESCRIPTION:Ліга Еўропы УЕФА
+LOCATION:Fritz-Walter-Stadion\, Kaiserslautern
+END:VEVENT
+BEGIN:VEVENT
 UID:faicup-20110603-bohemians-douglas-hall-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20110603
 DTEND;VALUE=DATE:20110604
 SUMMARY:BOHEMIANS | Кубак Ірландыя | Трэці раўнд | 
@@ -170,7 +778,7 @@ DESCRIPTION:Кубак Ірландыя\nСтадыён: Dalymount Park
 END:VEVENT
 BEGIN:VEVENT
 UID:faicup-20110603-bohemians-douglas-hall@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20110603
 DTEND;VALUE=DATE:20110604
 SUMMARY:Bohemians 3-0 Douglas Hall
@@ -179,7 +787,7 @@ LOCATION:Dalymount Park
 END:VEVENT
 BEGIN:VEVENT
 UID:faicup-20110827-longford-town-bohemians-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20110827
 DTEND;VALUE=DATE:20110828
 SUMMARY:BOHEMIANS | Кубак Ірландыя | Чацвёрты раўн
@@ -188,7 +796,7 @@ DESCRIPTION:Кубак Ірландыя\nСтадыён: Flancare Park
 END:VEVENT
 BEGIN:VEVENT
 UID:faicup-20110827-longford-town-bohemians@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20110827
 DTEND;VALUE=DATE:20110828
 SUMMARY:Longford Town 1-3 Bohemians
@@ -197,7 +805,7 @@ LOCATION:Flancare Park
 END:VEVENT
 BEGIN:VEVENT
 UID:faicup-20110916-dundalk-bohemians-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20110916
 DTEND;VALUE=DATE:20110917
 SUMMARY:BOHEMIANS | Кубак Ірландыя | Чвэрцьфіналы 
@@ -206,7 +814,7 @@ DESCRIPTION:Кубак Ірландыя\nСтадыён: Oriel Park
 END:VEVENT
 BEGIN:VEVENT
 UID:faicup-20110916-dundalk-bohemians@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20110916
 DTEND;VALUE=DATE:20110917
 SUMMARY:Dundalk 0-0 Bohemians
@@ -215,7 +823,7 @@ LOCATION:Oriel Park
 END:VEVENT
 BEGIN:VEVENT
 UID:faicup-20110920-bohemians-dundalk-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20110920
 DTEND;VALUE=DATE:20110921
 SUMMARY:BOHEMIANS | Кубак Ірландыя | Чвэрцьфіналы 
@@ -224,7 +832,7 @@ DESCRIPTION:Кубак Ірландыя\nСтадыён: Dalymount Park
 END:VEVENT
 BEGIN:VEVENT
 UID:faicup-20110920-bohemians-dundalk@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20110920
 DTEND;VALUE=DATE:20110921
 SUMMARY:Bohemians 1-0 Dundalk
@@ -233,7 +841,7 @@ LOCATION:Dalymount Park
 END:VEVENT
 BEGIN:VEVENT
 UID:faicup-20111016-bohemians-sligo-rovers-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20111016
 DTEND;VALUE=DATE:20111017
 SUMMARY:BOHEMIANS | Кубак Ірландыя | Паўфіналы | 🏟
@@ -243,7 +851,7 @@ DESCRIPTION:Кубак Ірландыя\nСтадыён: Dalymount Park\, D
 END:VEVENT
 BEGIN:VEVENT
 UID:faicup-20111016-bohemians-sligo-rovers@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20111016
 DTEND;VALUE=DATE:20111017
 SUMMARY:Bohemians 0-1 Sligo Rovers
@@ -252,7 +860,7 @@ LOCATION:Dalymount Park\, Dublin
 END:VEVENT
 BEGIN:VEVENT
 UID:faicup-20120525-bohemians-drumkeen-united-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20120525
 DTEND;VALUE=DATE:20120526
 SUMMARY:BOHEMIANS | Кубак Ірландыя | Другі раўнд | 
@@ -261,7 +869,7 @@ DESCRIPTION:Кубак Ірландыя\nСтадыён: Dalymount Park
 END:VEVENT
 BEGIN:VEVENT
 UID:faicup-20120525-bohemians-drumkeen-united@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20120525
 DTEND;VALUE=DATE:20120526
 SUMMARY:Bohemians 5-0 Drumkeen United
@@ -270,7 +878,7 @@ LOCATION:Dalymount Park
 END:VEVENT
 BEGIN:VEVENT
 UID:faicup-20120824-bohemians-avondale-united-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20120824
 DTEND;VALUE=DATE:20120825
 SUMMARY:BOHEMIANS | Кубак Ірландыя | Трэці раўнд | 
@@ -279,7 +887,7 @@ DESCRIPTION:Кубак Ірландыя\nСтадыён: Dalymount Park
 END:VEVENT
 BEGIN:VEVENT
 UID:faicup-20120824-bohemians-avondale-united@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20120824
 DTEND;VALUE=DATE:20120825
 SUMMARY:Bohemians 1-0 Avondale United
@@ -288,7 +896,7 @@ LOCATION:Dalymount Park
 END:VEVENT
 BEGIN:VEVENT
 UID:faicup-20120914-bohemians-dundalk-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20120914
 DTEND;VALUE=DATE:20120915
 SUMMARY:BOHEMIANS | Кубак Ірландыя | Чвэрцьфіналы 
@@ -297,7 +905,7 @@ DESCRIPTION:Кубак Ірландыя\nСтадыён: Dalymount Park
 END:VEVENT
 BEGIN:VEVENT
 UID:faicup-20120914-bohemians-dundalk@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20120914
 DTEND;VALUE=DATE:20120915
 SUMMARY:Bohemians 0-1 Dundalk
@@ -306,7 +914,7 @@ LOCATION:Dalymount Park
 END:VEVENT
 BEGIN:VEVENT
 UID:faicup-20130531-bohemians-drogheda-united-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20130531
 DTEND;VALUE=DATE:20130601
 SUMMARY:BOHEMIANS | Кубак Ірландыя | Другі раўнд | 
@@ -316,7 +924,7 @@ DESCRIPTION:Пачатак: 20:45 (Europe/Madrid) · Кубак Ірлан
 END:VEVENT
 BEGIN:VEVENT
 UID:faicup-20130531-bohemians-drogheda-united@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20130531T184500Z
 DTEND:20130531T203000Z
 SUMMARY:Bohemians 0-3 Drogheda United
@@ -325,7 +933,7 @@ LOCATION:Dalymount Park\, Phibsborough
 END:VEVENT
 BEGIN:VEVENT
 UID:faicup-20140822-cork-city-bohemians-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20140822
 DTEND;VALUE=DATE:20140823
 SUMMARY:BOHEMIANS | Кубак Ірландыя | Трэці раўнд | 
@@ -335,7 +943,7 @@ DESCRIPTION:Кубак Ірландыя\nСтадыён: Turners Cross\, Co
 END:VEVENT
 BEGIN:VEVENT
 UID:faicup-20140822-cork-city-bohemians@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20140822
 DTEND;VALUE=DATE:20140823
 SUMMARY:Cork City 2-2 Bohemians
@@ -344,7 +952,7 @@ LOCATION:Turners Cross\, Cork
 END:VEVENT
 BEGIN:VEVENT
 UID:faicup-20140825-bohemians-cork-city-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20140825
 DTEND;VALUE=DATE:20140826
 SUMMARY:BOHEMIANS | Кубак Ірландыя | Replays | 🏟️ | Cork 
@@ -354,7 +962,7 @@ DESCRIPTION:Кубак Ірландыя\nСтадыён: Dalymount Park\, D
 END:VEVENT
 BEGIN:VEVENT
 UID:faicup-20140825-bohemians-cork-city@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20140825
 DTEND;VALUE=DATE:20140826
 SUMMARY:Bohemians 1-0 Cork City
@@ -363,7 +971,7 @@ LOCATION:Dalymount Park\, Dublin
 END:VEVENT
 BEGIN:VEVENT
 UID:faicup-20140912-st-patrick-s-athletic-bohemians-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20140912
 DTEND;VALUE=DATE:20140913
 SUMMARY:BOHEMIANS | Кубак Ірландыя | Чвэрцьфіналы 
@@ -373,7 +981,7 @@ DESCRIPTION:Пачатак: 20:45 (Europe/Madrid) · Кубак Ірлан
 END:VEVENT
 BEGIN:VEVENT
 UID:faicup-20140912-st-patrick-s-athletic-bohemians@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20140912T184500Z
 DTEND:20140912T203000Z
 SUMMARY:St. Patrick's Athletic 3-2 Bohemians
@@ -382,7 +990,7 @@ LOCATION:Richmond Park
 END:VEVENT
 BEGIN:VEVENT
 UID:faicup-20150607-limerick-bohemians-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20150607
 DTEND;VALUE=DATE:20150608
 SUMMARY:BOHEMIANS | Кубак Ірландыя | Другі раўнд | 
@@ -392,7 +1000,7 @@ DESCRIPTION:Пачатак: 18:30 (Europe/Madrid) · Кубак Ірлан
 END:VEVENT
 BEGIN:VEVENT
 UID:faicup-20150607-limerick-bohemians@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20150607T163000Z
 DTEND:20150607T181500Z
 SUMMARY:Limerick 1-2 Bohemians
@@ -401,7 +1009,7 @@ LOCATION:Thomond Park
 END:VEVENT
 BEGIN:VEVENT
 UID:faicup-20160819-bohemians-derry-city-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20160819
 DTEND;VALUE=DATE:20160820
 SUMMARY:BOHEMIANS | Кубак Ірландыя | Трэці раўнд | 
@@ -411,7 +1019,7 @@ DESCRIPTION:Пачатак: 20:45 (Europe/Madrid) · Кубак Ірлан
 END:VEVENT
 BEGIN:VEVENT
 UID:faicup-20160819-bohemians-derry-city@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20160819T184500Z
 DTEND:20160819T203000Z
 SUMMARY:Bohemians 0-2 Derry City
@@ -420,7 +1028,7 @@ LOCATION:Dalymount Park
 END:VEVENT
 BEGIN:VEVENT
 UID:faicup-20170520-bohemians-galway-united-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20170520
 DTEND;VALUE=DATE:20170521
 SUMMARY:BOHEMIANS | Кубак Ірландыя | Другі раўнд | 
@@ -430,7 +1038,7 @@ DESCRIPTION:Пачатак: 20:45 (Europe/Madrid) · Кубак Ірлан
 END:VEVENT
 BEGIN:VEVENT
 UID:faicup-20170520-bohemians-galway-united@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20170520T184500Z
 DTEND:20170520T203000Z
 SUMMARY:Bohemians 2-0 Galway United
@@ -439,7 +1047,7 @@ LOCATION:Dalymount Park
 END:VEVENT
 BEGIN:VEVENT
 UID:faicup-20170811-finn-harps-bohemians-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20170811
 DTEND;VALUE=DATE:20170812
 SUMMARY:BOHEMIANS | Кубак Ірландыя | Першы раўнд | 
@@ -448,7 +1056,7 @@ DESCRIPTION:Кубак Ірландыя
 END:VEVENT
 BEGIN:VEVENT
 UID:faicup-20170811-finn-harps-bohemians@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20170811
 DTEND;VALUE=DATE:20170812
 SUMMARY:Finn Harps 4-3 Bohemians
@@ -456,7 +1064,7 @@ DESCRIPTION:Кубак Ірландыя
 END:VEVENT
 BEGIN:VEVENT
 UID:faicup-20180810-wexford-bohemians-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20180810
 DTEND;VALUE=DATE:20180811
 SUMMARY:BOHEMIANS | Кубак Ірландыя | Першы раўнд | 
@@ -466,7 +1074,7 @@ DESCRIPTION:Пачатак: 21:00 (Europe/Madrid) · Кубак Ірлан
 END:VEVENT
 BEGIN:VEVENT
 UID:faicup-20180810-wexford-bohemians@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20180810T190000Z
 DTEND:20180810T204500Z
 SUMMARY:Wexford 0-7 Bohemians
@@ -475,7 +1083,7 @@ LOCATION:Ferrycarrig Park\, Crossabeg
 END:VEVENT
 BEGIN:VEVENT
 UID:faicup-20180824-galway-united-bohemians-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20180824
 DTEND;VALUE=DATE:20180825
 SUMMARY:BOHEMIANS | Кубак Ірландыя | Другі раўнд | 
@@ -485,7 +1093,7 @@ DESCRIPTION:Пачатак: 20:45 (Europe/Madrid) · Кубак Ірлан
 END:VEVENT
 BEGIN:VEVENT
 UID:faicup-20180824-galway-united-bohemians@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20180824T184500Z
 DTEND:20180824T203000Z
 SUMMARY:Galway United 0-2 Bohemians
@@ -494,7 +1102,7 @@ LOCATION:Eamonn Deacy Park\, Galway
 END:VEVENT
 BEGIN:VEVENT
 UID:faicup-20180919-derry-city-bohemians-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20180919
 DTEND;VALUE=DATE:20180920
 SUMMARY:BOHEMIANS | Кубак Ірландыя | Чвэрцьфіналы 
@@ -504,7 +1112,7 @@ DESCRIPTION:Пачатак: 20:45 (Europe/Madrid) · Кубак Ірлан
 END:VEVENT
 BEGIN:VEVENT
 UID:faicup-20180919-derry-city-bohemians@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20180919T184500Z
 DTEND:20180919T203000Z
 SUMMARY:Derry City 1-3 Bohemians
@@ -513,7 +1121,7 @@ LOCATION:Brandywell Stadium\, Derry
 END:VEVENT
 BEGIN:VEVENT
 UID:faicup-20180930-bohemians-cork-city-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20180930
 DTEND;VALUE=DATE:20181001
 SUMMARY:BOHEMIANS | Кубак Ірландыя | Паўфіналы | 🏟
@@ -523,7 +1131,7 @@ DESCRIPTION:Пачатак: 18:45 (Europe/Madrid) · Кубак Ірлан
 END:VEVENT
 BEGIN:VEVENT
 UID:faicup-20180930-bohemians-cork-city@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20180930T164500Z
 DTEND:20180930T183000Z
 SUMMARY:Bohemians 1-1 Cork City
@@ -532,7 +1140,7 @@ LOCATION:Dalymount Park\, Phibsborough
 END:VEVENT
 BEGIN:VEVENT
 UID:faicup-20181008-cork-city-bohemians-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20181008
 DTEND;VALUE=DATE:20181009
 SUMMARY:BOHEMIANS | Кубак Ірландыя | Паўфіналы | ✈
@@ -542,7 +1150,7 @@ DESCRIPTION:Пачатак: 20:30 (Europe/Madrid) · Кубак Ірлан
 END:VEVENT
 BEGIN:VEVENT
 UID:faicup-20181008-cork-city-bohemians@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20181008T183000Z
 DTEND:20181008T201500Z
 SUMMARY:Cork City 2-1 Bohemians
@@ -551,7 +1159,7 @@ LOCATION:Turners Cross\, Cork
 END:VEVENT
 BEGIN:VEVENT
 UID:faicup-20190809-bohemians-shelbourne-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20190809
 DTEND;VALUE=DATE:20190810
 SUMMARY:BOHEMIANS | Кубак Ірландыя | Першы раўнд | 
@@ -561,7 +1169,7 @@ DESCRIPTION:Пачатак: 20:45 (Europe/Madrid) · Кубак Ірлан
 END:VEVENT
 BEGIN:VEVENT
 UID:faicup-20190809-bohemians-shelbourne@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20190809T184500Z
 DTEND:20190809T203000Z
 SUMMARY:Bohemians 3-2 Shelbourne
@@ -570,7 +1178,7 @@ LOCATION:Dalymount Park\, Phibsborough
 END:VEVENT
 BEGIN:VEVENT
 UID:faicup-20190823-bohemians-longford-town-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20190823
 DTEND;VALUE=DATE:20190824
 SUMMARY:BOHEMIANS | Кубак Ірландыя | Другі раўнд | 
@@ -580,7 +1188,7 @@ DESCRIPTION:Пачатак: 20:45 (Europe/Madrid) · Кубак Ірлан
 END:VEVENT
 BEGIN:VEVENT
 UID:faicup-20190823-bohemians-longford-town@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20190823T184500Z
 DTEND:20190823T203000Z
 SUMMARY:Bohemians 1-1 Longford Town
@@ -589,7 +1197,7 @@ LOCATION:Dalymount Park\, Phibsborough
 END:VEVENT
 BEGIN:VEVENT
 UID:faicup-20190916-crumlin-united-bohemians-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20190916
 DTEND;VALUE=DATE:20190917
 SUMMARY:BOHEMIANS | Кубак Ірландыя | Чвэрцьфіналы 
@@ -599,7 +1207,7 @@ DESCRIPTION:Пачатак: 21:00 (Europe/Madrid) · Кубак Ірлан
 END:VEVENT
 BEGIN:VEVENT
 UID:faicup-20190916-crumlin-united-bohemians@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20190916T190000Z
 DTEND:20190916T204500Z
 SUMMARY:Crumlin United 0-2 Bohemians
@@ -608,7 +1216,7 @@ LOCATION:Richmond Park\, Inchicore
 END:VEVENT
 BEGIN:VEVENT
 UID:faicup-20190927-bohemians-shamrock-rovers-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20190927
 DTEND;VALUE=DATE:20190928
 SUMMARY:BOHEMIANS | Кубак Ірландыя | Паўфіналы | 🏟
@@ -618,7 +1226,7 @@ DESCRIPTION:Пачатак: 20:45 (Europe/Madrid) · Кубак Ірлан
 END:VEVENT
 BEGIN:VEVENT
 UID:faicup-20190927-bohemians-shamrock-rovers@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20190927T184500Z
 DTEND:20190927T203000Z
 SUMMARY:Bohemians 0-2 Shamrock Rovers
@@ -627,7 +1235,7 @@ LOCATION:Dalymount Park\, Phibsborough\, Dublin
 END:VEVENT
 BEGIN:VEVENT
 UID:faicup-20200831-bohemians-cabinteely-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20200831
 DTEND;VALUE=DATE:20200901
 SUMMARY:BOHEMIANS | Кубак Ірландыя | Другі раўнд | 
@@ -637,7 +1245,7 @@ DESCRIPTION:Пачатак: 21:45 (Europe/Madrid) · Кубак Ірлан
 END:VEVENT
 BEGIN:VEVENT
 UID:faicup-20200831-bohemians-cabinteely@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20200831T194500Z
 DTEND:20200831T213000Z
 SUMMARY:Bohemians 2-0 Cabinteely
@@ -646,7 +1254,7 @@ LOCATION:Dalymount Park\, Phibsborough\, Dublin
 END:VEVENT
 BEGIN:VEVENT
 UID:faicup-20201120-bohemians-dundalk-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20201120
 DTEND;VALUE=DATE:20201121
 SUMMARY:BOHEMIANS | Кубак Ірландыя | Чвэрцьфіналы 
@@ -656,7 +1264,7 @@ DESCRIPTION:Пачатак: 20:45 (Europe/Madrid) · Кубак Ірлан
 END:VEVENT
 BEGIN:VEVENT
 UID:faicup-20201120-bohemians-dundalk@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20201120T194500Z
 DTEND:20201120T213000Z
 SUMMARY:Bohemians 1-4 Dundalk
@@ -665,7 +1273,7 @@ LOCATION:Dalymount Park\, Phibsborough\, Dublin
 END:VEVENT
 BEGIN:VEVENT
 UID:faicup-20210725-college-corinthians-bohemians-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20210725
 DTEND;VALUE=DATE:20210726
 SUMMARY:BOHEMIANS | Кубак Ірландыя | Першы раўнд | 
@@ -675,7 +1283,7 @@ DESCRIPTION:Пачатак: 16:00 (Europe/Madrid) · Кубак Ірлан
 END:VEVENT
 BEGIN:VEVENT
 UID:faicup-20210725-college-corinthians-bohemians@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20210725T140000Z
 DTEND:20210725T154500Z
 SUMMARY:College Corinthians 0-5 Bohemians
@@ -684,7 +1292,7 @@ LOCATION:Turners Cross\, Turners Cross\, County Cork
 END:VEVENT
 BEGIN:VEVENT
 UID:faicup-20210829-bohemians-shamrock-rovers-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20210829
 DTEND;VALUE=DATE:20210830
 SUMMARY:BOHEMIANS | Кубак Ірландыя | Другі раўнд | 
@@ -694,7 +1302,7 @@ DESCRIPTION:Пачатак: 17:00 (Europe/Madrid) · Кубак Ірлан
 END:VEVENT
 BEGIN:VEVENT
 UID:faicup-20210829-bohemians-shamrock-rovers@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20210829T150000Z
 DTEND:20210829T164500Z
 SUMMARY:Bohemians 2-1 Shamrock Rovers
@@ -703,7 +1311,7 @@ LOCATION:Dalymount Park\, Phibsborough\, Dublin 7
 END:VEVENT
 BEGIN:VEVENT
 UID:faicup-20210917-bohemians-maynooth-university-town-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20210917
 DTEND;VALUE=DATE:20210918
 SUMMARY:BOHEMIANS | Кубак Ірландыя | Чвэрцьфіналы 
@@ -713,7 +1321,7 @@ DESCRIPTION:Пачатак: 20:45 (Europe/Madrid) · Кубак Ірлан
 END:VEVENT
 BEGIN:VEVENT
 UID:faicup-20210917-bohemians-maynooth-university-town@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20210917T184500Z
 DTEND:20210917T203000Z
 SUMMARY:Bohemians 4-0 Maynooth University Town
@@ -722,7 +1330,7 @@ LOCATION:Dalymount Park\, Phibsborough\, Dublin 7
 END:VEVENT
 BEGIN:VEVENT
 UID:faicup-20211022-bohemians-waterford-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20211022
 DTEND;VALUE=DATE:20211023
 SUMMARY:BOHEMIANS | Кубак Ірландыя | Паўфіналы | 🏟
@@ -732,7 +1340,7 @@ DESCRIPTION:Пачатак: 20:45 (Europe/Madrid) · Кубак Ірлан
 END:VEVENT
 BEGIN:VEVENT
 UID:faicup-20211022-bohemians-waterford@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20211022T184500Z
 DTEND:20211022T203000Z
 SUMMARY:Bohemians 1-0 Waterford
@@ -741,7 +1349,7 @@ LOCATION:Dalymount Park\, Phibsborough\, Dublin 7
 END:VEVENT
 BEGIN:VEVENT
 UID:faicup-20211128-st-patrick-s-athletic-bohemians-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20211128
 DTEND;VALUE=DATE:20211129
 SUMMARY:BOHEMIANS | Кубак Ірландыя | Фінал | ✈️ | St 
@@ -751,7 +1359,7 @@ DESCRIPTION:Пачатак: 17:00 (Europe/Madrid) · Кубак Ірлан
 END:VEVENT
 BEGIN:VEVENT
 UID:faicup-20211128-st-patrick-s-athletic-bohemians@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20211128T160000Z
 DTEND:20211128T174500Z
 SUMMARY:St Patrick's Athletic 1-1 Bohemians
@@ -761,7 +1369,7 @@ LOCATION:Aviva Stadium\, Dublin
 END:VEVENT
 BEGIN:VEVENT
 UID:faicup-20220729-finn-harps-bohemians-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20220729
 DTEND;VALUE=DATE:20220730
 SUMMARY:BOHEMIANS | Кубак Ірландыя | Першы раўнд | 
@@ -771,7 +1379,7 @@ DESCRIPTION:Пачатак: 21:00 (Europe/Madrid) · Кубак Ірлан
 END:VEVENT
 BEGIN:VEVENT
 UID:faicup-20220729-finn-harps-bohemians@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20220729T190000Z
 DTEND:20220729T204500Z
 SUMMARY:Finn Harps 1-3 Bohemians
@@ -780,7 +1388,7 @@ LOCATION:Finn Park\, Ballybofey\, County Donegal
 END:VEVENT
 BEGIN:VEVENT
 UID:faicup-20220826-lucan-united-bohemians-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20220826
 DTEND;VALUE=DATE:20220827
 SUMMARY:BOHEMIANS | Кубак Ірландыя | Другі раўнд | 
@@ -790,7 +1398,7 @@ DESCRIPTION:Пачатак: 20:45 (Europe/Madrid) · Кубак Ірлан
 END:VEVENT
 BEGIN:VEVENT
 UID:faicup-20220826-lucan-united-bohemians@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20220826T184500Z
 DTEND:20220826T203000Z
 SUMMARY:Lucan United 0-2 Bohemians
@@ -799,7 +1407,7 @@ LOCATION:Dalymount Park\, Phibsborough\, Dublin 7
 END:VEVENT
 BEGIN:VEVENT
 UID:faicup-20220918-shelbourne-bohemians-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20220918
 DTEND;VALUE=DATE:20220919
 SUMMARY:BOHEMIANS | Кубак Ірландыя | Quarter-final | ✈️ | 
@@ -809,7 +1417,7 @@ DESCRIPTION:Пачатак: 15:00 (Europe/Madrid) · Кубак Ірлан
 END:VEVENT
 BEGIN:VEVENT
 UID:faicup-20220918-shelbourne-bohemians@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20220918T130000Z
 DTEND:20220918T144500Z
 SUMMARY:Shelbourne 3-0 Bohemians
@@ -818,7 +1426,7 @@ LOCATION:Tolka Park\, Drumcondra\, Dublin 3
 END:VEVENT
 BEGIN:VEVENT
 UID:faicup-20230721-bohemians-shelbourne-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20230721
 DTEND;VALUE=DATE:20230722
 SUMMARY:BOHEMIANS | Кубак Ірландыя | Першы раўнд | 
@@ -828,7 +1436,7 @@ DESCRIPTION:Пачатак: 20:45 (Europe/Madrid) · Кубак Ірлан
 END:VEVENT
 BEGIN:VEVENT
 UID:faicup-20230721-bohemians-shelbourne@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20230721T184500Z
 DTEND:20230721T203000Z
 SUMMARY:Bohemians 1-0 Shelbourne
@@ -837,7 +1445,7 @@ LOCATION:Dalymount Park\, Phibsborough
 END:VEVENT
 BEGIN:VEVENT
 UID:faicup-20230818-bohemians-rockmount-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20230818
 DTEND;VALUE=DATE:20230819
 SUMMARY:BOHEMIANS | Кубак Ірландыя | Другі раўнд | 
@@ -847,7 +1455,7 @@ DESCRIPTION:Пачатак: 20:45 (Europe/Madrid) · Кубак Ірлан
 END:VEVENT
 BEGIN:VEVENT
 UID:faicup-20230818-bohemians-rockmount@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20230818T184500Z
 DTEND:20230818T203000Z
 SUMMARY:Bohemians 6-0 Rockmount
@@ -856,7 +1464,7 @@ LOCATION:Dalymount Park\, Phibsborough
 END:VEVENT
 BEGIN:VEVENT
 UID:faicup-20230915-drogheda-united-bohemians-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20230915
 DTEND;VALUE=DATE:20230916
 SUMMARY:BOHEMIANS | Кубак Ірландыя | Чвэрцьфіналы 
@@ -866,7 +1474,7 @@ DESCRIPTION:Пачатак: 20:45 (Europe/Madrid) · Кубак Ірлан
 END:VEVENT
 BEGIN:VEVENT
 UID:faicup-20230915-drogheda-united-bohemians@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20230915T184500Z
 DTEND:20230915T203000Z
 SUMMARY:Drogheda United 1-3 Bohemians
@@ -875,7 +1483,7 @@ LOCATION:Weavers Park\, Drogheda
 END:VEVENT
 BEGIN:VEVENT
 UID:faicup-20231007-galway-united-bohemians-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20231007
 DTEND;VALUE=DATE:20231008
 SUMMARY:BOHEMIANS | Кубак Ірландыя | Паўфіналы | ✈
@@ -885,7 +1493,7 @@ DESCRIPTION:Пачатак: 15:40 (Europe/Madrid) · Кубак Ірлан
 END:VEVENT
 BEGIN:VEVENT
 UID:faicup-20231007-galway-united-bohemians@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20231007T134000Z
 DTEND:20231007T152500Z
 SUMMARY:Galway United 0-1 Bohemians
@@ -894,7 +1502,7 @@ LOCATION:Eamonn Deacy Park\, Galway
 END:VEVENT
 BEGIN:VEVENT
 UID:faicup-20231112-bohemians-st-patrick-s-athletic-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20231112
 DTEND;VALUE=DATE:20231113
 SUMMARY:BOHEMIANS | Кубак Ірландыя | Фінал | 🏟️ | St
@@ -904,7 +1512,7 @@ DESCRIPTION:Пачатак: 16:00 (Europe/Madrid) · Кубак Ірлан
 END:VEVENT
 BEGIN:VEVENT
 UID:faicup-20231112-bohemians-st-patrick-s-athletic@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20231112T150000Z
 DTEND:20231112T164500Z
 SUMMARY:Bohemians 1-3 St Patrick's Athletic
@@ -913,7 +1521,7 @@ LOCATION:Aviva Stadium\, Ballsbridge
 END:VEVENT
 BEGIN:VEVENT
 UID:faicup-20240719-bohemians-shamrock-rovers-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20240719
 DTEND;VALUE=DATE:20240720
 SUMMARY:BOHEMIANS | Кубак Ірландыя | Другі раўнд | 
@@ -923,7 +1531,7 @@ DESCRIPTION:Пачатак: 20:45 (Europe/Madrid) · Кубак Ірлан
 END:VEVENT
 BEGIN:VEVENT
 UID:faicup-20240719-bohemians-shamrock-rovers@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20240719T184500Z
 DTEND:20240719T203000Z
 SUMMARY:Bohemians 1-0 Shamrock Rovers
@@ -932,7 +1540,7 @@ LOCATION:Dalymount Park\, Phibsborough\, County Dublin
 END:VEVENT
 BEGIN:VEVENT
 UID:faicup-20240818-kerry-bohemians-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20240818
 DTEND;VALUE=DATE:20240819
 SUMMARY:BOHEMIANS | Кубак Ірландыя | Трэці раўнд | 
@@ -942,7 +1550,7 @@ DESCRIPTION:Пачатак: 17:00 (Europe/Madrid) · Кубак Ірлан
 END:VEVENT
 BEGIN:VEVENT
 UID:faicup-20240818-kerry-bohemians@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20240818T150000Z
 DTEND:20240818T164500Z
 SUMMARY:Kerry 2-2 Bohemians
@@ -951,7 +1559,7 @@ LOCATION:Mounthawk Park\, Tralee\, County Kerry
 END:VEVENT
 BEGIN:VEVENT
 UID:faicup-20240913-ucd-bohemians-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20240913
 DTEND;VALUE=DATE:20240914
 SUMMARY:BOHEMIANS | Кубак Ірландыя | Чвэрцьфіналы 
@@ -961,7 +1569,7 @@ DESCRIPTION:Пачатак: 20:45 (Europe/Madrid) · Кубак Ірлан
 END:VEVENT
 BEGIN:VEVENT
 UID:faicup-20240913-ucd-bohemians@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20240913T184500Z
 DTEND:20240913T203000Z
 SUMMARY:UCD 0-4 Bohemians
@@ -970,7 +1578,7 @@ LOCATION:UCD Bowl\, Dún Laoghaire–Rathdown\, Dublin
 END:VEVENT
 BEGIN:VEVENT
 UID:faicup-20241004-bohemians-derry-city-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20241004
 DTEND;VALUE=DATE:20241005
 SUMMARY:BOHEMIANS | Кубак Ірландыя | Паўфіналы | 🏟
@@ -980,7 +1588,7 @@ DESCRIPTION:Пачатак: 20:45 (Europe/Madrid) · Кубак Ірлан
 END:VEVENT
 BEGIN:VEVENT
 UID:faicup-20241004-bohemians-derry-city@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20241004T184500Z
 DTEND:20241004T203000Z
 SUMMARY:Bohemians 0-2 Derry City
@@ -989,7 +1597,7 @@ LOCATION:Dalymount Park\, Phibsborough\, Dublin
 END:VEVENT
 BEGIN:VEVENT
 UID:faicup-20250718-killester-donnycarney-bohemians-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20250718
 DTEND;VALUE=DATE:20250719
 SUMMARY:BOHEMIANS | Кубак Ірландыя | Другі раўнд | 
@@ -999,7 +1607,7 @@ DESCRIPTION:Пачатак: 20:45 (Europe/Madrid) · Кубак Ірлан
 END:VEVENT
 BEGIN:VEVENT
 UID:faicup-20250718-killester-donnycarney-bohemians@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20250718T184500Z
 DTEND:20250718T203000Z
 SUMMARY:Killester Donnycarney 0-7 Bohemians
@@ -1008,7 +1616,7 @@ LOCATION:Dalymount Park\, Phibsborough\, Dublin 7
 END:VEVENT
 BEGIN:VEVENT
 UID:faicup-20250815-bohemians-sligo-rovers-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20250815
 DTEND;VALUE=DATE:20250816
 SUMMARY:BOHEMIANS | Кубак Ірландыя | Трэці раўнд | 
@@ -1018,7 +1626,7 @@ DESCRIPTION:Пачатак: 20:45 (Europe/Madrid) · Кубак Ірлан
 END:VEVENT
 BEGIN:VEVENT
 UID:faicup-20250815-bohemians-sligo-rovers@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20250815T184500Z
 DTEND:20250815T203000Z
 SUMMARY:Bohemians 0-1 Sligo Rovers
@@ -1027,7 +1635,7 @@ LOCATION:Dalymount Park\, Phibsborough\, Dublin 7
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260208-bohemians-st-patrick-s-athletic-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260208
 DTEND;VALUE=DATE:20260209
 SUMMARY:BOHEMIANS | Прэм'ер-ліга Ірландыя | Т1 | 🏟️
@@ -1037,7 +1645,7 @@ DESCRIPTION:Прэм'ер-ліга Ірландыя\nСтадыён: Aviva
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260208-bohemians-st-patrick-s-athletic@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260208
 DTEND;VALUE=DATE:20260209
 SUMMARY:Bohemians 0-0 St Patrick's Athletic
@@ -1046,7 +1654,7 @@ LOCATION:Aviva Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260214-sligo-rovers-bohemians-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260214
 DTEND;VALUE=DATE:20260215
 SUMMARY:BOHEMIANS | Прэм'ер-ліга Ірландыя | Т2 | ✈️ 
@@ -1056,7 +1664,7 @@ DESCRIPTION:Прэм'ер-ліга Ірландыя\nСтадыён: The Sh
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260214-sligo-rovers-bohemians@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260214
 DTEND;VALUE=DATE:20260215
 SUMMARY:Sligo Rovers 0-4 Bohemians
@@ -1065,7 +1673,7 @@ LOCATION:The Showgrounds
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260220-derry-city-bohemians-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260220
 DTEND;VALUE=DATE:20260221
 SUMMARY:BOHEMIANS | Прэм'ер-ліга Ірландыя | Т3 | ✈️ 
@@ -1075,7 +1683,7 @@ DESCRIPTION:Прэм'ер-ліга Ірландыя\nСтадыён: Ryan M
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260220-derry-city-bohemians@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260220
 DTEND;VALUE=DATE:20260221
 SUMMARY:Derry City 0-1 Bohemians
@@ -1084,7 +1692,7 @@ LOCATION:Ryan McBride Brandywell
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260227-bohemians-shamrock-rovers-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260227
 DTEND;VALUE=DATE:20260228
 SUMMARY:BOHEMIANS | Прэм'ер-ліга Ірландыя | Т4 | 🏟️
@@ -1094,7 +1702,7 @@ DESCRIPTION:Прэм'ер-ліга Ірландыя\nСтадыён: Dalymo
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260227-bohemians-shamrock-rovers@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260227
 DTEND;VALUE=DATE:20260228
 SUMMARY:Bohemians 3-2 Shamrock Rovers
@@ -1103,7 +1711,7 @@ LOCATION:Dalymount Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260306-waterford-bohemians-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260306
 DTEND;VALUE=DATE:20260307
 SUMMARY:BOHEMIANS | Прэм'ер-ліга Ірландыя | Т5 | ✈️ 
@@ -1113,7 +1721,7 @@ DESCRIPTION:Прэм'ер-ліга Ірландыя\nСтадыён: Region
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260306-waterford-bohemians@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260306
 DTEND;VALUE=DATE:20260307
 SUMMARY:Waterford 0-1 Bohemians
@@ -1122,7 +1730,7 @@ LOCATION:Regional Sports Centre
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260313-bohemians-galway-united-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260313
 DTEND;VALUE=DATE:20260314
 SUMMARY:BOHEMIANS | Прэм'ер-ліга Ірландыя | Т6 | 🏟️
@@ -1132,7 +1740,7 @@ DESCRIPTION:Прэм'ер-ліга Ірландыя\nСтадыён: Dalymo
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260313-bohemians-galway-united@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260313
 DTEND;VALUE=DATE:20260314
 SUMMARY:Bohemians 1-0 Galway United
@@ -1141,7 +1749,7 @@ LOCATION:Dalymount Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260316-shelbourne-bohemians-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260316
 DTEND;VALUE=DATE:20260317
 SUMMARY:BOHEMIANS | Прэм'ер-ліга Ірландыя | Т7 | ✈️ 
@@ -1151,7 +1759,7 @@ DESCRIPTION:Прэм'ер-ліга Ірландыя\nСтадыён: Tolka
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260316-shelbourne-bohemians@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260316
 DTEND;VALUE=DATE:20260317
 SUMMARY:Shelbourne 0-0 Bohemians
@@ -1160,7 +1768,7 @@ LOCATION:Tolka Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260320-bohemians-dundalk-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260320
 DTEND;VALUE=DATE:20260321
 SUMMARY:BOHEMIANS | Прэм'ер-ліга Ірландыя | Т8 | 🏟️
@@ -1170,7 +1778,7 @@ DESCRIPTION:Прэм'ер-ліга Ірландыя\nСтадыён: Dalymo
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260320-bohemians-dundalk@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260320
 DTEND;VALUE=DATE:20260321
 SUMMARY:Bohemians 1-1 Dundalk
@@ -1179,7 +1787,7 @@ LOCATION:Dalymount Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260403-drogheda-united-bohemians-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260403
 DTEND;VALUE=DATE:20260404
 SUMMARY:BOHEMIANS | Прэм'ер-ліга Ірландыя | Т9 | ✈️ 
@@ -1189,7 +1797,7 @@ DESCRIPTION:Прэм'ер-ліга Ірландыя\nСтадыён: Weaver
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260403-drogheda-united-bohemians@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260403
 DTEND;VALUE=DATE:20260404
 SUMMARY:Drogheda United 0-0 Bohemians
@@ -1198,7 +1806,7 @@ LOCATION:Weavers Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260406-bohemians-waterford-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260406
 DTEND;VALUE=DATE:20260407
 SUMMARY:BOHEMIANS | Прэм'ер-ліга Ірландыя | Т10 | 🏟
@@ -1208,7 +1816,7 @@ DESCRIPTION:Прэм'ер-ліга Ірландыя\nСтадыён: Dalymo
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260406-bohemians-waterford@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260406
 DTEND;VALUE=DATE:20260407
 SUMMARY:Bohemians 1-1 Waterford
@@ -1217,7 +1825,7 @@ LOCATION:Dalymount Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260410-bohemians-sligo-rovers-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260410
 DTEND;VALUE=DATE:20260411
 SUMMARY:BOHEMIANS | Прэм'ер-ліга Ірландыя | Т11 | 🏟
@@ -1227,7 +1835,7 @@ DESCRIPTION:Прэм'ер-ліга Ірландыя\nСтадыён: Dalymo
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260410-bohemians-sligo-rovers@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260410
 DTEND;VALUE=DATE:20260411
 SUMMARY:Bohemians 1-2 Sligo Rovers
@@ -1236,7 +1844,7 @@ LOCATION:Dalymount Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260417-shamrock-rovers-bohemians-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260417
 DTEND;VALUE=DATE:20260418
 SUMMARY:BOHEMIANS | Прэм'ер-ліга Ірландыя | Т12 | ✈️
@@ -1246,7 +1854,7 @@ DESCRIPTION:Прэм'ер-ліга Ірландыя\nСтадыён: Tallag
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260417-shamrock-rovers-bohemians@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260417
 DTEND;VALUE=DATE:20260418
 SUMMARY:Shamrock Rovers 2-1 Bohemians
@@ -1255,7 +1863,7 @@ LOCATION:Tallaght Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260424-st-patrick-s-athletic-bohemians-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260424
 DTEND;VALUE=DATE:20260425
 SUMMARY:BOHEMIANS | Прэм'ер-ліга Ірландыя | Т13 | ✈️
@@ -1265,7 +1873,7 @@ DESCRIPTION:Прэм'ер-ліга Ірландыя\nСтадыён: Richmo
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260424-st-patrick-s-athletic-bohemians@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260424
 DTEND;VALUE=DATE:20260425
 SUMMARY:St Patrick's Athletic 3-1 Bohemians
@@ -1274,7 +1882,7 @@ LOCATION:Richmond Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260501-bohemians-derry-city-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260501
 DTEND;VALUE=DATE:20260502
 SUMMARY:BOHEMIANS | Прэм'ер-ліга Ірландыя | Т14 | 🏟
@@ -1284,7 +1892,7 @@ DESCRIPTION:Прэм'ер-ліга Ірландыя\nСтадыён: Dalymo
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260501-bohemians-derry-city@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260501
 DTEND;VALUE=DATE:20260502
 SUMMARY:Bohemians 1-1 Derry City
@@ -1293,7 +1901,7 @@ LOCATION:Dalymount Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260504-bohemians-shelbourne-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260504
 DTEND;VALUE=DATE:20260505
 SUMMARY:BOHEMIANS | Прэм'ер-ліга Ірландыя | Т15 | 🏟
@@ -1303,7 +1911,7 @@ DESCRIPTION:Прэм'ер-ліга Ірландыя\nСтадыён: Dalymo
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260504-bohemians-shelbourne@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260504
 DTEND;VALUE=DATE:20260505
 SUMMARY:Bohemians 2-2 Shelbourne
@@ -1312,7 +1920,7 @@ LOCATION:Dalymount Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260508-dundalk-bohemians-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260508
 DTEND;VALUE=DATE:20260509
 SUMMARY:BOHEMIANS | Прэм'ер-ліга Ірландыя | Т16 | ✈️
@@ -1322,7 +1930,7 @@ DESCRIPTION:Прэм'ер-ліга Ірландыя\nСтадыён: Oriel
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260508-dundalk-bohemians@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260508
 DTEND;VALUE=DATE:20260509
 SUMMARY:Dundalk 1-3 Bohemians
@@ -1331,7 +1939,7 @@ LOCATION:Oriel Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260515-bohemians-drogheda-united-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260515
 DTEND;VALUE=DATE:20260516
 SUMMARY:BOHEMIANS | Прэм'ер-ліга Ірландыя | Т17 | 🏟
@@ -1341,7 +1949,7 @@ DESCRIPTION:Прэм'ер-ліга Ірландыя\nСтадыён: Dalymo
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260515-bohemians-drogheda-united@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260515
 DTEND;VALUE=DATE:20260516
 SUMMARY:Bohemians 2-1 Drogheda United
@@ -1350,7 +1958,7 @@ LOCATION:Dalymount Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260522-galway-united-bohemians-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260522
 DTEND;VALUE=DATE:20260523
 SUMMARY:BOHEMIANS | Прэм'ер-ліга Ірландыя | Т18 | ✈️
@@ -1360,7 +1968,7 @@ DESCRIPTION:Прэм'ер-ліга Ірландыя\nСтадыён: Eamonn
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260522-galway-united-bohemians@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260522
 DTEND;VALUE=DATE:20260523
 SUMMARY:Galway United 2-4 Bohemians
@@ -1369,7 +1977,7 @@ LOCATION:Eamonn Deacy Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260525-bohemians-shamrock-rovers-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260525
 DTEND;VALUE=DATE:20260526
 SUMMARY:BOHEMIANS | Прэм'ер-ліга Ірландыя | Т19 | 🏟
@@ -1379,7 +1987,7 @@ DESCRIPTION:Прэм'ер-ліга Ірландыя\nСтадыён: Dalymo
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260525-bohemians-shamrock-rovers@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260525
 DTEND;VALUE=DATE:20260526
 SUMMARY:Bohemians 1-2 Shamrock Rovers
@@ -1388,7 +1996,7 @@ LOCATION:Dalymount Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260529-sligo-rovers-bohemians-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260529
 DTEND;VALUE=DATE:20260530
 SUMMARY:BOHEMIANS | Прэм'ер-ліга Ірландыя | Т20 | ✈️
@@ -1398,7 +2006,7 @@ DESCRIPTION:Прэм'ер-ліга Ірландыя\nСтадыён: The Sh
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260529-sligo-rovers-bohemians@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260529
 DTEND;VALUE=DATE:20260530
 SUMMARY:Sligo Rovers 1-3 Bohemians
@@ -1407,7 +2015,7 @@ LOCATION:The Showgrounds
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260612-derry-city-bohemians-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260612
 DTEND;VALUE=DATE:20260613
 SUMMARY:BOHEMIANS | Прэм'ер-ліга Ірландыя | Т21 | ✈️
@@ -1417,7 +2025,7 @@ DESCRIPTION:Прэм'ер-ліга Ірландыя\nСтадыён: Ryan M
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260612-derry-city-bohemians@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260612
 DTEND;VALUE=DATE:20260613
 SUMMARY:Derry City 4-1 Bohemians
@@ -1426,7 +2034,7 @@ LOCATION:Ryan McBride Brandywell
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260619-bohemians-dundalk-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260619
 DTEND;VALUE=DATE:20260620
 SUMMARY:BOHEMIANS | Прэм'ер-ліга Ірландыя | Т22 | 🏟
@@ -1436,7 +2044,7 @@ DESCRIPTION:Прэм'ер-ліга Ірландыя\nСтадыён: Dalymo
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260619-bohemians-dundalk@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260619
 DTEND;VALUE=DATE:20260620
 SUMMARY:Bohemians 1-2 Dundalk
@@ -1445,7 +2053,7 @@ LOCATION:Dalymount Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260622-shelbourne-bohemians-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260622
 DTEND;VALUE=DATE:20260623
 SUMMARY:BOHEMIANS | Прэм'ер-ліга Ірландыя | Т23 | ✈️
@@ -1455,7 +2063,7 @@ DESCRIPTION:Прэм'ер-ліга Ірландыя\nСтадыён: Tolka
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260622-shelbourne-bohemians@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260622
 DTEND;VALUE=DATE:20260623
 SUMMARY:Shelbourne 0-3 Bohemians
@@ -1464,7 +2072,7 @@ LOCATION:Tolka Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260626-bohemians-st-patrick-s-athletic-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260626
 DTEND;VALUE=DATE:20260627
 SUMMARY:BOHEMIANS | Прэм'ер-ліга Ірландыя | Т24 | 🏟
@@ -1474,7 +2082,7 @@ DESCRIPTION:Прэм'ер-ліга Ірландыя\nСтадыён: Dalymo
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260626-bohemians-st-patrick-s-athletic@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260626
 DTEND;VALUE=DATE:20260627
 SUMMARY:Bohemians 2-0 St Patrick's Athletic
@@ -1483,7 +2091,7 @@ LOCATION:Dalymount Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260703-drogheda-united-bohemians-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260703
 DTEND;VALUE=DATE:20260704
 SUMMARY:BOHEMIANS | Прэм'ер-ліга Ірландыя | Т25 | ✈️
@@ -1493,7 +2101,7 @@ DESCRIPTION:Прэм'ер-ліга Ірландыя\nСтадыён: Weaver
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260703-drogheda-united-bohemians@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260703
 DTEND;VALUE=DATE:20260704
 SUMMARY:Drogheda United 0-2 Bohemians
@@ -1502,7 +2110,7 @@ LOCATION:Weavers Park
 END:VEVENT
 BEGIN:VEVENT
 UID:faicup-20260719-ringmahon-rangers-bohemians-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260719
 DTEND;VALUE=DATE:20260720
 SUMMARY:BOHEMIANS | Кубак Ірландыя | Другі раўнд | 
@@ -1512,7 +2120,7 @@ DESCRIPTION:Час чакае пацверджання · Кубак Ірл
 END:VEVENT
 BEGIN:VEVENT
 UID:faicup-20260719-ringmahon-rangers-bohemians@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260719
 DTEND;VALUE=DATE:20260720
 SUMMARY:Ringmahon Rangers - Bohemians · TBD
@@ -1522,7 +2130,7 @@ LOCATION:N/A\, N/A
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260802-bohemians-galway-united-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260802
 DTEND;VALUE=DATE:20260803
 SUMMARY:BOHEMIANS | Прэм'ер-ліга Ірландыя | Т27 | 🏟
@@ -1532,7 +2140,7 @@ DESCRIPTION:Прэм'ер-ліга Ірландыя\nСтадыён: Dalymo
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260802-bohemians-galway-united@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260802
 DTEND;VALUE=DATE:20260803
 SUMMARY:Bohemians 1-1 Galway United
@@ -1541,7 +2149,7 @@ LOCATION:Dalymount Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260809-waterford-bohemians-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260809
 DTEND;VALUE=DATE:20260810
 SUMMARY:BOHEMIANS | Прэм'ер-ліга Ірландыя | Т28 | ✈️
@@ -1551,7 +2159,7 @@ DESCRIPTION:Прэм'ер-ліга Ірландыя\nСтадыён: Region
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260809-waterford-bohemians@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260809
 DTEND;VALUE=DATE:20260810
 SUMMARY:Waterford 3-1 Bohemians
@@ -1560,7 +2168,7 @@ LOCATION:Regional Sports Centre
 END:VEVENT
 BEGIN:VEVENT
 UID:faicup-20260816-bohemians-longford-town-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260816
 DTEND;VALUE=DATE:20260817
 SUMMARY:BOHEMIANS | Кубак Ірландыя | Трэці раўнд | 
@@ -1570,7 +2178,7 @@ DESCRIPTION:Пачатак: 20:00 (Europe/Madrid) · Кубак Ірлан
 END:VEVENT
 BEGIN:VEVENT
 UID:faicup-20260816-bohemians-longford-town@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20260816T180000Z
 DTEND:20260816T194500Z
 SUMMARY:Bohemians 4-0 Longford Town
@@ -1579,7 +2187,7 @@ LOCATION:Dalymount Park\, Phibsborough\, Dublin 7
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260821-bohemians-derry-city-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260821
 DTEND;VALUE=DATE:20260822
 SUMMARY:BOHEMIANS | Прэм'ер-ліга Ірландыя | Т26 | 🏟
@@ -1589,7 +2197,7 @@ DESCRIPTION:Прэм'ер-ліга Ірландыя\nСтадыён: Dalymo
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260821-bohemians-derry-city@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260821
 DTEND;VALUE=DATE:20260822
 SUMMARY:Bohemians 5-3 Derry City
@@ -1598,7 +2206,7 @@ LOCATION:Dalymount Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260828-bohemians-sligo-rovers-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260828
 DTEND;VALUE=DATE:20260829
 SUMMARY:BOHEMIANS | Прэм'ер-ліга Ірландыя | Т29 | 🏟
@@ -1608,7 +2216,7 @@ DESCRIPTION:Прэм'ер-ліга Ірландыя\nСтадыён: Dalymo
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260828-bohemians-sligo-rovers@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260828
 DTEND;VALUE=DATE:20260829
 SUMMARY:Bohemians 3-0 Sligo Rovers
@@ -1617,7 +2225,7 @@ LOCATION:Dalymount Park
 END:VEVENT
 BEGIN:VEVENT
 UID:faicup-20260905-st-patrick-s-athletic-bohemians-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260905
 DTEND;VALUE=DATE:20260906
 SUMMARY:BOHEMIANS | Кубак Ірландыя | Quarter Final | ✈️ | 
@@ -1627,7 +2235,7 @@ DESCRIPTION:Пачатак: 17:00 (Europe/Madrid) · Кубак Ірлан
 END:VEVENT
 BEGIN:VEVENT
 UID:faicup-20260905-st-patrick-s-athletic-bohemians@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20260905T150000Z
 DTEND:20260905T164500Z
 SUMMARY:St Patrick's Athletic 1-1 Bohemians
@@ -1636,7 +2244,7 @@ LOCATION:Richmond Park\, Inchicore\, Dublin 8
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260911-galway-united-bohemians-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260911
 DTEND;VALUE=DATE:20260912
 SUMMARY:BOHEMIANS | Прэм'ер-ліга Ірландыя | Т30 | ✈️
@@ -1646,7 +2254,7 @@ DESCRIPTION:Прэм'ер-ліга Ірландыя\nСтадыён: Eamonn
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260911-galway-united-bohemians@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260911
 DTEND;VALUE=DATE:20260912
 SUMMARY:Galway United 2-3 Bohemians
@@ -1655,7 +2263,7 @@ LOCATION:Eamonn Deacy Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260918-bohemians-drogheda-united-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260918
 DTEND;VALUE=DATE:20260919
 SUMMARY:BOHEMIANS | Прэм'ер-ліга Ірландыя | Т32 | 🏟
@@ -1665,7 +2273,7 @@ DESCRIPTION:Прэм'ер-ліга Ірландыя\nСтадыён: Dalymo
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260918-bohemians-drogheda-united@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260918
 DTEND;VALUE=DATE:20260919
 SUMMARY:Bohemians 2-1 Drogheda United
@@ -1674,7 +2282,7 @@ LOCATION:Dalymount Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20261002-dundalk-bohemians-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20261002
 DTEND;VALUE=DATE:20261003
 SUMMARY:BOHEMIANS | Прэм'ер-ліга Ірландыя | Т33 | ✈️
@@ -1684,7 +2292,7 @@ DESCRIPTION:Прэм'ер-ліга Ірландыя\nСтадыён: Oriel
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20261002-dundalk-bohemians@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20261002
 DTEND;VALUE=DATE:20261003
 SUMMARY:Dundalk 1-2 Bohemians
@@ -1693,7 +2301,7 @@ LOCATION:Oriel Park
 END:VEVENT
 BEGIN:VEVENT
 UID:faicup-20261009-bohemians-waterford-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20261009
 DTEND;VALUE=DATE:20261010
 SUMMARY:BOHEMIANS | Кубак Ірландыя | Semi Final | 🏟️ | Wa
@@ -1703,7 +2311,7 @@ DESCRIPTION:Пачатак: 20:45 (Europe/Madrid) · Кубак Ірлан
 END:VEVENT
 BEGIN:VEVENT
 UID:faicup-20261009-bohemians-waterford@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20261009T184500Z
 DTEND:20261009T203000Z
 SUMMARY:Bohemians 0-2 Waterford
@@ -1712,7 +2320,7 @@ LOCATION:Dalymount Park\, Phibsborough\, Dublin 7
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20261012-shamrock-rovers-bohemians-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20261012
 DTEND;VALUE=DATE:20261013
 SUMMARY:BOHEMIANS | Прэм'ер-ліга Ірландыя | Т31 | ✈️
@@ -1722,7 +2330,7 @@ DESCRIPTION:Прэм'ер-ліга Ірландыя\nСтадыён: Tallag
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20261012-shamrock-rovers-bohemians@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20261012
 DTEND;VALUE=DATE:20261013
 SUMMARY:Shamrock Rovers 2-1 Bohemians
@@ -1731,7 +2339,7 @@ LOCATION:Tallaght Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20261016-bohemians-waterford-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20261016
 DTEND;VALUE=DATE:20261017
 SUMMARY:BOHEMIANS | Прэм'ер-ліга Ірландыя | Т34 | 🏟
@@ -1741,7 +2349,7 @@ DESCRIPTION:Прэм'ер-ліга Ірландыя\nСтадыён: Dalymo
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20261016-bohemians-waterford@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20261016
 DTEND;VALUE=DATE:20261017
 SUMMARY:Bohemians 2-1 Waterford
@@ -1750,7 +2358,7 @@ LOCATION:Dalymount Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20261023-bohemians-shelbourne-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20261023
 DTEND;VALUE=DATE:20261024
 SUMMARY:BOHEMIANS | Прэм'ер-ліга Ірландыя | Т35 | 🏟
@@ -1760,7 +2368,7 @@ DESCRIPTION:Прэм'ер-ліга Ірландыя\nСтадыён: Dalymo
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20261023-bohemians-shelbourne@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20261023
 DTEND;VALUE=DATE:20261024
 SUMMARY:Bohemians 0-1 Shelbourne
@@ -1769,7 +2377,7 @@ LOCATION:Dalymount Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20261030-st-patrick-s-athletic-bohemians-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20261030
 DTEND;VALUE=DATE:20261031
 SUMMARY:BOHEMIANS | Прэм'ер-ліга Ірландыя | Т36 | ✈️
@@ -1779,7 +2387,7 @@ DESCRIPTION:Прэм'ер-ліга Ірландыя\nСтадыён: Richmo
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20261030-st-patrick-s-athletic-bohemians@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20261030
 DTEND;VALUE=DATE:20261031
 SUMMARY:St Patrick's Athletic 2-3 Bohemians
