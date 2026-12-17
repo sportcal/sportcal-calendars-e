@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Dunaferr · Ліга Еўропы
+X-WR-CALDESC:Daten von OpenLigaDB (www.openligadb.de)\, lizenziert unter OD
+ bL 1.0
+BEGIN:VEVENT
+UID:europa-20000914-dunaferr-feyenoord-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20000914
+DTEND;VALUE=DATE:20000915
+SUMMARY:DUNAFERR | Ліга Еўропы | Першы раўнд | 🏟️ 
+ | Feyenoord 🇳🇱
+DESCRIPTION:Пачатак: 20:45 (Europe/Madrid) · Ліга Еўропы 
+ УЕФА\nСтадыён: Stadion ETO\, Győr
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20000914-dunaferr-feyenoord@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20000914T184500Z
+DTEND:20000914T203000Z
+SUMMARY:Dunaferr 0-1 Feyenoord
+DESCRIPTION:Ліга Еўропы УЕФА
+LOCATION:Stadion ETO\, Győr
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20000928-feyenoord-dunaferr-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20000928
+DTEND;VALUE=DATE:20000929
+SUMMARY:DUNAFERR | Ліга Еўропы | Першы раўнд | ✈️ |
+  Feyenoord 🇳🇱
+DESCRIPTION:Пачатак: 20:00 (Europe/Madrid) · Ліга Еўропы 
+ УЕФА\nСтадыён: De Kuip\, Rotterdam
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20000928-feyenoord-dunaferr@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20000928T180000Z
+DTEND:20000928T194500Z
+SUMMARY:Feyenoord 3-1 Dunaferr
+DESCRIPTION:Ліга Еўропы УЕФА
+LOCATION:De Kuip\, Rotterdam
+END:VEVENT
+END:VCALENDAR

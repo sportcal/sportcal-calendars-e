@@ -1,0 +1,49 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Levadia Tallinn · ევროპა ლიგა
+X-WR-CALDESC:Daten von OpenLigaDB (www.openligadb.de)\, lizenziert unter OD
+ bL 1.0
+BEGIN:VEVENT
+UID:europa-20060914-levadia-tallinn-newcastle-united-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20060914
+DTEND;VALUE=DATE:20060915
+SUMMARY:LEVADIA TALLINN | ევროპა ლიგა | Პირვე
+ ლი რაუნდი | 🏟️ | Newcastle United
+DESCRIPTION:დაწყება: 16:55 (Europe/Madrid) · უეფას
+  ევროპა ლიგა\nსტადიონი: Lilleküla Sta
+ dium\, Tallinn
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20060914-levadia-tallinn-newcastle-united@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20060914T145500Z
+DTEND:20060914T164000Z
+SUMMARY:Levadia Tallinn 0-1 Newcastle United
+DESCRIPTION:უეფას ევროპა ლიგა
+LOCATION:Lilleküla Stadium\, Tallinn
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20060928-newcastle-united-levadia-tallinn-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20060928
+DTEND;VALUE=DATE:20060929
+SUMMARY:LEVADIA TALLINN | ევროპა ლიგა | Პირვე
+ ლი რაუნდი | ✈️ | Newcastle United
+DESCRIPTION:დაწყება: 20:30 (Europe/Madrid) · უეფას
+  ევროპა ლიგა\nსტადიონი: St James' Park
+ \, Newcastle upon Tyne
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20060928-newcastle-united-levadia-tallinn@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20060928T183000Z
+DTEND:20060928T201500Z
+SUMMARY:Newcastle United 2-1 Levadia Tallinn
+DESCRIPTION:უეფას ევროპა ლიგა
+LOCATION:St James' Park\, Newcastle upon Tyne
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Drnovice · Лига Европа
+X-WR-CALDESC:Daten von OpenLigaDB (www.openligadb.de)\, lizenziert unter OD
+ bL 1.0
+BEGIN:VEVENT
+UID:europa-20000912-drnovice-1860-munich-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20000912
+DTEND;VALUE=DATE:20000913
+SUMMARY:DRNOVICE | Лига Европа | Прво коло | 🏟️ | 18
+ 60 Munich
+DESCRIPTION:Почеток: 18:00 (Europe/Madrid) · Лига Европа 
+ на УЕФА\nСтадион: Sportovní areál\, Drnovice
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20000912-drnovice-1860-munich@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20000912T160000Z
+DTEND:20000912T174500Z
+SUMMARY:Drnovice 0-0 1860 Munich
+DESCRIPTION:Лига Европа на УЕФА
+LOCATION:Sportovní areál\, Drnovice
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20000926-1860-munich-drnovice-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20000926
+DTEND;VALUE=DATE:20000927
+SUMMARY:DRNOVICE | Лига Европа | Прво коло | ✈️ | 186
+ 0 Munich
+DESCRIPTION:Почеток: 18:00 (Europe/Madrid) · Лига Европа 
+ на УЕФА\nСтадион: Olympic Stadium\, Munich
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20000926-1860-munich-drnovice@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20000926T160000Z
+DTEND:20000926T174500Z
+SUMMARY:1860 Munich 1-0 Drnovice
+DESCRIPTION:Лига Европа на УЕФА
+LOCATION:Olympic Stadium\, Munich
+END:VEVENT
+END:VCALENDAR
