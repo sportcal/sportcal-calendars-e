@@ -1,0 +1,64 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Barry Town · Totes les competicions
+X-WR-CALDESC:Totes les competicions: Cup Winners' Cup\, Welsh Cup.
+X-SPORTCAL-COMBINED:cupwinnerscup,welshcup
+BEGIN:VEVENT
+UID:cupwinnerscup-19940811-barry-town-zalgiris-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19940811
+DTEND;VALUE=DATE:19940812
+SUMMARY:BARRY TOWN | Cup Winners' Cup | Rawnd ta' kwalifikazzjoni | 🏟️
+  | Žalgiris 🇱🇹
+DESCRIPTION:Bidu tal-logħba: 19:30 (Europe/Madrid) · European Cup Winners
+ ' Cup\nStadjum: Ninian Park\, Cardiff
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19940811-barry-town-zalgiris@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART:19940811T173000Z
+DTEND:19940811T191500Z
+SUMMARY:Barry Town 0-1 Žalgiris
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Ninian Park\, Cardiff
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19940825-zalgiris-barry-town-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19940825
+DTEND;VALUE=DATE:19940826
+SUMMARY:BARRY TOWN | Cup Winners' Cup | Rawnd ta' kwalifikazzjoni | ✈️ 
+ | Žalgiris 🇱🇹
+DESCRIPTION:Bidu tal-logħba: 18:30 (Europe/Madrid) · European Cup Winners
+ ' Cup\nStadjum: Žalgiris Stadium\, Vilnius
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19940825-zalgiris-barry-town@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART:19940825T163000Z
+DTEND:19940825T181500Z
+SUMMARY:Žalgiris 6-0 Barry Town
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Žalgiris Stadium\, Vilnius
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20190126-barry-town-pen-y-bont-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20190126
+DTEND;VALUE=DATE:20190127
+SUMMARY:BARRY TOWN | Tazza Wales | It-tielet rawnd | 🏟️ | Pen-y-Bont 
+ 🇬🇧
+DESCRIPTION:Tazza Wales
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20190126-barry-town-pen-y-bont@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20190126
+DTEND;VALUE=DATE:20190127
+SUMMARY:Barry Town 4-1 Pen-y-Bont
+DESCRIPTION:Tazza Wales
+END:VEVENT
+END:VCALENDAR

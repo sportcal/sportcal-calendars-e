@@ -4,11 +4,49 @@ PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Sliema Wanderers · Totes les competicions
-X-WR-CALDESC:Totes les competicions: Champions\, FA Trophy\, Malta Premier.
-X-SPORTCAL-COMBINED:champions,maltesecup,maltesepremier
+X-WR-CALDESC:Totes les competicions: Champions\, Cup Winners' Cup\, Fairs C
+ up\, FA Trophy\, Malta Premier.
+X-SPORTCAL-COMBINED:champions,cupwinnerscup,fairscup,maltesecup,malteseprem
+ ier
+BEGIN:VEVENT
+UID:cupwinnerscup-19630915-sliema-wanderers-borough-united-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19630915
+DTEND;VALUE=DATE:19630916
+SUMMARY:SLIEMA | Cup Winners' Cup | L-ewwel rawnd | 🏟️ | Borough Unite
+ d
+DESCRIPTION:European Cup Winners' Cup\nStadjum: The Empire Stadium\, La Val
+ letta
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19630915-sliema-wanderers-borough-united@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19630915
+DTEND;VALUE=DATE:19630916
+SUMMARY:Sliema Wanderers 0-0 Borough United
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:The Empire Stadium\, La Valletta
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19631003-borough-united-sliema-wanderers-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19631003
+DTEND;VALUE=DATE:19631004
+SUMMARY:SLIEMA | Cup Winners' Cup | L-ewwel rawnd | ✈️ | Borough United
+DESCRIPTION:European Cup Winners' Cup\nStadjum: Racecourse Ground\, Wrexham
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19631003-borough-united-sliema-wanderers@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19631003
+DTEND;VALUE=DATE:19631004
+SUMMARY:Borough United 2-0 Sliema Wanderers
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Racecourse Ground\, Wrexham
+END:VEVENT
 BEGIN:VEVENT
 UID:champions-19640913-sliema-wanderers-dinamo-bucuresti-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19640913
 DTEND;VALUE=DATE:19640914
 SUMMARY:SLIEMA | Lig taċ-Ċampjins | Rawnd preliminari | 🏟️ | Dinamo 
@@ -17,7 +55,7 @@ DESCRIPTION:Lig taċ-Ċampjins tal-UEFA\nStadjum: Empire Stadium\, Gżira
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19640913-sliema-wanderers-dinamo-bucuresti@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19640913
 DTEND;VALUE=DATE:19640914
 SUMMARY:Sliema Wanderers 0-2 Dinamo București
@@ -26,7 +64,7 @@ LOCATION:Empire Stadium\, Gżira
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19640919-dinamo-bucuresti-sliema-wanderers-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19640919
 DTEND;VALUE=DATE:19640920
 SUMMARY:SLIEMA | Lig taċ-Ċampjins | Rawnd preliminari | ✈️ | Dinamo B
@@ -36,7 +74,7 @@ DESCRIPTION:Lig taċ-Ċampjins tal-UEFA\nStadjum: Stadionul August 23\, Buc
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19640919-dinamo-bucuresti-sliema-wanderers@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19640919
 DTEND;VALUE=DATE:19640920
 SUMMARY:Dinamo București 5-0 Sliema Wanderers
@@ -45,7 +83,7 @@ LOCATION:Stadionul August 23\, Bucharest
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19650926-panathinaikos-sliema-wanderers-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19650926
 DTEND;VALUE=DATE:19650927
 SUMMARY:SLIEMA | Lig taċ-Ċampjins | Rawnd preliminari | ✈️ | Panathin
@@ -55,7 +93,7 @@ DESCRIPTION:Lig taċ-Ċampjins tal-UEFA\nStadjum: Leoforos Alexandras Stadi
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19650926-panathinaikos-sliema-wanderers@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19650926
 DTEND;VALUE=DATE:19650927
 SUMMARY:Panathinaikos 4-1 Sliema Wanderers
@@ -64,7 +102,7 @@ LOCATION:Leoforos Alexandras Stadium\, Athens
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19651010-sliema-wanderers-panathinaikos-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19651010
 DTEND;VALUE=DATE:19651011
 SUMMARY:SLIEMA | Lig taċ-Ċampjins | Rawnd preliminari | 🏟️ | Panathi
@@ -74,7 +112,7 @@ DESCRIPTION:Lig taċ-Ċampjins tal-UEFA\nStadjum: Manoel Island Football Gr
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19651010-sliema-wanderers-panathinaikos@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19651010
 DTEND;VALUE=DATE:19651011
 SUMMARY:Sliema Wanderers 1-0 Panathinaikos
@@ -83,7 +121,7 @@ LOCATION:Manoel Island Football Ground\, Gżira
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19660907-sliema-wanderers-cska-sofia-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19660907
 DTEND;VALUE=DATE:19660908
 SUMMARY:SLIEMA | Lig taċ-Ċampjins | Rawnd preliminari | 🏟️ | CSKA So
@@ -92,7 +130,7 @@ DESCRIPTION:Lig taċ-Ċampjins tal-UEFA\nStadjum: Empire Stadium\, Gżira
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19660907-sliema-wanderers-cska-sofia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19660907
 DTEND;VALUE=DATE:19660908
 SUMMARY:Sliema Wanderers 1-2 CSKA Sofia
@@ -101,7 +139,7 @@ LOCATION:Empire Stadium\, Gżira
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19660914-cska-sofia-sliema-wanderers-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19660914
 DTEND;VALUE=DATE:19660915
 SUMMARY:SLIEMA | Lig taċ-Ċampjins | Rawnd preliminari | ✈️ | CSKA Sof
@@ -111,7 +149,7 @@ DESCRIPTION:Lig taċ-Ċampjins tal-UEFA\nStadjum: Stadion Narodna Armia\, S
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19660914-cska-sofia-sliema-wanderers@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19660914
 DTEND;VALUE=DATE:19660915
 SUMMARY:CSKA Sofia 4-0 Sliema Wanderers
@@ -119,8 +157,111 @@ DESCRIPTION:Lig taċ-Ċampjins tal-UEFA
 LOCATION:Stadion Narodna Armia\, Sofia
 END:VEVENT
 BEGIN:VEVENT
+UID:cupwinnerscup-19680918-us-rumelange-sliema-wanderers-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19680918
+DTEND;VALUE=DATE:19680919
+SUMMARY:SLIEMA | Cup Winners' Cup | L-ewwel rawnd | ✈️ | US Rumelange
+DESCRIPTION:European Cup Winners' Cup\nStadjum: Stade de la Frontière\, Es
+ ch-sur-Alzette
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19680918-us-rumelange-sliema-wanderers@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19680918
+DTEND;VALUE=DATE:19680919
+SUMMARY:US Rumelange 2-1 Sliema Wanderers
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Stade de la Frontière\, Esch-sur-Alzette
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19680929-sliema-wanderers-us-rumelange-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19680929
+DTEND;VALUE=DATE:19680930
+SUMMARY:SLIEMA | Cup Winners' Cup | L-ewwel rawnd | 🏟️ | US Rumelange
+DESCRIPTION:European Cup Winners' Cup\nStadjum: Empire Stadium\, Gżira
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19680929-sliema-wanderers-us-rumelange@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19680929
+DTEND;VALUE=DATE:19680930
+SUMMARY:Sliema Wanderers 1-0 US Rumelange
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Empire Stadium\, Gżira
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19681113-randers-sliema-wanderers-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19681113
+DTEND;VALUE=DATE:19681114
+SUMMARY:SLIEMA | Cup Winners' Cup | It-tieni rawnd | ✈️ | Randers
+DESCRIPTION:European Cup Winners' Cup\nStadjum: Randers Stadium\, Randers
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19681113-randers-sliema-wanderers@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19681113
+DTEND;VALUE=DATE:19681114
+SUMMARY:Randers 6-0 Sliema Wanderers
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Randers Stadium\, Randers
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19681127-sliema-wanderers-randers-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19681127
+DTEND;VALUE=DATE:19681128
+SUMMARY:SLIEMA | Cup Winners' Cup | It-tieni rawnd | 🏟️ | Randers
+DESCRIPTION:European Cup Winners' Cup\nStadjum: Empire Stadium\, Gżira
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19681127-sliema-wanderers-randers@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19681127
+DTEND;VALUE=DATE:19681128
+SUMMARY:Sliema Wanderers 0-2 Randers
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Empire Stadium\, Gżira
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19700916-ab-sliema-wanderers-dia@sportcal
+DTSTAMP:20261217T033159Z
+DTSTART;VALUE=DATE:19700916
+DTEND;VALUE=DATE:19700917
+SUMMARY:SLIEMA | Fairs Cup | L-ewwel rawnd | ✈️ | AB
+DESCRIPTION:Inter-Cities Fairs Cup\nStadjum: Københavns Idrætspark\, Cope
+ nhagen
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19700916-ab-sliema-wanderers@sportcal
+DTSTAMP:20261217T033159Z
+DTSTART;VALUE=DATE:19700916
+DTEND;VALUE=DATE:19700917
+SUMMARY:AB 7-0 Sliema Wanderers
+DESCRIPTION:Inter-Cities Fairs Cup
+LOCATION:Københavns Idrætspark\, Copenhagen
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19700929-sliema-wanderers-ab-dia@sportcal
+DTSTAMP:20261217T033159Z
+DTSTART;VALUE=DATE:19700929
+DTEND;VALUE=DATE:19700930
+SUMMARY:SLIEMA | Fairs Cup | L-ewwel rawnd | 🏟️ | AB
+DESCRIPTION:Inter-Cities Fairs Cup
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19700929-sliema-wanderers-ab@sportcal
+DTSTAMP:20261217T033159Z
+DTSTART;VALUE=DATE:19700929
+DTEND;VALUE=DATE:19700930
+SUMMARY:Sliema Wanderers 2-3 AB
+DESCRIPTION:Inter-Cities Fairs Cup
+END:VEVENT
+BEGIN:VEVENT
 UID:champions-19710926-ia-sliema-wanderers-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19710926
 DTEND;VALUE=DATE:19710927
 SUMMARY:SLIEMA | Lig taċ-Ċampjins | L-ewwel rawnd | ✈️ | ÍA
@@ -129,7 +270,7 @@ DESCRIPTION:Lig taċ-Ċampjins tal-UEFA\nStadjum: Empire Stadium\, Gżira\,
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19710926-ia-sliema-wanderers@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19710926
 DTEND;VALUE=DATE:19710927
 SUMMARY:ÍA 0-4 Sliema Wanderers
@@ -138,7 +279,7 @@ LOCATION:Empire Stadium\, Gżira\, Gżira
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19710929-sliema-wanderers-ia-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19710929
 DTEND;VALUE=DATE:19710930
 SUMMARY:SLIEMA | Lig taċ-Ċampjins | L-ewwel rawnd | 🏟️ | ÍA
@@ -146,7 +287,7 @@ DESCRIPTION:Lig taċ-Ċampjins tal-UEFA\nStadjum: Empire Stadium\, Gżira
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19710929-sliema-wanderers-ia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19710929
 DTEND;VALUE=DATE:19710930
 SUMMARY:Sliema Wanderers 0-0 ÍA
@@ -155,7 +296,7 @@ LOCATION:Empire Stadium\, Gżira
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19711020-celtic-sliema-wanderers-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19711020
 DTEND;VALUE=DATE:19711021
 SUMMARY:SLIEMA | Lig taċ-Ċampjins | It-tieni rawnd | ✈️ | Celtic 🇬
@@ -164,7 +305,7 @@ DESCRIPTION:Lig taċ-Ċampjins tal-UEFA\nStadjum: Celtic Park\, Glasgow
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19711020-celtic-sliema-wanderers@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19711020
 DTEND;VALUE=DATE:19711021
 SUMMARY:Celtic 5-0 Sliema Wanderers
@@ -173,7 +314,7 @@ LOCATION:Celtic Park\, Glasgow
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19711103-sliema-wanderers-celtic-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19711103
 DTEND;VALUE=DATE:19711104
 SUMMARY:SLIEMA | Lig taċ-Ċampjins | It-tieni rawnd | 🏟️ | Celtic 
@@ -182,7 +323,7 @@ DESCRIPTION:Lig taċ-Ċampjins tal-UEFA\nStadjum: Empire Stadium\, Gżira
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19711103-sliema-wanderers-celtic@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19711103
 DTEND;VALUE=DATE:19711104
 SUMMARY:Sliema Wanderers 1-2 Celtic
@@ -191,7 +332,7 @@ LOCATION:Empire Stadium\, Gżira
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19720913-sliema-wanderers-gornik-zabrze-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19720913
 DTEND;VALUE=DATE:19720914
 SUMMARY:SLIEMA | Lig taċ-Ċampjins | L-ewwel rawnd | 🏟️ | Górnik Zab
@@ -200,7 +341,7 @@ DESCRIPTION:Lig taċ-Ċampjins tal-UEFA\nStadjum: Empire Stadium\, Gżira
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19720913-sliema-wanderers-gornik-zabrze@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19720913
 DTEND;VALUE=DATE:19720914
 SUMMARY:Sliema Wanderers 0-5 Górnik Zabrze
@@ -209,7 +350,7 @@ LOCATION:Empire Stadium\, Gżira
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19720927-gornik-zabrze-sliema-wanderers-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19720927
 DTEND;VALUE=DATE:19720928
 SUMMARY:SLIEMA | Lig taċ-Ċampjins | L-ewwel rawnd | ✈️ | Górnik Zabr
@@ -219,7 +360,7 @@ DESCRIPTION:Lig taċ-Ċampjins tal-UEFA\nStadjum: Stadion Ernesta Pohla\, Z
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19720927-gornik-zabrze-sliema-wanderers@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19720927
 DTEND;VALUE=DATE:19720928
 SUMMARY:Górnik Zabrze 5-0 Sliema Wanderers
@@ -228,7 +369,7 @@ LOCATION:Stadion Ernesta Pohla\, Zabrze
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19760914-sliema-wanderers-tps-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19760914
 DTEND;VALUE=DATE:19760915
 SUMMARY:SLIEMA | Lig taċ-Ċampjins | L-ewwel rawnd | 🏟️ | TPS
@@ -236,7 +377,7 @@ DESCRIPTION:Lig taċ-Ċampjins tal-UEFA\nStadjum: Empire Stadium\, Gżira
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19760914-sliema-wanderers-tps@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19760914
 DTEND;VALUE=DATE:19760915
 SUMMARY:Sliema Wanderers 2-1 TPS
@@ -245,7 +386,7 @@ LOCATION:Empire Stadium\, Gżira
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19760928-tps-sliema-wanderers-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19760928
 DTEND;VALUE=DATE:19760929
 SUMMARY:SLIEMA | Lig taċ-Ċampjins | L-ewwel rawnd | ✈️ | TPS
@@ -253,7 +394,7 @@ DESCRIPTION:Lig taċ-Ċampjins tal-UEFA\nStadjum: Kupittaa\, Turku
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19760928-tps-sliema-wanderers@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19760928
 DTEND;VALUE=DATE:19760929
 SUMMARY:TPS 1-0 Sliema Wanderers
@@ -261,8 +402,77 @@ DESCRIPTION:Lig taċ-Ċampjins tal-UEFA
 LOCATION:Kupittaa\, Turku
 END:VEVENT
 BEGIN:VEVENT
+UID:cupwinnerscup-19820915-swansea-city-sliema-wanderers-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19820915
+DTEND;VALUE=DATE:19820916
+SUMMARY:SLIEMA | Cup Winners' Cup | L-ewwel rawnd | ✈️ | Swansea City
+DESCRIPTION:European Cup Winners' Cup\nStadjum: Vetch Field\, Swansea
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19820915-swansea-city-sliema-wanderers@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19820915
+DTEND;VALUE=DATE:19820916
+SUMMARY:Swansea City 12-0 Sliema Wanderers
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Vetch Field\, Swansea
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19820929-sliema-wanderers-swansea-city-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19820929
+DTEND;VALUE=DATE:19820930
+SUMMARY:SLIEMA | Cup Winners' Cup | L-ewwel rawnd | 🏟️ | Swansea City
+DESCRIPTION:European Cup Winners' Cup\nStadjum: National Stadium\, Ta' Qali
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19820929-sliema-wanderers-swansea-city@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19820929
+DTEND;VALUE=DATE:19820930
+SUMMARY:Sliema Wanderers 0-5 Swansea City
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:National Stadium\, Ta' Qali
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19870913-vllaznia-sliema-wanderers-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19870913
+DTEND;VALUE=DATE:19870914
+SUMMARY:SLIEMA | Cup Winners' Cup | L-ewwel rawnd | ✈️ | Vllaznia
+DESCRIPTION:European Cup Winners' Cup\nStadjum: Stadiumi Vojo Kushi\, Shkod
+ ër
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19870913-vllaznia-sliema-wanderers@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19870913
+DTEND;VALUE=DATE:19870914
+SUMMARY:Vllaznia 2-0 Sliema Wanderers
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Stadiumi Vojo Kushi\, Shkodër
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19870929-sliema-wanderers-vllaznia-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19870929
+DTEND;VALUE=DATE:19870930
+SUMMARY:SLIEMA | Cup Winners' Cup | L-ewwel rawnd | 🏟️ | Vllaznia
+DESCRIPTION:European Cup Winners' Cup\nStadjum: Ta' Qali\, Attard
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19870929-sliema-wanderers-vllaznia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19870929
+DTEND;VALUE=DATE:19870930
+SUMMARY:Sliema Wanderers 0-4 Vllaznia
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Ta' Qali\, Attard
+END:VEVENT
+BEGIN:VEVENT
 UID:champions-19890913-sliema-wanderers-kf-tirana-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19890913
 DTEND;VALUE=DATE:19890914
 SUMMARY:SLIEMA | Lig taċ-Ċampjins | L-ewwel rawnd | 🏟️ | KF Tirana
@@ -270,7 +480,7 @@ DESCRIPTION:Lig taċ-Ċampjins tal-UEFA\nStadjum: Ta' Qali\, Attard
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19890913-sliema-wanderers-kf-tirana@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19890913
 DTEND;VALUE=DATE:19890914
 SUMMARY:Sliema Wanderers 1-0 KF Tirana
@@ -279,7 +489,7 @@ LOCATION:Ta' Qali\, Attard
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19890927-kf-tirana-sliema-wanderers-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19890927
 DTEND;VALUE=DATE:19890928
 SUMMARY:SLIEMA | Lig taċ-Ċampjins | L-ewwel rawnd | ✈️ | KF Tirana
@@ -288,7 +498,7 @@ DESCRIPTION:Lig taċ-Ċampjins tal-UEFA\nStadjum: Qemal Stafa Stadium\, Tir
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19890927-kf-tirana-sliema-wanderers@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19890927
 DTEND;VALUE=DATE:19890928
 SUMMARY:KF Tirana 5-0 Sliema Wanderers
@@ -296,8 +506,80 @@ DESCRIPTION:Lig taċ-Ċampjins tal-UEFA
 LOCATION:Qemal Stafa Stadium\, Tirana
 END:VEVENT
 BEGIN:VEVENT
+UID:cupwinnerscup-19900918-sliema-wanderers-dukla-prague-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19900918
+DTEND;VALUE=DATE:19900919
+SUMMARY:SLIEMA | Cup Winners' Cup | L-ewwel rawnd | 🏟️ | Dukla Prague
+DESCRIPTION:European Cup Winners' Cup\nStadjum: National Stadium\, Attard
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19900918-sliema-wanderers-dukla-prague@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19900918
+DTEND;VALUE=DATE:19900919
+SUMMARY:Sliema Wanderers 1-2 Dukla Prague
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:National Stadium\, Attard
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19901003-dukla-prague-sliema-wanderers-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19901003
+DTEND;VALUE=DATE:19901004
+SUMMARY:SLIEMA | Cup Winners' Cup | L-ewwel rawnd | ✈️ | Dukla Prague
+DESCRIPTION:European Cup Winners' Cup\nStadjum: Stadion Juliska\, Prague
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19901003-dukla-prague-sliema-wanderers@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19901003
+DTEND;VALUE=DATE:19901004
+SUMMARY:Dukla Prague 2-0 Sliema Wanderers
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Stadion Juliska\, Prague
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19930818-sliema-wanderers-degerfors-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19930818
+DTEND;VALUE=DATE:19930819
+SUMMARY:SLIEMA | Cup Winners' Cup | Rawnd ta' kwalifikazzjoni | 🏟️ | D
+ egerfors
+DESCRIPTION:Bidu tal-logħba: 17:00 (Europe/Madrid) · European Cup Winners
+ ' Cup\nStadjum: National Stadium\, Ta' Qali
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19930818-sliema-wanderers-degerfors@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART:19930818T150000Z
+DTEND:19930818T164500Z
+SUMMARY:Sliema Wanderers 1-3 Degerfors
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:National Stadium\, Ta' Qali
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19930902-degerfors-sliema-wanderers-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19930902
+DTEND;VALUE=DATE:19930903
+SUMMARY:SLIEMA | Cup Winners' Cup | Rawnd ta' kwalifikazzjoni | ✈️ | De
+ gerfors
+DESCRIPTION:Bidu tal-logħba: 19:00 (Europe/Madrid) · European Cup Winners
+ ' Cup\nStadjum: Stora Valla\, Degerfors
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19930902-degerfors-sliema-wanderers@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART:19930902T170000Z
+DTEND:19930902T184500Z
+SUMMARY:Degerfors 3-0 Sliema Wanderers
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Stora Valla\, Degerfors
+END:VEVENT
+BEGIN:VEVENT
 UID:maltesecup-20110319-sliema-wanderers-birkirkara-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20110319
 DTEND;VALUE=DATE:20110320
 SUMMARY:SLIEMA | Tazza Malta | Kwarti tal-finali | 🏟️ | Birkirkara 
@@ -307,7 +589,7 @@ DESCRIPTION:Bidu tal-logħba: 14:00 (Europe/Madrid) · Tazza Malta\nStadjum
 END:VEVENT
 BEGIN:VEVENT
 UID:maltesecup-20110319-sliema-wanderers-birkirkara@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20110319T130000Z
 DTEND:20110319T144500Z
 SUMMARY:Sliema Wanderers 3-3 Birkirkara
@@ -316,7 +598,7 @@ LOCATION:Ta' Qali National Stadium\, Ta' Qali
 END:VEVENT
 BEGIN:VEVENT
 UID:maltesecup-20111218-mqabba-sliema-wanderers-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20111218
 DTEND;VALUE=DATE:20111219
 SUMMARY:SLIEMA | Tazza Malta | It-tielet rawnd | ✈️ | Mqabba 🇲🇹
@@ -324,7 +606,7 @@ DESCRIPTION:Tazza Malta
 END:VEVENT
 BEGIN:VEVENT
 UID:maltesecup-20111218-mqabba-sliema-wanderers@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20111218
 DTEND;VALUE=DATE:20111219
 SUMMARY:Mqabba 2-4 Sliema Wanderers
@@ -332,7 +614,7 @@ DESCRIPTION:Tazza Malta
 END:VEVENT
 BEGIN:VEVENT
 UID:maltesecup-20120121-sliema-wanderers-valletta-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20120121
 DTEND;VALUE=DATE:20120122
 SUMMARY:SLIEMA | Tazza Malta | Ir-raba' rawnd | 🏟️ | Valletta 🇲🇹
@@ -340,7 +622,7 @@ DESCRIPTION:Tazza Malta
 END:VEVENT
 BEGIN:VEVENT
 UID:maltesecup-20120121-sliema-wanderers-valletta@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20120121
 DTEND;VALUE=DATE:20120122
 SUMMARY:Sliema Wanderers 2-5 Valletta
@@ -348,7 +630,7 @@ DESCRIPTION:Tazza Malta
 END:VEVENT
 BEGIN:VEVENT
 UID:maltesecup-20121201-sliema-wanderers-zebbug-rangers-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20121201
 DTEND;VALUE=DATE:20121202
 SUMMARY:SLIEMA | Tazza Malta | It-tielet rawnd | 🏟️ | Zebbug Rangers 
@@ -357,7 +639,7 @@ DESCRIPTION:Tazza Malta
 END:VEVENT
 BEGIN:VEVENT
 UID:maltesecup-20121201-sliema-wanderers-zebbug-rangers@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20121201
 DTEND;VALUE=DATE:20121202
 SUMMARY:Sliema Wanderers 1-1 Zebbug Rangers
@@ -366,7 +648,7 @@ DESCRIPTION:Tazza Malta\nZebbug Rangers won 7–6 on penalties. After extra
 END:VEVENT
 BEGIN:VEVENT
 UID:maltesecup-20131127-sliema-wanderers-zebbug-rangers-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20131127
 DTEND;VALUE=DATE:20131128
 SUMMARY:SLIEMA | Tazza Malta | It-tielet rawnd | 🏟️ | Zebbug Rangers 
@@ -375,7 +657,7 @@ DESCRIPTION:Tazza Malta
 END:VEVENT
 BEGIN:VEVENT
 UID:maltesecup-20131127-sliema-wanderers-zebbug-rangers@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20131127
 DTEND;VALUE=DATE:20131128
 SUMMARY:Sliema Wanderers 3-1 Zebbug Rangers
@@ -383,7 +665,7 @@ DESCRIPTION:Tazza Malta
 END:VEVENT
 BEGIN:VEVENT
 UID:maltesecup-20140122-sliema-wanderers-balzan-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20140122
 DTEND;VALUE=DATE:20140123
 SUMMARY:SLIEMA | Tazza Malta | Ir-raba' rawnd | 🏟️ | Balzan 🇲🇹
@@ -391,7 +673,7 @@ DESCRIPTION:Tazza Malta
 END:VEVENT
 BEGIN:VEVENT
 UID:maltesecup-20140122-sliema-wanderers-balzan@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20140122
 DTEND;VALUE=DATE:20140123
 SUMMARY:Sliema Wanderers 1-1 Balzan
@@ -400,7 +682,7 @@ DESCRIPTION:Tazza Malta\nSliema Wanderers won 8–7 on penalties. After ext
 END:VEVENT
 BEGIN:VEVENT
 UID:maltesecup-20140216-sliema-wanderers-pieta-hotspurs-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20140216
 DTEND;VALUE=DATE:20140217
 SUMMARY:SLIEMA | Tazza Malta | Kwarti tal-finali | 🏟️ | Pietà Hotspur
@@ -410,7 +692,7 @@ DESCRIPTION:Bidu tal-logħba: 16:00 (Europe/Madrid) · Tazza Malta\nStadjum
 END:VEVENT
 BEGIN:VEVENT
 UID:maltesecup-20140216-sliema-wanderers-pieta-hotspurs@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20140216T150000Z
 DTEND:20140216T164500Z
 SUMMARY:Sliema Wanderers 2-0 Pietà Hotspurs
@@ -419,7 +701,7 @@ LOCATION:Ta' Qali National Stadium\, Ta' Qali
 END:VEVENT
 BEGIN:VEVENT
 UID:maltesecup-20140319-sliema-wanderers-qormi-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20140319
 DTEND;VALUE=DATE:20140320
 SUMMARY:SLIEMA | Tazza Malta | Semifinali | 🏟️ | Qormi 🇲🇹
@@ -428,7 +710,7 @@ DESCRIPTION:Bidu tal-logħba: 16:00 (Europe/Madrid) · Tazza Malta\nStadjum
 END:VEVENT
 BEGIN:VEVENT
 UID:maltesecup-20140319-sliema-wanderers-qormi@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20140319T150000Z
 DTEND:20140319T164500Z
 SUMMARY:Sliema Wanderers 1-0 Qormi
@@ -437,7 +719,7 @@ LOCATION:Ta' Qali National Stadium\, Ta' Qali
 END:VEVENT
 BEGIN:VEVENT
 UID:maltesecup-20140501-valletta-sliema-wanderers-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20140501
 DTEND;VALUE=DATE:20140502
 SUMMARY:SLIEMA | Tazza Malta | Finali | ✈️ | Valletta 🇲🇹
@@ -446,7 +728,7 @@ DESCRIPTION:Bidu tal-logħba: 17:00 (Europe/Madrid) · Tazza Malta\nStadjum
 END:VEVENT
 BEGIN:VEVENT
 UID:maltesecup-20140501-valletta-sliema-wanderers@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20140501T150000Z
 DTEND:20140501T164500Z
 SUMMARY:Valletta 1-0 Sliema Wanderers
@@ -455,7 +737,7 @@ LOCATION:Ta' Qali National Stadium\, Ta' Qali
 END:VEVENT
 BEGIN:VEVENT
 UID:maltesecup-20141203-floriana-sliema-wanderers-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20141203
 DTEND;VALUE=DATE:20141204
 SUMMARY:SLIEMA | Tazza Malta | It-tielet rawnd | ✈️ | Floriana 🇲🇹
@@ -463,7 +745,7 @@ DESCRIPTION:Tazza Malta
 END:VEVENT
 BEGIN:VEVENT
 UID:maltesecup-20141203-floriana-sliema-wanderers@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20141203
 DTEND;VALUE=DATE:20141204
 SUMMARY:Floriana 0-0 Sliema Wanderers
@@ -471,7 +753,7 @@ DESCRIPTION:Tazza Malta\nFloriana won 5–4 on penalties. After extra time.
 END:VEVENT
 BEGIN:VEVENT
 UID:maltesecup-20151216-vittoriosa-stars-sliema-wanderers-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20151216
 DTEND;VALUE=DATE:20151217
 SUMMARY:SLIEMA | Tazza Malta | It-tielet rawnd | ✈️ | Vittoriosa Stars 
@@ -480,7 +762,7 @@ DESCRIPTION:Tazza Malta
 END:VEVENT
 BEGIN:VEVENT
 UID:maltesecup-20151216-vittoriosa-stars-sliema-wanderers@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20151216
 DTEND;VALUE=DATE:20151217
 SUMMARY:Vittoriosa Stars 0-1 Sliema Wanderers
@@ -488,7 +770,7 @@ DESCRIPTION:Tazza Malta
 END:VEVENT
 BEGIN:VEVENT
 UID:maltesecup-20160120-g-arg-ur-sliema-wanderers-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20160120
 DTEND;VALUE=DATE:20160121
 SUMMARY:SLIEMA | Tazza Malta | Ir-raba' rawnd | ✈️ | Għargħur 🇲
@@ -497,7 +779,7 @@ DESCRIPTION:Tazza Malta
 END:VEVENT
 BEGIN:VEVENT
 UID:maltesecup-20160120-g-arg-ur-sliema-wanderers@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20160120
 DTEND;VALUE=DATE:20160121
 SUMMARY:Għargħur 1-2 Sliema Wanderers
@@ -505,7 +787,7 @@ DESCRIPTION:Tazza Malta
 END:VEVENT
 BEGIN:VEVENT
 UID:maltesecup-20160419-sliema-wanderers-st-andrews-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20160419
 DTEND;VALUE=DATE:20160420
 SUMMARY:SLIEMA | Tazza Malta | Kwarti tal-finali | 🏟️ | St. Andrews 
@@ -514,7 +796,7 @@ DESCRIPTION:Tazza Malta
 END:VEVENT
 BEGIN:VEVENT
 UID:maltesecup-20160419-sliema-wanderers-st-andrews@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20160419
 DTEND;VALUE=DATE:20160420
 SUMMARY:Sliema Wanderers 2-1 St. Andrews
@@ -522,7 +804,7 @@ DESCRIPTION:Tazza Malta
 END:VEVENT
 BEGIN:VEVENT
 UID:maltesecup-20160507-sliema-wanderers-birkirkara-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20160507
 DTEND;VALUE=DATE:20160508
 SUMMARY:SLIEMA | Tazza Malta | Semifinali | 🏟️ | Birkirkara 🇲🇹
@@ -531,7 +813,7 @@ DESCRIPTION:Bidu tal-logħba: 17:00 (Europe/Madrid) · Tazza Malta\nStadjum
 END:VEVENT
 BEGIN:VEVENT
 UID:maltesecup-20160507-sliema-wanderers-birkirkara@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20160507T150000Z
 DTEND:20160507T164500Z
 SUMMARY:Sliema Wanderers 1-0 Birkirkara
@@ -540,7 +822,7 @@ LOCATION:Ta' Qali National Stadium\, Ta' Qali
 END:VEVENT
 BEGIN:VEVENT
 UID:maltesecup-20160514-balzan-sliema-wanderers-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20160514
 DTEND;VALUE=DATE:20160515
 SUMMARY:SLIEMA | Tazza Malta | Finali | ✈️ | Balzan 🇲🇹
@@ -549,7 +831,7 @@ DESCRIPTION:Bidu tal-logħba: 17:00 (Europe/Madrid) · Tazza Malta\nStadjum
 END:VEVENT
 BEGIN:VEVENT
 UID:maltesecup-20160514-balzan-sliema-wanderers@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20160514T150000Z
 DTEND:20160514T164500Z
 SUMMARY:Balzan 0-0 Sliema Wanderers
@@ -558,7 +840,7 @@ LOCATION:Ta' Qali National Stadium\, Ta' Qali
 END:VEVENT
 BEGIN:VEVENT
 UID:maltesecup-20161130-sliema-wanderers-mosta-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20161130
 DTEND;VALUE=DATE:20161201
 SUMMARY:SLIEMA | Tazza Malta | It-tielet rawnd | 🏟️ | Mosta 🇲🇹
@@ -566,7 +848,7 @@ DESCRIPTION:Tazza Malta
 END:VEVENT
 BEGIN:VEVENT
 UID:maltesecup-20161130-sliema-wanderers-mosta@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20161130
 DTEND;VALUE=DATE:20161201
 SUMMARY:Sliema Wanderers 3-2 Mosta
@@ -574,7 +856,7 @@ DESCRIPTION:Tazza Malta
 END:VEVENT
 BEGIN:VEVENT
 UID:maltesecup-20170118-sliema-wanderers-qrendi-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20170118
 DTEND;VALUE=DATE:20170119
 SUMMARY:SLIEMA | Tazza Malta | Ir-raba' rawnd | 🏟️ | Qrendi 🇲🇹
@@ -583,7 +865,7 @@ DESCRIPTION:Bidu tal-logħba: 18:00 (Europe/Madrid) · Tazza Malta\nStadjum
 END:VEVENT
 BEGIN:VEVENT
 UID:maltesecup-20170118-sliema-wanderers-qrendi@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20170118T170000Z
 DTEND:20170118T184500Z
 SUMMARY:Sliema Wanderers 5-0 Qrendi
@@ -592,7 +874,7 @@ LOCATION:Victor Tedesco Stadium\, Ħamrun
 END:VEVENT
 BEGIN:VEVENT
 UID:maltesecup-20170218-senglea-athletic-sliema-wanderers-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20170218
 DTEND;VALUE=DATE:20170219
 SUMMARY:SLIEMA | Tazza Malta | Kwarti tal-finali | ✈️ | Senglea Athleti
@@ -602,7 +884,7 @@ DESCRIPTION:Bidu tal-logħba: 14:00 (Europe/Madrid) · Tazza Malta\nStadjum
 END:VEVENT
 BEGIN:VEVENT
 UID:maltesecup-20170218-senglea-athletic-sliema-wanderers@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20170218T130000Z
 DTEND:20170218T144500Z
 SUMMARY:Senglea Athletic 0-0 Sliema Wanderers
@@ -611,7 +893,7 @@ LOCATION:Hibernians Stadium\, Paola
 END:VEVENT
 BEGIN:VEVENT
 UID:maltesecup-20170513-tarxien-rainbows-sliema-wanderers-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20170513
 DTEND;VALUE=DATE:20170514
 SUMMARY:SLIEMA | Tazza Malta | Semifinali | ✈️ | Tarxien Rainbows 🇲
@@ -621,7 +903,7 @@ DESCRIPTION:Bidu tal-logħba: 17:00 (Europe/Madrid) · Tazza Malta\nStadjum
 END:VEVENT
 BEGIN:VEVENT
 UID:maltesecup-20170513-tarxien-rainbows-sliema-wanderers@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20170513T150000Z
 DTEND:20170513T164500Z
 SUMMARY:Tarxien Rainbows 0-3 Sliema Wanderers
@@ -630,7 +912,7 @@ LOCATION:Ta' Qali National Stadium\, Ta' Qali
 END:VEVENT
 BEGIN:VEVENT
 UID:maltesecup-20170520-floriana-sliema-wanderers-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20170520
 DTEND;VALUE=DATE:20170521
 SUMMARY:SLIEMA | Tazza Malta | Finali | ✈️ | Floriana 🇲🇹
@@ -639,7 +921,7 @@ DESCRIPTION:Bidu tal-logħba: 17:00 (Europe/Madrid) · Tazza Malta\nStadjum
 END:VEVENT
 BEGIN:VEVENT
 UID:maltesecup-20170520-floriana-sliema-wanderers@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20170520T150000Z
 DTEND:20170520T164500Z
 SUMMARY:Floriana 2-0 Sliema Wanderers
@@ -648,7 +930,7 @@ LOCATION:Ta' Qali National Stadium\, Ta' Qali
 END:VEVENT
 BEGIN:VEVENT
 UID:maltesecup-20171202-saint-andrews-sliema-wanderers-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20171202
 DTEND;VALUE=DATE:20171203
 SUMMARY:SLIEMA | Tazza Malta | It-tielet rawnd | ✈️ | Saint Andrews 
@@ -658,7 +940,7 @@ DESCRIPTION:Bidu tal-logħba: 14:00 (Europe/Madrid) · Tazza Malta\nStadjum
 END:VEVENT
 BEGIN:VEVENT
 UID:maltesecup-20171202-saint-andrews-sliema-wanderers@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20171202T130000Z
 DTEND:20171202T144500Z
 SUMMARY:Saint Andrews 1-3 Sliema Wanderers
@@ -667,7 +949,7 @@ LOCATION:Hibernians Stadium\, Paola
 END:VEVENT
 BEGIN:VEVENT
 UID:maltesecup-20180120-amrun-spartans-sliema-wanderers-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20180120
 DTEND;VALUE=DATE:20180121
 SUMMARY:SLIEMA | Tazza Malta | Ir-raba' rawnd | ✈️ | Ħamrun Spartans 
@@ -677,7 +959,7 @@ DESCRIPTION:Bidu tal-logħba: 16:00 (Europe/Madrid) · Tazza Malta\nStadjum
 END:VEVENT
 BEGIN:VEVENT
 UID:maltesecup-20180120-amrun-spartans-sliema-wanderers@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20180120T150000Z
 DTEND:20180120T164500Z
 SUMMARY:Ħamrun Spartans 0-1 Sliema Wanderers
@@ -686,7 +968,7 @@ LOCATION:Hibernians Stadium\, Paola
 END:VEVENT
 BEGIN:VEVENT
 UID:maltesecup-20180217-hibernians-sliema-wanderers-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20180217
 DTEND;VALUE=DATE:20180218
 SUMMARY:SLIEMA | Tazza Malta | Kwarti tal-finali | ✈️ | Hibernians 🇲
@@ -696,7 +978,7 @@ DESCRIPTION:Bidu tal-logħba: 16:15 (Europe/Madrid) · Tazza Malta\nStadjum
 END:VEVENT
 BEGIN:VEVENT
 UID:maltesecup-20180217-hibernians-sliema-wanderers@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20180217T151500Z
 DTEND:20180217T170000Z
 SUMMARY:Hibernians 0-0 Sliema Wanderers
@@ -705,7 +987,7 @@ LOCATION:Ta' Qali National Stadium\, Ta' Qali
 END:VEVENT
 BEGIN:VEVENT
 UID:maltesecup-20180428-birkirkara-sliema-wanderers-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20180428
 DTEND;VALUE=DATE:20180429
 SUMMARY:SLIEMA | Tazza Malta | Semifinali | ✈️ | Birkirkara 🇲🇹
@@ -714,7 +996,7 @@ DESCRIPTION:Bidu tal-logħba: 16:00 (Europe/Madrid) · Tazza Malta\nStadjum
 END:VEVENT
 BEGIN:VEVENT
 UID:maltesecup-20180428-birkirkara-sliema-wanderers@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20180428T140000Z
 DTEND:20180428T154500Z
 SUMMARY:Birkirkara 1-1 Sliema Wanderers
@@ -723,7 +1005,7 @@ LOCATION:Ta' Qali National Stadium\, Ta' Qali
 END:VEVENT
 BEGIN:VEVENT
 UID:maltesecup-20181202-sliema-wanderers-st-andrews-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20181202
 DTEND;VALUE=DATE:20181203
 SUMMARY:SLIEMA | Tazza Malta | It-tielet rawnd | 🏟️ | St. Andrews 🇲
@@ -733,7 +1015,7 @@ DESCRIPTION:Bidu tal-logħba: 14:00 (Europe/Madrid) · Tazza Malta\nStadjum
 END:VEVENT
 BEGIN:VEVENT
 UID:maltesecup-20181202-sliema-wanderers-st-andrews@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20181202T130000Z
 DTEND:20181202T144500Z
 SUMMARY:Sliema Wanderers 2-0 St. Andrews
@@ -742,7 +1024,7 @@ LOCATION:Ta' Qali National Stadium\, Ta' Qali
 END:VEVENT
 BEGIN:VEVENT
 UID:maltesecup-20190126-mosta-sliema-wanderers-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20190126
 DTEND;VALUE=DATE:20190127
 SUMMARY:SLIEMA | Tazza Malta | Ir-raba' rawnd | ✈️ | Mosta 🇲🇹
@@ -751,7 +1033,7 @@ DESCRIPTION:Bidu tal-logħba: 16:00 (Europe/Madrid) · Tazza Malta\nStadjum
 END:VEVENT
 BEGIN:VEVENT
 UID:maltesecup-20190126-mosta-sliema-wanderers@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20190126T150000Z
 DTEND:20190126T164500Z
 SUMMARY:Mosta 2-1 Sliema Wanderers
@@ -760,7 +1042,7 @@ LOCATION:Hibernians Stadium\, Paola
 END:VEVENT
 BEGIN:VEVENT
 UID:maltesecup-20220210-sliema-wanderers-vittoriosa-stars-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20220210
 DTEND;VALUE=DATE:20220211
 SUMMARY:SLIEMA | Tazza Malta | Sedicesimi tal-finali | 🏟️ | Vittoriosa
@@ -770,7 +1052,7 @@ DESCRIPTION:Bidu tal-logħba: 15:00 (Europe/Madrid) · Tazza Malta\nStadjum
 END:VEVENT
 BEGIN:VEVENT
 UID:maltesecup-20220210-sliema-wanderers-vittoriosa-stars@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20220210T140000Z
 DTEND:20220210T154500Z
 SUMMARY:Sliema Wanderers 3-0 Vittoriosa Stars
@@ -779,7 +1061,7 @@ LOCATION:Centenary Stadium\, Ta' Qali
 END:VEVENT
 BEGIN:VEVENT
 UID:maltesecup-20220316-sliema-wanderers-marsaxlokk-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20220316
 DTEND;VALUE=DATE:20220317
 SUMMARY:SLIEMA | Tazza Malta | Ottavi tal-finali | 🏟️ | Marsaxlokk 
@@ -789,7 +1071,7 @@ DESCRIPTION:Bidu tal-logħba: 20:30 (Europe/Madrid) · Tazza Malta\nStadjum
 END:VEVENT
 BEGIN:VEVENT
 UID:maltesecup-20220316-sliema-wanderers-marsaxlokk@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20220316T193000Z
 DTEND:20220316T211500Z
 SUMMARY:Sliema Wanderers 1-2 Marsaxlokk
@@ -798,7 +1080,7 @@ LOCATION:Centenary Stadium\, Ta' Qali
 END:VEVENT
 BEGIN:VEVENT
 UID:maltesecup-20230115-gzira-united-sliema-wanderers-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20230115
 DTEND;VALUE=DATE:20230116
 SUMMARY:SLIEMA | Tazza Malta | Sedicesimi tal-finali | ✈️ | Gzira Unite
@@ -808,7 +1090,7 @@ DESCRIPTION:Bidu tal-logħba: 14:00 (Europe/Madrid) · Tazza Malta\nStadjum
 END:VEVENT
 BEGIN:VEVENT
 UID:maltesecup-20230115-gzira-united-sliema-wanderers@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20230115T130000Z
 DTEND:20230115T144500Z
 SUMMARY:Gzira United 2-0 Sliema Wanderers
@@ -817,7 +1099,7 @@ LOCATION:Tony Bezzina Stadium\, Paola
 END:VEVENT
 BEGIN:VEVENT
 UID:maltesecup-20240114-sliema-wanderers-marsaskala-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20240114
 DTEND;VALUE=DATE:20240115
 SUMMARY:SLIEMA | Tazza Malta | Sedicesimi tal-finali | 🏟️ | Marsaskala
@@ -827,7 +1109,7 @@ DESCRIPTION:Bidu tal-logħba: 19:00 (Europe/Madrid) · Tazza Malta\nStadjum
 END:VEVENT
 BEGIN:VEVENT
 UID:maltesecup-20240114-sliema-wanderers-marsaskala@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20240114T180000Z
 DTEND:20240114T194500Z
 SUMMARY:Sliema Wanderers 3-0 Marsaskala
@@ -836,7 +1118,7 @@ LOCATION:Centenary Stadium\, Ta' Qali
 END:VEVENT
 BEGIN:VEVENT
 UID:maltesecup-20240207-sliema-wanderers-balzan-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20240207
 DTEND;VALUE=DATE:20240208
 SUMMARY:SLIEMA | Tazza Malta | Ottavi tal-finali | 🏟️ | Balzan 🇲
@@ -846,7 +1128,7 @@ DESCRIPTION:Bidu tal-logħba: 20:30 (Europe/Madrid) · Tazza Malta\nStadjum
 END:VEVENT
 BEGIN:VEVENT
 UID:maltesecup-20240207-sliema-wanderers-balzan@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20240207T193000Z
 DTEND:20240207T211500Z
 SUMMARY:Sliema Wanderers 1-0 Balzan
@@ -855,7 +1137,7 @@ LOCATION:Ta' Qali National Stadium\, Ta' Qali
 END:VEVENT
 BEGIN:VEVENT
 UID:maltesecup-20240330-mosta-sliema-wanderers-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20240330
 DTEND;VALUE=DATE:20240331
 SUMMARY:SLIEMA | Tazza Malta | Kwarti tal-finali | ✈️ | Mosta 🇲🇹
@@ -864,7 +1146,7 @@ DESCRIPTION:Bidu tal-logħba: 16:30 (Europe/Madrid) · Tazza Malta\nStadjum
 END:VEVENT
 BEGIN:VEVENT
 UID:maltesecup-20240330-mosta-sliema-wanderers@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20240330T153000Z
 DTEND:20240330T171500Z
 SUMMARY:Mosta 2-2 Sliema Wanderers
@@ -873,7 +1155,7 @@ LOCATION:Tony Bezzina Stadium\, Paola
 END:VEVENT
 BEGIN:VEVENT
 UID:maltesecup-20240508-birkirkara-sliema-wanderers-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20240508
 DTEND;VALUE=DATE:20240509
 SUMMARY:SLIEMA | Tazza Malta | Semifinali | ✈️ | Birkirkara 🇲🇹
@@ -882,7 +1164,7 @@ DESCRIPTION:Bidu tal-logħba: 19:00 (Europe/Madrid) · Tazza Malta\nStadjum
 END:VEVENT
 BEGIN:VEVENT
 UID:maltesecup-20240508-birkirkara-sliema-wanderers@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20240508T170000Z
 DTEND:20240508T184500Z
 SUMMARY:Birkirkara 0-1 Sliema Wanderers
@@ -891,7 +1173,7 @@ LOCATION:Ta' Qali National Stadium\, Ta' Qali
 END:VEVENT
 BEGIN:VEVENT
 UID:maltesecup-20240512-floriana-sliema-wanderers-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20240512
 DTEND;VALUE=DATE:20240513
 SUMMARY:SLIEMA | Tazza Malta | Finali | ✈️ | Floriana 🇲🇹
@@ -900,7 +1182,7 @@ DESCRIPTION:Bidu tal-logħba: 16:00 (Europe/Madrid) · Tazza Malta\nStadjum
 END:VEVENT
 BEGIN:VEVENT
 UID:maltesecup-20240512-floriana-sliema-wanderers@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20240512T140000Z
 DTEND:20240512T154500Z
 SUMMARY:Floriana 0-0 Sliema Wanderers
@@ -909,7 +1191,7 @@ LOCATION:Ta' Qali National Stadium\, Ta' Qali
 END:VEVENT
 BEGIN:VEVENT
 UID:maltesecup-20250111-sliema-wanderers-g-ajnsielem-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20250111
 DTEND;VALUE=DATE:20250112
 SUMMARY:SLIEMA | Tazza Malta | Sedicesimi tal-finali | 🏟️ | Għajnsiel
@@ -918,7 +1200,7 @@ DESCRIPTION:Tazza Malta\nStadjum: Centenary Stadium\, Ta' Qali
 END:VEVENT
 BEGIN:VEVENT
 UID:maltesecup-20250111-sliema-wanderers-g-ajnsielem@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20250111
 DTEND;VALUE=DATE:20250112
 SUMMARY:Sliema Wanderers 8-0 Għajnsielem
@@ -927,7 +1209,7 @@ LOCATION:Centenary Stadium\, Ta' Qali
 END:VEVENT
 BEGIN:VEVENT
 UID:maltesecup-20250205-marsa-sliema-wanderers-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20250205
 DTEND;VALUE=DATE:20250206
 SUMMARY:SLIEMA | Tazza Malta | Ottavi tal-finali | ✈️ | Marsa 🇲🇹
@@ -935,7 +1217,7 @@ DESCRIPTION:Tazza Malta
 END:VEVENT
 BEGIN:VEVENT
 UID:maltesecup-20250205-marsa-sliema-wanderers@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20250205
 DTEND;VALUE=DATE:20250206
 SUMMARY:Marsa 0-4 Sliema Wanderers
@@ -943,7 +1225,7 @@ DESCRIPTION:Tazza Malta
 END:VEVENT
 BEGIN:VEVENT
 UID:maltesecup-20250305-hamrun-spartans-sliema-wanderers-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20250305
 DTEND;VALUE=DATE:20250306
 SUMMARY:SLIEMA | Tazza Malta | Kwarti tal-finali | ✈️ | Hamrun Spartans
@@ -953,7 +1235,7 @@ DESCRIPTION:Bidu tal-logħba: 18:00 (Europe/Madrid) · Tazza Malta\nStadjum
 END:VEVENT
 BEGIN:VEVENT
 UID:maltesecup-20250305-hamrun-spartans-sliema-wanderers@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20250305T170000Z
 DTEND:20250305T184500Z
 SUMMARY:Hamrun Spartans 2-0 Sliema Wanderers
@@ -962,7 +1244,7 @@ LOCATION:Tony Bezzina Stadium\, Paola
 END:VEVENT
 BEGIN:VEVENT
 UID:maltesecup-20260103-sliema-wanderers-swieqi-united-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260103
 DTEND;VALUE=DATE:20260104
 SUMMARY:SLIEMA | Tazza Malta | Sedicesimi tal-finali | 🏟️ | Swieqi Uni
@@ -972,7 +1254,7 @@ DESCRIPTION:Bidu tal-logħba: 19:00 (Europe/Madrid) · Tazza Malta\nStadjum
 END:VEVENT
 BEGIN:VEVENT
 UID:maltesecup-20260103-sliema-wanderers-swieqi-united@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20260103T180000Z
 DTEND:20260103T194500Z
 SUMMARY:Sliema Wanderers 1-2 Swieqi United
@@ -981,7 +1263,7 @@ LOCATION:Centenary Stadium\, Ta' Qali
 END:VEVENT
 BEGIN:VEVENT
 UID:maltesepremier-20260816-sliema-wanderers-hibernians-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260816
 DTEND;VALUE=DATE:20260817
 SUMMARY:SLIEMA | Premier League Malta | Ġ1 | 🏟️ | Hibernians 🇲🇹
@@ -990,7 +1272,7 @@ DESCRIPTION:Bidu tal-logħba: 20:30 (Europe/Madrid) · Premier League Malta
 END:VEVENT
 BEGIN:VEVENT
 UID:maltesepremier-20260816-sliema-wanderers-hibernians@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20260816T183000Z
 DTEND:20260816T201500Z
 SUMMARY:Sliema Wanderers 0-2 Hibernians
@@ -999,7 +1281,7 @@ LOCATION:Centenary Stadium\, Ta' Qali
 END:VEVENT
 BEGIN:VEVENT
 UID:maltesepremier-20260821-floriana-sliema-wanderers-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260821
 DTEND;VALUE=DATE:20260822
 SUMMARY:SLIEMA | Premier League Malta | Ġ2 | ✈️ | Floriana 🇲🇹
@@ -1008,7 +1290,7 @@ DESCRIPTION:Bidu tal-logħba: 18:30 (Europe/Madrid) · Premier League Malta
 END:VEVENT
 BEGIN:VEVENT
 UID:maltesepremier-20260821-floriana-sliema-wanderers@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20260821T163000Z
 DTEND:20260821T181500Z
 SUMMARY:Floriana 2-0 Sliema Wanderers
@@ -1018,7 +1300,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:maltesepremier-20260830-birzebbuga-st-peter-s-sliema-wanderers-dia@spor
  tcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260830
 DTEND;VALUE=DATE:20260831
 SUMMARY:SLIEMA | Premier League Malta | Ġ3 | ✈️ | Birżebbuġa St. Pet
@@ -1028,7 +1310,7 @@ DESCRIPTION:Bidu tal-logħba: 21:00 (Europe/Madrid) · Premier League Malta
 END:VEVENT
 BEGIN:VEVENT
 UID:maltesepremier-20260830-birzebbuga-st-peter-s-sliema-wanderers@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20260830T190000Z
 DTEND:20260830T204500Z
 SUMMARY:Birżebbuġa St. Peter's 1-2 Sliema Wanderers
@@ -1037,7 +1319,7 @@ LOCATION:Centenary Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:maltesepremier-20260906-sliema-wanderers-birkirkara-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260906
 DTEND;VALUE=DATE:20260907
 SUMMARY:SLIEMA | Premier League Malta | Ġ4 | 🏟️ | Birkirkara 🇲🇹
@@ -1046,7 +1328,7 @@ DESCRIPTION:Bidu tal-logħba: 18:00 (Europe/Madrid) · Premier League Malta
 END:VEVENT
 BEGIN:VEVENT
 UID:maltesepremier-20260906-sliema-wanderers-birkirkara@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20260906T160000Z
 DTEND:20260906T174500Z
 SUMMARY:Sliema Wanderers 2-1 Birkirkara
@@ -1055,7 +1337,7 @@ LOCATION:Centenary Stadium\, Ta' Qali
 END:VEVENT
 BEGIN:VEVENT
 UID:maltesepremier-20260913-mosta-sliema-wanderers-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260913
 DTEND;VALUE=DATE:20260914
 SUMMARY:SLIEMA | Premier League Malta | Ġ5 | ✈️ | Mosta 🇲🇹
@@ -1064,7 +1346,7 @@ DESCRIPTION:Bidu tal-logħba: 20:30 (Europe/Madrid) · Premier League Malta
 END:VEVENT
 BEGIN:VEVENT
 UID:maltesepremier-20260913-mosta-sliema-wanderers@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20260913T183000Z
 DTEND:20260913T201500Z
 SUMMARY:Mosta 1-3 Sliema Wanderers
@@ -1073,7 +1355,7 @@ LOCATION:Victor Tedesco Stadium\, Hamrun
 END:VEVENT
 BEGIN:VEVENT
 UID:maltesepremier-20260920-balzan-sliema-wanderers-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20260921
 SUMMARY:SLIEMA | Premier League Malta | Ġ6 | ✈️ | Balzan 🇲🇹
@@ -1082,7 +1364,7 @@ DESCRIPTION:Bidu tal-logħba: 20:30 (Europe/Madrid) · Premier League Malta
 END:VEVENT
 BEGIN:VEVENT
 UID:maltesepremier-20260920-balzan-sliema-wanderers@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20260920T183000Z
 DTEND:20260920T201500Z
 SUMMARY:Balzan 0-0 Sliema Wanderers
@@ -1091,7 +1373,7 @@ LOCATION:Ta' Qali National Stadium\, Ta' Qali
 END:VEVENT
 BEGIN:VEVENT
 UID:maltesepremier-20261011-sliema-wanderers-gzira-united-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20261011
 DTEND;VALUE=DATE:20261012
 SUMMARY:SLIEMA | Premier League Malta | Ġ7 | 🏟️ | Gżira United 🇲
@@ -1101,7 +1383,7 @@ DESCRIPTION:Bidu tal-logħba: 18:00 (Europe/Madrid) · Premier League Malta
 END:VEVENT
 BEGIN:VEVENT
 UID:maltesepremier-20261011-sliema-wanderers-gzira-united@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20261011T160000Z
 DTEND:20261011T174500Z
 SUMMARY:Sliema Wanderers 1-1 Gżira United
@@ -1110,7 +1392,7 @@ LOCATION:Centenary Stadium\, Ta' Qali
 END:VEVENT
 BEGIN:VEVENT
 UID:maltesepremier-20261017-valletta-sliema-wanderers-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20261017
 DTEND;VALUE=DATE:20261018
 SUMMARY:SLIEMA | Premier League Malta | Ġ8 | ✈️ | Valletta 🇲🇹
@@ -1119,7 +1401,7 @@ DESCRIPTION:Bidu tal-logħba: 15:30 (Europe/Madrid) · Premier League Malta
 END:VEVENT
 BEGIN:VEVENT
 UID:maltesepremier-20261017-valletta-sliema-wanderers@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20261017T133000Z
 DTEND:20261017T151500Z
 SUMMARY:Valletta 2-1 Sliema Wanderers
@@ -1128,7 +1410,7 @@ LOCATION:National Stadium\, Ta' Qali
 END:VEVENT
 BEGIN:VEVENT
 UID:maltesepremier-20261021-zabbar-st-patrick-sliema-wanderers-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20261021
 DTEND;VALUE=DATE:20261022
 SUMMARY:SLIEMA | Premier League Malta | Ġ9 | ✈️ | Żabbar St. Patrick 
@@ -1138,7 +1420,7 @@ DESCRIPTION:Bidu tal-logħba: 20:30 (Europe/Madrid) · Premier League Malta
 END:VEVENT
 BEGIN:VEVENT
 UID:maltesepremier-20261021-zabbar-st-patrick-sliema-wanderers@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20261021T183000Z
 DTEND:20261021T201500Z
 SUMMARY:Żabbar St. Patrick 2-3 Sliema Wanderers
@@ -1147,7 +1429,7 @@ LOCATION:Il-Foss\, Żabbar
 END:VEVENT
 BEGIN:VEVENT
 UID:maltesepremier-20261024-sliema-wanderers-marsaxlokk-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20261024
 DTEND;VALUE=DATE:20261025
 SUMMARY:SLIEMA | Premier League Malta | Ġ10 | 🏟️ | Marsaxlokk 🇲
@@ -1157,7 +1439,7 @@ DESCRIPTION:Bidu tal-logħba: 15:30 (Europe/Madrid) · Premier League Malta
 END:VEVENT
 BEGIN:VEVENT
 UID:maltesepremier-20261024-sliema-wanderers-marsaxlokk@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20261024T133000Z
 DTEND:20261024T151500Z
 SUMMARY:Sliema Wanderers 2-1 Marsaxlokk
@@ -1166,7 +1448,7 @@ LOCATION:Centenary Stadium\, Ta' Qali
 END:VEVENT
 BEGIN:VEVENT
 UID:maltesepremier-20261031-sliema-wanderers-amrun-spartans-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20261031
 DTEND;VALUE=DATE:20261101
 SUMMARY:SLIEMA | Premier League Malta | Ġ11 | 🏟️ | Ħamrun Spartans 
@@ -1176,7 +1458,7 @@ DESCRIPTION:Bidu tal-logħba: 19:00 (Europe/Madrid) · Premier League Malta
 END:VEVENT
 BEGIN:VEVENT
 UID:maltesepremier-20261031-sliema-wanderers-amrun-spartans@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20261031T180000Z
 DTEND:20261031T194500Z
 SUMMARY:Sliema Wanderers 1-1 Ħamrun Spartans
@@ -1185,7 +1467,7 @@ LOCATION:Centenary Stadium\, Ta' Qali
 END:VEVENT
 BEGIN:VEVENT
 UID:maltesepremier-20261108-sliema-wanderers-valletta-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20261108
 DTEND;VALUE=DATE:20261109
 SUMMARY:SLIEMA | Premier League Malta | Ġ12 | 🏟️ | Valletta 🇲🇹
@@ -1194,7 +1476,7 @@ DESCRIPTION:Bidu tal-logħba: 17:00 (Europe/Madrid) · Premier League Malta
 END:VEVENT
 BEGIN:VEVENT
 UID:maltesepremier-20261108-sliema-wanderers-valletta@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20261108T160000Z
 DTEND:20261108T174500Z
 SUMMARY:Sliema Wanderers 2-0 Valletta
@@ -1203,7 +1485,7 @@ LOCATION:Centenary Stadium\, Ta' Qali
 END:VEVENT
 BEGIN:VEVENT
 UID:maltesepremier-20261122-amrun-spartans-sliema-wanderers-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20261122
 DTEND;VALUE=DATE:20261123
 SUMMARY:SLIEMA | Premier League Malta | Ġ13 | ✈️ | Ħamrun Spartans 
@@ -1213,7 +1495,7 @@ DESCRIPTION:Bidu tal-logħba: 15:00 (Europe/Madrid) · Premier League Malta
 END:VEVENT
 BEGIN:VEVENT
 UID:maltesepremier-20261122-amrun-spartans-sliema-wanderers@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20261122T140000Z
 DTEND:20261122T154500Z
 SUMMARY:Ħamrun Spartans 0-0 Sliema Wanderers
@@ -1222,7 +1504,7 @@ LOCATION:Victor Tedesco Stadium\, Hamrun
 END:VEVENT
 BEGIN:VEVENT
 UID:maltesepremier-20261129-marsaxlokk-sliema-wanderers-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20261129
 DTEND;VALUE=DATE:20261130
 SUMMARY:SLIEMA | Premier League Malta | Ġ14 | ✈️ | Marsaxlokk 🇲🇹
@@ -1231,7 +1513,7 @@ DESCRIPTION:Bidu tal-logħba: 17:30 (Europe/Madrid) · Premier League Malta
 END:VEVENT
 BEGIN:VEVENT
 UID:maltesepremier-20261129-marsaxlokk-sliema-wanderers@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20261129T163000Z
 DTEND:20261129T181500Z
 SUMMARY:Marsaxlokk 1-0 Sliema Wanderers
@@ -1240,7 +1522,7 @@ LOCATION:Victor Tedesco Stadium\, Hamrun
 END:VEVENT
 BEGIN:VEVENT
 UID:maltesepremier-20261205-sliema-wanderers-floriana-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:SLIEMA | Premier League Malta | Ġ15 | 🏟️ | Floriana 🇲🇹
@@ -1249,7 +1531,7 @@ DESCRIPTION:Bidu tal-logħba: 17:30 (Europe/Madrid) · Premier League Malta
 END:VEVENT
 BEGIN:VEVENT
 UID:maltesepremier-20261205-sliema-wanderers-floriana@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20261205T163000Z
 DTEND:20261205T181500Z
 SUMMARY:Sliema Wanderers 0-3 Floriana
@@ -1258,7 +1540,7 @@ LOCATION:Centenary Stadium\, Ta' Qali
 END:VEVENT
 BEGIN:VEVENT
 UID:maltesecup-20261220-sliema-wanderers-victoria-hotspurs-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:SLIEMA | Tazza Malta | Sedicesimi tal-finali | 🏟️ | Victoria H
@@ -1268,7 +1550,7 @@ DESCRIPTION:Bidu tal-logħba: 16:30 (Europe/Madrid) · Tazza Malta\nStadjum
 END:VEVENT
 BEGIN:VEVENT
 UID:maltesecup-20261220-sliema-wanderers-victoria-hotspurs@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20261220T153000Z
 DTEND:20261220T171500Z
 SUMMARY:Sliema Wanderers - Victoria Hotspurs

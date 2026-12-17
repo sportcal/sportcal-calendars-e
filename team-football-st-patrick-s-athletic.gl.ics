@@ -4,12 +4,89 @@ PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:St. Patrick's Athletic · Totes les competicions
-X-WR-CALDESC:Totes les competicions: Champions\, FAI Cup\, LOI Premier\, Pr
- esident's Cup.
-X-SPORTCAL-COMBINED:champions,faicup,irelandprem,presidentscup
+X-WR-CALDESC:Totes les competicions: Champions\, Cup Winners' Cup\, FAI Cup
+ \, Fairs Cup\, LOI Premier\, President's Cup.
+X-SPORTCAL-COMBINED:champions,cupwinnerscup,faicup,fairscup,irelandprem,pre
+ sidentscup
+BEGIN:VEVENT
+UID:cupwinnerscup-19610912-dunfermline-athletic-st-patrick-s-athletic-dia@s
+ portcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19610912
+DTEND;VALUE=DATE:19610913
+SUMMARY:ST PAT'S | Cup Winners' Cup | Rolda previa | ✈️ | Dunfermline A
+ thletic
+DESCRIPTION:European Cup Winners' Cup\nEstadio: East End Park\, Dunfermline
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19610912-dunfermline-athletic-st-patrick-s-athletic@sport
+ cal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19610912
+DTEND;VALUE=DATE:19610913
+SUMMARY:Dunfermline Athletic 4-1 St Patrick's Athletic
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:East End Park\, Dunfermline
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19610927-st-patrick-s-athletic-dunfermline-athletic-dia@s
+ portcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19610927
+DTEND;VALUE=DATE:19610928
+SUMMARY:ST PAT'S | Cup Winners' Cup | Rolda previa | 🏟️ | Dunfermline 
+ Athletic
+DESCRIPTION:European Cup Winners' Cup\nEstadio: Tolka Park\, Dublin
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19610927-st-patrick-s-athletic-dunfermline-athletic@sport
+ cal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19610927
+DTEND;VALUE=DATE:19610928
+SUMMARY:St Patrick's Athletic 0-4 Dunfermline Athletic
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Tolka Park\, Dublin
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19670913-st-patrick-s-athletic-bordeaux-dia@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19670913
+DTEND;VALUE=DATE:19670914
+SUMMARY:ST. PATRICK'S ATHLETIC | Fairs Cup | Primeira rolda | 🏟️ | Bor
+ deaux
+DESCRIPTION:Inter-Cities Fairs Cup\nEstadio: Dalymount Park\, Dublin
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19670913-st-patrick-s-athletic-bordeaux@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19670913
+DTEND;VALUE=DATE:19670914
+SUMMARY:St. Patrick's Athletic 1-3 Bordeaux
+DESCRIPTION:Inter-Cities Fairs Cup
+LOCATION:Dalymount Park\, Dublin
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19671011-bordeaux-st-patrick-s-athletic-dia@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19671011
+DTEND;VALUE=DATE:19671012
+SUMMARY:ST. PATRICK'S ATHLETIC | Fairs Cup | Primeira rolda | ✈️ | Bord
+ eaux
+DESCRIPTION:Inter-Cities Fairs Cup\nEstadio: Parc Lescure\, Bordeaux
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19671011-bordeaux-st-patrick-s-athletic@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19671011
+DTEND;VALUE=DATE:19671012
+SUMMARY:Bordeaux 6-3 St. Patrick's Athletic
+DESCRIPTION:Inter-Cities Fairs Cup
+LOCATION:Parc Lescure\, Bordeaux
+END:VEVENT
 BEGIN:VEVENT
 UID:champions-19900919-dinamo-bucuresti-st-patrick-s-athletic-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19900919
 DTEND;VALUE=DATE:19900920
 SUMMARY:ST PAT'S | Liga de Campións | Primeira rolda | ✈️ | Dinamo Buc
@@ -19,7 +96,7 @@ DESCRIPTION:Inicio: 16:00 (Europe/Madrid) · Liga de Campións da UEFA\nEst
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19900919-dinamo-bucuresti-st-patrick-s-athletic@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:19900919T140000Z
 DTEND:19900919T154500Z
 SUMMARY:Dinamo București 4-0 St Patrick's Athletic
@@ -28,7 +105,7 @@ LOCATION:Stadionul Dinamo\, Bucharest
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19901003-st-patrick-s-athletic-dinamo-bucuresti-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19901003
 DTEND;VALUE=DATE:19901004
 SUMMARY:ST PAT'S | Liga de Campións | Primeira rolda | 🏟️ | Dinamo Bu
@@ -38,7 +115,7 @@ DESCRIPTION:Inicio: 19:30 (Europe/Madrid) · Liga de Campións da UEFA\nEst
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19901003-st-patrick-s-athletic-dinamo-bucuresti@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:19901003T183000Z
 DTEND:19901003T201500Z
 SUMMARY:St Patrick's Athletic 1-1 Dinamo București
@@ -47,7 +124,7 @@ LOCATION:Tolka Park\, Dublin
 END:VEVENT
 BEGIN:VEVENT
 UID:faicup-20110916-cork-city-st-patrick-s-athletic-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20110916
 DTEND;VALUE=DATE:20110917
 SUMMARY:ST. PATRICK'S ATHLETIC | Copa de Irlanda | Cuartos de final | ✈
@@ -56,7 +133,7 @@ DESCRIPTION:Copa de Irlanda\nEstadio: Turners Cross
 END:VEVENT
 BEGIN:VEVENT
 UID:faicup-20110916-cork-city-st-patrick-s-athletic@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20110916
 DTEND;VALUE=DATE:20110917
 SUMMARY:Cork City 0-1 St. Patrick's Athletic
@@ -65,7 +142,7 @@ LOCATION:Turners Cross
 END:VEVENT
 BEGIN:VEVENT
 UID:faicup-20120527-crumlin-united-st-patrick-s-athletic-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20120527
 DTEND;VALUE=DATE:20120528
 SUMMARY:ST. PATRICK'S ATHLETIC | Copa de Irlanda | Segunda rolda | ✈️ |
@@ -74,7 +151,7 @@ DESCRIPTION:Copa de Irlanda\nEstadio: Richmond Park
 END:VEVENT
 BEGIN:VEVENT
 UID:faicup-20120527-crumlin-united-st-patrick-s-athletic@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20120527
 DTEND;VALUE=DATE:20120528
 SUMMARY:Crumlin United 0-3 St. Patrick's Athletic
@@ -83,7 +160,7 @@ LOCATION:Richmond Park
 END:VEVENT
 BEGIN:VEVENT
 UID:faicup-20130823-bray-wanderers-st-patrick-s-athletic-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20130823
 DTEND;VALUE=DATE:20130824
 SUMMARY:ST. PATRICK'S ATHLETIC | Copa de Irlanda | Terceira rolda | ✈️ 
@@ -93,7 +170,7 @@ DESCRIPTION:Inicio: 20:45 (Europe/Madrid) · Copa de Irlanda\nEstadio: Carl
 END:VEVENT
 BEGIN:VEVENT
 UID:faicup-20130823-bray-wanderers-st-patrick-s-athletic@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20130823T184500Z
 DTEND:20130823T203000Z
 SUMMARY:Bray Wanderers 0-3 St. Patrick's Athletic
@@ -102,7 +179,7 @@ LOCATION:Carlisle Grounds\, Bray
 END:VEVENT
 BEGIN:VEVENT
 UID:faicup-20130913-st-patrick-s-athletic-shamrock-rovers-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20130913
 DTEND;VALUE=DATE:20130914
 SUMMARY:ST. PATRICK'S ATHLETIC | Copa de Irlanda | Cuartos de final | 🏟
@@ -112,7 +189,7 @@ DESCRIPTION:Inicio: 20:45 (Europe/Madrid) · Copa de Irlanda\nEstadio: Rich
 END:VEVENT
 BEGIN:VEVENT
 UID:faicup-20130913-st-patrick-s-athletic-shamrock-rovers@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20130913T184500Z
 DTEND:20130913T203000Z
 SUMMARY:St. Patrick's Athletic 0-2 Shamrock Rovers
@@ -121,7 +198,7 @@ LOCATION:Richmond Park\, Dublin
 END:VEVENT
 BEGIN:VEVENT
 UID:presidentscup-20140302-st-patrick-s-athletic-sligo-rovers-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20140302
 DTEND;VALUE=DATE:20140303
 SUMMARY:ST PAT'S | Supercopa de Irlanda | Match | 🏟️ | Sligo Rovers 
@@ -131,7 +208,7 @@ DESCRIPTION:Inicio: 17:00 (Europe/Madrid) · Supercopa de Irlanda\nEstadio:
 END:VEVENT
 BEGIN:VEVENT
 UID:presidentscup-20140302-st-patrick-s-athletic-sligo-rovers@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20140302T160000Z
 DTEND:20140302T174500Z
 SUMMARY:St Patrick's Athletic 1-0 Sligo Rovers
@@ -140,7 +217,7 @@ LOCATION:Richmond Park
 END:VEVENT
 BEGIN:VEVENT
 UID:faicup-20140912-st-patrick-s-athletic-bohemians-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20140912
 DTEND;VALUE=DATE:20140913
 SUMMARY:ST. PATRICK'S ATHLETIC | Copa de Irlanda | Cuartos de final | 🏟
@@ -150,7 +227,7 @@ DESCRIPTION:Inicio: 20:45 (Europe/Madrid) · Copa de Irlanda\nEstadio: Rich
 END:VEVENT
 BEGIN:VEVENT
 UID:faicup-20140912-st-patrick-s-athletic-bohemians@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20140912T184500Z
 DTEND:20140912T203000Z
 SUMMARY:St. Patrick's Athletic 3-2 Bohemians
@@ -159,7 +236,7 @@ LOCATION:Richmond Park
 END:VEVENT
 BEGIN:VEVENT
 UID:faicup-20141005-st-patrick-s-athletic-finn-harps-f-c-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20141005
 DTEND;VALUE=DATE:20141006
 SUMMARY:ST. PATRICK'S ATHLETIC | Copa de Irlanda | Semifinais | 🏟️ | F
@@ -169,7 +246,7 @@ DESCRIPTION:Inicio: 14:45 (Europe/Madrid) · Copa de Irlanda\nEstadio: Rich
 END:VEVENT
 BEGIN:VEVENT
 UID:faicup-20141005-st-patrick-s-athletic-finn-harps-f-c@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20141005T124500Z
 DTEND:20141005T143000Z
 SUMMARY:St. Patrick's Athletic 6-1 Finn Harps F.C.
@@ -178,7 +255,7 @@ LOCATION:Richmond Park
 END:VEVENT
 BEGIN:VEVENT
 UID:faicup-20141102-st-patrick-s-athletic-derry-city-f-c-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20141102
 DTEND;VALUE=DATE:20141103
 SUMMARY:ST. PATRICK'S ATHLETIC | Copa de Irlanda | Final | 🏟️ | Derry 
@@ -188,7 +265,7 @@ DESCRIPTION:Inicio: 16:30 (Europe/Madrid) · Copa de Irlanda\nEstadio: Aviv
 END:VEVENT
 BEGIN:VEVENT
 UID:faicup-20141102-st-patrick-s-athletic-derry-city-f-c@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20141102T153000Z
 DTEND:20141102T171500Z
 SUMMARY:St. Patrick's Athletic 2-0 Derry City F.C.
@@ -197,7 +274,7 @@ LOCATION:Aviva Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:presidentscup-20150228-dundalk-st-patrick-s-athletic-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20150228
 DTEND;VALUE=DATE:20150301
 SUMMARY:ST PAT'S | Supercopa de Irlanda | Match | ✈️ | Dundalk 🇮🇪
@@ -205,7 +282,7 @@ DESCRIPTION:Supercopa de Irlanda\nEstadio: Oriel Park
 END:VEVENT
 BEGIN:VEVENT
 UID:presidentscup-20150228-dundalk-st-patrick-s-athletic@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20150228
 DTEND;VALUE=DATE:20150301
 SUMMARY:Dundalk 2-1 St Patrick's Athletic
@@ -215,7 +292,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:presidentscup-20220211-shamrock-rovers-st-patrick-s-athletic-dia@sportc
  al
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20220211
 DTEND;VALUE=DATE:20220212
 SUMMARY:ST PAT'S | Supercopa de Irlanda | Match | ✈️ | Shamrock Rovers 
@@ -225,7 +302,7 @@ DESCRIPTION:Inicio: 21:00 (Europe/Madrid) · Supercopa de Irlanda\nEstadio:
 END:VEVENT
 BEGIN:VEVENT
 UID:presidentscup-20220211-shamrock-rovers-st-patrick-s-athletic@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20220211T200000Z
 DTEND:20220211T214500Z
 SUMMARY:Shamrock Rovers 1-1 St Patrick's Athletic
@@ -235,7 +312,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:presidentscup-20240209-shamrock-rovers-st-patrick-s-athletic-dia@sportc
  al
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20240209
 DTEND;VALUE=DATE:20240210
 SUMMARY:ST PAT'S | Supercopa de Irlanda | Details | ✈️ | Shamrock Rover
@@ -245,7 +322,7 @@ DESCRIPTION:Inicio: 21:00 (Europe/Madrid) · Supercopa de Irlanda\nEstadio:
 END:VEVENT
 BEGIN:VEVENT
 UID:presidentscup-20240209-shamrock-rovers-st-patrick-s-athletic@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20240209T200000Z
 DTEND:20240209T214500Z
 SUMMARY:Shamrock Rovers 3-1 St Patrick's Athletic
@@ -254,7 +331,7 @@ LOCATION:Tallaght Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260208-bohemians-st-patrick-s-athletic-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260208
 DTEND;VALUE=DATE:20260209
 SUMMARY:ST PAT'S | Liga Premier de Irlanda | X1 | ✈️ | Bohemians 🇮
@@ -263,7 +340,7 @@ DESCRIPTION:Liga Premier de Irlanda\nEstadio: Aviva Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260208-bohemians-st-patrick-s-athletic@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260208
 DTEND;VALUE=DATE:20260209
 SUMMARY:Bohemians 0-0 St Patrick's Athletic
@@ -272,7 +349,7 @@ LOCATION:Aviva Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260220-shamrock-rovers-st-patrick-s-athletic-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260220
 DTEND;VALUE=DATE:20260221
 SUMMARY:ST PAT'S | Liga Premier de Irlanda | X2 | ✈️ | Shamrock Rovers 
@@ -281,7 +358,7 @@ DESCRIPTION:Liga Premier de Irlanda\nEstadio: Tallaght Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260220-shamrock-rovers-st-patrick-s-athletic@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260220
 DTEND;VALUE=DATE:20260221
 SUMMARY:Shamrock Rovers 2-0 St Patrick's Athletic
@@ -290,7 +367,7 @@ LOCATION:Tallaght Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260227-st-patrick-s-athletic-dundalk-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260227
 DTEND;VALUE=DATE:20260228
 SUMMARY:ST PAT'S | Liga Premier de Irlanda | X4 | 🏟️ | Dundalk 🇮
@@ -299,7 +376,7 @@ DESCRIPTION:Liga Premier de Irlanda\nEstadio: Richmond Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260227-st-patrick-s-athletic-dundalk@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260227
 DTEND;VALUE=DATE:20260228
 SUMMARY:St Patrick's Athletic 4-0 Dundalk
@@ -308,7 +385,7 @@ LOCATION:Richmond Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260302-st-patrick-s-athletic-galway-united-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260302
 DTEND;VALUE=DATE:20260303
 SUMMARY:ST PAT'S | Liga Premier de Irlanda | X3 | 🏟️ | Galway United 
@@ -317,7 +394,7 @@ DESCRIPTION:Liga Premier de Irlanda\nEstadio: Richmond Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260302-st-patrick-s-athletic-galway-united@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260302
 DTEND;VALUE=DATE:20260303
 SUMMARY:St Patrick's Athletic 1-0 Galway United
@@ -326,7 +403,7 @@ LOCATION:Richmond Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260306-shelbourne-st-patrick-s-athletic-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260306
 DTEND;VALUE=DATE:20260307
 SUMMARY:ST PAT'S | Liga Premier de Irlanda | X5 | ✈️ | Shelbourne 🇮
@@ -335,7 +412,7 @@ DESCRIPTION:Liga Premier de Irlanda\nEstadio: Tolka Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260306-shelbourne-st-patrick-s-athletic@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260306
 DTEND;VALUE=DATE:20260307
 SUMMARY:Shelbourne 2-3 St Patrick's Athletic
@@ -344,7 +421,7 @@ LOCATION:Tolka Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260313-st-patrick-s-athletic-drogheda-united-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260313
 DTEND;VALUE=DATE:20260314
 SUMMARY:ST PAT'S | Liga Premier de Irlanda | X6 | 🏟️ | Drogheda United
@@ -353,7 +430,7 @@ DESCRIPTION:Liga Premier de Irlanda\nEstadio: Richmond Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260313-st-patrick-s-athletic-drogheda-united@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260313
 DTEND;VALUE=DATE:20260314
 SUMMARY:St Patrick's Athletic 4-1 Drogheda United
@@ -362,7 +439,7 @@ LOCATION:Richmond Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260316-st-patrick-s-athletic-derry-city-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260316
 DTEND;VALUE=DATE:20260317
 SUMMARY:ST PAT'S | Liga Premier de Irlanda | X7 | 🏟️ | Derry City 🇮
@@ -371,7 +448,7 @@ DESCRIPTION:Liga Premier de Irlanda\nEstadio: Richmond Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260316-st-patrick-s-athletic-derry-city@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260316
 DTEND;VALUE=DATE:20260317
 SUMMARY:St Patrick's Athletic 0-0 Derry City
@@ -380,7 +457,7 @@ LOCATION:Richmond Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260320-waterford-st-patrick-s-athletic-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260320
 DTEND;VALUE=DATE:20260321
 SUMMARY:ST PAT'S | Liga Premier de Irlanda | X8 | ✈️ | Waterford 🇮
@@ -389,7 +466,7 @@ DESCRIPTION:Liga Premier de Irlanda\nEstadio: Regional Sports Centre
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260320-waterford-st-patrick-s-athletic@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260320
 DTEND;VALUE=DATE:20260321
 SUMMARY:Waterford 0-2 St Patrick's Athletic
@@ -398,7 +475,7 @@ LOCATION:Regional Sports Centre
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260403-st-patrick-s-athletic-sligo-rovers-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260403
 DTEND;VALUE=DATE:20260404
 SUMMARY:ST PAT'S | Liga Premier de Irlanda | X9 | 🏟️ | Sligo Rovers 
@@ -407,7 +484,7 @@ DESCRIPTION:Liga Premier de Irlanda\nEstadio: Richmond Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260403-st-patrick-s-athletic-sligo-rovers@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260403
 DTEND;VALUE=DATE:20260404
 SUMMARY:St Patrick's Athletic 4-1 Sligo Rovers
@@ -416,7 +493,7 @@ LOCATION:Richmond Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260406-dundalk-st-patrick-s-athletic-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260406
 DTEND;VALUE=DATE:20260407
 SUMMARY:ST PAT'S | Liga Premier de Irlanda | X10 | ✈️ | Dundalk 🇮
@@ -425,7 +502,7 @@ DESCRIPTION:Liga Premier de Irlanda\nEstadio: Oriel Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260406-dundalk-st-patrick-s-athletic@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260406
 DTEND;VALUE=DATE:20260407
 SUMMARY:Dundalk 2-0 St Patrick's Athletic
@@ -434,7 +511,7 @@ LOCATION:Oriel Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260410-st-patrick-s-athletic-shamrock-rovers-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260410
 DTEND;VALUE=DATE:20260411
 SUMMARY:ST PAT'S | Liga Premier de Irlanda | X11 | 🏟️ | Shamrock Rover
@@ -443,7 +520,7 @@ DESCRIPTION:Liga Premier de Irlanda\nEstadio: Richmond Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260410-st-patrick-s-athletic-shamrock-rovers@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260410
 DTEND;VALUE=DATE:20260411
 SUMMARY:St Patrick's Athletic 0-1 Shamrock Rovers
@@ -452,7 +529,7 @@ LOCATION:Richmond Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260417-drogheda-united-st-patrick-s-athletic-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260417
 DTEND;VALUE=DATE:20260418
 SUMMARY:ST PAT'S | Liga Premier de Irlanda | X12 | ✈️ | Drogheda United
@@ -461,7 +538,7 @@ DESCRIPTION:Liga Premier de Irlanda\nEstadio: Weavers Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260417-drogheda-united-st-patrick-s-athletic@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260417
 DTEND;VALUE=DATE:20260418
 SUMMARY:Drogheda United 1-3 St Patrick's Athletic
@@ -470,7 +547,7 @@ LOCATION:Weavers Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260424-st-patrick-s-athletic-bohemians-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260424
 DTEND;VALUE=DATE:20260425
 SUMMARY:ST PAT'S | Liga Premier de Irlanda | X13 | 🏟️ | Bohemians 🇮
@@ -479,7 +556,7 @@ DESCRIPTION:Liga Premier de Irlanda\nEstadio: Richmond Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260424-st-patrick-s-athletic-bohemians@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260424
 DTEND;VALUE=DATE:20260425
 SUMMARY:St Patrick's Athletic 3-1 Bohemians
@@ -488,7 +565,7 @@ LOCATION:Richmond Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260501-galway-united-st-patrick-s-athletic-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260501
 DTEND;VALUE=DATE:20260502
 SUMMARY:ST PAT'S | Liga Premier de Irlanda | X14 | ✈️ | Galway United 
@@ -497,7 +574,7 @@ DESCRIPTION:Liga Premier de Irlanda\nEstadio: Eamonn Deacy Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260501-galway-united-st-patrick-s-athletic@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260501
 DTEND;VALUE=DATE:20260502
 SUMMARY:Galway United 2-2 St Patrick's Athletic
@@ -506,7 +583,7 @@ LOCATION:Eamonn Deacy Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260504-sligo-rovers-st-patrick-s-athletic-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260504
 DTEND;VALUE=DATE:20260505
 SUMMARY:ST PAT'S | Liga Premier de Irlanda | X15 | ✈️ | Sligo Rovers 
@@ -515,7 +592,7 @@ DESCRIPTION:Liga Premier de Irlanda\nEstadio: The Showgrounds
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260504-sligo-rovers-st-patrick-s-athletic@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260504
 DTEND;VALUE=DATE:20260505
 SUMMARY:Sligo Rovers 1-1 St Patrick's Athletic
@@ -524,7 +601,7 @@ LOCATION:The Showgrounds
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260508-st-patrick-s-athletic-waterford-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260508
 DTEND;VALUE=DATE:20260509
 SUMMARY:ST PAT'S | Liga Premier de Irlanda | X16 | 🏟️ | Waterford 🇮
@@ -533,7 +610,7 @@ DESCRIPTION:Liga Premier de Irlanda\nEstadio: Richmond Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260508-st-patrick-s-athletic-waterford@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260508
 DTEND;VALUE=DATE:20260509
 SUMMARY:St Patrick's Athletic 4-1 Waterford
@@ -542,7 +619,7 @@ LOCATION:Richmond Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260515-st-patrick-s-athletic-shelbourne-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260515
 DTEND;VALUE=DATE:20260516
 SUMMARY:ST PAT'S | Liga Premier de Irlanda | X17 | 🏟️ | Shelbourne 
@@ -551,7 +628,7 @@ DESCRIPTION:Liga Premier de Irlanda\nEstadio: Richmond Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260515-st-patrick-s-athletic-shelbourne@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260515
 DTEND;VALUE=DATE:20260516
 SUMMARY:St Patrick's Athletic 0-1 Shelbourne
@@ -560,7 +637,7 @@ LOCATION:Richmond Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260522-derry-city-st-patrick-s-athletic-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260522
 DTEND;VALUE=DATE:20260523
 SUMMARY:ST PAT'S | Liga Premier de Irlanda | X18 | ✈️ | Derry City 🇮
@@ -569,7 +646,7 @@ DESCRIPTION:Liga Premier de Irlanda\nEstadio: Ryan McBride Brandywell
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260522-derry-city-st-patrick-s-athletic@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260522
 DTEND;VALUE=DATE:20260523
 SUMMARY:Derry City 0-0 St Patrick's Athletic
@@ -578,7 +655,7 @@ LOCATION:Ryan McBride Brandywell
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260529-shamrock-rovers-st-patrick-s-athletic-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260529
 DTEND;VALUE=DATE:20260530
 SUMMARY:ST PAT'S | Liga Premier de Irlanda | X20 | ✈️ | Shamrock Rovers
@@ -587,7 +664,7 @@ DESCRIPTION:Liga Premier de Irlanda\nEstadio: Tallaght Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260529-shamrock-rovers-st-patrick-s-athletic@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260529
 DTEND;VALUE=DATE:20260530
 SUMMARY:Shamrock Rovers 1-0 St Patrick's Athletic
@@ -596,7 +673,7 @@ LOCATION:Tallaght Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260612-st-patrick-s-athletic-drogheda-united-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260612
 DTEND;VALUE=DATE:20260613
 SUMMARY:ST PAT'S | Liga Premier de Irlanda | X21 | 🏟️ | Drogheda Unite
@@ -605,7 +682,7 @@ DESCRIPTION:Liga Premier de Irlanda\nEstadio: Richmond Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260612-st-patrick-s-athletic-drogheda-united@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260612
 DTEND;VALUE=DATE:20260613
 SUMMARY:St Patrick's Athletic 2-0 Drogheda United
@@ -614,7 +691,7 @@ LOCATION:Richmond Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260619-st-patrick-s-athletic-sligo-rovers-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260619
 DTEND;VALUE=DATE:20260620
 SUMMARY:ST PAT'S | Liga Premier de Irlanda | X19 | 🏟️ | Sligo Rovers 
@@ -623,7 +700,7 @@ DESCRIPTION:Liga Premier de Irlanda\nEstadio: Richmond Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260619-st-patrick-s-athletic-sligo-rovers@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260619
 DTEND;VALUE=DATE:20260620
 SUMMARY:St Patrick's Athletic 2-0 Sligo Rovers
@@ -632,7 +709,7 @@ LOCATION:Richmond Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260626-bohemians-st-patrick-s-athletic-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260626
 DTEND;VALUE=DATE:20260627
 SUMMARY:ST PAT'S | Liga Premier de Irlanda | X24 | ✈️ | Bohemians 🇮
@@ -641,7 +718,7 @@ DESCRIPTION:Liga Premier de Irlanda\nEstadio: Dalymount Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260626-bohemians-st-patrick-s-athletic@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260626
 DTEND;VALUE=DATE:20260627
 SUMMARY:Bohemians 2-0 St Patrick's Athletic
@@ -650,7 +727,7 @@ LOCATION:Dalymount Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260703-st-patrick-s-athletic-galway-united-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260703
 DTEND;VALUE=DATE:20260704
 SUMMARY:ST PAT'S | Liga Premier de Irlanda | X23 | 🏟️ | Galway United 
@@ -659,7 +736,7 @@ DESCRIPTION:Liga Premier de Irlanda\nEstadio: Richmond Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260703-st-patrick-s-athletic-galway-united@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260703
 DTEND;VALUE=DATE:20260704
 SUMMARY:St Patrick's Athletic 3-0 Galway United
@@ -668,7 +745,7 @@ LOCATION:Richmond Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260710-waterford-st-patrick-s-athletic-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260710
 DTEND;VALUE=DATE:20260711
 SUMMARY:ST PAT'S | Liga Premier de Irlanda | X26 | ✈️ | Waterford 🇮
@@ -677,7 +754,7 @@ DESCRIPTION:Liga Premier de Irlanda\nEstadio: Regional Sports Centre
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260710-waterford-st-patrick-s-athletic@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260710
 DTEND;VALUE=DATE:20260711
 SUMMARY:Waterford 1-1 St Patrick's Athletic
@@ -686,7 +763,7 @@ LOCATION:Regional Sports Centre
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260724-st-patrick-s-athletic-dundalk-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260724
 DTEND;VALUE=DATE:20260725
 SUMMARY:ST PAT'S | Liga Premier de Irlanda | X25 | 🏟️ | Dundalk 🇮
@@ -695,7 +772,7 @@ DESCRIPTION:Liga Premier de Irlanda\nEstadio: Richmond Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260724-st-patrick-s-athletic-dundalk@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260724
 DTEND;VALUE=DATE:20260725
 SUMMARY:St Patrick's Athletic 1-1 Dundalk
@@ -704,7 +781,7 @@ LOCATION:Richmond Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260802-st-patrick-s-athletic-derry-city-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260802
 DTEND;VALUE=DATE:20260803
 SUMMARY:ST PAT'S | Liga Premier de Irlanda | X27 | 🏟️ | Derry City 
@@ -713,7 +790,7 @@ DESCRIPTION:Liga Premier de Irlanda\nEstadio: Richmond Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260802-st-patrick-s-athletic-derry-city@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260802
 DTEND;VALUE=DATE:20260803
 SUMMARY:St Patrick's Athletic 1-1 Derry City
@@ -722,7 +799,7 @@ LOCATION:Richmond Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260809-shelbourne-st-patrick-s-athletic-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260809
 DTEND;VALUE=DATE:20260810
 SUMMARY:ST PAT'S | Liga Premier de Irlanda | X28 | ✈️ | Shelbourne 🇮
@@ -731,7 +808,7 @@ DESCRIPTION:Liga Premier de Irlanda\nEstadio: Tolka Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260809-shelbourne-st-patrick-s-athletic@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260809
 DTEND;VALUE=DATE:20260810
 SUMMARY:Shelbourne 1-2 St Patrick's Athletic
@@ -740,7 +817,7 @@ LOCATION:Tolka Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260821-drogheda-united-st-patrick-s-athletic-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260821
 DTEND;VALUE=DATE:20260822
 SUMMARY:ST PAT'S | Liga Premier de Irlanda | X22 | ✈️ | Drogheda United
@@ -749,7 +826,7 @@ DESCRIPTION:Liga Premier de Irlanda\nEstadio: Weavers Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260821-drogheda-united-st-patrick-s-athletic@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260821
 DTEND;VALUE=DATE:20260822
 SUMMARY:Drogheda United 0-2 St Patrick's Athletic
@@ -758,7 +835,7 @@ LOCATION:Weavers Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260828-st-patrick-s-athletic-waterford-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260828
 DTEND;VALUE=DATE:20260829
 SUMMARY:ST PAT'S | Liga Premier de Irlanda | X29 | 🏟️ | Waterford 🇮
@@ -767,7 +844,7 @@ DESCRIPTION:Liga Premier de Irlanda\nEstadio: Richmond Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260828-st-patrick-s-athletic-waterford@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260828
 DTEND;VALUE=DATE:20260829
 SUMMARY:St Patrick's Athletic 0-2 Waterford
@@ -776,7 +853,7 @@ LOCATION:Richmond Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260911-st-patrick-s-athletic-shamrock-rovers-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260911
 DTEND;VALUE=DATE:20260912
 SUMMARY:ST PAT'S | Liga Premier de Irlanda | X30 | 🏟️ | Shamrock Rover
@@ -785,7 +862,7 @@ DESCRIPTION:Liga Premier de Irlanda\nEstadio: Richmond Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260911-st-patrick-s-athletic-shamrock-rovers@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260911
 DTEND;VALUE=DATE:20260912
 SUMMARY:St Patrick's Athletic 2-0 Shamrock Rovers
@@ -794,7 +871,7 @@ LOCATION:Richmond Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260914-dundalk-st-patrick-s-athletic-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260914
 DTEND;VALUE=DATE:20260915
 SUMMARY:ST PAT'S | Liga Premier de Irlanda | X31 | ✈️ | Dundalk 🇮
@@ -803,7 +880,7 @@ DESCRIPTION:Liga Premier de Irlanda\nEstadio: Oriel Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260914-dundalk-st-patrick-s-athletic@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260914
 DTEND;VALUE=DATE:20260915
 SUMMARY:Dundalk 0-4 St Patrick's Athletic
@@ -812,7 +889,7 @@ LOCATION:Oriel Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260919-sligo-rovers-st-patrick-s-athletic-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260919
 DTEND;VALUE=DATE:20260920
 SUMMARY:ST PAT'S | Liga Premier de Irlanda | X32 | ✈️ | Sligo Rovers 
@@ -821,7 +898,7 @@ DESCRIPTION:Liga Premier de Irlanda\nEstadio: The Showgrounds
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20260919-sligo-rovers-st-patrick-s-athletic@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260919
 DTEND;VALUE=DATE:20260920
 SUMMARY:Sligo Rovers 0-1 St Patrick's Athletic
@@ -830,7 +907,7 @@ LOCATION:The Showgrounds
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20261016-st-patrick-s-athletic-shelbourne-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20261016
 DTEND;VALUE=DATE:20261017
 SUMMARY:ST PAT'S | Liga Premier de Irlanda | X34 | 🏟️ | Shelbourne 
@@ -839,7 +916,7 @@ DESCRIPTION:Liga Premier de Irlanda\nEstadio: Richmond Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20261016-st-patrick-s-athletic-shelbourne@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20261016
 DTEND;VALUE=DATE:20261017
 SUMMARY:St Patrick's Athletic 1-2 Shelbourne
@@ -848,7 +925,7 @@ LOCATION:Richmond Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20261019-derry-city-st-patrick-s-athletic-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20261019
 DTEND;VALUE=DATE:20261020
 SUMMARY:ST PAT'S | Liga Premier de Irlanda | X33 | ✈️ | Derry City 🇮
@@ -857,7 +934,7 @@ DESCRIPTION:Liga Premier de Irlanda\nEstadio: Ryan McBride Brandywell
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20261019-derry-city-st-patrick-s-athletic@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20261019
 DTEND;VALUE=DATE:20261020
 SUMMARY:Derry City 1-0 St Patrick's Athletic
@@ -866,7 +943,7 @@ LOCATION:Ryan McBride Brandywell
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20261023-galway-united-st-patrick-s-athletic-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20261023
 DTEND;VALUE=DATE:20261024
 SUMMARY:ST PAT'S | Liga Premier de Irlanda | X35 | ✈️ | Galway United 
@@ -875,7 +952,7 @@ DESCRIPTION:Liga Premier de Irlanda\nEstadio: Eamonn Deacy Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20261023-galway-united-st-patrick-s-athletic@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20261023
 DTEND;VALUE=DATE:20261024
 SUMMARY:Galway United 0-0 St Patrick's Athletic
@@ -884,7 +961,7 @@ LOCATION:Eamonn Deacy Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20261030-st-patrick-s-athletic-bohemians-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20261030
 DTEND;VALUE=DATE:20261031
 SUMMARY:ST PAT'S | Liga Premier de Irlanda | X36 | 🏟️ | Bohemians 🇮
@@ -893,7 +970,7 @@ DESCRIPTION:Liga Premier de Irlanda\nEstadio: Richmond Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irelandprem-20261030-st-patrick-s-athletic-bohemians@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20261030
 DTEND;VALUE=DATE:20261031
 SUMMARY:St Patrick's Athletic 2-3 Bohemians

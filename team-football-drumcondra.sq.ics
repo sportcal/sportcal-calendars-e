@@ -4,11 +4,11 @@ PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Drumcondra · Totes les competicions
-X-WR-CALDESC:Totes les competicions: Champions\, FAI Cup.
-X-SPORTCAL-COMBINED:champions,faicup
+X-WR-CALDESC:Totes les competicions: Champions\, FAI Cup\, Fairs Cup.
+X-SPORTCAL-COMBINED:champions,faicup,fairscup
 BEGIN:VEVENT
 UID:champions-19580917-atletico-madrid-drumcondra-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19580917
 DTEND;VALUE=DATE:19580918
 SUMMARY:DRUMCONDRA | Liga e Kampionëve | Raundi paraprak | ✈️ | Atlét
@@ -18,7 +18,7 @@ DESCRIPTION:Fillimi: 18:00 (Europe/Madrid) · Liga e Kampionëve e UEFA-s\n
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19580917-atletico-madrid-drumcondra@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:19580917T170000Z
 DTEND:19580917T184500Z
 SUMMARY:Atlético de Madrid 8-0 Drumcondra
@@ -27,7 +27,7 @@ LOCATION:Estadio Metropolitano de Madrid\, Madrid
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19581001-drumcondra-atletico-madrid-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19581001
 DTEND;VALUE=DATE:19581002
 SUMMARY:DRUMCONDRA | Liga e Kampionëve | Raundi paraprak | 🏟️ | Atlé
@@ -37,7 +37,7 @@ DESCRIPTION:Fillimi: 18:45 (Europe/Madrid) · Liga e Kampionëve e UEFA-s\n
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19581001-drumcondra-atletico-madrid@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:19581001T174500Z
 DTEND:19581001T193000Z
 SUMMARY:Drumcondra 1-5 Atlético de Madrid
@@ -46,7 +46,7 @@ LOCATION:Dalymount Park\, Dublin
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19610823-1-fc-nurnberg-drumcondra-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19610823
 DTEND;VALUE=DATE:19610824
 SUMMARY:DRUMCONDRA | Liga e Kampionëve | Raundi paraprak | ✈️ | 1. FC 
@@ -56,7 +56,7 @@ DESCRIPTION:Fillimi: 18:30 (Europe/Madrid) · Liga e Kampionëve e UEFA-s\n
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19610823-1-fc-nurnberg-drumcondra@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:19610823T173000Z
 DTEND:19610823T191500Z
 SUMMARY:1. FC Nürnberg 5-0 Drumcondra
@@ -65,7 +65,7 @@ LOCATION:Städtisches Stadion\, Nuremberg
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19610913-drumcondra-1-fc-nurnberg-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19610913
 DTEND;VALUE=DATE:19610914
 SUMMARY:DRUMCONDRA | Liga e Kampionëve | Raundi paraprak | 🏟️ | 1. FC
@@ -75,7 +75,7 @@ DESCRIPTION:Fillimi: 21:45 (Europe/Madrid) · Liga e Kampionëve e UEFA-s\n
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19610913-drumcondra-1-fc-nurnberg@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:19610913T204500Z
 DTEND:19610913T223000Z
 SUMMARY:Drumcondra 1-4 1. FC Nürnberg
@@ -83,8 +83,78 @@ DESCRIPTION:Liga e Kampionëve e UEFA-s
 LOCATION:Tolka Park\, Dublin
 END:VEVENT
 BEGIN:VEVENT
+UID:fairscup-19621003-drumcondra-odense-xi-dia@sportcal
+DTSTAMP:20261217T033159Z
+DTSTART;VALUE=DATE:19621003
+DTEND;VALUE=DATE:19621004
+SUMMARY:DRUMCONDRA | Fairs Cup | Raundi i parë | 🏟️ | Odense XI
+DESCRIPTION:Inter-Cities Fairs Cup\nStadiumi: Tolka Park\, Dublin
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19621003-drumcondra-odense-xi@sportcal
+DTSTAMP:20261217T033159Z
+DTSTART;VALUE=DATE:19621003
+DTEND;VALUE=DATE:19621004
+SUMMARY:Drumcondra 4-1 Odense XI
+DESCRIPTION:Inter-Cities Fairs Cup
+LOCATION:Tolka Park\, Dublin
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19621017-odense-xi-drumcondra-dia@sportcal
+DTSTAMP:20261217T033159Z
+DTSTART;VALUE=DATE:19621017
+DTEND;VALUE=DATE:19621018
+SUMMARY:DRUMCONDRA | Fairs Cup | Raundi i parë | ✈️ | Odense XI
+DESCRIPTION:Inter-Cities Fairs Cup\nStadiumi: Odense Stadium\, Odense
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19621017-odense-xi-drumcondra@sportcal
+DTSTAMP:20261217T033159Z
+DTSTART;VALUE=DATE:19621017
+DTEND;VALUE=DATE:19621018
+SUMMARY:Odense XI 4-2 Drumcondra
+DESCRIPTION:Inter-Cities Fairs Cup
+LOCATION:Odense Stadium\, Odense
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19621204-bayern-munich-drumcondra-dia@sportcal
+DTSTAMP:20261217T033159Z
+DTSTART;VALUE=DATE:19621204
+DTEND;VALUE=DATE:19621205
+SUMMARY:DRUMCONDRA | Fairs Cup | Raundi i dytë | ✈️ | Bayern Munich 
+ 🇩🇪
+DESCRIPTION:Inter-Cities Fairs Cup\nStadiumi: Grünwalder Stadion\, Munich
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19621204-bayern-munich-drumcondra@sportcal
+DTSTAMP:20261217T033159Z
+DTSTART;VALUE=DATE:19621204
+DTEND;VALUE=DATE:19621205
+SUMMARY:Bayern Munich 6-0 Drumcondra
+DESCRIPTION:Inter-Cities Fairs Cup
+LOCATION:Grünwalder Stadion\, Munich
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19621212-drumcondra-bayern-munich-dia@sportcal
+DTSTAMP:20261217T033159Z
+DTSTART;VALUE=DATE:19621212
+DTEND;VALUE=DATE:19621213
+SUMMARY:DRUMCONDRA | Fairs Cup | Raundi i dytë | 🏟️ | Bayern Munich 
+ 🇩🇪
+DESCRIPTION:Inter-Cities Fairs Cup\nStadiumi: Tolka Park\, Dublin
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19621212-drumcondra-bayern-munich@sportcal
+DTSTAMP:20261217T033159Z
+DTSTART;VALUE=DATE:19621212
+DTEND;VALUE=DATE:19621213
+SUMMARY:Drumcondra 1-0 Bayern Munich
+DESCRIPTION:Inter-Cities Fairs Cup
+LOCATION:Tolka Park\, Dublin
+END:VEVENT
+BEGIN:VEVENT
 UID:champions-19650915-drumcondra-vorwarts-berlin-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19650915
 DTEND;VALUE=DATE:19650916
 SUMMARY:DRUMCONDRA | Liga e Kampionëve | Raundi paraprak | 🏟️ | Vorw
@@ -93,7 +163,7 @@ DESCRIPTION:Liga e Kampionëve e UEFA-s\nStadiumi: Tolka Park\, Dublin
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19650915-drumcondra-vorwarts-berlin@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19650915
 DTEND;VALUE=DATE:19650916
 SUMMARY:Drumcondra 1-0 Vorwärts Berlin
@@ -102,7 +172,7 @@ LOCATION:Tolka Park\, Dublin
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19650922-vorwarts-berlin-drumcondra-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19650922
 DTEND;VALUE=DATE:19650923
 SUMMARY:DRUMCONDRA | Liga e Kampionëve | Raundi paraprak | ✈️ | Vorwä
@@ -112,7 +182,7 @@ DESCRIPTION:Liga e Kampionëve e UEFA-s\nStadiumi: Friedrich-Ludwig-Jahn-Sp
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19650922-vorwarts-berlin-drumcondra@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19650922
 DTEND;VALUE=DATE:19650923
 SUMMARY:Vorwärts Berlin 3-0 Drumcondra
@@ -120,8 +190,44 @@ DESCRIPTION:Liga e Kampionëve e UEFA-s
 LOCATION:Friedrich-Ludwig-Jahn-Sportpark\, Berlin
 END:VEVENT
 BEGIN:VEVENT
+UID:fairscup-19660921-drumcondra-eintracht-frankfurt-dia@sportcal
+DTSTAMP:20261217T033159Z
+DTSTART;VALUE=DATE:19660921
+DTEND;VALUE=DATE:19660922
+SUMMARY:DRUMCONDRA | Fairs Cup | Raundi i parë | 🏟️ | Eintracht Frank
+ furt 🇩🇪
+DESCRIPTION:Inter-Cities Fairs Cup\nStadiumi: Dalymount Park\, Dublin
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19660921-drumcondra-eintracht-frankfurt@sportcal
+DTSTAMP:20261217T033159Z
+DTSTART;VALUE=DATE:19660921
+DTEND;VALUE=DATE:19660922
+SUMMARY:Drumcondra 0-2 Eintracht Frankfurt
+DESCRIPTION:Inter-Cities Fairs Cup
+LOCATION:Dalymount Park\, Dublin
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19661005-eintracht-frankfurt-drumcondra-dia@sportcal
+DTSTAMP:20261217T033159Z
+DTSTART;VALUE=DATE:19661005
+DTEND;VALUE=DATE:19661006
+SUMMARY:DRUMCONDRA | Fairs Cup | Raundi i parë | ✈️ | Eintracht Frankf
+ urt 🇩🇪
+DESCRIPTION:Inter-Cities Fairs Cup\nStadiumi: Waldstadion\, Frankfurt
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19661005-eintracht-frankfurt-drumcondra@sportcal
+DTSTAMP:20261217T033159Z
+DTSTART;VALUE=DATE:19661005
+DTEND;VALUE=DATE:19661006
+SUMMARY:Eintracht Frankfurt 6-1 Drumcondra
+DESCRIPTION:Inter-Cities Fairs Cup
+LOCATION:Waldstadion\, Frankfurt
+END:VEVENT
+BEGIN:VEVENT
 UID:faicup-20110320-drumcondra-glebe-north-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20110320
 DTEND;VALUE=DATE:20110321
 SUMMARY:DRUMCONDRA | Kupa e Irlandë | Raundi i parë | 🏟️ | Glebe Nor
@@ -130,7 +236,7 @@ DESCRIPTION:Kupa e Irlandë\nStadiumi: Plunkett College VEC Ground
 END:VEVENT
 BEGIN:VEVENT
 UID:faicup-20110320-drumcondra-glebe-north@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20110320
 DTEND;VALUE=DATE:20110321
 SUMMARY:Drumcondra 1-1 Glebe North
@@ -139,7 +245,7 @@ LOCATION:Plunkett College VEC Ground
 END:VEVENT
 BEGIN:VEVENT
 UID:faicup-20110328-glebe-north-drumcondra-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20110328
 DTEND;VALUE=DATE:20110329
 SUMMARY:DRUMCONDRA | Kupa e Irlandë | Raundi i parë | ✈️ | Glebe Nort
@@ -148,7 +254,7 @@ DESCRIPTION:Kupa e Irlandë\nStadiumi: Market Green
 END:VEVENT
 BEGIN:VEVENT
 UID:faicup-20110328-glebe-north-drumcondra@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20110328
 DTEND;VALUE=DATE:20110329
 SUMMARY:Glebe North 2-0 Drumcondra
@@ -157,7 +263,7 @@ LOCATION:Market Green
 END:VEVENT
 BEGIN:VEVENT
 UID:faicup-20150425-belgrove-drumcondra-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20150425
 DTEND;VALUE=DATE:20150426
 SUMMARY:DRUMCONDRA | Kupa e Irlandë | Raundi i parë | ✈️ | Belgrove 
@@ -166,7 +272,7 @@ DESCRIPTION:Fillimi: 20:30 (Europe/Madrid) · Kupa e Irlandë
 END:VEVENT
 BEGIN:VEVENT
 UID:faicup-20150425-belgrove-drumcondra@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20150425T183000Z
 DTEND:20150425T201500Z
 SUMMARY:Belgrove 1-0 Drumcondra
@@ -174,7 +280,7 @@ DESCRIPTION:Kupa e Irlandë
 END:VEVENT
 BEGIN:VEVENT
 UID:faicup-20230408-kilbarrack-united-drumcondra-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20230408
 DTEND;VALUE=DATE:20230409
 SUMMARY:DRUMCONDRA | Kupa e Irlandë | Raundi paraprak | ✈️ | Kilbarrac
@@ -184,7 +290,7 @@ DESCRIPTION:Fillimi: 15:00 (Europe/Madrid) · Kupa e Irlandë\nStadiumi: Gr
 END:VEVENT
 BEGIN:VEVENT
 UID:faicup-20230408-kilbarrack-united-drumcondra@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20230408T130000Z
 DTEND:20230408T144500Z
 SUMMARY:Kilbarrack United 5-0 Drumcondra

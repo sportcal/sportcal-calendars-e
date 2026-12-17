@@ -4,12 +4,12 @@ PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:SK Slovan Bratislava · Totes les competicions
-X-WR-CALDESC:Totes les competicions: Champions\, Conference League\, Europa
-  League\, Niké liga.
-X-SPORTCAL-COMBINED:champions,conference,europa,nikeligask
+X-WR-CALDESC:Totes les competicions: Champions\, Conference League\, Cup Wi
+ nners' Cup\, Europa League\, Niké liga.
+X-SPORTCAL-COMBINED:champions,conference,cupwinnerscup,europa,nikeligask
 BEGIN:VEVENT
 UID:champions-19560912-sk-slovan-bratislava-legia-warszawa-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19560912
 DTEND;VALUE=DATE:19560913
 SUMMARY:SLOVAN | ჩემპიონთა ლიგა | წინას
@@ -20,7 +20,7 @@ DESCRIPTION:დაწყება: 20:00 (Europe/Madrid) · უეფას
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19560912-sk-slovan-bratislava-legia-warszawa@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:19560912T190000Z
 DTEND:19560912T204500Z
 SUMMARY:SK Slovan Bratislava 4-0 Legia Warszawa
@@ -29,7 +29,7 @@ LOCATION:Tehelné pole\, Bratislava
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19560919-legia-warszawa-sk-slovan-bratislava-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19560919
 DTEND;VALUE=DATE:19560920
 SUMMARY:SLOVAN | ჩემპიონთა ლიგა | წინას
@@ -40,7 +40,7 @@ DESCRIPTION:დაწყება: 20:00 (Europe/Madrid) · უეფას
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19560919-legia-warszawa-sk-slovan-bratislava@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:19560919T190000Z
 DTEND:19560919T204500Z
 SUMMARY:Legia Warszawa 2-0 SK Slovan Bratislava
@@ -49,7 +49,7 @@ LOCATION:Stadion Wojska Polskiego\, Warsaw
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19561024-sk-slovan-bratislava-grasshopper-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19561024
 DTEND;VALUE=DATE:19561025
 SUMMARY:SLOVAN | ჩემპიონთა ლიგა | Პირვე
@@ -60,7 +60,7 @@ DESCRIPTION:დაწყება: 20:00 (Europe/Madrid) · უეფას
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19561024-sk-slovan-bratislava-grasshopper@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:19561024T190000Z
 DTEND:19561024T204500Z
 SUMMARY:SK Slovan Bratislava 1-0 Grasshopper
@@ -69,7 +69,7 @@ LOCATION:Tehelné pole\, Bratislava
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19561212-grasshopper-sk-slovan-bratislava-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19561212
 DTEND;VALUE=DATE:19561213
 SUMMARY:SLOVAN | ჩემპიონთა ლიგა | Პირვე
@@ -80,7 +80,7 @@ DESCRIPTION:დაწყება: 20:00 (Europe/Madrid) · უეფას
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19561212-grasshopper-sk-slovan-bratislava@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:19561212T190000Z
 DTEND:19561212T204500Z
 SUMMARY:Grasshopper 2-0 SK Slovan Bratislava
@@ -88,8 +88,377 @@ DESCRIPTION:უეფას ჩემპიონთა ლიგა
 LOCATION:Grünwalder Stadion\, Munich
 END:VEVENT
 BEGIN:VEVENT
+UID:cupwinnerscup-19621114-lausanne-sports-sk-slovan-bratislava-dia@sportca
+ l
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19621114
+DTEND;VALUE=DATE:19621115
+SUMMARY:SLOVAN | Cup Winners' Cup | Პირველი რაუნდ
+ ი | ✈️ | Lausanne-Sports
+DESCRIPTION:European Cup Winners' Cup\nსტადიონი: Stade Olym
+ pique de la Pontaise\, Lausanne
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19621114-lausanne-sports-sk-slovan-bratislava@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19621114
+DTEND;VALUE=DATE:19621115
+SUMMARY:Lausanne-Sports 1-1 SK Slovan Bratislava
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Stade Olympique de la Pontaise\, Lausanne
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19621128-sk-slovan-bratislava-lausanne-sports-dia@sportca
+ l
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19621128
+DTEND;VALUE=DATE:19621129
+SUMMARY:SLOVAN | Cup Winners' Cup | Პირველი რაუნდ
+ ი | 🏟️ | Lausanne-Sports
+DESCRIPTION:European Cup Winners' Cup\nსტადიონი: Tehelné p
+ ole\, Bratislava
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19621128-sk-slovan-bratislava-lausanne-sports@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19621128
+DTEND;VALUE=DATE:19621129
+SUMMARY:SK Slovan Bratislava 1-0 Lausanne-Sports
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Tehelné pole\, Bratislava
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19630305-sk-slovan-bratislava-tottenham-hotspur-dia@sport
+ cal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19630305
+DTEND;VALUE=DATE:19630306
+SUMMARY:SLOVAN | Cup Winners' Cup | მეოთხედფინალე
+ ბი | 🏟️ | Tottenham Hotspur
+DESCRIPTION:European Cup Winners' Cup\nსტადიონი: Tehelné p
+ ole\, Bratislava
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19630305-sk-slovan-bratislava-tottenham-hotspur@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19630305
+DTEND;VALUE=DATE:19630306
+SUMMARY:SK Slovan Bratislava 2-0 Tottenham Hotspur
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Tehelné pole\, Bratislava
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19630314-tottenham-hotspur-sk-slovan-bratislava-dia@sport
+ cal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19630314
+DTEND;VALUE=DATE:19630315
+SUMMARY:SLOVAN | Cup Winners' Cup | მეოთხედფინალე
+ ბი | ✈️ | Tottenham Hotspur
+DESCRIPTION:European Cup Winners' Cup\nსტადიონი: White Hart
+  Lane\, Tottenham
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19630314-tottenham-hotspur-sk-slovan-bratislava@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19630314
+DTEND;VALUE=DATE:19630315
+SUMMARY:Tottenham Hotspur 6-0 SK Slovan Bratislava
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:White Hart Lane\, Tottenham
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19630915-hps-sk-slovan-bratislava-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19630915
+DTEND;VALUE=DATE:19630916
+SUMMARY:SLOVAN | Cup Winners' Cup | Პირველი რაუნდ
+ ი | ✈️ | HPS
+DESCRIPTION:European Cup Winners' Cup\nსტადიონი: Töölön 
+ Pallokenttä\, Helsinki
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19630915-hps-sk-slovan-bratislava@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19630915
+DTEND;VALUE=DATE:19630916
+SUMMARY:HPS 1-4 SK Slovan Bratislava
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Töölön Pallokenttä\, Helsinki
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19631019-sk-slovan-bratislava-hps-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19631019
+DTEND;VALUE=DATE:19631020
+SUMMARY:SLOVAN | Cup Winners' Cup | Პირველი რაუნდ
+ ი | 🏟️ | HPS
+DESCRIPTION:European Cup Winners' Cup\nსტადიონი: Tehelné p
+ ole\, Bratislava
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19631019-sk-slovan-bratislava-hps@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19631019
+DTEND;VALUE=DATE:19631020
+SUMMARY:SK Slovan Bratislava 8-1 HPS
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Tehelné pole\, Bratislava
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19631211-borough-united-sk-slovan-bratislava-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19631211
+DTEND;VALUE=DATE:19631212
+SUMMARY:SLOVAN | Cup Winners' Cup | Მეორე რაუნდი | 
+ ✈️ | Borough United
+DESCRIPTION:European Cup Winners' Cup\nსტადიონი: Racecourse
+  Ground\, Wrexham
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19631211-borough-united-sk-slovan-bratislava@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19631211
+DTEND;VALUE=DATE:19631212
+SUMMARY:Borough United 0-1 SK Slovan Bratislava
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Racecourse Ground\, Wrexham
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19631215-sk-slovan-bratislava-borough-united-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19631215
+DTEND;VALUE=DATE:19631216
+SUMMARY:SLOVAN | Cup Winners' Cup | Მეორე რაუნდი | 
+ 🏟️ | Borough United
+DESCRIPTION:European Cup Winners' Cup\nსტადიონი: Tehelné p
+ ole\, Bratislava
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19631215-sk-slovan-bratislava-borough-united@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19631215
+DTEND;VALUE=DATE:19631216
+SUMMARY:SK Slovan Bratislava 3-0 Borough United
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Tehelné pole\, Bratislava
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19640226-celtic-sk-slovan-bratislava-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19640226
+DTEND;VALUE=DATE:19640227
+SUMMARY:SLOVAN | Cup Winners' Cup | მეოთხედფინალე
+ ბი | ✈️ | Celtic 🇬🇧
+DESCRIPTION:European Cup Winners' Cup\nსტადიონი: Celtic Par
+ k\, Glasgow
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19640226-celtic-sk-slovan-bratislava@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19640226
+DTEND;VALUE=DATE:19640227
+SUMMARY:Celtic 1-0 SK Slovan Bratislava
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Celtic Park\, Glasgow
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19640304-sk-slovan-bratislava-celtic-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19640304
+DTEND;VALUE=DATE:19640305
+SUMMARY:SLOVAN | Cup Winners' Cup | მეოთხედფინალე
+ ბი | 🏟️ | Celtic 🇬🇧
+DESCRIPTION:European Cup Winners' Cup\nსტადიონი: Tehelné p
+ ole\, Bratislava
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19640304-sk-slovan-bratislava-celtic@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19640304
+DTEND;VALUE=DATE:19640305
+SUMMARY:SK Slovan Bratislava 0-1 Celtic
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Tehelné pole\, Bratislava
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19680918-sk-slovan-bratislava-bor-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19680918
+DTEND;VALUE=DATE:19680919
+SUMMARY:SLOVAN | Cup Winners' Cup | Პირველი რაუნდ
+ ი | 🏟️ | Bor
+DESCRIPTION:European Cup Winners' Cup\nსტადიონი: Tehelné p
+ ole\, Bratislava
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19680918-sk-slovan-bratislava-bor@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19680918
+DTEND;VALUE=DATE:19680919
+SUMMARY:SK Slovan Bratislava 3-0 Bor
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Tehelné pole\, Bratislava
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19681002-bor-sk-slovan-bratislava-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19681002
+DTEND;VALUE=DATE:19681003
+SUMMARY:SLOVAN | Cup Winners' Cup | Პირველი რაუნდ
+ ი | ✈️ | Bor
+DESCRIPTION:European Cup Winners' Cup\nსტადიონი: FK Bor Sta
+ dium\, Bor
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19681002-bor-sk-slovan-bratislava@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19681002
+DTEND;VALUE=DATE:19681003
+SUMMARY:Bor 2-0 SK Slovan Bratislava
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:FK Bor Stadium\, Bor
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19681113-porto-sk-slovan-bratislava-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19681113
+DTEND;VALUE=DATE:19681114
+SUMMARY:SLOVAN | Cup Winners' Cup | Მეორე რაუნდი | 
+ ✈️ | Porto
+DESCRIPTION:European Cup Winners' Cup\nსტადიონი: Estádio d
+ as Antas\, Porto
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19681113-porto-sk-slovan-bratislava@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19681113
+DTEND;VALUE=DATE:19681114
+SUMMARY:Porto 1-0 SK Slovan Bratislava
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Estádio das Antas\, Porto
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19681127-sk-slovan-bratislava-porto-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19681127
+DTEND;VALUE=DATE:19681128
+SUMMARY:SLOVAN | Cup Winners' Cup | Მეორე რაუნდი | 
+ 🏟️ | Porto
+DESCRIPTION:European Cup Winners' Cup\nსტადიონი: Tehelné p
+ ole\, Bratislava
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19681127-sk-slovan-bratislava-porto@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19681127
+DTEND;VALUE=DATE:19681128
+SUMMARY:SK Slovan Bratislava 4-0 Porto
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Tehelné pole\, Bratislava
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19690219-torino-sk-slovan-bratislava-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19690219
+DTEND;VALUE=DATE:19690220
+SUMMARY:SLOVAN | Cup Winners' Cup | მეოთხედფინალე
+ ბი | ✈️ | Torino
+DESCRIPTION:European Cup Winners' Cup\nსტადიონი: Stadio Com
+ unale\, Turin
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19690219-torino-sk-slovan-bratislava@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19690219
+DTEND;VALUE=DATE:19690220
+SUMMARY:Torino 0-1 SK Slovan Bratislava
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Stadio Comunale\, Turin
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19690305-sk-slovan-bratislava-torino-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19690305
+DTEND;VALUE=DATE:19690306
+SUMMARY:SLOVAN | Cup Winners' Cup | მეოთხედფინალე
+ ბი | 🏟️ | Torino
+DESCRIPTION:European Cup Winners' Cup\nსტადიონი: Tehelné p
+ ole\, Bratislava
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19690305-sk-slovan-bratislava-torino@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19690305
+DTEND;VALUE=DATE:19690306
+SUMMARY:SK Slovan Bratislava 2-1 Torino
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Tehelné pole\, Bratislava
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19690409-dunfermline-athletic-sk-slovan-bratislava-dia@sp
+ ortcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19690409
+DTEND;VALUE=DATE:19690410
+SUMMARY:SLOVAN | Cup Winners' Cup | ნახევარფინალე
+ ბი | ✈️ | Dunfermline Athletic
+DESCRIPTION:European Cup Winners' Cup\nსტადიონი: East End P
+ ark\, Dunfermline
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19690409-dunfermline-athletic-sk-slovan-bratislava@sportc
+ al
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19690409
+DTEND;VALUE=DATE:19690410
+SUMMARY:Dunfermline Athletic 1-1 SK Slovan Bratislava
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:East End Park\, Dunfermline
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19690423-sk-slovan-bratislava-dunfermline-athletic-dia@sp
+ ortcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19690423
+DTEND;VALUE=DATE:19690424
+SUMMARY:SLOVAN | Cup Winners' Cup | ნახევარფინალე
+ ბი | 🏟️ | Dunfermline Athletic
+DESCRIPTION:European Cup Winners' Cup\nსტადიონი: Tehelné p
+ ole\, Bratislava
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19690423-sk-slovan-bratislava-dunfermline-athletic@sportc
+ al
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19690423
+DTEND;VALUE=DATE:19690424
+SUMMARY:SK Slovan Bratislava 1-0 Dunfermline Athletic
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Tehelné pole\, Bratislava
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19690521-fc-barcelona-sk-slovan-bratislava-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19690521
+DTEND;VALUE=DATE:19690522
+SUMMARY:SLOVAN | Cup Winners' Cup | ფინალი | ✈️ | FC Barcel
+ ona 🇪🇸
+DESCRIPTION:დაწყება: 18:00 (Europe/Madrid) · European Cup Wi
+ nners' Cup\nსტადიონი: St. Jakob Stadium\, Basel
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19690521-fc-barcelona-sk-slovan-bratislava@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART:19690521T170000Z
+DTEND:19690521T184500Z
+SUMMARY:FC Barcelona 2-3 SK Slovan Bratislava
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:St. Jakob Stadium\, Basel
+END:VEVENT
+BEGIN:VEVENT
 UID:champions-19700916-sk-slovan-bratislava-boldklubben-1903-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19700916
 DTEND;VALUE=DATE:19700917
 SUMMARY:SLOVAN | ჩემპიონთა ლიგა | Პირვე
@@ -99,7 +468,7 @@ DESCRIPTION:უეფას ჩემპიონთა ლიგა\nს
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19700916-sk-slovan-bratislava-boldklubben-1903@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19700916
 DTEND;VALUE=DATE:19700917
 SUMMARY:SK Slovan Bratislava 2-1 Boldklubben 1903
@@ -108,7 +477,7 @@ LOCATION:Tehelné Pole\, Bratislava
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19700930-boldklubben-1903-sk-slovan-bratislava-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19700930
 DTEND;VALUE=DATE:19701001
 SUMMARY:SLOVAN | ჩემპიონთა ლიგა | Პირვე
@@ -118,7 +487,7 @@ DESCRIPTION:უეფას ჩემპიონთა ლიგა\nს
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19700930-boldklubben-1903-sk-slovan-bratislava@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19700930
 DTEND;VALUE=DATE:19701001
 SUMMARY:Boldklubben 1903 2-2 SK Slovan Bratislava
@@ -127,7 +496,7 @@ LOCATION:Idrætsparken\, København
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19701021-panathinaikos-sk-slovan-bratislava-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19701021
 DTEND;VALUE=DATE:19701022
 SUMMARY:SLOVAN | ჩემპიონთა ლიგა | Მეორე
@@ -137,7 +506,7 @@ DESCRIPTION:უეფას ჩემპიონთა ლიგა\nს
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19701021-panathinaikos-sk-slovan-bratislava@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19701021
 DTEND;VALUE=DATE:19701022
 SUMMARY:Panathinaikos 3-0 SK Slovan Bratislava
@@ -146,7 +515,7 @@ LOCATION:Leoforos Alexandras Stadium\, Athens
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19701104-sk-slovan-bratislava-panathinaikos-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19701104
 DTEND;VALUE=DATE:19701105
 SUMMARY:SLOVAN | ჩემპიონთა ლიგა | Მეორე
@@ -156,7 +525,7 @@ DESCRIPTION:უეფას ჩემპიონთა ლიგა\nს
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19701104-sk-slovan-bratislava-panathinaikos@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19701104
 DTEND;VALUE=DATE:19701105
 SUMMARY:SK Slovan Bratislava 2-1 Panathinaikos
@@ -165,7 +534,7 @@ LOCATION:Tehelné Pole\, Bratislava
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19740918-sk-slovan-bratislava-rsc-anderlecht-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19740918
 DTEND;VALUE=DATE:19740919
 SUMMARY:SLOVAN | ჩემპიონთა ლიგა | Პირვე
@@ -175,7 +544,7 @@ DESCRIPTION:უეფას ჩემპიონთა ლიგა\nს
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19740918-sk-slovan-bratislava-rsc-anderlecht@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19740918
 DTEND;VALUE=DATE:19740919
 SUMMARY:SK Slovan Bratislava 4-2 RSC Anderlecht
@@ -184,7 +553,7 @@ LOCATION:Tehelné pole\, Bratislava
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19741002-rsc-anderlecht-sk-slovan-bratislava-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19741002
 DTEND;VALUE=DATE:19741003
 SUMMARY:SLOVAN | ჩემპიონთა ლიგა | Პირვე
@@ -194,7 +563,7 @@ DESCRIPTION:უეფას ჩემპიონთა ლიგა\nს
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19741002-rsc-anderlecht-sk-slovan-bratislava@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19741002
 DTEND;VALUE=DATE:19741003
 SUMMARY:RSC Anderlecht 3-1 SK Slovan Bratislava
@@ -203,7 +572,7 @@ LOCATION:Stade Émile Versé\, Anderlecht
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19750917-sk-slovan-bratislava-derby-county-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19750917
 DTEND;VALUE=DATE:19750918
 SUMMARY:SLOVAN | ჩემპიონთა ლიგა | Პირვე
@@ -213,7 +582,7 @@ DESCRIPTION:უეფას ჩემპიონთა ლიგა\nს
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19750917-sk-slovan-bratislava-derby-county@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19750917
 DTEND;VALUE=DATE:19750918
 SUMMARY:SK Slovan Bratislava 1-0 Derby County
@@ -222,7 +591,7 @@ LOCATION:Tehelné pole\, Bratislava
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19751001-derby-county-sk-slovan-bratislava-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19751001
 DTEND;VALUE=DATE:19751002
 SUMMARY:SLOVAN | ჩემპიონთა ლიგა | Პირვე
@@ -232,7 +601,7 @@ DESCRIPTION:უეფას ჩემპიონთა ლიგა\nს
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19751001-derby-county-sk-slovan-bratislava@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19751001
 DTEND;VALUE=DATE:19751002
 SUMMARY:Derby County 3-0 SK Slovan Bratislava
@@ -240,8 +609,84 @@ DESCRIPTION:უეფას ჩემპიონთა ლიგა
 LOCATION:Baseball Ground\, Derby
 END:VEVENT
 BEGIN:VEVENT
+UID:cupwinnerscup-19820915-inter-sk-slovan-bratislava-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19820915
+DTEND;VALUE=DATE:19820916
+SUMMARY:SLOVAN | Cup Winners' Cup | Პირველი რაუნდ
+ ი | ✈️ | Inter 🇮🇹
+DESCRIPTION:European Cup Winners' Cup\nსტადიონი: San Siro\,
+  Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19820915-inter-sk-slovan-bratislava@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19820915
+DTEND;VALUE=DATE:19820916
+SUMMARY:Inter 2-0 SK Slovan Bratislava
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:San Siro\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19820929-sk-slovan-bratislava-inter-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19820929
+DTEND;VALUE=DATE:19820930
+SUMMARY:SLOVAN | Cup Winners' Cup | Პირველი რაუნდ
+ ი | 🏟️ | Inter 🇮🇹
+DESCRIPTION:European Cup Winners' Cup\nსტადიონი: Tehelné p
+ ole\, Bratislava
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19820929-sk-slovan-bratislava-inter@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19820929
+DTEND;VALUE=DATE:19820930
+SUMMARY:SK Slovan Bratislava 2-1 Inter
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Tehelné pole\, Bratislava
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19890912-sk-slovan-bratislava-grasshopper-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19890912
+DTEND;VALUE=DATE:19890913
+SUMMARY:SLOVAN | Cup Winners' Cup | Პირველი რაუნდ
+ ი | 🏟️ | Grasshopper
+DESCRIPTION:European Cup Winners' Cup\nსტადიონი: Tehelné p
+ ole\, Bratislava
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19890912-sk-slovan-bratislava-grasshopper@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19890912
+DTEND;VALUE=DATE:19890913
+SUMMARY:SK Slovan Bratislava 3-0 Grasshopper
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Tehelné pole\, Bratislava
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19890926-grasshopper-sk-slovan-bratislava-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19890926
+DTEND;VALUE=DATE:19890927
+SUMMARY:SLOVAN | Cup Winners' Cup | Პირველი რაუნდ
+ ი | ✈️ | Grasshopper
+DESCRIPTION:European Cup Winners' Cup\nსტადიონი: Hardturm\,
+  Zürich
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19890926-grasshopper-sk-slovan-bratislava@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19890926
+DTEND;VALUE=DATE:19890927
+SUMMARY:Grasshopper 4-0 SK Slovan Bratislava
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Hardturm\, Zürich
+END:VEVENT
+BEGIN:VEVENT
 UID:champions-19920916-sk-slovan-bratislava-ferencvarosi-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19920916
 DTEND;VALUE=DATE:19920917
 SUMMARY:SLOVAN | ჩემპიონთა ლიგა | Პირვე
@@ -252,7 +697,7 @@ DESCRIPTION:დაწყება: 17:00 (Europe/Madrid) · უეფას
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19920916-sk-slovan-bratislava-ferencvarosi@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:19920916T150000Z
 DTEND:19920916T164500Z
 SUMMARY:SK Slovan Bratislava 4-1 Ferencvarosi
@@ -261,7 +706,7 @@ LOCATION:Tehelné pole\, Bratislava
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19920930-ferencvarosi-sk-slovan-bratislava-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19920930
 DTEND;VALUE=DATE:19921001
 SUMMARY:SLOVAN | ჩემპიონთა ლიგა | Პირვე
@@ -272,7 +717,7 @@ DESCRIPTION:დაწყება: 18:00 (Europe/Madrid) · უეფას
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19920930-ferencvarosi-sk-slovan-bratislava@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:19920930T170000Z
 DTEND:19920930T184500Z
 SUMMARY:Ferencvarosi 0-0 SK Slovan Bratislava
@@ -281,7 +726,7 @@ LOCATION:Üllői úti Stadion\, Budapest
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19921021-sk-slovan-bratislava-ac-milan-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19921021
 DTEND;VALUE=DATE:19921022
 SUMMARY:SLOVAN | ჩემპიონთა ლიგა | Მეორე
@@ -292,7 +737,7 @@ DESCRIPTION:დაწყება: 19:15 (Europe/Madrid) · უეფას
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19921021-sk-slovan-bratislava-ac-milan@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:19921021T181500Z
 DTEND:19921021T200000Z
 SUMMARY:SK Slovan Bratislava 0-1 AC Milan
@@ -301,7 +746,7 @@ LOCATION:Tehelné pole\, Bratislava
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19921104-ac-milan-sk-slovan-bratislava-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19921104
 DTEND;VALUE=DATE:19921105
 SUMMARY:SLOVAN | ჩემპიონთა ლიგა | Მეორე
@@ -312,7 +757,7 @@ DESCRIPTION:დაწყება: 20:30 (Europe/Madrid) · უეფას
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19921104-ac-milan-sk-slovan-bratislava@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:19921104T193000Z
 DTEND:19921104T211500Z
 SUMMARY:AC Milan 4-0 SK Slovan Bratislava
@@ -320,8 +765,87 @@ DESCRIPTION:უეფას ჩემპიონთა ლიგა
 LOCATION:San Siro\, Milan
 END:VEVENT
 BEGIN:VEVENT
+UID:cupwinnerscup-19970814-pfc-levski-sofia-sk-slovan-bratislava-dia@sportc
+ al
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19970814
+DTEND;VALUE=DATE:19970815
+SUMMARY:SLOVAN | Cup Winners' Cup | საკვალიფიკაცი
+ ო რაუნდი | ✈️ | PFC Levski Sofia 🇧🇬
+DESCRIPTION:დაწყება: 18:00 (Europe/Madrid) · European Cup Wi
+ nners' Cup\nსტადიონი: Vasil Levski National Stadium\, Sofi
+ a
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19970814-pfc-levski-sofia-sk-slovan-bratislava@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART:19970814T160000Z
+DTEND:19970814T174500Z
+SUMMARY:PFC Levski Sofia 1-1 SK Slovan Bratislava
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Vasil Levski National Stadium\, Sofia
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19970828-sk-slovan-bratislava-pfc-levski-sofia-dia@sportc
+ al
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19970828
+DTEND;VALUE=DATE:19970829
+SUMMARY:SLOVAN | Cup Winners' Cup | საკვალიფიკაცი
+ ო რაუნდი | 🏟️ | PFC Levski Sofia 🇧🇬
+DESCRIPTION:დაწყება: 18:00 (Europe/Madrid) · European Cup Wi
+ nners' Cup\nსტადიონი: Tehelné pole\, Bratislava
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19970828-sk-slovan-bratislava-pfc-levski-sofia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART:19970828T160000Z
+DTEND:19970828T174500Z
+SUMMARY:SK Slovan Bratislava 2-1 PFC Levski Sofia
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Tehelné pole\, Bratislava
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19970918-chelsea-sk-slovan-bratislava-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19970918
+DTEND;VALUE=DATE:19970919
+SUMMARY:SLOVAN | Cup Winners' Cup | Პირველი რაუნდ
+ ი | ✈️ | Chelsea
+DESCRIPTION:დაწყება: 19:45 (Europe/Madrid) · European Cup Wi
+ nners' Cup\nსტადიონი: Stamford Bridge\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19970918-chelsea-sk-slovan-bratislava@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART:19970918T174500Z
+DTEND:19970918T193000Z
+SUMMARY:Chelsea 2-0 SK Slovan Bratislava
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Stamford Bridge\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19971002-sk-slovan-bratislava-chelsea-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19971002
+DTEND;VALUE=DATE:19971003
+SUMMARY:SLOVAN | Cup Winners' Cup | Პირველი რაუნდ
+ ი | 🏟️ | Chelsea
+DESCRIPTION:დაწყება: 20:35 (Europe/Madrid) · European Cup Wi
+ nners' Cup\nსტადიონი: Tehelné pole\, Bratislava
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19971002-sk-slovan-bratislava-chelsea@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART:19971002T183500Z
+DTEND:19971002T202000Z
+SUMMARY:SK Slovan Bratislava 0-2 Chelsea
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Tehelné pole\, Bratislava
+END:VEVENT
+BEGIN:VEVENT
 UID:europa-20110915-sk-slovan-bratislava-athletic-bilbao-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20110915
 DTEND;VALUE=DATE:20110916
 SUMMARY:SLOVAN | ევროპა ლიგა | ტ1 | 🏟️ | Athleti
@@ -332,7 +856,7 @@ DESCRIPTION:დაწყება: 19:00 (Europe/Madrid) · უეფას
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20110915-sk-slovan-bratislava-athletic-bilbao@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20110915T170000Z
 DTEND:20110915T184500Z
 SUMMARY:SK Slovan Bratislava 1-2 Athletic Club
@@ -341,7 +865,7 @@ LOCATION:Štadión Pasienky\, Bratislava
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20110929-rb-salzburg-sk-slovan-bratislava-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20110929
 DTEND;VALUE=DATE:20110930
 SUMMARY:SLOVAN | ევროპა ლიგა | ტ2 | ✈️ | RB Salzb
@@ -352,7 +876,7 @@ DESCRIPTION:დაწყება: 21:05 (Europe/Madrid) · უეფას
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20110929-rb-salzburg-sk-slovan-bratislava@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20110929T190500Z
 DTEND:20110929T205000Z
 SUMMARY:RB Salzburg 3-0 SK Slovan Bratislava
@@ -361,7 +885,7 @@ LOCATION:Red Bull Arena\, Wals-Siezenheim
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20111020-sk-slovan-bratislava-paris-saint-germain-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20111020
 DTEND;VALUE=DATE:20111021
 SUMMARY:SLOVAN | ევროპა ლიგა | ტ3 | 🏟️ | Paris S
@@ -372,7 +896,7 @@ DESCRIPTION:დაწყება: 21:05 (Europe/Madrid) · უეფას
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20111020-sk-slovan-bratislava-paris-saint-germain@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20111020T190500Z
 DTEND:20111020T205000Z
 SUMMARY:SK Slovan Bratislava 0-0 Paris Saint-Germain
@@ -381,7 +905,7 @@ LOCATION:Štadión Pasienky\, Bratislava
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20111103-paris-saint-germain-sk-slovan-bratislava-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20111103
 DTEND;VALUE=DATE:20111104
 SUMMARY:SLOVAN | ევროპა ლიგა | ტ4 | ✈️ | Paris Sa
@@ -392,7 +916,7 @@ DESCRIPTION:დაწყება: 19:00 (Europe/Madrid) · უეფას
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20111103-paris-saint-germain-sk-slovan-bratislava@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20111103T180000Z
 DTEND:20111103T194500Z
 SUMMARY:Paris Saint-Germain 1-0 SK Slovan Bratislava
@@ -401,7 +925,7 @@ LOCATION:Parc des Princes\, Paris
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20111201-athletic-bilbao-sk-slovan-bratislava-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20111201
 DTEND;VALUE=DATE:20111202
 SUMMARY:SLOVAN | ევროპა ლიგა | ტ5 | ✈️ | Athletic
@@ -412,7 +936,7 @@ DESCRIPTION:დაწყება: 21:05 (Europe/Madrid) · უეფას
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20111201-athletic-bilbao-sk-slovan-bratislava@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20111201T200500Z
 DTEND:20111201T215000Z
 SUMMARY:Athletic Club 2-1 SK Slovan Bratislava
@@ -421,7 +945,7 @@ LOCATION:San Mamés Stadium\, Bilbao
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20111214-sk-slovan-bratislava-rb-salzburg-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20111214
 DTEND;VALUE=DATE:20111215
 SUMMARY:SLOVAN | ევროპა ლიგა | ტ6 | 🏟️ | RB Salz
@@ -432,7 +956,7 @@ DESCRIPTION:დაწყება: 19:00 (Europe/Madrid) · უეფას
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20111214-sk-slovan-bratislava-rb-salzburg@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20111214T180000Z
 DTEND:20111214T194500Z
 SUMMARY:SK Slovan Bratislava 2-3 RB Salzburg
@@ -441,7 +965,7 @@ LOCATION:Štadión Pasienky\, Bratislava
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20140918-young-boys-sk-slovan-bratislava-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20140918
 DTEND;VALUE=DATE:20140919
 SUMMARY:SLOVAN | ევროპა ლიგა | ტ1 | ✈️ | Young Bo
@@ -452,7 +976,7 @@ DESCRIPTION:დაწყება: 21:05 (Europe/Madrid) · უეფას
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20140918-young-boys-sk-slovan-bratislava@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20140918T190500Z
 DTEND:20140918T205000Z
 SUMMARY:Young Boys 5-0 SK Slovan Bratislava
@@ -461,7 +985,7 @@ LOCATION:Stade de Suisse\, Bern
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20141002-sk-slovan-bratislava-napoli-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20141002
 DTEND;VALUE=DATE:20141003
 SUMMARY:SLOVAN | ევროპა ლიგა | ტ2 | 🏟️ | Napoli 
@@ -472,7 +996,7 @@ DESCRIPTION:დაწყება: 19:00 (Europe/Madrid) · უეფას
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20141002-sk-slovan-bratislava-napoli@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20141002T170000Z
 DTEND:20141002T184500Z
 SUMMARY:SK Slovan Bratislava 0-2 Napoli
@@ -481,7 +1005,7 @@ LOCATION:Štadión Pasienky\, Bratislava
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20141023-sk-slovan-bratislava-sparta-praag-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20141023
 DTEND;VALUE=DATE:20141024
 SUMMARY:SLOVAN | ევროპა ლიგა | ტ3 | 🏟️ | Sparta 
@@ -492,7 +1016,7 @@ DESCRIPTION:დაწყება: 19:00 (Europe/Madrid) · უეფას
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20141023-sk-slovan-bratislava-sparta-praag@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20141023T170000Z
 DTEND:20141023T184500Z
 SUMMARY:SK Slovan Bratislava 0-3 Sparta Praag
@@ -501,7 +1025,7 @@ LOCATION:Štadión Pasienky\, Bratislava
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20141106-sparta-praag-sk-slovan-bratislava-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20141106
 DTEND;VALUE=DATE:20141107
 SUMMARY:SLOVAN | ევროპა ლიგა | ტ4 | ✈️ | Sparta P
@@ -512,7 +1036,7 @@ DESCRIPTION:დაწყება: 21:05 (Europe/Madrid) · უეფას
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20141106-sparta-praag-sk-slovan-bratislava@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20141106T200500Z
 DTEND:20141106T215000Z
 SUMMARY:Sparta Praag 4-0 SK Slovan Bratislava
@@ -521,7 +1045,7 @@ LOCATION:Generali Arena\, Prague
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20141127-sk-slovan-bratislava-young-boys-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20141127
 DTEND;VALUE=DATE:20141128
 SUMMARY:SLOVAN | ევროპა ლიგა | ტ5 | 🏟️ | Young B
@@ -532,7 +1056,7 @@ DESCRIPTION:დაწყება: 19:00 (Europe/Madrid) · უეფას
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20141127-sk-slovan-bratislava-young-boys@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20141127T180000Z
 DTEND:20141127T194500Z
 SUMMARY:SK Slovan Bratislava 1-3 Young Boys
@@ -541,7 +1065,7 @@ LOCATION:Štadión Pasienky\, Bratislava
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20141211-napoli-sk-slovan-bratislava-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20141211
 DTEND;VALUE=DATE:20141212
 SUMMARY:SLOVAN | ევროპა ლიგა | ტ6 | ✈️ | Napoli 
@@ -552,7 +1076,7 @@ DESCRIPTION:დაწყება: 21:05 (Europe/Madrid) · უეფას
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20141211-napoli-sk-slovan-bratislava@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20141211T200500Z
 DTEND:20141211T215000Z
 SUMMARY:Napoli 3-0 SK Slovan Bratislava
@@ -561,7 +1085,7 @@ LOCATION:Stadio San Paolo\, Naples
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20190919-sk-slovan-bratislava-besiktas-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20190919
 DTEND;VALUE=DATE:20190920
 SUMMARY:SLOVAN | ევროპა ლიგა | ტ1 | 🏟️ | Beşikt
@@ -572,7 +1096,7 @@ DESCRIPTION:დაწყება: 21:00 (Europe/Madrid) · უეფას
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20190919-sk-slovan-bratislava-besiktas@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20190919T190000Z
 DTEND:20190919T204500Z
 SUMMARY:SK Slovan Bratislava 4-2 Beşiktaş
@@ -581,7 +1105,7 @@ LOCATION:Tehelné pole\, Bratislava
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20191003-sporting-braga-sk-slovan-bratislava-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20191003
 DTEND;VALUE=DATE:20191004
 SUMMARY:SLOVAN | ევროპა ლიგა | ტ2 | ✈️ | Sporting
@@ -592,7 +1116,7 @@ DESCRIPTION:დაწყება: 19:55 (Europe/Madrid) · უეფას
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20191003-sporting-braga-sk-slovan-bratislava@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20191003T175500Z
 DTEND:20191003T194000Z
 SUMMARY:Sporting Braga 2-2 SK Slovan Bratislava
@@ -602,7 +1126,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:europa-20191024-sk-slovan-bratislava-wolverhampton-wanderers-dia@sportc
  al
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20191024
 DTEND;VALUE=DATE:20191025
 SUMMARY:SLOVAN | ევროპა ლიგა | ტ3 | 🏟️ | Wolverh
@@ -613,7 +1137,7 @@ DESCRIPTION:დაწყება: 18:55 (Europe/Madrid) · უეფას
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20191024-sk-slovan-bratislava-wolverhampton-wanderers@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20191024T165500Z
 DTEND:20191024T184000Z
 SUMMARY:SK Slovan Bratislava 1-2 Wolverhampton Wanderers
@@ -623,7 +1147,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:europa-20191107-wolverhampton-wanderers-sk-slovan-bratislava-dia@sportc
  al
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20191107
 DTEND;VALUE=DATE:20191108
 SUMMARY:SLOVAN | ევროპა ლიგა | ტ4 | ✈️ | Wolverha
@@ -634,7 +1158,7 @@ DESCRIPTION:დაწყება: 22:00 (Europe/Madrid) · უეფას
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20191107-wolverhampton-wanderers-sk-slovan-bratislava@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20191107T210000Z
 DTEND:20191107T224500Z
 SUMMARY:Wolverhampton Wanderers 1-0 SK Slovan Bratislava
@@ -643,7 +1167,7 @@ LOCATION:Molineux Stadium\, Wolverhampton
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20191128-besiktas-sk-slovan-bratislava-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20191128
 DTEND;VALUE=DATE:20191129
 SUMMARY:SLOVAN | ევროპა ლიგა | ტ5 | ✈️ | Beşikta
@@ -654,7 +1178,7 @@ DESCRIPTION:დაწყება: 16:55 (Europe/Madrid) · უეფას
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20191128-besiktas-sk-slovan-bratislava@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20191128T155500Z
 DTEND:20191128T174000Z
 SUMMARY:Beşiktaş 2-1 SK Slovan Bratislava
@@ -663,7 +1187,7 @@ LOCATION:Vodafone Park\, Istanbul
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20191212-sk-slovan-bratislava-sporting-braga-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20191212
 DTEND;VALUE=DATE:20191213
 SUMMARY:SLOVAN | ევროპა ლიგა | ტ6 | 🏟️ | Sportin
@@ -674,7 +1198,7 @@ DESCRIPTION:დაწყება: 21:00 (Europe/Madrid) · უეფას
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20191212-sk-slovan-bratislava-sporting-braga@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20191212T200000Z
 DTEND:20191212T214500Z
 SUMMARY:SK Slovan Bratislava 2-4 Sporting Braga
@@ -683,7 +1207,7 @@ LOCATION:Tehelné pole\, Bratislava
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20210916-sk-slovan-bratislava-fc-kopenhagen-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20210916
 DTEND;VALUE=DATE:20210917
 SUMMARY:SLOVAN | კონფერენს ლიგა | ტ1 | 🏟️ 
@@ -693,7 +1217,7 @@ DESCRIPTION:დაწყება: 18:45 (Europe/Madrid) · უეფას
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20210916-sk-slovan-bratislava-fc-kopenhagen@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20210916T164500Z
 DTEND:20210916T183000Z
 SUMMARY:SK Slovan Bratislava 1-3 FC Kopenhagen
@@ -701,7 +1225,7 @@ DESCRIPTION:უეფას კონფერენს ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20210930-paok-sk-slovan-bratislava-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20210930
 DTEND;VALUE=DATE:20211001
 SUMMARY:SLOVAN | კონფერენს ლიგა | ტ2 | ✈️ |
@@ -711,7 +1235,7 @@ DESCRIPTION:დაწყება: 21:00 (Europe/Madrid) · უეფას
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20210930-paok-sk-slovan-bratislava@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20210930T190000Z
 DTEND:20210930T204500Z
 SUMMARY:PAOK 1-1 SK Slovan Bratislava
@@ -719,7 +1243,7 @@ DESCRIPTION:უეფას კონფერენს ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20211021-sk-slovan-bratislava-lincoln-red-imps-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20211021
 DTEND;VALUE=DATE:20211022
 SUMMARY:SLOVAN | კონფერენს ლიგა | ტ3 | 🏟️ 
@@ -729,7 +1253,7 @@ DESCRIPTION:დაწყება: 21:00 (Europe/Madrid) · უეფას
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20211021-sk-slovan-bratislava-lincoln-red-imps@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20211021T190000Z
 DTEND:20211021T204500Z
 SUMMARY:SK Slovan Bratislava 2-0 Lincoln Red Imps
@@ -737,7 +1261,7 @@ DESCRIPTION:უეფას კონფერენს ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20211104-lincoln-red-imps-sk-slovan-bratislava-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20211104
 DTEND;VALUE=DATE:20211105
 SUMMARY:SLOVAN | კონფერენს ლიგა | ტ4 | ✈️ |
@@ -748,7 +1272,7 @@ DESCRIPTION:დაწყება: 18:45 (Europe/Madrid) · უეფას
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20211104-lincoln-red-imps-sk-slovan-bratislava@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20211104T174500Z
 DTEND:20211104T193000Z
 SUMMARY:Lincoln Red Imps 1-4 SK Slovan Bratislava
@@ -757,7 +1281,7 @@ LOCATION:Estadio Victoria\, Gibraltar
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20211125-sk-slovan-bratislava-paok-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20211125
 DTEND;VALUE=DATE:20211126
 SUMMARY:SLOVAN | კონფერენს ლიგა | ტ5 | 🏟️ 
@@ -767,7 +1291,7 @@ DESCRIPTION:დაწყება: 18:45 (Europe/Madrid) · უეფას
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20211125-sk-slovan-bratislava-paok@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20211125T174500Z
 DTEND:20211125T193000Z
 SUMMARY:SK Slovan Bratislava 0-0 PAOK
@@ -775,7 +1299,7 @@ DESCRIPTION:უეფას კონფერენს ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20211209-fc-kopenhagen-sk-slovan-bratislava-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20211209
 DTEND;VALUE=DATE:20211210
 SUMMARY:SLOVAN | კონფერენს ლიგა | ტ6 | ✈️ |
@@ -786,7 +1310,7 @@ DESCRIPTION:დაწყება: 21:00 (Europe/Madrid) · უეფას
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20211209-fc-kopenhagen-sk-slovan-bratislava@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20211209T200000Z
 DTEND:20211209T214500Z
 SUMMARY:FC Kopenhagen 2-0 SK Slovan Bratislava
@@ -795,7 +1319,7 @@ LOCATION:Parken Stadium\, Copenhagen
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20220908-sk-slovan-bratislava-zalgiris-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20220908
 DTEND;VALUE=DATE:20220909
 SUMMARY:SLOVAN | კონფერენს ლიგა | ტ1 | 🏟️ 
@@ -805,7 +1329,7 @@ DESCRIPTION:დაწყება: 21:00 (Europe/Madrid) · უეფას
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20220908-sk-slovan-bratislava-zalgiris@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20220908T190000Z
 DTEND:20220908T204500Z
 SUMMARY:SK Slovan Bratislava 0-0 Žalgiris
@@ -813,7 +1337,7 @@ DESCRIPTION:უეფას კონფერენს ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20220915-pyunik-sk-slovan-bratislava-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20220915
 DTEND;VALUE=DATE:20220916
 SUMMARY:SLOVAN | კონფერენს ლიგა | ტ2 | ✈️ |
@@ -823,7 +1347,7 @@ DESCRIPTION:დაწყება: 18:45 (Europe/Madrid) · უეფას
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20220915-pyunik-sk-slovan-bratislava@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20220915T164500Z
 DTEND:20220915T183000Z
 SUMMARY:Pyunik 2-0 SK Slovan Bratislava
@@ -831,7 +1355,7 @@ DESCRIPTION:უეფას კონფერენს ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20221006-fc-basel-sk-slovan-bratislava-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20221006
 DTEND;VALUE=DATE:20221007
 SUMMARY:SLOVAN | კონფერენს ლიგა | ტ3 | ✈️ |
@@ -841,7 +1365,7 @@ DESCRIPTION:დაწყება: 21:00 (Europe/Madrid) · უეფას
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20221006-fc-basel-sk-slovan-bratislava@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20221006T190000Z
 DTEND:20221006T204500Z
 SUMMARY:FC Basel 0-2 SK Slovan Bratislava
@@ -849,7 +1373,7 @@ DESCRIPTION:უეფას კონფერენს ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20221013-sk-slovan-bratislava-fc-basel-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20221013
 DTEND;VALUE=DATE:20221014
 SUMMARY:SLOVAN | კონფერენს ლიგა | ტ4 | 🏟️ 
@@ -859,7 +1383,7 @@ DESCRIPTION:დაწყება: 18:45 (Europe/Madrid) · უეფას
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20221013-sk-slovan-bratislava-fc-basel@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20221013T164500Z
 DTEND:20221013T183000Z
 SUMMARY:SK Slovan Bratislava 3-3 FC Basel
@@ -867,7 +1391,7 @@ DESCRIPTION:უეფას კონფერენს ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20221027-sk-slovan-bratislava-pyunik-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20221027
 DTEND;VALUE=DATE:20221028
 SUMMARY:SLOVAN | კონფერენს ლიგა | ტ5 | 🏟️ 
@@ -877,7 +1401,7 @@ DESCRIPTION:დაწყება: 21:00 (Europe/Madrid) · უეფას
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20221027-sk-slovan-bratislava-pyunik@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20221027T190000Z
 DTEND:20221027T204500Z
 SUMMARY:SK Slovan Bratislava 2-1 Pyunik
@@ -885,7 +1409,7 @@ DESCRIPTION:უეფას კონფერენს ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20221103-zalgiris-sk-slovan-bratislava-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20221103
 DTEND;VALUE=DATE:20221104
 SUMMARY:SLOVAN | კონფერენს ლიგა | ტ6 | ✈️ |
@@ -895,7 +1419,7 @@ DESCRIPTION:დაწყება: 18:45 (Europe/Madrid) · უეფას
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20221103-zalgiris-sk-slovan-bratislava@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20221103T174500Z
 DTEND:20221103T193000Z
 SUMMARY:Žalgiris 1-2 SK Slovan Bratislava
@@ -903,7 +1427,7 @@ DESCRIPTION:უეფას კონფერენს ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20230309-fc-basel-sk-slovan-bratislava-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20230309
 DTEND;VALUE=DATE:20230310
 SUMMARY:SLOVAN | კონფერენს ლიგა | 1/8 ფინ
@@ -913,7 +1437,7 @@ DESCRIPTION:დაწყება: 21:00 (Europe/Madrid) · უეფას
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20230309-fc-basel-sk-slovan-bratislava@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20230309T200000Z
 DTEND:20230309T214500Z
 SUMMARY:FC Basel 2-2 SK Slovan Bratislava
@@ -921,7 +1445,7 @@ DESCRIPTION:უეფას კონფერენს ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20230316-sk-slovan-bratislava-fc-basel-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20230316
 DTEND;VALUE=DATE:20230317
 SUMMARY:SLOVAN | კონფერენს ლიგა | 1/8 ფინ
@@ -931,7 +1455,7 @@ DESCRIPTION:დაწყება: 18:45 (Europe/Madrid) · უეფას
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20230316-sk-slovan-bratislava-fc-basel@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20230316T174500Z
 DTEND:20230316T193000Z
 SUMMARY:SK Slovan Bratislava 2-2 FC Basel
@@ -940,7 +1464,7 @@ DESCRIPTION:უეფას კონფერენს ლიგა\nFC Ba
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20230921-sk-slovan-bratislava-ki-klaksvik-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20230921
 DTEND;VALUE=DATE:20230922
 SUMMARY:SLOVAN | კონფერენს ლიგა | ტ2 | 🏟️ 
@@ -950,7 +1474,7 @@ DESCRIPTION:დაწყება: 21:00 (Europe/Madrid) · უეფას
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20230921-sk-slovan-bratislava-ki-klaksvik@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20230921T190000Z
 DTEND:20230921T204500Z
 SUMMARY:SK Slovan Bratislava 2-1 KÍ Klaksvík
@@ -959,7 +1483,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:conference-20231005-olimpija-ljubljana-sk-slovan-bratislava-dia@sportca
  l
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20231005
 DTEND;VALUE=DATE:20231006
 SUMMARY:SLOVAN | კონფერენს ლიგა | ტ3 | ✈️ |
@@ -969,7 +1493,7 @@ DESCRIPTION:დაწყება: 18:45 (Europe/Madrid) · უეფას
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20231005-olimpija-ljubljana-sk-slovan-bratislava@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20231005T164500Z
 DTEND:20231005T183000Z
 SUMMARY:Olimpija Ljubljana 0-1 SK Slovan Bratislava
@@ -977,7 +1501,7 @@ DESCRIPTION:უეფას კონფერენს ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20231026-lille-sk-slovan-bratislava-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20231026
 DTEND;VALUE=DATE:20231027
 SUMMARY:SLOVAN | კონფერენს ლიგა | ტ4 | ✈️ |
@@ -987,7 +1511,7 @@ DESCRIPTION:დაწყება: 18:45 (Europe/Madrid) · უეფას
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20231026-lille-sk-slovan-bratislava@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20231026T164500Z
 DTEND:20231026T183000Z
 SUMMARY:Lille 2-1 SK Slovan Bratislava
@@ -995,7 +1519,7 @@ DESCRIPTION:უეფას კონფერენს ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20231109-sk-slovan-bratislava-lille-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20231109
 DTEND;VALUE=DATE:20231110
 SUMMARY:SLOVAN | კონფერენს ლიგა | ტ5 | 🏟️ 
@@ -1005,7 +1529,7 @@ DESCRIPTION:დაწყება: 21:00 (Europe/Madrid) · უეფას
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20231109-sk-slovan-bratislava-lille@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20231109T200000Z
 DTEND:20231109T214500Z
 SUMMARY:SK Slovan Bratislava 1-1 Lille
@@ -1013,7 +1537,7 @@ DESCRIPTION:უეფას კონფერენს ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20231130-ki-klaksvik-sk-slovan-bratislava-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20231130
 DTEND;VALUE=DATE:20231201
 SUMMARY:SLOVAN | კონფერენს ლიგა | ტ1 | ✈️ |
@@ -1023,7 +1547,7 @@ DESCRIPTION:დაწყება: 18:45 (Europe/Madrid) · უეფას
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20231130-ki-klaksvik-sk-slovan-bratislava@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20231130T174500Z
 DTEND:20231130T193000Z
 SUMMARY:KÍ Klaksvík 1-2 SK Slovan Bratislava
@@ -1032,7 +1556,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:conference-20231214-sk-slovan-bratislava-olimpija-ljubljana-dia@sportca
  l
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20231214
 DTEND;VALUE=DATE:20231215
 SUMMARY:SLOVAN | კონფერენს ლიგა | ტ6 | 🏟️ 
@@ -1042,7 +1566,7 @@ DESCRIPTION:დაწყება: 21:00 (Europe/Madrid) · უეფას
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20231214-sk-slovan-bratislava-olimpija-ljubljana@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20231214T200000Z
 DTEND:20231214T214500Z
 SUMMARY:SK Slovan Bratislava 1-2 Olimpija Ljubljana
@@ -1050,7 +1574,7 @@ DESCRIPTION:უეფას კონფერენს ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20240215-sk-sturm-graz-sk-slovan-bratislava-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20240215
 DTEND;VALUE=DATE:20240216
 SUMMARY:SLOVAN | კონფერენს ლიგა | პლეი-
@@ -1060,7 +1584,7 @@ DESCRIPTION:დაწყება: 18:45 (Europe/Madrid) · უეფას
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20240215-sk-sturm-graz-sk-slovan-bratislava@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20240215T174500Z
 DTEND:20240215T193000Z
 SUMMARY:SK Sturm Graz 4-1 SK Slovan Bratislava
@@ -1068,7 +1592,7 @@ DESCRIPTION:უეფას კონფერენს ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20240222-sk-slovan-bratislava-sk-sturm-graz-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20240222
 DTEND;VALUE=DATE:20240223
 SUMMARY:SLOVAN | კონფერენს ლიგა | პლეი-
@@ -1078,7 +1602,7 @@ DESCRIPTION:დაწყება: 21:00 (Europe/Madrid) · უეფას
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20240222-sk-slovan-bratislava-sk-sturm-graz@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20240222T200000Z
 DTEND:20240222T214500Z
 SUMMARY:SK Slovan Bratislava 0-1 SK Sturm Graz
@@ -1086,7 +1610,7 @@ DESCRIPTION:უეფას კონფერენს ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20240918-celtic-sk-slovan-bratislava-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20240918
 DTEND;VALUE=DATE:20240919
 SUMMARY:SLOVAN | ჩემპიონთა ლიგა | ტ1 | ✈️ |
@@ -1096,7 +1620,7 @@ DESCRIPTION:დაწყება: 21:00 (Europe/Madrid) · უეფას
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20240918-celtic-sk-slovan-bratislava@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20240918T190000Z
 DTEND:20240918T204500Z
 SUMMARY:Celtic 5-1 SK Slovan Bratislava
@@ -1104,7 +1628,7 @@ DESCRIPTION:უეფას ჩემპიონთა ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20241001-sk-slovan-bratislava-manchester-city-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20241001
 DTEND;VALUE=DATE:20241002
 SUMMARY:SLOVAN | ჩემპიონთა ლიგა | ტ2 | 🏟️ 
@@ -1115,7 +1639,7 @@ DESCRIPTION:დაწყება: 21:00 (Europe/Madrid) · უეფას
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20241001-sk-slovan-bratislava-manchester-city@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20241001T190000Z
 DTEND:20241001T204500Z
 SUMMARY:SK Slovan Bratislava 0-4 Manchester City
@@ -1124,7 +1648,7 @@ LOCATION:Tehelné pole\, Bratislava
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20241022-girona-fc-sk-slovan-bratislava-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20241022
 DTEND;VALUE=DATE:20241023
 SUMMARY:SLOVAN | ჩემპიონთა ლიგა | ტ3 | ✈️ |
@@ -1134,7 +1658,7 @@ DESCRIPTION:დაწყება: 21:00 (Europe/Madrid) · უეფას
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20241022-girona-fc-sk-slovan-bratislava@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20241022T190000Z
 DTEND:20241022T204500Z
 SUMMARY:Girona FC 2-0 SK Slovan Bratislava
@@ -1142,7 +1666,7 @@ DESCRIPTION:უეფას ჩემპიონთა ლიგა
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20241105-sk-slovan-bratislava-dinamo-zagreb-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20241105
 DTEND;VALUE=DATE:20241106
 SUMMARY:SLOVAN | ჩემპიონთა ლიგა | ტ4 | 🏟️ 
@@ -1153,7 +1677,7 @@ DESCRIPTION:დაწყება: 18:45 (Europe/Madrid) · უეფას
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20241105-sk-slovan-bratislava-dinamo-zagreb@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20241105T174500Z
 DTEND:20241105T193000Z
 SUMMARY:SK Slovan Bratislava 1-4 Dinamo Zagreb
@@ -1162,7 +1686,7 @@ LOCATION:Tehelné pole\, Bratislava
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20241126-sk-slovan-bratislava-ac-milan-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20241126
 DTEND;VALUE=DATE:20241127
 SUMMARY:SLOVAN | ჩემპიონთა ლიგა | ტ5 | 🏟️ 
@@ -1173,7 +1697,7 @@ DESCRIPTION:დაწყება: 18:45 (Europe/Madrid) · უეფას
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20241126-sk-slovan-bratislava-ac-milan@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20241126T174500Z
 DTEND:20241126T193000Z
 SUMMARY:SK Slovan Bratislava 2-3 AC Milan
@@ -1182,7 +1706,7 @@ LOCATION:Tehelné pole\, Bratislava
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20241211-atletico-madrid-sk-slovan-bratislava-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20241211
 DTEND;VALUE=DATE:20241212
 SUMMARY:SLOVAN | ჩემპიონთა ლიგა | ტ6 | ✈️ |
@@ -1193,7 +1717,7 @@ DESCRIPTION:დაწყება: 18:45 (Europe/Madrid) · უეფას
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20241211-atletico-madrid-sk-slovan-bratislava@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20241211T174500Z
 DTEND:20241211T193000Z
 SUMMARY:Atlético de Madrid 3-1 SK Slovan Bratislava
@@ -1202,7 +1726,7 @@ LOCATION:Riyadh Air Metropolitano\, Madrid
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20250121-sk-slovan-bratislava-vfb-stuttgart-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20250121
 DTEND;VALUE=DATE:20250122
 SUMMARY:SLOVAN | ჩემპიონთა ლიგა | ტ7 | 🏟️ 
@@ -1213,7 +1737,7 @@ DESCRIPTION:დაწყება: 21:00 (Europe/Madrid) · უეფას
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20250121-sk-slovan-bratislava-vfb-stuttgart@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20250121T200000Z
 DTEND:20250121T214500Z
 SUMMARY:SK Slovan Bratislava 1-3 VfB Stuttgart
@@ -1222,7 +1746,7 @@ LOCATION:Tehelné pole\, Bratislava
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20250129-bayern-munchen-sk-slovan-bratislava-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20250129
 DTEND;VALUE=DATE:20250130
 SUMMARY:SLOVAN | ჩემპიონთა ლიგა | ტ8 | ✈️ |
@@ -1233,7 +1757,7 @@ DESCRIPTION:დაწყება: 21:00 (Europe/Madrid) · უეფას
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20250129-bayern-munchen-sk-slovan-bratislava@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20250129T200000Z
 DTEND:20250129T214500Z
 SUMMARY:Bayern München 3-1 SK Slovan Bratislava
@@ -1242,7 +1766,7 @@ LOCATION:Allianz Arena\, Munich
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20251002-sk-slovan-bratislava-strasbourg-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20251002
 DTEND;VALUE=DATE:20251003
 SUMMARY:SLOVAN | კონფერენს ლიგა | ტ1 | 🏟️ 
@@ -1253,7 +1777,7 @@ DESCRIPTION:დაწყება: 21:00 (Europe/Madrid) · უეფას
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20251002-sk-slovan-bratislava-strasbourg@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20251002T190000Z
 DTEND:20251002T204500Z
 SUMMARY:SK Slovan Bratislava 1-2 Strasbourg
@@ -1262,7 +1786,7 @@ LOCATION:Tehelné pole\, Bratislava
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20251023-az-sk-slovan-bratislava-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20251023
 DTEND;VALUE=DATE:20251024
 SUMMARY:SLOVAN | კონფერენს ლიგა | ტ2 | ✈️ |
@@ -1273,7 +1797,7 @@ DESCRIPTION:დაწყება: 18:45 (Europe/Madrid) · უეფას
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20251023-az-sk-slovan-bratislava@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20251023T164500Z
 DTEND:20251023T183000Z
 SUMMARY:AZ 1-0 SK Slovan Bratislava
@@ -1282,7 +1806,7 @@ LOCATION:AFAS Stadion\, Alkmaar
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20251106-kups-sk-slovan-bratislava-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20251106
 DTEND;VALUE=DATE:20251107
 SUMMARY:SLOVAN | კონფერენს ლიგა | ტ3 | ✈️ |
@@ -1293,7 +1817,7 @@ DESCRIPTION:დაწყება: 17:45 (Europe/Madrid) · უეფას
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20251106-kups-sk-slovan-bratislava@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20251106T164500Z
 DTEND:20251106T183000Z
 SUMMARY:KuPS 3-1 SK Slovan Bratislava
@@ -1302,7 +1826,7 @@ LOCATION:Tammelan Stadion\, Tampere
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20251127-sk-slovan-bratislava-rayo-vallecano-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20251127
 DTEND;VALUE=DATE:20251128
 SUMMARY:SLOVAN | კონფერენს ლიგა | ტ4 | 🏟️ 
@@ -1313,7 +1837,7 @@ DESCRIPTION:დაწყება: 18:45 (Europe/Madrid) · უეფას
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20251127-sk-slovan-bratislava-rayo-vallecano@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20251127T174500Z
 DTEND:20251127T193000Z
 SUMMARY:SK Slovan Bratislava 2-1 Rayo Vallecano
@@ -1322,7 +1846,7 @@ LOCATION:Tehelné pole\, Bratislava
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20251211-shkendija-sk-slovan-bratislava-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20251211
 DTEND;VALUE=DATE:20251212
 SUMMARY:SLOVAN | კონფერენს ლიგა | ტ5 | ✈️ |
@@ -1333,7 +1857,7 @@ DESCRIPTION:დაწყება: 18:45 (Europe/Madrid) · უეფას
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20251211-shkendija-sk-slovan-bratislava@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20251211T174500Z
 DTEND:20251211T193000Z
 SUMMARY:Shkëndija 2-0 SK Slovan Bratislava
@@ -1342,7 +1866,7 @@ LOCATION:Toše Proeski Arena\, Skopje
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20251218-sk-slovan-bratislava-hacken-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20251218
 DTEND;VALUE=DATE:20251219
 SUMMARY:SLOVAN | კონფერენს ლიგა | ტ6 | 🏟️ 
@@ -1353,7 +1877,7 @@ DESCRIPTION:დაწყება: 21:00 (Europe/Madrid) · უეფას
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20251218-sk-slovan-bratislava-hacken@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20251218T200000Z
 DTEND:20251218T214500Z
 SUMMARY:SK Slovan Bratislava 1-0 Häcken
@@ -1363,7 +1887,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nikeligask-20260726-dukla-banska-bystrica-sk-slovan-bratislava-dia@spor
  tcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260726
 DTEND;VALUE=DATE:20260727
 SUMMARY:SLOVAN | ნიკე ლიგა | ტ1 | ✈️ | Dukla Banská 
@@ -1374,7 +1898,7 @@ DESCRIPTION:დაწყება: 19:00 (Europe/Madrid) · სლოვა
 END:VEVENT
 BEGIN:VEVENT
 UID:nikeligask-20260726-dukla-banska-bystrica-sk-slovan-bratislava@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20260726T170000Z
 DTEND:20260726T184500Z
 SUMMARY:Dukla Banská Bystrica 0-4 SK Slovan Bratislava
@@ -1383,7 +1907,7 @@ LOCATION:Štadión SNP Štiavničky
 END:VEVENT
 BEGIN:VEVENT
 UID:nikeligask-20260801-sk-slovan-bratislava-podbrezova-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260801
 DTEND;VALUE=DATE:20260802
 SUMMARY:SLOVAN | ნიკე ლიგა | ტ2 | 🏟️ | Podbrezová 
@@ -1394,7 +1918,7 @@ DESCRIPTION:დაწყება: 18:00 (Europe/Madrid) · სლოვა
 END:VEVENT
 BEGIN:VEVENT
 UID:nikeligask-20260801-sk-slovan-bratislava-podbrezova@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20260801T160000Z
 DTEND:20260801T174500Z
 SUMMARY:SK Slovan Bratislava 3-0 Podbrezová
@@ -1403,7 +1927,7 @@ LOCATION:Tehelné pole\, Bratislava
 END:VEVENT
 BEGIN:VEVENT
 UID:nikeligask-20260815-sk-slovan-bratislava-ruzomberok-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260815
 DTEND;VALUE=DATE:20260816
 SUMMARY:SLOVAN | ნიკე ლიგა | ტ4 | 🏟️ | Ružomberok 
@@ -1414,7 +1938,7 @@ DESCRIPTION:დაწყება: 18:00 (Europe/Madrid) · სლოვა
 END:VEVENT
 BEGIN:VEVENT
 UID:nikeligask-20260815-sk-slovan-bratislava-ruzomberok@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20260815T160000Z
 DTEND:20260815T174500Z
 SUMMARY:SK Slovan Bratislava 5-0 Ružomberok
@@ -1423,7 +1947,7 @@ LOCATION:Tehelné pole\, Bratislava
 END:VEVENT
 BEGIN:VEVENT
 UID:nikeligask-20260822-kosice-sk-slovan-bratislava-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260822
 DTEND;VALUE=DATE:20260823
 SUMMARY:SLOVAN | ნიკე ლიგა | ტ5 | ✈️ | Košice 🇸
@@ -1434,7 +1958,7 @@ DESCRIPTION:დაწყება: 20:30 (Europe/Madrid) · სლოვა
 END:VEVENT
 BEGIN:VEVENT
 UID:nikeligask-20260822-kosice-sk-slovan-bratislava@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20260822T183000Z
 DTEND:20260822T201500Z
 SUMMARY:Košice 1-2 SK Slovan Bratislava
@@ -1444,7 +1968,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nikeligask-20260830-sk-slovan-bratislava-zemplin-michalovce-dia@sportca
  l
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260830
 DTEND;VALUE=DATE:20260831
 SUMMARY:SLOVAN | ნიკე ლიგა | ტ6 | 🏟️ | Zemplín Mich
@@ -1455,7 +1979,7 @@ DESCRIPTION:დაწყება: 17:00 (Europe/Madrid) · სლოვა
 END:VEVENT
 BEGIN:VEVENT
 UID:nikeligask-20260830-sk-slovan-bratislava-zemplin-michalovce@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20260830T150000Z
 DTEND:20260830T164500Z
 SUMMARY:SK Slovan Bratislava 1-2 Zemplín Michalovce
@@ -1465,7 +1989,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nikeligask-20260905-dac-dunajska-streda-sk-slovan-bratislava-dia@sportc
  al
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260905
 DTEND;VALUE=DATE:20260906
 SUMMARY:SLOVAN | ნიკე ლიგა | ტ7 | ✈️ | DAC Dunajská 
@@ -1476,7 +2000,7 @@ DESCRIPTION:დაწყება: 20:30 (Europe/Madrid) · სლოვა
 END:VEVENT
 BEGIN:VEVENT
 UID:nikeligask-20260905-dac-dunajska-streda-sk-slovan-bratislava@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20260905T183000Z
 DTEND:20260905T201500Z
 SUMMARY:DAC Dunajská Streda 2-0 SK Slovan Bratislava
@@ -1486,7 +2010,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:champions-20260909-paris-saint-germain-sk-slovan-bratislava-dia@sportca
  l
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260909
 DTEND;VALUE=DATE:20260910
 SUMMARY:SLOVAN | ჩემპიონთა ლიგა | ტ1 | ✈️ |
@@ -1497,7 +2021,7 @@ DESCRIPTION:დაწყება: 21:00 (Europe/Madrid) · უეფას
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20260909-paris-saint-germain-sk-slovan-bratislava@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20260909T190000Z
 DTEND:20260909T204500Z
 SUMMARY:Paris Saint-Germain 6-1 SK Slovan Bratislava
@@ -1506,7 +2030,7 @@ LOCATION:Parc des Princes\, Paris
 END:VEVENT
 BEGIN:VEVENT
 UID:nikeligask-20260913-sk-slovan-bratislava-zilina-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260913
 DTEND;VALUE=DATE:20260914
 SUMMARY:SLOVAN | ნიკე ლიგა | ტ8 | 🏟️ | Žilina 🇸
@@ -1517,7 +2041,7 @@ DESCRIPTION:დაწყება: 19:00 (Europe/Madrid) · სლოვა
 END:VEVENT
 BEGIN:VEVENT
 UID:nikeligask-20260913-sk-slovan-bratislava-zilina@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20260913T170000Z
 DTEND:20260913T184500Z
 SUMMARY:SK Slovan Bratislava 3-3 Žilina
@@ -1526,7 +2050,7 @@ LOCATION:Tehelné pole\, Bratislava
 END:VEVENT
 BEGIN:VEVENT
 UID:nikeligask-20260919-komarno-sk-slovan-bratislava-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260919
 DTEND;VALUE=DATE:20260920
 SUMMARY:SLOVAN | ნიკე ლიგა | ტ9 | ✈️ | Komárno 🇸
@@ -1537,7 +2061,7 @@ DESCRIPTION:დაწყება: 20:30 (Europe/Madrid) · სლოვა
 END:VEVENT
 BEGIN:VEVENT
 UID:nikeligask-20260919-komarno-sk-slovan-bratislava@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20260919T183000Z
 DTEND:20260919T201500Z
 SUMMARY:Komárno 1-2 SK Slovan Bratislava
@@ -1546,7 +2070,7 @@ LOCATION:Mestská športová hala Komárno\, Komárno
 END:VEVENT
 BEGIN:VEVENT
 UID:nikeligask-20261010-skalica-sk-slovan-bratislava-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20261010
 DTEND;VALUE=DATE:20261011
 SUMMARY:SLOVAN | ნიკე ლიგა | ტ10 | ✈️ | Skalica 🇸
@@ -1557,7 +2081,7 @@ DESCRIPTION:დაწყება: 15:30 (Europe/Madrid) · სლოვა
 END:VEVENT
 BEGIN:VEVENT
 UID:nikeligask-20261010-skalica-sk-slovan-bratislava@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20261010T133000Z
 DTEND:20261010T151500Z
 SUMMARY:Skalica 1-1 SK Slovan Bratislava
@@ -1566,7 +2090,7 @@ LOCATION:Mestský štadión Skalica\, Skalica
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20261014-sk-slovan-bratislava-vfb-stuttgart-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20261014
 DTEND;VALUE=DATE:20261015
 SUMMARY:SLOVAN | ჩემპიონთა ლიგა | ტ2 | 🏟️ 
@@ -1577,7 +2101,7 @@ DESCRIPTION:დაწყება: 21:00 (Europe/Madrid) · უეფას
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20261014-sk-slovan-bratislava-vfb-stuttgart@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20261014T190000Z
 DTEND:20261014T204500Z
 SUMMARY:SK Slovan Bratislava 0-3 VfB Stuttgart
@@ -1586,7 +2110,7 @@ LOCATION:Tehelné pole\, Bratislava
 END:VEVENT
 BEGIN:VEVENT
 UID:nikeligask-20261017-spartak-trnava-sk-slovan-bratislava-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20261017
 DTEND;VALUE=DATE:20261018
 SUMMARY:SLOVAN | ნიკე ლიგა | ტ11 | ✈️ | Spartak Trnav
@@ -1597,7 +2121,7 @@ DESCRIPTION:დაწყება: 18:00 (Europe/Madrid) · სლოვა
 END:VEVENT
 BEGIN:VEVENT
 UID:nikeligask-20261017-spartak-trnava-sk-slovan-bratislava@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20261017T160000Z
 DTEND:20261017T174500Z
 SUMMARY:Spartak Trnava 0-3 SK Slovan Bratislava
@@ -1606,7 +2130,7 @@ LOCATION:Štadión Antona Malatinského\, Trnava
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20261020-as-roma-sk-slovan-bratislava-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20261020
 DTEND;VALUE=DATE:20261021
 SUMMARY:SLOVAN | ჩემპიონთა ლიგა | ტ3 | ✈️ |
@@ -1617,7 +2141,7 @@ DESCRIPTION:დაწყება: 21:00 (Europe/Madrid) · უეფას
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20261020-as-roma-sk-slovan-bratislava@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20261020T190000Z
 DTEND:20261020T204500Z
 SUMMARY:AS Roma 4-0 SK Slovan Bratislava
@@ -1627,7 +2151,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nikeligask-20261024-sk-slovan-bratislava-dukla-banska-bystrica-dia@spor
  tcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20261024
 DTEND;VALUE=DATE:20261025
 SUMMARY:SLOVAN | ნიკე ლიგა | ტ12 | 🏟️ | Dukla Bansk
@@ -1638,7 +2162,7 @@ DESCRIPTION:დაწყება: 15:30 (Europe/Madrid) · სლოვა
 END:VEVENT
 BEGIN:VEVENT
 UID:nikeligask-20261024-sk-slovan-bratislava-dukla-banska-bystrica@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20261024T133000Z
 DTEND:20261024T151500Z
 SUMMARY:SK Slovan Bratislava 2-2 Dukla Banská Bystrica
@@ -1647,7 +2171,7 @@ LOCATION:Tehelné pole\, Bratislava
 END:VEVENT
 BEGIN:VEVENT
 UID:nikeligask-20261028-trencin-sk-slovan-bratislava-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20261028
 DTEND;VALUE=DATE:20261029
 SUMMARY:SLOVAN | ნიკე ლიგა | ტ3 | ✈️ | Trenčín 🇸
@@ -1658,7 +2182,7 @@ DESCRIPTION:დაწყება: 18:00 (Europe/Madrid) · სლოვა
 END:VEVENT
 BEGIN:VEVENT
 UID:nikeligask-20261028-trencin-sk-slovan-bratislava@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20261028T170000Z
 DTEND:20261028T184500Z
 SUMMARY:Trenčín 0-2 SK Slovan Bratislava
@@ -1667,7 +2191,7 @@ LOCATION:Štadión Sihoť\, Trenčín
 END:VEVENT
 BEGIN:VEVENT
 UID:nikeligask-20261031-podbrezova-sk-slovan-bratislava-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20261031
 DTEND;VALUE=DATE:20261101
 SUMMARY:SLOVAN | ნიკე ლიგა | ტ13 | ✈️ | Podbrezová 
@@ -1678,7 +2202,7 @@ DESCRIPTION:დაწყება: 18:00 (Europe/Madrid) · სლოვა
 END:VEVENT
 BEGIN:VEVENT
 UID:nikeligask-20261031-podbrezova-sk-slovan-bratislava@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20261031T170000Z
 DTEND:20261031T184500Z
 SUMMARY:Podbrezová 1-2 SK Slovan Bratislava
@@ -1687,7 +2211,7 @@ LOCATION:ZELPO Aréna\, Podbrezová
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20261103-lask-linz-sk-slovan-bratislava-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20261103
 DTEND;VALUE=DATE:20261104
 SUMMARY:SLOVAN | ჩემპიონთა ლიგა | ტ4 | ✈️ |
@@ -1698,7 +2222,7 @@ DESCRIPTION:დაწყება: 21:00 (Europe/Madrid) · უეფას
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20261103-lask-linz-sk-slovan-bratislava@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20261103T200000Z
 DTEND:20261103T214500Z
 SUMMARY:LASK Linz 4-0 SK Slovan Bratislava
@@ -1707,7 +2231,7 @@ LOCATION:Linzer Stadion\, Linz
 END:VEVENT
 BEGIN:VEVENT
 UID:nikeligask-20261107-sk-slovan-bratislava-trencin-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20261107
 DTEND;VALUE=DATE:20261108
 SUMMARY:SLOVAN | ნიკე ლიგა | ტ14 | 🏟️ | Trenčín 
@@ -1718,7 +2242,7 @@ DESCRIPTION:დაწყება: 15:30 (Europe/Madrid) · სლოვა
 END:VEVENT
 BEGIN:VEVENT
 UID:nikeligask-20261107-sk-slovan-bratislava-trencin@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20261107T143000Z
 DTEND:20261107T161500Z
 SUMMARY:SK Slovan Bratislava 2-2 Trenčín
@@ -1727,7 +2251,7 @@ LOCATION:Tehelné pole\, Bratislava
 END:VEVENT
 BEGIN:VEVENT
 UID:nikeligask-20261121-ruzomberok-sk-slovan-bratislava-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20261121
 DTEND;VALUE=DATE:20261122
 SUMMARY:SLOVAN | ნიკე ლიგა | ტ15 | ✈️ | Ružomberok 
@@ -1738,7 +2262,7 @@ DESCRIPTION:დაწყება: 15:30 (Europe/Madrid) · სლოვა
 END:VEVENT
 BEGIN:VEVENT
 UID:nikeligask-20261121-ruzomberok-sk-slovan-bratislava@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20261121T143000Z
 DTEND:20261121T161500Z
 SUMMARY:Ružomberok 0-1 SK Slovan Bratislava
@@ -1747,7 +2271,7 @@ LOCATION:Štadión pod Čebraťom\, Ružomberok
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20261124-sk-slovan-bratislava-real-betis-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20261124
 DTEND;VALUE=DATE:20261125
 SUMMARY:SLOVAN | ჩემპიონთა ლიგა | ტ5 | 🏟️ 
@@ -1758,7 +2282,7 @@ DESCRIPTION:დაწყება: 21:00 (Europe/Madrid) · უეფას
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20261124-sk-slovan-bratislava-real-betis@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20261124T200000Z
 DTEND:20261124T214500Z
 SUMMARY:SK Slovan Bratislava 0-2 Real Betis
@@ -1767,7 +2291,7 @@ LOCATION:Tehelné pole\, Bratislava
 END:VEVENT
 BEGIN:VEVENT
 UID:nikeligask-20261128-sk-slovan-bratislava-kosice-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
 SUMMARY:SLOVAN | ნიკე ლიგა | ტ16 | 🏟️ | Košice 🇸
@@ -1778,7 +2302,7 @@ DESCRIPTION:დაწყება: 18:00 (Europe/Madrid) · სლოვა
 END:VEVENT
 BEGIN:VEVENT
 UID:nikeligask-20261128-sk-slovan-bratislava-kosice@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20261128T170000Z
 DTEND:20261128T184500Z
 SUMMARY:SK Slovan Bratislava 3-0 Košice
@@ -1788,7 +2312,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nikeligask-20261205-zemplin-michalovce-sk-slovan-bratislava-dia@sportca
  l
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:SLOVAN | ნიკე ლიგა | ტ17 | ✈️ | Zemplín Mich
@@ -1799,7 +2323,7 @@ DESCRIPTION:დაწყება: 15:30 (Europe/Madrid) · სლოვა
 END:VEVENT
 BEGIN:VEVENT
 UID:nikeligask-20261205-zemplin-michalovce-sk-slovan-bratislava@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20261205T143000Z
 DTEND:20261205T161500Z
 SUMMARY:Zemplín Michalovce 1-1 SK Slovan Bratislava
@@ -1808,7 +2332,7 @@ LOCATION:Zemplin Stadium\, Michalovce
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20261209-sk-slovan-bratislava-shakhtar-donetsk-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
 SUMMARY:SLOVAN | ჩემპიონთა ლიგა | ტ6 | 🏟️ 
@@ -1819,7 +2343,7 @@ DESCRIPTION:დაწყება: 18:45 (Europe/Madrid) · უეფას
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20261209-sk-slovan-bratislava-shakhtar-donetsk@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20261209T174500Z
 DTEND:20261209T193000Z
 SUMMARY:SK Slovan Bratislava 0-3 Shakhtar Donetsk
@@ -1829,7 +2353,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nikeligask-20261213-sk-slovan-bratislava-dac-dunajska-streda-dia@sportc
  al
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:SLOVAN | ნიკე ლიგა | ტ18 | 🏟️ | DAC Dunajsk
@@ -1840,7 +2364,7 @@ DESCRIPTION:დაწყება: 18:00 (Europe/Madrid) · სლოვა
 END:VEVENT
 BEGIN:VEVENT
 UID:nikeligask-20261213-sk-slovan-bratislava-dac-dunajska-streda@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20261213T170000Z
 DTEND:20261213T184500Z
 SUMMARY:SK Slovan Bratislava 3-0 DAC Dunajská Streda
@@ -1849,7 +2373,7 @@ LOCATION:Tehelné pole\, Bratislava
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20270119-lille-sk-slovan-bratislava-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
 SUMMARY:SLOVAN | ჩემპიონთა ლიგა | ტ7 | ✈️ |
@@ -1860,7 +2384,7 @@ DESCRIPTION:დაწყება: 21:00 (Europe/Madrid) · უეფას
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20270119-lille-sk-slovan-bratislava@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20270119T200000Z
 DTEND:20270119T214500Z
 SUMMARY:Lille - SK Slovan Bratislava
@@ -1869,7 +2393,7 @@ LOCATION:Decathlon Arena – Stade Pierre-Mauroy\, Lille
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20270127-sk-slovan-bratislava-inter-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270128
 SUMMARY:SLOVAN | ჩემპიონთა ლიგა | ტ8 | 🏟️ 
@@ -1880,7 +2404,7 @@ DESCRIPTION:დაწყება: 21:00 (Europe/Madrid) · უეფას
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20270127-sk-slovan-bratislava-inter@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20270127T200000Z
 DTEND:20270127T214500Z
 SUMMARY:SK Slovan Bratislava - Inter
@@ -1889,7 +2413,7 @@ LOCATION:Tehelné pole\, Bratislava
 END:VEVENT
 BEGIN:VEVENT
 UID:nikeligask-20270206-zilina-sk-slovan-bratislava-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:SLOVAN | ნიკე ლიგა | ტ19 | ✈️ | Žilina 🇸
@@ -1900,7 +2424,7 @@ DESCRIPTION:დრო დადასტურების მოლოდ
 END:VEVENT
 BEGIN:VEVENT
 UID:nikeligask-20270206-zilina-sk-slovan-bratislava@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:Žilina - SK Slovan Bratislava · TBD
@@ -1912,7 +2436,7 @@ LOCATION:Štadión pod Dubňom\, Žilina
 END:VEVENT
 BEGIN:VEVENT
 UID:nikeligask-20270213-sk-slovan-bratislava-komarno-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 SUMMARY:SLOVAN | ნიკე ლიგა | ტ20 | 🏟️ | Komárno 
@@ -1923,7 +2447,7 @@ DESCRIPTION:დრო დადასტურების მოლოდ
 END:VEVENT
 BEGIN:VEVENT
 UID:nikeligask-20270213-sk-slovan-bratislava-komarno@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 SUMMARY:SK Slovan Bratislava - Komárno · TBD
@@ -1935,7 +2459,7 @@ LOCATION:Tehelné pole\, Bratislava
 END:VEVENT
 BEGIN:VEVENT
 UID:nikeligask-20270220-sk-slovan-bratislava-skalica-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:SLOVAN | ნიკე ლიგა | ტ21 | 🏟️ | Skalica 🇸
@@ -1946,7 +2470,7 @@ DESCRIPTION:დრო დადასტურების მოლოდ
 END:VEVENT
 BEGIN:VEVENT
 UID:nikeligask-20270220-sk-slovan-bratislava-skalica@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:SK Slovan Bratislava - Skalica · TBD
@@ -1958,7 +2482,7 @@ LOCATION:Tehelné pole\, Bratislava
 END:VEVENT
 BEGIN:VEVENT
 UID:nikeligask-20270227-sk-slovan-bratislava-spartak-trnava-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:SLOVAN | ნიკე ლიგა | ტ22 | 🏟️ | Spartak Trna
@@ -1969,7 +2493,7 @@ DESCRIPTION:დრო დადასტურების მოლოდ
 END:VEVENT
 BEGIN:VEVENT
 UID:nikeligask-20270227-sk-slovan-bratislava-spartak-trnava@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:SK Slovan Bratislava - Spartak Trnava · TBD

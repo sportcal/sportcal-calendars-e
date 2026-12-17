@@ -4,12 +4,122 @@ PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Montpellier · Totes les competicions
-X-WR-CALDESC:Totes les competicions: Champions\, Coupe de France\, Trophée
-  des Champions.
-X-SPORTCAL-COMBINED:champions,coupedefrance,tropheechampions
+X-WR-CALDESC:Totes les competicions: Champions\, Coupe de France\, Cup Winn
+ ers' Cup\, Trophée des Champions.
+X-SPORTCAL-COMBINED:champions,coupedefrance,cupwinnerscup,tropheechampions
+BEGIN:VEVENT
+UID:cupwinnerscup-19900919-montpellier-psv-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19900919
+DTEND;VALUE=DATE:19900920
+SUMMARY:MONTPELLIER | Cup Winners' Cup | Birinci mərhələ | 🏟️ | PSV
+  🇳🇱
+DESCRIPTION:European Cup Winners' Cup\nStadion: Stade de la Mosson\, Montpe
+ llier
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19900919-montpellier-psv@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19900919
+DTEND;VALUE=DATE:19900920
+SUMMARY:Montpellier 1-0 PSV
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Stade de la Mosson\, Montpellier
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19901003-psv-montpellier-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19901003
+DTEND;VALUE=DATE:19901004
+SUMMARY:MONTPELLIER | Cup Winners' Cup | Birinci mərhələ | ✈️ | PSV 
+ 🇳🇱
+DESCRIPTION:European Cup Winners' Cup\nStadion: Philips Stadion\, Eindhoven
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19901003-psv-montpellier@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19901003
+DTEND;VALUE=DATE:19901004
+SUMMARY:PSV 0-0 Montpellier
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Philips Stadion\, Eindhoven
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19901024-montpellier-fcsb-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19901024
+DTEND;VALUE=DATE:19901025
+SUMMARY:MONTPELLIER | Cup Winners' Cup | Ikinci mərhələ | 🏟️ | FCSB
+DESCRIPTION:European Cup Winners' Cup\nStadion: Stade de la Mosson\, Montpe
+ llier
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19901024-montpellier-fcsb@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19901024
+DTEND;VALUE=DATE:19901025
+SUMMARY:Montpellier 5-0 FCSB
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Stade de la Mosson\, Montpellier
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19901107-fcsb-montpellier-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19901107
+DTEND;VALUE=DATE:19901108
+SUMMARY:MONTPELLIER | Cup Winners' Cup | Ikinci mərhələ | ✈️ | FCSB
+DESCRIPTION:European Cup Winners' Cup\nStadion: Stadionul Steaua\, Buchares
+ t
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19901107-fcsb-montpellier@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19901107
+DTEND;VALUE=DATE:19901108
+SUMMARY:FCSB 0-3 Montpellier
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Stadionul Steaua\, Bucharest
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19910306-manchester-united-montpellier-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19910306
+DTEND;VALUE=DATE:19910307
+SUMMARY:MONTPELLIER | Cup Winners' Cup | 1/4 final | ✈️ | Manchester Un
+ ited 🇬🇧
+DESCRIPTION:European Cup Winners' Cup\nStadion: Old Trafford\, Manchester
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19910306-manchester-united-montpellier@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19910306
+DTEND;VALUE=DATE:19910307
+SUMMARY:Manchester United 1-1 Montpellier
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Old Trafford\, Manchester
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19910319-montpellier-manchester-united-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19910319
+DTEND;VALUE=DATE:19910320
+SUMMARY:MONTPELLIER | Cup Winners' Cup | 1/4 final | 🏟️ | Manchester U
+ nited 🇬🇧
+DESCRIPTION:European Cup Winners' Cup\nStadion: Stade de la Mosson\, Montpe
+ llier
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19910319-montpellier-manchester-united@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19910319
+DTEND;VALUE=DATE:19910320
+SUMMARY:Montpellier 0-2 Manchester United
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Stade de la Mosson\, Montpellier
+END:VEVENT
 BEGIN:VEVENT
 UID:tropheechampions-20120728-montpellier-lyon-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20120728
 DTEND;VALUE=DATE:20120729
 SUMMARY:MONTPELLIER | Fransa Superkuboku | Final | 🏟️ | Lyon 🇫🇷
@@ -18,7 +128,7 @@ DESCRIPTION:Başlanğıc: 21:00 (Europe/Madrid) · Fransa Superkuboku\nStad
 END:VEVENT
 BEGIN:VEVENT
 UID:tropheechampions-20120728-montpellier-lyon@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T160113Z
 DTSTART:20120728T190000Z
 DTEND:20120728T204500Z
 SUMMARY:Montpellier 2-2 Lyon
@@ -27,7 +137,7 @@ LOCATION:Red Bull Arena\, Harrison\, New Jersey
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20120918-montpellier-arsenal-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20120918
 DTEND;VALUE=DATE:20120919
 SUMMARY:MONTPELLIER | Çempionlar Liqası | T1 | 🏟️ | Arsenal 🇬🇧
@@ -35,7 +145,7 @@ DESCRIPTION:Başlanğıc: 20:45 (Europe/Madrid) · UEFA Çempionlar Liqası
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20120918-montpellier-arsenal@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T160113Z
 DTSTART:20120918T184500Z
 DTEND:20120918T203000Z
 SUMMARY:Montpellier 1-2 Arsenal
@@ -43,7 +153,7 @@ DESCRIPTION:UEFA Çempionlar Liqası
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20121003-schalke-04-montpellier-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20121003
 DTEND;VALUE=DATE:20121004
 SUMMARY:MONTPELLIER | Çempionlar Liqası | T2 | ✈️ | Schalke 04
@@ -51,7 +161,7 @@ DESCRIPTION:Başlanğıc: 20:45 (Europe/Madrid) · UEFA Çempionlar Liqası
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20121003-schalke-04-montpellier@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T160113Z
 DTSTART:20121003T184500Z
 DTEND:20121003T203000Z
 SUMMARY:Schalke 04 2-2 Montpellier
@@ -59,7 +169,7 @@ DESCRIPTION:UEFA Çempionlar Liqası
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20121024-montpellier-olympiakos-piraeus-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20121024
 DTEND;VALUE=DATE:20121025
 SUMMARY:MONTPELLIER | Çempionlar Liqası | T3 | 🏟️ | Olympiakos Pirae
@@ -68,7 +178,7 @@ DESCRIPTION:Başlanğıc: 20:45 (Europe/Madrid) · UEFA Çempionlar Liqası
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20121024-montpellier-olympiakos-piraeus@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T160113Z
 DTSTART:20121024T184500Z
 DTEND:20121024T203000Z
 SUMMARY:Montpellier 1-2 Olympiakos Piraeus
@@ -76,7 +186,7 @@ DESCRIPTION:UEFA Çempionlar Liqası
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20121106-olympiakos-piraeus-montpellier-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20121106
 DTEND;VALUE=DATE:20121107
 SUMMARY:MONTPELLIER | Çempionlar Liqası | T4 | ✈️ | Olympiakos Piraeu
@@ -85,7 +195,7 @@ DESCRIPTION:Başlanğıc: 20:45 (Europe/Madrid) · UEFA Çempionlar Liqası
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20121106-olympiakos-piraeus-montpellier@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T160113Z
 DTSTART:20121106T194500Z
 DTEND:20121106T213000Z
 SUMMARY:Olympiakos Piraeus 3-1 Montpellier
@@ -93,7 +203,7 @@ DESCRIPTION:UEFA Çempionlar Liqası
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20121121-arsenal-montpellier-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20121121
 DTEND;VALUE=DATE:20121122
 SUMMARY:MONTPELLIER | Çempionlar Liqası | T5 | ✈️ | Arsenal 🇬🇧
@@ -102,7 +212,7 @@ DESCRIPTION:Başlanğıc: 20:45 (Europe/Madrid) · UEFA Çempionlar Liqası
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20121121-arsenal-montpellier@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T160113Z
 DTSTART:20121121T194500Z
 DTEND:20121121T213000Z
 SUMMARY:Arsenal 2-0 Montpellier
@@ -111,7 +221,7 @@ LOCATION:Emirates Stadium\, London
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20121204-montpellier-schalke-04-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20121204
 DTEND;VALUE=DATE:20121205
 SUMMARY:MONTPELLIER | Çempionlar Liqası | T6 | 🏟️ | Schalke 04
@@ -119,7 +229,7 @@ DESCRIPTION:Başlanğıc: 20:45 (Europe/Madrid) · UEFA Çempionlar Liqası
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20121204-montpellier-schalke-04@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T160113Z
 DTSTART:20121204T194500Z
 DTEND:20121204T213000Z
 SUMMARY:Montpellier 1-1 Schalke 04
@@ -127,7 +237,7 @@ DESCRIPTION:UEFA Çempionlar Liqası
 END:VEVENT
 BEGIN:VEVENT
 UID:coupedefrance-20150105-montpellier-paris-saint-germain-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20150105
 DTEND;VALUE=DATE:20150106
 SUMMARY:MONTPELLIER | Coupe de France | 1/32 final | 🏟️ | Paris Saint-
@@ -137,7 +247,7 @@ DESCRIPTION:Başlanğıc: 20:45 (Europe/Madrid) · Coupe de France\nStadion
 END:VEVENT
 BEGIN:VEVENT
 UID:coupedefrance-20150105-montpellier-paris-saint-germain@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T160113Z
 DTSTART:20150105T194500Z
 DTEND:20150105T213000Z
 SUMMARY:Montpellier 0-3 Paris Saint-Germain
@@ -146,7 +256,7 @@ LOCATION:Altrad Stadium\, Montpellier
 END:VEVENT
 BEGIN:VEVENT
 UID:coupedefrance-20160103-epernay-montpellier-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20160103
 DTEND;VALUE=DATE:20160104
 SUMMARY:MONTPELLIER | Coupe de France | 1/32 final | ✈️ | Épernay 🇫
@@ -156,7 +266,7 @@ DESCRIPTION:Başlanğıc: 14:15 (Europe/Madrid) · Coupe de France\nStadion
 END:VEVENT
 BEGIN:VEVENT
 UID:coupedefrance-20160103-epernay-montpellier@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T160113Z
 DTSTART:20160103T131500Z
 DTEND:20160103T150000Z
 SUMMARY:Épernay 0-1 Montpellier
@@ -165,7 +275,7 @@ LOCATION:Stade Paul Chandon\, Épernay
 END:VEVENT
 BEGIN:VEVENT
 UID:coupedefrance-20160120-marseille-montpellier-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20160120
 DTEND;VALUE=DATE:20160121
 SUMMARY:MONTPELLIER | Coupe de France | 1/16 final | ✈️ | Marseille 
@@ -175,7 +285,7 @@ DESCRIPTION:Başlanğıc: 21:00 (Europe/Madrid) · Coupe de France\nStadion
 END:VEVENT
 BEGIN:VEVENT
 UID:coupedefrance-20160120-marseille-montpellier@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T160113Z
 DTSTART:20160120T200000Z
 DTEND:20160120T214500Z
 SUMMARY:Marseille 2-0 Montpellier
@@ -184,7 +294,7 @@ LOCATION:Stade Vélodrome\, Marseille
 END:VEVENT
 BEGIN:VEVENT
 UID:coupedefrance-20170108-lyon-montpellier-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20170108
 DTEND;VALUE=DATE:20170109
 SUMMARY:MONTPELLIER | Coupe de France | 1/32 final - Qrup C | ✈️ | Lyon
@@ -194,7 +304,7 @@ DESCRIPTION:Başlanğıc: 21:00 (Europe/Madrid) · Coupe de France\nStadion
 END:VEVENT
 BEGIN:VEVENT
 UID:coupedefrance-20170108-lyon-montpellier@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T160113Z
 DTSTART:20170108T200000Z
 DTEND:20170108T214500Z
 SUMMARY:Lyon 5-0 Montpellier
@@ -203,7 +313,7 @@ LOCATION:Parc Olympique Lyonnais\, Décines-Charpieu
 END:VEVENT
 BEGIN:VEVENT
 UID:coupedefrance-20180106-ca-pontarlier-montpellier-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20180106
 DTEND;VALUE=DATE:20180107
 SUMMARY:MONTPELLIER | Coupe de France | 1/32 final - Group 9B | ✈️ | CA
@@ -213,7 +323,7 @@ DESCRIPTION:Başlanğıc: 15:00 (Europe/Madrid) · Coupe de France\nStadion
 END:VEVENT
 BEGIN:VEVENT
 UID:coupedefrance-20180106-ca-pontarlier-montpellier@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T160113Z
 DTSTART:20180106T140000Z
 DTEND:20180106T154500Z
 SUMMARY:CA Pontarlier 1-1 Montpellier
@@ -222,7 +332,7 @@ LOCATION:Stade Paul Robbe\, Pontarlier
 END:VEVENT
 BEGIN:VEVENT
 UID:coupedefrance-20180124-montpellier-lorient-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20180124
 DTEND;VALUE=DATE:20180125
 SUMMARY:MONTPELLIER | Coupe de France | 1/16 final | 🏟️ | Lorient 🇫
@@ -232,7 +342,7 @@ DESCRIPTION:Başlanğıc: 18:30 (Europe/Madrid) · Coupe de France\nStadion
 END:VEVENT
 BEGIN:VEVENT
 UID:coupedefrance-20180124-montpellier-lorient@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T160113Z
 DTSTART:20180124T173000Z
 DTEND:20180124T191500Z
 SUMMARY:Montpellier 4-3 Lorient
@@ -241,7 +351,7 @@ LOCATION:Stade de la Mosson\, Montpellier
 END:VEVENT
 BEGIN:VEVENT
 UID:coupedefrance-20180207-montpellier-lyon-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20180207
 DTEND;VALUE=DATE:20180208
 SUMMARY:MONTPELLIER | Coupe de France | 1/8 final | 🏟️ | Lyon 🇫🇷
@@ -250,7 +360,7 @@ DESCRIPTION:Başlanğıc: 21:00 (Europe/Madrid) · Coupe de France\nStadion
 END:VEVENT
 BEGIN:VEVENT
 UID:coupedefrance-20180207-montpellier-lyon@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T160113Z
 DTSTART:20180207T200000Z
 DTEND:20180207T214500Z
 SUMMARY:Montpellier 1-2 Lyon
@@ -259,7 +369,7 @@ LOCATION:Stade de la Mosson\, Montpellier
 END:VEVENT
 BEGIN:VEVENT
 UID:coupedefrance-20190105-l-entente-ssg-montpellier-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20190105
 DTEND;VALUE=DATE:20190106
 SUMMARY:MONTPELLIER | Coupe de France | 1/32 final - Group 9A | ✈️ | L'
@@ -269,7 +379,7 @@ DESCRIPTION:Başlanğıc: 15:00 (Europe/Madrid) · Coupe de France\nStadion
 END:VEVENT
 BEGIN:VEVENT
 UID:coupedefrance-20190105-l-entente-ssg-montpellier@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T160113Z
 DTSTART:20190105T140000Z
 DTEND:20190105T154500Z
 SUMMARY:L'Entente SSG 1-0 Montpellier
@@ -279,7 +389,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:coupedefrance-20200105-ef-reims-ste-anne-chatillons-montpellier-dia@spo
  rtcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20200105
 DTEND;VALUE=DATE:20200106
 SUMMARY:MONTPELLIER | Coupe de France | 1/32 final - Group 9A | ✈️ | EF
@@ -290,7 +400,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:coupedefrance-20200105-ef-reims-ste-anne-chatillons-montpellier@sportca
  l
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T160113Z
 DTSTART:20200105T131500Z
 DTEND:20200105T150000Z
 SUMMARY:EF Reims Ste Anne Châtillons 0-1 Montpellier
@@ -299,7 +409,7 @@ LOCATION:Stade Auguste-Delaune\, Reims
 END:VEVENT
 BEGIN:VEVENT
 UID:coupedefrance-20200119-montpellier-caen-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20200119
 DTEND;VALUE=DATE:20200120
 SUMMARY:MONTPELLIER | Coupe de France | 1/16 final | 🏟️ | Caen 🇫
@@ -309,7 +419,7 @@ DESCRIPTION:Başlanğıc: 17:15 (Europe/Madrid) · Coupe de France\nStadion
 END:VEVENT
 BEGIN:VEVENT
 UID:coupedefrance-20200119-montpellier-caen@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T160113Z
 DTSTART:20200119T161500Z
 DTEND:20200119T180000Z
 SUMMARY:Montpellier 5-0 Caen
@@ -318,7 +428,7 @@ LOCATION:Stade de la Mosson\, Montpellier
 END:VEVENT
 BEGIN:VEVENT
 UID:coupedefrance-20200128-asm-belfort-montpellier-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20200128
 DTEND;VALUE=DATE:20200129
 SUMMARY:MONTPELLIER | Coupe de France | 1/8 final | ✈️ | ASM Belfort 
@@ -328,7 +438,7 @@ DESCRIPTION:Başlanğıc: 18:30 (Europe/Madrid) · Coupe de France\nStadion
 END:VEVENT
 BEGIN:VEVENT
 UID:coupedefrance-20200128-asm-belfort-montpellier@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T160113Z
 DTSTART:20200128T173000Z
 DTEND:20200128T191500Z
 SUMMARY:ASM Belfort 0-0 Montpellier
@@ -337,7 +447,7 @@ LOCATION:Stade Roger Serzian\, Belfort
 END:VEVENT
 BEGIN:VEVENT
 UID:coupedefrance-20210210-strasbourg-montpellier-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20210210
 DTEND;VALUE=DATE:20210211
 SUMMARY:MONTPELLIER | Coupe de France | Professional path - Qrup D | ✈️
@@ -347,7 +457,7 @@ DESCRIPTION:Başlanğıc: 14:45 (Europe/Madrid) · Coupe de France\nStadion
 END:VEVENT
 BEGIN:VEVENT
 UID:coupedefrance-20210210-strasbourg-montpellier@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T160113Z
 DTSTART:20210210T134500Z
 DTEND:20210210T153000Z
 SUMMARY:Strasbourg 0-2 Montpellier
@@ -356,7 +466,7 @@ LOCATION:Stade de la Meinau\, Strasbourg
 END:VEVENT
 BEGIN:VEVENT
 UID:coupedefrance-20210306-olympique-ales-montpellier-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20210306
 DTEND;VALUE=DATE:20210307
 SUMMARY:MONTPELLIER | Coupe de France | 1/16 final - Qrup C | ✈️ | Olym
@@ -366,7 +476,7 @@ DESCRIPTION:Başlanğıc: 14:15 (Europe/Madrid) · Coupe de France\nStadion
 END:VEVENT
 BEGIN:VEVENT
 UID:coupedefrance-20210306-olympique-ales-montpellier@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T160113Z
 DTSTART:20210306T131500Z
 DTEND:20210306T150000Z
 SUMMARY:Olympique Alès 1-2 Montpellier
@@ -376,7 +486,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:coupedefrance-20210407-voltigeurs-de-chateaubriant-montpellier-dia@spor
  tcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20210407
 DTEND;VALUE=DATE:20210408
 SUMMARY:MONTPELLIER | Coupe de France | 1/8 final | ✈️ | Voltigeurs de 
@@ -386,7 +496,7 @@ DESCRIPTION:Başlanğıc: 18:45 (Europe/Madrid) · Coupe de France\nStadion
 END:VEVENT
 BEGIN:VEVENT
 UID:coupedefrance-20210407-voltigeurs-de-chateaubriant-montpellier@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T160113Z
 DTSTART:20210407T164500Z
 DTEND:20210407T183000Z
 SUMMARY:Voltigeurs de Châteaubriant 0-1 Montpellier
@@ -395,7 +505,7 @@ LOCATION:Stade de la Ville en Bois\, Châteaubriant
 END:VEVENT
 BEGIN:VEVENT
 UID:coupedefrance-20210420-canet-roussillon-fc-montpellier-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20210420
 DTEND;VALUE=DATE:20210421
 SUMMARY:MONTPELLIER | Coupe de France | 1/4 final | ✈️ | Canet Roussill
@@ -405,7 +515,7 @@ DESCRIPTION:Başlanğıc: 21:00 (Europe/Madrid) · Coupe de France\nStadion
 END:VEVENT
 BEGIN:VEVENT
 UID:coupedefrance-20210420-canet-roussillon-fc-montpellier@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T160113Z
 DTSTART:20210420T190000Z
 DTEND:20210420T204500Z
 SUMMARY:Canet Roussillon FC 1-2 Montpellier
@@ -414,7 +524,7 @@ LOCATION:Stade Gilbert Brutus\, Perpignan
 END:VEVENT
 BEGIN:VEVENT
 UID:coupedefrance-20210512-montpellier-paris-saint-germain-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20210512
 DTEND;VALUE=DATE:20210513
 SUMMARY:MONTPELLIER | Coupe de France | Yarımfinal | 🏟️ | Paris Saint
@@ -424,7 +534,7 @@ DESCRIPTION:Başlanğıc: 21:00 (Europe/Madrid) · Coupe de France\nStadion
 END:VEVENT
 BEGIN:VEVENT
 UID:coupedefrance-20210512-montpellier-paris-saint-germain@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T160113Z
 DTSTART:20210512T190000Z
 DTEND:20210512T204500Z
 SUMMARY:Montpellier 2-2 Paris Saint-Germain
@@ -433,7 +543,7 @@ LOCATION:Stade de la Mosson\, Montpellier
 END:VEVENT
 BEGIN:VEVENT
 UID:coupedefrance-20211219-andrezieux-boutheon-fc-montpellier-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20211219
 DTEND;VALUE=DATE:20211220
 SUMMARY:MONTPELLIER | Coupe de France | 1/32 final - Qrup C | ✈️ | Andr
@@ -443,7 +553,7 @@ DESCRIPTION:Başlanğıc: 16:00 (Europe/Madrid) · Coupe de France\nStadion
 END:VEVENT
 BEGIN:VEVENT
 UID:coupedefrance-20211219-andrezieux-boutheon-fc-montpellier@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T160113Z
 DTSTART:20211219T150000Z
 DTEND:20211219T164500Z
 SUMMARY:Andrézieux-Bouthéon FC 0-1 Montpellier
@@ -452,7 +562,7 @@ LOCATION:Stade Envol Stadium\, Andrézieux-Bouthéon
 END:VEVENT
 BEGIN:VEVENT
 UID:coupedefrance-20220102-montpellier-strasbourg-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20220102
 DTEND;VALUE=DATE:20220103
 SUMMARY:MONTPELLIER | Coupe de France | 1/16 final | 🏟️ | Strasbourg 
@@ -462,7 +572,7 @@ DESCRIPTION:Başlanğıc: 16:00 (Europe/Madrid) · Coupe de France\nStadion
 END:VEVENT
 BEGIN:VEVENT
 UID:coupedefrance-20220102-montpellier-strasbourg@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T160113Z
 DTSTART:20220102T150000Z
 DTEND:20220102T164500Z
 SUMMARY:Montpellier 1-0 Strasbourg
@@ -471,7 +581,7 @@ LOCATION:Stade de la Mosson\, Montpellier
 END:VEVENT
 BEGIN:VEVENT
 UID:coupedefrance-20220129-marseille-montpellier-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20220129
 DTEND;VALUE=DATE:20220130
 SUMMARY:MONTPELLIER | Coupe de France | 1/8 final | ✈️ | Marseille 🇫
@@ -481,7 +591,7 @@ DESCRIPTION:Başlanğıc: 21:00 (Europe/Madrid) · Coupe de France\nStadion
 END:VEVENT
 BEGIN:VEVENT
 UID:coupedefrance-20220129-marseille-montpellier@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T160113Z
 DTSTART:20220129T200000Z
 DTEND:20220129T214500Z
 SUMMARY:Marseille 1-1 Montpellier
@@ -490,7 +600,7 @@ LOCATION:Stade Vélodrome\, Marseille
 END:VEVENT
 BEGIN:VEVENT
 UID:coupedefrance-20230106-pau-montpellier-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20230106
 DTEND;VALUE=DATE:20230107
 SUMMARY:MONTPELLIER | Coupe de France | 1/32 final - Qrup A | ✈️ | Pau 
@@ -500,7 +610,7 @@ DESCRIPTION:Başlanğıc: 18:00 (Europe/Madrid) · Coupe de France\nStadion
 END:VEVENT
 BEGIN:VEVENT
 UID:coupedefrance-20230106-pau-montpellier@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T160113Z
 DTSTART:20230106T170000Z
 DTEND:20230106T184500Z
 SUMMARY:Pau 2-1 Montpellier
@@ -509,7 +619,7 @@ LOCATION:Nouste Camp\, Bizanos
 END:VEVENT
 BEGIN:VEVENT
 UID:coupedefrance-20240106-amiens-montpellier-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20240106
 DTEND;VALUE=DATE:20240107
 SUMMARY:MONTPELLIER | Coupe de France | 1/32 final - Qrup A | ✈️ | Amie
@@ -519,7 +629,7 @@ DESCRIPTION:Başlanğıc: 18:00 (Europe/Madrid) · Coupe de France\nStadion
 END:VEVENT
 BEGIN:VEVENT
 UID:coupedefrance-20240106-amiens-montpellier@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T160113Z
 DTSTART:20240106T170000Z
 DTEND:20240106T184500Z
 SUMMARY:Amiens 1-2 Montpellier
@@ -529,7 +639,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:coupedefrance-20240124-entente-feignies-aulnoye-fc-montpellier-dia@spor
  tcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20240124
 DTEND;VALUE=DATE:20240125
 SUMMARY:MONTPELLIER | Coupe de France | 1/16 final | ✈️ | Entente Feign
@@ -539,7 +649,7 @@ DESCRIPTION:Başlanğıc: 18:00 (Europe/Madrid) · Coupe de France\nStadion
 END:VEVENT
 BEGIN:VEVENT
 UID:coupedefrance-20240124-entente-feignies-aulnoye-fc-montpellier@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T160113Z
 DTSTART:20240124T170000Z
 DTEND:20240124T184500Z
 SUMMARY:Entente Feignies Aulnoye FC 0-4 Montpellier
@@ -548,7 +658,7 @@ LOCATION:Stade Léo Lagrange\, Maubeuge
 END:VEVENT
 BEGIN:VEVENT
 UID:coupedefrance-20240207-montpellier-nice-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20240207
 DTEND;VALUE=DATE:20240208
 SUMMARY:MONTPELLIER | Coupe de France | 1/8 final | 🏟️ | Nice 🇫🇷
@@ -557,7 +667,7 @@ DESCRIPTION:Başlanğıc: 20:30 (Europe/Madrid) · Coupe de France\nStadion
 END:VEVENT
 BEGIN:VEVENT
 UID:coupedefrance-20240207-montpellier-nice@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T160113Z
 DTSTART:20240207T193000Z
 DTEND:20240207T211500Z
 SUMMARY:Montpellier 1-4 Nice
@@ -566,7 +676,7 @@ LOCATION:Stade de la Mosson\, Montpellier
 END:VEVENT
 BEGIN:VEVENT
 UID:coupedefrance-20241221-le-puy-foot-montpellier-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20241221
 DTEND;VALUE=DATE:20241222
 SUMMARY:MONTPELLIER | Coupe de France | 1/32 final - Qrup A | ✈️ | Le P
@@ -576,7 +686,7 @@ DESCRIPTION:Başlanğıc: 18:00 (Europe/Madrid) · Coupe de France\nStadion
 END:VEVENT
 BEGIN:VEVENT
 UID:coupedefrance-20241221-le-puy-foot-montpellier@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T160113Z
 DTSTART:20241221T170000Z
 DTEND:20241221T184500Z
 SUMMARY:Le Puy Foot 4-0 Montpellier

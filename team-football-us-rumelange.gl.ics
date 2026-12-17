@@ -4,11 +4,84 @@ PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:US Rumelange · Totes les competicions
-X-WR-CALDESC:Totes les competicions: Luxembourg Cup\, BGL Ligue.
-X-SPORTCAL-COMBINED:luxembourgcup,luxembourgnational
+X-WR-CALDESC:Totes les competicions: Cup Winners' Cup\, Fairs Cup\, Luxembo
+ urg Cup\, BGL Ligue.
+X-SPORTCAL-COMBINED:cupwinnerscup,fairscup,luxembourgcup,luxembourgnational
+BEGIN:VEVENT
+UID:cupwinnerscup-19680918-us-rumelange-sliema-wanderers-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19680918
+DTEND;VALUE=DATE:19680919
+SUMMARY:RUMELANGE | Cup Winners' Cup | Primeira rolda | 🏟️ | Sliema Wa
+ nderers
+DESCRIPTION:European Cup Winners' Cup\nEstadio: Stade de la Frontière\, Es
+ ch-sur-Alzette
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19680918-us-rumelange-sliema-wanderers@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19680918
+DTEND;VALUE=DATE:19680919
+SUMMARY:US Rumelange 2-1 Sliema Wanderers
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Stade de la Frontière\, Esch-sur-Alzette
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19680929-sliema-wanderers-us-rumelange-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19680929
+DTEND;VALUE=DATE:19680930
+SUMMARY:RUMELANGE | Cup Winners' Cup | Primeira rolda | ✈️ | Sliema Wan
+ derers
+DESCRIPTION:European Cup Winners' Cup\nEstadio: Empire Stadium\, Gżira
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19680929-sliema-wanderers-us-rumelange@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19680929
+DTEND;VALUE=DATE:19680930
+SUMMARY:Sliema Wanderers 1-0 US Rumelange
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Empire Stadium\, Gżira
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19700916-juventus-us-rumelange-dia@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19700916
+DTEND;VALUE=DATE:19700917
+SUMMARY:RUMELANGE | Fairs Cup | Primeira rolda | ✈️ | Juventus 🇮🇹
+DESCRIPTION:Inter-Cities Fairs Cup\nEstadio: Stadio Comunale\, Turin
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19700916-juventus-us-rumelange@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19700916
+DTEND;VALUE=DATE:19700917
+SUMMARY:Juventus 7-0 US Rumelange
+DESCRIPTION:Inter-Cities Fairs Cup
+LOCATION:Stadio Comunale\, Turin
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19700930-us-rumelange-juventus-dia@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19700930
+DTEND;VALUE=DATE:19701001
+SUMMARY:RUMELANGE | Fairs Cup | Primeira rolda | 🏟️ | Juventus 🇮
+ 🇹
+DESCRIPTION:Inter-Cities Fairs Cup\nEstadio: Rumelange
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19700930-us-rumelange-juventus@sportcal
+DTSTAMP:20261217T060843Z
+DTSTART;VALUE=DATE:19700930
+DTEND;VALUE=DATE:19701001
+SUMMARY:US Rumelange 0-4 Juventus
+DESCRIPTION:Inter-Cities Fairs Cup
+LOCATION:Rumelange
+END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgnational-20260802-us-rumelange-swift-hesperange-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260802
 DTEND;VALUE=DATE:20260803
 SUMMARY:RUMELANGE | BGL Ligue | X1 | 🏟️ | Swift Hesperange 🇱🇺
@@ -17,7 +90,7 @@ DESCRIPTION:Inicio: 16:00 (Europe/Madrid) · Luxembourg National Division\n
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgnational-20260802-us-rumelange-swift-hesperange@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20260802T140000Z
 DTEND:20260802T154500Z
 SUMMARY:US Rumelange 1-0 Swift Hesperange
@@ -26,7 +99,7 @@ LOCATION:Stade Municipal\, Rumelange
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgnational-20260809-differdange-03-us-rumelange-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260809
 DTEND;VALUE=DATE:20260810
 SUMMARY:RUMELANGE | BGL Ligue | X2 | ✈️ | Differdange 03 🇱🇺
@@ -35,7 +108,7 @@ DESCRIPTION:Inicio: 16:00 (Europe/Madrid) · Luxembourg National Division\n
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgnational-20260809-differdange-03-us-rumelange@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20260809T140000Z
 DTEND:20260809T154500Z
 SUMMARY:Differdange 03 2-0 US Rumelange
@@ -44,7 +117,7 @@ LOCATION:Stade Municipal de la Ville de Differdange
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgnational-20260816-us-rumelange-victoria-rosport-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260816
 DTEND;VALUE=DATE:20260817
 SUMMARY:RUMELANGE | BGL Ligue | X3 | 🏟️ | Victoria Rosport 🇱🇺
@@ -53,7 +126,7 @@ DESCRIPTION:Inicio: 16:00 (Europe/Madrid) · Luxembourg National Division\n
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgnational-20260816-us-rumelange-victoria-rosport@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20260816T140000Z
 DTEND:20260816T154500Z
 SUMMARY:US Rumelange 3-2 Victoria Rosport
@@ -62,7 +135,7 @@ LOCATION:Stade Municipal\, Rumelange
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgnational-20260823-f91-dudelange-us-rumelange-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260823
 DTEND;VALUE=DATE:20260824
 SUMMARY:RUMELANGE | BGL Ligue | X4 | ✈️ | F91 Dudelange 🇱🇺
@@ -71,7 +144,7 @@ DESCRIPTION:Inicio: 16:00 (Europe/Madrid) · Luxembourg National Division\n
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgnational-20260823-f91-dudelange-us-rumelange@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20260823T140000Z
 DTEND:20260823T154500Z
 SUMMARY:F91 Dudelange 3-2 US Rumelange
@@ -80,7 +153,7 @@ LOCATION:Stade Jos Nosbaum
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgnational-20260830-us-rumelange-jeunesse-esch-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260830
 DTEND;VALUE=DATE:20260831
 SUMMARY:RUMELANGE | BGL Ligue | X5 | 🏟️ | Jeunesse Esch 🇱🇺
@@ -89,7 +162,7 @@ DESCRIPTION:Inicio: 16:00 (Europe/Madrid) · Luxembourg National Division\n
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgnational-20260830-us-rumelange-jeunesse-esch@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20260830T140000Z
 DTEND:20260830T154500Z
 SUMMARY:US Rumelange 2-5 Jeunesse Esch
@@ -99,7 +172,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgnational-20260906-progres-niederkorn-us-rumelange-dia@sportca
  l
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260906
 DTEND;VALUE=DATE:20260907
 SUMMARY:RUMELANGE | BGL Ligue | X6 | ✈️ | Progrès Niederkorn 🇱🇺
@@ -108,7 +181,7 @@ DESCRIPTION:Inicio: 16:00 (Europe/Madrid) · Luxembourg National Division\n
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgnational-20260906-progres-niederkorn-us-rumelange@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20260906T140000Z
 DTEND:20260906T154500Z
 SUMMARY:Progrès Niederkorn 3-0 US Rumelange
@@ -117,7 +190,7 @@ LOCATION:Stade Jos Haupert
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgnational-20260913-us-rumelange-atert-bissen-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260913
 DTEND;VALUE=DATE:20260914
 SUMMARY:RUMELANGE | BGL Ligue | X7 | 🏟️ | Atert Bissen 🇱🇺
@@ -126,7 +199,7 @@ DESCRIPTION:Inicio: 16:00 (Europe/Madrid) · Luxembourg National Division\n
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgnational-20260913-us-rumelange-atert-bissen@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20260913T140000Z
 DTEND:20260913T154500Z
 SUMMARY:US Rumelange 0-6 Atert Bissen
@@ -135,7 +208,7 @@ LOCATION:Stade Municipal\, Rumelange
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgnational-20260916-una-strassen-us-rumelange-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260916
 DTEND;VALUE=DATE:20260917
 SUMMARY:RUMELANGE | BGL Ligue | X8 | ✈️ | UNA Strassen 🇱🇺
@@ -144,7 +217,7 @@ DESCRIPTION:Inicio: 20:00 (Europe/Madrid) · Luxembourg National Division\n
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgnational-20260916-una-strassen-us-rumelange@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20260916T180000Z
 DTEND:20260916T194500Z
 SUMMARY:UNA Strassen 2-0 US Rumelange
@@ -153,7 +226,7 @@ LOCATION:Stade An de Millewisen
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgcup-20260920-pratzerthal-redange-us-rumelange-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20260921
 SUMMARY:RUMELANGE | Copa de Luxemburgo | Segunda rolda | ✈️ | Pratzerth
@@ -162,7 +235,7 @@ DESCRIPTION:Copa de Luxemburgo
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgcup-20260920-pratzerthal-redange-us-rumelange@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20260921
 SUMMARY:Pratzerthal-Redange 1-9 US Rumelange
@@ -170,7 +243,7 @@ DESCRIPTION:Copa de Luxemburgo
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgnational-20261011-us-rumelange-mondorf-les-bains-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20261011
 DTEND;VALUE=DATE:20261012
 SUMMARY:RUMELANGE | BGL Ligue | X9 | 🏟️ | Mondorf-les-Bains 🇱🇺
@@ -179,7 +252,7 @@ DESCRIPTION:Inicio: 16:00 (Europe/Madrid) · Luxembourg National Division\n
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgnational-20261011-us-rumelange-mondorf-les-bains@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20261011T140000Z
 DTEND:20261011T154500Z
 SUMMARY:US Rumelange 1-2 Mondorf-les-Bains
@@ -189,7 +262,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgnational-20261018-residence-walferdange-us-rumelange-dia@spor
  tcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20261018
 DTEND;VALUE=DATE:20261019
 SUMMARY:RUMELANGE | BGL Ligue | X10 | ✈️ | Résidence Walferdange 🇱
@@ -199,7 +272,7 @@ DESCRIPTION:Inicio: 16:00 (Europe/Madrid) · Luxembourg National Division\n
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgnational-20261018-residence-walferdange-us-rumelange@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20261018T140000Z
 DTEND:20261018T154500Z
 SUMMARY:Résidence Walferdange 3-3 US Rumelange
@@ -208,7 +281,7 @@ LOCATION:Stade Op Der Thonn
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgnational-20261025-wiltz-71-us-rumelange-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20261025
 DTEND;VALUE=DATE:20261026
 SUMMARY:RUMELANGE | BGL Ligue | X11 | ✈️ | Wiltz 71 🇱🇺
@@ -217,7 +290,7 @@ DESCRIPTION:Inicio: 16:00 (Europe/Madrid) · Luxembourg National Division\n
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgnational-20261025-wiltz-71-us-rumelange@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20261025T150000Z
 DTEND:20261025T164500Z
 SUMMARY:Wiltz 71 3-3 US Rumelange
@@ -226,7 +299,7 @@ LOCATION:Stade Géitz
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgnational-20261031-us-rumelange-racing-union-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20261031
 DTEND;VALUE=DATE:20261101
 SUMMARY:RUMELANGE | BGL Ligue | X12 | 🏟️ | Racing Union 🇱🇺
@@ -235,7 +308,7 @@ DESCRIPTION:Inicio: 18:00 (Europe/Madrid) · Luxembourg National Division\n
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgnational-20261031-us-rumelange-racing-union@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20261031T170000Z
 DTEND:20261031T184500Z
 SUMMARY:US Rumelange 2-1 Racing Union
@@ -244,7 +317,7 @@ LOCATION:Stade Municipal\, Rumelange
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgcup-20261108-us-rumelange-racing-union-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20261108
 DTEND;VALUE=DATE:20261109
 SUMMARY:RUMELANGE | Copa de Luxemburgo | Dezaseisavos de final | 🏟️ | 
@@ -253,7 +326,7 @@ DESCRIPTION:Copa de Luxemburgo\nEstadio: Stade Municipal\, Rumelange
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgcup-20261108-us-rumelange-racing-union@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20261108
 DTEND;VALUE=DATE:20261109
 SUMMARY:US Rumelange 2-3 Racing Union
@@ -262,7 +335,7 @@ LOCATION:Stade Municipal\, Rumelange
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgnational-20261122-hostert-us-rumelange-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20261122
 DTEND;VALUE=DATE:20261123
 SUMMARY:RUMELANGE | BGL Ligue | X13 | ✈️ | Hostert 🇱🇺
@@ -271,7 +344,7 @@ DESCRIPTION:Inicio: 16:00 (Europe/Madrid) · Luxembourg National Division\n
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgnational-20261122-hostert-us-rumelange@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20261122T150000Z
 DTEND:20261122T164500Z
 SUMMARY:Hostert 4-4 US Rumelange
@@ -280,7 +353,7 @@ LOCATION:Stade Jos Becker
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgnational-20261129-us-rumelange-kaerjeng-97-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20261129
 DTEND;VALUE=DATE:20261130
 SUMMARY:RUMELANGE | BGL Ligue | X14 | 🏟️ | Käerjeng 97 🇱🇺
@@ -289,7 +362,7 @@ DESCRIPTION:Inicio: 16:00 (Europe/Madrid) · Luxembourg National Division\n
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgnational-20261129-us-rumelange-kaerjeng-97@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20261129T150000Z
 DTEND:20261129T164500Z
 SUMMARY:US Rumelange 2-5 Käerjeng 97
@@ -299,7 +372,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgnational-20261206-etzella-ettelbruck-us-rumelange-dia@sportca
  l
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:RUMELANGE | BGL Ligue | X15 | ✈️ | Etzella Ettelbruck 🇱🇺
@@ -308,7 +381,7 @@ DESCRIPTION:Inicio: 16:00 (Europe/Madrid) · Luxembourg National Division\n
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgnational-20261206-etzella-ettelbruck-us-rumelange@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20261206T150000Z
 DTEND:20261206T164500Z
 SUMMARY:Etzella Ettelbruck 2-1 US Rumelange
@@ -317,7 +390,7 @@ LOCATION:Stade Am Deich
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgnational-20270207-us-rumelange-differdange-03-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
 SUMMARY:RUMELANGE | BGL Ligue | X16 | 🏟️ | Differdange 03 🇱🇺
@@ -325,7 +398,7 @@ DESCRIPTION:Hora pendente de confirmación · Luxembourg National Division
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgnational-20270207-us-rumelange-differdange-03@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
 SUMMARY:US Rumelange - Differdange 03 · TBD
@@ -335,7 +408,7 @@ LOCATION:Stade Municipal\, Rumelange
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgnational-20270214-victoria-rosport-us-rumelange-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
 SUMMARY:RUMELANGE | BGL Ligue | X17 | ✈️ | Victoria Rosport 🇱🇺
@@ -343,7 +416,7 @@ DESCRIPTION:Hora pendente de confirmación · Luxembourg National Division
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgnational-20270214-victoria-rosport-us-rumelange@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
 SUMMARY:Victoria Rosport - US Rumelange · TBD
@@ -353,7 +426,7 @@ LOCATION:VictoriArena
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgnational-20270221-us-rumelange-f91-dudelange-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20270221
 DTEND;VALUE=DATE:20270222
 SUMMARY:RUMELANGE | BGL Ligue | X18 | 🏟️ | F91 Dudelange 🇱🇺
@@ -361,7 +434,7 @@ DESCRIPTION:Hora pendente de confirmación · Luxembourg National Division
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgnational-20270221-us-rumelange-f91-dudelange@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20270221
 DTEND;VALUE=DATE:20270222
 SUMMARY:US Rumelange - F91 Dudelange · TBD
@@ -371,7 +444,7 @@ LOCATION:Stade Municipal\, Rumelange
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgnational-20270228-jeunesse-esch-us-rumelange-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:RUMELANGE | BGL Ligue | X19 | ✈️ | Jeunesse Esch 🇱🇺
@@ -379,7 +452,7 @@ DESCRIPTION:Hora pendente de confirmación · Luxembourg National Division
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgnational-20270228-jeunesse-esch-us-rumelange@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:Jeunesse Esch - US Rumelange · TBD
@@ -390,7 +463,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgnational-20270307-us-rumelange-progres-niederkorn-dia@sportca
  l
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270308
 SUMMARY:RUMELANGE | BGL Ligue | X20 | 🏟️ | Progrès Niederkorn 🇱
@@ -399,7 +472,7 @@ DESCRIPTION:Hora pendente de confirmación · Luxembourg National Division
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgnational-20270307-us-rumelange-progres-niederkorn@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270308
 SUMMARY:US Rumelange - Progrès Niederkorn · TBD
@@ -409,7 +482,7 @@ LOCATION:Stade Municipal\, Rumelange
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgnational-20270314-atert-bissen-us-rumelange-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
 SUMMARY:RUMELANGE | BGL Ligue | X21 | ✈️ | Atert Bissen 🇱🇺
@@ -417,7 +490,7 @@ DESCRIPTION:Hora pendente de confirmación · Luxembourg National Division
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgnational-20270314-atert-bissen-us-rumelange@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
 SUMMARY:Atert Bissen - US Rumelange · TBD
@@ -427,7 +500,7 @@ LOCATION:Stade Klengbousbierg
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgnational-20270321-us-rumelange-una-strassen-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20270321
 DTEND;VALUE=DATE:20270322
 SUMMARY:RUMELANGE | BGL Ligue | X22 | 🏟️ | UNA Strassen 🇱🇺
@@ -435,7 +508,7 @@ DESCRIPTION:Hora pendente de confirmación · Luxembourg National Division
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgnational-20270321-us-rumelange-una-strassen@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20270321
 DTEND;VALUE=DATE:20270322
 SUMMARY:US Rumelange - UNA Strassen · TBD
@@ -445,7 +518,7 @@ LOCATION:Stade Municipal\, Rumelange
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgnational-20270404-mondorf-les-bains-us-rumelange-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20270404
 DTEND;VALUE=DATE:20270405
 SUMMARY:RUMELANGE | BGL Ligue | X23 | ✈️ | Mondorf-les-Bains 🇱🇺
@@ -453,7 +526,7 @@ DESCRIPTION:Hora pendente de confirmación · Luxembourg National Division
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgnational-20270404-mondorf-les-bains-us-rumelange@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20270404
 DTEND;VALUE=DATE:20270405
 SUMMARY:Mondorf-les-Bains - US Rumelange · TBD
@@ -464,7 +537,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgnational-20270411-us-rumelange-residence-walferdange-dia@spor
  tcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20270411
 DTEND;VALUE=DATE:20270412
 SUMMARY:RUMELANGE | BGL Ligue | X24 | 🏟️ | Résidence Walferdange 🇱
@@ -473,7 +546,7 @@ DESCRIPTION:Hora pendente de confirmación · Luxembourg National Division
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgnational-20270411-us-rumelange-residence-walferdange@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20270411
 DTEND;VALUE=DATE:20270412
 SUMMARY:US Rumelange - Résidence Walferdange · TBD
@@ -483,7 +556,7 @@ LOCATION:Stade Municipal\, Rumelange
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgnational-20270418-us-rumelange-wiltz-71-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20270418
 DTEND;VALUE=DATE:20270419
 SUMMARY:RUMELANGE | BGL Ligue | X25 | 🏟️ | Wiltz 71 🇱🇺
@@ -491,7 +564,7 @@ DESCRIPTION:Hora pendente de confirmación · Luxembourg National Division
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgnational-20270418-us-rumelange-wiltz-71@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20270418
 DTEND;VALUE=DATE:20270419
 SUMMARY:US Rumelange - Wiltz 71 · TBD
@@ -501,7 +574,7 @@ LOCATION:Stade Municipal\, Rumelange
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgnational-20270425-racing-union-us-rumelange-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20270425
 DTEND;VALUE=DATE:20270426
 SUMMARY:RUMELANGE | BGL Ligue | X26 | ✈️ | Racing Union 🇱🇺
@@ -509,7 +582,7 @@ DESCRIPTION:Hora pendente de confirmación · Luxembourg National Division
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgnational-20270425-racing-union-us-rumelange@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20270425
 DTEND;VALUE=DATE:20270426
 SUMMARY:Racing Union - US Rumelange · TBD
@@ -519,7 +592,7 @@ LOCATION:Stade Achille Hammerel
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgnational-20270502-us-rumelange-hostert-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20270502
 DTEND;VALUE=DATE:20270503
 SUMMARY:RUMELANGE | BGL Ligue | X27 | 🏟️ | Hostert 🇱🇺
@@ -527,7 +600,7 @@ DESCRIPTION:Hora pendente de confirmación · Luxembourg National Division
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgnational-20270502-us-rumelange-hostert@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20270502
 DTEND;VALUE=DATE:20270503
 SUMMARY:US Rumelange - Hostert · TBD
@@ -537,7 +610,7 @@ LOCATION:Stade Municipal\, Rumelange
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgnational-20270509-kaerjeng-97-us-rumelange-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20270509
 DTEND;VALUE=DATE:20270510
 SUMMARY:RUMELANGE | BGL Ligue | X28 | ✈️ | Käerjeng 97 🇱🇺
@@ -545,7 +618,7 @@ DESCRIPTION:Hora pendente de confirmación · Luxembourg National Division
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgnational-20270509-kaerjeng-97-us-rumelange@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20270509
 DTEND;VALUE=DATE:20270510
 SUMMARY:Käerjeng 97 - US Rumelange · TBD
@@ -556,7 +629,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgnational-20270515-us-rumelange-etzella-ettelbruck-dia@sportca
  l
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20270515
 DTEND;VALUE=DATE:20270516
 SUMMARY:RUMELANGE | BGL Ligue | X29 | 🏟️ | Etzella Ettelbruck 🇱🇺
@@ -564,7 +637,7 @@ DESCRIPTION:Hora pendente de confirmación · Luxembourg National Division
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgnational-20270515-us-rumelange-etzella-ettelbruck@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20270515
 DTEND;VALUE=DATE:20270516
 SUMMARY:US Rumelange - Etzella Ettelbruck · TBD
@@ -574,7 +647,7 @@ LOCATION:Stade Municipal\, Rumelange
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgnational-20270523-swift-hesperange-us-rumelange-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20270523
 DTEND;VALUE=DATE:20270524
 SUMMARY:RUMELANGE | BGL Ligue | X30 | ✈️ | Swift Hesperange 🇱🇺
@@ -582,7 +655,7 @@ DESCRIPTION:Hora pendente de confirmación · Luxembourg National Division
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgnational-20270523-swift-hesperange-us-rumelange@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20270523
 DTEND;VALUE=DATE:20270524
 SUMMARY:Swift Hesperange - US Rumelange · TBD

@@ -5,11 +5,12 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:FC Wacker Innsbruck · Totes les competicions
 X-WR-CALDESC:Totes les competicions: Austrian Cup\, Austrian Bundesliga\, C
- hampions.
-X-SPORTCAL-COMBINED:austriancup,bundesligaat,champions
+ hampions\, Cup Winners' Cup\, Fairs Cup.
+X-SPORTCAL-COMBINED:austriancup,bundesligaat,champions,cupwinnerscup,fairsc
+ up
 BEGIN:VEVENT
 UID:champions-19670914-fc-basel-wacker-innsbruck-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19670914
 DTEND;VALUE=DATE:19670915
 SUMMARY:WACKER INNSBRUCK | Çempionlar Liqası | Birinci mərhələ | ✈
@@ -18,7 +19,7 @@ DESCRIPTION:UEFA Çempionlar Liqası\nStadion: St. Jakob Stadion\, Basel
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19670914-fc-basel-wacker-innsbruck@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19670914
 DTEND;VALUE=DATE:19670915
 SUMMARY:FC Basel 1-3 Wacker Innsbruck
@@ -26,8 +27,115 @@ DESCRIPTION:UEFA Çempionlar Liqası
 LOCATION:St. Jakob Stadion\, Basel
 END:VEVENT
 BEGIN:VEVENT
+UID:fairscup-19680910-wacker-innsbruck-eintracht-frankfurt-dia@sportcal
+DTSTAMP:20261217T033159Z
+DTSTART;VALUE=DATE:19680910
+DTEND;VALUE=DATE:19680911
+SUMMARY:WACKER INNSBRUCK | Fairs Cup | Birinci mərhələ | 🏟️ | Eintr
+ acht Frankfurt 🇩🇪
+DESCRIPTION:Inter-Cities Fairs Cup
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19680910-wacker-innsbruck-eintracht-frankfurt@sportcal
+DTSTAMP:20261217T033159Z
+DTSTART;VALUE=DATE:19680910
+DTEND;VALUE=DATE:19680911
+SUMMARY:Wacker Innsbruck 2-2 Eintracht Frankfurt
+DESCRIPTION:Inter-Cities Fairs Cup
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19681001-eintracht-frankfurt-wacker-innsbruck-dia@sportcal
+DTSTAMP:20261217T033159Z
+DTSTART;VALUE=DATE:19681001
+DTEND;VALUE=DATE:19681002
+SUMMARY:WACKER INNSBRUCK | Fairs Cup | Birinci mərhələ | ✈️ | Eintra
+ cht Frankfurt 🇩🇪
+DESCRIPTION:Inter-Cities Fairs Cup
+END:VEVENT
+BEGIN:VEVENT
+UID:fairscup-19681001-eintracht-frankfurt-wacker-innsbruck@sportcal
+DTSTAMP:20261217T033159Z
+DTSTART;VALUE=DATE:19681001
+DTEND;VALUE=DATE:19681002
+SUMMARY:Eintracht Frankfurt 3-0 Wacker Innsbruck
+DESCRIPTION:Inter-Cities Fairs Cup
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19700916-wacker-innsbruck-partizani-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19700916
+DTEND;VALUE=DATE:19700917
+SUMMARY:WACKER INNSBRUCK | Cup Winners' Cup | Birinci mərhələ | 🏟️ 
+ | Partizani
+DESCRIPTION:European Cup Winners' Cup\nStadion: Tivoli\, Innsbruck
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19700916-wacker-innsbruck-partizani@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19700916
+DTEND;VALUE=DATE:19700917
+SUMMARY:Wacker Innsbruck 3-2 Partizani
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Tivoli\, Innsbruck
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19700930-partizani-wacker-innsbruck-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19700930
+DTEND;VALUE=DATE:19701001
+SUMMARY:WACKER INNSBRUCK | Cup Winners' Cup | Birinci mərhələ | ✈️ |
+  Partizani
+DESCRIPTION:European Cup Winners' Cup\nStadion: Qemal Stafa Stadium\, Tiran
+ a
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19700930-partizani-wacker-innsbruck@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19700930
+DTEND;VALUE=DATE:19701001
+SUMMARY:Partizani 1-2 Wacker Innsbruck
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Qemal Stafa Stadium\, Tirana
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19701021-real-madrid-wacker-innsbruck-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19701021
+DTEND;VALUE=DATE:19701022
+SUMMARY:WACKER INNSBRUCK | Cup Winners' Cup | Ikinci mərhələ | ✈️ | 
+ Real Madrid 🇪🇸
+DESCRIPTION:European Cup Winners' Cup\nStadion: Santiago Bernabéu\, Madrid
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19701021-real-madrid-wacker-innsbruck@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19701021
+DTEND;VALUE=DATE:19701022
+SUMMARY:Real Madrid 0-1 Wacker Innsbruck
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Santiago Bernabéu\, Madrid
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19701104-wacker-innsbruck-real-madrid-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19701104
+DTEND;VALUE=DATE:19701105
+SUMMARY:WACKER INNSBRUCK | Cup Winners' Cup | Ikinci mərhələ | 🏟️ |
+  Real Madrid 🇪🇸
+DESCRIPTION:European Cup Winners' Cup\nStadion: Tivoli\, Innsbruck
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19701104-wacker-innsbruck-real-madrid@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19701104
+DTEND;VALUE=DATE:19701105
+SUMMARY:Wacker Innsbruck 0-2 Real Madrid
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Tivoli\, Innsbruck
+END:VEVENT
+BEGIN:VEVENT
 UID:champions-19710915-wacker-innsbruck-benfica-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19710915
 DTEND;VALUE=DATE:19710916
 SUMMARY:WACKER INNSBRUCK | Çempionlar Liqası | Birinci mərhələ | 🏟
@@ -36,7 +144,7 @@ DESCRIPTION:UEFA Çempionlar Liqası\nStadion: Tivoli\, Innsbruck
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19710915-wacker-innsbruck-benfica@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19710915
 DTEND;VALUE=DATE:19710916
 SUMMARY:Wacker Innsbruck 0-4 Benfica
@@ -45,7 +153,7 @@ LOCATION:Tivoli\, Innsbruck
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19710929-benfica-wacker-innsbruck-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19710929
 DTEND;VALUE=DATE:19710930
 SUMMARY:WACKER INNSBRUCK | Çempionlar Liqası | Birinci mərhələ | ✈
@@ -54,7 +162,7 @@ DESCRIPTION:UEFA Çempionlar Liqası\nStadion: Estádio de Luz\, Lisbon
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19710929-benfica-wacker-innsbruck@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19710929
 DTEND;VALUE=DATE:19710930
 SUMMARY:Benfica 3-1 Wacker Innsbruck
@@ -63,7 +171,7 @@ LOCATION:Estádio de Luz\, Lisbon
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19720913-wacker-innsbruck-dynamo-kyiv-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19720913
 DTEND;VALUE=DATE:19720914
 SUMMARY:WACKER INNSBRUCK | Çempionlar Liqası | Birinci mərhələ | 🏟
@@ -73,7 +181,7 @@ DESCRIPTION:Başlanğıc: 18:30 (Europe/Madrid) · UEFA Çempionlar Liqası
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19720913-wacker-innsbruck-dynamo-kyiv@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:19720913T173000Z
 DTEND:19720913T191500Z
 SUMMARY:Wacker Innsbruck 0-1 Dynamo Kyiv
@@ -82,7 +190,7 @@ LOCATION:Tivoli\, Innsbruck
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19720927-dynamo-kyiv-wacker-innsbruck-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19720927
 DTEND;VALUE=DATE:19720928
 SUMMARY:WACKER INNSBRUCK | Çempionlar Liqası | Birinci mərhələ | ✈
@@ -92,7 +200,7 @@ DESCRIPTION:Başlanğıc: 18:00 (Europe/Madrid) · UEFA Çempionlar Liqası
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19720927-dynamo-kyiv-wacker-innsbruck@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:19720927T170000Z
 DTEND:19720927T184500Z
 SUMMARY:Dynamo Kyiv 2-0 Wacker Innsbruck
@@ -101,7 +209,7 @@ LOCATION:Respublikanskiy Stadion\, Kyiv
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19730919-cska-sofia-wacker-innsbruck-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19730919
 DTEND;VALUE=DATE:19730920
 SUMMARY:WACKER INNSBRUCK | Çempionlar Liqası | Birinci mərhələ | ✈
@@ -110,7 +218,7 @@ DESCRIPTION:UEFA Çempionlar Liqası\nStadion: Armiyata\, Sofia
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19730919-cska-sofia-wacker-innsbruck@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19730919
 DTEND;VALUE=DATE:19730920
 SUMMARY:CSKA Sofia 3-0 Wacker Innsbruck
@@ -119,7 +227,7 @@ LOCATION:Armiyata\, Sofia
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19731003-wacker-innsbruck-cska-sofia-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19731003
 DTEND;VALUE=DATE:19731004
 SUMMARY:WACKER INNSBRUCK | Çempionlar Liqası | Birinci mərhələ | 🏟
@@ -128,7 +236,7 @@ DESCRIPTION:UEFA Çempionlar Liqası\nStadion: Tivoli\, Innsbruck
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19731003-wacker-innsbruck-cska-sofia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19731003
 DTEND;VALUE=DATE:19731004
 SUMMARY:Wacker Innsbruck 0-1 CSKA Sofia
@@ -138,7 +246,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:champions-19750917-borussia-monchengladbach-wacker-innsbruck-dia@sportc
  al
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19750917
 DTEND;VALUE=DATE:19750918
 SUMMARY:WACKER INNSBRUCK | Çempionlar Liqası | Birinci mərhələ | ✈
@@ -148,7 +256,7 @@ DESCRIPTION:UEFA Çempionlar Liqası\nStadion: Bökelbergstadion\, Mönchen
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19750917-borussia-monchengladbach-wacker-innsbruck@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19750917
 DTEND;VALUE=DATE:19750918
 SUMMARY:Borussia Mönchengladbach 1-1 Wacker Innsbruck
@@ -158,7 +266,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:champions-19751001-wacker-innsbruck-borussia-monchengladbach-dia@sportc
  al
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19751001
 DTEND;VALUE=DATE:19751002
 SUMMARY:WACKER INNSBRUCK | Çempionlar Liqası | Birinci mərhələ | 🏟
@@ -167,7 +275,7 @@ DESCRIPTION:UEFA Çempionlar Liqası\nStadion: Tivoli\, Innsbruck
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19751001-wacker-innsbruck-borussia-monchengladbach@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19751001
 DTEND;VALUE=DATE:19751002
 SUMMARY:Wacker Innsbruck 1-6 Borussia Mönchengladbach
@@ -176,7 +284,7 @@ LOCATION:Tivoli\, Innsbruck
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19770928-wacker-innsbruck-fc-basel-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19770928
 DTEND;VALUE=DATE:19770929
 SUMMARY:WACKER INNSBRUCK | Çempionlar Liqası | Birinci mərhələ | 🏟
@@ -185,7 +293,7 @@ DESCRIPTION:UEFA Çempionlar Liqası\nStadion: Stadion Lehen\, Salzburg
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19770928-wacker-innsbruck-fc-basel@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19770928
 DTEND;VALUE=DATE:19770929
 SUMMARY:Wacker Innsbruck 0-1 FC Basel
@@ -194,7 +302,7 @@ LOCATION:Stadion Lehen\, Salzburg
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19771019-celtic-wacker-innsbruck-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19771019
 DTEND;VALUE=DATE:19771020
 SUMMARY:WACKER INNSBRUCK | Çempionlar Liqası | Ikinci mərhələ | ✈️
@@ -203,7 +311,7 @@ DESCRIPTION:UEFA Çempionlar Liqası\nStadion: Celtic Park\, Glasgow
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19771019-celtic-wacker-innsbruck@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19771019
 DTEND;VALUE=DATE:19771020
 SUMMARY:Celtic 2-1 Wacker Innsbruck
@@ -212,7 +320,7 @@ LOCATION:Celtic Park\, Glasgow
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19771102-wacker-innsbruck-celtic-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19771102
 DTEND;VALUE=DATE:19771103
 SUMMARY:WACKER INNSBRUCK | Çempionlar Liqası | Ikinci mərhələ | 🏟
@@ -221,7 +329,7 @@ DESCRIPTION:UEFA Çempionlar Liqası\nStadion: Lehener Stadion\, Salzburg
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19771102-wacker-innsbruck-celtic@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19771102
 DTEND;VALUE=DATE:19771103
 SUMMARY:Wacker Innsbruck 3-0 Celtic
@@ -231,7 +339,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:champions-19780301-wacker-innsbruck-borussia-monchengladbach-dia@sportc
  al
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19780301
 DTEND;VALUE=DATE:19780302
 SUMMARY:WACKER INNSBRUCK | Çempionlar Liqası | 1/4 final | 🏟️ | Boru
@@ -240,7 +348,7 @@ DESCRIPTION:UEFA Çempionlar Liqası\nStadion: Tivoli\, Innsbruck
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19780301-wacker-innsbruck-borussia-monchengladbach@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19780301
 DTEND;VALUE=DATE:19780302
 SUMMARY:Wacker Innsbruck 3-1 Borussia Mönchengladbach
@@ -250,7 +358,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:champions-19780315-borussia-monchengladbach-wacker-innsbruck-dia@sportc
  al
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19780315
 DTEND;VALUE=DATE:19780316
 SUMMARY:WACKER INNSBRUCK | Çempionlar Liqası | 1/4 final | ✈️ | Borus
@@ -260,7 +368,7 @@ DESCRIPTION:UEFA Çempionlar Liqası\nStadion: Bökelbergstadion\, Mönchen
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19780315-borussia-monchengladbach-wacker-innsbruck@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19780315
 DTEND;VALUE=DATE:19780316
 SUMMARY:Borussia Mönchengladbach 2-0 Wacker Innsbruck
@@ -268,8 +376,45 @@ DESCRIPTION:UEFA Çempionlar Liqası
 LOCATION:Bökelbergstadion\, Mönchengladbach
 END:VEVENT
 BEGIN:VEVENT
+UID:cupwinnerscup-19870915-sporting-portugal-wacker-innsbruck-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19870915
+DTEND;VALUE=DATE:19870916
+SUMMARY:WACKER INNSBRUCK | Cup Winners' Cup | Birinci mərhələ | ✈️ |
+  Sporting Portugal 🇵🇹
+DESCRIPTION:European Cup Winners' Cup\nStadion: Estádio José Alvalade\, L
+ isbon
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19870915-sporting-portugal-wacker-innsbruck@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19870915
+DTEND;VALUE=DATE:19870916
+SUMMARY:Sporting Portugal 4-0 Wacker Innsbruck
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Estádio José Alvalade\, Lisbon
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19870930-wacker-innsbruck-sporting-portugal-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19870930
+DTEND;VALUE=DATE:19871001
+SUMMARY:WACKER INNSBRUCK | Cup Winners' Cup | Birinci mərhələ | 🏟️ 
+ | Sporting Portugal 🇵🇹
+DESCRIPTION:European Cup Winners' Cup\nStadion: Tivoli\, Innsbruck
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19870930-wacker-innsbruck-sporting-portugal@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19870930
+DTEND;VALUE=DATE:19871001
+SUMMARY:Wacker Innsbruck 4-2 Sporting Portugal
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Tivoli\, Innsbruck
+END:VEVENT
+BEGIN:VEVENT
 UID:champions-19890913-wacker-innsbruck-omonia-nicosia-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19890913
 DTEND;VALUE=DATE:19890914
 SUMMARY:WACKER INNSBRUCK | Çempionlar Liqası | Birinci mərhələ | 🏟
@@ -278,7 +423,7 @@ DESCRIPTION:UEFA Çempionlar Liqası\nStadion: Tivoli-Stadion\, Innsbruck
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19890913-wacker-innsbruck-omonia-nicosia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19890913
 DTEND;VALUE=DATE:19890914
 SUMMARY:Wacker Innsbruck 6-0 Omonia Nicosia
@@ -287,7 +432,7 @@ LOCATION:Tivoli-Stadion\, Innsbruck
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19890927-omonia-nicosia-wacker-innsbruck-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19890927
 DTEND;VALUE=DATE:19890928
 SUMMARY:WACKER INNSBRUCK | Çempionlar Liqası | Birinci mərhələ | ✈
@@ -296,7 +441,7 @@ DESCRIPTION:UEFA Çempionlar Liqası\nStadion: Makario Stadium\, Nicosia
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19890927-omonia-nicosia-wacker-innsbruck@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19890927
 DTEND;VALUE=DATE:19890928
 SUMMARY:Omonia Nicosia 2-3 Wacker Innsbruck
@@ -305,7 +450,7 @@ LOCATION:Makario Stadium\, Nicosia
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19891018-dnipro-dnipropetrovsk-wacker-innsbruck-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19891018
 DTEND;VALUE=DATE:19891019
 SUMMARY:WACKER INNSBRUCK | Çempionlar Liqası | Ikinci mərhələ | ✈️
@@ -315,7 +460,7 @@ DESCRIPTION:UEFA Çempionlar Liqası\nStadion: Meteor Stadium\, Dnipropetro
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19891018-dnipro-dnipropetrovsk-wacker-innsbruck@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19891018
 DTEND;VALUE=DATE:19891019
 SUMMARY:Dnipro Dnipropetrovsk 2-0 Wacker Innsbruck
@@ -324,7 +469,7 @@ LOCATION:Meteor Stadium\, Dnipropetrovsk
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19891101-wacker-innsbruck-dnipro-dnipropetrovsk-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19891101
 DTEND;VALUE=DATE:19891102
 SUMMARY:WACKER INNSBRUCK | Çempionlar Liqası | Ikinci mərhələ | 🏟
@@ -333,7 +478,7 @@ DESCRIPTION:UEFA Çempionlar Liqası\nStadion: Tivoli-Stadion\, Innsbruck
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19891101-wacker-innsbruck-dnipro-dnipropetrovsk@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19891101
 DTEND;VALUE=DATE:19891102
 SUMMARY:Wacker Innsbruck 2-2 Dnipro Dnipropetrovsk
@@ -342,7 +487,7 @@ LOCATION:Tivoli-Stadion\, Innsbruck
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19900919-wacker-innsbruck-kuusysi-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19900919
 DTEND;VALUE=DATE:19900920
 SUMMARY:WACKER INNSBRUCK | Çempionlar Liqası | Birinci mərhələ | 🏟
@@ -352,7 +497,7 @@ DESCRIPTION:Başlanğıc: 19:30 (Europe/Madrid) · UEFA Çempionlar Liqası
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19900919-wacker-innsbruck-kuusysi@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:19900919T173000Z
 DTEND:19900919T191500Z
 SUMMARY:Wacker Innsbruck 5-0 Kuusysi
@@ -361,7 +506,7 @@ LOCATION:Tivoli-Stadion\, Innsbruck
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19901003-kuusysi-wacker-innsbruck-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19901003
 DTEND;VALUE=DATE:19901004
 SUMMARY:WACKER INNSBRUCK | Çempionlar Liqası | Birinci mərhələ | ✈
@@ -371,7 +516,7 @@ DESCRIPTION:Başlanğıc: 17:00 (Europe/Madrid) · UEFA Çempionlar Liqası
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19901003-kuusysi-wacker-innsbruck@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:19901003T160000Z
 DTEND:19901003T174500Z
 SUMMARY:Kuusysi 1-2 Wacker Innsbruck
@@ -380,7 +525,7 @@ LOCATION:Lahden stadion\, Lahti
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19901024-real-madrid-wacker-innsbruck-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19901024
 DTEND;VALUE=DATE:19901025
 SUMMARY:WACKER INNSBRUCK | Çempionlar Liqası | Ikinci mərhələ | ✈️
@@ -390,7 +535,7 @@ DESCRIPTION:Başlanğıc: 20:15 (Europe/Madrid) · UEFA Çempionlar Liqası
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19901024-real-madrid-wacker-innsbruck@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:19901024T191500Z
 DTEND:19901024T210000Z
 SUMMARY:Real Madrid 9-1 Wacker Innsbruck
@@ -399,7 +544,7 @@ LOCATION:Santiago Bernabéu\, Madrid
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19901107-wacker-innsbruck-real-madrid-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19901107
 DTEND;VALUE=DATE:19901108
 SUMMARY:WACKER INNSBRUCK | Çempionlar Liqası | Ikinci mərhələ | 🏟
@@ -409,7 +554,7 @@ DESCRIPTION:Başlanğıc: 19:30 (Europe/Madrid) · UEFA Çempionlar Liqası
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19901107-wacker-innsbruck-real-madrid@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:19901107T183000Z
 DTEND:19901107T201500Z
 SUMMARY:Wacker Innsbruck 2-2 Real Madrid
@@ -418,7 +563,7 @@ LOCATION:Tivoli-Stadion\, Innsbruck
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20100718-fc-wacker-innsbruck-rapid-wien-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20100718
 DTEND;VALUE=DATE:20100719
 SUMMARY:WACKER | Avstriya Bundesliqası | T1 | 🏟️ | Rapid Wien 🇦
@@ -427,7 +572,7 @@ DESCRIPTION:Başlanğıc: 16:00 (Europe/Madrid) · Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20100718-fc-wacker-innsbruck-rapid-wien@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20100718T140000Z
 DTEND:20100718T154500Z
 SUMMARY:FC Wacker Innsbruck 4-0 Rapid Wien
@@ -435,7 +580,7 @@ DESCRIPTION:Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20100801-fc-wacker-innsbruck-sturm-graz-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20100801
 DTEND;VALUE=DATE:20100802
 SUMMARY:WACKER | Avstriya Bundesliqası | T3 | 🏟️ | Sturm Graz 🇦
@@ -444,7 +589,7 @@ DESCRIPTION:Başlanğıc: 18:30 (Europe/Madrid) · Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20100801-fc-wacker-innsbruck-sturm-graz@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20100801T163000Z
 DTEND:20100801T181500Z
 SUMMARY:FC Wacker Innsbruck 2-2 Sturm Graz
@@ -452,7 +597,7 @@ DESCRIPTION:Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20100807-sv-mattersburg-fc-wacker-innsbruck-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20100807
 DTEND;VALUE=DATE:20100808
 SUMMARY:WACKER | Avstriya Bundesliqası | T4 | ✈️ | SV Mattersburg 🇦
@@ -461,7 +606,7 @@ DESCRIPTION:Başlanğıc: 18:30 (Europe/Madrid) · Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20100807-sv-mattersburg-fc-wacker-innsbruck@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20100807T163000Z
 DTEND:20100807T181500Z
 SUMMARY:SV Mattersburg 0-2 FC Wacker Innsbruck
@@ -469,7 +614,7 @@ DESCRIPTION:Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20100821-fc-wacker-innsbruck-lask-linz-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20100821
 DTEND;VALUE=DATE:20100822
 SUMMARY:WACKER | Avstriya Bundesliqası | T5 | 🏟️ | LASK Linz 🇦🇹
@@ -477,7 +622,7 @@ DESCRIPTION:Başlanğıc: 18:30 (Europe/Madrid) · Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20100821-fc-wacker-innsbruck-lask-linz@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20100821T163000Z
 DTEND:20100821T181500Z
 SUMMARY:FC Wacker Innsbruck 2-0 LASK Linz
@@ -485,7 +630,7 @@ DESCRIPTION:Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20100829-austria-wien-fc-wacker-innsbruck-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20100829
 DTEND;VALUE=DATE:20100830
 SUMMARY:WACKER | Avstriya Bundesliqası | T6 | ✈️ | Austria Wien 🇦
@@ -494,7 +639,7 @@ DESCRIPTION:Başlanğıc: 16:00 (Europe/Madrid) · Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20100829-austria-wien-fc-wacker-innsbruck@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20100829T140000Z
 DTEND:20100829T154500Z
 SUMMARY:Austria Wien 0-3 FC Wacker Innsbruck
@@ -502,7 +647,7 @@ DESCRIPTION:Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20100911-fc-wacker-innsbruck-sv-ried-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20100911
 DTEND;VALUE=DATE:20100912
 SUMMARY:WACKER | Avstriya Bundesliqası | T7 | 🏟️ | SV Ried 🇦🇹
@@ -510,7 +655,7 @@ DESCRIPTION:Başlanğıc: 16:00 (Europe/Madrid) · Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20100911-fc-wacker-innsbruck-sv-ried@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20100911T140000Z
 DTEND:20100911T154500Z
 SUMMARY:FC Wacker Innsbruck 1-0 SV Ried
@@ -518,7 +663,7 @@ DESCRIPTION:Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:austriancup-20100918-gaflenz-wacker-innsbruck-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20100918
 DTEND;VALUE=DATE:20100919
 SUMMARY:WACKER INNSBRUCK | Avstriya Kuboku | Ikinci mərhələ | ✈️ | G
@@ -527,7 +672,7 @@ DESCRIPTION:Avstriya Kuboku
 END:VEVENT
 BEGIN:VEVENT
 UID:austriancup-20100918-gaflenz-wacker-innsbruck@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20100918
 DTEND;VALUE=DATE:20100919
 SUMMARY:Gaflenz 1-5 Wacker Innsbruck
@@ -535,7 +680,7 @@ DESCRIPTION:Avstriya Kuboku
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20100922-ksv-superfund-fc-wacker-innsbruck-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20100922
 DTEND;VALUE=DATE:20100923
 SUMMARY:WACKER | Avstriya Bundesliqası | T8 | ✈️ | KSV Superfund 🇦
@@ -544,7 +689,7 @@ DESCRIPTION:Başlanğıc: 20:30 (Europe/Madrid) · Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20100922-ksv-superfund-fc-wacker-innsbruck@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20100922T183000Z
 DTEND:20100922T201500Z
 SUMMARY:KSV Superfund 2-4 FC Wacker Innsbruck
@@ -553,7 +698,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20100925-fc-wacker-innsbruck-sc-magna-wiener-neustadt-dia@
  sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20100925
 DTEND;VALUE=DATE:20100926
 SUMMARY:WACKER | Avstriya Bundesliqası | T9 | 🏟️ | SC Magna Wiener Ne
@@ -563,7 +708,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20100925-fc-wacker-innsbruck-sc-magna-wiener-neustadt@spor
  tcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20100925T163000Z
 DTEND:20100925T181500Z
 SUMMARY:FC Wacker Innsbruck 0-0 SC Magna Wiener Neustadt
@@ -572,7 +717,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20101002-sc-magna-wiener-neustadt-fc-wacker-innsbruck-dia@
  sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20101002
 DTEND;VALUE=DATE:20101003
 SUMMARY:WACKER | Avstriya Bundesliqası | T10 | ✈️ | SC Magna Wiener Ne
@@ -582,7 +727,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20101002-sc-magna-wiener-neustadt-fc-wacker-innsbruck@spor
  tcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20101002T163000Z
 DTEND:20101002T181500Z
 SUMMARY:SC Magna Wiener Neustadt 1-0 FC Wacker Innsbruck
@@ -590,7 +735,7 @@ DESCRIPTION:Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20101016-rapid-wien-fc-wacker-innsbruck-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20101016
 DTEND;VALUE=DATE:20101017
 SUMMARY:WACKER | Avstriya Bundesliqası | T11 | ✈️ | Rapid Wien 🇦
@@ -599,7 +744,7 @@ DESCRIPTION:Başlanğıc: 18:30 (Europe/Madrid) · Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20101016-rapid-wien-fc-wacker-innsbruck@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20101016T163000Z
 DTEND:20101016T181500Z
 SUMMARY:Rapid Wien 1-1 FC Wacker Innsbruck
@@ -607,7 +752,7 @@ DESCRIPTION:Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20101024-fc-wacker-innsbruck-rb-salzburg-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20101024
 DTEND;VALUE=DATE:20101025
 SUMMARY:WACKER | Avstriya Bundesliqası | T12 | 🏟️ | RB Salzburg 🇦
@@ -616,7 +761,7 @@ DESCRIPTION:Başlanğıc: 18:30 (Europe/Madrid) · Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20101024-fc-wacker-innsbruck-rb-salzburg@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20101024T163000Z
 DTEND:20101024T181500Z
 SUMMARY:FC Wacker Innsbruck 0-1 RB Salzburg
@@ -624,7 +769,7 @@ DESCRIPTION:Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20101027-rb-salzburg-fc-wacker-innsbruck-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20101027
 DTEND;VALUE=DATE:20101028
 SUMMARY:WACKER | Avstriya Bundesliqası | T2 | ✈️ | RB Salzburg 🇦
@@ -634,7 +779,7 @@ DESCRIPTION:Başlanğıc: 20:30 (Europe/Madrid) · Avstriya Bundesliqası\n
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20101027-rb-salzburg-fc-wacker-innsbruck@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20101027T183000Z
 DTEND:20101027T201500Z
 SUMMARY:RB Salzburg 4-0 FC Wacker Innsbruck
@@ -643,7 +788,7 @@ LOCATION:Red Bull Arena\, Wals-Siezenheim
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20101030-sturm-graz-fc-wacker-innsbruck-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20101030
 DTEND;VALUE=DATE:20101031
 SUMMARY:WACKER | Avstriya Bundesliqası | T13 | ✈️ | Sturm Graz 🇦
@@ -652,7 +797,7 @@ DESCRIPTION:Başlanğıc: 18:30 (Europe/Madrid) · Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20101030-sturm-graz-fc-wacker-innsbruck@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20101030T163000Z
 DTEND:20101030T181500Z
 SUMMARY:Sturm Graz 2-0 FC Wacker Innsbruck
@@ -660,7 +805,7 @@ DESCRIPTION:Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20101106-fc-wacker-innsbruck-sv-mattersburg-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20101106
 DTEND;VALUE=DATE:20101107
 SUMMARY:WACKER | Avstriya Bundesliqası | T14 | 🏟️ | SV Mattersburg 
@@ -669,7 +814,7 @@ DESCRIPTION:Başlanğıc: 16:00 (Europe/Madrid) · Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20101106-fc-wacker-innsbruck-sv-mattersburg@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20101106T150000Z
 DTEND:20101106T164500Z
 SUMMARY:FC Wacker Innsbruck 2-1 SV Mattersburg
@@ -677,7 +822,7 @@ DESCRIPTION:Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:austriancup-20101110-austria-wien-wacker-innsbruck-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20101110
 DTEND;VALUE=DATE:20101111
 SUMMARY:WACKER INNSBRUCK | Avstriya Kuboku | Üçüncü mərhələ | ✈️
@@ -686,7 +831,7 @@ DESCRIPTION:Avstriya Kuboku
 END:VEVENT
 BEGIN:VEVENT
 UID:austriancup-20101110-austria-wien-wacker-innsbruck@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20101110
 DTEND;VALUE=DATE:20101111
 SUMMARY:Austria Wien 2-1 Wacker Innsbruck
@@ -694,7 +839,7 @@ DESCRIPTION:Avstriya Kuboku\nƏlavə vaxtdan sonra.
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20101113-lask-linz-fc-wacker-innsbruck-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20101113
 DTEND;VALUE=DATE:20101114
 SUMMARY:WACKER | Avstriya Bundesliqası | T15 | ✈️ | LASK Linz 🇦🇹
@@ -702,7 +847,7 @@ DESCRIPTION:Başlanğıc: 18:30 (Europe/Madrid) · Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20101113-lask-linz-fc-wacker-innsbruck@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20101113T173000Z
 DTEND:20101113T191500Z
 SUMMARY:LASK Linz 0-0 FC Wacker Innsbruck
@@ -710,7 +855,7 @@ DESCRIPTION:Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20101121-fc-wacker-innsbruck-austria-wien-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20101121
 DTEND;VALUE=DATE:20101122
 SUMMARY:WACKER | Avstriya Bundesliqası | T16 | 🏟️ | Austria Wien 🇦
@@ -719,7 +864,7 @@ DESCRIPTION:Başlanğıc: 16:00 (Europe/Madrid) · Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20101121-fc-wacker-innsbruck-austria-wien@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20101121T150000Z
 DTEND:20101121T164500Z
 SUMMARY:FC Wacker Innsbruck 0-1 Austria Wien
@@ -727,7 +872,7 @@ DESCRIPTION:Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20101127-sv-ried-fc-wacker-innsbruck-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20101127
 DTEND;VALUE=DATE:20101128
 SUMMARY:WACKER | Avstriya Bundesliqası | T17 | ✈️ | SV Ried 🇦🇹
@@ -736,7 +881,7 @@ DESCRIPTION:Başlanğıc: 18:30 (Europe/Madrid) · Avstriya Bundesliqası\n
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20101127-sv-ried-fc-wacker-innsbruck@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20101127T173000Z
 DTEND:20101127T191500Z
 SUMMARY:SV Ried 1-0 FC Wacker Innsbruck
@@ -745,7 +890,7 @@ LOCATION:BWT X Upper Austrian Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20101204-fc-wacker-innsbruck-ksv-superfund-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20101204
 DTEND;VALUE=DATE:20101205
 SUMMARY:WACKER | Avstriya Bundesliqası | T18 | 🏟️ | KSV Superfund 
@@ -754,7 +899,7 @@ DESCRIPTION:Başlanğıc: 18:30 (Europe/Madrid) · Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20101204-fc-wacker-innsbruck-ksv-superfund@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20101204T173000Z
 DTEND:20101204T191500Z
 SUMMARY:FC Wacker Innsbruck 1-3 KSV Superfund
@@ -762,7 +907,7 @@ DESCRIPTION:Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20101211-rapid-wien-fc-wacker-innsbruck-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20101211
 DTEND;VALUE=DATE:20101212
 SUMMARY:WACKER | Avstriya Bundesliqası | T19 | ✈️ | Rapid Wien 🇦
@@ -771,7 +916,7 @@ DESCRIPTION:Başlanğıc: 18:30 (Europe/Madrid) · Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20101211-rapid-wien-fc-wacker-innsbruck@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20101211T173000Z
 DTEND:20101211T191500Z
 SUMMARY:Rapid Wien 3-3 FC Wacker Innsbruck
@@ -779,7 +924,7 @@ DESCRIPTION:Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20110213-fc-wacker-innsbruck-rb-salzburg-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20110213
 DTEND;VALUE=DATE:20110214
 SUMMARY:WACKER | Avstriya Bundesliqası | T20 | 🏟️ | RB Salzburg 🇦
@@ -788,7 +933,7 @@ DESCRIPTION:Başlanğıc: 16:00 (Europe/Madrid) · Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20110213-fc-wacker-innsbruck-rb-salzburg@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20110213T150000Z
 DTEND:20110213T164500Z
 SUMMARY:FC Wacker Innsbruck 1-1 RB Salzburg
@@ -796,7 +941,7 @@ DESCRIPTION:Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20110226-fc-wacker-innsbruck-sv-mattersburg-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20110226
 DTEND;VALUE=DATE:20110227
 SUMMARY:WACKER | Avstriya Bundesliqası | T22 | 🏟️ | SV Mattersburg 
@@ -805,7 +950,7 @@ DESCRIPTION:Başlanğıc: 16:00 (Europe/Madrid) · Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20110226-fc-wacker-innsbruck-sv-mattersburg@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20110226T150000Z
 DTEND:20110226T164500Z
 SUMMARY:FC Wacker Innsbruck 2-0 SV Mattersburg
@@ -813,7 +958,7 @@ DESCRIPTION:Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20110302-sv-ried-fc-wacker-innsbruck-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20110302
 DTEND;VALUE=DATE:20110303
 SUMMARY:WACKER | Avstriya Bundesliqası | T23 | ✈️ | SV Ried 🇦🇹
@@ -822,7 +967,7 @@ DESCRIPTION:Başlanğıc: 20:30 (Europe/Madrid) · Avstriya Bundesliqası\n
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20110302-sv-ried-fc-wacker-innsbruck@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20110302T193000Z
 DTEND:20110302T211500Z
 SUMMARY:SV Ried 2-2 FC Wacker Innsbruck
@@ -831,7 +976,7 @@ LOCATION:BWT X Upper Austrian Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20110305-fc-wacker-innsbruck-austria-wien-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20110305
 DTEND;VALUE=DATE:20110306
 SUMMARY:WACKER | Avstriya Bundesliqası | T24 | 🏟️ | Austria Wien 🇦
@@ -840,7 +985,7 @@ DESCRIPTION:Başlanğıc: 18:30 (Europe/Madrid) · Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20110305-fc-wacker-innsbruck-austria-wien@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20110305T173000Z
 DTEND:20110305T191500Z
 SUMMARY:FC Wacker Innsbruck 0-3 Austria Wien
@@ -848,7 +993,7 @@ DESCRIPTION:Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20110309-ksv-superfund-fc-wacker-innsbruck-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20110309
 DTEND;VALUE=DATE:20110310
 SUMMARY:WACKER | Avstriya Bundesliqası | T21 | ✈️ | KSV Superfund 🇦
@@ -857,7 +1002,7 @@ DESCRIPTION:Başlanğıc: 18:30 (Europe/Madrid) · Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20110309-ksv-superfund-fc-wacker-innsbruck@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20110309T173000Z
 DTEND:20110309T191500Z
 SUMMARY:KSV Superfund 0-0 FC Wacker Innsbruck
@@ -865,7 +1010,7 @@ DESCRIPTION:Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20110312-lask-linz-fc-wacker-innsbruck-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20110312
 DTEND;VALUE=DATE:20110313
 SUMMARY:WACKER | Avstriya Bundesliqası | T25 | ✈️ | LASK Linz 🇦🇹
@@ -873,7 +1018,7 @@ DESCRIPTION:Başlanğıc: 18:30 (Europe/Madrid) · Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20110312-lask-linz-fc-wacker-innsbruck@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20110312T173000Z
 DTEND:20110312T191500Z
 SUMMARY:LASK Linz 0-1 FC Wacker Innsbruck
@@ -881,7 +1026,7 @@ DESCRIPTION:Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20110319-fc-wacker-innsbruck-sturm-graz-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20110319
 DTEND;VALUE=DATE:20110320
 SUMMARY:WACKER | Avstriya Bundesliqası | T26 | 🏟️ | Sturm Graz 🇦
@@ -890,7 +1035,7 @@ DESCRIPTION:Başlanğıc: 18:30 (Europe/Madrid) · Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20110319-fc-wacker-innsbruck-sturm-graz@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20110319T173000Z
 DTEND:20110319T191500Z
 SUMMARY:FC Wacker Innsbruck 1-0 Sturm Graz
@@ -899,7 +1044,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20110402-sc-magna-wiener-neustadt-fc-wacker-innsbruck-dia@
  sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20110402
 DTEND;VALUE=DATE:20110403
 SUMMARY:WACKER | Avstriya Bundesliqası | T27 | ✈️ | SC Magna Wiener Ne
@@ -909,7 +1054,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20110402-sc-magna-wiener-neustadt-fc-wacker-innsbruck@spor
  tcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20110402T163000Z
 DTEND:20110402T181500Z
 SUMMARY:SC Magna Wiener Neustadt 2-2 FC Wacker Innsbruck
@@ -918,7 +1063,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20110409-fc-wacker-innsbruck-sc-magna-wiener-neustadt-dia@
  sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20110409
 DTEND;VALUE=DATE:20110410
 SUMMARY:WACKER | Avstriya Bundesliqası | T28 | 🏟️ | SC Magna Wiener N
@@ -928,7 +1073,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20110409-fc-wacker-innsbruck-sc-magna-wiener-neustadt@spor
  tcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20110409T163000Z
 DTEND:20110409T181500Z
 SUMMARY:FC Wacker Innsbruck 1-0 SC Magna Wiener Neustadt
@@ -936,7 +1081,7 @@ DESCRIPTION:Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20110416-fc-wacker-innsbruck-rapid-wien-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20110416
 DTEND;VALUE=DATE:20110417
 SUMMARY:WACKER | Avstriya Bundesliqası | T29 | 🏟️ | Rapid Wien 🇦
@@ -945,7 +1090,7 @@ DESCRIPTION:Başlanğıc: 18:30 (Europe/Madrid) · Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20110416-fc-wacker-innsbruck-rapid-wien@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20110416T163000Z
 DTEND:20110416T181500Z
 SUMMARY:FC Wacker Innsbruck 0-3 Rapid Wien
@@ -953,7 +1098,7 @@ DESCRIPTION:Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20110423-rb-salzburg-fc-wacker-innsbruck-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20110423
 DTEND;VALUE=DATE:20110424
 SUMMARY:WACKER | Avstriya Bundesliqası | T30 | ✈️ | RB Salzburg 🇦
@@ -963,7 +1108,7 @@ DESCRIPTION:Başlanğıc: 18:30 (Europe/Madrid) · Avstriya Bundesliqası\n
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20110423-rb-salzburg-fc-wacker-innsbruck@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20110423T163000Z
 DTEND:20110423T181500Z
 SUMMARY:RB Salzburg 2-3 FC Wacker Innsbruck
@@ -972,7 +1117,7 @@ LOCATION:Red Bull Arena\, Wals-Siezenheim
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20110430-fc-wacker-innsbruck-ksv-superfund-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20110430
 DTEND;VALUE=DATE:20110501
 SUMMARY:WACKER | Avstriya Bundesliqası | T31 | 🏟️ | KSV Superfund 
@@ -981,7 +1126,7 @@ DESCRIPTION:Başlanğıc: 16:00 (Europe/Madrid) · Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20110430-fc-wacker-innsbruck-ksv-superfund@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20110430T140000Z
 DTEND:20110430T154500Z
 SUMMARY:FC Wacker Innsbruck 1-1 KSV Superfund
@@ -989,7 +1134,7 @@ DESCRIPTION:Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20110507-sv-mattersburg-fc-wacker-innsbruck-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20110507
 DTEND;VALUE=DATE:20110508
 SUMMARY:WACKER | Avstriya Bundesliqası | T32 | ✈️ | SV Mattersburg 
@@ -998,7 +1143,7 @@ DESCRIPTION:Başlanğıc: 18:30 (Europe/Madrid) · Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20110507-sv-mattersburg-fc-wacker-innsbruck@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20110507T163000Z
 DTEND:20110507T181500Z
 SUMMARY:SV Mattersburg 2-1 FC Wacker Innsbruck
@@ -1006,7 +1151,7 @@ DESCRIPTION:Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20110511-fc-wacker-innsbruck-sv-ried-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20110511
 DTEND;VALUE=DATE:20110512
 SUMMARY:WACKER | Avstriya Bundesliqası | T33 | 🏟️ | SV Ried 🇦🇹
@@ -1014,7 +1159,7 @@ DESCRIPTION:Başlanğıc: 20:30 (Europe/Madrid) · Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20110511-fc-wacker-innsbruck-sv-ried@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20110511T183000Z
 DTEND:20110511T201500Z
 SUMMARY:FC Wacker Innsbruck 1-1 SV Ried
@@ -1022,7 +1167,7 @@ DESCRIPTION:Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20110514-austria-wien-fc-wacker-innsbruck-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20110514
 DTEND;VALUE=DATE:20110515
 SUMMARY:WACKER | Avstriya Bundesliqası | T34 | ✈️ | Austria Wien 🇦
@@ -1031,7 +1176,7 @@ DESCRIPTION:Başlanğıc: 18:30 (Europe/Madrid) · Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20110514-austria-wien-fc-wacker-innsbruck@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20110514T163000Z
 DTEND:20110514T181500Z
 SUMMARY:Austria Wien 1-0 FC Wacker Innsbruck
@@ -1039,7 +1184,7 @@ DESCRIPTION:Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20110522-fc-wacker-innsbruck-lask-linz-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20110522
 DTEND;VALUE=DATE:20110523
 SUMMARY:WACKER | Avstriya Bundesliqası | T35 | 🏟️ | LASK Linz 🇦
@@ -1048,7 +1193,7 @@ DESCRIPTION:Başlanğıc: 16:00 (Europe/Madrid) · Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20110522-fc-wacker-innsbruck-lask-linz@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20110522T140000Z
 DTEND:20110522T154500Z
 SUMMARY:FC Wacker Innsbruck 1-0 LASK Linz
@@ -1056,7 +1201,7 @@ DESCRIPTION:Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20110525-sturm-graz-fc-wacker-innsbruck-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20110525
 DTEND;VALUE=DATE:20110526
 SUMMARY:WACKER | Avstriya Bundesliqası | T36 | ✈️ | Sturm Graz 🇦
@@ -1065,7 +1210,7 @@ DESCRIPTION:Başlanğıc: 20:30 (Europe/Madrid) · Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20110525-sturm-graz-fc-wacker-innsbruck@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20110525T183000Z
 DTEND:20110525T201500Z
 SUMMARY:Sturm Graz 2-1 FC Wacker Innsbruck
@@ -1074,7 +1219,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20110716-kapfenberger-sv-1919-fc-wacker-innsbruck-dia@spor
  tcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20110716
 DTEND;VALUE=DATE:20110717
 SUMMARY:WACKER | Avstriya Bundesliqası | T1 | ✈️ | Kapfenberger SV 191
@@ -1083,7 +1228,7 @@ DESCRIPTION:Başlanğıc: 18:30 (Europe/Madrid) · Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20110716-kapfenberger-sv-1919-fc-wacker-innsbruck@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20110716T163000Z
 DTEND:20110716T181500Z
 SUMMARY:Kapfenberger SV 1919 2-3 FC Wacker Innsbruck
@@ -1091,7 +1236,7 @@ DESCRIPTION:Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20110724-fc-wacker-innsbruck-rb-salzburg-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20110724
 DTEND;VALUE=DATE:20110725
 SUMMARY:WACKER | Avstriya Bundesliqası | T2 | 🏟️ | RB Salzburg 🇦
@@ -1100,7 +1245,7 @@ DESCRIPTION:Başlanğıc: 16:00 (Europe/Madrid) · Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20110724-fc-wacker-innsbruck-rb-salzburg@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20110724T140000Z
 DTEND:20110724T154500Z
 SUMMARY:FC Wacker Innsbruck 0-1 RB Salzburg
@@ -1108,7 +1253,7 @@ DESCRIPTION:Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20110731-fc-wacker-innsbruck-austria-wien-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20110731
 DTEND;VALUE=DATE:20110801
 SUMMARY:WACKER | Avstriya Bundesliqası | T3 | 🏟️ | Austria Wien 🇦
@@ -1117,7 +1262,7 @@ DESCRIPTION:Başlanğıc: 16:00 (Europe/Madrid) · Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20110731-fc-wacker-innsbruck-austria-wien@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20110731T140000Z
 DTEND:20110731T154500Z
 SUMMARY:FC Wacker Innsbruck 0-0 Austria Wien
@@ -1125,7 +1270,7 @@ DESCRIPTION:Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:austriancup-20110806-sc-hellas-kagran-wacker-innsbruck-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20110806
 DTEND;VALUE=DATE:20110807
 SUMMARY:WACKER INNSBRUCK | Avstriya Kuboku | Birinci mərhələ | ✈️ | 
@@ -1134,7 +1279,7 @@ DESCRIPTION:Avstriya Kuboku
 END:VEVENT
 BEGIN:VEVENT
 UID:austriancup-20110806-sc-hellas-kagran-wacker-innsbruck@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20110806
 DTEND;VALUE=DATE:20110807
 SUMMARY:SC Hellas Kagran 0-4 Wacker Innsbruck
@@ -1143,7 +1288,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20110813-1-wiener-neustadter-sc-fc-wacker-innsbruck-dia@sp
  ortcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20110813
 DTEND;VALUE=DATE:20110814
 SUMMARY:WACKER | Avstriya Bundesliqası | T4 | ✈️ | 1. Wiener Neustädt
@@ -1153,7 +1298,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20110813-1-wiener-neustadter-sc-fc-wacker-innsbruck@sportc
  al
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20110813T163000Z
 DTEND:20110813T181500Z
 SUMMARY:1. Wiener Neustädter SC 0-0 FC Wacker Innsbruck
@@ -1162,7 +1307,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20110820-fc-wacker-innsbruck-fc-trenkwalder-admira-dia@spo
  rtcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20110820
 DTEND;VALUE=DATE:20110821
 SUMMARY:WACKER | Avstriya Bundesliqası | T5 | 🏟️ | FC Trenkwalder Adm
@@ -1172,7 +1317,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20110820-fc-wacker-innsbruck-fc-trenkwalder-admira@sportca
  l
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20110820T163000Z
 DTEND:20110820T181500Z
 SUMMARY:FC Wacker Innsbruck 2-2 FC Trenkwalder Admira
@@ -1180,7 +1325,7 @@ DESCRIPTION:Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20110827-sv-mattersburg-fc-wacker-innsbruck-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20110827
 DTEND;VALUE=DATE:20110828
 SUMMARY:WACKER | Avstriya Bundesliqası | T6 | ✈️ | SV Mattersburg 🇦
@@ -1189,7 +1334,7 @@ DESCRIPTION:Başlanğıc: 18:30 (Europe/Madrid) · Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20110827-sv-mattersburg-fc-wacker-innsbruck@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20110827T163000Z
 DTEND:20110827T181500Z
 SUMMARY:SV Mattersburg 1-1 FC Wacker Innsbruck
@@ -1197,7 +1342,7 @@ DESCRIPTION:Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20110910-fc-wacker-innsbruck-sv-ried-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20110910
 DTEND;VALUE=DATE:20110911
 SUMMARY:WACKER | Avstriya Bundesliqası | T7 | 🏟️ | SV Ried 🇦🇹
@@ -1205,7 +1350,7 @@ DESCRIPTION:Başlanğıc: 16:00 (Europe/Madrid) · Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20110910-fc-wacker-innsbruck-sv-ried@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20110910T140000Z
 DTEND:20110910T154500Z
 SUMMARY:FC Wacker Innsbruck 0-5 SV Ried
@@ -1213,7 +1358,7 @@ DESCRIPTION:Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20110918-sturm-graz-fc-wacker-innsbruck-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20110918
 DTEND;VALUE=DATE:20110919
 SUMMARY:WACKER | Avstriya Bundesliqası | T8 | ✈️ | Sturm Graz 🇦🇹
@@ -1221,7 +1366,7 @@ DESCRIPTION:Başlanğıc: 16:00 (Europe/Madrid) · Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20110918-sturm-graz-fc-wacker-innsbruck@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20110918T140000Z
 DTEND:20110918T154500Z
 SUMMARY:Sturm Graz 1-1 FC Wacker Innsbruck
@@ -1229,7 +1374,7 @@ DESCRIPTION:Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:austriancup-20110921-st-margarethen-wacker-innsbruck-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20110921
 DTEND;VALUE=DATE:20110922
 SUMMARY:WACKER INNSBRUCK | Avstriya Kuboku | Ikinci mərhələ | ✈️ | S
@@ -1238,7 +1383,7 @@ DESCRIPTION:Avstriya Kuboku
 END:VEVENT
 BEGIN:VEVENT
 UID:austriancup-20110921-st-margarethen-wacker-innsbruck@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20110921
 DTEND;VALUE=DATE:20110922
 SUMMARY:St.Margarethen 0-3 Wacker Innsbruck
@@ -1246,7 +1391,7 @@ DESCRIPTION:Avstriya Kuboku
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20110924-fc-wacker-innsbruck-rapid-wien-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20110924
 DTEND;VALUE=DATE:20110925
 SUMMARY:WACKER | Avstriya Bundesliqası | T9 | 🏟️ | Rapid Wien 🇦
@@ -1255,7 +1400,7 @@ DESCRIPTION:Başlanğıc: 16:00 (Europe/Madrid) · Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20110924-fc-wacker-innsbruck-rapid-wien@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20110924T140000Z
 DTEND:20110924T154500Z
 SUMMARY:FC Wacker Innsbruck 0-3 Rapid Wien
@@ -1264,7 +1409,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20111001-fc-wacker-innsbruck-kapfenberger-sv-1919-dia@spor
  tcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20111001
 DTEND;VALUE=DATE:20111002
 SUMMARY:WACKER | Avstriya Bundesliqası | T10 | 🏟️ | Kapfenberger SV 1
@@ -1273,7 +1418,7 @@ DESCRIPTION:Başlanğıc: 16:00 (Europe/Madrid) · Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20111001-fc-wacker-innsbruck-kapfenberger-sv-1919@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20111001T140000Z
 DTEND:20111001T154500Z
 SUMMARY:FC Wacker Innsbruck 3-1 Kapfenberger SV 1919
@@ -1281,7 +1426,7 @@ DESCRIPTION:Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20111015-rb-salzburg-fc-wacker-innsbruck-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20111015
 DTEND;VALUE=DATE:20111016
 SUMMARY:WACKER | Avstriya Bundesliqası | T11 | ✈️ | RB Salzburg 🇦
@@ -1291,7 +1436,7 @@ DESCRIPTION:Başlanğıc: 18:30 (Europe/Madrid) · Avstriya Bundesliqası\n
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20111015-rb-salzburg-fc-wacker-innsbruck@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20111015T163000Z
 DTEND:20111015T181500Z
 SUMMARY:RB Salzburg 1-1 FC Wacker Innsbruck
@@ -1301,7 +1446,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20111022-fc-trenkwalder-admira-fc-wacker-innsbruck-dia@spo
  rtcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20111022
 DTEND;VALUE=DATE:20111023
 SUMMARY:WACKER | Avstriya Bundesliqası | T12 | ✈️ | FC Trenkwalder Adm
@@ -1311,7 +1456,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20111022-fc-trenkwalder-admira-fc-wacker-innsbruck@sportca
  l
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20111022T163000Z
 DTEND:20111022T181500Z
 SUMMARY:FC Trenkwalder Admira 3-2 FC Wacker Innsbruck
@@ -1319,7 +1464,7 @@ DESCRIPTION:Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:austriancup-20111025-wacker-innsbruck-sv-grodig-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20111025
 DTEND;VALUE=DATE:20111026
 SUMMARY:WACKER INNSBRUCK | Avstriya Kuboku | Üçüncü mərhələ | 🏟
@@ -1328,7 +1473,7 @@ DESCRIPTION:Avstriya Kuboku
 END:VEVENT
 BEGIN:VEVENT
 UID:austriancup-20111025-wacker-innsbruck-sv-grodig@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20111025
 DTEND;VALUE=DATE:20111026
 SUMMARY:Wacker Innsbruck 0-1 SV Grödig
@@ -1337,7 +1482,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20111029-fc-wacker-innsbruck-1-wiener-neustadter-sc-dia@sp
  ortcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20111029
 DTEND;VALUE=DATE:20111030
 SUMMARY:WACKER | Avstriya Bundesliqası | T13 | 🏟️ | 1. Wiener Neustä
@@ -1347,7 +1492,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20111029-fc-wacker-innsbruck-1-wiener-neustadter-sc@sportc
  al
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20111029T163000Z
 DTEND:20111029T181500Z
 SUMMARY:FC Wacker Innsbruck 2-0 1. Wiener Neustädter SC
@@ -1355,7 +1500,7 @@ DESCRIPTION:Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20111106-austria-wien-fc-wacker-innsbruck-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20111106
 DTEND;VALUE=DATE:20111107
 SUMMARY:WACKER | Avstriya Bundesliqası | T14 | ✈️ | Austria Wien 🇦
@@ -1364,7 +1509,7 @@ DESCRIPTION:Başlanğıc: 18:30 (Europe/Madrid) · Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20111106-austria-wien-fc-wacker-innsbruck@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20111106T173000Z
 DTEND:20111106T191500Z
 SUMMARY:Austria Wien 2-2 FC Wacker Innsbruck
@@ -1372,7 +1517,7 @@ DESCRIPTION:Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20111119-fc-wacker-innsbruck-sv-mattersburg-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20111119
 DTEND;VALUE=DATE:20111120
 SUMMARY:WACKER | Avstriya Bundesliqası | T15 | 🏟️ | SV Mattersburg 
@@ -1381,7 +1526,7 @@ DESCRIPTION:Başlanğıc: 18:30 (Europe/Madrid) · Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20111119-fc-wacker-innsbruck-sv-mattersburg@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20111119T173000Z
 DTEND:20111119T191500Z
 SUMMARY:FC Wacker Innsbruck 1-1 SV Mattersburg
@@ -1389,7 +1534,7 @@ DESCRIPTION:Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20111126-sv-ried-fc-wacker-innsbruck-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20111126
 DTEND;VALUE=DATE:20111127
 SUMMARY:WACKER | Avstriya Bundesliqası | T16 | ✈️ | SV Ried 🇦🇹
@@ -1398,7 +1543,7 @@ DESCRIPTION:Başlanğıc: 16:00 (Europe/Madrid) · Avstriya Bundesliqası\n
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20111126-sv-ried-fc-wacker-innsbruck@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20111126T150000Z
 DTEND:20111126T164500Z
 SUMMARY:SV Ried 1-0 FC Wacker Innsbruck
@@ -1407,7 +1552,7 @@ LOCATION:BWT X Upper Austrian Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20111204-fc-wacker-innsbruck-sturm-graz-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20111204
 DTEND;VALUE=DATE:20111205
 SUMMARY:WACKER | Avstriya Bundesliqası | T17 | 🏟️ | Sturm Graz 🇦
@@ -1416,7 +1561,7 @@ DESCRIPTION:Başlanğıc: 16:00 (Europe/Madrid) · Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20111204-fc-wacker-innsbruck-sturm-graz@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20111204T150000Z
 DTEND:20111204T164500Z
 SUMMARY:FC Wacker Innsbruck 1-0 Sturm Graz
@@ -1424,7 +1569,7 @@ DESCRIPTION:Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20111210-rapid-wien-fc-wacker-innsbruck-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20111210
 DTEND;VALUE=DATE:20111211
 SUMMARY:WACKER | Avstriya Bundesliqası | T18 | ✈️ | Rapid Wien 🇦
@@ -1433,7 +1578,7 @@ DESCRIPTION:Başlanğıc: 16:00 (Europe/Madrid) · Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20111210-rapid-wien-fc-wacker-innsbruck@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20111210T150000Z
 DTEND:20111210T164500Z
 SUMMARY:Rapid Wien 0-0 FC Wacker Innsbruck
@@ -1442,7 +1587,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20111217-kapfenberger-sv-1919-fc-wacker-innsbruck-dia@spor
  tcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20111217
 DTEND;VALUE=DATE:20111218
 SUMMARY:WACKER | Avstriya Bundesliqası | T19 | ✈️ | Kapfenberger SV 19
@@ -1451,7 +1596,7 @@ DESCRIPTION:Başlanğıc: 18:30 (Europe/Madrid) · Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20111217-kapfenberger-sv-1919-fc-wacker-innsbruck@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20111217T173000Z
 DTEND:20111217T191500Z
 SUMMARY:Kapfenberger SV 1919 0-1 FC Wacker Innsbruck
@@ -1460,7 +1605,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20120218-fc-wacker-innsbruck-fc-trenkwalder-admira-dia@spo
  rtcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20120218
 DTEND;VALUE=DATE:20120219
 SUMMARY:WACKER | Avstriya Bundesliqası | T21 | 🏟️ | FC Trenkwalder Ad
@@ -1470,7 +1615,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20120218-fc-wacker-innsbruck-fc-trenkwalder-admira@sportca
  l
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20120218T150000Z
 DTEND:20120218T164500Z
 SUMMARY:FC Wacker Innsbruck 2-1 FC Trenkwalder Admira
@@ -1479,7 +1624,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20120225-1-wiener-neustadter-sc-fc-wacker-innsbruck-dia@sp
  ortcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20120225
 DTEND;VALUE=DATE:20120226
 SUMMARY:WACKER | Avstriya Bundesliqası | T22 | ✈️ | 1. Wiener Neustäd
@@ -1489,7 +1634,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20120225-1-wiener-neustadter-sc-fc-wacker-innsbruck@sportc
  al
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20120225T173000Z
 DTEND:20120225T191500Z
 SUMMARY:1. Wiener Neustädter SC 0-0 FC Wacker Innsbruck
@@ -1497,7 +1642,7 @@ DESCRIPTION:Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20120303-fc-wacker-innsbruck-austria-wien-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20120303
 DTEND;VALUE=DATE:20120304
 SUMMARY:WACKER | Avstriya Bundesliqası | T23 | 🏟️ | Austria Wien 🇦
@@ -1506,7 +1651,7 @@ DESCRIPTION:Başlanğıc: 18:30 (Europe/Madrid) · Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20120303-fc-wacker-innsbruck-austria-wien@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20120303T173000Z
 DTEND:20120303T191500Z
 SUMMARY:FC Wacker Innsbruck 0-1 Austria Wien
@@ -1514,7 +1659,7 @@ DESCRIPTION:Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20120307-fc-wacker-innsbruck-rb-salzburg-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20120307
 DTEND;VALUE=DATE:20120308
 SUMMARY:WACKER | Avstriya Bundesliqası | T20 | 🏟️ | RB Salzburg 🇦
@@ -1523,7 +1668,7 @@ DESCRIPTION:Başlanğıc: 18:30 (Europe/Madrid) · Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20120307-fc-wacker-innsbruck-rb-salzburg@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20120307T173000Z
 DTEND:20120307T191500Z
 SUMMARY:FC Wacker Innsbruck 1-1 RB Salzburg
@@ -1531,7 +1676,7 @@ DESCRIPTION:Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20120310-sv-mattersburg-fc-wacker-innsbruck-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20120310
 DTEND;VALUE=DATE:20120311
 SUMMARY:WACKER | Avstriya Bundesliqası | T24 | ✈️ | SV Mattersburg 
@@ -1540,7 +1685,7 @@ DESCRIPTION:Başlanğıc: 18:30 (Europe/Madrid) · Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20120310-sv-mattersburg-fc-wacker-innsbruck@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20120310T173000Z
 DTEND:20120310T191500Z
 SUMMARY:SV Mattersburg 0-1 FC Wacker Innsbruck
@@ -1548,7 +1693,7 @@ DESCRIPTION:Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20120317-fc-wacker-innsbruck-sv-ried-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20120317
 DTEND;VALUE=DATE:20120318
 SUMMARY:WACKER | Avstriya Bundesliqası | T25 | 🏟️ | SV Ried 🇦🇹
@@ -1556,7 +1701,7 @@ DESCRIPTION:Başlanğıc: 18:30 (Europe/Madrid) · Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20120317-fc-wacker-innsbruck-sv-ried@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20120317T173000Z
 DTEND:20120317T191500Z
 SUMMARY:FC Wacker Innsbruck 0-0 SV Ried
@@ -1564,7 +1709,7 @@ DESCRIPTION:Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20120321-sturm-graz-fc-wacker-innsbruck-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20120321
 DTEND;VALUE=DATE:20120322
 SUMMARY:WACKER | Avstriya Bundesliqası | T26 | ✈️ | Sturm Graz 🇦
@@ -1573,7 +1718,7 @@ DESCRIPTION:Başlanğıc: 20:30 (Europe/Madrid) · Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20120321-sturm-graz-fc-wacker-innsbruck@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20120321T193000Z
 DTEND:20120321T211500Z
 SUMMARY:Sturm Graz 1-0 FC Wacker Innsbruck
@@ -1581,7 +1726,7 @@ DESCRIPTION:Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20120325-fc-wacker-innsbruck-rapid-wien-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20120325
 DTEND;VALUE=DATE:20120326
 SUMMARY:WACKER | Avstriya Bundesliqası | T27 | 🏟️ | Rapid Wien 🇦
@@ -1590,7 +1735,7 @@ DESCRIPTION:Başlanğıc: 16:00 (Europe/Madrid) · Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20120325-fc-wacker-innsbruck-rapid-wien@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20120325T140000Z
 DTEND:20120325T154500Z
 SUMMARY:FC Wacker Innsbruck 2-1 Rapid Wien
@@ -1599,7 +1744,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20120331-fc-wacker-innsbruck-kapfenberger-sv-1919-dia@spor
  tcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20120331
 DTEND;VALUE=DATE:20120401
 SUMMARY:WACKER | Avstriya Bundesliqası | T28 | 🏟️ | Kapfenberger SV 1
@@ -1608,7 +1753,7 @@ DESCRIPTION:Başlanğıc: 18:30 (Europe/Madrid) · Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20120331-fc-wacker-innsbruck-kapfenberger-sv-1919@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20120331T163000Z
 DTEND:20120331T181500Z
 SUMMARY:FC Wacker Innsbruck 2-0 Kapfenberger SV 1919
@@ -1616,7 +1761,7 @@ DESCRIPTION:Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20120407-rb-salzburg-fc-wacker-innsbruck-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20120407
 DTEND;VALUE=DATE:20120408
 SUMMARY:WACKER | Avstriya Bundesliqası | T29 | ✈️ | RB Salzburg 🇦
@@ -1626,7 +1771,7 @@ DESCRIPTION:Başlanğıc: 16:00 (Europe/Madrid) · Avstriya Bundesliqası\n
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20120407-rb-salzburg-fc-wacker-innsbruck@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20120407T140000Z
 DTEND:20120407T154500Z
 SUMMARY:RB Salzburg 2-0 FC Wacker Innsbruck
@@ -1636,7 +1781,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20120414-fc-trenkwalder-admira-fc-wacker-innsbruck-dia@spo
  rtcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20120414
 DTEND;VALUE=DATE:20120415
 SUMMARY:WACKER | Avstriya Bundesliqası | T30 | ✈️ | FC Trenkwalder Adm
@@ -1646,7 +1791,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20120414-fc-trenkwalder-admira-fc-wacker-innsbruck@sportca
  l
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20120414T163000Z
 DTEND:20120414T181500Z
 SUMMARY:FC Trenkwalder Admira 1-1 FC Wacker Innsbruck
@@ -1655,7 +1800,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20120421-fc-wacker-innsbruck-1-wiener-neustadter-sc-dia@sp
  ortcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20120421
 DTEND;VALUE=DATE:20120422
 SUMMARY:WACKER | Avstriya Bundesliqası | T31 | 🏟️ | 1. Wiener Neustä
@@ -1665,7 +1810,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20120421-fc-wacker-innsbruck-1-wiener-neustadter-sc@sportc
  al
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20120421T140000Z
 DTEND:20120421T154500Z
 SUMMARY:FC Wacker Innsbruck 2-0 1. Wiener Neustädter SC
@@ -1673,7 +1818,7 @@ DESCRIPTION:Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20120428-austria-wien-fc-wacker-innsbruck-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20120428
 DTEND;VALUE=DATE:20120429
 SUMMARY:WACKER | Avstriya Bundesliqası | T32 | ✈️ | Austria Wien 🇦
@@ -1682,7 +1827,7 @@ DESCRIPTION:Başlanğıc: 16:00 (Europe/Madrid) · Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20120428-austria-wien-fc-wacker-innsbruck@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20120428T140000Z
 DTEND:20120428T154500Z
 SUMMARY:Austria Wien 3-0 FC Wacker Innsbruck
@@ -1690,7 +1835,7 @@ DESCRIPTION:Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20120505-fc-wacker-innsbruck-sv-mattersburg-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20120505
 DTEND;VALUE=DATE:20120506
 SUMMARY:WACKER | Avstriya Bundesliqası | T33 | 🏟️ | SV Mattersburg 
@@ -1699,7 +1844,7 @@ DESCRIPTION:Başlanğıc: 18:30 (Europe/Madrid) · Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20120505-fc-wacker-innsbruck-sv-mattersburg@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20120505T163000Z
 DTEND:20120505T181500Z
 SUMMARY:FC Wacker Innsbruck 3-6 SV Mattersburg
@@ -1707,7 +1852,7 @@ DESCRIPTION:Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20120510-sv-ried-fc-wacker-innsbruck-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20120510
 DTEND;VALUE=DATE:20120511
 SUMMARY:WACKER | Avstriya Bundesliqası | T34 | ✈️ | SV Ried 🇦🇹
@@ -1716,7 +1861,7 @@ DESCRIPTION:Başlanğıc: 20:30 (Europe/Madrid) · Avstriya Bundesliqası\n
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20120510-sv-ried-fc-wacker-innsbruck@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20120510T183000Z
 DTEND:20120510T201500Z
 SUMMARY:SV Ried 1-1 FC Wacker Innsbruck
@@ -1725,7 +1870,7 @@ LOCATION:BWT X Upper Austrian Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20120513-fc-wacker-innsbruck-sturm-graz-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20120513
 DTEND;VALUE=DATE:20120514
 SUMMARY:WACKER | Avstriya Bundesliqası | T35 | 🏟️ | Sturm Graz 🇦
@@ -1734,7 +1879,7 @@ DESCRIPTION:Başlanğıc: 16:00 (Europe/Madrid) · Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20120513-fc-wacker-innsbruck-sturm-graz@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20120513T140000Z
 DTEND:20120513T154500Z
 SUMMARY:FC Wacker Innsbruck 1-1 Sturm Graz
@@ -1742,7 +1887,7 @@ DESCRIPTION:Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20120517-rapid-wien-fc-wacker-innsbruck-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20120517
 DTEND;VALUE=DATE:20120518
 SUMMARY:WACKER | Avstriya Bundesliqası | T36 | ✈️ | Rapid Wien 🇦
@@ -1751,7 +1896,7 @@ DESCRIPTION:Başlanğıc: 16:00 (Europe/Madrid) · Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20120517-rapid-wien-fc-wacker-innsbruck@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20120517T140000Z
 DTEND:20120517T154500Z
 SUMMARY:Rapid Wien 2-0 FC Wacker Innsbruck
@@ -1759,7 +1904,7 @@ DESCRIPTION:Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:austriancup-20120713-gratkorn-wacker-innsbruck-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20120713
 DTEND;VALUE=DATE:20120714
 SUMMARY:WACKER INNSBRUCK | Avstriya Kuboku | Birinci mərhələ | ✈️ | 
@@ -1768,7 +1913,7 @@ DESCRIPTION:Avstriya Kuboku
 END:VEVENT
 BEGIN:VEVENT
 UID:austriancup-20120713-gratkorn-wacker-innsbruck@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20120713
 DTEND;VALUE=DATE:20120714
 SUMMARY:Gratkorn 0-0 Wacker Innsbruck
@@ -1777,7 +1922,7 @@ DESCRIPTION:Avstriya Kuboku\nWacker Innsbruck won 5–4 on penalties. After
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20120721-rapid-wien-fc-wacker-innsbruck-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20120721
 DTEND;VALUE=DATE:20120722
 SUMMARY:WACKER | Avstriya Bundesliqası | T1 | ✈️ | Rapid Wien 🇦🇹
@@ -1785,7 +1930,7 @@ DESCRIPTION:Başlanğıc: 18:30 (Europe/Madrid) · Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20120721-rapid-wien-fc-wacker-innsbruck@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20120721T163000Z
 DTEND:20120721T181500Z
 SUMMARY:Rapid Wien 4-0 FC Wacker Innsbruck
@@ -1793,7 +1938,7 @@ DESCRIPTION:Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20120729-fc-wacker-innsbruck-fc-admira-wacker-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20120729
 DTEND;VALUE=DATE:20120730
 SUMMARY:WACKER | Avstriya Bundesliqası | T2 | 🏟️ | FC Admira Wacker 
@@ -1802,7 +1947,7 @@ DESCRIPTION:Başlanğıc: 16:00 (Europe/Madrid) · Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20120729-fc-wacker-innsbruck-fc-admira-wacker@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20120729T140000Z
 DTEND:20120729T154500Z
 SUMMARY:FC Wacker Innsbruck 1-2 FC Admira Wacker
@@ -1810,7 +1955,7 @@ DESCRIPTION:Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20120805-sv-ried-fc-wacker-innsbruck-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20120805
 DTEND;VALUE=DATE:20120806
 SUMMARY:WACKER | Avstriya Bundesliqası | T3 | ✈️ | SV Ried 🇦🇹
@@ -1819,7 +1964,7 @@ DESCRIPTION:Başlanğıc: 16:00 (Europe/Madrid) · Avstriya Bundesliqası\n
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20120805-sv-ried-fc-wacker-innsbruck@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20120805T140000Z
 DTEND:20120805T154500Z
 SUMMARY:SV Ried 2-0 FC Wacker Innsbruck
@@ -1828,7 +1973,7 @@ LOCATION:BWT X Upper Austrian Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20120811-fc-wacker-innsbruck-sv-mattersburg-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20120811
 DTEND;VALUE=DATE:20120812
 SUMMARY:WACKER | Avstriya Bundesliqası | T4 | 🏟️ | SV Mattersburg 
@@ -1837,7 +1982,7 @@ DESCRIPTION:Başlanğıc: 18:30 (Europe/Madrid) · Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20120811-fc-wacker-innsbruck-sv-mattersburg@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20120811T163000Z
 DTEND:20120811T181500Z
 SUMMARY:FC Wacker Innsbruck 2-1 SV Mattersburg
@@ -1846,7 +1991,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20120818-fc-wacker-innsbruck-1-wiener-neustadter-sc-dia@sp
  ortcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20120818
 DTEND;VALUE=DATE:20120819
 SUMMARY:WACKER | Avstriya Bundesliqası | T5 | 🏟️ | 1. Wiener Neustäd
@@ -1856,7 +2001,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20120818-fc-wacker-innsbruck-1-wiener-neustadter-sc@sportc
  al
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20120818T163000Z
 DTEND:20120818T181500Z
 SUMMARY:FC Wacker Innsbruck 2-3 1. Wiener Neustädter SC
@@ -1864,7 +2009,7 @@ DESCRIPTION:Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20120825-austria-wien-fc-wacker-innsbruck-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20120825
 DTEND;VALUE=DATE:20120826
 SUMMARY:WACKER | Avstriya Bundesliqası | T6 | ✈️ | Austria Wien 🇦
@@ -1873,7 +2018,7 @@ DESCRIPTION:Başlanğıc: 18:30 (Europe/Madrid) · Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20120825-austria-wien-fc-wacker-innsbruck@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20120825T163000Z
 DTEND:20120825T181500Z
 SUMMARY:Austria Wien 2-0 FC Wacker Innsbruck
@@ -1881,7 +2026,7 @@ DESCRIPTION:Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20120901-fc-wacker-innsbruck-rb-salzburg-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20120901
 DTEND;VALUE=DATE:20120902
 SUMMARY:WACKER | Avstriya Bundesliqası | T7 | 🏟️ | RB Salzburg 🇦
@@ -1890,7 +2035,7 @@ DESCRIPTION:Başlanğıc: 18:30 (Europe/Madrid) · Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20120901-fc-wacker-innsbruck-rb-salzburg@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20120901T163000Z
 DTEND:20120901T181500Z
 SUMMARY:FC Wacker Innsbruck 0-4 RB Salzburg
@@ -1898,7 +2043,7 @@ DESCRIPTION:Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20120915-sturm-graz-fc-wacker-innsbruck-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20120915
 DTEND;VALUE=DATE:20120916
 SUMMARY:WACKER | Avstriya Bundesliqası | T8 | ✈️ | Sturm Graz 🇦🇹
@@ -1906,7 +2051,7 @@ DESCRIPTION:Başlanğıc: 18:30 (Europe/Madrid) · Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20120915-sturm-graz-fc-wacker-innsbruck@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20120915T163000Z
 DTEND:20120915T181500Z
 SUMMARY:Sturm Graz 3-0 FC Wacker Innsbruck
@@ -1914,7 +2059,7 @@ DESCRIPTION:Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20120922-fc-wacker-innsbruck-wolfsberger-ac-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20120922
 DTEND;VALUE=DATE:20120923
 SUMMARY:WACKER | Avstriya Bundesliqası | T9 | 🏟️ | Wolfsberger AC 
@@ -1923,7 +2068,7 @@ DESCRIPTION:Başlanğıc: 18:30 (Europe/Madrid) · Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20120922-fc-wacker-innsbruck-wolfsberger-ac@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20120922T163000Z
 DTEND:20120922T181500Z
 SUMMARY:FC Wacker Innsbruck 0-1 Wolfsberger AC
@@ -1931,7 +2076,7 @@ DESCRIPTION:Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:austriancup-20120925-sollenau-wacker-innsbruck-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20120925
 DTEND;VALUE=DATE:20120926
 SUMMARY:WACKER INNSBRUCK | Avstriya Kuboku | Ikinci mərhələ | ✈️ | S
@@ -1940,7 +2085,7 @@ DESCRIPTION:Avstriya Kuboku
 END:VEVENT
 BEGIN:VEVENT
 UID:austriancup-20120925-sollenau-wacker-innsbruck@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20120925
 DTEND;VALUE=DATE:20120926
 SUMMARY:Sollenau 1-5 Wacker Innsbruck
@@ -1948,7 +2093,7 @@ DESCRIPTION:Avstriya Kuboku\nƏlavə vaxtdan sonra.
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20120929-fc-wacker-innsbruck-rapid-wien-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20120929
 DTEND;VALUE=DATE:20120930
 SUMMARY:WACKER | Avstriya Bundesliqası | T10 | 🏟️ | Rapid Wien 🇦
@@ -1957,7 +2102,7 @@ DESCRIPTION:Başlanğıc: 18:30 (Europe/Madrid) · Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20120929-fc-wacker-innsbruck-rapid-wien@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20120929T163000Z
 DTEND:20120929T181500Z
 SUMMARY:FC Wacker Innsbruck 0-2 Rapid Wien
@@ -1965,7 +2110,7 @@ DESCRIPTION:Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20121006-fc-admira-wacker-fc-wacker-innsbruck-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20121006
 DTEND;VALUE=DATE:20121007
 SUMMARY:WACKER | Avstriya Bundesliqası | T11 | ✈️ | FC Admira Wacker 
@@ -1974,7 +2119,7 @@ DESCRIPTION:Başlanğıc: 18:30 (Europe/Madrid) · Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20121006-fc-admira-wacker-fc-wacker-innsbruck@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20121006T163000Z
 DTEND:20121006T181500Z
 SUMMARY:FC Admira Wacker 4-1 FC Wacker Innsbruck
@@ -1982,7 +2127,7 @@ DESCRIPTION:Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20121020-fc-wacker-innsbruck-sv-ried-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20121020
 DTEND;VALUE=DATE:20121021
 SUMMARY:WACKER | Avstriya Bundesliqası | T12 | 🏟️ | SV Ried 🇦🇹
@@ -1990,7 +2135,7 @@ DESCRIPTION:Başlanğıc: 18:30 (Europe/Madrid) · Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20121020-fc-wacker-innsbruck-sv-ried@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20121020T163000Z
 DTEND:20121020T181500Z
 SUMMARY:FC Wacker Innsbruck 1-0 SV Ried
@@ -1998,7 +2143,7 @@ DESCRIPTION:Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20121027-sv-mattersburg-fc-wacker-innsbruck-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20121027
 DTEND;VALUE=DATE:20121028
 SUMMARY:WACKER | Avstriya Bundesliqası | T13 | ✈️ | SV Mattersburg 
@@ -2007,7 +2152,7 @@ DESCRIPTION:Başlanğıc: 18:30 (Europe/Madrid) · Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20121027-sv-mattersburg-fc-wacker-innsbruck@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20121027T163000Z
 DTEND:20121027T181500Z
 SUMMARY:SV Mattersburg 1-2 FC Wacker Innsbruck
@@ -2015,7 +2160,7 @@ DESCRIPTION:Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:austriancup-20121030-sturm-graz-wacker-innsbruck-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20121030
 DTEND;VALUE=DATE:20121031
 SUMMARY:WACKER INNSBRUCK | Avstriya Kuboku | Üçüncü mərhələ | ✈️
@@ -2024,7 +2169,7 @@ DESCRIPTION:Avstriya Kuboku
 END:VEVENT
 BEGIN:VEVENT
 UID:austriancup-20121030-sturm-graz-wacker-innsbruck@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20121030
 DTEND;VALUE=DATE:20121031
 SUMMARY:Sturm Graz 1-2 Wacker Innsbruck
@@ -2033,7 +2178,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20121103-1-wiener-neustadter-sc-fc-wacker-innsbruck-dia@sp
  ortcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20121103
 DTEND;VALUE=DATE:20121104
 SUMMARY:WACKER | Avstriya Bundesliqası | T14 | ✈️ | 1. Wiener Neustäd
@@ -2043,7 +2188,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20121103-1-wiener-neustadter-sc-fc-wacker-innsbruck@sportc
  al
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20121103T150000Z
 DTEND:20121103T164500Z
 SUMMARY:1. Wiener Neustädter SC 0-1 FC Wacker Innsbruck
@@ -2051,7 +2196,7 @@ DESCRIPTION:Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20121110-fc-wacker-innsbruck-austria-wien-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20121110
 DTEND;VALUE=DATE:20121111
 SUMMARY:WACKER | Avstriya Bundesliqası | T15 | 🏟️ | Austria Wien 🇦
@@ -2060,7 +2205,7 @@ DESCRIPTION:Başlanğıc: 18:30 (Europe/Madrid) · Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20121110-fc-wacker-innsbruck-austria-wien@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20121110T173000Z
 DTEND:20121110T191500Z
 SUMMARY:FC Wacker Innsbruck 0-3 Austria Wien
@@ -2068,7 +2213,7 @@ DESCRIPTION:Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20121118-rb-salzburg-fc-wacker-innsbruck-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20121118
 DTEND;VALUE=DATE:20121119
 SUMMARY:WACKER | Avstriya Bundesliqası | T16 | ✈️ | RB Salzburg 🇦
@@ -2078,7 +2223,7 @@ DESCRIPTION:Başlanğıc: 16:00 (Europe/Madrid) · Avstriya Bundesliqası\n
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20121118-rb-salzburg-fc-wacker-innsbruck@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20121118T150000Z
 DTEND:20121118T164500Z
 SUMMARY:RB Salzburg 2-0 FC Wacker Innsbruck
@@ -2087,7 +2232,7 @@ LOCATION:Red Bull Arena\, Wals-Siezenheim
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20121124-fc-wacker-innsbruck-sturm-graz-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20121124
 DTEND;VALUE=DATE:20121125
 SUMMARY:WACKER | Avstriya Bundesliqası | T17 | 🏟️ | Sturm Graz 🇦
@@ -2097,7 +2242,7 @@ DESCRIPTION:Başlanğıc: 16:00 (Europe/Madrid) · Avstriya Bundesliqası\n
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20121124-fc-wacker-innsbruck-sturm-graz@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20121124T150000Z
 DTEND:20121124T164500Z
 SUMMARY:FC Wacker Innsbruck 0-3 Sturm Graz
@@ -2106,7 +2251,7 @@ LOCATION:[awarded]
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20121201-wolfsberger-ac-fc-wacker-innsbruck-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20121201
 DTEND;VALUE=DATE:20121202
 SUMMARY:WACKER | Avstriya Bundesliqası | T18 | ✈️ | Wolfsberger AC 
@@ -2116,7 +2261,7 @@ DESCRIPTION:Başlanğıc: 16:00 (Europe/Madrid) · Avstriya Bundesliqası\n
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20121201-wolfsberger-ac-fc-wacker-innsbruck@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20121201T150000Z
 DTEND:20121201T164500Z
 SUMMARY:Wolfsberger AC 2-2 FC Wacker Innsbruck
@@ -2125,7 +2270,7 @@ LOCATION:Lavanttal-Arena\, Wolfsberg
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20121209-rapid-wien-fc-wacker-innsbruck-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20121209
 DTEND;VALUE=DATE:20121210
 SUMMARY:WACKER | Avstriya Bundesliqası | T19 | ✈️ | Rapid Wien 🇦
@@ -2134,7 +2279,7 @@ DESCRIPTION:Başlanğıc: 16:00 (Europe/Madrid) · Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20121209-rapid-wien-fc-wacker-innsbruck@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20121209T150000Z
 DTEND:20121209T164500Z
 SUMMARY:Rapid Wien 2-1 FC Wacker Innsbruck
@@ -2142,7 +2287,7 @@ DESCRIPTION:Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20121215-fc-wacker-innsbruck-fc-admira-wacker-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20121215
 DTEND;VALUE=DATE:20121216
 SUMMARY:WACKER | Avstriya Bundesliqası | T20 | 🏟️ | FC Admira Wacker 
@@ -2151,7 +2296,7 @@ DESCRIPTION:Başlanğıc: 18:30 (Europe/Madrid) · Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20121215-fc-wacker-innsbruck-fc-admira-wacker@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20121215T173000Z
 DTEND:20121215T191500Z
 SUMMARY:FC Wacker Innsbruck 3-1 FC Admira Wacker
@@ -2159,7 +2304,7 @@ DESCRIPTION:Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20130216-sv-ried-fc-wacker-innsbruck-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20130216
 DTEND;VALUE=DATE:20130217
 SUMMARY:WACKER | Avstriya Bundesliqası | T21 | ✈️ | SV Ried 🇦🇹
@@ -2168,7 +2313,7 @@ DESCRIPTION:Başlanğıc: 16:00 (Europe/Madrid) · Avstriya Bundesliqası\n
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20130216-sv-ried-fc-wacker-innsbruck@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20130216T150000Z
 DTEND:20130216T164500Z
 SUMMARY:SV Ried 3-0 FC Wacker Innsbruck
@@ -2177,7 +2322,7 @@ LOCATION:BWT X Upper Austrian Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20130223-fc-wacker-innsbruck-sv-mattersburg-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20130223
 DTEND;VALUE=DATE:20130224
 SUMMARY:WACKER | Avstriya Bundesliqası | T22 | 🏟️ | SV Mattersburg 
@@ -2186,7 +2331,7 @@ DESCRIPTION:Başlanğıc: 16:00 (Europe/Madrid) · Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20130223-fc-wacker-innsbruck-sv-mattersburg@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20130223T150000Z
 DTEND:20130223T164500Z
 SUMMARY:FC Wacker Innsbruck 2-0 SV Mattersburg
@@ -2195,7 +2340,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20130227-fc-wacker-innsbruck-1-wiener-neustadter-sc-dia@sp
  ortcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20130227
 DTEND;VALUE=DATE:20130228
 SUMMARY:WACKER | Avstriya Bundesliqası | T23 | 🏟️ | 1. Wiener Neustä
@@ -2205,7 +2350,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20130227-fc-wacker-innsbruck-1-wiener-neustadter-sc@sportc
  al
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20130227T193000Z
 DTEND:20130227T211500Z
 SUMMARY:FC Wacker Innsbruck 1-0 1. Wiener Neustädter SC
@@ -2213,7 +2358,7 @@ DESCRIPTION:Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20130302-austria-wien-fc-wacker-innsbruck-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20130302
 DTEND;VALUE=DATE:20130303
 SUMMARY:WACKER | Avstriya Bundesliqası | T24 | ✈️ | Austria Wien 🇦
@@ -2222,7 +2367,7 @@ DESCRIPTION:Başlanğıc: 18:30 (Europe/Madrid) · Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20130302-austria-wien-fc-wacker-innsbruck@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20130302T173000Z
 DTEND:20130302T191500Z
 SUMMARY:Austria Wien 4-0 FC Wacker Innsbruck
@@ -2230,7 +2375,7 @@ DESCRIPTION:Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20130310-fc-wacker-innsbruck-rb-salzburg-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20130310
 DTEND;VALUE=DATE:20130311
 SUMMARY:WACKER | Avstriya Bundesliqası | T25 | 🏟️ | RB Salzburg 🇦
@@ -2239,7 +2384,7 @@ DESCRIPTION:Başlanğıc: 16:00 (Europe/Madrid) · Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20130310-fc-wacker-innsbruck-rb-salzburg@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20130310T150000Z
 DTEND:20130310T164500Z
 SUMMARY:FC Wacker Innsbruck 2-3 RB Salzburg
@@ -2247,7 +2392,7 @@ DESCRIPTION:Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20130316-sturm-graz-fc-wacker-innsbruck-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20130316
 DTEND;VALUE=DATE:20130317
 SUMMARY:WACKER | Avstriya Bundesliqası | T26 | ✈️ | Sturm Graz 🇦
@@ -2256,7 +2401,7 @@ DESCRIPTION:Başlanğıc: 18:30 (Europe/Madrid) · Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20130316-sturm-graz-fc-wacker-innsbruck@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20130316T173000Z
 DTEND:20130316T191500Z
 SUMMARY:Sturm Graz 3-2 FC Wacker Innsbruck
@@ -2264,7 +2409,7 @@ DESCRIPTION:Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20130330-fc-wacker-innsbruck-wolfsberger-ac-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20130330
 DTEND;VALUE=DATE:20130331
 SUMMARY:WACKER | Avstriya Bundesliqası | T27 | 🏟️ | Wolfsberger AC 
@@ -2273,7 +2418,7 @@ DESCRIPTION:Başlanğıc: 18:30 (Europe/Madrid) · Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20130330-fc-wacker-innsbruck-wolfsberger-ac@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20130330T173000Z
 DTEND:20130330T191500Z
 SUMMARY:FC Wacker Innsbruck 2-3 Wolfsberger AC
@@ -2281,7 +2426,7 @@ DESCRIPTION:Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20130406-fc-wacker-innsbruck-rapid-wien-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20130406
 DTEND;VALUE=DATE:20130407
 SUMMARY:WACKER | Avstriya Bundesliqası | T28 | 🏟️ | Rapid Wien 🇦
@@ -2290,7 +2435,7 @@ DESCRIPTION:Başlanğıc: 16:00 (Europe/Madrid) · Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20130406-fc-wacker-innsbruck-rapid-wien@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20130406T140000Z
 DTEND:20130406T154500Z
 SUMMARY:FC Wacker Innsbruck 1-1 Rapid Wien
@@ -2298,7 +2443,7 @@ DESCRIPTION:Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20130413-fc-admira-wacker-fc-wacker-innsbruck-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20130413
 DTEND;VALUE=DATE:20130414
 SUMMARY:WACKER | Avstriya Bundesliqası | T29 | ✈️ | FC Admira Wacker 
@@ -2307,7 +2452,7 @@ DESCRIPTION:Başlanğıc: 18:30 (Europe/Madrid) · Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20130413-fc-admira-wacker-fc-wacker-innsbruck@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20130413T163000Z
 DTEND:20130413T181500Z
 SUMMARY:FC Admira Wacker 4-3 FC Wacker Innsbruck
@@ -2315,7 +2460,7 @@ DESCRIPTION:Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:austriancup-20130416-wacker-innsbruck-rb-salzburg-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20130416
 DTEND;VALUE=DATE:20130417
 SUMMARY:WACKER INNSBRUCK | Avstriya Kuboku | 1/4 final | 🏟️ | RB Salzb
@@ -2325,7 +2470,7 @@ DESCRIPTION:Başlanğıc: 20:30 (Europe/Madrid) · Avstriya Kuboku\nStadion
 END:VEVENT
 BEGIN:VEVENT
 UID:austriancup-20130416-wacker-innsbruck-rb-salzburg@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20130416T183000Z
 DTEND:20130416T201500Z
 SUMMARY:Wacker Innsbruck 0-3 RB Salzburg
@@ -2334,7 +2479,7 @@ LOCATION:Tivoli-Neu\, Innsbruck
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20130420-fc-wacker-innsbruck-sv-ried-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20130420
 DTEND;VALUE=DATE:20130421
 SUMMARY:WACKER | Avstriya Bundesliqası | T30 | 🏟️ | SV Ried 🇦🇹
@@ -2342,7 +2487,7 @@ DESCRIPTION:Başlanğıc: 18:30 (Europe/Madrid) · Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20130420-fc-wacker-innsbruck-sv-ried@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20130420T163000Z
 DTEND:20130420T181500Z
 SUMMARY:FC Wacker Innsbruck 2-0 SV Ried
@@ -2350,7 +2495,7 @@ DESCRIPTION:Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20130427-sv-mattersburg-fc-wacker-innsbruck-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20130427
 DTEND;VALUE=DATE:20130428
 SUMMARY:WACKER | Avstriya Bundesliqası | T31 | ✈️ | SV Mattersburg 
@@ -2359,7 +2504,7 @@ DESCRIPTION:Başlanğıc: 18:30 (Europe/Madrid) · Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20130427-sv-mattersburg-fc-wacker-innsbruck@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20130427T163000Z
 DTEND:20130427T181500Z
 SUMMARY:SV Mattersburg 1-2 FC Wacker Innsbruck
@@ -2368,7 +2513,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20130504-1-wiener-neustadter-sc-fc-wacker-innsbruck-dia@sp
  ortcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20130504
 DTEND;VALUE=DATE:20130505
 SUMMARY:WACKER | Avstriya Bundesliqası | T32 | ✈️ | 1. Wiener Neustäd
@@ -2378,7 +2523,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20130504-1-wiener-neustadter-sc-fc-wacker-innsbruck@sportc
  al
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20130504T163000Z
 DTEND:20130504T181500Z
 SUMMARY:1. Wiener Neustädter SC 2-2 FC Wacker Innsbruck
@@ -2386,7 +2531,7 @@ DESCRIPTION:Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20130511-fc-wacker-innsbruck-austria-wien-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20130511
 DTEND;VALUE=DATE:20130512
 SUMMARY:WACKER | Avstriya Bundesliqası | T33 | 🏟️ | Austria Wien 🇦
@@ -2395,7 +2540,7 @@ DESCRIPTION:Başlanğıc: 18:30 (Europe/Madrid) · Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20130511-fc-wacker-innsbruck-austria-wien@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20130511T163000Z
 DTEND:20130511T181500Z
 SUMMARY:FC Wacker Innsbruck 0-3 Austria Wien
@@ -2403,7 +2548,7 @@ DESCRIPTION:Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20130518-rb-salzburg-fc-wacker-innsbruck-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20130518
 DTEND;VALUE=DATE:20130519
 SUMMARY:WACKER | Avstriya Bundesliqası | T34 | ✈️ | RB Salzburg 🇦
@@ -2413,7 +2558,7 @@ DESCRIPTION:Başlanğıc: 18:30 (Europe/Madrid) · Avstriya Bundesliqası\n
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20130518-rb-salzburg-fc-wacker-innsbruck@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20130518T163000Z
 DTEND:20130518T181500Z
 SUMMARY:RB Salzburg 3-1 FC Wacker Innsbruck
@@ -2422,7 +2567,7 @@ LOCATION:Red Bull Arena\, Wals-Siezenheim
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20130522-fc-wacker-innsbruck-sturm-graz-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20130522
 DTEND;VALUE=DATE:20130523
 SUMMARY:WACKER | Avstriya Bundesliqası | T35 | 🏟️ | Sturm Graz 🇦
@@ -2431,7 +2576,7 @@ DESCRIPTION:Başlanğıc: 20:30 (Europe/Madrid) · Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20130522-fc-wacker-innsbruck-sturm-graz@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20130522T183000Z
 DTEND:20130522T201500Z
 SUMMARY:FC Wacker Innsbruck 2-1 Sturm Graz
@@ -2439,7 +2584,7 @@ DESCRIPTION:Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20130526-wolfsberger-ac-fc-wacker-innsbruck-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20130526
 DTEND;VALUE=DATE:20130527
 SUMMARY:WACKER | Avstriya Bundesliqası | T36 | ✈️ | Wolfsberger AC 
@@ -2449,7 +2594,7 @@ DESCRIPTION:Başlanğıc: 16:00 (Europe/Madrid) · Avstriya Bundesliqası\n
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20130526-wolfsberger-ac-fc-wacker-innsbruck@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20130526T140000Z
 DTEND:20130526T154500Z
 SUMMARY:Wolfsberger AC 2-3 FC Wacker Innsbruck
@@ -2458,7 +2603,7 @@ LOCATION:Lavanttal-Arena\, Wolfsberg
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20130721-fc-wacker-innsbruck-sturm-graz-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20130721
 DTEND;VALUE=DATE:20130722
 SUMMARY:WACKER | Avstriya Bundesliqası | T1 | 🏟️ | Sturm Graz 🇦
@@ -2467,7 +2612,7 @@ DESCRIPTION:Başlanğıc: 16:30 (Europe/Madrid) · Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20130721-fc-wacker-innsbruck-sturm-graz@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20130721T143000Z
 DTEND:20130721T161500Z
 SUMMARY:FC Wacker Innsbruck 2-2 Sturm Graz
@@ -2475,7 +2620,7 @@ DESCRIPTION:Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20130727-fc-admira-wacker-fc-wacker-innsbruck-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20130727
 DTEND;VALUE=DATE:20130728
 SUMMARY:WACKER | Avstriya Bundesliqası | T2 | ✈️ | FC Admira Wacker 
@@ -2484,7 +2629,7 @@ DESCRIPTION:Başlanğıc: 19:00 (Europe/Madrid) · Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20130727-fc-admira-wacker-fc-wacker-innsbruck@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20130727T170000Z
 DTEND:20130727T184500Z
 SUMMARY:FC Admira Wacker 1-2 FC Wacker Innsbruck
@@ -2492,7 +2637,7 @@ DESCRIPTION:Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20130803-fc-wacker-innsbruck-rb-salzburg-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20130803
 DTEND;VALUE=DATE:20130804
 SUMMARY:WACKER | Avstriya Bundesliqası | T3 | 🏟️ | RB Salzburg 🇦
@@ -2501,7 +2646,7 @@ DESCRIPTION:Başlanğıc: 19:00 (Europe/Madrid) · Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20130803-fc-wacker-innsbruck-rb-salzburg@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20130803T170000Z
 DTEND:20130803T184500Z
 SUMMARY:FC Wacker Innsbruck 1-1 RB Salzburg
@@ -2509,7 +2654,7 @@ DESCRIPTION:Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20130810-wolfsberger-ac-fc-wacker-innsbruck-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20130810
 DTEND;VALUE=DATE:20130811
 SUMMARY:WACKER | Avstriya Bundesliqası | T4 | ✈️ | Wolfsberger AC 🇦
@@ -2519,7 +2664,7 @@ DESCRIPTION:Başlanğıc: 16:30 (Europe/Madrid) · Avstriya Bundesliqası\n
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20130810-wolfsberger-ac-fc-wacker-innsbruck@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20130810T143000Z
 DTEND:20130810T161500Z
 SUMMARY:Wolfsberger AC 1-1 FC Wacker Innsbruck
@@ -2528,7 +2673,7 @@ LOCATION:Lavanttal-Arena\, Wolfsberg
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20130817-fc-wacker-innsbruck-sv-ried-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20130817
 DTEND;VALUE=DATE:20130818
 SUMMARY:WACKER | Avstriya Bundesliqası | T5 | 🏟️ | SV Ried 🇦🇹
@@ -2536,7 +2681,7 @@ DESCRIPTION:Başlanğıc: 19:00 (Europe/Madrid) · Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20130817-fc-wacker-innsbruck-sv-ried@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20130817T170000Z
 DTEND:20130817T184500Z
 SUMMARY:FC Wacker Innsbruck 2-3 SV Ried
@@ -2545,7 +2690,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20130824-1-wiener-neustadter-sc-fc-wacker-innsbruck-dia@sp
  ortcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20130824
 DTEND;VALUE=DATE:20130825
 SUMMARY:WACKER | Avstriya Bundesliqası | T6 | ✈️ | 1. Wiener Neustädt
@@ -2555,7 +2700,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20130824-1-wiener-neustadter-sc-fc-wacker-innsbruck@sportc
  al
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20130824T170000Z
 DTEND:20130824T184500Z
 SUMMARY:1. Wiener Neustädter SC 1-1 FC Wacker Innsbruck
@@ -2563,7 +2708,7 @@ DESCRIPTION:Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20130831-austria-wien-fc-wacker-innsbruck-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20130831
 DTEND;VALUE=DATE:20130901
 SUMMARY:WACKER | Avstriya Bundesliqası | T7 | ✈️ | Austria Wien 🇦
@@ -2572,7 +2717,7 @@ DESCRIPTION:Başlanğıc: 19:00 (Europe/Madrid) · Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20130831-austria-wien-fc-wacker-innsbruck@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20130831T170000Z
 DTEND:20130831T184500Z
 SUMMARY:Austria Wien 1-1 FC Wacker Innsbruck
@@ -2580,7 +2725,7 @@ DESCRIPTION:Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20130914-fc-wacker-innsbruck-rapid-wien-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20130914
 DTEND;VALUE=DATE:20130915
 SUMMARY:WACKER | Avstriya Bundesliqası | T8 | 🏟️ | Rapid Wien 🇦
@@ -2589,7 +2734,7 @@ DESCRIPTION:Başlanğıc: 16:30 (Europe/Madrid) · Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20130914-fc-wacker-innsbruck-rapid-wien@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20130914T143000Z
 DTEND:20130914T161500Z
 SUMMARY:FC Wacker Innsbruck 0-4 Rapid Wien
@@ -2597,7 +2742,7 @@ DESCRIPTION:Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20130921-sv-grodig-fc-wacker-innsbruck-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20130921
 DTEND;VALUE=DATE:20130922
 SUMMARY:WACKER | Avstriya Bundesliqası | T9 | ✈️ | SV Grödig 🇦🇹
@@ -2605,7 +2750,7 @@ DESCRIPTION:Başlanğıc: 19:00 (Europe/Madrid) · Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20130921-sv-grodig-fc-wacker-innsbruck@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20130921T170000Z
 DTEND:20130921T184500Z
 SUMMARY:SV Grödig 3-3 FC Wacker Innsbruck
@@ -2613,7 +2758,7 @@ DESCRIPTION:Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20130928-sturm-graz-fc-wacker-innsbruck-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20130928
 DTEND;VALUE=DATE:20130929
 SUMMARY:WACKER | Avstriya Bundesliqası | T10 | ✈️ | Sturm Graz 🇦
@@ -2622,7 +2767,7 @@ DESCRIPTION:Başlanğıc: 19:00 (Europe/Madrid) · Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20130928-sturm-graz-fc-wacker-innsbruck@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20130928T170000Z
 DTEND:20130928T184500Z
 SUMMARY:Sturm Graz 1-0 FC Wacker Innsbruck
@@ -2630,7 +2775,7 @@ DESCRIPTION:Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20131005-fc-wacker-innsbruck-fc-admira-wacker-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20131005
 DTEND;VALUE=DATE:20131006
 SUMMARY:WACKER | Avstriya Bundesliqası | T11 | 🏟️ | FC Admira Wacker 
@@ -2639,7 +2784,7 @@ DESCRIPTION:Başlanğıc: 19:00 (Europe/Madrid) · Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20131005-fc-wacker-innsbruck-fc-admira-wacker@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20131005T170000Z
 DTEND:20131005T184500Z
 SUMMARY:FC Wacker Innsbruck 3-3 FC Admira Wacker
@@ -2647,7 +2792,7 @@ DESCRIPTION:Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20131019-rb-salzburg-fc-wacker-innsbruck-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20131019
 DTEND;VALUE=DATE:20131020
 SUMMARY:WACKER | Avstriya Bundesliqası | T12 | ✈️ | RB Salzburg 🇦
@@ -2657,7 +2802,7 @@ DESCRIPTION:Başlanğıc: 16:30 (Europe/Madrid) · Avstriya Bundesliqası\n
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20131019-rb-salzburg-fc-wacker-innsbruck@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20131019T143000Z
 DTEND:20131019T161500Z
 SUMMARY:RB Salzburg 6-0 FC Wacker Innsbruck
@@ -2666,7 +2811,7 @@ LOCATION:Red Bull Arena\, Wals-Siezenheim
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20131026-fc-wacker-innsbruck-wolfsberger-ac-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20131026
 DTEND;VALUE=DATE:20131027
 SUMMARY:WACKER | Avstriya Bundesliqası | T13 | 🏟️ | Wolfsberger AC 
@@ -2675,7 +2820,7 @@ DESCRIPTION:Başlanğıc: 16:30 (Europe/Madrid) · Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20131026-fc-wacker-innsbruck-wolfsberger-ac@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20131026T143000Z
 DTEND:20131026T161500Z
 SUMMARY:FC Wacker Innsbruck 1-2 Wolfsberger AC
@@ -2683,7 +2828,7 @@ DESCRIPTION:Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20131102-sv-ried-fc-wacker-innsbruck-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20131102
 DTEND;VALUE=DATE:20131103
 SUMMARY:WACKER | Avstriya Bundesliqası | T14 | ✈️ | SV Ried 🇦🇹
@@ -2692,7 +2837,7 @@ DESCRIPTION:Başlanğıc: 19:00 (Europe/Madrid) · Avstriya Bundesliqası\n
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20131102-sv-ried-fc-wacker-innsbruck@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20131102T180000Z
 DTEND:20131102T194500Z
 SUMMARY:SV Ried 4-0 FC Wacker Innsbruck
@@ -2702,7 +2847,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20131109-fc-wacker-innsbruck-1-wiener-neustadter-sc-dia@sp
  ortcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20131109
 DTEND;VALUE=DATE:20131110
 SUMMARY:WACKER | Avstriya Bundesliqası | T15 | 🏟️ | 1. Wiener Neustä
@@ -2712,7 +2857,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20131109-fc-wacker-innsbruck-1-wiener-neustadter-sc@sportc
  al
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20131109T153000Z
 DTEND:20131109T171500Z
 SUMMARY:FC Wacker Innsbruck 4-0 1. Wiener Neustädter SC
@@ -2720,7 +2865,7 @@ DESCRIPTION:Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20131123-fc-wacker-innsbruck-austria-wien-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20131123
 DTEND;VALUE=DATE:20131124
 SUMMARY:WACKER | Avstriya Bundesliqası | T16 | 🏟️ | Austria Wien 🇦
@@ -2729,7 +2874,7 @@ DESCRIPTION:Başlanğıc: 19:00 (Europe/Madrid) · Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20131123-fc-wacker-innsbruck-austria-wien@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20131123T180000Z
 DTEND:20131123T194500Z
 SUMMARY:FC Wacker Innsbruck 0-5 Austria Wien
@@ -2737,7 +2882,7 @@ DESCRIPTION:Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20131201-rapid-wien-fc-wacker-innsbruck-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20131201
 DTEND;VALUE=DATE:20131202
 SUMMARY:WACKER | Avstriya Bundesliqası | T17 | ✈️ | Rapid Wien 🇦
@@ -2746,7 +2891,7 @@ DESCRIPTION:Başlanğıc: 19:00 (Europe/Madrid) · Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20131201-rapid-wien-fc-wacker-innsbruck@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20131201T180000Z
 DTEND:20131201T194500Z
 SUMMARY:Rapid Wien 3-0 FC Wacker Innsbruck
@@ -2754,7 +2899,7 @@ DESCRIPTION:Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20131204-fc-wacker-innsbruck-sv-grodig-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20131204
 DTEND;VALUE=DATE:20131205
 SUMMARY:WACKER | Avstriya Bundesliqası | T18 | 🏟️ | SV Grödig 🇦
@@ -2763,7 +2908,7 @@ DESCRIPTION:Başlanğıc: 20:30 (Europe/Madrid) · Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20131204-fc-wacker-innsbruck-sv-grodig@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20131204T193000Z
 DTEND:20131204T211500Z
 SUMMARY:FC Wacker Innsbruck 5-3 SV Grödig
@@ -2771,7 +2916,7 @@ DESCRIPTION:Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20131207-fc-wacker-innsbruck-sturm-graz-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20131207
 DTEND;VALUE=DATE:20131208
 SUMMARY:WACKER | Avstriya Bundesliqası | T19 | 🏟️ | Sturm Graz 🇦
@@ -2780,7 +2925,7 @@ DESCRIPTION:Başlanğıc: 19:00 (Europe/Madrid) · Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20131207-fc-wacker-innsbruck-sturm-graz@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20131207T180000Z
 DTEND:20131207T194500Z
 SUMMARY:FC Wacker Innsbruck 0-1 Sturm Graz
@@ -2788,7 +2933,7 @@ DESCRIPTION:Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20131214-fc-admira-wacker-fc-wacker-innsbruck-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20131214
 DTEND;VALUE=DATE:20131215
 SUMMARY:WACKER | Avstriya Bundesliqası | T20 | ✈️ | FC Admira Wacker 
@@ -2797,7 +2942,7 @@ DESCRIPTION:Başlanğıc: 16:30 (Europe/Madrid) · Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20131214-fc-admira-wacker-fc-wacker-innsbruck@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20131214T153000Z
 DTEND:20131214T171500Z
 SUMMARY:FC Admira Wacker 3-0 FC Wacker Innsbruck
@@ -2805,7 +2950,7 @@ DESCRIPTION:Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20131218-fc-wacker-innsbruck-rb-salzburg-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20131218
 DTEND;VALUE=DATE:20131219
 SUMMARY:WACKER | Avstriya Bundesliqası | T21 | 🏟️ | RB Salzburg 🇦
@@ -2814,7 +2959,7 @@ DESCRIPTION:Başlanğıc: 20:30 (Europe/Madrid) · Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20131218-fc-wacker-innsbruck-rb-salzburg@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20131218T193000Z
 DTEND:20131218T211500Z
 SUMMARY:FC Wacker Innsbruck 0-1 RB Salzburg
@@ -2822,7 +2967,7 @@ DESCRIPTION:Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20140208-wolfsberger-ac-fc-wacker-innsbruck-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20140208
 DTEND;VALUE=DATE:20140209
 SUMMARY:WACKER | Avstriya Bundesliqası | T22 | ✈️ | Wolfsberger AC 
@@ -2832,7 +2977,7 @@ DESCRIPTION:Başlanğıc: 19:00 (Europe/Madrid) · Avstriya Bundesliqası\n
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20140208-wolfsberger-ac-fc-wacker-innsbruck@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20140208T180000Z
 DTEND:20140208T194500Z
 SUMMARY:Wolfsberger AC 3-2 FC Wacker Innsbruck
@@ -2841,7 +2986,7 @@ LOCATION:Lavanttal-Arena\, Wolfsberg
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20140215-fc-wacker-innsbruck-sv-ried-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20140215
 DTEND;VALUE=DATE:20140216
 SUMMARY:WACKER | Avstriya Bundesliqası | T23 | 🏟️ | SV Ried 🇦🇹
@@ -2849,7 +2994,7 @@ DESCRIPTION:Başlanğıc: 19:00 (Europe/Madrid) · Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20140215-fc-wacker-innsbruck-sv-ried@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20140215T180000Z
 DTEND:20140215T194500Z
 SUMMARY:FC Wacker Innsbruck 1-1 SV Ried
@@ -2858,7 +3003,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20140222-1-wiener-neustadter-sc-fc-wacker-innsbruck-dia@sp
  ortcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20140222
 DTEND;VALUE=DATE:20140223
 SUMMARY:WACKER | Avstriya Bundesliqası | T24 | ✈️ | 1. Wiener Neustäd
@@ -2868,7 +3013,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20140222-1-wiener-neustadter-sc-fc-wacker-innsbruck@sportc
  al
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20140222T180000Z
 DTEND:20140222T194500Z
 SUMMARY:1. Wiener Neustädter SC 1-0 FC Wacker Innsbruck
@@ -2876,7 +3021,7 @@ DESCRIPTION:Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20140301-austria-wien-fc-wacker-innsbruck-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20140301
 DTEND;VALUE=DATE:20140302
 SUMMARY:WACKER | Avstriya Bundesliqası | T25 | ✈️ | Austria Wien 🇦
@@ -2885,7 +3030,7 @@ DESCRIPTION:Başlanğıc: 16:30 (Europe/Madrid) · Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20140301-austria-wien-fc-wacker-innsbruck@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20140301T153000Z
 DTEND:20140301T171500Z
 SUMMARY:Austria Wien 2-1 FC Wacker Innsbruck
@@ -2893,7 +3038,7 @@ DESCRIPTION:Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20140309-fc-wacker-innsbruck-rapid-wien-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20140309
 DTEND;VALUE=DATE:20140310
 SUMMARY:WACKER | Avstriya Bundesliqası | T26 | 🏟️ | Rapid Wien 🇦
@@ -2902,7 +3047,7 @@ DESCRIPTION:Başlanğıc: 16:30 (Europe/Madrid) · Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20140309-fc-wacker-innsbruck-rapid-wien@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20140309T153000Z
 DTEND:20140309T171500Z
 SUMMARY:FC Wacker Innsbruck 1-1 Rapid Wien
@@ -2910,7 +3055,7 @@ DESCRIPTION:Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20140315-sv-grodig-fc-wacker-innsbruck-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20140315
 DTEND;VALUE=DATE:20140316
 SUMMARY:WACKER | Avstriya Bundesliqası | T27 | ✈️ | SV Grödig 🇦
@@ -2919,7 +3064,7 @@ DESCRIPTION:Başlanğıc: 16:30 (Europe/Madrid) · Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20140315-sv-grodig-fc-wacker-innsbruck@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20140315T153000Z
 DTEND:20140315T171500Z
 SUMMARY:SV Grödig 1-1 FC Wacker Innsbruck
@@ -2927,7 +3072,7 @@ DESCRIPTION:Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20140322-sturm-graz-fc-wacker-innsbruck-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20140322
 DTEND;VALUE=DATE:20140323
 SUMMARY:WACKER | Avstriya Bundesliqası | T28 | ✈️ | Sturm Graz 🇦
@@ -2936,7 +3081,7 @@ DESCRIPTION:Başlanğıc: 19:00 (Europe/Madrid) · Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20140322-sturm-graz-fc-wacker-innsbruck@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20140322T180000Z
 DTEND:20140322T194500Z
 SUMMARY:Sturm Graz 3-1 FC Wacker Innsbruck
@@ -2944,7 +3089,7 @@ DESCRIPTION:Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20140325-fc-wacker-innsbruck-fc-admira-wacker-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20140325
 DTEND;VALUE=DATE:20140326
 SUMMARY:WACKER | Avstriya Bundesliqası | T29 | 🏟️ | FC Admira Wacker 
@@ -2953,7 +3098,7 @@ DESCRIPTION:Başlanğıc: 20:30 (Europe/Madrid) · Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20140325-fc-wacker-innsbruck-fc-admira-wacker@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20140325T193000Z
 DTEND:20140325T211500Z
 SUMMARY:FC Wacker Innsbruck 0-0 FC Admira Wacker
@@ -2961,7 +3106,7 @@ DESCRIPTION:Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20140329-rb-salzburg-fc-wacker-innsbruck-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20140329
 DTEND;VALUE=DATE:20140330
 SUMMARY:WACKER | Avstriya Bundesliqası | T30 | ✈️ | RB Salzburg 🇦
@@ -2971,7 +3116,7 @@ DESCRIPTION:Başlanğıc: 19:00 (Europe/Madrid) · Avstriya Bundesliqası\n
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20140329-rb-salzburg-fc-wacker-innsbruck@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20140329T180000Z
 DTEND:20140329T194500Z
 SUMMARY:RB Salzburg 0-0 FC Wacker Innsbruck
@@ -2980,7 +3125,7 @@ LOCATION:Red Bull Arena\, Wals-Siezenheim
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20140405-fc-wacker-innsbruck-wolfsberger-ac-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20140405
 DTEND;VALUE=DATE:20140406
 SUMMARY:WACKER | Avstriya Bundesliqası | T31 | 🏟️ | Wolfsberger AC 
@@ -2989,7 +3134,7 @@ DESCRIPTION:Başlanğıc: 19:00 (Europe/Madrid) · Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20140405-fc-wacker-innsbruck-wolfsberger-ac@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20140405T170000Z
 DTEND:20140405T184500Z
 SUMMARY:FC Wacker Innsbruck 0-1 Wolfsberger AC
@@ -2997,7 +3142,7 @@ DESCRIPTION:Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20140412-sv-ried-fc-wacker-innsbruck-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20140412
 DTEND;VALUE=DATE:20140413
 SUMMARY:WACKER | Avstriya Bundesliqası | T32 | ✈️ | SV Ried 🇦🇹
@@ -3006,7 +3151,7 @@ DESCRIPTION:Başlanğıc: 19:00 (Europe/Madrid) · Avstriya Bundesliqası\n
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20140412-sv-ried-fc-wacker-innsbruck@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20140412T170000Z
 DTEND:20140412T184500Z
 SUMMARY:SV Ried 1-2 FC Wacker Innsbruck
@@ -3016,7 +3161,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20140419-fc-wacker-innsbruck-1-wiener-neustadter-sc-dia@sp
  ortcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20140419
 DTEND;VALUE=DATE:20140420
 SUMMARY:WACKER | Avstriya Bundesliqası | T33 | 🏟️ | 1. Wiener Neustä
@@ -3026,7 +3171,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20140419-fc-wacker-innsbruck-1-wiener-neustadter-sc@sportc
  al
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20140419T170000Z
 DTEND:20140419T184500Z
 SUMMARY:FC Wacker Innsbruck 3-1 1. Wiener Neustädter SC
@@ -3034,7 +3179,7 @@ DESCRIPTION:Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20140426-fc-wacker-innsbruck-austria-wien-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20140426
 DTEND;VALUE=DATE:20140427
 SUMMARY:WACKER | Avstriya Bundesliqası | T34 | 🏟️ | Austria Wien 🇦
@@ -3043,7 +3188,7 @@ DESCRIPTION:Başlanğıc: 19:00 (Europe/Madrid) · Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20140426-fc-wacker-innsbruck-austria-wien@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20140426T170000Z
 DTEND:20140426T184500Z
 SUMMARY:FC Wacker Innsbruck 1-1 Austria Wien
@@ -3051,7 +3196,7 @@ DESCRIPTION:Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20140504-rapid-wien-fc-wacker-innsbruck-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20140504
 DTEND;VALUE=DATE:20140505
 SUMMARY:WACKER | Avstriya Bundesliqası | T35 | ✈️ | Rapid Wien 🇦
@@ -3060,7 +3205,7 @@ DESCRIPTION:Başlanğıc: 16:30 (Europe/Madrid) · Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20140504-rapid-wien-fc-wacker-innsbruck@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20140504T143000Z
 DTEND:20140504T161500Z
 SUMMARY:Rapid Wien 2-0 FC Wacker Innsbruck
@@ -3068,7 +3213,7 @@ DESCRIPTION:Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20140511-fc-wacker-innsbruck-sv-grodig-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20140511
 DTEND;VALUE=DATE:20140512
 SUMMARY:WACKER | Avstriya Bundesliqası | T36 | 🏟️ | SV Grödig 🇦
@@ -3077,7 +3222,7 @@ DESCRIPTION:Başlanğıc: 16:30 (Europe/Madrid) · Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20140511-fc-wacker-innsbruck-sv-grodig@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20140511T143000Z
 DTEND:20140511T161500Z
 SUMMARY:FC Wacker Innsbruck 3-3 SV Grödig
@@ -3085,7 +3230,7 @@ DESCRIPTION:Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:austriancup-20140712-donaufeld-wien-wacker-innsbruck-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20140712
 DTEND;VALUE=DATE:20140713
 SUMMARY:WACKER INNSBRUCK | Avstriya Kuboku | Birinci mərhələ | ✈️ | 
@@ -3095,7 +3240,7 @@ DESCRIPTION:Başlanğıc: 17:00 (Europe/Madrid) · Avstriya Kuboku\nStadion
 END:VEVENT
 BEGIN:VEVENT
 UID:austriancup-20140712-donaufeld-wien-wacker-innsbruck@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20140712T150000Z
 DTEND:20140712T164500Z
 SUMMARY:Donaufeld Wien 1-3 Wacker Innsbruck
@@ -3104,7 +3249,7 @@ LOCATION:Donaufeldplatz\, Vienna
 END:VEVENT
 BEGIN:VEVENT
 UID:austriancup-20140923-atsv-wolfsberg-wacker-innsbruck-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20140923
 DTEND;VALUE=DATE:20140924
 SUMMARY:WACKER INNSBRUCK | Avstriya Kuboku | Ikinci mərhələ | ✈️ | A
@@ -3114,7 +3259,7 @@ DESCRIPTION:Başlanğıc: 19:00 (Europe/Madrid) · Avstriya Kuboku\nStadion
 END:VEVENT
 BEGIN:VEVENT
 UID:austriancup-20140923-atsv-wolfsberg-wacker-innsbruck@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20140923T170000Z
 DTEND:20140923T184500Z
 SUMMARY:ATSV Wolfsberg 0-3 Wacker Innsbruck
@@ -3123,7 +3268,7 @@ LOCATION:ATSV Arena\, Wolfsberg
 END:VEVENT
 BEGIN:VEVENT
 UID:austriancup-20141029-wacker-innsbruck-rb-salzburg-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20141029
 DTEND;VALUE=DATE:20141030
 SUMMARY:WACKER INNSBRUCK | Avstriya Kuboku | Üçüncü mərhələ | 🏟
@@ -3133,7 +3278,7 @@ DESCRIPTION:Başlanğıc: 18:00 (Europe/Madrid) · Avstriya Kuboku\nStadion
 END:VEVENT
 BEGIN:VEVENT
 UID:austriancup-20141029-wacker-innsbruck-rb-salzburg@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20141029T170000Z
 DTEND:20141029T184500Z
 SUMMARY:Wacker Innsbruck 1-2 RB Salzburg
@@ -3142,7 +3287,7 @@ LOCATION:Tivoli\, Innsbruck
 END:VEVENT
 BEGIN:VEVENT
 UID:austriancup-20170714-sk-vorwarts-steyr-wacker-innsbruck-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20170714
 DTEND;VALUE=DATE:20170715
 SUMMARY:WACKER INNSBRUCK | Avstriya Kuboku | Birinci mərhələ | ✈️ | 
@@ -3152,7 +3297,7 @@ DESCRIPTION:Başlanğıc: 11:55 (Europe/Madrid) · Avstriya Kuboku\nStadion
 END:VEVENT
 BEGIN:VEVENT
 UID:austriancup-20170714-sk-vorwarts-steyr-wacker-innsbruck@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20170714T095500Z
 DTEND:20170714T114000Z
 SUMMARY:SK Vorwärts Steyr 1-4 Wacker Innsbruck
@@ -3161,7 +3306,7 @@ LOCATION:Life Radio Arena\, Steyr
 END:VEVENT
 BEGIN:VEVENT
 UID:austriancup-20170919-sku-amstetten-wacker-innsbruck-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20170919
 DTEND;VALUE=DATE:20170920
 SUMMARY:WACKER INNSBRUCK | Avstriya Kuboku | Ikinci mərhələ | ✈️ | S
@@ -3171,7 +3316,7 @@ DESCRIPTION:Başlanğıc: 12:30 (Europe/Madrid) · Avstriya Kuboku\nStadion
 END:VEVENT
 BEGIN:VEVENT
 UID:austriancup-20170919-sku-amstetten-wacker-innsbruck@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20170919T103000Z
 DTEND:20170919T121500Z
 SUMMARY:SKU Amstetten 0-1 Wacker Innsbruck
@@ -3180,7 +3325,7 @@ LOCATION:Ertl Glas Stadion\, Amstetten
 END:VEVENT
 BEGIN:VEVENT
 UID:austriancup-20171025-austria-klagenfurt-wacker-innsbruck-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20171025
 DTEND;VALUE=DATE:20171026
 SUMMARY:WACKER INNSBRUCK | Avstriya Kuboku | Üçüncü mərhələ | ✈️
@@ -3190,7 +3335,7 @@ DESCRIPTION:Başlanğıc: 13:00 (Europe/Madrid) · Avstriya Kuboku\nStadion
 END:VEVENT
 BEGIN:VEVENT
 UID:austriancup-20171025-austria-klagenfurt-wacker-innsbruck@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20171025T110000Z
 DTEND:20171025T124500Z
 SUMMARY:Austria Klagenfurt 4-2 Wacker Innsbruck
@@ -3199,7 +3344,7 @@ LOCATION:Sportpark Klagenfurt\, Klagenfurt am Wörthersee
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20180727-austria-wien-fc-wacker-innsbruck-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20180727
 DTEND;VALUE=DATE:20180728
 SUMMARY:WACKER | Avstriya Bundesliqası | T1 | ✈️ | Austria Wien 🇦
@@ -3208,7 +3353,7 @@ DESCRIPTION:Başlanğıc: 20:45 (Europe/Madrid) · Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20180727-austria-wien-fc-wacker-innsbruck@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20180727T184500Z
 DTEND:20180727T203000Z
 SUMMARY:Austria Wien 2-1 FC Wacker Innsbruck
@@ -3216,7 +3361,7 @@ DESCRIPTION:Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20180804-fc-wacker-innsbruck-sturm-graz-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20180804
 DTEND;VALUE=DATE:20180805
 SUMMARY:WACKER | Avstriya Bundesliqası | T2 | 🏟️ | Sturm Graz 🇦
@@ -3225,7 +3370,7 @@ DESCRIPTION:Başlanğıc: 17:00 (Europe/Madrid) · Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20180804-fc-wacker-innsbruck-sturm-graz@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20180804T150000Z
 DTEND:20180804T164500Z
 SUMMARY:FC Wacker Innsbruck 2-3 Sturm Graz
@@ -3233,7 +3378,7 @@ DESCRIPTION:Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20180811-scr-altach-fc-wacker-innsbruck-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20180811
 DTEND;VALUE=DATE:20180812
 SUMMARY:WACKER | Avstriya Bundesliqası | T3 | ✈️ | SCR Altach 🇦🇹
@@ -3242,7 +3387,7 @@ DESCRIPTION:Başlanğıc: 17:00 (Europe/Madrid) · Avstriya Bundesliqası\n
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20180811-scr-altach-fc-wacker-innsbruck@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20180811T150000Z
 DTEND:20180811T164500Z
 SUMMARY:SCR Altach 1-2 FC Wacker Innsbruck
@@ -3251,7 +3396,7 @@ LOCATION:Stadion Schnabelholz\, Altach
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20180818-fc-wacker-innsbruck-skn-st-polten-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20180818
 DTEND;VALUE=DATE:20180819
 SUMMARY:WACKER | Avstriya Bundesliqası | T4 | 🏟️ | SKN St. Pölten 
@@ -3260,7 +3405,7 @@ DESCRIPTION:Başlanğıc: 17:00 (Europe/Madrid) · Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20180818-fc-wacker-innsbruck-skn-st-polten@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20180818T150000Z
 DTEND:20180818T164500Z
 SUMMARY:FC Wacker Innsbruck 0-2 SKN St. Pölten
@@ -3268,7 +3413,7 @@ DESCRIPTION:Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20180826-rapid-wien-fc-wacker-innsbruck-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20180826
 DTEND;VALUE=DATE:20180827
 SUMMARY:WACKER | Avstriya Bundesliqası | T5 | ✈️ | Rapid Wien 🇦🇹
@@ -3276,7 +3421,7 @@ DESCRIPTION:Başlanğıc: 17:00 (Europe/Madrid) · Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20180826-rapid-wien-fc-wacker-innsbruck@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20180826T150000Z
 DTEND:20180826T164500Z
 SUMMARY:Rapid Wien 2-1 FC Wacker Innsbruck
@@ -3284,7 +3429,7 @@ DESCRIPTION:Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20180901-fc-wacker-innsbruck-tsv-hartberg-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20180901
 DTEND;VALUE=DATE:20180902
 SUMMARY:WACKER | Avstriya Bundesliqası | T6 | 🏟️ | TSV Hartberg 🇦
@@ -3293,7 +3438,7 @@ DESCRIPTION:Başlanğıc: 17:00 (Europe/Madrid) · Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20180901-fc-wacker-innsbruck-tsv-hartberg@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20180901T150000Z
 DTEND:20180901T164500Z
 SUMMARY:FC Wacker Innsbruck 2-1 TSV Hartberg
@@ -3301,7 +3446,7 @@ DESCRIPTION:Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20180916-wolfsberger-ac-fc-wacker-innsbruck-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20180916
 DTEND;VALUE=DATE:20180917
 SUMMARY:WACKER | Avstriya Bundesliqası | T7 | ✈️ | Wolfsberger AC 🇦
@@ -3311,7 +3456,7 @@ DESCRIPTION:Başlanğıc: 14:30 (Europe/Madrid) · Avstriya Bundesliqası\n
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20180916-wolfsberger-ac-fc-wacker-innsbruck@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20180916T123000Z
 DTEND:20180916T141500Z
 SUMMARY:Wolfsberger AC 3-1 FC Wacker Innsbruck
@@ -3320,7 +3465,7 @@ LOCATION:Lavanttal-Arena\, Wolfsberg
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20180923-fc-wacker-innsbruck-fc-admira-wacker-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20180923
 DTEND;VALUE=DATE:20180924
 SUMMARY:WACKER | Avstriya Bundesliqası | T8 | 🏟️ | FC Admira Wacker 
@@ -3329,7 +3474,7 @@ DESCRIPTION:Başlanğıc: 14:30 (Europe/Madrid) · Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20180923-fc-wacker-innsbruck-fc-admira-wacker@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20180923T123000Z
 DTEND:20180923T141500Z
 SUMMARY:FC Wacker Innsbruck 1-3 FC Admira Wacker
@@ -3337,7 +3482,7 @@ DESCRIPTION:Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:austriancup-20180926-neusiedl-1919-r-wacker-innsbruck-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20180926
 DTEND;VALUE=DATE:20180927
 SUMMARY:WACKER INNSBRUCK | Avstriya Kuboku | Ikinci mərhələ | ✈️ | N
@@ -3347,7 +3492,7 @@ DESCRIPTION:Başlanğıc: 20:00 (Europe/Madrid) · Avstriya Kuboku\nStadion
 END:VEVENT
 BEGIN:VEVENT
 UID:austriancup-20180926-neusiedl-1919-r-wacker-innsbruck@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20180926T180000Z
 DTEND:20180926T194500Z
 SUMMARY:Neusiedl 1919 (R) 1-3 Wacker Innsbruck
@@ -3356,7 +3501,7 @@ LOCATION:Sportzentrum Neusiedl\, Neusiedl am See
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20180930-sv-mattersburg-fc-wacker-innsbruck-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20180930
 DTEND;VALUE=DATE:20181001
 SUMMARY:WACKER | Avstriya Bundesliqası | T9 | ✈️ | SV Mattersburg 🇦
@@ -3365,7 +3510,7 @@ DESCRIPTION:Başlanğıc: 14:30 (Europe/Madrid) · Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20180930-sv-mattersburg-fc-wacker-innsbruck@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20180930T123000Z
 DTEND:20180930T141500Z
 SUMMARY:SV Mattersburg 2-1 FC Wacker Innsbruck
@@ -3373,7 +3518,7 @@ DESCRIPTION:Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20181007-fc-wacker-innsbruck-lask-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20181007
 DTEND;VALUE=DATE:20181008
 SUMMARY:WACKER | Avstriya Bundesliqası | T10 | 🏟️ | LASK 🇦🇹
@@ -3381,7 +3526,7 @@ DESCRIPTION:Başlanğıc: 14:30 (Europe/Madrid) · Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20181007-fc-wacker-innsbruck-lask@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20181007T123000Z
 DTEND:20181007T141500Z
 SUMMARY:FC Wacker Innsbruck 1-0 LASK
@@ -3389,7 +3534,7 @@ DESCRIPTION:Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20181020-rb-salzburg-fc-wacker-innsbruck-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20181020
 DTEND;VALUE=DATE:20181021
 SUMMARY:WACKER | Avstriya Bundesliqası | T11 | ✈️ | RB Salzburg 🇦
@@ -3399,7 +3544,7 @@ DESCRIPTION:Başlanğıc: 17:00 (Europe/Madrid) · Avstriya Bundesliqası\n
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20181020-rb-salzburg-fc-wacker-innsbruck@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20181020T150000Z
 DTEND:20181020T164500Z
 SUMMARY:RB Salzburg 1-1 FC Wacker Innsbruck
@@ -3408,7 +3553,7 @@ LOCATION:Red Bull Arena\, Wals-Siezenheim
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20181027-fc-wacker-innsbruck-austria-wien-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20181027
 DTEND;VALUE=DATE:20181028
 SUMMARY:WACKER | Avstriya Bundesliqası | T12 | 🏟️ | Austria Wien 🇦
@@ -3417,7 +3562,7 @@ DESCRIPTION:Başlanğıc: 17:00 (Europe/Madrid) · Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20181027-fc-wacker-innsbruck-austria-wien@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20181027T150000Z
 DTEND:20181027T164500Z
 SUMMARY:FC Wacker Innsbruck 0-0 Austria Wien
@@ -3425,7 +3570,7 @@ DESCRIPTION:Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:austriancup-20181030-tsv-hartberg-a-wacker-innsbruck-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20181030
 DTEND;VALUE=DATE:20181031
 SUMMARY:WACKER INNSBRUCK | Avstriya Kuboku | Üçüncü mərhələ | ✈️
@@ -3434,7 +3579,7 @@ DESCRIPTION:Avstriya Kuboku\nStadion: PROfertil ARENA\, Hartberg
 END:VEVENT
 BEGIN:VEVENT
 UID:austriancup-20181030-tsv-hartberg-a-wacker-innsbruck@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20181030
 DTEND;VALUE=DATE:20181031
 SUMMARY:TSV Hartberg (A) 4-3 Wacker Innsbruck
@@ -3443,7 +3588,7 @@ LOCATION:PROfertil ARENA\, Hartberg
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20181103-sturm-graz-fc-wacker-innsbruck-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20181103
 DTEND;VALUE=DATE:20181104
 SUMMARY:WACKER | Avstriya Bundesliqası | T13 | ✈️ | Sturm Graz 🇦
@@ -3452,7 +3597,7 @@ DESCRIPTION:Başlanğıc: 17:00 (Europe/Madrid) · Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20181103-sturm-graz-fc-wacker-innsbruck@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20181103T160000Z
 DTEND:20181103T174500Z
 SUMMARY:Sturm Graz 1-1 FC Wacker Innsbruck
@@ -3460,7 +3605,7 @@ DESCRIPTION:Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20181110-fc-wacker-innsbruck-scr-altach-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20181110
 DTEND;VALUE=DATE:20181111
 SUMMARY:WACKER | Avstriya Bundesliqası | T14 | 🏟️ | SCR Altach 🇦
@@ -3469,7 +3614,7 @@ DESCRIPTION:Başlanğıc: 17:00 (Europe/Madrid) · Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20181110-fc-wacker-innsbruck-scr-altach@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20181110T160000Z
 DTEND:20181110T174500Z
 SUMMARY:FC Wacker Innsbruck 1-0 SCR Altach
@@ -3477,7 +3622,7 @@ DESCRIPTION:Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20181125-skn-st-polten-fc-wacker-innsbruck-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20181125
 DTEND;VALUE=DATE:20181126
 SUMMARY:WACKER | Avstriya Bundesliqası | T15 | ✈️ | SKN St. Pölten 
@@ -3486,7 +3631,7 @@ DESCRIPTION:Başlanğıc: 14:30 (Europe/Madrid) · Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20181125-skn-st-polten-fc-wacker-innsbruck@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20181125T133000Z
 DTEND:20181125T151500Z
 SUMMARY:SKN St. Pölten 2-0 FC Wacker Innsbruck
@@ -3494,7 +3639,7 @@ DESCRIPTION:Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20181202-fc-wacker-innsbruck-rapid-wien-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20181202
 DTEND;VALUE=DATE:20181203
 SUMMARY:WACKER | Avstriya Bundesliqası | T16 | 🏟️ | Rapid Wien 🇦
@@ -3503,7 +3648,7 @@ DESCRIPTION:Başlanğıc: 14:30 (Europe/Madrid) · Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20181202-fc-wacker-innsbruck-rapid-wien@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20181202T133000Z
 DTEND:20181202T151500Z
 SUMMARY:FC Wacker Innsbruck 0-1 Rapid Wien
@@ -3511,7 +3656,7 @@ DESCRIPTION:Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20181209-tsv-hartberg-fc-wacker-innsbruck-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20181209
 DTEND;VALUE=DATE:20181210
 SUMMARY:WACKER | Avstriya Bundesliqası | T17 | ✈️ | TSV Hartberg 🇦
@@ -3521,7 +3666,7 @@ DESCRIPTION:Başlanğıc: 14:30 (Europe/Madrid) · Avstriya Bundesliqası\n
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20181209-tsv-hartberg-fc-wacker-innsbruck@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20181209T133000Z
 DTEND:20181209T151500Z
 SUMMARY:TSV Hartberg 2-2 FC Wacker Innsbruck
@@ -3530,7 +3675,7 @@ LOCATION:Stadion Hartberg\, Hartberg
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20181215-fc-wacker-innsbruck-wolfsberger-ac-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20181215
 DTEND;VALUE=DATE:20181216
 SUMMARY:WACKER | Avstriya Bundesliqası | T18 | 🏟️ | Wolfsberger AC 
@@ -3539,7 +3684,7 @@ DESCRIPTION:Başlanğıc: 17:00 (Europe/Madrid) · Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20181215-fc-wacker-innsbruck-wolfsberger-ac@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20181215T160000Z
 DTEND:20181215T174500Z
 SUMMARY:FC Wacker Innsbruck 0-0 Wolfsberger AC
@@ -3547,7 +3692,7 @@ DESCRIPTION:Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20190223-fc-admira-wacker-fc-wacker-innsbruck-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20190223
 DTEND;VALUE=DATE:20190224
 SUMMARY:WACKER | Avstriya Bundesliqası | T19 | ✈️ | FC Admira Wacker 
@@ -3556,7 +3701,7 @@ DESCRIPTION:Başlanğıc: 17:00 (Europe/Madrid) · Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20190223-fc-admira-wacker-fc-wacker-innsbruck@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20190223T160000Z
 DTEND:20190223T174500Z
 SUMMARY:FC Admira Wacker 3-0 FC Wacker Innsbruck
@@ -3564,7 +3709,7 @@ DESCRIPTION:Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20190303-fc-wacker-innsbruck-sv-mattersburg-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20190303
 DTEND;VALUE=DATE:20190304
 SUMMARY:WACKER | Avstriya Bundesliqası | T20 | 🏟️ | SV Mattersburg 
@@ -3573,7 +3718,7 @@ DESCRIPTION:Başlanğıc: 17:00 (Europe/Madrid) · Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20190303-fc-wacker-innsbruck-sv-mattersburg@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20190303T160000Z
 DTEND:20190303T174500Z
 SUMMARY:FC Wacker Innsbruck 0-1 SV Mattersburg
@@ -3581,7 +3726,7 @@ DESCRIPTION:Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20190310-lask-fc-wacker-innsbruck-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20190310
 DTEND;VALUE=DATE:20190311
 SUMMARY:WACKER | Avstriya Bundesliqası | T21 | ✈️ | LASK 🇦🇹
@@ -3590,7 +3735,7 @@ DESCRIPTION:Başlanğıc: 17:00 (Europe/Madrid) · Avstriya Bundesliqası\n
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20190310-lask-fc-wacker-innsbruck@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20190310T160000Z
 DTEND:20190310T174500Z
 SUMMARY:LASK 2-0 FC Wacker Innsbruck
@@ -3599,7 +3744,7 @@ LOCATION:Raiffeisen Arena\, Linz
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20190317-fc-wacker-innsbruck-rb-salzburg-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20190317
 DTEND;VALUE=DATE:20190318
 SUMMARY:WACKER | Avstriya Bundesliqası | T22 | 🏟️ | RB Salzburg 🇦
@@ -3608,7 +3753,7 @@ DESCRIPTION:Başlanğıc: 17:00 (Europe/Madrid) · Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20190317-fc-wacker-innsbruck-rb-salzburg@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20190317T160000Z
 DTEND:20190317T174500Z
 SUMMARY:FC Wacker Innsbruck 0-2 RB Salzburg
@@ -3616,7 +3761,7 @@ DESCRIPTION:Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20190330-tsv-hartberg-fc-wacker-innsbruck-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20190330
 DTEND;VALUE=DATE:20190331
 SUMMARY:WACKER | Avstriya Bundesliqası | T23 | ✈️ | TSV Hartberg 🇦
@@ -3626,7 +3771,7 @@ DESCRIPTION:Başlanğıc: 17:00 (Europe/Madrid) · Avstriya Bundesliqası\n
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20190330-tsv-hartberg-fc-wacker-innsbruck@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20190330T160000Z
 DTEND:20190330T174500Z
 SUMMARY:TSV Hartberg 0-2 FC Wacker Innsbruck
@@ -3635,7 +3780,7 @@ LOCATION:Stadion Hartberg\, Hartberg
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20190406-fc-wacker-innsbruck-rapid-wien-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20190406
 DTEND;VALUE=DATE:20190407
 SUMMARY:WACKER | Avstriya Bundesliqası | T24 | 🏟️ | Rapid Wien 🇦
@@ -3644,7 +3789,7 @@ DESCRIPTION:Başlanğıc: 17:00 (Europe/Madrid) · Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20190406-fc-wacker-innsbruck-rapid-wien@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20190406T150000Z
 DTEND:20190406T164500Z
 SUMMARY:FC Wacker Innsbruck 0-2 Rapid Wien
@@ -3652,7 +3797,7 @@ DESCRIPTION:Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20190413-fc-wacker-innsbruck-fc-admira-wacker-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20190413
 DTEND;VALUE=DATE:20190414
 SUMMARY:WACKER | Avstriya Bundesliqası | T25 | 🏟️ | FC Admira Wacker 
@@ -3661,7 +3806,7 @@ DESCRIPTION:Başlanğıc: 17:00 (Europe/Madrid) · Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20190413-fc-wacker-innsbruck-fc-admira-wacker@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20190413T150000Z
 DTEND:20190413T164500Z
 SUMMARY:FC Wacker Innsbruck 1-3 FC Admira Wacker
@@ -3669,7 +3814,7 @@ DESCRIPTION:Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20190420-sv-mattersburg-fc-wacker-innsbruck-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20190420
 DTEND;VALUE=DATE:20190421
 SUMMARY:WACKER | Avstriya Bundesliqası | T26 | ✈️ | SV Mattersburg 
@@ -3678,7 +3823,7 @@ DESCRIPTION:Başlanğıc: 17:00 (Europe/Madrid) · Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20190420-sv-mattersburg-fc-wacker-innsbruck@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20190420T150000Z
 DTEND:20190420T164500Z
 SUMMARY:SV Mattersburg 3-1 FC Wacker Innsbruck
@@ -3686,7 +3831,7 @@ DESCRIPTION:Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20190423-fc-wacker-innsbruck-scr-altach-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20190423
 DTEND;VALUE=DATE:20190424
 SUMMARY:WACKER | Avstriya Bundesliqası | T27 | 🏟️ | SCR Altach 🇦
@@ -3695,7 +3840,7 @@ DESCRIPTION:Başlanğıc: 19:00 (Europe/Madrid) · Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20190423-fc-wacker-innsbruck-scr-altach@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20190423T170000Z
 DTEND:20190423T184500Z
 SUMMARY:FC Wacker Innsbruck 0-4 SCR Altach
@@ -3703,7 +3848,7 @@ DESCRIPTION:Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20190427-scr-altach-fc-wacker-innsbruck-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20190427
 DTEND;VALUE=DATE:20190428
 SUMMARY:WACKER | Avstriya Bundesliqası | T28 | ✈️ | SCR Altach 🇦
@@ -3713,7 +3858,7 @@ DESCRIPTION:Başlanğıc: 17:00 (Europe/Madrid) · Avstriya Bundesliqası\n
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20190427-scr-altach-fc-wacker-innsbruck@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20190427T150000Z
 DTEND:20190427T164500Z
 SUMMARY:SCR Altach 1-4 FC Wacker Innsbruck
@@ -3722,7 +3867,7 @@ LOCATION:Stadion Schnabelholz\, Altach
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20190504-fc-wacker-innsbruck-tsv-hartberg-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20190504
 DTEND;VALUE=DATE:20190505
 SUMMARY:WACKER | Avstriya Bundesliqası | T29 | 🏟️ | TSV Hartberg 🇦
@@ -3731,7 +3876,7 @@ DESCRIPTION:Başlanğıc: 17:00 (Europe/Madrid) · Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20190504-fc-wacker-innsbruck-tsv-hartberg@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20190504T150000Z
 DTEND:20190504T164500Z
 SUMMARY:FC Wacker Innsbruck 1-0 TSV Hartberg
@@ -3739,7 +3884,7 @@ DESCRIPTION:Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20190511-rapid-wien-fc-wacker-innsbruck-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20190511
 DTEND;VALUE=DATE:20190512
 SUMMARY:WACKER | Avstriya Bundesliqası | T30 | ✈️ | Rapid Wien 🇦
@@ -3748,7 +3893,7 @@ DESCRIPTION:Başlanğıc: 17:00 (Europe/Madrid) · Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20190511-rapid-wien-fc-wacker-innsbruck@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20190511T150000Z
 DTEND:20190511T164500Z
 SUMMARY:Rapid Wien 1-0 FC Wacker Innsbruck
@@ -3756,7 +3901,7 @@ DESCRIPTION:Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20190518-fc-admira-wacker-fc-wacker-innsbruck-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20190518
 DTEND;VALUE=DATE:20190519
 SUMMARY:WACKER | Avstriya Bundesliqası | T31 | ✈️ | FC Admira Wacker 
@@ -3765,7 +3910,7 @@ DESCRIPTION:Başlanğıc: 17:00 (Europe/Madrid) · Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20190518-fc-admira-wacker-fc-wacker-innsbruck@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20190518T150000Z
 DTEND:20190518T164500Z
 SUMMARY:FC Admira Wacker 3-2 FC Wacker Innsbruck
@@ -3773,7 +3918,7 @@ DESCRIPTION:Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20190525-fc-wacker-innsbruck-sv-mattersburg-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20190525
 DTEND;VALUE=DATE:20190526
 SUMMARY:WACKER | Avstriya Bundesliqası | T32 | 🏟️ | SV Mattersburg 
@@ -3782,7 +3927,7 @@ DESCRIPTION:Başlanğıc: 17:00 (Europe/Madrid) · Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesligaat-20190525-fc-wacker-innsbruck-sv-mattersburg@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20190525T150000Z
 DTEND:20190525T164500Z
 SUMMARY:FC Wacker Innsbruck 4-0 SV Mattersburg
@@ -3790,7 +3935,7 @@ DESCRIPTION:Avstriya Bundesliqası
 END:VEVENT
 BEGIN:VEVENT
 UID:austriancup-20190719-fc-kitzbuhel-wacker-innsbruck-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20190719
 DTEND;VALUE=DATE:20190720
 SUMMARY:WACKER INNSBRUCK | Avstriya Kuboku | Birinci mərhələ | ✈️ | 
@@ -3800,7 +3945,7 @@ DESCRIPTION:Başlanğıc: 20:00 (Europe/Madrid) · Avstriya Kuboku\nStadion
 END:VEVENT
 BEGIN:VEVENT
 UID:austriancup-20190719-fc-kitzbuhel-wacker-innsbruck@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20190719T180000Z
 DTEND:20190719T194500Z
 SUMMARY:FC Kitzbühel 0-7 Wacker Innsbruck
@@ -3809,7 +3954,7 @@ LOCATION:Sportplatz Langau\, Kitzbühel
 END:VEVENT
 BEGIN:VEVENT
 UID:austriancup-20190924-grazer-ak-wacker-innsbruck-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20190924
 DTEND;VALUE=DATE:20190925
 SUMMARY:WACKER INNSBRUCK | Avstriya Kuboku | Ikinci mərhələ | ✈️ | G
@@ -3819,7 +3964,7 @@ DESCRIPTION:Başlanğıc: 12:45 (Europe/Madrid) · Avstriya Kuboku\nStadion
 END:VEVENT
 BEGIN:VEVENT
 UID:austriancup-20190924-grazer-ak-wacker-innsbruck@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20190924T104500Z
 DTEND:20190924T123000Z
 SUMMARY:Grazer AK 1-2 Wacker Innsbruck
@@ -3828,7 +3973,7 @@ LOCATION:Liebenauer Stadium\, Graz
 END:VEVENT
 BEGIN:VEVENT
 UID:austriancup-20191030-wacker-innsbruck-wolfsberger-ac-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20191030
 DTEND;VALUE=DATE:20191031
 SUMMARY:WACKER INNSBRUCK | Avstriya Kuboku | Üçüncü mərhələ | 🏟
@@ -3838,7 +3983,7 @@ DESCRIPTION:Başlanğıc: 18:00 (Europe/Madrid) · Avstriya Kuboku\nStadion
 END:VEVENT
 BEGIN:VEVENT
 UID:austriancup-20191030-wacker-innsbruck-wolfsberger-ac@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20191030T170000Z
 DTEND:20191030T184500Z
 SUMMARY:Wacker Innsbruck 1-0 Wolfsberger AC
@@ -3847,7 +3992,7 @@ LOCATION:Tivoli\, Innsbruck
 END:VEVENT
 BEGIN:VEVENT
 UID:austriancup-20200207-skn-st-polten-wacker-innsbruck-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20200207
 DTEND;VALUE=DATE:20200208
 SUMMARY:WACKER INNSBRUCK | Avstriya Kuboku | 1/4 final | ✈️ | SKN St. P
@@ -3857,7 +4002,7 @@ DESCRIPTION:Başlanğıc: 18:00 (Europe/Madrid) · Avstriya Kuboku\nStadion
 END:VEVENT
 BEGIN:VEVENT
 UID:austriancup-20200207-skn-st-polten-wacker-innsbruck@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20200207T170000Z
 DTEND:20200207T184500Z
 SUMMARY:SKN St. Pölten 3-3 Wacker Innsbruck
@@ -3866,7 +4011,7 @@ LOCATION:NV Arena\, Sankt Pölten
 END:VEVENT
 BEGIN:VEVENT
 UID:austriancup-20200304-sc-austria-lustenau-wacker-innsbruck-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20200304
 DTEND;VALUE=DATE:20200305
 SUMMARY:WACKER INNSBRUCK | Avstriya Kuboku | Yarımfinal | ✈️ | SC Aust
@@ -3876,7 +4021,7 @@ DESCRIPTION:Başlanğıc: 18:00 (Europe/Madrid) · Avstriya Kuboku\nStadion
 END:VEVENT
 BEGIN:VEVENT
 UID:austriancup-20200304-sc-austria-lustenau-wacker-innsbruck@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20200304T170000Z
 DTEND:20200304T184500Z
 SUMMARY:SC Austria Lustenau 1-0 Wacker Innsbruck
@@ -3885,7 +4030,7 @@ LOCATION:Reichshofstadion\, Lustenau
 END:VEVENT
 BEGIN:VEVENT
 UID:austriancup-20210716-svg-reichenau-wacker-innsbruck-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20210716
 DTEND;VALUE=DATE:20210717
 SUMMARY:WACKER INNSBRUCK | Avstriya Kuboku | Birinci mərhələ | ✈️ | 
@@ -3895,7 +4040,7 @@ DESCRIPTION:Başlanğıc: 17:00 (Europe/Madrid) · Avstriya Kuboku\nStadion
 END:VEVENT
 BEGIN:VEVENT
 UID:austriancup-20210716-svg-reichenau-wacker-innsbruck@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20210716T150000Z
 DTEND:20210716T164500Z
 SUMMARY:SVG Reichenau 0-8 Wacker Innsbruck
@@ -3904,7 +4049,7 @@ LOCATION:Kunstrasen Reichenau
 END:VEVENT
 BEGIN:VEVENT
 UID:austriancup-20210921-sku-amstetten-wacker-innsbruck-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20210921
 DTEND;VALUE=DATE:20210922
 SUMMARY:WACKER INNSBRUCK | Avstriya Kuboku | Ikinci mərhələ | ✈️ | S
@@ -3914,7 +4059,7 @@ DESCRIPTION:Başlanğıc: 18:00 (Europe/Madrid) · Avstriya Kuboku\nStadion
 END:VEVENT
 BEGIN:VEVENT
 UID:austriancup-20210921-sku-amstetten-wacker-innsbruck@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20210921T160000Z
 DTEND:20210921T174500Z
 SUMMARY:SKU Amstetten 1-0 Wacker Innsbruck

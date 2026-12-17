@@ -4,11 +4,12 @@ PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Zimbru Chișinău · Totes les competicions
-X-WR-CALDESC:Totes les competicions: Champions\, Liga\, Moldovan Cup.
-X-SPORTCAL-COMBINED:champions,ligamd,moldovancup
+X-WR-CALDESC:Totes les competicions: Champions\, Cup Winners' Cup\, Liga\, 
+ Moldovan Cup.
+X-SPORTCAL-COMBINED:champions,cupwinnerscup,ligamd,moldovancup
 BEGIN:VEVENT
 UID:champions-19930818-zimbru-chisinau-beitar-jerusalem-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19930818
 DTEND;VALUE=DATE:19930819
 SUMMARY:ZIMBRU | Çempionlar Liqası | İlkin mərhələ | 🏟️ | Beitar
@@ -18,7 +19,7 @@ DESCRIPTION:Başlanğıc: 18:00 (Europe/Madrid) · UEFA Çempionlar Liqası
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19930818-zimbru-chisinau-beitar-jerusalem@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:19930818T160000Z
 DTEND:19930818T174500Z
 SUMMARY:Zimbru Chișinău 1-1 Beitar Jerusalem
@@ -27,7 +28,7 @@ LOCATION:Stadionul Republican\, Chișinău
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19930901-beitar-jerusalem-zimbru-chisinau-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19930901
 DTEND;VALUE=DATE:19930902
 SUMMARY:ZIMBRU | Çempionlar Liqası | İlkin mərhələ | ✈️ | Beitar 
@@ -37,7 +38,7 @@ DESCRIPTION:Başlanğıc: 17:30 (Europe/Madrid) · UEFA Çempionlar Liqası
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19930901-beitar-jerusalem-zimbru-chisinau@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:19930901T153000Z
 DTEND:19930901T171500Z
 SUMMARY:Beitar Jerusalem 2-0 Zimbru Chișinău
@@ -45,8 +46,46 @@ DESCRIPTION:UEFA Çempionlar Liqası
 LOCATION:Teddy Stadium\, Jerusalem
 END:VEVENT
 BEGIN:VEVENT
+UID:cupwinnerscup-19970814-zimbru-chisinau-shakhtar-donetsk-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19970814
+DTEND;VALUE=DATE:19970815
+SUMMARY:ZIMBRU | Cup Winners' Cup | Təsnifat mərhələsi | 🏟️ | Shak
+ htar Donetsk 🇺🇦
+DESCRIPTION:Başlanğıc: 19:00 (Europe/Madrid) · European Cup Winners' Cu
+ p\nStadion: Stadionul Republican\, Chișinău
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19970814-zimbru-chisinau-shakhtar-donetsk@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART:19970814T170000Z
+DTEND:19970814T184500Z
+SUMMARY:Zimbru Chișinău 1-1 Shakhtar Donetsk
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Stadionul Republican\, Chișinău
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19970828-shakhtar-donetsk-zimbru-chisinau-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19970828
+DTEND;VALUE=DATE:19970829
+SUMMARY:ZIMBRU | Cup Winners' Cup | Təsnifat mərhələsi | ✈️ | Shakh
+ tar Donetsk 🇺🇦
+DESCRIPTION:Başlanğıc: 18:00 (Europe/Madrid) · European Cup Winners' Cu
+ p\nStadion: Shakhtar Stadium\, Donetsk
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19970828-shakhtar-donetsk-zimbru-chisinau@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART:19970828T160000Z
+DTEND:19970828T174500Z
+SUMMARY:Shakhtar Donetsk 3-0 Zimbru Chișinău
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Shakhtar Stadium\, Donetsk
+END:VEVENT
+BEGIN:VEVENT
 UID:moldovancup-20171024-steaua-57-chisinau-zimbru-chisinau-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20171024
 DTEND;VALUE=DATE:20171025
 SUMMARY:ZIMBRU | Moldova Kuboku | 1/8 final | ✈️ | Steaua-57 Chișinău
@@ -56,7 +95,7 @@ DESCRIPTION:Başlanğıc: 12:30 (Europe/Madrid) · Moldova Kuboku\nStadion:
 END:VEVENT
 BEGIN:VEVENT
 UID:moldovancup-20171024-steaua-57-chisinau-zimbru-chisinau@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20171024T103000Z
 DTEND:20171024T121500Z
 SUMMARY:Steaua-57 Chișinău 0-2 Zimbru Chișinău
@@ -65,7 +104,7 @@ LOCATION:Zimbru Stadium\, Chișinău
 END:VEVENT
 BEGIN:VEVENT
 UID:moldovancup-20180418-zimbru-chisinau-zaria-balti-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20180418
 DTEND;VALUE=DATE:20180419
 SUMMARY:ZIMBRU | Moldova Kuboku | 1/4 final | 🏟️ | Zaria Bălți 🇲
@@ -75,7 +114,7 @@ DESCRIPTION:Başlanğıc: 18:00 (Europe/Madrid) · Moldova Kuboku\nStadion:
 END:VEVENT
 BEGIN:VEVENT
 UID:moldovancup-20180418-zimbru-chisinau-zaria-balti@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20180418T160000Z
 DTEND:20180418T174500Z
 SUMMARY:Zimbru Chișinău 1-0 Zaria Bălți
@@ -84,7 +123,7 @@ LOCATION:Zimbru Stadium\, Chișinău
 END:VEVENT
 BEGIN:VEVENT
 UID:moldovancup-20180509-zimbru-chisinau-dinamo-auto-tiraspol-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20180509
 DTEND;VALUE=DATE:20180510
 SUMMARY:ZIMBRU | Moldova Kuboku | Yarımfinal | 🏟️ | Dinamo-Auto Tiras
@@ -94,7 +133,7 @@ DESCRIPTION:Başlanğıc: 18:00 (Europe/Madrid) · Moldova Kuboku\nStadion:
 END:VEVENT
 BEGIN:VEVENT
 UID:moldovancup-20180509-zimbru-chisinau-dinamo-auto-tiraspol@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20180509T160000Z
 DTEND:20180509T174500Z
 SUMMARY:Zimbru Chișinău 0-0 Dinamo-Auto Tiraspol
@@ -103,7 +142,7 @@ LOCATION:Zimbru Stadium\, Chișinău
 END:VEVENT
 BEGIN:VEVENT
 UID:moldovancup-20180523-milsami-orhei-zimbru-chisinau-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20180523
 DTEND;VALUE=DATE:20180524
 SUMMARY:ZIMBRU | Moldova Kuboku | Final | ✈️ | Milsami Orhei 🇲🇩
@@ -112,7 +151,7 @@ DESCRIPTION:Başlanğıc: 19:00 (Europe/Madrid) · Moldova Kuboku\nStadion:
 END:VEVENT
 BEGIN:VEVENT
 UID:moldovancup-20180523-milsami-orhei-zimbru-chisinau@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20180523T170000Z
 DTEND:20180523T184500Z
 SUMMARY:Milsami Orhei 2-0 Zimbru Chișinău
@@ -121,7 +160,7 @@ LOCATION:Zimbru Stadium\, Chișinău
 END:VEVENT
 BEGIN:VEVENT
 UID:moldovancup-20201028-zimbru-chisinau-floresti-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20201028
 DTEND;VALUE=DATE:20201029
 SUMMARY:ZIMBRU | Moldova Kuboku | 1/8 final | 🏟️ | Florești 🇲🇩
@@ -130,7 +169,7 @@ DESCRIPTION:Başlanğıc: 12:00 (Europe/Madrid) · Moldova Kuboku\nStadion:
 END:VEVENT
 BEGIN:VEVENT
 UID:moldovancup-20201028-zimbru-chisinau-floresti@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20201028T110000Z
 DTEND:20201028T124500Z
 SUMMARY:Zimbru Chișinău 0-1 Florești
@@ -139,7 +178,7 @@ LOCATION:Zimbru-2\, Chișinău
 END:VEVENT
 BEGIN:VEVENT
 UID:moldovancup-20211027-speranta-drochia-zimbru-chisinau-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20211027
 DTEND;VALUE=DATE:20211028
 SUMMARY:ZIMBRU | Moldova Kuboku | 1/8 final | ✈️ | Speranța Drochia 
@@ -149,7 +188,7 @@ DESCRIPTION:Başlanğıc: 12:00 (Europe/Madrid) · Moldova Kuboku\nStadion:
 END:VEVENT
 BEGIN:VEVENT
 UID:moldovancup-20211027-speranta-drochia-zimbru-chisinau@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20211027T100000Z
 DTEND:20211027T114500Z
 SUMMARY:Speranța Drochia 1-4 Zimbru Chișinău
@@ -158,7 +197,7 @@ LOCATION:Drochia Stadium\, Drochia
 END:VEVENT
 BEGIN:VEVENT
 UID:moldovancup-20220413-zimbru-chisinau-milsami-orhei-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20220413
 DTEND;VALUE=DATE:20220414
 SUMMARY:ZIMBRU | Moldova Kuboku | 1/4 final | 🏟️ | Milsami Orhei 🇲
@@ -168,7 +207,7 @@ DESCRIPTION:Başlanğıc: 15:00 (Europe/Madrid) · Moldova Kuboku\nStadion:
 END:VEVENT
 BEGIN:VEVENT
 UID:moldovancup-20220413-zimbru-chisinau-milsami-orhei@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20220413T130000Z
 DTEND:20220413T144500Z
 SUMMARY:Zimbru Chișinău 0-3 Milsami Orhei
@@ -177,7 +216,7 @@ LOCATION:Zimbru Stadium\, Chișinău
 END:VEVENT
 BEGIN:VEVENT
 UID:moldovancup-20221019-zimbru-chisinau-victoria-chisinau-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20221019
 DTEND;VALUE=DATE:20221020
 SUMMARY:ZIMBRU | Moldova Kuboku | 1/8 final | 🏟️ | Victoria Chișinău
@@ -187,7 +226,7 @@ DESCRIPTION:Başlanğıc: 15:00 (Europe/Madrid) · Moldova Kuboku\nStadion:
 END:VEVENT
 BEGIN:VEVENT
 UID:moldovancup-20221019-zimbru-chisinau-victoria-chisinau@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20221019T130000Z
 DTEND:20221019T144500Z
 SUMMARY:Zimbru Chișinău 3-0 Victoria Chișinău
@@ -196,7 +235,7 @@ LOCATION:Zimbru Stadium\, Chișinău
 END:VEVENT
 BEGIN:VEVENT
 UID:moldovancup-20230305-sfintul-gheorghe-zimbru-chisinau-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20230305
 DTEND;VALUE=DATE:20230306
 SUMMARY:ZIMBRU | Moldova Kuboku | 1/4 final - İlk oyun | ✈️ | Sfîntul
@@ -206,7 +245,7 @@ DESCRIPTION:Başlanğıc: 13:00 (Europe/Madrid) · Moldova Kuboku\nStadion:
 END:VEVENT
 BEGIN:VEVENT
 UID:moldovancup-20230305-sfintul-gheorghe-zimbru-chisinau@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20230305T120000Z
 DTEND:20230305T134500Z
 SUMMARY:Sfîntul Gheorghe 0-0 Zimbru Chișinău
@@ -215,7 +254,7 @@ LOCATION:CPTF Stadium\, Chișinău
 END:VEVENT
 BEGIN:VEVENT
 UID:moldovancup-20230405-zimbru-chisinau-sfintul-gheorghe-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20230405
 DTEND;VALUE=DATE:20230406
 SUMMARY:ZIMBRU | Moldova Kuboku | 1/4 final - Cavab oyunu | 🏟️ | Sfîn
@@ -225,7 +264,7 @@ DESCRIPTION:Başlanğıc: 14:00 (Europe/Madrid) · Moldova Kuboku\nStadion:
 END:VEVENT
 BEGIN:VEVENT
 UID:moldovancup-20230405-zimbru-chisinau-sfintul-gheorghe@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20230405T120000Z
 DTEND:20230405T134500Z
 SUMMARY:Zimbru Chișinău 3-3 Sfîntul Gheorghe
@@ -234,7 +273,7 @@ LOCATION:Zimbru Stadium\, Chișinău
 END:VEVENT
 BEGIN:VEVENT
 UID:moldovancup-20231031-zimbru-chisinau-locomotiva-ocnita-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20231031
 DTEND;VALUE=DATE:20231101
 SUMMARY:ZIMBRU | Moldova Kuboku | 1/8 final | 🏟️ | Locomotiva Ocnița 
@@ -244,7 +283,7 @@ DESCRIPTION:Başlanğıc: 12:00 (Europe/Madrid) · Moldova Kuboku\nStadion:
 END:VEVENT
 BEGIN:VEVENT
 UID:moldovancup-20231031-zimbru-chisinau-locomotiva-ocnita@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20231031T110000Z
 DTEND:20231031T124500Z
 SUMMARY:Zimbru Chișinău 7-0 Locomotiva Ocnița
@@ -253,7 +292,7 @@ LOCATION:Zimbru-2\, Chișinău
 END:VEVENT
 BEGIN:VEVENT
 UID:moldovancup-20240303-milsami-orhei-zimbru-chisinau-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20240303
 DTEND;VALUE=DATE:20240304
 SUMMARY:ZIMBRU | Moldova Kuboku | 1/4 final | ✈️ | Milsami Orhei 🇲
@@ -263,7 +302,7 @@ DESCRIPTION:Başlanğıc: 13:00 (Europe/Madrid) · Moldova Kuboku\nStadion:
 END:VEVENT
 BEGIN:VEVENT
 UID:moldovancup-20240303-milsami-orhei-zimbru-chisinau@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20240303T120000Z
 DTEND:20240303T134500Z
 SUMMARY:Milsami Orhei 1-2 Zimbru Chișinău
@@ -272,7 +311,7 @@ LOCATION:Sport Complex\, Orhei
 END:VEVENT
 BEGIN:VEVENT
 UID:moldovancup-20240403-zimbru-chisinau-milsami-orhei-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20240403
 DTEND;VALUE=DATE:20240404
 SUMMARY:ZIMBRU | Moldova Kuboku | 1/4 final | 🏟️ | Milsami Orhei 🇲
@@ -282,7 +321,7 @@ DESCRIPTION:Başlanğıc: 15:00 (Europe/Madrid) · Moldova Kuboku\nStadion:
 END:VEVENT
 BEGIN:VEVENT
 UID:moldovancup-20240403-zimbru-chisinau-milsami-orhei@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20240403T130000Z
 DTEND:20240403T144500Z
 SUMMARY:Zimbru Chișinău 3-0 Milsami Orhei
@@ -291,7 +330,7 @@ LOCATION:Zimbru Stadium\, Chișinău
 END:VEVENT
 BEGIN:VEVENT
 UID:moldovancup-20240424-zimbru-chisinau-sheriff-tiraspol-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20240424
 DTEND;VALUE=DATE:20240425
 SUMMARY:ZIMBRU | Moldova Kuboku | Yarımfinal | 🏟️ | Sheriff Tiraspol 
@@ -301,7 +340,7 @@ DESCRIPTION:Başlanğıc: 18:00 (Europe/Madrid) · Moldova Kuboku\nStadion:
 END:VEVENT
 BEGIN:VEVENT
 UID:moldovancup-20240424-zimbru-chisinau-sheriff-tiraspol@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20240424T160000Z
 DTEND:20240424T174500Z
 SUMMARY:Zimbru Chișinău 1-0 Sheriff Tiraspol
@@ -310,7 +349,7 @@ LOCATION:Zimbru Stadium\, Chișinău
 END:VEVENT
 BEGIN:VEVENT
 UID:moldovancup-20240501-sheriff-tiraspol-zimbru-chisinau-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20240501
 DTEND;VALUE=DATE:20240502
 SUMMARY:ZIMBRU | Moldova Kuboku | Yarımfinal | ✈️ | Sheriff Tiraspol 
@@ -320,7 +359,7 @@ DESCRIPTION:Başlanğıc: 18:00 (Europe/Madrid) · Moldova Kuboku\nStadion:
 END:VEVENT
 BEGIN:VEVENT
 UID:moldovancup-20240501-sheriff-tiraspol-zimbru-chisinau@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20240501T160000Z
 DTEND:20240501T174500Z
 SUMMARY:Sheriff Tiraspol 1-1 Zimbru Chișinău
@@ -329,7 +368,7 @@ LOCATION:Sheriff small Arena\, Tiraspol
 END:VEVENT
 BEGIN:VEVENT
 UID:moldovancup-20240525-petrocub-hincesti-zimbru-chisinau-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20240525
 DTEND;VALUE=DATE:20240526
 SUMMARY:ZIMBRU | Moldova Kuboku | Final | ✈️ | Petrocub Hîncești 🇲
@@ -339,7 +378,7 @@ DESCRIPTION:Başlanğıc: 19:00 (Europe/Madrid) · Moldova Kuboku\nStadion:
 END:VEVENT
 BEGIN:VEVENT
 UID:moldovancup-20240525-petrocub-hincesti-zimbru-chisinau@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20240525T170000Z
 DTEND:20240525T184500Z
 SUMMARY:Petrocub Hîncești 3-1 Zimbru Chișinău
@@ -348,7 +387,7 @@ LOCATION:Zimbru Stadium\, Chișinău
 END:VEVENT
 BEGIN:VEVENT
 UID:moldovancup-20250301-zimbru-chisinau-efa-visoca-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20250301
 DTEND;VALUE=DATE:20250302
 SUMMARY:ZIMBRU | Moldova Kuboku | 1/8 final | 🏟️ | EFA Visoca 🇲🇩
@@ -357,7 +396,7 @@ DESCRIPTION:Başlanğıc: 12:00 (Europe/Madrid) · Moldova Kuboku\nStadion:
 END:VEVENT
 BEGIN:VEVENT
 UID:moldovancup-20250301-zimbru-chisinau-efa-visoca@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20250301T110000Z
 DTEND:20250301T124500Z
 SUMMARY:Zimbru Chișinău 5-3 EFA Visoca
@@ -366,7 +405,7 @@ LOCATION:CPTF Stadium\, Chișinău
 END:VEVENT
 BEGIN:VEVENT
 UID:moldovancup-20250402-zimbru-chisinau-saksan-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20250402
 DTEND;VALUE=DATE:20250403
 SUMMARY:ZIMBRU | Moldova Kuboku | 1/4 final | 🏟️ | Saksan 🇲🇩
@@ -375,7 +414,7 @@ DESCRIPTION:Başlanğıc: 15:00 (Europe/Madrid) · Moldova Kuboku\nStadion:
 END:VEVENT
 BEGIN:VEVENT
 UID:moldovancup-20250402-zimbru-chisinau-saksan@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20250402T130000Z
 DTEND:20250402T144500Z
 SUMMARY:Zimbru Chișinău 3-0 Saksan
@@ -384,7 +423,7 @@ LOCATION:Zimbru Stadium\, Chișinău
 END:VEVENT
 BEGIN:VEVENT
 UID:moldovancup-20250415-saksan-zimbru-chisinau-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20250415
 DTEND;VALUE=DATE:20250416
 SUMMARY:ZIMBRU | Moldova Kuboku | 1/4 final | ✈️ | Saksan 🇲🇩
@@ -393,7 +432,7 @@ DESCRIPTION:Başlanğıc: 17:00 (Europe/Madrid) · Moldova Kuboku\nStadion:
 END:VEVENT
 BEGIN:VEVENT
 UID:moldovancup-20250415-saksan-zimbru-chisinau@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20250415T150000Z
 DTEND:20250415T164500Z
 SUMMARY:Saksan 1-2 Zimbru Chișinău
@@ -402,7 +441,7 @@ LOCATION:Hîncești Stadium\, Hîncești
 END:VEVENT
 BEGIN:VEVENT
 UID:moldovancup-20250430-zimbru-chisinau-sheriff-tiraspol-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20250430
 DTEND;VALUE=DATE:20250501
 SUMMARY:ZIMBRU | Moldova Kuboku | Yarımfinal | 🏟️ | Sheriff Tiraspol 
@@ -412,7 +451,7 @@ DESCRIPTION:Başlanğıc: 18:00 (Europe/Madrid) · Moldova Kuboku\nStadion:
 END:VEVENT
 BEGIN:VEVENT
 UID:moldovancup-20250430-zimbru-chisinau-sheriff-tiraspol@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20250430T160000Z
 DTEND:20250430T174500Z
 SUMMARY:Zimbru Chișinău 1-2 Sheriff Tiraspol
@@ -421,7 +460,7 @@ LOCATION:Zimbru Stadium\, Chișinău
 END:VEVENT
 BEGIN:VEVENT
 UID:moldovancup-20250514-sheriff-tiraspol-zimbru-chisinau-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20250514
 DTEND;VALUE=DATE:20250515
 SUMMARY:ZIMBRU | Moldova Kuboku | Yarımfinal | ✈️ | Sheriff Tiraspol 
@@ -431,7 +470,7 @@ DESCRIPTION:Başlanğıc: 18:00 (Europe/Madrid) · Moldova Kuboku\nStadion:
 END:VEVENT
 BEGIN:VEVENT
 UID:moldovancup-20250514-sheriff-tiraspol-zimbru-chisinau@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20250514T160000Z
 DTEND:20250514T174500Z
 SUMMARY:Sheriff Tiraspol 1-0 Zimbru Chișinău
@@ -440,7 +479,7 @@ LOCATION:Sheriff Arena\, Tiraspol
 END:VEVENT
 BEGIN:VEVENT
 UID:moldovancup-20251028-zimbru-chisinau-univer-comrat-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20251028
 DTEND;VALUE=DATE:20251029
 SUMMARY:ZIMBRU | Moldova Kuboku | 1/8 final | 🏟️ | Univer Comrat 🇲
@@ -450,7 +489,7 @@ DESCRIPTION:Başlanğıc: 15:00 (Europe/Madrid) · Moldova Kuboku\nStadion:
 END:VEVENT
 BEGIN:VEVENT
 UID:moldovancup-20251028-zimbru-chisinau-univer-comrat@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20251028T140000Z
 DTEND:20251028T154500Z
 SUMMARY:Zimbru Chișinău 10-0 Univer Comrat
@@ -459,7 +498,7 @@ LOCATION:Zimbru Stadium\, Chișinău
 END:VEVENT
 BEGIN:VEVENT
 UID:moldovancup-20260303-zimbru-chisinau-politehnica-utm-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260303
 DTEND;VALUE=DATE:20260304
 SUMMARY:ZIMBRU | Moldova Kuboku | 1/4 final | 🏟️ | Politehnica UTM 
@@ -469,7 +508,7 @@ DESCRIPTION:Başlanğıc: 12:00 (Europe/Madrid) · Moldova Kuboku\nStadion:
 END:VEVENT
 BEGIN:VEVENT
 UID:moldovancup-20260303-zimbru-chisinau-politehnica-utm@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20260303T110000Z
 DTEND:20260303T124500Z
 SUMMARY:Zimbru Chișinău 5-0 Politehnica UTM
@@ -478,7 +517,7 @@ LOCATION:CPTF Stadium\, Chișinău
 END:VEVENT
 BEGIN:VEVENT
 UID:moldovancup-20260421-politehnica-utm-zimbru-chisinau-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260421
 DTEND;VALUE=DATE:20260422
 SUMMARY:ZIMBRU | Moldova Kuboku | 1/4 final | ✈️ | Politehnica UTM 🇲
@@ -488,7 +527,7 @@ DESCRIPTION:Başlanğıc: 14:00 (Europe/Madrid) · Moldova Kuboku\nStadion:
 END:VEVENT
 BEGIN:VEVENT
 UID:moldovancup-20260421-politehnica-utm-zimbru-chisinau@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20260421T120000Z
 DTEND:20260421T134500Z
 SUMMARY:Politehnica UTM 0-5 Zimbru Chișinău
@@ -497,7 +536,7 @@ LOCATION:Sport Complex\, Orhei
 END:VEVENT
 BEGIN:VEVENT
 UID:moldovancup-20260506-zimbru-chisinau-milsami-orhei-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260506
 DTEND;VALUE=DATE:20260507
 SUMMARY:ZIMBRU | Moldova Kuboku | Yarımfinal | 🏟️ | Milsami Orhei 
@@ -507,7 +546,7 @@ DESCRIPTION:Başlanğıc: 18:00 (Europe/Madrid) · Moldova Kuboku\nStadion:
 END:VEVENT
 BEGIN:VEVENT
 UID:moldovancup-20260506-zimbru-chisinau-milsami-orhei@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20260506T160000Z
 DTEND:20260506T174500Z
 SUMMARY:Zimbru Chișinău 2-0 Milsami Orhei
@@ -516,7 +555,7 @@ LOCATION:Zimbru Stadium\, Chișinău
 END:VEVENT
 BEGIN:VEVENT
 UID:moldovancup-20260513-milsami-orhei-zimbru-chisinau-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260513
 DTEND;VALUE=DATE:20260514
 SUMMARY:ZIMBRU | Moldova Kuboku | Yarımfinal | ✈️ | Milsami Orhei 🇲
@@ -526,7 +565,7 @@ DESCRIPTION:Başlanğıc: 18:00 (Europe/Madrid) · Moldova Kuboku\nStadion:
 END:VEVENT
 BEGIN:VEVENT
 UID:moldovancup-20260513-milsami-orhei-zimbru-chisinau@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20260513T160000Z
 DTEND:20260513T174500Z
 SUMMARY:Milsami Orhei 0-1 Zimbru Chișinău
@@ -535,7 +574,7 @@ LOCATION:Sport Complex\, Orhei
 END:VEVENT
 BEGIN:VEVENT
 UID:moldovancup-20260523-sheriff-tiraspol-zimbru-chisinau-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260523
 DTEND;VALUE=DATE:20260524
 SUMMARY:ZIMBRU | Moldova Kuboku | Final | ✈️ | Sheriff Tiraspol 🇲
@@ -545,7 +584,7 @@ DESCRIPTION:Başlanğıc: 19:00 (Europe/Madrid) · Moldova Kuboku\nStadion:
 END:VEVENT
 BEGIN:VEVENT
 UID:moldovancup-20260523-sheriff-tiraspol-zimbru-chisinau@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20260523T170000Z
 DTEND:20260523T184500Z
 SUMMARY:Sheriff Tiraspol 2-0 Zimbru Chișinău
@@ -554,7 +593,7 @@ LOCATION:Zimbru Stadium\, Chișinău
 END:VEVENT
 BEGIN:VEVENT
 UID:ligamd-20260627-milsami-orhei-zimbru-chisinau-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260627
 DTEND;VALUE=DATE:20260628
 SUMMARY:ZIMBRU | Liga | T1 | ✈️ | Milsami Orhei 🇲🇩
@@ -562,7 +601,7 @@ DESCRIPTION:Moldovan Liga\nStadion: Orhei Stadium\, Orhei
 END:VEVENT
 BEGIN:VEVENT
 UID:ligamd-20260627-milsami-orhei-zimbru-chisinau@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260627
 DTEND;VALUE=DATE:20260628
 SUMMARY:Milsami Orhei 0-0 Zimbru Chișinău
@@ -571,7 +610,7 @@ LOCATION:Orhei Stadium\, Orhei
 END:VEVENT
 BEGIN:VEVENT
 UID:ligamd-20260705-zimbru-chisinau-balti-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260705
 DTEND;VALUE=DATE:20260706
 SUMMARY:ZIMBRU | Liga | T2 | 🏟️ | Bălți 🇲🇩
@@ -579,7 +618,7 @@ DESCRIPTION:Moldovan Liga\nStadion: Zimbru Stadium\, Chișinău
 END:VEVENT
 BEGIN:VEVENT
 UID:ligamd-20260705-zimbru-chisinau-balti@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260705
 DTEND;VALUE=DATE:20260706
 SUMMARY:Zimbru Chișinău 3-0 Bălți
@@ -588,7 +627,7 @@ LOCATION:Zimbru Stadium\, Chișinău
 END:VEVENT
 BEGIN:VEVENT
 UID:ligamd-20260712-sheriff-tiraspol-zimbru-chisinau-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260712
 DTEND;VALUE=DATE:20260713
 SUMMARY:ZIMBRU | Liga | T3 | ✈️ | Sheriff Tiraspol 🇲🇩
@@ -596,7 +635,7 @@ DESCRIPTION:Moldovan Liga\nStadion: Sheriff small Arena\, Tiraspol
 END:VEVENT
 BEGIN:VEVENT
 UID:ligamd-20260712-sheriff-tiraspol-zimbru-chisinau@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260712
 DTEND;VALUE=DATE:20260713
 SUMMARY:Sheriff Tiraspol 4-2 Zimbru Chișinău
@@ -605,7 +644,7 @@ LOCATION:Sheriff small Arena\, Tiraspol
 END:VEVENT
 BEGIN:VEVENT
 UID:ligamd-20260718-zimbru-chisinau-real-sireti-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260718
 DTEND;VALUE=DATE:20260719
 SUMMARY:ZIMBRU | Liga | T4 | 🏟️ | Real Sireți 🇲🇩
@@ -613,7 +652,7 @@ DESCRIPTION:Moldovan Liga\nStadion: Zimbru Stadium\, Chișinău
 END:VEVENT
 BEGIN:VEVENT
 UID:ligamd-20260718-zimbru-chisinau-real-sireti@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260718
 DTEND;VALUE=DATE:20260719
 SUMMARY:Zimbru Chișinău 1-1 Real Sireți
@@ -622,7 +661,7 @@ LOCATION:Zimbru Stadium\, Chișinău
 END:VEVENT
 BEGIN:VEVENT
 UID:ligamd-20260726-politehnica-utm-zimbru-chisinau-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260726
 DTEND;VALUE=DATE:20260727
 SUMMARY:ZIMBRU | Liga | T5 | ✈️ | Politehnica UTM 🇲🇩
@@ -630,7 +669,7 @@ DESCRIPTION:Moldovan Liga\nStadion: UTM Stadium\, Chișinău
 END:VEVENT
 BEGIN:VEVENT
 UID:ligamd-20260726-politehnica-utm-zimbru-chisinau@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260726
 DTEND;VALUE=DATE:20260727
 SUMMARY:Politehnica UTM 0-2 Zimbru Chișinău
@@ -639,7 +678,7 @@ LOCATION:UTM Stadium\, Chișinău
 END:VEVENT
 BEGIN:VEVENT
 UID:ligamd-20260802-dacia-buiucani-zimbru-chisinau-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260802
 DTEND;VALUE=DATE:20260803
 SUMMARY:ZIMBRU | Liga | T6 | ✈️ | Dacia Buiucani 🇲🇩
@@ -647,7 +686,7 @@ DESCRIPTION:Moldovan Liga\nStadion: Nisporeni Stadium\, Nisporeni
 END:VEVENT
 BEGIN:VEVENT
 UID:ligamd-20260802-dacia-buiucani-zimbru-chisinau@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260802
 DTEND;VALUE=DATE:20260803
 SUMMARY:Dacia Buiucani 0-4 Zimbru Chișinău
@@ -656,7 +695,7 @@ LOCATION:Nisporeni Stadium\, Nisporeni
 END:VEVENT
 BEGIN:VEVENT
 UID:ligamd-20260809-zimbru-chisinau-petrocub-hincesti-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260809
 DTEND;VALUE=DATE:20260810
 SUMMARY:ZIMBRU | Liga | T7 | 🏟️ | Petrocub Hîncești 🇲🇩
@@ -664,7 +703,7 @@ DESCRIPTION:Moldovan Liga\nStadion: Zimbru Stadium\, Chișinău
 END:VEVENT
 BEGIN:VEVENT
 UID:ligamd-20260809-zimbru-chisinau-petrocub-hincesti@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260809
 DTEND;VALUE=DATE:20260810
 SUMMARY:Zimbru Chișinău 1-2 Petrocub Hîncești
@@ -673,7 +712,7 @@ LOCATION:Zimbru Stadium\, Chișinău
 END:VEVENT
 BEGIN:VEVENT
 UID:ligamd-20260816-zimbru-chisinau-milsami-orhei-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260816
 DTEND;VALUE=DATE:20260817
 SUMMARY:ZIMBRU | Liga | T8 | 🏟️ | Milsami Orhei 🇲🇩
@@ -681,7 +720,7 @@ DESCRIPTION:Moldovan Liga\nStadion: Zimbru Stadium\, Chișinău
 END:VEVENT
 BEGIN:VEVENT
 UID:ligamd-20260816-zimbru-chisinau-milsami-orhei@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260816
 DTEND;VALUE=DATE:20260817
 SUMMARY:Zimbru Chișinău 4-2 Milsami Orhei
@@ -690,7 +729,7 @@ LOCATION:Zimbru Stadium\, Chișinău
 END:VEVENT
 BEGIN:VEVENT
 UID:ligamd-20260822-balti-zimbru-chisinau-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260822
 DTEND;VALUE=DATE:20260823
 SUMMARY:ZIMBRU | Liga | T9 | ✈️ | Bălți 🇲🇩
@@ -698,7 +737,7 @@ DESCRIPTION:Moldovan Liga\nStadion: Bălți Stadium\, Bălți
 END:VEVENT
 BEGIN:VEVENT
 UID:ligamd-20260822-balti-zimbru-chisinau@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260822
 DTEND;VALUE=DATE:20260823
 SUMMARY:Bălți 0-4 Zimbru Chișinău
@@ -707,7 +746,7 @@ LOCATION:Bălți Stadium\, Bălți
 END:VEVENT
 BEGIN:VEVENT
 UID:ligamd-20260829-zimbru-chisinau-sheriff-tiraspol-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260829
 DTEND;VALUE=DATE:20260830
 SUMMARY:ZIMBRU | Liga | T10 | 🏟️ | Sheriff Tiraspol 🇲🇩
@@ -715,7 +754,7 @@ DESCRIPTION:Moldovan Liga\nStadion: Zimbru Stadium\, Chișinău
 END:VEVENT
 BEGIN:VEVENT
 UID:ligamd-20260829-zimbru-chisinau-sheriff-tiraspol@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260829
 DTEND;VALUE=DATE:20260830
 SUMMARY:Zimbru Chișinău 2-1 Sheriff Tiraspol
@@ -724,7 +763,7 @@ LOCATION:Zimbru Stadium\, Chișinău
 END:VEVENT
 BEGIN:VEVENT
 UID:ligamd-20260906-real-sireti-zimbru-chisinau-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260906
 DTEND;VALUE=DATE:20260907
 SUMMARY:ZIMBRU | Liga | T11 | ✈️ | Real Sireți 🇲🇩
@@ -732,7 +771,7 @@ DESCRIPTION:Moldovan Liga\nStadion: Nicolae Simatoc\, Lozova
 END:VEVENT
 BEGIN:VEVENT
 UID:ligamd-20260906-real-sireti-zimbru-chisinau@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260906
 DTEND;VALUE=DATE:20260907
 SUMMARY:Real Sireți 0-2 Zimbru Chișinău
@@ -741,7 +780,7 @@ LOCATION:Nicolae Simatoc\, Lozova
 END:VEVENT
 BEGIN:VEVENT
 UID:ligamd-20260912-zimbru-chisinau-politehnica-utm-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260912
 DTEND;VALUE=DATE:20260913
 SUMMARY:ZIMBRU | Liga | T12 | 🏟️ | Politehnica UTM 🇲🇩
@@ -749,7 +788,7 @@ DESCRIPTION:Moldovan Liga\nStadion: Zimbru Stadium\, Chișinău
 END:VEVENT
 BEGIN:VEVENT
 UID:ligamd-20260912-zimbru-chisinau-politehnica-utm@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260912
 DTEND;VALUE=DATE:20260913
 SUMMARY:Zimbru Chișinău 2-1 Politehnica UTM
@@ -758,7 +797,7 @@ LOCATION:Zimbru Stadium\, Chișinău
 END:VEVENT
 BEGIN:VEVENT
 UID:ligamd-20260919-zimbru-chisinau-dacia-buiucani-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260919
 DTEND;VALUE=DATE:20260920
 SUMMARY:ZIMBRU | Liga | T13 | 🏟️ | Dacia Buiucani 🇲🇩
@@ -766,7 +805,7 @@ DESCRIPTION:Moldovan Liga\nStadion: Zimbru Stadium\, Chișinău
 END:VEVENT
 BEGIN:VEVENT
 UID:ligamd-20260919-zimbru-chisinau-dacia-buiucani@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260919
 DTEND;VALUE=DATE:20260920
 SUMMARY:Zimbru Chișinău 0-1 Dacia Buiucani
@@ -775,7 +814,7 @@ LOCATION:Zimbru Stadium\, Chișinău
 END:VEVENT
 BEGIN:VEVENT
 UID:ligamd-20261011-petrocub-hincesti-zimbru-chisinau-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20261011
 DTEND;VALUE=DATE:20261012
 SUMMARY:ZIMBRU | Liga | T14 | ✈️ | Petrocub Hîncești 🇲🇩
@@ -783,7 +822,7 @@ DESCRIPTION:Moldovan Liga\nStadion: Hîncești Stadium\, Hîncești
 END:VEVENT
 BEGIN:VEVENT
 UID:ligamd-20261011-petrocub-hincesti-zimbru-chisinau@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20261011
 DTEND;VALUE=DATE:20261012
 SUMMARY:Petrocub Hîncești 1-1 Zimbru Chișinău
@@ -792,7 +831,7 @@ LOCATION:Hîncești Stadium\, Hîncești
 END:VEVENT
 BEGIN:VEVENT
 UID:ligamd-20261018-milsami-orhei-zimbru-chisinau-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20261018
 DTEND;VALUE=DATE:20261019
 SUMMARY:ZIMBRU | Liga | T15 | ✈️ | Milsami Orhei 🇲🇩
@@ -800,7 +839,7 @@ DESCRIPTION:Moldovan Liga\nStadion: Orhei Stadium\, Orhei
 END:VEVENT
 BEGIN:VEVENT
 UID:ligamd-20261018-milsami-orhei-zimbru-chisinau@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20261018
 DTEND;VALUE=DATE:20261019
 SUMMARY:Milsami Orhei 1-1 Zimbru Chișinău
@@ -809,7 +848,7 @@ LOCATION:Orhei Stadium\, Orhei
 END:VEVENT
 BEGIN:VEVENT
 UID:ligamd-20261025-zimbru-chisinau-balti-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20261025
 DTEND;VALUE=DATE:20261026
 SUMMARY:ZIMBRU | Liga | T16 | 🏟️ | Bălți 🇲🇩
@@ -817,7 +856,7 @@ DESCRIPTION:Moldovan Liga\nStadion: Zimbru Stadium\, Chișinău
 END:VEVENT
 BEGIN:VEVENT
 UID:ligamd-20261025-zimbru-chisinau-balti@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20261025
 DTEND;VALUE=DATE:20261026
 SUMMARY:Zimbru Chișinău 4-0 Bălți
@@ -826,7 +865,7 @@ LOCATION:Zimbru Stadium\, Chișinău
 END:VEVENT
 BEGIN:VEVENT
 UID:moldovancup-20261028-zimbru-chisinau-oguz-comrat-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20261028
 DTEND;VALUE=DATE:20261029
 SUMMARY:ZIMBRU | Moldova Kuboku | 1/8 final | 🏟️ | Oguz Comrat 🇲
@@ -836,7 +875,7 @@ DESCRIPTION:Başlanğıc: 15:00 (Europe/Madrid) · Moldova Kuboku\nStadion:
 END:VEVENT
 BEGIN:VEVENT
 UID:moldovancup-20261028-zimbru-chisinau-oguz-comrat@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20261028T140000Z
 DTEND:20261028T154500Z
 SUMMARY:Zimbru Chișinău 6-0 Oguz Comrat
@@ -845,7 +884,7 @@ LOCATION:Zimbru Stadium\, Chișinău
 END:VEVENT
 BEGIN:VEVENT
 UID:ligamd-20261031-sheriff-tiraspol-zimbru-chisinau-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20261031
 DTEND;VALUE=DATE:20261101
 SUMMARY:ZIMBRU | Liga | T17 | ✈️ | Sheriff Tiraspol 🇲🇩
@@ -853,7 +892,7 @@ DESCRIPTION:Moldovan Liga\nStadion: Sheriff small Arena\, Tiraspol
 END:VEVENT
 BEGIN:VEVENT
 UID:ligamd-20261031-sheriff-tiraspol-zimbru-chisinau@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20261031
 DTEND;VALUE=DATE:20261101
 SUMMARY:Sheriff Tiraspol 1-1 Zimbru Chișinău
@@ -862,7 +901,7 @@ LOCATION:Sheriff small Arena\, Tiraspol
 END:VEVENT
 BEGIN:VEVENT
 UID:ligamd-20261107-zimbru-chisinau-real-sireti-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20261107
 DTEND;VALUE=DATE:20261108
 SUMMARY:ZIMBRU | Liga | T18 | 🏟️ | Real Sireți 🇲🇩
@@ -870,7 +909,7 @@ DESCRIPTION:Moldovan Liga\nStadion: Zimbru Stadium\, Chișinău
 END:VEVENT
 BEGIN:VEVENT
 UID:ligamd-20261107-zimbru-chisinau-real-sireti@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20261107
 DTEND;VALUE=DATE:20261108
 SUMMARY:Zimbru Chișinău 4-0 Real Sireți
@@ -879,7 +918,7 @@ LOCATION:Zimbru Stadium\, Chișinău
 END:VEVENT
 BEGIN:VEVENT
 UID:ligamd-20261121-politehnica-utm-zimbru-chisinau-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20261121
 DTEND;VALUE=DATE:20261122
 SUMMARY:ZIMBRU | Liga | T19 | ✈️ | Politehnica UTM 🇲🇩
@@ -887,7 +926,7 @@ DESCRIPTION:Moldovan Liga\nStadion: UTM Stadium\, Chișinău
 END:VEVENT
 BEGIN:VEVENT
 UID:ligamd-20261121-politehnica-utm-zimbru-chisinau@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20261121
 DTEND;VALUE=DATE:20261122
 SUMMARY:Politehnica UTM 2-1 Zimbru Chișinău
@@ -896,7 +935,7 @@ LOCATION:UTM Stadium\, Chișinău
 END:VEVENT
 BEGIN:VEVENT
 UID:ligamd-20261128-dacia-buiucani-zimbru-chisinau-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
 SUMMARY:ZIMBRU | Liga | T20 | ✈️ | Dacia Buiucani 🇲🇩
@@ -904,7 +943,7 @@ DESCRIPTION:Moldovan Liga\nStadion: Nisporeni Stadium\, Nisporeni
 END:VEVENT
 BEGIN:VEVENT
 UID:ligamd-20261128-dacia-buiucani-zimbru-chisinau@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
 SUMMARY:Dacia Buiucani 1-1 Zimbru Chișinău
@@ -913,7 +952,7 @@ LOCATION:Nisporeni Stadium\, Nisporeni
 END:VEVENT
 BEGIN:VEVENT
 UID:ligamd-20261205-zimbru-chisinau-petrocub-hincesti-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:ZIMBRU | Liga | T21 | 🏟️ | Petrocub Hîncești 🇲🇩
@@ -921,7 +960,7 @@ DESCRIPTION:Moldovan Liga\nStadion: Zimbru Stadium\, Chișinău
 END:VEVENT
 BEGIN:VEVENT
 UID:ligamd-20261205-zimbru-chisinau-petrocub-hincesti@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:Zimbru Chișinău 2-1 Petrocub Hîncești
@@ -930,7 +969,7 @@ LOCATION:Zimbru Stadium\, Chișinău
 END:VEVENT
 BEGIN:VEVENT
 UID:moldovancup-20270319-zimbru-chisinau-petrocub-hincesti-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20270319
 DTEND;VALUE=DATE:20270320
 SUMMARY:ZIMBRU | Moldova Kuboku | 1/4 final | 🏟️ | Petrocub Hîncești
@@ -939,7 +978,7 @@ DESCRIPTION:Vaxt təsdiq gözləyir · Moldova Kuboku
 END:VEVENT
 BEGIN:VEVENT
 UID:moldovancup-20270319-zimbru-chisinau-petrocub-hincesti@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20270319
 DTEND;VALUE=DATE:20270320
 SUMMARY:Zimbru Chișinău - Petrocub Hîncești · TBD
@@ -949,7 +988,7 @@ LOCATION:Zimbru Stadium\, Chișinău
 END:VEVENT
 BEGIN:VEVENT
 UID:moldovancup-20270414-petrocub-hincesti-zimbru-chisinau-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20270414
 DTEND;VALUE=DATE:20270415
 SUMMARY:ZIMBRU | Moldova Kuboku | 1/4 final | ✈️ | Petrocub Hîncești 
@@ -958,7 +997,7 @@ DESCRIPTION:Vaxt təsdiq gözləyir · Moldova Kuboku
 END:VEVENT
 BEGIN:VEVENT
 UID:moldovancup-20270414-petrocub-hincesti-zimbru-chisinau@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20270414
 DTEND;VALUE=DATE:20270415
 SUMMARY:Petrocub Hîncești - Zimbru Chișinău · TBD

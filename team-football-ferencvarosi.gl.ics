@@ -4,12 +4,47 @@ PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Ferencvarosi · Totes les competicions
-X-WR-CALDESC:Totes les competicions: Champions\, Conference League\, Europa
-  League\, NB I.
-X-SPORTCAL-COMBINED:champions,conference,europa,nbihu
+X-WR-CALDESC:Totes les competicions: Champions\, Conference League\, Cup Wi
+ nners' Cup\, Europa League\, NB I.
+X-SPORTCAL-COMBINED:champions,conference,cupwinnerscup,europa,nbihu
+BEGIN:VEVENT
+UID:cupwinnerscup-19600928-rangers-ferencvarosi-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19600928
+DTEND;VALUE=DATE:19600929
+SUMMARY:FERENCVAROS | Cup Winners' Cup | Rolda previa | ✈️ | Rangers
+DESCRIPTION:European Cup Winners' Cup\nEstadio: Ibrox Park\, Glasgow
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19600928-rangers-ferencvarosi@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19600928
+DTEND;VALUE=DATE:19600929
+SUMMARY:Rangers 4-2 Ferencvarosi
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Ibrox Park\, Glasgow
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19601012-ferencvarosi-rangers-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19601012
+DTEND;VALUE=DATE:19601013
+SUMMARY:FERENCVAROS | Cup Winners' Cup | Rolda previa | 🏟️ | Rangers
+DESCRIPTION:European Cup Winners' Cup\nEstadio: Üllői úti stadion\, Buda
+ pest
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19601012-ferencvarosi-rangers@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19601012
+DTEND;VALUE=DATE:19601013
+SUMMARY:Ferencvarosi 2-1 Rangers
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Üllői úti stadion\, Budapest
+END:VEVENT
 BEGIN:VEVENT
 UID:champions-19630911-galatasaray-ferencvarosi-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19630911
 DTEND;VALUE=DATE:19630912
 SUMMARY:FERENCVAROS | Liga de Campións | Rolda previa | ✈️ | Galatasar
@@ -19,7 +54,7 @@ DESCRIPTION:Inicio: 18:00 (Europe/Madrid) · Liga de Campións da UEFA\nEst
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19630911-galatasaray-ferencvarosi@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:19630911T170000Z
 DTEND:19630911T184500Z
 SUMMARY:Galatasaray 4-0 Ferencvarosi
@@ -28,7 +63,7 @@ LOCATION:Mithatpaşa Stadyumu\, Istanbul
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19631012-ferencvarosi-galatasaray-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19631012
 DTEND;VALUE=DATE:19631013
 SUMMARY:FERENCVAROS | Liga de Campións | Rolda previa | 🏟️ | Galatasa
@@ -38,7 +73,7 @@ DESCRIPTION:Inicio: 15:30 (Europe/Madrid) · Liga de Campións da UEFA\nEst
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19631012-ferencvarosi-galatasaray@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:19631012T143000Z
 DTEND:19631012T161500Z
 SUMMARY:Ferencvarosi 2-0 Galatasaray
@@ -47,7 +82,7 @@ LOCATION:Üllõi úti Stadium\, Budapest
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19650829-keflavik-ferencvarosi-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19650829
 DTEND;VALUE=DATE:19650830
 SUMMARY:FERENCVAROS | Liga de Campións | Rolda previa | ✈️ | Keflavík
@@ -56,7 +91,7 @@ DESCRIPTION:Liga de Campións da UEFA\nEstadio: Laugardalsvöllur\, Reykjav
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19650829-keflavik-ferencvarosi@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19650829
 DTEND;VALUE=DATE:19650830
 SUMMARY:Keflavík 1-4 Ferencvarosi
@@ -65,7 +100,7 @@ LOCATION:Laugardalsvöllur\, Reykjavík
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19650908-ferencvarosi-keflavik-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19650908
 DTEND;VALUE=DATE:19650909
 SUMMARY:FERENCVAROS | Liga de Campións | Rolda previa | 🏟️ | Keflaví
@@ -74,7 +109,7 @@ DESCRIPTION:Liga de Campións da UEFA\nEstadio: Népstadion\, Budapest
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19650908-ferencvarosi-keflavik@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19650908
 DTEND;VALUE=DATE:19650909
 SUMMARY:Ferencvarosi 9-1 Keflavík
@@ -83,7 +118,7 @@ LOCATION:Népstadion\, Budapest
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19651110-ferencvarosi-panathinaikos-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19651110
 DTEND;VALUE=DATE:19651111
 SUMMARY:FERENCVAROS | Liga de Campións | Primeira rolda | 🏟️ | Panath
@@ -92,7 +127,7 @@ DESCRIPTION:Liga de Campións da UEFA\nEstadio: Népstadion\, Budapest
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19651110-ferencvarosi-panathinaikos@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19651110
 DTEND;VALUE=DATE:19651111
 SUMMARY:Ferencvarosi 0-0 Panathinaikos
@@ -101,7 +136,7 @@ LOCATION:Népstadion\, Budapest
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19651117-panathinaikos-ferencvarosi-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19651117
 DTEND;VALUE=DATE:19651118
 SUMMARY:FERENCVAROS | Liga de Campións | Primeira rolda | ✈️ | Panathi
@@ -111,7 +146,7 @@ DESCRIPTION:Liga de Campións da UEFA\nEstadio: Leoforos Alexandras Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19651117-panathinaikos-ferencvarosi@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19651117
 DTEND;VALUE=DATE:19651118
 SUMMARY:Panathinaikos 1-3 Ferencvarosi
@@ -120,7 +155,7 @@ LOCATION:Leoforos Alexandras Stadium\, Athens
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19660223-inter-ferencvarosi-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19660223
 DTEND;VALUE=DATE:19660224
 SUMMARY:FERENCVAROS | Liga de Campións | Cuartos de final | ✈️ | Inter
@@ -129,7 +164,7 @@ DESCRIPTION:Liga de Campións da UEFA\nEstadio: San Siro\, Milan
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19660223-inter-ferencvarosi@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19660223
 DTEND;VALUE=DATE:19660224
 SUMMARY:Inter 4-0 Ferencvarosi
@@ -138,7 +173,7 @@ LOCATION:San Siro\, Milan
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19660302-ferencvarosi-inter-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19660302
 DTEND;VALUE=DATE:19660303
 SUMMARY:FERENCVAROS | Liga de Campións | Cuartos de final | 🏟️ | Inte
@@ -147,7 +182,7 @@ DESCRIPTION:Liga de Campións da UEFA\nEstadio: Népstadion\, Budapest
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19660302-ferencvarosi-inter@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19660302
 DTEND;VALUE=DATE:19660303
 SUMMARY:Ferencvarosi 1-1 Inter
@@ -156,7 +191,7 @@ LOCATION:Népstadion\, Budapest
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19690917-cska-sofia-ferencvarosi-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19690917
 DTEND;VALUE=DATE:19690918
 SUMMARY:FERENCVAROS | Liga de Campións | Primeira rolda | ✈️ | CSKA So
@@ -166,7 +201,7 @@ DESCRIPTION:Liga de Campións da UEFA\nEstadio: Narodna Army Stadium\, Sofi
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19690917-cska-sofia-ferencvarosi@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19690917
 DTEND;VALUE=DATE:19690918
 SUMMARY:CSKA Sofia 2-1 Ferencvarosi
@@ -175,7 +210,7 @@ LOCATION:Narodna Army Stadium\, Sofia
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19691001-ferencvarosi-cska-sofia-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19691001
 DTEND;VALUE=DATE:19691002
 SUMMARY:FERENCVAROS | Liga de Campións | Primeira rolda | 🏟️ | CSKA S
@@ -184,7 +219,7 @@ DESCRIPTION:Liga de Campións da UEFA\nEstadio: Népstadion\, Budapest
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19691001-ferencvarosi-cska-sofia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19691001
 DTEND;VALUE=DATE:19691002
 SUMMARY:Ferencvarosi 4-1 CSKA Sofia
@@ -193,7 +228,7 @@ LOCATION:Népstadion\, Budapest
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19691112-leeds-united-ferencvarosi-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19691112
 DTEND;VALUE=DATE:19691113
 SUMMARY:FERENCVAROS | Liga de Campións | Segunda rolda | ✈️ | Leeds Un
@@ -202,7 +237,7 @@ DESCRIPTION:Liga de Campións da UEFA\nEstadio: Elland Road\, Leeds
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19691112-leeds-united-ferencvarosi@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19691112
 DTEND;VALUE=DATE:19691113
 SUMMARY:Leeds United 3-0 Ferencvarosi
@@ -211,7 +246,7 @@ LOCATION:Elland Road\, Leeds
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19691126-ferencvarosi-leeds-united-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19691126
 DTEND;VALUE=DATE:19691127
 SUMMARY:FERENCVAROS | Liga de Campións | Segunda rolda | 🏟️ | Leeds U
@@ -220,7 +255,7 @@ DESCRIPTION:Liga de Campións da UEFA\nEstadio: Népstadion\, Budapest
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19691126-ferencvarosi-leeds-united@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19691126
 DTEND;VALUE=DATE:19691127
 SUMMARY:Ferencvarosi 0-3 Leeds United
@@ -229,7 +264,7 @@ LOCATION:Népstadion\, Budapest
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19760915-ferencvarosi-jeunesse-esch-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19760915
 DTEND;VALUE=DATE:19760916
 SUMMARY:FERENCVAROS | Liga de Campións | Primeira rolda | 🏟️ | Jeunes
@@ -239,7 +274,7 @@ DESCRIPTION:Liga de Campións da UEFA\nEstadio: Üllői úti stadion\, Buda
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19760915-ferencvarosi-jeunesse-esch@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19760915
 DTEND;VALUE=DATE:19760916
 SUMMARY:Ferencvarosi 5-1 Jeunesse Esch
@@ -248,7 +283,7 @@ LOCATION:Üllői úti stadion\, Budapest
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19760929-jeunesse-esch-ferencvarosi-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19760929
 DTEND;VALUE=DATE:19760930
 SUMMARY:FERENCVAROS | Liga de Campións | Primeira rolda | ✈️ | Jeuness
@@ -258,7 +293,7 @@ DESCRIPTION:Liga de Campións da UEFA\nEstadio: Stade de la Frontière\, Es
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19760929-jeunesse-esch-ferencvarosi@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19760929
 DTEND;VALUE=DATE:19760930
 SUMMARY:Jeunesse Esch 2-6 Ferencvarosi
@@ -267,7 +302,7 @@ LOCATION:Stade de la Frontière\, Esch-sur-Alzette
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19761020-ferencvarosi-dynamo-dresden-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19761020
 DTEND;VALUE=DATE:19761021
 SUMMARY:FERENCVAROS | Liga de Campións | Segunda rolda | 🏟️ | Dynamo 
@@ -277,7 +312,7 @@ DESCRIPTION:Liga de Campións da UEFA\nEstadio: Stadion Albert Flórián\,
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19761020-ferencvarosi-dynamo-dresden@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19761020
 DTEND;VALUE=DATE:19761021
 SUMMARY:Ferencvarosi 1-0 Dynamo Dresden
@@ -286,7 +321,7 @@ LOCATION:Stadion Albert Flórián\, Budapest
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19761103-dynamo-dresden-ferencvarosi-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19761103
 DTEND;VALUE=DATE:19761104
 SUMMARY:FERENCVAROS | Liga de Campións | Segunda rolda | ✈️ | Dynamo D
@@ -296,7 +331,7 @@ DESCRIPTION:Liga de Campións da UEFA\nEstadio: Rudolf-Harbig-Stadion\, Dre
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19761103-dynamo-dresden-ferencvarosi@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19761103
 DTEND;VALUE=DATE:19761104
 SUMMARY:Dynamo Dresden 4-0 Ferencvarosi
@@ -305,7 +340,7 @@ LOCATION:Rudolf-Harbig-Stadion\, Dresden
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19810916-ferencvarosi-banik-ostrava-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19810916
 DTEND;VALUE=DATE:19810917
 SUMMARY:FERENCVAROS | Liga de Campións | Primeira rolda | 🏟️ | Baník
@@ -314,7 +349,7 @@ DESCRIPTION:Liga de Campións da UEFA\nEstadio: Üllői út\, Budapest
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19810916-ferencvarosi-banik-ostrava@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19810916
 DTEND;VALUE=DATE:19810917
 SUMMARY:Ferencvarosi 3-2 Baník Ostrava
@@ -323,7 +358,7 @@ LOCATION:Üllői út\, Budapest
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19810930-banik-ostrava-ferencvarosi-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19810930
 DTEND;VALUE=DATE:19811001
 SUMMARY:FERENCVAROS | Liga de Campións | Primeira rolda | ✈️ | Baník 
@@ -332,7 +367,7 @@ DESCRIPTION:Liga de Campións da UEFA\nEstadio: Bazaly\, Ostrava
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19810930-banik-ostrava-ferencvarosi@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19810930
 DTEND;VALUE=DATE:19811001
 SUMMARY:Baník Ostrava 3-0 Ferencvarosi
@@ -340,8 +375,159 @@ DESCRIPTION:Liga de Campións da UEFA
 LOCATION:Bazaly\, Ostrava
 END:VEVENT
 BEGIN:VEVENT
+UID:cupwinnerscup-19890912-ferencvarosi-valkeakosken-haka-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19890912
+DTEND;VALUE=DATE:19890913
+SUMMARY:FERENCVAROS | Cup Winners' Cup | Primeira rolda | 🏟️ | Valkeak
+ osken Haka
+DESCRIPTION:European Cup Winners' Cup\nEstadio: Üllői úti Stadion\, Buda
+ pest
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19890912-ferencvarosi-valkeakosken-haka@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19890912
+DTEND;VALUE=DATE:19890913
+SUMMARY:Ferencvarosi 5-1 Valkeakosken Haka
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Üllői úti Stadion\, Budapest
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19890927-valkeakosken-haka-ferencvarosi-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19890927
+DTEND;VALUE=DATE:19890928
+SUMMARY:FERENCVAROS | Cup Winners' Cup | Primeira rolda | ✈️ | Valkeako
+ sken Haka
+DESCRIPTION:European Cup Winners' Cup\nEstadio: Tehtaan kenttä\, Valkeakos
+ ki
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19890927-valkeakosken-haka-ferencvarosi@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19890927
+DTEND;VALUE=DATE:19890928
+SUMMARY:Valkeakosken Haka 1-1 Ferencvarosi
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Tehtaan kenttä\, Valkeakoski
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19891018-admira-wacker-ferencvarosi-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19891018
+DTEND;VALUE=DATE:19891019
+SUMMARY:FERENCVAROS | Cup Winners' Cup | Segunda rolda | ✈️ | Admira Wa
+ cker
+DESCRIPTION:European Cup Winners' Cup\nEstadio: Bundesstadion Südstadt\, M
+ aria Enzersdorf
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19891018-admira-wacker-ferencvarosi@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19891018
+DTEND;VALUE=DATE:19891019
+SUMMARY:Admira Wacker 1-0 Ferencvarosi
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Bundesstadion Südstadt\, Maria Enzersdorf
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19891101-ferencvarosi-admira-wacker-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19891101
+DTEND;VALUE=DATE:19891102
+SUMMARY:FERENCVAROS | Cup Winners' Cup | Segunda rolda | 🏟️ | Admira W
+ acker
+DESCRIPTION:European Cup Winners' Cup\nEstadio: Felső Tisza-parti Stadion\
+ , Szeged
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19891101-ferencvarosi-admira-wacker@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19891101
+DTEND;VALUE=DATE:19891102
+SUMMARY:Ferencvarosi 0-1 Admira Wacker
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Felső Tisza-parti Stadion\, Szeged
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19910918-pfc-levski-sofia-ferencvarosi-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19910918
+DTEND;VALUE=DATE:19910919
+SUMMARY:FERENCVAROS | Cup Winners' Cup | Primeira rolda | ✈️ | PFC Levs
+ ki Sofia 🇧🇬
+DESCRIPTION:European Cup Winners' Cup\nEstadio: Stadion Georgi Asparuhov\, 
+ Sofia
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19910918-pfc-levski-sofia-ferencvarosi@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19910918
+DTEND;VALUE=DATE:19910919
+SUMMARY:PFC Levski Sofia 2-3 Ferencvarosi
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Stadion Georgi Asparuhov\, Sofia
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19911002-ferencvarosi-pfc-levski-sofia-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19911002
+DTEND;VALUE=DATE:19911003
+SUMMARY:FERENCVAROS | Cup Winners' Cup | Primeira rolda | 🏟️ | PFC Lev
+ ski Sofia 🇧🇬
+DESCRIPTION:European Cup Winners' Cup\nEstadio: Üllői úti Stadion\, Buda
+ pest
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19911002-ferencvarosi-pfc-levski-sofia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19911002
+DTEND;VALUE=DATE:19911003
+SUMMARY:Ferencvarosi 4-1 PFC Levski Sofia
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Üllői úti Stadion\, Budapest
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19911023-werder-bremen-ferencvarosi-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19911023
+DTEND;VALUE=DATE:19911024
+SUMMARY:FERENCVAROS | Cup Winners' Cup | Segunda rolda | ✈️ | Werder Br
+ emen
+DESCRIPTION:European Cup Winners' Cup\nEstadio: Weserstadion\, Bremen
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19911023-werder-bremen-ferencvarosi@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19911023
+DTEND;VALUE=DATE:19911024
+SUMMARY:Werder Bremen 3-2 Ferencvarosi
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Weserstadion\, Bremen
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19911106-ferencvarosi-werder-bremen-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19911106
+DTEND;VALUE=DATE:19911107
+SUMMARY:FERENCVAROS | Cup Winners' Cup | Segunda rolda | 🏟️ | Werder B
+ remen
+DESCRIPTION:European Cup Winners' Cup\nEstadio: Üllői úti Stadion\, Buda
+ pest
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19911106-ferencvarosi-werder-bremen@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19911106
+DTEND;VALUE=DATE:19911107
+SUMMARY:Ferencvarosi 0-1 Werder Bremen
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Üllői úti Stadion\, Budapest
+END:VEVENT
+BEGIN:VEVENT
 UID:champions-19920916-sk-slovan-bratislava-ferencvarosi-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19920916
 DTEND;VALUE=DATE:19920917
 SUMMARY:FERENCVAROS | Liga de Campións | Primeira rolda | ✈️ | SK Slov
@@ -351,7 +537,7 @@ DESCRIPTION:Inicio: 17:00 (Europe/Madrid) · Liga de Campións da UEFA\nEst
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19920916-sk-slovan-bratislava-ferencvarosi@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:19920916T150000Z
 DTEND:19920916T164500Z
 SUMMARY:SK Slovan Bratislava 4-1 Ferencvarosi
@@ -360,7 +546,7 @@ LOCATION:Tehelné pole\, Bratislava
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19920930-ferencvarosi-sk-slovan-bratislava-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19920930
 DTEND;VALUE=DATE:19921001
 SUMMARY:FERENCVAROS | Liga de Campións | Primeira rolda | 🏟️ | SK Slo
@@ -370,7 +556,7 @@ DESCRIPTION:Inicio: 18:00 (Europe/Madrid) · Liga de Campións da UEFA\nEst
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19920930-ferencvarosi-sk-slovan-bratislava@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:19920930T170000Z
 DTEND:19920930T184500Z
 SUMMARY:Ferencvarosi 0-0 SK Slovan Bratislava
@@ -378,8 +564,158 @@ DESCRIPTION:Liga de Campións da UEFA
 LOCATION:Üllői úti Stadion\, Budapest
 END:VEVENT
 BEGIN:VEVENT
+UID:cupwinnerscup-19930915-tirol-innsbruck-ferencvarosi-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19930915
+DTEND;VALUE=DATE:19930916
+SUMMARY:FERENCVAROS | Cup Winners' Cup | Primeira rolda | ✈️ | Tirol In
+ nsbruck
+DESCRIPTION:Inicio: 19:35 (Europe/Madrid) · European Cup Winners' Cup\nEst
+ adio: Tivoli\, Innsbruck
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19930915-tirol-innsbruck-ferencvarosi@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART:19930915T173500Z
+DTEND:19930915T192000Z
+SUMMARY:Tirol Innsbruck 3-0 Ferencvarosi
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Tivoli\, Innsbruck
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19930929-ferencvarosi-tirol-innsbruck-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19930929
+DTEND;VALUE=DATE:19930930
+SUMMARY:FERENCVAROS | Cup Winners' Cup | Primeira rolda | 🏟️ | Tirol I
+ nnsbruck
+DESCRIPTION:Inicio: 19:15 (Europe/Madrid) · European Cup Winners' Cup\nEst
+ adio: Üllői úti Stadion\, Budapest
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19930929-ferencvarosi-tirol-innsbruck@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART:19930929T181500Z
+DTEND:19930929T200000Z
+SUMMARY:Ferencvarosi 1-2 Tirol Innsbruck
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Üllői úti Stadion\, Budapest
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19940811-ferencvarosi-f91-dudelange-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19940811
+DTEND;VALUE=DATE:19940812
+SUMMARY:FERENCVAROS | Cup Winners' Cup | Rolda de clasificación | 🏟️ 
+ | F91 Dudelange
+DESCRIPTION:Inicio: 19:30 (Europe/Madrid) · European Cup Winners' Cup\nEst
+ adio: Üllői úti stadion\, Budapest
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19940811-ferencvarosi-f91-dudelange@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART:19940811T173000Z
+DTEND:19940811T191500Z
+SUMMARY:Ferencvarosi 6-1 F91 Dudelange
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Üllői úti stadion\, Budapest
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19940825-f91-dudelange-ferencvarosi-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19940825
+DTEND;VALUE=DATE:19940826
+SUMMARY:FERENCVAROS | Cup Winners' Cup | Rolda de clasificación | ✈️ |
+  F91 Dudelange
+DESCRIPTION:Inicio: 18:30 (Europe/Madrid) · European Cup Winners' Cup\nEst
+ adio: Stade Jos Nosbaum\, Dudelange
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19940825-f91-dudelange-ferencvarosi@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART:19940825T163000Z
+DTEND:19940825T181500Z
+SUMMARY:F91 Dudelange 1-6 Ferencvarosi
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Stade Jos Nosbaum\, Dudelange
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19940915-cska-moscow-ferencvarosi-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19940915
+DTEND;VALUE=DATE:19940916
+SUMMARY:FERENCVAROS | Cup Winners' Cup | Primeira rolda | ✈️ | CSKA Mos
+ cow
+DESCRIPTION:Inicio: 19:00 (Europe/Madrid) · European Cup Winners' Cup\nEst
+ adio: Central Dynamo Stadium\, Moscow
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19940915-cska-moscow-ferencvarosi@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART:19940915T170000Z
+DTEND:19940915T184500Z
+SUMMARY:CSKA Moscow 2-1 Ferencvarosi
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Central Dynamo Stadium\, Moscow
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19940929-ferencvarosi-cska-moscow-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19940929
+DTEND;VALUE=DATE:19940930
+SUMMARY:FERENCVAROS | Cup Winners' Cup | Primeira rolda | 🏟️ | CSKA Mo
+ scow
+DESCRIPTION:Inicio: 18:00 (Europe/Madrid) · European Cup Winners' Cup\nEst
+ adio: Üllői úti stadion\, Budapest
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19940929-ferencvarosi-cska-moscow@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART:19940929T170000Z
+DTEND:19940929T184500Z
+SUMMARY:Ferencvarosi 2-1 CSKA Moscow
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Üllői úti stadion\, Budapest
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19941020-porto-ferencvarosi-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19941020
+DTEND;VALUE=DATE:19941021
+SUMMARY:FERENCVAROS | Cup Winners' Cup | Segunda rolda | ✈️ | Porto
+DESCRIPTION:Inicio: 20:30 (Europe/Madrid) · European Cup Winners' Cup\nEst
+ adio: Estádio das Antas\, Porto
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19941020-porto-ferencvarosi@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART:19941020T193000Z
+DTEND:19941020T211500Z
+SUMMARY:Porto 6-0 Ferencvarosi
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Estádio das Antas\, Porto
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19941103-ferencvarosi-porto-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19941103
+DTEND;VALUE=DATE:19941104
+SUMMARY:FERENCVAROS | Cup Winners' Cup | Segunda rolda | 🏟️ | Porto
+DESCRIPTION:Inicio: 19:00 (Europe/Madrid) · European Cup Winners' Cup\nEst
+ adio: Üllői úti stadion\, Budapest
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19941103-ferencvarosi-porto@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART:19941103T180000Z
+DTEND:19941103T194500Z
+SUMMARY:Ferencvarosi 2-0 Porto
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Üllői úti stadion\, Budapest
+END:VEVENT
+BEGIN:VEVENT
 UID:champions-19950913-grasshopper-ferencvarosi-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19950913
 DTEND;VALUE=DATE:19950914
 SUMMARY:FERENCVAROS | Liga de Campións | X1 | ✈️ | Grasshopper
@@ -388,7 +724,7 @@ DESCRIPTION:Inicio: 20:30 (Europe/Madrid) · Liga de Campións da UEFA\nEst
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19950913-grasshopper-ferencvarosi@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:19950913T183000Z
 DTEND:19950913T201500Z
 SUMMARY:Grasshopper 0-3 Ferencvarosi
@@ -397,7 +733,7 @@ LOCATION:Hardturm\, Zurich
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19950927-ferencvarosi-ajax-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19950927
 DTEND;VALUE=DATE:19950928
 SUMMARY:FERENCVAROS | Liga de Campións | X2 | 🏟️ | Ajax 🇳🇱
@@ -406,7 +742,7 @@ DESCRIPTION:Inicio: 19:30 (Europe/Madrid) · Liga de Campións da UEFA\nEst
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19950927-ferencvarosi-ajax@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:19950927T183000Z
 DTEND:19950927T201500Z
 SUMMARY:Ferencvarosi 1-5 Ajax
@@ -415,7 +751,7 @@ LOCATION:Üllői úti Stadion\, Budapest
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19951018-real-madrid-ferencvarosi-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19951018
 DTEND;VALUE=DATE:19951019
 SUMMARY:FERENCVAROS | Liga de Campións | X3 | ✈️ | Real Madrid 🇪
@@ -425,7 +761,7 @@ DESCRIPTION:Inicio: 19:30 (Europe/Madrid) · Liga de Campións da UEFA\nEst
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19951018-real-madrid-ferencvarosi@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:19951018T183000Z
 DTEND:19951018T201500Z
 SUMMARY:Real Madrid 6-1 Ferencvarosi
@@ -434,7 +770,7 @@ LOCATION:Estadio Santiago Bernabéu\, Madrid
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19951101-ferencvarosi-real-madrid-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19951101
 DTEND;VALUE=DATE:19951102
 SUMMARY:FERENCVAROS | Liga de Campións | X4 | 🏟️ | Real Madrid 🇪
@@ -444,7 +780,7 @@ DESCRIPTION:Inicio: 20:30 (Europe/Madrid) · Liga de Campións da UEFA\nEst
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19951101-ferencvarosi-real-madrid@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:19951101T193000Z
 DTEND:19951101T211500Z
 SUMMARY:Ferencvarosi 1-1 Real Madrid
@@ -453,7 +789,7 @@ LOCATION:Üllői úti Stadion\, Budapest
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19951122-ferencvarosi-grasshopper-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19951122
 DTEND;VALUE=DATE:19951123
 SUMMARY:FERENCVAROS | Liga de Campións | X5 | 🏟️ | Grasshopper
@@ -462,7 +798,7 @@ DESCRIPTION:Inicio: 20:30 (Europe/Madrid) · Liga de Campións da UEFA\nEst
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19951122-ferencvarosi-grasshopper@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:19951122T193000Z
 DTEND:19951122T211500Z
 SUMMARY:Ferencvarosi 3-3 Grasshopper
@@ -471,7 +807,7 @@ LOCATION:Üllői úti Stadion\, Budapest
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19951206-ajax-ferencvarosi-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19951206
 DTEND;VALUE=DATE:19951207
 SUMMARY:FERENCVAROS | Liga de Campións | X6 | ✈️ | Ajax 🇳🇱
@@ -480,7 +816,7 @@ DESCRIPTION:Inicio: 20:30 (Europe/Madrid) · Liga de Campións da UEFA\nEst
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19951206-ajax-ferencvarosi@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:19951206T193000Z
 DTEND:19951206T211500Z
 SUMMARY:Ajax 4-0 Ferencvarosi
@@ -489,7 +825,7 @@ LOCATION:Olympisch Stadion\, Amsterdam
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20190919-espanyol-ferencvarosi-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20190919
 DTEND;VALUE=DATE:20190920
 SUMMARY:FERENCVAROS | Liga Europa | X1 | ✈️ | Espanyol
@@ -498,7 +834,7 @@ DESCRIPTION:Inicio: 21:00 (Europe/Madrid) · Liga Europa da UEFA\nEstadio:
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20190919-espanyol-ferencvarosi@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20190919T190000Z
 DTEND:20190919T204500Z
 SUMMARY:Espanyol 1-1 Ferencvarosi
@@ -507,7 +843,7 @@ LOCATION:RCDE Stadium\, Cornellà de Llobregat
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20191003-ferencvarosi-ludogorets-razgrad-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20191003
 DTEND;VALUE=DATE:20191004
 SUMMARY:FERENCVAROS | Liga Europa | X2 | 🏟️ | Ludogorets Razgrad
@@ -516,7 +852,7 @@ DESCRIPTION:Inicio: 18:55 (Europe/Madrid) · Liga Europa da UEFA\nEstadio:
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20191003-ferencvarosi-ludogorets-razgrad@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20191003T165500Z
 DTEND:20191003T184000Z
 SUMMARY:Ferencvarosi 0-3 Ludogorets Razgrad
@@ -525,7 +861,7 @@ LOCATION:Groupama Arena\, Budapest
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20191024-cska-moscow-ferencvarosi-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20191024
 DTEND;VALUE=DATE:20191025
 SUMMARY:FERENCVAROS | Liga Europa | X3 | ✈️ | CSKA Moscow
@@ -534,7 +870,7 @@ DESCRIPTION:Inicio: 17:55 (Europe/Madrid) · Liga Europa da UEFA\nEstadio:
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20191024-cska-moscow-ferencvarosi@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20191024T155500Z
 DTEND:20191024T174000Z
 SUMMARY:CSKA Moscow 0-1 Ferencvarosi
@@ -543,7 +879,7 @@ LOCATION:VEB Arena\, Moscow
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20191107-ferencvarosi-cska-moscow-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20191107
 DTEND;VALUE=DATE:20191108
 SUMMARY:FERENCVAROS | Liga Europa | X4 | 🏟️ | CSKA Moscow
@@ -552,7 +888,7 @@ DESCRIPTION:Inicio: 21:00 (Europe/Madrid) · Liga Europa da UEFA\nEstadio:
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20191107-ferencvarosi-cska-moscow@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20191107T200000Z
 DTEND:20191107T214500Z
 SUMMARY:Ferencvarosi 0-0 CSKA Moscow
@@ -561,7 +897,7 @@ LOCATION:Groupama Arena\, Budapest
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20191128-ferencvarosi-espanyol-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20191128
 DTEND;VALUE=DATE:20191129
 SUMMARY:FERENCVAROS | Liga Europa | X5 | 🏟️ | Espanyol
@@ -570,7 +906,7 @@ DESCRIPTION:Inicio: 18:55 (Europe/Madrid) · Liga Europa da UEFA\nEstadio:
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20191128-ferencvarosi-espanyol@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20191128T175500Z
 DTEND:20191128T194000Z
 SUMMARY:Ferencvarosi 2-2 Espanyol
@@ -579,7 +915,7 @@ LOCATION:Groupama Arena\, Budapest
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20191212-ludogorets-razgrad-ferencvarosi-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20191212
 DTEND;VALUE=DATE:20191213
 SUMMARY:FERENCVAROS | Liga Europa | X6 | ✈️ | Ludogorets Razgrad
@@ -588,7 +924,7 @@ DESCRIPTION:Inicio: 20:00 (Europe/Madrid) · Liga Europa da UEFA\nEstadio:
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20191212-ludogorets-razgrad-ferencvarosi@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20191212T190000Z
 DTEND:20191212T204500Z
 SUMMARY:Ludogorets Razgrad 1-1 Ferencvarosi
@@ -597,7 +933,7 @@ LOCATION:Ludogorets Arena\, Razgrad
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20201020-fc-barcelona-ferencvarosi-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20201020
 DTEND;VALUE=DATE:20201021
 SUMMARY:FERENCVAROS | Liga de Campións | X1 | ✈️ | FC Barcelona 🇪
@@ -607,7 +943,7 @@ DESCRIPTION:Inicio: 21:00 (Europe/Madrid) · Liga de Campións da UEFA\nEst
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20201020-fc-barcelona-ferencvarosi@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20201020T190000Z
 DTEND:20201020T204500Z
 SUMMARY:FC Barcelona 5-1 Ferencvarosi
@@ -616,7 +952,7 @@ LOCATION:Spotify Camp Nou\, Barcelona
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20201028-ferencvarosi-dynamo-kyiv-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20201028
 DTEND;VALUE=DATE:20201029
 SUMMARY:FERENCVAROS | Liga de Campións | X2 | 🏟️ | Dynamo Kyiv
@@ -624,7 +960,7 @@ DESCRIPTION:Inicio: 21:00 (Europe/Madrid) · Liga de Campións da UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20201028-ferencvarosi-dynamo-kyiv@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20201028T200000Z
 DTEND:20201028T214500Z
 SUMMARY:Ferencvarosi 2-2 Dynamo Kyiv
@@ -632,7 +968,7 @@ DESCRIPTION:Liga de Campións da UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20201104-ferencvarosi-juventus-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20201104
 DTEND;VALUE=DATE:20201105
 SUMMARY:FERENCVAROS | Liga de Campións | X3 | 🏟️ | Juventus 🇮🇹
@@ -640,7 +976,7 @@ DESCRIPTION:Inicio: 21:00 (Europe/Madrid) · Liga de Campións da UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20201104-ferencvarosi-juventus@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20201104T200000Z
 DTEND:20201104T214500Z
 SUMMARY:Ferencvarosi 1-4 Juventus
@@ -648,7 +984,7 @@ DESCRIPTION:Liga de Campións da UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20201124-juventus-ferencvarosi-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20201124
 DTEND;VALUE=DATE:20201125
 SUMMARY:FERENCVAROS | Liga de Campións | X4 | ✈️ | Juventus 🇮🇹
@@ -656,7 +992,7 @@ DESCRIPTION:Inicio: 21:00 (Europe/Madrid) · Liga de Campións da UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20201124-juventus-ferencvarosi@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20201124T200000Z
 DTEND:20201124T214500Z
 SUMMARY:Juventus 2-1 Ferencvarosi
@@ -664,7 +1000,7 @@ DESCRIPTION:Liga de Campións da UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20201202-ferencvarosi-fc-barcelona-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20201202
 DTEND;VALUE=DATE:20201203
 SUMMARY:FERENCVAROS | Liga de Campións | X5 | 🏟️ | FC Barcelona 🇪
@@ -673,7 +1009,7 @@ DESCRIPTION:Inicio: 21:00 (Europe/Madrid) · Liga de Campións da UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20201202-ferencvarosi-fc-barcelona@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20201202T200000Z
 DTEND:20201202T214500Z
 SUMMARY:Ferencvarosi 0-3 FC Barcelona
@@ -681,7 +1017,7 @@ DESCRIPTION:Liga de Campións da UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20201208-dynamo-kyiv-ferencvarosi-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20201208
 DTEND;VALUE=DATE:20201209
 SUMMARY:FERENCVAROS | Liga de Campións | X6 | ✈️ | Dynamo Kyiv
@@ -689,7 +1025,7 @@ DESCRIPTION:Inicio: 21:00 (Europe/Madrid) · Liga de Campións da UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20201208-dynamo-kyiv-ferencvarosi@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20201208T200000Z
 DTEND:20201208T214500Z
 SUMMARY:Dynamo Kyiv 1-0 Ferencvarosi
@@ -697,7 +1033,7 @@ DESCRIPTION:Liga de Campións da UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20210916-bayer-leverkusen-ferencvarosi-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20210916
 DTEND;VALUE=DATE:20210917
 SUMMARY:FERENCVAROS | Liga Europa | X1 | ✈️ | Bayer Leverkusen 🇩🇪
@@ -706,7 +1042,7 @@ DESCRIPTION:Inicio: 18:45 (Europe/Madrid) · Liga Europa da UEFA\nEstadio:
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20210916-bayer-leverkusen-ferencvarosi@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20210916T164500Z
 DTEND:20210916T183000Z
 SUMMARY:Bayer Leverkusen 2-1 Ferencvarosi
@@ -715,7 +1051,7 @@ LOCATION:BayArena\, Leverkusen
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20210930-ferencvarosi-real-betis-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20210930
 DTEND;VALUE=DATE:20211001
 SUMMARY:FERENCVAROS | Liga Europa | X2 | 🏟️ | Real Betis 🇪🇸
@@ -724,7 +1060,7 @@ DESCRIPTION:Inicio: 21:00 (Europe/Madrid) · Liga Europa da UEFA\nEstadio:
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20210930-ferencvarosi-real-betis@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20210930T190000Z
 DTEND:20210930T204500Z
 SUMMARY:Ferencvarosi 1-3 Real Betis
@@ -733,7 +1069,7 @@ LOCATION:Groupama Arena\, Budapest
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20211019-celtic-ferencvarosi-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20211019
 DTEND;VALUE=DATE:20211020
 SUMMARY:FERENCVAROS | Liga Europa | X3 | ✈️ | Celtic 🇬🇧
@@ -742,7 +1078,7 @@ DESCRIPTION:Inicio: 16:30 (Europe/Madrid) · Liga Europa da UEFA\nEstadio:
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20211019-celtic-ferencvarosi@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20211019T143000Z
 DTEND:20211019T161500Z
 SUMMARY:Celtic 2-0 Ferencvarosi
@@ -751,7 +1087,7 @@ LOCATION:Celtic Park\, Glasgow
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20211104-ferencvarosi-celtic-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20211104
 DTEND;VALUE=DATE:20211105
 SUMMARY:FERENCVAROS | Liga Europa | X4 | 🏟️ | Celtic 🇬🇧
@@ -760,7 +1096,7 @@ DESCRIPTION:Inicio: 21:00 (Europe/Madrid) · Liga Europa da UEFA\nEstadio:
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20211104-ferencvarosi-celtic@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20211104T200000Z
 DTEND:20211104T214500Z
 SUMMARY:Ferencvarosi 2-3 Celtic
@@ -769,7 +1105,7 @@ LOCATION:Groupama Arena\, Budapest
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20211125-real-betis-ferencvarosi-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20211125
 DTEND;VALUE=DATE:20211126
 SUMMARY:FERENCVAROS | Liga Europa | X5 | ✈️ | Real Betis 🇪🇸
@@ -777,7 +1113,7 @@ DESCRIPTION:Inicio: 18:45 (Europe/Madrid) · Liga Europa da UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20211125-real-betis-ferencvarosi@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20211125T174500Z
 DTEND:20211125T193000Z
 SUMMARY:Real Betis 2-0 Ferencvarosi
@@ -785,7 +1121,7 @@ DESCRIPTION:Liga Europa da UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20211209-ferencvarosi-bayer-leverkusen-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20211209
 DTEND;VALUE=DATE:20211210
 SUMMARY:FERENCVAROS | Liga Europa | X6 | 🏟️ | Bayer Leverkusen 🇩
@@ -795,7 +1131,7 @@ DESCRIPTION:Inicio: 21:00 (Europe/Madrid) · Liga Europa da UEFA\nEstadio:
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20211209-ferencvarosi-bayer-leverkusen@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20211209T200000Z
 DTEND:20211209T214500Z
 SUMMARY:Ferencvarosi 1-0 Bayer Leverkusen
@@ -804,7 +1140,7 @@ LOCATION:Groupama Arena\, Budapest
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20220908-ferencvarosi-trabzonspor-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20220908
 DTEND;VALUE=DATE:20220909
 SUMMARY:FERENCVAROS | Liga Europa | X1 | 🏟️ | Trabzonspor 🇹🇷
@@ -813,7 +1149,7 @@ DESCRIPTION:Inicio: 21:00 (Europe/Madrid) · Liga Europa da UEFA\nEstadio:
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20220908-ferencvarosi-trabzonspor@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20220908T190000Z
 DTEND:20220908T204500Z
 SUMMARY:Ferencvarosi 3-2 Trabzonspor
@@ -822,7 +1158,7 @@ LOCATION:Groupama Arena\, Budapest
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20220915-as-monaco-ferencvarosi-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20220915
 DTEND;VALUE=DATE:20220916
 SUMMARY:FERENCVAROS | Liga Europa | X2 | ✈️ | AS Monaco 🇲🇨
@@ -830,7 +1166,7 @@ DESCRIPTION:Inicio: 18:45 (Europe/Madrid) · Liga Europa da UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20220915-as-monaco-ferencvarosi@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20220915T164500Z
 DTEND:20220915T183000Z
 SUMMARY:AS Monaco 0-1 Ferencvarosi
@@ -838,7 +1174,7 @@ DESCRIPTION:Liga Europa da UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20221006-red-star-belgrade-ferencvarosi-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20221006
 DTEND;VALUE=DATE:20221007
 SUMMARY:FERENCVAROS | Liga Europa | X3 | ✈️ | Red Star Belgrade 🇷
@@ -847,7 +1183,7 @@ DESCRIPTION:Inicio: 18:45 (Europe/Madrid) · Liga Europa da UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20221006-red-star-belgrade-ferencvarosi@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20221006T164500Z
 DTEND:20221006T183000Z
 SUMMARY:Red Star Belgrade 4-1 Ferencvarosi
@@ -855,7 +1191,7 @@ DESCRIPTION:Liga Europa da UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20221013-ferencvarosi-red-star-belgrade-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20221013
 DTEND;VALUE=DATE:20221014
 SUMMARY:FERENCVAROS | Liga Europa | X4 | 🏟️ | Red Star Belgrade 🇷
@@ -865,7 +1201,7 @@ DESCRIPTION:Inicio: 21:00 (Europe/Madrid) · Liga Europa da UEFA\nEstadio:
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20221013-ferencvarosi-red-star-belgrade@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20221013T190000Z
 DTEND:20221013T204500Z
 SUMMARY:Ferencvarosi 2-1 Red Star Belgrade
@@ -874,7 +1210,7 @@ LOCATION:Groupama Arena\, Budapest
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20221027-ferencvarosi-as-monaco-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20221027
 DTEND;VALUE=DATE:20221028
 SUMMARY:FERENCVAROS | Liga Europa | X5 | 🏟️ | AS Monaco 🇲🇨
@@ -883,7 +1219,7 @@ DESCRIPTION:Inicio: 21:00 (Europe/Madrid) · Liga Europa da UEFA\nEstadio:
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20221027-ferencvarosi-as-monaco@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20221027T190000Z
 DTEND:20221027T204500Z
 SUMMARY:Ferencvarosi 1-1 AS Monaco
@@ -892,7 +1228,7 @@ LOCATION:Groupama Arena\, Budapest
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20221103-trabzonspor-ferencvarosi-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20221103
 DTEND;VALUE=DATE:20221104
 SUMMARY:FERENCVAROS | Liga Europa | X6 | ✈️ | Trabzonspor 🇹🇷
@@ -900,7 +1236,7 @@ DESCRIPTION:Inicio: 18:45 (Europe/Madrid) · Liga Europa da UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20221103-trabzonspor-ferencvarosi@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20221103T174500Z
 DTEND:20221103T193000Z
 SUMMARY:Trabzonspor 1-0 Ferencvarosi
@@ -908,7 +1244,7 @@ DESCRIPTION:Liga Europa da UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20230309-bayer-leverkusen-ferencvarosi-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20230309
 DTEND;VALUE=DATE:20230310
 SUMMARY:FERENCVAROS | Liga Europa | Oitavos de final | ✈️ | Bayer Lever
@@ -918,7 +1254,7 @@ DESCRIPTION:Inicio: 18:45 (Europe/Madrid) · Liga Europa da UEFA\nEstadio:
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20230309-bayer-leverkusen-ferencvarosi@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20230309T174500Z
 DTEND:20230309T193000Z
 SUMMARY:Bayer Leverkusen 2-0 Ferencvarosi
@@ -927,7 +1263,7 @@ LOCATION:BayArena\, Leverkusen
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20230316-ferencvarosi-bayer-leverkusen-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20230316
 DTEND;VALUE=DATE:20230317
 SUMMARY:FERENCVAROS | Liga Europa | Oitavos de final | 🏟️ | Bayer Leve
@@ -937,7 +1273,7 @@ DESCRIPTION:Inicio: 21:00 (Europe/Madrid) · Liga Europa da UEFA\nEstadio:
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20230316-ferencvarosi-bayer-leverkusen@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20230316T200000Z
 DTEND:20230316T214500Z
 SUMMARY:Ferencvarosi 0-2 Bayer Leverkusen
@@ -946,7 +1282,7 @@ LOCATION:Groupama Arena\, Budapest
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20230921-ferencvarosi-cukaricki-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20230921
 DTEND;VALUE=DATE:20230922
 SUMMARY:FERENCVAROS | Liga Conferencia | X1 | 🏟️ | Čukarički
@@ -954,7 +1290,7 @@ DESCRIPTION:Inicio: 18:45 (Europe/Madrid) · Liga Conferencia da UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20230921-ferencvarosi-cukaricki@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20230921T164500Z
 DTEND:20230921T183000Z
 SUMMARY:Ferencvarosi 3-1 Čukarički
@@ -962,7 +1298,7 @@ DESCRIPTION:Liga Conferencia da UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20231005-acf-fiorentina-ferencvarosi-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20231005
 DTEND;VALUE=DATE:20231006
 SUMMARY:FERENCVAROS | Liga Conferencia | X2 | ✈️ | ACF Fiorentina
@@ -970,7 +1306,7 @@ DESCRIPTION:Inicio: 21:00 (Europe/Madrid) · Liga Conferencia da UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20231005-acf-fiorentina-ferencvarosi@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20231005T190000Z
 DTEND:20231005T204500Z
 SUMMARY:ACF Fiorentina 2-2 Ferencvarosi
@@ -978,7 +1314,7 @@ DESCRIPTION:Liga Conferencia da UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20231026-genk-ferencvarosi-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20231026
 DTEND;VALUE=DATE:20231027
 SUMMARY:FERENCVAROS | Liga Conferencia | X3 | ✈️ | Genk
@@ -986,7 +1322,7 @@ DESCRIPTION:Inicio: 21:00 (Europe/Madrid) · Liga Conferencia da UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20231026-genk-ferencvarosi@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20231026T190000Z
 DTEND:20231026T204500Z
 SUMMARY:Genk 0-0 Ferencvarosi
@@ -994,7 +1330,7 @@ DESCRIPTION:Liga Conferencia da UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20231109-ferencvarosi-genk-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20231109
 DTEND;VALUE=DATE:20231110
 SUMMARY:FERENCVAROS | Liga Conferencia | X4 | 🏟️ | Genk
@@ -1002,7 +1338,7 @@ DESCRIPTION:Inicio: 18:45 (Europe/Madrid) · Liga Conferencia da UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20231109-ferencvarosi-genk@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20231109T174500Z
 DTEND:20231109T193000Z
 SUMMARY:Ferencvarosi 1-1 Genk
@@ -1010,7 +1346,7 @@ DESCRIPTION:Liga Conferencia da UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20231130-cukaricki-ferencvarosi-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20231130
 DTEND;VALUE=DATE:20231201
 SUMMARY:FERENCVAROS | Liga Conferencia | X5 | ✈️ | Čukarički
@@ -1018,7 +1354,7 @@ DESCRIPTION:Inicio: 21:00 (Europe/Madrid) · Liga Conferencia da UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20231130-cukaricki-ferencvarosi@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20231130T200000Z
 DTEND:20231130T214500Z
 SUMMARY:Čukarički 1-2 Ferencvarosi
@@ -1026,7 +1362,7 @@ DESCRIPTION:Liga Conferencia da UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20231214-ferencvarosi-acf-fiorentina-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20231214
 DTEND;VALUE=DATE:20231215
 SUMMARY:FERENCVAROS | Liga Conferencia | X6 | 🏟️ | ACF Fiorentina
@@ -1034,7 +1370,7 @@ DESCRIPTION:Inicio: 18:45 (Europe/Madrid) · Liga Conferencia da UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20231214-ferencvarosi-acf-fiorentina@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20231214T174500Z
 DTEND:20231214T193000Z
 SUMMARY:Ferencvarosi 1-1 ACF Fiorentina
@@ -1042,7 +1378,7 @@ DESCRIPTION:Liga Conferencia da UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20240215-olympiakos-piraeus-ferencvarosi-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20240215
 DTEND;VALUE=DATE:20240216
 SUMMARY:FERENCVAROS | Liga Conferencia | Play-offs | ✈️ | Olympiakos Pi
@@ -1051,7 +1387,7 @@ DESCRIPTION:Inicio: 18:45 (Europe/Madrid) · Liga Conferencia da UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20240215-olympiakos-piraeus-ferencvarosi@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20240215T174500Z
 DTEND:20240215T193000Z
 SUMMARY:Olympiakos Piraeus 1-0 Ferencvarosi
@@ -1059,7 +1395,7 @@ DESCRIPTION:Liga Conferencia da UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20240222-ferencvarosi-olympiakos-piraeus-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20240222
 DTEND;VALUE=DATE:20240223
 SUMMARY:FERENCVAROS | Liga Conferencia | Play-offs | 🏟️ | Olympiakos P
@@ -1068,7 +1404,7 @@ DESCRIPTION:Inicio: 21:00 (Europe/Madrid) · Liga Conferencia da UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20240222-ferencvarosi-olympiakos-piraeus@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20240222T200000Z
 DTEND:20240222T214500Z
 SUMMARY:Ferencvarosi 0-1 Olympiakos Piraeus
@@ -1076,7 +1412,7 @@ DESCRIPTION:Liga Conferencia da UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20240925-rsc-anderlecht-ferencvarosi-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20240925
 DTEND;VALUE=DATE:20240926
 SUMMARY:FERENCVAROS | Liga Europa | X1 | ✈️ | RSC Anderlecht 🇧🇪
@@ -1085,7 +1421,7 @@ DESCRIPTION:Inicio: 21:00 (Europe/Madrid) · Liga Europa da UEFA\nEstadio:
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20240925-rsc-anderlecht-ferencvarosi@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20240925T190000Z
 DTEND:20240925T204500Z
 SUMMARY:RSC Anderlecht 2-1 Ferencvarosi
@@ -1094,7 +1430,7 @@ LOCATION:Lotto Park\, Anderlecht
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20241003-ferencvarosi-tottenham-hotspur-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20241003
 DTEND;VALUE=DATE:20241004
 SUMMARY:FERENCVAROS | Liga Europa | X2 | 🏟️ | Tottenham Hotspur
@@ -1103,7 +1439,7 @@ DESCRIPTION:Inicio: 18:45 (Europe/Madrid) · Liga Europa da UEFA\nEstadio:
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20241003-ferencvarosi-tottenham-hotspur@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20241003T164500Z
 DTEND:20241003T183000Z
 SUMMARY:Ferencvarosi 1-2 Tottenham Hotspur
@@ -1112,7 +1448,7 @@ LOCATION:Groupama Arena\, Budapest
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20241024-ferencvarosi-ogc-nice-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20241024
 DTEND;VALUE=DATE:20241025
 SUMMARY:FERENCVAROS | Liga Europa | X3 | 🏟️ | OGC Nice
@@ -1121,7 +1457,7 @@ DESCRIPTION:Inicio: 18:45 (Europe/Madrid) · Liga Europa da UEFA\nEstadio:
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20241024-ferencvarosi-ogc-nice@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20241024T164500Z
 DTEND:20241024T183000Z
 SUMMARY:Ferencvarosi 1-0 OGC Nice
@@ -1130,7 +1466,7 @@ LOCATION:Groupama Arena\, Budapest
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20241107-dynamo-kyiv-ferencvarosi-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20241107
 DTEND;VALUE=DATE:20241108
 SUMMARY:FERENCVAROS | Liga Europa | X4 | ✈️ | Dynamo Kyiv
@@ -1138,7 +1474,7 @@ DESCRIPTION:Inicio: 21:00 (Europe/Madrid) · Liga Europa da UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20241107-dynamo-kyiv-ferencvarosi@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20241107T200000Z
 DTEND:20241107T214500Z
 SUMMARY:Dynamo Kyiv 0-4 Ferencvarosi
@@ -1146,7 +1482,7 @@ DESCRIPTION:Liga Europa da UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20241128-ferencvarosi-malmo-ff-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20241128
 DTEND;VALUE=DATE:20241129
 SUMMARY:FERENCVAROS | Liga Europa | X5 | 🏟️ | Malmö FF 🇸🇪
@@ -1155,7 +1491,7 @@ DESCRIPTION:Inicio: 21:00 (Europe/Madrid) · Liga Europa da UEFA\nEstadio:
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20241128-ferencvarosi-malmo-ff@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20241128T200000Z
 DTEND:20241128T214500Z
 SUMMARY:Ferencvarosi 4-1 Malmö FF
@@ -1164,7 +1500,7 @@ LOCATION:Groupama Arena\, Budapest
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20241212-paok-ferencvarosi-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20241212
 DTEND;VALUE=DATE:20241213
 SUMMARY:FERENCVAROS | Liga Europa | X6 | ✈️ | PAOK 🇬🇷
@@ -1172,7 +1508,7 @@ DESCRIPTION:Inicio: 18:45 (Europe/Madrid) · Liga Europa da UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20241212-paok-ferencvarosi@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20241212T174500Z
 DTEND:20241212T193000Z
 SUMMARY:PAOK 5-0 Ferencvarosi
@@ -1180,7 +1516,7 @@ DESCRIPTION:Liga Europa da UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20250123-eintracht-frankfurt-ferencvarosi-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20250123
 DTEND;VALUE=DATE:20250124
 SUMMARY:FERENCVAROS | Liga Europa | X7 | ✈️ | Eintracht Frankfurt 🇩
@@ -1189,7 +1525,7 @@ DESCRIPTION:Inicio: 21:00 (Europe/Madrid) · Liga Europa da UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20250123-eintracht-frankfurt-ferencvarosi@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20250123T200000Z
 DTEND:20250123T214500Z
 SUMMARY:Eintracht Frankfurt 2-0 Ferencvarosi
@@ -1197,7 +1533,7 @@ DESCRIPTION:Liga Europa da UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20250130-ferencvarosi-az-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20250130
 DTEND;VALUE=DATE:20250131
 SUMMARY:FERENCVAROS | Liga Europa | X8 | 🏟️ | AZ 🇳🇱
@@ -1206,7 +1542,7 @@ DESCRIPTION:Inicio: 21:00 (Europe/Madrid) · Liga Europa da UEFA\nEstadio:
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20250130-ferencvarosi-az@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20250130T200000Z
 DTEND:20250130T214500Z
 SUMMARY:Ferencvarosi 4-3 AZ
@@ -1215,7 +1551,7 @@ LOCATION:Groupama Arena\, Budapest
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20250213-ferencvarosi-fc-viktoria-plzen-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20250213
 DTEND;VALUE=DATE:20250214
 SUMMARY:FERENCVAROS | Liga Europa | Play-offs | 🏟️ | FC Viktoria Plzen
@@ -1225,7 +1561,7 @@ DESCRIPTION:Inicio: 18:45 (Europe/Madrid) · Liga Europa da UEFA\nEstadio:
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20250213-ferencvarosi-fc-viktoria-plzen@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20250213T174500Z
 DTEND:20250213T193000Z
 SUMMARY:Ferencvarosi 1-0 FC Viktoria Plzen
@@ -1234,7 +1570,7 @@ LOCATION:Groupama Arena\, Budapest
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20250220-fc-viktoria-plzen-ferencvarosi-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20250220
 DTEND;VALUE=DATE:20250221
 SUMMARY:FERENCVAROS | Liga Europa | Play-offs | ✈️ | FC Viktoria Plzen 
@@ -1244,7 +1580,7 @@ DESCRIPTION:Inicio: 21:00 (Europe/Madrid) · Liga Europa da UEFA\nEstadio:
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20250220-fc-viktoria-plzen-ferencvarosi@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20250220T200000Z
 DTEND:20250220T214500Z
 SUMMARY:FC Viktoria Plzen 3-0 Ferencvarosi
@@ -1253,7 +1589,7 @@ LOCATION:Doosan Arena\, Plzeň
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20250925-ferencvarosi-fc-viktoria-plzen-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20250925
 DTEND;VALUE=DATE:20250926
 SUMMARY:FERENCVAROS | Liga Europa | X1 | 🏟️ | FC Viktoria Plzen 🇨
@@ -1263,7 +1599,7 @@ DESCRIPTION:Inicio: 21:00 (Europe/Madrid) · Liga Europa da UEFA\nEstadio:
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20250925-ferencvarosi-fc-viktoria-plzen@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20250925T190000Z
 DTEND:20250925T204500Z
 SUMMARY:Ferencvarosi 1-1 FC Viktoria Plzen
@@ -1272,7 +1608,7 @@ LOCATION:Ferencváros Stadion\, Budapest
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20251002-genk-ferencvarosi-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20251002
 DTEND;VALUE=DATE:20251003
 SUMMARY:FERENCVAROS | Liga Europa | X2 | ✈️ | Genk
@@ -1281,7 +1617,7 @@ DESCRIPTION:Inicio: 21:00 (Europe/Madrid) · Liga Europa da UEFA\nEstadio:
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20251002-genk-ferencvarosi@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20251002T190000Z
 DTEND:20251002T204500Z
 SUMMARY:Genk 0-1 Ferencvarosi
@@ -1290,7 +1626,7 @@ LOCATION:Cegeka Arena\, Genk
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20251023-rb-salzburg-ferencvarosi-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20251023
 DTEND;VALUE=DATE:20251024
 SUMMARY:FERENCVAROS | Liga Europa | X3 | ✈️ | RB Salzburg 🇦🇹
@@ -1299,7 +1635,7 @@ DESCRIPTION:Inicio: 18:45 (Europe/Madrid) · Liga Europa da UEFA\nEstadio:
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20251023-rb-salzburg-ferencvarosi@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20251023T164500Z
 DTEND:20251023T183000Z
 SUMMARY:RB Salzburg 2-3 Ferencvarosi
@@ -1308,7 +1644,7 @@ LOCATION:Red Bull Arena\, Salzburg
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20251106-ferencvarosi-ludogorets-razgrad-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20251106
 DTEND;VALUE=DATE:20251107
 SUMMARY:FERENCVAROS | Liga Europa | X4 | 🏟️ | Ludogorets Razgrad
@@ -1317,7 +1653,7 @@ DESCRIPTION:Inicio: 21:00 (Europe/Madrid) · Liga Europa da UEFA\nEstadio:
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20251106-ferencvarosi-ludogorets-razgrad@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20251106T200000Z
 DTEND:20251106T214500Z
 SUMMARY:Ferencvarosi 3-1 Ludogorets Razgrad
@@ -1326,7 +1662,7 @@ LOCATION:Ferencváros Stadion\, Budapest
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20251127-fenerbahce-ferencvarosi-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20251127
 DTEND;VALUE=DATE:20251128
 SUMMARY:FERENCVAROS | Liga Europa | X5 | ✈️ | Fenerbahçe 🇹🇷
@@ -1335,7 +1671,7 @@ DESCRIPTION:Inicio: 16:45 (Europe/Madrid) · Liga Europa da UEFA\nEstadio:
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20251127-fenerbahce-ferencvarosi@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20251127T154500Z
 DTEND:20251127T173000Z
 SUMMARY:Fenerbahçe 1-1 Ferencvarosi
@@ -1344,7 +1680,7 @@ LOCATION:Şükrü Saracoğlu Stadium\, Istanbul
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20251211-ferencvarosi-rangers-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20251211
 DTEND;VALUE=DATE:20251212
 SUMMARY:FERENCVAROS | Liga Europa | X6 | 🏟️ | Rangers
@@ -1353,7 +1689,7 @@ DESCRIPTION:Inicio: 18:45 (Europe/Madrid) · Liga Europa da UEFA\nEstadio:
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20251211-ferencvarosi-rangers@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20251211T174500Z
 DTEND:20251211T193000Z
 SUMMARY:Ferencvarosi 2-1 Rangers
@@ -1362,7 +1698,7 @@ LOCATION:Ferencváros Stadion\, Budapest
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20260122-ferencvarosi-panathinaikos-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260122
 DTEND;VALUE=DATE:20260123
 SUMMARY:FERENCVAROS | Liga Europa | X7 | 🏟️ | Panathinaikos 🇬🇷
@@ -1371,7 +1707,7 @@ DESCRIPTION:Inicio: 21:00 (Europe/Madrid) · Liga Europa da UEFA\nEstadio:
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20260122-ferencvarosi-panathinaikos@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20260122T200000Z
 DTEND:20260122T214500Z
 SUMMARY:Ferencvarosi 1-1 Panathinaikos
@@ -1380,7 +1716,7 @@ LOCATION:Ferencváros Stadion\, Budapest
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20260129-nottingham-forest-ferencvarosi-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260129
 DTEND;VALUE=DATE:20260130
 SUMMARY:FERENCVAROS | Liga Europa | X8 | ✈️ | Nottingham Forest
@@ -1389,7 +1725,7 @@ DESCRIPTION:Inicio: 22:00 (Europe/Madrid) · Liga Europa da UEFA\nEstadio:
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20260129-nottingham-forest-ferencvarosi@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20260129T210000Z
 DTEND:20260129T224500Z
 SUMMARY:Nottingham Forest 4-0 Ferencvarosi
@@ -1398,7 +1734,7 @@ LOCATION:City Ground\, West Bridgford
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20260219-ludogorets-razgrad-ferencvarosi-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260219
 DTEND;VALUE=DATE:20260220
 SUMMARY:FERENCVAROS | Liga Europa | Play-offs | ✈️ | Ludogorets Razgrad
@@ -1407,7 +1743,7 @@ DESCRIPTION:Inicio: 20:00 (Europe/Madrid) · Liga Europa da UEFA\nEstadio:
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20260219-ludogorets-razgrad-ferencvarosi@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20260219T190000Z
 DTEND:20260219T204500Z
 SUMMARY:Ludogorets Razgrad 2-1 Ferencvarosi
@@ -1416,7 +1752,7 @@ LOCATION:Huvepharma Arena\, Razgrad
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20260226-ferencvarosi-ludogorets-razgrad-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260226
 DTEND;VALUE=DATE:20260227
 SUMMARY:FERENCVAROS | Liga Europa | Play-offs | 🏟️ | Ludogorets Razgra
@@ -1426,7 +1762,7 @@ DESCRIPTION:Inicio: 18:45 (Europe/Madrid) · Liga Europa da UEFA\nEstadio:
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20260226-ferencvarosi-ludogorets-razgrad@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20260226T174500Z
 DTEND:20260226T193000Z
 SUMMARY:Ferencvarosi 2-0 Ludogorets Razgrad
@@ -1435,7 +1771,7 @@ LOCATION:Ferencváros Stadion\, Budapest
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20260312-ferencvarosi-sporting-braga-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260312
 DTEND;VALUE=DATE:20260313
 SUMMARY:FERENCVAROS | Liga Europa | Oitavos de final | 🏟️ | Sporting B
@@ -1445,7 +1781,7 @@ DESCRIPTION:Inicio: 21:00 (Europe/Madrid) · Liga Europa da UEFA\nEstadio:
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20260312-ferencvarosi-sporting-braga@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20260312T200000Z
 DTEND:20260312T214500Z
 SUMMARY:Ferencvarosi 2-0 Sporting Braga
@@ -1454,7 +1790,7 @@ LOCATION:Ferencváros Stadion\, Budapest
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20260318-sporting-braga-ferencvarosi-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260318
 DTEND;VALUE=DATE:20260319
 SUMMARY:FERENCVAROS | Liga Europa | Oitavos de final | ✈️ | Sporting Br
@@ -1464,7 +1800,7 @@ DESCRIPTION:Inicio: 17:30 (Europe/Madrid) · Liga Europa da UEFA\nEstadio:
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20260318-sporting-braga-ferencvarosi@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20260318T163000Z
 DTEND:20260318T181500Z
 SUMMARY:Sporting Braga 4-0 Ferencvarosi
@@ -1473,7 +1809,7 @@ LOCATION:Estádio Municipal\, Braga
 END:VEVENT
 BEGIN:VEVENT
 UID:nbihu-20260726-paks-ferencvarosi-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260726
 DTEND;VALUE=DATE:20260727
 SUMMARY:FERENCVAROS | NB I | X1 | ✈️ | Paks 🇭🇺
@@ -1482,7 +1818,7 @@ DESCRIPTION:Inicio: 20:00 (Europe/Madrid) · NB I húngara\nEstadio: Fehér
 END:VEVENT
 BEGIN:VEVENT
 UID:nbihu-20260726-paks-ferencvarosi@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20260726T180000Z
 DTEND:20260726T194500Z
 SUMMARY:Paks 4-2 Ferencvarosi
@@ -1491,7 +1827,7 @@ LOCATION:Fehérvári úti stadion\, Paks
 END:VEVENT
 BEGIN:VEVENT
 UID:nbihu-20260802-ferencvarosi-vasas-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260802
 DTEND;VALUE=DATE:20260803
 SUMMARY:FERENCVAROS | NB I | X2 | 🏟️ | Vasas 🇭🇺
@@ -1500,7 +1836,7 @@ DESCRIPTION:Inicio: 17:30 (Europe/Madrid) · NB I húngara\nEstadio: Groupa
 END:VEVENT
 BEGIN:VEVENT
 UID:nbihu-20260802-ferencvarosi-vasas@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20260802T153000Z
 DTEND:20260802T171500Z
 SUMMARY:Ferencvarosi 0-0 Vasas
@@ -1509,7 +1845,7 @@ LOCATION:Groupama Arena\, Budapest
 END:VEVENT
 BEGIN:VEVENT
 UID:nbihu-20260817-zalaegerszeg-ferencvarosi-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260817
 DTEND;VALUE=DATE:20260818
 SUMMARY:FERENCVAROS | NB I | X4 | ✈️ | Zalaegerszeg 🇭🇺
@@ -1518,7 +1854,7 @@ DESCRIPTION:Inicio: 17:30 (Europe/Madrid) · NB I húngara\nEstadio: ZTE Ar
 END:VEVENT
 BEGIN:VEVENT
 UID:nbihu-20260817-zalaegerszeg-ferencvarosi@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20260817T153000Z
 DTEND:20260817T171500Z
 SUMMARY:Zalaegerszeg 0-1 Ferencvarosi
@@ -1527,7 +1863,7 @@ LOCATION:ZTE Arena\, Zalaegerszeg
 END:VEVENT
 BEGIN:VEVENT
 UID:nbihu-20260830-puskas-akademia-ferencvarosi-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260830
 DTEND;VALUE=DATE:20260831
 SUMMARY:FERENCVAROS | NB I | X6 | ✈️ | Puskás Akadémia 🇭🇺
@@ -1536,7 +1872,7 @@ DESCRIPTION:Inicio: 19:00 (Europe/Madrid) · NB I húngara\nEstadio: Pancho
 END:VEVENT
 BEGIN:VEVENT
 UID:nbihu-20260830-puskas-akademia-ferencvarosi@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20260830T170000Z
 DTEND:20260830T184500Z
 SUMMARY:Puskás Akadémia 1-2 Ferencvarosi
@@ -1545,7 +1881,7 @@ LOCATION:Pancho Arena\, Felcsút
 END:VEVENT
 BEGIN:VEVENT
 UID:nbihu-20260903-eto-gyor-ferencvarosi-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260903
 DTEND;VALUE=DATE:20260904
 SUMMARY:FERENCVAROS | NB I | X3 | ✈️ | ETO Győr 🇭🇺
@@ -1554,7 +1890,7 @@ DESCRIPTION:Inicio: 19:30 (Europe/Madrid) · NB I húngara\nEstadio: ETO Pa
 END:VEVENT
 BEGIN:VEVENT
 UID:nbihu-20260903-eto-gyor-ferencvarosi@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20260903T173000Z
 DTEND:20260903T191500Z
 SUMMARY:ETO Győr 0-3 Ferencvarosi
@@ -1563,7 +1899,7 @@ LOCATION:ETO Park\, Győr
 END:VEVENT
 BEGIN:VEVENT
 UID:nbihu-20260906-ferencvarosi-ujpest-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260906
 DTEND;VALUE=DATE:20260907
 SUMMARY:FERENCVAROS | NB I | X7 | 🏟️ | Újpest 🇭🇺
@@ -1572,7 +1908,7 @@ DESCRIPTION:Inicio: 17:45 (Europe/Madrid) · NB I húngara\nEstadio: Groupa
 END:VEVENT
 BEGIN:VEVENT
 UID:nbihu-20260906-ferencvarosi-ujpest@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20260906T154500Z
 DTEND:20260906T173000Z
 SUMMARY:Ferencvarosi 2-2 Újpest
@@ -1581,7 +1917,7 @@ LOCATION:Groupama Arena\, Budapest
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20260917-celtic-ferencvarosi-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260917
 DTEND;VALUE=DATE:20260918
 SUMMARY:FERENCVAROS | Liga Europa | X1 | ✈️ | Celtic 🇬🇧
@@ -1590,7 +1926,7 @@ DESCRIPTION:Inicio: 21:00 (Europe/Madrid) · Liga Europa da UEFA\nEstadio:
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20260917-celtic-ferencvarosi@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20260917T190000Z
 DTEND:20260917T204500Z
 SUMMARY:Celtic 1-3 Ferencvarosi
@@ -1599,7 +1935,7 @@ LOCATION:Celtic Park\, Glasgow
 END:VEVENT
 BEGIN:VEVENT
 UID:nbihu-20260920-nyiregyhaza-ferencvarosi-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20260921
 SUMMARY:FERENCVAROS | NB I | X8 | ✈️ | Nyíregyháza 🇭🇺
@@ -1608,7 +1944,7 @@ DESCRIPTION:Inicio: 19:30 (Europe/Madrid) · NB I húngara\nEstadio: Város
 END:VEVENT
 BEGIN:VEVENT
 UID:nbihu-20260920-nyiregyhaza-ferencvarosi@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20260920T173000Z
 DTEND:20260920T191500Z
 SUMMARY:Nyíregyháza 1-1 Ferencvarosi
@@ -1617,7 +1953,7 @@ LOCATION:Városi Stadion\, Nyíregyháza
 END:VEVENT
 BEGIN:VEVENT
 UID:nbihu-20261010-ferencvarosi-debrecen-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20261010
 DTEND;VALUE=DATE:20261011
 SUMMARY:FERENCVAROS | NB I | X9 | 🏟️ | Debrecen 🇭🇺
@@ -1626,7 +1962,7 @@ DESCRIPTION:Inicio: 17:00 (Europe/Madrid) · NB I húngara\nEstadio: Groupa
 END:VEVENT
 BEGIN:VEVENT
 UID:nbihu-20261010-ferencvarosi-debrecen@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20261010T150000Z
 DTEND:20261010T164500Z
 SUMMARY:Ferencvarosi 1-1 Debrecen
@@ -1635,7 +1971,7 @@ LOCATION:Groupama Arena\, Budapest
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20261015-ferencvarosi-fc-viktoria-plzen-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20261015
 DTEND;VALUE=DATE:20261016
 SUMMARY:FERENCVAROS | Liga Europa | X2 | 🏟️ | FC Viktoria Plzen 🇨
@@ -1645,7 +1981,7 @@ DESCRIPTION:Inicio: 21:00 (Europe/Madrid) · Liga Europa da UEFA\nEstadio:
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20261015-ferencvarosi-fc-viktoria-plzen@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20261015T190000Z
 DTEND:20261015T204500Z
 SUMMARY:Ferencvarosi 2-1 FC Viktoria Plzen
@@ -1654,7 +1990,7 @@ LOCATION:Groupama Arena\, Budapest
 END:VEVENT
 BEGIN:VEVENT
 UID:nbihu-20261018-kisvarda-ferencvarosi-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20261018
 DTEND;VALUE=DATE:20261019
 SUMMARY:FERENCVAROS | NB I | X10 | ✈️ | Kisvárda 🇭🇺
@@ -1663,7 +1999,7 @@ DESCRIPTION:Inicio: 18:00 (Europe/Madrid) · NB I húngara\nEstadio: Várke
 END:VEVENT
 BEGIN:VEVENT
 UID:nbihu-20261018-kisvarda-ferencvarosi@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20261018T160000Z
 DTEND:20261018T174500Z
 SUMMARY:Kisvárda 1-1 Ferencvarosi
@@ -1672,7 +2008,7 @@ LOCATION:Várkerti Stadion
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20261022-ferencvarosi-torreense-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20261022
 DTEND;VALUE=DATE:20261023
 SUMMARY:FERENCVAROS | Liga Europa | X3 | 🏟️ | Torreense 🇵🇹
@@ -1681,7 +2017,7 @@ DESCRIPTION:Inicio: 18:45 (Europe/Madrid) · Liga Europa da UEFA\nEstadio:
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20261022-ferencvarosi-torreense@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20261022T164500Z
 DTEND:20261022T183000Z
 SUMMARY:Ferencvarosi 4-1 Torreense
@@ -1690,7 +2026,7 @@ LOCATION:Groupama Arena\, Budapest
 END:VEVENT
 BEGIN:VEVENT
 UID:nbihu-20261025-ferencvarosi-mtk-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20261025
 DTEND;VALUE=DATE:20261026
 SUMMARY:FERENCVAROS | NB I | X11 | 🏟️ | MTK 🇭🇺
@@ -1699,7 +2035,7 @@ DESCRIPTION:Inicio: 18:00 (Europe/Madrid) · NB I húngara\nEstadio: Groupa
 END:VEVENT
 BEGIN:VEVENT
 UID:nbihu-20261025-ferencvarosi-mtk@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20261025T170000Z
 DTEND:20261025T184500Z
 SUMMARY:Ferencvarosi 5-0 MTK
@@ -1708,7 +2044,7 @@ LOCATION:Groupama Arena\, Budapest
 END:VEVENT
 BEGIN:VEVENT
 UID:nbihu-20261101-ferencvarosi-paks-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20261101
 DTEND;VALUE=DATE:20261102
 SUMMARY:FERENCVAROS | NB I | X12 | 🏟️ | Paks 🇭🇺
@@ -1717,7 +2053,7 @@ DESCRIPTION:Inicio: 16:00 (Europe/Madrid) · NB I húngara\nEstadio: Groupa
 END:VEVENT
 BEGIN:VEVENT
 UID:nbihu-20261101-ferencvarosi-paks@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20261101T150000Z
 DTEND:20261101T164500Z
 SUMMARY:Ferencvarosi 2-0 Paks
@@ -1726,7 +2062,7 @@ LOCATION:Groupama Arena\, Budapest
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20261105-ac-milan-ferencvarosi-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20261105
 DTEND;VALUE=DATE:20261106
 SUMMARY:FERENCVAROS | Liga Europa | X4 | ✈️ | AC Milan 🇮🇹
@@ -1735,7 +2071,7 @@ DESCRIPTION:Inicio: 18:45 (Europe/Madrid) · Liga Europa da UEFA\nEstadio:
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20261105-ac-milan-ferencvarosi@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20261105T174500Z
 DTEND:20261105T193000Z
 SUMMARY:AC Milan 0-2 Ferencvarosi
@@ -1744,7 +2080,7 @@ LOCATION:San Siro\, Milan
 END:VEVENT
 BEGIN:VEVENT
 UID:nbihu-20261108-vasas-ferencvarosi-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20261108
 DTEND;VALUE=DATE:20261109
 SUMMARY:FERENCVAROS | NB I | X13 | ✈️ | Vasas 🇭🇺
@@ -1753,7 +2089,7 @@ DESCRIPTION:Inicio: 19:00 (Europe/Madrid) · NB I húngara\nEstadio: Illovs
 END:VEVENT
 BEGIN:VEVENT
 UID:nbihu-20261108-vasas-ferencvarosi@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20261108T180000Z
 DTEND:20261108T194500Z
 SUMMARY:Vasas 0-2 Ferencvarosi
@@ -1762,7 +2098,7 @@ LOCATION:Illovszky Rudolf Stadion\, Budapest
 END:VEVENT
 BEGIN:VEVENT
 UID:nbihu-20261121-ferencvarosi-eto-gyor-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20261121
 DTEND;VALUE=DATE:20261122
 SUMMARY:FERENCVAROS | NB I | X14 | 🏟️ | ETO Győr 🇭🇺
@@ -1771,7 +2107,7 @@ DESCRIPTION:Inicio: 18:30 (Europe/Madrid) · NB I húngara\nEstadio: Groupa
 END:VEVENT
 BEGIN:VEVENT
 UID:nbihu-20261121-ferencvarosi-eto-gyor@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20261121T173000Z
 DTEND:20261121T191500Z
 SUMMARY:Ferencvarosi 1-3 ETO Győr
@@ -1780,7 +2116,7 @@ LOCATION:Groupama Arena\, Budapest
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20261126-ferencvarosi-celje-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20261126
 DTEND;VALUE=DATE:20261127
 SUMMARY:FERENCVAROS | Liga Europa | X5 | 🏟️ | Celje 🇸🇮
@@ -1789,7 +2125,7 @@ DESCRIPTION:Inicio: 21:00 (Europe/Madrid) · Liga Europa da UEFA\nEstadio:
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20261126-ferencvarosi-celje@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20261126T200000Z
 DTEND:20261126T214500Z
 SUMMARY:Ferencvarosi 0-0 Celje
@@ -1798,7 +2134,7 @@ LOCATION:Groupama Arena\, Budapest
 END:VEVENT
 BEGIN:VEVENT
 UID:nbihu-20261129-ferencvarosi-zalaegerszeg-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20261129
 DTEND;VALUE=DATE:20261130
 SUMMARY:FERENCVAROS | NB I | X15 | 🏟️ | Zalaegerszeg 🇭🇺
@@ -1807,7 +2143,7 @@ DESCRIPTION:Inicio: 14:15 (Europe/Madrid) · NB I húngara\nEstadio: Groupa
 END:VEVENT
 BEGIN:VEVENT
 UID:nbihu-20261129-ferencvarosi-zalaegerszeg@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20261129T131500Z
 DTEND:20261129T150000Z
 SUMMARY:Ferencvarosi 1-0 Zalaegerszeg
@@ -1816,7 +2152,7 @@ LOCATION:Groupama Arena\, Budapest
 END:VEVENT
 BEGIN:VEVENT
 UID:nbihu-20261203-ferencvarosi-kispest-honved-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20261203
 DTEND;VALUE=DATE:20261204
 SUMMARY:FERENCVAROS | NB I | X5 | 🏟️ | Kispest-Honvéd 🇭🇺
@@ -1825,7 +2161,7 @@ DESCRIPTION:Inicio: 17:45 (Europe/Madrid) · NB I húngara\nEstadio: Groupa
 END:VEVENT
 BEGIN:VEVENT
 UID:nbihu-20261203-ferencvarosi-kispest-honved@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20261203T164500Z
 DTEND:20261203T183000Z
 SUMMARY:Ferencvarosi 1-0 Kispest-Honvéd
@@ -1834,7 +2170,7 @@ LOCATION:Groupama Arena\, Budapest
 END:VEVENT
 BEGIN:VEVENT
 UID:nbihu-20261206-kispest-honved-ferencvarosi-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:FERENCVAROS | NB I | X16 | ✈️ | Kispest-Honvéd 🇭🇺
@@ -1843,7 +2179,7 @@ DESCRIPTION:Inicio: 19:00 (Europe/Madrid) · NB I húngara\nEstadio: Bozsik
 END:VEVENT
 BEGIN:VEVENT
 UID:nbihu-20261206-kispest-honved-ferencvarosi@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20261206T180000Z
 DTEND:20261206T194500Z
 SUMMARY:Kispest-Honvéd 0-3 Ferencvarosi
@@ -1852,7 +2188,7 @@ LOCATION:Bozsik Stadion\, Budapest
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20261210-lech-poznan-ferencvarosi-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:FERENCVAROS | Liga Europa | X6 | ✈️ | Lech Poznań 🇵🇱
@@ -1861,7 +2197,7 @@ DESCRIPTION:Inicio: 21:00 (Europe/Madrid) · Liga Europa da UEFA\nEstadio:
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20261210-lech-poznan-ferencvarosi@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20261210T200000Z
 DTEND:20261210T214500Z
 SUMMARY:Lech Poznań 2-1 Ferencvarosi
@@ -1870,7 +2206,7 @@ LOCATION:Enea Stadion\, Poznań
 END:VEVENT
 BEGIN:VEVENT
 UID:nbihu-20261214-ferencvarosi-puskas-akademia-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
 SUMMARY:FERENCVAROS | NB I | X17 | 🏟️ | Puskás Akadémia 🇭🇺
@@ -1879,7 +2215,7 @@ DESCRIPTION:Inicio: 19:30 (Europe/Madrid) · NB I húngara\nEstadio: Groupa
 END:VEVENT
 BEGIN:VEVENT
 UID:nbihu-20261214-ferencvarosi-puskas-akademia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20261214T183000Z
 DTEND:20261214T201500Z
 SUMMARY:Ferencvarosi 1-0 Puskás Akadémia
@@ -1888,7 +2224,7 @@ LOCATION:Groupama Arena\, Budapest
 END:VEVENT
 BEGIN:VEVENT
 UID:nbihu-20261219-ujpest-ferencvarosi-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:FERENCVAROS | NB I | X18 | ✈️ | Újpest 🇭🇺
@@ -1897,7 +2233,7 @@ DESCRIPTION:Inicio: 18:30 (Europe/Madrid) · NB I húngara\nEstadio: Ferenc
 END:VEVENT
 BEGIN:VEVENT
 UID:nbihu-20261219-ujpest-ferencvarosi@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20261219T173000Z
 DTEND:20261219T191500Z
 SUMMARY:Újpest - Ferencvarosi
@@ -1906,7 +2242,7 @@ LOCATION:Ferenc Szusza Stadium\, Budapest
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20270121-ferencvarosi-juventus-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
 SUMMARY:FERENCVAROS | Liga Europa | X7 | 🏟️ | Juventus 🇮🇹
@@ -1915,7 +2251,7 @@ DESCRIPTION:Inicio: 18:45 (Europe/Madrid) · Liga Europa da UEFA\nEstadio:
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20270121-ferencvarosi-juventus@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20270121T174500Z
 DTEND:20270121T193000Z
 SUMMARY:Ferencvarosi - Juventus
@@ -1924,7 +2260,7 @@ LOCATION:Groupama Arena\, Budapest
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20270128-1899-hoffenheim-ferencvarosi-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270129
 SUMMARY:FERENCVAROS | Liga Europa | X8 | ✈️ | 1899 Hoffenheim 🇩🇪
@@ -1933,7 +2269,7 @@ DESCRIPTION:Inicio: 21:00 (Europe/Madrid) · Liga Europa da UEFA\nEstadio:
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20270128-1899-hoffenheim-ferencvarosi@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART:20270128T200000Z
 DTEND:20270128T214500Z
 SUMMARY:1899 Hoffenheim - Ferencvarosi
@@ -1942,7 +2278,7 @@ LOCATION:PreZero Arena\, Sinsheim
 END:VEVENT
 BEGIN:VEVENT
 UID:nbihu-20270130-ferencvarosi-nyiregyhaza-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:FERENCVAROS | NB I | X19 | 🏟️ | Nyíregyháza 🇭🇺
@@ -1950,7 +2286,7 @@ DESCRIPTION:Hora pendente de confirmación · NB I húngara
 END:VEVENT
 BEGIN:VEVENT
 UID:nbihu-20270130-ferencvarosi-nyiregyhaza@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:Ferencvarosi - Nyíregyháza · TBD
@@ -1960,7 +2296,7 @@ LOCATION:Groupama Arena\, Budapest
 END:VEVENT
 BEGIN:VEVENT
 UID:nbihu-20270206-debrecen-ferencvarosi-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:FERENCVAROS | NB I | X20 | ✈️ | Debrecen 🇭🇺
@@ -1968,7 +2304,7 @@ DESCRIPTION:Hora pendente de confirmación · NB I húngara
 END:VEVENT
 BEGIN:VEVENT
 UID:nbihu-20270206-debrecen-ferencvarosi@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:Debrecen - Ferencvarosi · TBD
@@ -1978,7 +2314,7 @@ LOCATION:Stadion Oláh Gábor Út\, Debrecen
 END:VEVENT
 BEGIN:VEVENT
 UID:nbihu-20270213-ferencvarosi-kisvarda-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 SUMMARY:FERENCVAROS | NB I | X21 | 🏟️ | Kisvárda 🇭🇺
@@ -1986,7 +2322,7 @@ DESCRIPTION:Hora pendente de confirmación · NB I húngara
 END:VEVENT
 BEGIN:VEVENT
 UID:nbihu-20270213-ferencvarosi-kisvarda@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 SUMMARY:Ferencvarosi - Kisvárda · TBD
@@ -1996,7 +2332,7 @@ LOCATION:Groupama Arena\, Budapest
 END:VEVENT
 BEGIN:VEVENT
 UID:nbihu-20270220-mtk-ferencvarosi-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:FERENCVAROS | NB I | X22 | ✈️ | MTK 🇭🇺
@@ -2004,7 +2340,7 @@ DESCRIPTION:Hora pendente de confirmación · NB I húngara
 END:VEVENT
 BEGIN:VEVENT
 UID:nbihu-20270220-mtk-ferencvarosi@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:MTK - Ferencvarosi · TBD
@@ -2014,7 +2350,7 @@ LOCATION:Hidegkuti Nándor Stadion\, Budapest
 END:VEVENT
 BEGIN:VEVENT
 UID:nbihu-20270227-paks-ferencvarosi-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:FERENCVAROS | NB I | X23 | ✈️ | Paks 🇭🇺
@@ -2022,7 +2358,7 @@ DESCRIPTION:Hora pendente de confirmación · NB I húngara
 END:VEVENT
 BEGIN:VEVENT
 UID:nbihu-20270227-paks-ferencvarosi@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:Paks - Ferencvarosi · TBD
@@ -2032,7 +2368,7 @@ LOCATION:Fehérvári úti stadion\, Paks
 END:VEVENT
 BEGIN:VEVENT
 UID:nbihu-20270306-ferencvarosi-vasas-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20270307
 SUMMARY:FERENCVAROS | NB I | X24 | 🏟️ | Vasas 🇭🇺
@@ -2040,7 +2376,7 @@ DESCRIPTION:Hora pendente de confirmación · NB I húngara
 END:VEVENT
 BEGIN:VEVENT
 UID:nbihu-20270306-ferencvarosi-vasas@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20270307
 SUMMARY:Ferencvarosi - Vasas · TBD
@@ -2050,7 +2386,7 @@ LOCATION:Groupama Arena\, Budapest
 END:VEVENT
 BEGIN:VEVENT
 UID:nbihu-20270313-eto-gyor-ferencvarosi-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
 SUMMARY:FERENCVAROS | NB I | X25 | ✈️ | ETO Győr 🇭🇺
@@ -2058,7 +2394,7 @@ DESCRIPTION:Hora pendente de confirmación · NB I húngara
 END:VEVENT
 BEGIN:VEVENT
 UID:nbihu-20270313-eto-gyor-ferencvarosi@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
 SUMMARY:ETO Győr - Ferencvarosi · TBD
@@ -2068,7 +2404,7 @@ LOCATION:ETO Park\, Győr
 END:VEVENT
 BEGIN:VEVENT
 UID:nbihu-20270320-zalaegerszeg-ferencvarosi-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 SUMMARY:FERENCVAROS | NB I | X26 | ✈️ | Zalaegerszeg 🇭🇺
@@ -2076,7 +2412,7 @@ DESCRIPTION:Hora pendente de confirmación · NB I húngara
 END:VEVENT
 BEGIN:VEVENT
 UID:nbihu-20270320-zalaegerszeg-ferencvarosi@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 SUMMARY:Zalaegerszeg - Ferencvarosi · TBD
@@ -2086,7 +2422,7 @@ LOCATION:ZTE Arena\, Zalaegerszeg
 END:VEVENT
 BEGIN:VEVENT
 UID:nbihu-20270403-ferencvarosi-kispest-honved-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20270403
 DTEND;VALUE=DATE:20270404
 SUMMARY:FERENCVAROS | NB I | X27 | 🏟️ | Kispest-Honvéd 🇭🇺
@@ -2094,7 +2430,7 @@ DESCRIPTION:Hora pendente de confirmación · NB I húngara
 END:VEVENT
 BEGIN:VEVENT
 UID:nbihu-20270403-ferencvarosi-kispest-honved@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20270403
 DTEND;VALUE=DATE:20270404
 SUMMARY:Ferencvarosi - Kispest-Honvéd · TBD
@@ -2104,7 +2440,7 @@ LOCATION:Groupama Arena\, Budapest
 END:VEVENT
 BEGIN:VEVENT
 UID:nbihu-20270410-puskas-akademia-ferencvarosi-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
 SUMMARY:FERENCVAROS | NB I | X28 | ✈️ | Puskás Akadémia 🇭🇺
@@ -2112,7 +2448,7 @@ DESCRIPTION:Hora pendente de confirmación · NB I húngara
 END:VEVENT
 BEGIN:VEVENT
 UID:nbihu-20270410-puskas-akademia-ferencvarosi@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
 SUMMARY:Puskás Akadémia - Ferencvarosi · TBD
@@ -2122,7 +2458,7 @@ LOCATION:Pancho Arena\, Felcsút
 END:VEVENT
 BEGIN:VEVENT
 UID:nbihu-20270417-ferencvarosi-ujpest-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270418
 SUMMARY:FERENCVAROS | NB I | X29 | 🏟️ | Újpest 🇭🇺
@@ -2130,7 +2466,7 @@ DESCRIPTION:Hora pendente de confirmación · NB I húngara
 END:VEVENT
 BEGIN:VEVENT
 UID:nbihu-20270417-ferencvarosi-ujpest@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270418
 SUMMARY:Ferencvarosi - Újpest · TBD
@@ -2140,7 +2476,7 @@ LOCATION:Groupama Arena\, Budapest
 END:VEVENT
 BEGIN:VEVENT
 UID:nbihu-20270424-nyiregyhaza-ferencvarosi-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270425
 SUMMARY:FERENCVAROS | NB I | X30 | ✈️ | Nyíregyháza 🇭🇺
@@ -2148,7 +2484,7 @@ DESCRIPTION:Hora pendente de confirmación · NB I húngara
 END:VEVENT
 BEGIN:VEVENT
 UID:nbihu-20270424-nyiregyhaza-ferencvarosi@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270425
 SUMMARY:Nyíregyháza - Ferencvarosi · TBD
@@ -2158,7 +2494,7 @@ LOCATION:Városi Stadion\, Nyíregyháza
 END:VEVENT
 BEGIN:VEVENT
 UID:nbihu-20270501-ferencvarosi-debrecen-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
 SUMMARY:FERENCVAROS | NB I | X31 | 🏟️ | Debrecen 🇭🇺
@@ -2166,7 +2502,7 @@ DESCRIPTION:Hora pendente de confirmación · NB I húngara
 END:VEVENT
 BEGIN:VEVENT
 UID:nbihu-20270501-ferencvarosi-debrecen@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
 SUMMARY:Ferencvarosi - Debrecen · TBD
@@ -2176,7 +2512,7 @@ LOCATION:Groupama Arena\, Budapest
 END:VEVENT
 BEGIN:VEVENT
 UID:nbihu-20270515-kisvarda-ferencvarosi-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20270515
 DTEND;VALUE=DATE:20270516
 SUMMARY:FERENCVAROS | NB I | X32 | ✈️ | Kisvárda 🇭🇺
@@ -2184,7 +2520,7 @@ DESCRIPTION:Hora pendente de confirmación · NB I húngara
 END:VEVENT
 BEGIN:VEVENT
 UID:nbihu-20270515-kisvarda-ferencvarosi@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20270515
 DTEND;VALUE=DATE:20270516
 SUMMARY:Kisvárda - Ferencvarosi · TBD
@@ -2194,7 +2530,7 @@ LOCATION:Várkerti Stadion
 END:VEVENT
 BEGIN:VEVENT
 UID:nbihu-20270522-ferencvarosi-mtk-dia@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20270522
 DTEND;VALUE=DATE:20270523
 SUMMARY:FERENCVAROS | NB I | X33 | 🏟️ | MTK 🇭🇺
@@ -2202,7 +2538,7 @@ DESCRIPTION:Hora pendente de confirmación · NB I húngara
 END:VEVENT
 BEGIN:VEVENT
 UID:nbihu-20270522-ferencvarosi-mtk@sportcal
-DTSTAMP:20261216T151230Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20270522
 DTEND;VALUE=DATE:20270523
 SUMMARY:Ferencvarosi - MTK · TBD
