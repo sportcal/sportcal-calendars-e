@@ -5,9 +5,9 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:FC Schalke 04 · Totes les competicions
 X-WR-CALDESC:Totes les competicions: Antonio Puerta\, Bundesliga\, Champion
- s\, DFB-Pokal\, DFL-Supercup\, Europa League.
-X-SPORTCAL-COMBINED:antoniopuerta,bundesliga,champions,dfbpokal,dfbsupercup
- ,europa
+ s\, Cup Winners' Cup\, DFB-Pokal\, DFL-Supercup\, Europa League.
+X-SPORTCAL-COMBINED:antoniopuerta,bundesliga,champions,cupwinnerscup,dfbpok
+ al,dfbsupercup,europa
 BEGIN:VEVENT
 UID:champions-19580826-kj-benhavns-bk-schalke-04-dia@sportcal
 DTSTAMP:20261217T075950Z
@@ -140,6 +140,154 @@ DTEND:19590318T201500Z
 SUMMARY:Schalke 04 1-1 Atlético de Madrid
 DESCRIPTION:Lig taċ-Ċampjins tal-UEFA
 LOCATION:Glückauf-Kampfbahn\, Gelsenkirchen
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19690917-shamrock-rovers-schalke-04-dia@sportcal
+DTSTAMP:20261217T161226Z
+DTSTART;VALUE=DATE:19690917
+DTEND;VALUE=DATE:19690918
+SUMMARY:SCHALKE 04 | Cup Winners' Cup | L-ewwel rawnd | ✈️ | Shamrock R
+ overs
+DESCRIPTION:European Cup Winners' Cup\nStadjum: Dalymount Park\, Dublin
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19690917-shamrock-rovers-schalke-04@sportcal
+DTSTAMP:20261217T161226Z
+DTSTART;VALUE=DATE:19690917
+DTEND;VALUE=DATE:19690918
+SUMMARY:Shamrock Rovers 2-1 Schalke 04
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Dalymount Park\, Dublin
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19691001-schalke-04-shamrock-rovers-dia@sportcal
+DTSTAMP:20261217T161226Z
+DTSTART;VALUE=DATE:19691001
+DTEND;VALUE=DATE:19691002
+SUMMARY:SCHALKE 04 | Cup Winners' Cup | L-ewwel rawnd | 🏟️ | Shamrock 
+ Rovers
+DESCRIPTION:European Cup Winners' Cup\nStadjum: Glückauf-Kampfbahn\, Gelse
+ nkirchen
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19691001-schalke-04-shamrock-rovers@sportcal
+DTSTAMP:20261217T161226Z
+DTSTART;VALUE=DATE:19691001
+DTEND;VALUE=DATE:19691002
+SUMMARY:Schalke 04 3-0 Shamrock Rovers
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Glückauf-Kampfbahn\, Gelsenkirchen
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19691112-ifk-norrkoping-schalke-04-dia@sportcal
+DTSTAMP:20261217T161226Z
+DTSTART;VALUE=DATE:19691112
+DTEND;VALUE=DATE:19691113
+SUMMARY:SCHALKE 04 | Cup Winners' Cup | It-tieni rawnd | ✈️ | IFK Norrk
+ öping
+DESCRIPTION:European Cup Winners' Cup\nStadjum: Idrottsparken\, Norrköping
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19691112-ifk-norrkoping-schalke-04@sportcal
+DTSTAMP:20261217T161226Z
+DTSTART;VALUE=DATE:19691112
+DTEND;VALUE=DATE:19691113
+SUMMARY:IFK Norrköping 0-0 Schalke 04
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Idrottsparken\, Norrköping
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19691126-schalke-04-ifk-norrkoping-dia@sportcal
+DTSTAMP:20261217T161226Z
+DTSTART;VALUE=DATE:19691126
+DTEND;VALUE=DATE:19691127
+SUMMARY:SCHALKE 04 | Cup Winners' Cup | It-tieni rawnd | 🏟️ | IFK Norr
+ köping
+DESCRIPTION:European Cup Winners' Cup\nStadjum: Glückauf-Kampfbahn\, Gelse
+ nkirchen
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19691126-schalke-04-ifk-norrkoping@sportcal
+DTSTAMP:20261217T161226Z
+DTSTART;VALUE=DATE:19691126
+DTEND;VALUE=DATE:19691127
+SUMMARY:Schalke 04 1-0 IFK Norrköping
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Glückauf-Kampfbahn\, Gelsenkirchen
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19700304-dinamo-zagreb-schalke-04-dia@sportcal
+DTSTAMP:20261217T161226Z
+DTSTART;VALUE=DATE:19700304
+DTEND;VALUE=DATE:19700305
+SUMMARY:SCHALKE 04 | Cup Winners' Cup | Kwarti tal-finali | ✈️ | Dinamo
+  Zagreb 🇭🇷
+DESCRIPTION:European Cup Winners' Cup\nStadjum: Stadion Maksimir\, Zagreb
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19700304-dinamo-zagreb-schalke-04@sportcal
+DTSTAMP:20261217T161226Z
+DTSTART;VALUE=DATE:19700304
+DTEND;VALUE=DATE:19700305
+SUMMARY:Dinamo Zagreb 1-3 Schalke 04
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Stadion Maksimir\, Zagreb
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19700318-schalke-04-dinamo-zagreb-dia@sportcal
+DTSTAMP:20261217T161226Z
+DTSTART;VALUE=DATE:19700318
+DTEND;VALUE=DATE:19700319
+SUMMARY:SCHALKE 04 | Cup Winners' Cup | Kwarti tal-finali | 🏟️ | Dinam
+ o Zagreb 🇭🇷
+DESCRIPTION:European Cup Winners' Cup\nStadjum: Glückauf-Kampfbahn\, Gelse
+ nkirchen
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19700318-schalke-04-dinamo-zagreb@sportcal
+DTSTAMP:20261217T161226Z
+DTSTART;VALUE=DATE:19700318
+DTEND;VALUE=DATE:19700319
+SUMMARY:Schalke 04 1-0 Dinamo Zagreb
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Glückauf-Kampfbahn\, Gelsenkirchen
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19700401-schalke-04-manchester-city-dia@sportcal
+DTSTAMP:20261217T161226Z
+DTSTART;VALUE=DATE:19700401
+DTEND;VALUE=DATE:19700402
+SUMMARY:SCHALKE 04 | Cup Winners' Cup | Semifinali | 🏟️ | Manchester C
+ ity 🇬🇧
+DESCRIPTION:European Cup Winners' Cup\nStadjum: Glückauf-Kampfbahn\, Gelse
+ nkirchen
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19700401-schalke-04-manchester-city@sportcal
+DTSTAMP:20261217T161226Z
+DTSTART;VALUE=DATE:19700401
+DTEND;VALUE=DATE:19700402
+SUMMARY:Schalke 04 1-0 Manchester City
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Glückauf-Kampfbahn\, Gelsenkirchen
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19700415-manchester-city-schalke-04-dia@sportcal
+DTSTAMP:20261217T161226Z
+DTSTART;VALUE=DATE:19700415
+DTEND;VALUE=DATE:19700416
+SUMMARY:SCHALKE 04 | Cup Winners' Cup | Semifinali | ✈️ | Manchester Ci
+ ty 🇬🇧
+DESCRIPTION:European Cup Winners' Cup\nStadjum: Maine Road\, Manchester
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19700415-manchester-city-schalke-04@sportcal
+DTSTAMP:20261217T161226Z
+DTSTART;VALUE=DATE:19700415
+DTEND;VALUE=DATE:19700416
+SUMMARY:Manchester City 5-1 Schalke 04
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Maine Road\, Manchester
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-19760908-fc-porto-schalke-04-dia@sportcal

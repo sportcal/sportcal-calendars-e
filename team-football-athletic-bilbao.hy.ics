@@ -4,11 +4,11 @@ PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Athletic Club · Totes les competicions
-X-WR-CALDESC:Totes les competicions: Champions\, Copa del Rey\, Emirates Cu
- p\, Europa League\, Euskal Herriko Txapela\, Fairs Cup\, Lliga\, Supercopa
- \, Teresa Herrera.
-X-SPORTCAL-COMBINED:champions,copadelrey,emiratescup,europa,euskalherrikotx
- apela,fairscup,laliga,supercopa,teresaherrera
+X-WR-CALDESC:Totes les competicions: Champions\, Copa del Rey\, Cup Winners
+ ' Cup\, Emirates Cup\, Europa League\, Euskal Herriko Txapela\, Fairs Cup\
+ , Lliga\, Supercopa\, Teresa Herrera.
+X-SPORTCAL-COMBINED:champions,copadelrey,cupwinnerscup,emiratescup,europa,e
+ uskalherrikotxapela,fairscup,laliga,supercopa,teresaherrera
 BEGIN:VEVENT
 UID:champions-19560920-fc-porto-athletic-bilbao-dia@sportcal
 DTSTAMP:20261217T075950Z
@@ -560,6 +560,44 @@ SUMMARY:Athletic Club 2-0 Rangers
 DESCRIPTION:Inter-Cities Fairs Cup
 END:VEVENT
 BEGIN:VEVENT
+UID:cupwinnerscup-19690917-athletic-bilbao-manchester-city-dia@sportcal
+DTSTAMP:20261217T161226Z
+DTSTART;VALUE=DATE:19690917
+DTEND;VALUE=DATE:19690918
+SUMMARY:ATHLETIC | Cup Winners' Cup | Առաջին փուլ | 🏟️ | Man
+ chester City 🇬🇧
+DESCRIPTION:European Cup Winners' Cup\nՄարզադաշտ: San Mamés Stadi
+ um\, Bilbao
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19690917-athletic-bilbao-manchester-city@sportcal
+DTSTAMP:20261217T161226Z
+DTSTART;VALUE=DATE:19690917
+DTEND;VALUE=DATE:19690918
+SUMMARY:Athletic Club 3-3 Manchester City
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:San Mamés Stadium\, Bilbao
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19691001-manchester-city-athletic-bilbao-dia@sportcal
+DTSTAMP:20261217T161226Z
+DTSTART;VALUE=DATE:19691001
+DTEND;VALUE=DATE:19691002
+SUMMARY:ATHLETIC | Cup Winners' Cup | Առաջին փուլ | ✈️ | Manc
+ hester City 🇬🇧
+DESCRIPTION:European Cup Winners' Cup\nՄարզադաշտ: Maine Road\, Man
+ chester
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19691001-manchester-city-athletic-bilbao@sportcal
+DTSTAMP:20261217T161226Z
+DTSTART;VALUE=DATE:19691001
+DTEND;VALUE=DATE:19691002
+SUMMARY:Manchester City 3-0 Athletic Club
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Maine Road\, Manchester
+END:VEVENT
+BEGIN:VEVENT
 UID:fairscup-19700916-sparta-praag-athletic-bilbao-dia@sportcal
 DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19700916
@@ -671,6 +709,84 @@ DTSTART;VALUE=DATE:19711103
 DTEND;VALUE=DATE:19711104
 SUMMARY:Athletic Club 2-2 Eintracht Braunschweig
 DESCRIPTION:ՈւԵՖԱ-ի Եվրոպա լիգա
+LOCATION:San Mamés\, Bilbao
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19730919-torpedo-moscow-athletic-bilbao-dia@sportcal
+DTSTAMP:20261217T161226Z
+DTSTART;VALUE=DATE:19730919
+DTEND;VALUE=DATE:19730920
+SUMMARY:ATHLETIC | Cup Winners' Cup | Առաջին փուլ | ✈️ | Torp
+ edo Moscow
+DESCRIPTION:European Cup Winners' Cup\nՄարզադաշտ: Central Lenin St
+ adium\, Moscow
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19730919-torpedo-moscow-athletic-bilbao@sportcal
+DTSTAMP:20261217T161226Z
+DTSTART;VALUE=DATE:19730919
+DTEND;VALUE=DATE:19730920
+SUMMARY:Torpedo Moscow 0-0 Athletic Club
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Central Lenin Stadium\, Moscow
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19731003-athletic-bilbao-torpedo-moscow-dia@sportcal
+DTSTAMP:20261217T161226Z
+DTSTART;VALUE=DATE:19731003
+DTEND;VALUE=DATE:19731004
+SUMMARY:ATHLETIC | Cup Winners' Cup | Առաջին փուլ | 🏟️ | Tor
+ pedo Moscow
+DESCRIPTION:European Cup Winners' Cup\nՄարզադաշտ: San Mamés Stadi
+ um\, Bilbao
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19731003-athletic-bilbao-torpedo-moscow@sportcal
+DTSTAMP:20261217T161226Z
+DTSTART;VALUE=DATE:19731003
+DTEND;VALUE=DATE:19731004
+SUMMARY:Athletic Club 2-0 Torpedo Moscow
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:San Mamés Stadium\, Bilbao
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19731024-pfc-beroe-stara-zagora-athletic-bilbao-dia@sport
+ cal
+DTSTAMP:20261217T161226Z
+DTSTART;VALUE=DATE:19731024
+DTEND;VALUE=DATE:19731025
+SUMMARY:ATHLETIC | Cup Winners' Cup | Երկրորդ փուլ | ✈️ | PF
+ C Beroe Stara Zagora
+DESCRIPTION:European Cup Winners' Cup\nՄարզադաշտ: Beroe Stadium\, 
+ Stara Zagora
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19731024-pfc-beroe-stara-zagora-athletic-bilbao@sportcal
+DTSTAMP:20261217T161226Z
+DTSTART;VALUE=DATE:19731024
+DTEND;VALUE=DATE:19731025
+SUMMARY:PFC Beroe Stara Zagora 3-0 Athletic Club
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Beroe Stadium\, Stara Zagora
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19731107-athletic-bilbao-pfc-beroe-stara-zagora-dia@sport
+ cal
+DTSTAMP:20261217T161226Z
+DTSTART;VALUE=DATE:19731107
+DTEND;VALUE=DATE:19731108
+SUMMARY:ATHLETIC | Cup Winners' Cup | Երկրորդ փուլ | 🏟️ | P
+ FC Beroe Stara Zagora
+DESCRIPTION:European Cup Winners' Cup\nՄարզադաշտ: San Mamés\, Bil
+ bao
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19731107-athletic-bilbao-pfc-beroe-stara-zagora@sportcal
+DTSTAMP:20261217T161226Z
+DTSTART;VALUE=DATE:19731107
+DTEND;VALUE=DATE:19731108
+SUMMARY:Athletic Club 1-0 PFC Beroe Stara Zagora
+DESCRIPTION:European Cup Winners' Cup
 LOCATION:San Mamés\, Bilbao
 END:VEVENT
 BEGIN:VEVENT
