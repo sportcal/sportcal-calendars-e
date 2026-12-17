@@ -4,10 +4,10 @@ PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Académica · Totes les competicions
-X-WR-CALDESC:Totes les competicions: Europa League\, Fairs Cup\, Liga Portu
- gal 2\, Supertaça\, Taça da Liga\, Taça de Portugal.
-X-SPORTCAL-COMBINED:europa,fairscup,ligaportugal2,supertaca,tacadaliga,taca
- deportugal
+X-WR-CALDESC:Totes les competicions: Cup Winners' Cup\, Europa League\, Fai
+ rs Cup\, Liga Portugal 2\, Supertaça\, Taça da Liga\, Taça de Portugal.
+X-SPORTCAL-COMBINED:cupwinnerscup,europa,fairscup,ligaportugal2,supertaca,t
+ acadaliga,tacadeportugal
 BEGIN:VEVENT
 UID:fairscup-19681002-olympique-lyonnais-academica-dia@sportcal
 DTSTAMP:20261217T075950Z
@@ -44,6 +44,119 @@ DTEND;VALUE=DATE:19681010
 SUMMARY:Académica 1-0 Olympique Lyonnais
 DESCRIPTION:Inter-Cities Fairs Cup
 LOCATION:Estádio Municipal de Coimbra\, Coimbra
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19690917-academica-kups-dia@sportcal
+DTSTAMP:20261217T161226Z
+DTSTART;VALUE=DATE:19690917
+DTEND;VALUE=DATE:19690918
+SUMMARY:ACADÉMICA | Cup Winners' Cup | Rownd gyntaf | 🏟️ | KuPS 🇫
+ 🇮
+DESCRIPTION:European Cup Winners' Cup\nStadiwm: Estádio Municipal de Coimb
+ ra\, Coimbra
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19690917-academica-kups@sportcal
+DTSTAMP:20261217T161226Z
+DTSTART;VALUE=DATE:19690917
+DTEND;VALUE=DATE:19690918
+SUMMARY:Académica 0-0 KuPS
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Estádio Municipal de Coimbra\, Coimbra
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19691001-kups-academica-dia@sportcal
+DTSTAMP:20261217T161226Z
+DTSTART;VALUE=DATE:19691001
+DTEND;VALUE=DATE:19691002
+SUMMARY:ACADÉMICA | Cup Winners' Cup | Rownd gyntaf | ✈️ | KuPS 🇫
+ 🇮
+DESCRIPTION:European Cup Winners' Cup\nStadiwm: Väinölänniemen Stadion\,
+  Kuopio
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19691001-kups-academica@sportcal
+DTSTAMP:20261217T161226Z
+DTSTART;VALUE=DATE:19691001
+DTEND;VALUE=DATE:19691002
+SUMMARY:KuPS 0-1 Académica
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Väinölänniemen Stadion\, Kuopio
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19691112-1-fc-magdeburg-academica-dia@sportcal
+DTSTAMP:20261217T161226Z
+DTSTART;VALUE=DATE:19691112
+DTEND;VALUE=DATE:19691113
+SUMMARY:ACADÉMICA | Cup Winners' Cup | Rownd ail | ✈️ | 1. FC Magdebur
+ g
+DESCRIPTION:European Cup Winners' Cup\nStadiwm: Ernst Grube Stadium\, Magde
+ burg
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19691112-1-fc-magdeburg-academica@sportcal
+DTSTAMP:20261217T161226Z
+DTSTART;VALUE=DATE:19691112
+DTEND;VALUE=DATE:19691113
+SUMMARY:1. FC Magdeburg 1-0 Académica
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Ernst Grube Stadium\, Magdeburg
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19691126-academica-1-fc-magdeburg-dia@sportcal
+DTSTAMP:20261217T161226Z
+DTSTART;VALUE=DATE:19691126
+DTEND;VALUE=DATE:19691127
+SUMMARY:ACADÉMICA | Cup Winners' Cup | Rownd ail | 🏟️ | 1. FC Magdebu
+ rg
+DESCRIPTION:European Cup Winners' Cup\nStadiwm: Estádio Municipal de Coimb
+ ra\, Coimbra
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19691126-academica-1-fc-magdeburg@sportcal
+DTSTAMP:20261217T161226Z
+DTSTART;VALUE=DATE:19691126
+DTEND;VALUE=DATE:19691127
+SUMMARY:Académica 2-0 1. FC Magdeburg
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Estádio Municipal de Coimbra\, Coimbra
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19700304-academica-manchester-city-dia@sportcal
+DTSTAMP:20261217T161226Z
+DTSTART;VALUE=DATE:19700304
+DTEND;VALUE=DATE:19700305
+SUMMARY:ACADÉMICA | Cup Winners' Cup | Rownd yr wyth olaf | 🏟️ | Manc
+ hester City 🇬🇧
+DESCRIPTION:European Cup Winners' Cup\nStadiwm: Estádio Municipal de Coimb
+ ra\, Coimbra
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19700304-academica-manchester-city@sportcal
+DTSTAMP:20261217T161226Z
+DTSTART;VALUE=DATE:19700304
+DTEND;VALUE=DATE:19700305
+SUMMARY:Académica 0-0 Manchester City
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Estádio Municipal de Coimbra\, Coimbra
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19700318-manchester-city-academica-dia@sportcal
+DTSTAMP:20261217T161226Z
+DTSTART;VALUE=DATE:19700318
+DTEND;VALUE=DATE:19700319
+SUMMARY:ACADÉMICA | Cup Winners' Cup | Rownd yr wyth olaf | ✈️ | Manch
+ ester City 🇬🇧
+DESCRIPTION:European Cup Winners' Cup\nStadiwm: Maine Road\, Manchester
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19700318-manchester-city-academica@sportcal
+DTSTAMP:20261217T161226Z
+DTSTART;VALUE=DATE:19700318
+DTEND;VALUE=DATE:19700319
+SUMMARY:Manchester City 1-0 Académica
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Maine Road\, Manchester
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-19710915-wolverhampton-wanderers-academica-dia@sportcal

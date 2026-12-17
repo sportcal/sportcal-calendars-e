@@ -5,8 +5,9 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Beerschot · Totes les competicions
 X-WR-CALDESC:Totes les competicions: Belgian Cup\, Challenger Pro League\, 
- Europa League\, Fairs Cup.
-X-SPORTCAL-COMBINED:bekervanbelgie,challengerbe,europa,fairscup
+ Cup Winners' Cup\, Europa League\, Fairs Cup.
+X-SPORTCAL-COMBINED:bekervanbelgie,challengerbe,cupwinnerscup,europa,fairsc
+ up
 BEGIN:VEVENT
 UID:fairscup-19680911-beerschot-dws-dia@sportcal
 DTSTAMP:20261217T075950Z
@@ -38,6 +39,79 @@ DTSTART;VALUE=DATE:19680925
 DTEND;VALUE=DATE:19680926
 SUMMARY:DWS 2-1 Beerschot
 DESCRIPTION:Inter-Cities Fairs Cup
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19710923-beerschot-anorthosis-famagusta-dia@sportcal
+DTSTAMP:20261217T161226Z
+DTSTART;VALUE=DATE:19710923
+DTEND;VALUE=DATE:19710924
+SUMMARY:BEERSCHOT | Cup Winners' Cup | Birinci mərhələ | 🏟️ | Anort
+ hosis Famagusta
+DESCRIPTION:European Cup Winners' Cup\nStadion: Olympisch\, Antwerp
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19710923-beerschot-anorthosis-famagusta@sportcal
+DTSTAMP:20261217T161226Z
+DTSTART;VALUE=DATE:19710923
+DTEND;VALUE=DATE:19710924
+SUMMARY:Beerschot 7-0 Anorthosis Famagusta
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Olympisch\, Antwerp
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19710929-anorthosis-famagusta-beerschot-dia@sportcal
+DTSTAMP:20261217T161226Z
+DTSTART;VALUE=DATE:19710929
+DTEND;VALUE=DATE:19710930
+SUMMARY:BEERSCHOT | Cup Winners' Cup | Birinci mərhələ | ✈️ | Anorth
+ osis Famagusta
+DESCRIPTION:European Cup Winners' Cup\nStadion: Olympisch\, Antwerp
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19710929-anorthosis-famagusta-beerschot@sportcal
+DTSTAMP:20261217T161226Z
+DTSTART;VALUE=DATE:19710929
+DTEND;VALUE=DATE:19710930
+SUMMARY:Anorthosis Famagusta 0-1 Beerschot
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Olympisch\, Antwerp
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19711020-beerschot-bfc-dynamo-dia@sportcal
+DTSTAMP:20261217T161226Z
+DTSTART;VALUE=DATE:19711020
+DTEND;VALUE=DATE:19711021
+SUMMARY:BEERSCHOT | Cup Winners' Cup | Ikinci mərhələ | 🏟️ | BFC Dy
+ namo
+DESCRIPTION:European Cup Winners' Cup\nStadion: Olympisch Stadion\, Antwerp
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19711020-beerschot-bfc-dynamo@sportcal
+DTSTAMP:20261217T161226Z
+DTSTART;VALUE=DATE:19711020
+DTEND;VALUE=DATE:19711021
+SUMMARY:Beerschot 1-3 BFC Dynamo
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Olympisch Stadion\, Antwerp
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19711103-bfc-dynamo-beerschot-dia@sportcal
+DTSTAMP:20261217T161226Z
+DTSTART;VALUE=DATE:19711103
+DTEND;VALUE=DATE:19711104
+SUMMARY:BEERSCHOT | Cup Winners' Cup | Ikinci mərhələ | ✈️ | BFC Dyn
+ amo
+DESCRIPTION:European Cup Winners' Cup\nStadion: Friedrich-Ludwig-Jahn-Sport
+ park\, East Berlin
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19711103-bfc-dynamo-beerschot@sportcal
+DTSTAMP:20261217T161226Z
+DTSTART;VALUE=DATE:19711103
+DTEND;VALUE=DATE:19711104
+SUMMARY:BFC Dynamo 3-1 Beerschot
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Friedrich-Ludwig-Jahn-Sportpark\, East Berlin
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-19730912-vitoria-setubal-beerschot-dia@sportcal

@@ -4,11 +4,12 @@ PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Cork Hibernians · Totes les competicions
-X-WR-CALDESC:Totes les competicions: Champions\, Fairs Cup.
-X-SPORTCAL-COMBINED:champions,fairscup
+X-WR-CALDESC:Totes les competicions: Champions\, Cup Winners' Cup\, Fairs C
+ up.
+X-SPORTCAL-COMBINED:champions,cupwinnerscup,fairscup
 BEGIN:VEVENT
 UID:fairscup-19700916-cork-hibernians-valencia-dia@sportcal
-DTSTAMP:20261217T060843Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19700916
 DTEND;VALUE=DATE:19700917
 SUMMARY:CORK HIBERNIANS | Fairs Cup | Primeira rolda | 🏟️ | Valencia
@@ -17,7 +18,7 @@ DESCRIPTION:Inicio: 16:30 (Europe/Madrid) · Inter-Cities Fairs Cup\nEstadi
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19700916-cork-hibernians-valencia@sportcal
-DTSTAMP:20261217T060843Z
+DTSTAMP:20261217T075950Z
 DTSTART:19700916T153000Z
 DTEND:19700916T171500Z
 SUMMARY:Cork Hibernians 0-3 Valencia
@@ -26,7 +27,7 @@ LOCATION:Flower Lodge\, Cork
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19700929-valencia-cork-hibernians-dia@sportcal
-DTSTAMP:20261217T060843Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19700929
 DTEND;VALUE=DATE:19700930
 SUMMARY:CORK HIBERNIANS | Fairs Cup | Primeira rolda | ✈️ | Valencia
@@ -35,7 +36,7 @@ DESCRIPTION:Inter-Cities Fairs Cup\nEstadio: Estadio Luis Casanova\, Valenc
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19700929-valencia-cork-hibernians@sportcal
-DTSTAMP:20261217T060843Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19700929
 DTEND;VALUE=DATE:19700930
 SUMMARY:Valencia 3-1 Cork Hibernians
@@ -45,7 +46,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:champions-19710915-cork-hibernians-borussia-monchengladbach-dia@sportca
  l
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19710915
 DTEND;VALUE=DATE:19710916
 SUMMARY:CORK HIBERNIANS | Liga de Campións | Primeira rolda | 🏟️ | Bo
@@ -54,7 +55,7 @@ DESCRIPTION:Liga de Campións da UEFA\nEstadio: Flower Lodge\, Cork
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19710915-cork-hibernians-borussia-monchengladbach@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19710915
 DTEND;VALUE=DATE:19710916
 SUMMARY:Cork Hibernians 0-5 Borussia Mönchengladbach
@@ -64,7 +65,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:champions-19710929-borussia-monchengladbach-cork-hibernians-dia@sportca
  l
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19710929
 DTEND;VALUE=DATE:19710930
 SUMMARY:CORK HIBERNIANS | Liga de Campións | Primeira rolda | ✈️ | Bor
@@ -74,11 +75,47 @@ DESCRIPTION:Liga de Campións da UEFA\nEstadio: Bökelbergstadion\, Mönche
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19710929-borussia-monchengladbach-cork-hibernians@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19710929
 DTEND;VALUE=DATE:19710930
 SUMMARY:Borussia Mönchengladbach 2-1 Cork Hibernians
 DESCRIPTION:Liga de Campións da UEFA
 LOCATION:Bökelbergstadion\, Mönchengladbach
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19730919-banik-ostrava-cork-hibernians-dia@sportcal
+DTSTAMP:20261217T161226Z
+DTSTART;VALUE=DATE:19730919
+DTEND;VALUE=DATE:19730920
+SUMMARY:CORK HIBERNIANS | Cup Winners' Cup | Primeira rolda | ✈️ | Ban
+ ík Ostrava
+DESCRIPTION:European Cup Winners' Cup\nEstadio: Bazaly\, Ostrava
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19730919-banik-ostrava-cork-hibernians@sportcal
+DTSTAMP:20261217T161226Z
+DTSTART;VALUE=DATE:19730919
+DTEND;VALUE=DATE:19730920
+SUMMARY:Baník Ostrava 1-0 Cork Hibernians
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Bazaly\, Ostrava
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19731003-cork-hibernians-banik-ostrava-dia@sportcal
+DTSTAMP:20261217T161226Z
+DTSTART;VALUE=DATE:19731003
+DTEND;VALUE=DATE:19731004
+SUMMARY:CORK HIBERNIANS | Cup Winners' Cup | Primeira rolda | 🏟️ | Ban
+ ík Ostrava
+DESCRIPTION:European Cup Winners' Cup\nEstadio: Flower Lodge\, Cork
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19731003-cork-hibernians-banik-ostrava@sportcal
+DTSTAMP:20261217T161226Z
+DTSTART;VALUE=DATE:19731003
+DTEND;VALUE=DATE:19731004
+SUMMARY:Cork Hibernians 1-2 Baník Ostrava
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Flower Lodge\, Cork
 END:VEVENT
 END:VCALENDAR
