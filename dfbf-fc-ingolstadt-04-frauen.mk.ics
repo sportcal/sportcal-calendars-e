@@ -3,47 +3,64 @@ VERSION:2.0
 PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:FC Ingolstadt 04 Frauen · ДФБ-Покал за жени
+X-WR-CALNAME:FC Ingolstadt 04 · ДФБ-Покал за жени
 X-WR-CALDESC:Daten von OpenLigaDB (www.openligadb.de)\, lizenziert unter OD
  bL 1.0
 BEGIN:VEVENT
-UID:dfbf-20260816-1-ffv-erfurt-f-fc-ingolstadt-04-frauen-dia@sportcal
-DTSTAMP:20261215T012532Z
+UID:dfbf-20260816-1-ffv-erfurt-fc-ingolstadt-04-frauen-dia@sportcal
+DTSTAMP:20261216T183654Z
 DTSTART;VALUE=DATE:20260816
 DTEND;VALUE=DATE:20260817
-SUMMARY:INGOLSTADT FRAUEN | ДФБ-Покал за жени | Плеј-оф
-  | ✈️ | 1.FFV Erfurt F 🇩🇪
+SUMMARY:INGOLSTADT | ДФБ-Покал за жени | Плеј-оф | ✈
+ ️ | 1. FFV Erfurt 🇩🇪
 DESCRIPTION:Почеток: 14:00 (Europe/Madrid) · ДФБ-Покал за
   жени
 END:VEVENT
 BEGIN:VEVENT
-UID:dfbf-20260816-1-ffv-erfurt-f-fc-ingolstadt-04-frauen@sportcal
-DTSTAMP:20261215T012532Z
+UID:dfbf-20260816-1-ffv-erfurt-fc-ingolstadt-04-frauen@sportcal
+DTSTAMP:20261216T183654Z
 DTSTART:20260816T120000Z
 DTEND:20260816T134500Z
-SUMMARY:1.FFV Erfurt F 1-1 FC Ingolstadt 04 Frauen
+SUMMARY:1. FFV Erfurt 1-1 FC Ingolstadt 04
+DESCRIPTION:ДФБ-Покал за жени\nFC Ingolstadt 04 won 3–0 on 
+ penalties.
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbf-20260816-1-ffv-erfurt-fc-ingolstadt-04-frauen-dia@sportcal
+DTSTAMP:20261216T183654Z
+DTSTART;VALUE=DATE:20260816
+DTEND;VALUE=DATE:20260817
+SUMMARY:INGOLSTADT | ДФБ-Покал за жени | Плеј-оф | ✈
+ ️ | 1. FFV Erfurt 🇩🇪
+DESCRIPTION:Почеток: 14:00 (Europe/Madrid) · ДФБ-Покал за
+  жени
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbf-20260816-1-ffv-erfurt-fc-ingolstadt-04-frauen@sportcal
+DTSTAMP:20261216T183654Z
+DTSTART:20260816T120000Z
+DTEND:20260816T134500Z
+SUMMARY:1. FFV Erfurt 1-1 FC Ingolstadt 04
 DESCRIPTION:ДФБ-Покал за жени\nFC Ingolstadt 04 Frauen won 3
  –0 on penalties.
 END:VEVENT
 BEGIN:VEVENT
 UID:dfbf-20260926-fc-ingolstadt-04-frauen-1-fsv-mainz-05-frauen-dia@sportca
  l
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T183654Z
 DTSTART;VALUE=DATE:20260926
 DTEND;VALUE=DATE:20260927
-SUMMARY:INGOLSTADT FRAUEN | ДФБ-Покал за жени | Коло 1 | 
- 🏟️ | 1.FSV Mainz 05 Frauen 🇩🇪
+SUMMARY:INGOLSTADT | ДФБ-Покал за жени | Коло 1 | 🏟️
+  | FSV Mainz 05 🇩🇪
 DESCRIPTION:Почеток: 14:00 (Europe/Madrid) · ДФБ-Покал за
-  жени\nСтадион: Bezirkssportanlage MittePlatz 1 am Audi-Sportpa
- rk
+  жени
 END:VEVENT
 BEGIN:VEVENT
 UID:dfbf-20260926-fc-ingolstadt-04-frauen-1-fsv-mainz-05-frauen@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T183654Z
 DTSTART:20260926T120000Z
 DTEND:20260926T134500Z
-SUMMARY:FC Ingolstadt 04 Frauen 1-6 1.FSV Mainz 05 Frauen
+SUMMARY:FC Ingolstadt 04 1-6 FSV Mainz 05
 DESCRIPTION:ДФБ-Покал за жени
-LOCATION:Bezirkssportanlage MittePlatz 1 am Audi-Sportpark
 END:VEVENT
 END:VCALENDAR

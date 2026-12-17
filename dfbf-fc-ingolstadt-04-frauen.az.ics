@@ -3,45 +3,60 @@ VERSION:2.0
 PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:FC Ingolstadt 04 Frauen · Qadınlar DFB-Pokal
+X-WR-CALNAME:FC Ingolstadt 04 · Qadınlar DFB-Pokal
 X-WR-CALDESC:Daten von OpenLigaDB (www.openligadb.de)\, lizenziert unter OD
  bL 1.0
 BEGIN:VEVENT
-UID:dfbf-20260816-1-ffv-erfurt-f-fc-ingolstadt-04-frauen-dia@sportcal
-DTSTAMP:20261215T012532Z
+UID:dfbf-20260816-1-ffv-erfurt-fc-ingolstadt-04-frauen-dia@sportcal
+DTSTAMP:20261216T183654Z
 DTSTART;VALUE=DATE:20260816
 DTEND;VALUE=DATE:20260817
-SUMMARY:INGOLSTADT FRAUEN | Qadınlar DFB-Pokal | Pley-off | ✈️ | 1.FFV
-  Erfurt F 🇩🇪
+SUMMARY:INGOLSTADT | Qadınlar DFB-Pokal | Pley-off | ✈️ | 1. FFV Erfur
+ t 🇩🇪
 DESCRIPTION:Başlanğıc: 14:00 (Europe/Madrid) · Qadınlar DFB-Pokal
 END:VEVENT
 BEGIN:VEVENT
-UID:dfbf-20260816-1-ffv-erfurt-f-fc-ingolstadt-04-frauen@sportcal
-DTSTAMP:20261215T012532Z
+UID:dfbf-20260816-1-ffv-erfurt-fc-ingolstadt-04-frauen@sportcal
+DTSTAMP:20261216T183654Z
 DTSTART:20260816T120000Z
 DTEND:20260816T134500Z
-SUMMARY:1.FFV Erfurt F 1-1 FC Ingolstadt 04 Frauen
+SUMMARY:1. FFV Erfurt 1-1 FC Ingolstadt 04
+DESCRIPTION:Qadınlar DFB-Pokal\nFC Ingolstadt 04 won 3–0 on penalties.
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbf-20260816-1-ffv-erfurt-fc-ingolstadt-04-frauen-dia@sportcal
+DTSTAMP:20261216T183654Z
+DTSTART;VALUE=DATE:20260816
+DTEND;VALUE=DATE:20260817
+SUMMARY:INGOLSTADT | Qadınlar DFB-Pokal | Pley-off | ✈️ | 1. FFV Erfur
+ t 🇩🇪
+DESCRIPTION:Başlanğıc: 14:00 (Europe/Madrid) · Qadınlar DFB-Pokal
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbf-20260816-1-ffv-erfurt-fc-ingolstadt-04-frauen@sportcal
+DTSTAMP:20261216T183654Z
+DTSTART:20260816T120000Z
+DTEND:20260816T134500Z
+SUMMARY:1. FFV Erfurt 1-1 FC Ingolstadt 04
 DESCRIPTION:Qadınlar DFB-Pokal\nFC Ingolstadt 04 Frauen won 3–0 on penal
  ties.
 END:VEVENT
 BEGIN:VEVENT
 UID:dfbf-20260926-fc-ingolstadt-04-frauen-1-fsv-mainz-05-frauen-dia@sportca
  l
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T183654Z
 DTSTART;VALUE=DATE:20260926
 DTEND;VALUE=DATE:20260927
-SUMMARY:INGOLSTADT FRAUEN | Qadınlar DFB-Pokal | Mərhələ 1 | 🏟️ | 
- 1.FSV Mainz 05 Frauen 🇩🇪
-DESCRIPTION:Başlanğıc: 14:00 (Europe/Madrid) · Qadınlar DFB-Pokal\nSta
- dion: Bezirkssportanlage MittePlatz 1 am Audi-Sportpark
+SUMMARY:INGOLSTADT | Qadınlar DFB-Pokal | Mərhələ 1 | 🏟️ | FSV Mai
+ nz 05 🇩🇪
+DESCRIPTION:Başlanğıc: 14:00 (Europe/Madrid) · Qadınlar DFB-Pokal
 END:VEVENT
 BEGIN:VEVENT
 UID:dfbf-20260926-fc-ingolstadt-04-frauen-1-fsv-mainz-05-frauen@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T183654Z
 DTSTART:20260926T120000Z
 DTEND:20260926T134500Z
-SUMMARY:FC Ingolstadt 04 Frauen 1-6 1.FSV Mainz 05 Frauen
+SUMMARY:FC Ingolstadt 04 1-6 FSV Mainz 05
 DESCRIPTION:Qadınlar DFB-Pokal
-LOCATION:Bezirkssportanlage MittePlatz 1 am Audi-Sportpark
 END:VEVENT
 END:VCALENDAR

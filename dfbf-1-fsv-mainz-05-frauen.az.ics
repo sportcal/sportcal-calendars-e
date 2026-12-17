@@ -3,47 +3,59 @@ VERSION:2.0
 PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:1.FSV Mainz 05 Frauen · Qadınlar DFB-Pokal
+X-WR-CALNAME:FSV Mainz 05 · Qadınlar DFB-Pokal
 X-WR-CALDESC:Daten von OpenLigaDB (www.openligadb.de)\, lizenziert unter OD
  bL 1.0
 BEGIN:VEVENT
 UID:dfbf-20260926-fc-ingolstadt-04-frauen-1-fsv-mainz-05-frauen-dia@sportca
  l
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T183654Z
 DTSTART;VALUE=DATE:20260926
 DTEND;VALUE=DATE:20260927
-SUMMARY:MAINZ FRAUEN | Qadınlar DFB-Pokal | Mərhələ 1 | ✈️ | FC Ing
- olstadt 04 Frauen 🇩🇪
-DESCRIPTION:Başlanğıc: 14:00 (Europe/Madrid) · Qadınlar DFB-Pokal\nSta
- dion: Bezirkssportanlage MittePlatz 1 am Audi-Sportpark
+SUMMARY:MAINZ | Qadınlar DFB-Pokal | Mərhələ 1 | ✈️ | FC Ingolstadt
+  04 🇩🇪
+DESCRIPTION:Başlanğıc: 14:00 (Europe/Madrid) · Qadınlar DFB-Pokal
 END:VEVENT
 BEGIN:VEVENT
 UID:dfbf-20260926-fc-ingolstadt-04-frauen-1-fsv-mainz-05-frauen@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T183654Z
 DTSTART:20260926T120000Z
 DTEND:20260926T134500Z
-SUMMARY:FC Ingolstadt 04 Frauen 1-6 1.FSV Mainz 05 Frauen
+SUMMARY:FC Ingolstadt 04 1-6 FSV Mainz 05
 DESCRIPTION:Qadınlar DFB-Pokal
-LOCATION:Bezirkssportanlage MittePlatz 1 am Audi-Sportpark
 END:VEVENT
 BEGIN:VEVENT
-UID:dfbf-20261101-1-fsv-mainz-05-frauen-sv-werder-bremen-frauen-dia@sportca
- l
-DTSTAMP:20261215T012532Z
+UID:dfbf-20261101-1-fsv-mainz-05-frauen-werder-bremen-dia@sportcal
+DTSTAMP:20261216T183654Z
 DTSTART;VALUE=DATE:20261101
 DTEND;VALUE=DATE:20261102
-SUMMARY:MAINZ FRAUEN | Qadınlar DFB-Pokal | 1/8 final | 🏟️ | SV Werde
- r Bremen Frauen 🇩🇪
-DESCRIPTION:Başlanğıc: 14:00 (Europe/Madrid) · Qadınlar DFB-Pokal\nSta
- dion: Mewa Arena
+SUMMARY:MAINZ | Qadınlar DFB-Pokal | 1/8 final | 🏟️ | Werder Bremen 
+ 🇩🇪
+DESCRIPTION:Başlanğıc: 14:00 (Europe/Madrid) · Qadınlar DFB-Pokal
 END:VEVENT
 BEGIN:VEVENT
-UID:dfbf-20261101-1-fsv-mainz-05-frauen-sv-werder-bremen-frauen@sportcal
-DTSTAMP:20261215T012532Z
+UID:dfbf-20261101-1-fsv-mainz-05-frauen-werder-bremen@sportcal
+DTSTAMP:20261216T183654Z
 DTSTART:20261101T130000Z
 DTEND:20261101T144500Z
-SUMMARY:1.FSV Mainz 05 Frauen 0-2 SV Werder Bremen Frauen
+SUMMARY:FSV Mainz 05 0-2 Werder Bremen
 DESCRIPTION:Qadınlar DFB-Pokal
-LOCATION:Mewa Arena
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbf-20261101-1-fsv-mainz-05-frauen-werder-bremen-dia@sportcal
+DTSTAMP:20261216T183654Z
+DTSTART;VALUE=DATE:20261101
+DTEND;VALUE=DATE:20261102
+SUMMARY:MAINZ | Qadınlar DFB-Pokal | 1/8 final | 🏟️ | Werder Bremen 
+ 🇩🇪
+DESCRIPTION:Başlanğıc: 14:00 (Europe/Madrid) · Qadınlar DFB-Pokal
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbf-20261101-1-fsv-mainz-05-frauen-werder-bremen@sportcal
+DTSTAMP:20261216T183654Z
+DTSTART:20261101T130000Z
+DTEND:20261101T144500Z
+SUMMARY:FSV Mainz 05 0-2 Werder Bremen
+DESCRIPTION:Qadınlar DFB-Pokal
 END:VEVENT
 END:VCALENDAR

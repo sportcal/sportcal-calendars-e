@@ -3,26 +3,43 @@ VERSION:2.0
 PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:FC Jesteburg-Bendestorf F · ԴՖԲ-Պոկալ կանանց
+X-WR-CALNAME:FC Jesteburg-Bendestorf · ԴՖԲ-Պոկալ կանանց
 X-WR-CALDESC:Daten von OpenLigaDB (www.openligadb.de)\, lizenziert unter OD
  bL 1.0
 BEGIN:VEVENT
-UID:dfbf-20260815-fc-jesteburg-bendestorf-f-hertha-bsc-f-dia@sportcal
-DTSTAMP:20261215T012532Z
+UID:dfbf-20260815-fc-jesteburg-bendestorf-f-hertha-bsc-dia@sportcal
+DTSTAMP:20261216T183654Z
 DTSTART;VALUE=DATE:20260815
 DTEND;VALUE=DATE:20260816
-SUMMARY:JESTEBURG FRAUEN | ԴՖԲ-Պոկալ կանանց | Փլեյ-օֆֆ
-  | 🏟️ | Hertha BSC F 🇩🇪
+SUMMARY:FC JESTEBURG-BENDESTORF | ԴՖԲ-Պոկալ կանանց | Փլեյ
+ -օֆֆ | 🏟️ | Hertha BSC 🇩🇪
 DESCRIPTION:Սկիզբ: 15:00 (Europe/Madrid) · ԴՖԲ-Պոկալ կանա
- նց\nՄարզադաշտ: Heinz-von-Heiden-Arena
+ նց
 END:VEVENT
 BEGIN:VEVENT
-UID:dfbf-20260815-fc-jesteburg-bendestorf-f-hertha-bsc-f@sportcal
-DTSTAMP:20261215T012532Z
+UID:dfbf-20260815-fc-jesteburg-bendestorf-f-hertha-bsc@sportcal
+DTSTAMP:20261216T183654Z
 DTSTART:20260815T130000Z
 DTEND:20260815T144500Z
-SUMMARY:FC Jesteburg-Bendestorf F 0-5 Hertha BSC F
+SUMMARY:FC Jesteburg-Bendestorf 0-5 Hertha BSC
 DESCRIPTION:ԴՖԲ-Պոկալ կանանց
-LOCATION:Heinz-von-Heiden-Arena
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbf-20260815-fc-jesteburg-bendestorf-f-hertha-bsc-dia@sportcal
+DTSTAMP:20261216T183654Z
+DTSTART;VALUE=DATE:20260815
+DTEND;VALUE=DATE:20260816
+SUMMARY:FC JESTEBURG-BENDESTORF | ԴՖԲ-Պոկալ կանանց | Փլեյ
+ -օֆֆ | 🏟️ | Hertha BSC 🇩🇪
+DESCRIPTION:Սկիզբ: 15:00 (Europe/Madrid) · ԴՖԲ-Պոկալ կանա
+ նց
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbf-20260815-fc-jesteburg-bendestorf-f-hertha-bsc@sportcal
+DTSTAMP:20261216T183654Z
+DTSTART:20260815T130000Z
+DTEND:20260815T144500Z
+SUMMARY:FC Jesteburg-Bendestorf 0-5 Hertha BSC
+DESCRIPTION:ԴՖԲ-Պոկալ կանանց
 END:VEVENT
 END:VCALENDAR
