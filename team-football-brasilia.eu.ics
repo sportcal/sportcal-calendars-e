@@ -3,69 +3,12 @@ VERSION:2.0
 PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Brasília · Totes les competicions
+X-WR-CALNAME:Real Brasília · Totes les competicions
 X-WR-CALDESC:Totes les competicions: Copa do Brasil\, Sudamericana.
 X-SPORTCAL-COMBINED:copadobrasil,sudamericana
 BEGIN:VEVENT
-UID:copadobrasil-20140502-brasilia-sport-dia@sportcal
-DTSTAMP:20261217T075950Z
-DTSTART;VALUE=DATE:20140502
-DTEND;VALUE=DATE:20140503
-SUMMARY:BRASÍLIA | Copa do Brasil | Lehen kanporaketa | 🏟️ | Sport 
- 🇧🇷
-DESCRIPTION:Hasiera: 02:50 (Europe/Madrid) · Copa do Brasil\nEstadioa: Est
- ádio Nacional Mané Garrincha\, Brasília
-END:VEVENT
-BEGIN:VEVENT
-UID:copadobrasil-20140502-brasilia-sport@sportcal
-DTSTAMP:20261217T075950Z
-DTSTART:20140502T005000Z
-DTEND:20140502T023500Z
-SUMMARY:Brasília 1-3 Sport
-DESCRIPTION:Copa do Brasil
-LOCATION:Estádio Nacional Mané Garrincha\, Brasília
-END:VEVENT
-BEGIN:VEVENT
-UID:copadobrasil-20150403-brasilia-nautico@sportcal
-DTSTAMP:20261217T075950Z
-DTSTART:20150402T223000Z
-DTEND:20150403T001500Z
-SUMMARY:Brasília 0-1 Náutico
-DESCRIPTION:Copa do Brasil
-LOCATION:Estádio Elmo Serejo Farias\, Taguatinga
-END:VEVENT
-BEGIN:VEVENT
-UID:copadobrasil-20150403-brasilia-nautico-dia@sportcal
-DTSTAMP:20261217T075950Z
-DTSTART;VALUE=DATE:20150403
-DTEND;VALUE=DATE:20150404
-SUMMARY:BRASÍLIA | Copa do Brasil | Lehen kanporaketa | 🏟️ | Náutico
-  🇧🇷
-DESCRIPTION:Hasiera: 00:30 (Europe/Madrid) · Copa do Brasil\nEstadioa: Est
- ádio Elmo Serejo Farias\, Taguatinga
-END:VEVENT
-BEGIN:VEVENT
-UID:copadobrasil-20150416-nautico-brasilia-dia@sportcal
-DTSTAMP:20261217T075950Z
-DTSTART;VALUE=DATE:20150416
-DTEND;VALUE=DATE:20150417
-SUMMARY:BRASÍLIA | Copa do Brasil | Lehen kanporaketa | ✈️ | Náutico 
- 🇧🇷
-DESCRIPTION:Hasiera: 03:00 (Europe/Madrid) · Copa do Brasil\nEstadioa: Are
- na Pernambuco\, São Lourenço da Mata
-END:VEVENT
-BEGIN:VEVENT
-UID:copadobrasil-20150416-nautico-brasilia@sportcal
-DTSTAMP:20261217T075950Z
-DTSTART:20150416T010000Z
-DTEND:20150416T024500Z
-SUMMARY:Náutico 2-0 Brasília
-DESCRIPTION:Copa do Brasil
-LOCATION:Arena Pernambuco\, São Lourenço da Mata
-END:VEVENT
-BEGIN:VEVENT
 UID:sudamericana-20150819-brasilia-goias-dia@sportcal
-DTSTAMP:20261218T031804Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20150819
 DTEND;VALUE=DATE:20150820
 SUMMARY:BRASÍLIA | Sudamericana | Second stage | 🏟️ | Goiás
@@ -74,7 +17,7 @@ DESCRIPTION:Hasiera: 02:15 (Europe/Madrid) · Copa Sudamericana\nEstadioa:
 END:VEVENT
 BEGIN:VEVENT
 UID:sudamericana-20150819-brasilia-goias@sportcal
-DTSTAMP:20261218T031804Z
+DTSTAMP:20261218T081318Z
 DTSTART:20150819T001500Z
 DTEND:20150819T020000Z
 SUMMARY:Brasília 0-0 Goiás
@@ -83,7 +26,7 @@ LOCATION:Estádio Bezerrão\, Gama
 END:VEVENT
 BEGIN:VEVENT
 UID:sudamericana-20150826-goias-brasilia-dia@sportcal
-DTSTAMP:20261218T031804Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20150826
 DTEND;VALUE=DATE:20150827
 SUMMARY:BRASÍLIA | Sudamericana | Second stage | ✈️ | Goiás
@@ -92,7 +35,7 @@ DESCRIPTION:Hasiera: 02:15 (Europe/Madrid) · Copa Sudamericana\nEstadioa:
 END:VEVENT
 BEGIN:VEVENT
 UID:sudamericana-20150826-goias-brasilia@sportcal
-DTSTAMP:20261218T031804Z
+DTSTAMP:20261218T081318Z
 DTSTART:20150826T001500Z
 DTEND:20150826T020000Z
 SUMMARY:Goiás 0-2 Brasília
@@ -101,7 +44,7 @@ LOCATION:Estádio Serra Dourada\, Goiânia
 END:VEVENT
 BEGIN:VEVENT
 UID:sudamericana-20150924-athletico-paranaense-brasilia-dia@sportcal
-DTSTAMP:20261218T031804Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20150924
 DTEND;VALUE=DATE:20150925
 SUMMARY:BRASÍLIA | Sudamericana | Final-zortzirenak | ✈️ | Athletico P
@@ -111,7 +54,7 @@ DESCRIPTION:Hasiera: 03:00 (Europe/Madrid) · Copa Sudamericana\nEstadioa:
 END:VEVENT
 BEGIN:VEVENT
 UID:sudamericana-20150924-athletico-paranaense-brasilia@sportcal
-DTSTAMP:20261218T031804Z
+DTSTAMP:20261218T081318Z
 DTSTART:20150924T010000Z
 DTEND:20150924T024500Z
 SUMMARY:Athletico Paranaense 1-0 Brasília
@@ -120,7 +63,7 @@ LOCATION:Arena da Baixada\, Curitiba
 END:VEVENT
 BEGIN:VEVENT
 UID:sudamericana-20151001-brasilia-athletico-paranaense-dia@sportcal
-DTSTAMP:20261218T031804Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20151001
 DTEND;VALUE=DATE:20151002
 SUMMARY:BRASÍLIA | Sudamericana | Final-zortzirenak | 🏟️ | Athletico 
@@ -130,7 +73,7 @@ DESCRIPTION:Hasiera: 03:00 (Europe/Madrid) · Copa Sudamericana\nEstadioa:
 END:VEVENT
 BEGIN:VEVENT
 UID:sudamericana-20151001-brasilia-athletico-paranaense@sportcal
-DTSTAMP:20261218T031804Z
+DTSTAMP:20261218T081318Z
 DTSTART:20151001T010000Z
 DTEND:20151001T024500Z
 SUMMARY:Brasília 0-0 Athletico Paranaense
@@ -138,21 +81,22 @@ DESCRIPTION:Copa Sudamericana
 LOCATION:Estádio Nacional Mané Garrincha\, Brasília
 END:VEVENT
 BEGIN:VEVENT
-UID:copadobrasil-20160419-brasilia-bragantino-dia@sportcal
-DTSTAMP:20261217T075950Z
-DTSTART;VALUE=DATE:20160419
-DTEND;VALUE=DATE:20160420
-SUMMARY:BRASÍLIA | Copa do Brasil | Lehen kanporaketa | 🏟️ | Braganti
- no 🇧🇷
-DESCRIPTION:Copa do Brasil\nEstadioa: Bezerrão\, Gama
+UID:copadobrasil-20210311-real-brasilia-america-de-natal-dia@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART;VALUE=DATE:20210311
+DTEND;VALUE=DATE:20210312
+SUMMARY:REAL BRASÍLIA | Copa do Brasil | Matches | 🏟️ | América de N
+ atal 🇧🇷
+DESCRIPTION:Hasiera: 19:30 (Europe/Madrid) · Copa do Brasil\nEstadioa: Est
+ ádio Zequinha Roriz\, Luziânia
 END:VEVENT
 BEGIN:VEVENT
-UID:copadobrasil-20160419-brasilia-bragantino@sportcal
-DTSTAMP:20261217T075950Z
-DTSTART;VALUE=DATE:20160419
-DTEND;VALUE=DATE:20160420
-SUMMARY:Brasília 0-2 Bragantino
+UID:copadobrasil-20210311-real-brasilia-america-de-natal@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART:20210311T183000Z
+DTEND:20210311T201500Z
+SUMMARY:Real Brasília 0-2 América de Natal
 DESCRIPTION:Copa do Brasil
-LOCATION:Bezerrão\, Gama
+LOCATION:Estádio Zequinha Roriz\, Luziânia
 END:VEVENT
 END:VCALENDAR
