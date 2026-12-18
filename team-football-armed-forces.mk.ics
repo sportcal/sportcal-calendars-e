@@ -1,0 +1,85 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Armed Forces · Totes les competicions
+X-WR-CALDESC:Totes les competicions: CAF CC\, CAF CL.
+X-SPORTCAL-COMBINED:cafcc,cafcl
+BEGIN:VEVENT
+UID:cafcl-20180210-zanaco-armed-forces-dia@sportcal
+DTSTAMP:20261218T022655Z
+DTSTART;VALUE=DATE:20180210
+DTEND;VALUE=DATE:20180211
+SUMMARY:ARMED FORCES | CAF CL | Прелиминарно коло | ✈️ 
+ | Zanaco
+DESCRIPTION:Почеток: 14:00 (Europe/Madrid) · CAF Champions League\n
+ Стадион: Nkoloma Stadium\, Lusaka
+END:VEVENT
+BEGIN:VEVENT
+UID:cafcl-20180210-zanaco-armed-forces@sportcal
+DTSTAMP:20261218T022655Z
+DTSTART:20180210T130000Z
+DTEND:20180210T144500Z
+SUMMARY:Zanaco 3-0 Armed Forces
+DESCRIPTION:CAF Champions League
+LOCATION:Nkoloma Stadium\, Lusaka
+END:VEVENT
+BEGIN:VEVENT
+UID:cafcl-20180224-armed-forces-zanaco-dia@sportcal
+DTSTAMP:20261218T022655Z
+DTSTART;VALUE=DATE:20180224
+DTEND;VALUE=DATE:20180225
+SUMMARY:ARMED FORCES | CAF CL | Прелиминарно коло | 🏟️
+  | Zanaco
+DESCRIPTION:Почеток: 17:30 (Europe/Madrid) · CAF Champions League\n
+ Стадион: Independence Stadium\, Bakau
+END:VEVENT
+BEGIN:VEVENT
+UID:cafcl-20180224-armed-forces-zanaco@sportcal
+DTSTAMP:20261218T022655Z
+DTSTART:20180224T163000Z
+DTEND:20180224T181500Z
+SUMMARY:Armed Forces 1-3 Zanaco
+DESCRIPTION:CAF Champions League
+LOCATION:Independence Stadium\, Bakau
+END:VEVENT
+BEGIN:VEVENT
+UID:cafcc-20181127-fc-san-pedro-armed-forces-dia@sportcal
+DTSTAMP:20261218T022813Z
+DTSTART;VALUE=DATE:20181127
+DTEND;VALUE=DATE:20181128
+SUMMARY:ARMED FORCES | CAF CC | Прелиминарно коло | ✈️ 
+ | FC San Pédro
+DESCRIPTION:Почеток: 17:00 (Europe/Madrid) · CAF Confederation Cup\
+ nСтадион: Stade Robert Champroux\, Abidjan
+END:VEVENT
+BEGIN:VEVENT
+UID:cafcc-20181127-fc-san-pedro-armed-forces@sportcal
+DTSTAMP:20261218T022813Z
+DTSTART:20181127T160000Z
+DTEND:20181127T174500Z
+SUMMARY:FC San Pédro 1-1 Armed Forces
+DESCRIPTION:CAF Confederation Cup
+LOCATION:Stade Robert Champroux\, Abidjan
+END:VEVENT
+BEGIN:VEVENT
+UID:cafcc-20181204-armed-forces-fc-san-pedro-dia@sportcal
+DTSTAMP:20261218T022813Z
+DTSTART;VALUE=DATE:20181204
+DTEND;VALUE=DATE:20181205
+SUMMARY:ARMED FORCES | CAF CC | Прелиминарно коло | 🏟️
+  | FC San Pédro
+DESCRIPTION:Почеток: 17:00 (Europe/Madrid) · CAF Confederation Cup\
+ nСтадион: Independence Stadium\, Bakau
+END:VEVENT
+BEGIN:VEVENT
+UID:cafcc-20181204-armed-forces-fc-san-pedro@sportcal
+DTSTAMP:20261218T022813Z
+DTSTART:20181204T160000Z
+DTEND:20181204T174500Z
+SUMMARY:Armed Forces 0-1 FC San Pédro
+DESCRIPTION:CAF Confederation Cup
+LOCATION:Independence Stadium\, Bakau
+END:VEVENT
+END:VCALENDAR

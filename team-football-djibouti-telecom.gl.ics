@@ -1,0 +1,65 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Djibouti Telecom · Totes les competicions
+X-WR-CALDESC:Totes les competicions: CAF CC\, CAF CL.
+X-SPORTCAL-COMBINED:cafcc,cafcl
+BEGIN:VEVENT
+UID:cafcc-20220910-djibouti-telecom-kigali-dia@sportcal
+DTSTAMP:20261218T022813Z
+DTSTART;VALUE=DATE:20220910
+DTEND;VALUE=DATE:20220911
+SUMMARY:DJIBOUTI TELECOM | CAF CC | Primeira rolda | 🏟️ | Kigali
+DESCRIPTION:Inicio: 18:00 (Europe/Madrid) · CAF Confederation Cup\nEstadio
+ : El Hadj Hassan Gouled Aptidon Stadium\, Djibouti City
+END:VEVENT
+BEGIN:VEVENT
+UID:cafcc-20220910-djibouti-telecom-kigali@sportcal
+DTSTAMP:20261218T022813Z
+DTSTART:20220910T160000Z
+DTEND:20220910T174500Z
+SUMMARY:Djibouti Telecom 0-0 Kigali
+DESCRIPTION:CAF Confederation Cup
+LOCATION:El Hadj Hassan Gouled Aptidon Stadium\, Djibouti City
+END:VEVENT
+BEGIN:VEVENT
+UID:cafcl-20230820-djibouti-telecom-young-africans-dia@sportcal
+DTSTAMP:20261218T022655Z
+DTSTART;VALUE=DATE:20230820
+DTEND;VALUE=DATE:20230821
+SUMMARY:DJIBOUTI TELECOM | CAF CL | Primeira rolda | 🏟️ | Young Africa
+ ns
+DESCRIPTION:Inicio: 16:00 (Europe/Madrid) · CAF Champions League\nEstadio:
+  Azam Complex Stadium\, Dar es Salaam (Tanzania)
+END:VEVENT
+BEGIN:VEVENT
+UID:cafcl-20230820-djibouti-telecom-young-africans@sportcal
+DTSTAMP:20261218T022655Z
+DTSTART:20230820T140000Z
+DTEND:20230820T154500Z
+SUMMARY:Djibouti Telecom 0-2 Young Africans
+DESCRIPTION:CAF Champions League
+LOCATION:Azam Complex Stadium\, Dar es Salaam (Tanzania)
+END:VEVENT
+BEGIN:VEVENT
+UID:cafcl-20230826-young-africans-djibouti-telecom-dia@sportcal
+DTSTAMP:20261218T022655Z
+DTSTART;VALUE=DATE:20230826
+DTEND;VALUE=DATE:20230827
+SUMMARY:DJIBOUTI TELECOM | CAF CL | Primeira rolda | ✈️ | Young African
+ s
+DESCRIPTION:Inicio: 16:00 (Europe/Madrid) · CAF Champions League\nEstadio:
+  Azam Complex Stadium\, Dar es Salaam
+END:VEVENT
+BEGIN:VEVENT
+UID:cafcl-20230826-young-africans-djibouti-telecom@sportcal
+DTSTAMP:20261218T022655Z
+DTSTART:20230826T140000Z
+DTEND:20230826T154500Z
+SUMMARY:Young Africans 5-1 Djibouti Telecom
+DESCRIPTION:CAF Champions League
+LOCATION:Azam Complex Stadium\, Dar es Salaam
+END:VEVENT
+END:VCALENDAR

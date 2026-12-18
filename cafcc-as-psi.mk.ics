@@ -1,0 +1,45 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:AS PSI · CAF CC
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:cafcc-20260904-as-psi-co-korhogo-dia@sportcal
+DTSTAMP:20261218T022813Z
+DTSTART;VALUE=DATE:20260904
+DTEND;VALUE=DATE:20260905
+SUMMARY:AS PSI | CAF CC | Прво коло | 🏟️ | CO Korhogo
+DESCRIPTION:Почеток: 16:30 (Europe/Madrid) · CAF Confederation Cup\
+ nСтадион: Idriss Déby Itno Stadium\, N'Djamena
+END:VEVENT
+BEGIN:VEVENT
+UID:cafcc-20260904-as-psi-co-korhogo@sportcal
+DTSTAMP:20261218T022813Z
+DTSTART:20260904T143000Z
+DTEND:20260904T161500Z
+SUMMARY:AS PSI 2-2 CO Korhogo
+DESCRIPTION:CAF Confederation Cup
+LOCATION:Idriss Déby Itno Stadium\, N'Djamena
+END:VEVENT
+BEGIN:VEVENT
+UID:cafcc-20260913-co-korhogo-as-psi-dia@sportcal
+DTSTAMP:20261218T022813Z
+DTSTART;VALUE=DATE:20260913
+DTEND;VALUE=DATE:20260914
+SUMMARY:AS PSI | CAF CC | Прво коло | ✈️ | CO Korhogo
+DESCRIPTION:Почеток: 18:00 (Europe/Madrid) · CAF Confederation Cup\
+ nСтадион: Amadou Gon Coulibaly Stadium\, Korhogo
+END:VEVENT
+BEGIN:VEVENT
+UID:cafcc-20260913-co-korhogo-as-psi@sportcal
+DTSTAMP:20261218T022813Z
+DTSTART:20260913T160000Z
+DTEND:20260913T174500Z
+SUMMARY:CO Korhogo 2-0 AS PSI
+DESCRIPTION:CAF Confederation Cup
+LOCATION:Amadou Gon Coulibaly Stadium\, Korhogo
+END:VEVENT
+END:VCALENDAR

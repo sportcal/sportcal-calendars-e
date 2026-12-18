@@ -1,0 +1,45 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:AS PSI · CAF CL
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:cafcl-20240818-as-psi-us-monastir-dia@sportcal
+DTSTAMP:20261218T022655Z
+DTSTART;VALUE=DATE:20240818
+DTEND;VALUE=DATE:20240819
+SUMMARY:AS PSI | CAF CL | Прво коло | 🏟️ | US Monastir
+DESCRIPTION:Почеток: 16:00 (Europe/Madrid) · CAF Champions League\n
+ Стадион: Ahmadou Ahidjo Stadium\, Yaoundé (Cameroon)
+END:VEVENT
+BEGIN:VEVENT
+UID:cafcl-20240818-as-psi-us-monastir@sportcal
+DTSTAMP:20261218T022655Z
+DTSTART:20240818T140000Z
+DTEND:20240818T154500Z
+SUMMARY:AS PSI 0-1 US Monastir
+DESCRIPTION:CAF Champions League
+LOCATION:Ahmadou Ahidjo Stadium\, Yaoundé (Cameroon)
+END:VEVENT
+BEGIN:VEVENT
+UID:cafcl-20240825-us-monastir-as-psi-dia@sportcal
+DTSTAMP:20261218T022655Z
+DTSTART;VALUE=DATE:20240825
+DTEND;VALUE=DATE:20240826
+SUMMARY:AS PSI | CAF CL | Прво коло | ✈️ | US Monastir
+DESCRIPTION:Почеток: 18:00 (Europe/Madrid) · CAF Champions League\n
+ Стадион: Hammadi Agrebi Stadium\, Tunis
+END:VEVENT
+BEGIN:VEVENT
+UID:cafcl-20240825-us-monastir-as-psi@sportcal
+DTSTAMP:20261218T022655Z
+DTSTART:20240825T160000Z
+DTEND:20240825T174500Z
+SUMMARY:US Monastir 2-0 AS PSI
+DESCRIPTION:CAF Champions League
+LOCATION:Hammadi Agrebi Stadium\, Tunis
+END:VEVENT
+END:VCALENDAR

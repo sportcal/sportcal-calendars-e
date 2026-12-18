@@ -1,0 +1,63 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:UNAM · Totes les competicions
+X-WR-CALDESC:Totes les competicions: CAF CC\, Gamper.
+X-SPORTCAL-COMBINED:cafcc,gamper
+BEGIN:VEVENT
+UID:gamper-20220807-fc-barcelona-unam-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20220807
+DTEND;VALUE=DATE:20220808
+SUMMARY:UNAM | Gamper | Final | ✈️ | FC Barcelona 🇪🇸
+DESCRIPTION:Inicio: 20:00 (Europe/Madrid) · Trofeu Joan Gamper\nEstadio: C
+ amp Nou\, Barcelona\, Spain
+END:VEVENT
+BEGIN:VEVENT
+UID:gamper-20220807-fc-barcelona-unam@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20220807T180000Z
+DTEND:20220807T194500Z
+SUMMARY:FC Barcelona 6-0 UNAM
+DESCRIPTION:Trofeu Joan Gamper
+LOCATION:Camp Nou\, Barcelona\, Spain
+END:VEVENT
+BEGIN:VEVENT
+UID:cafcc-20260905-unam-kabuscorp-dia@sportcal
+DTSTAMP:20261218T022813Z
+DTSTART;VALUE=DATE:20260905
+DTEND;VALUE=DATE:20260906
+SUMMARY:UNAM | CAF CC | Primeira rolda | 🏟️ | Kabuscorp
+DESCRIPTION:Inicio: 18:00 (Europe/Madrid) · CAF Confederation Cup\nEstadio
+ : 11 November Stadium\, Luanda (Angola)
+END:VEVENT
+BEGIN:VEVENT
+UID:cafcc-20260905-unam-kabuscorp@sportcal
+DTSTAMP:20261218T022813Z
+DTSTART:20260905T160000Z
+DTEND:20260905T174500Z
+SUMMARY:UNAM 0-2 Kabuscorp
+DESCRIPTION:CAF Confederation Cup
+LOCATION:11 November Stadium\, Luanda (Angola)
+END:VEVENT
+BEGIN:VEVENT
+UID:cafcc-20260913-kabuscorp-unam-dia@sportcal
+DTSTAMP:20261218T022813Z
+DTSTART;VALUE=DATE:20260913
+DTEND;VALUE=DATE:20260914
+SUMMARY:UNAM | CAF CC | Primeira rolda | ✈️ | Kabuscorp
+DESCRIPTION:Inicio: 18:00 (Europe/Madrid) · CAF Confederation Cup\nEstadio
+ : 11 November Stadium\, Luanda
+END:VEVENT
+BEGIN:VEVENT
+UID:cafcc-20260913-kabuscorp-unam@sportcal
+DTSTAMP:20261218T022813Z
+DTSTART:20260913T160000Z
+DTEND:20260913T174500Z
+SUMMARY:Kabuscorp 3-1 UNAM
+DESCRIPTION:CAF Confederation Cup
+LOCATION:11 November Stadium\, Luanda
+END:VEVENT
+END:VCALENDAR

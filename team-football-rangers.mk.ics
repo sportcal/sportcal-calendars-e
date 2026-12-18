@@ -4,11 +4,11 @@ PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Rangers · Totes les competicions
-X-WR-CALDESC:Totes les competicions: Champions\, Cup Winners' Cup\, Europa 
- League\, Fairs Cup\, Finnish Cup\, Championship\, League One\, League Cup\
- , Premiership\, Scottish Cup.
-X-SPORTCAL-COMBINED:champions,cupwinnerscup,europa,fairscup,finnishcup,scot
- champ,scotleague1,scotleaguecup,scotprem,scottishcup
+X-WR-CALDESC:Totes les competicions: CAF CL\, Champions\, Cup Winners' Cup\
+ , Europa League\, Fairs Cup\, Finnish Cup\, Championship\, League One\, Le
+ ague Cup\, Premiership\, Scottish Cup.
+X-SPORTCAL-COMBINED:cafcl,champions,cupwinnerscup,europa,fairscup,finnishcu
+ p,scotchamp,scotleague1,scotleaguecup,scotprem,scottishcup
 BEGIN:VEVENT
 UID:champions-19561024-rangers-ogc-nice-dia@sportcal
 DTSTAMP:20261217T075950Z
@@ -12871,6 +12871,24 @@ DESCRIPTION:Шкотски Премиершип
 LOCATION:Ibrox Stadium\, Glasgow
 END:VEVENT
 BEGIN:VEVENT
+UID:cafcl-20260906-rangers-sobemap-dia@sportcal
+DTSTAMP:20261218T022655Z
+DTSTART;VALUE=DATE:20260906
+DTEND;VALUE=DATE:20260907
+SUMMARY:RANGERS | CAF CL | Прво коло | 🏟️ | Sobemap
+DESCRIPTION:Почеток: 17:00 (Europe/Madrid) · CAF Champions League\n
+ Стадион: MKO Abiola Stadium\, Abeokuta
+END:VEVENT
+BEGIN:VEVENT
+UID:cafcl-20260906-rangers-sobemap@sportcal
+DTSTAMP:20261218T022655Z
+DTSTART:20260906T150000Z
+DTEND:20260906T164500Z
+SUMMARY:Rangers 1-1 Sobemap
+DESCRIPTION:CAF Champions League
+LOCATION:MKO Abiola Stadium\, Abeokuta
+END:VEVENT
+BEGIN:VEVENT
 UID:scotprem-20260909-rangers-st-mirren-dia@sportcal
 DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260909
@@ -12887,6 +12905,24 @@ DTEND:20260909T203000Z
 SUMMARY:Rangers 1-0 St Mirren
 DESCRIPTION:Шкотски Премиершип
 LOCATION:Ibrox Stadium\, Glasgow
+END:VEVENT
+BEGIN:VEVENT
+UID:cafcl-20260911-sobemap-rangers-dia@sportcal
+DTSTAMP:20261218T022655Z
+DTSTART;VALUE=DATE:20260911
+DTEND;VALUE=DATE:20260912
+SUMMARY:RANGERS | CAF CL | Прво коло | ✈️ | Sobemap
+DESCRIPTION:Почеток: 16:00 (Europe/Madrid) · CAF Champions League\n
+ Стадион: Kégué Stadium\, Lomé (Togo)
+END:VEVENT
+BEGIN:VEVENT
+UID:cafcl-20260911-sobemap-rangers@sportcal
+DTSTAMP:20261218T022655Z
+DTSTART:20260911T140000Z
+DTEND:20260911T154500Z
+SUMMARY:Sobemap 1-1 Rangers
+DESCRIPTION:CAF Champions League
+LOCATION:Kégué Stadium\, Lomé (Togo)
 END:VEVENT
 BEGIN:VEVENT
 UID:scotleaguecup-20260913-rangers-celtic-dia@sportcal
@@ -12961,6 +12997,42 @@ DTEND:20261017T204500Z
 SUMMARY:Dundee 2-2 Rangers
 DESCRIPTION:Шкотски Премиершип
 LOCATION:Tannadice Park
+END:VEVENT
+BEGIN:VEVENT
+UID:cafcl-20261018-rangers-mc-alger-dia@sportcal
+DTSTAMP:20261218T022655Z
+DTSTART;VALUE=DATE:20261018
+DTEND;VALUE=DATE:20261019
+SUMMARY:RANGERS | CAF CL | Второ коло | 🏟️ | MC Alger
+DESCRIPTION:Почеток: 15:00 (Europe/Madrid) · CAF Champions League\n
+ Стадион: MKO Abiola Stadium\, Abeokuta
+END:VEVENT
+BEGIN:VEVENT
+UID:cafcl-20261018-rangers-mc-alger@sportcal
+DTSTAMP:20261218T022655Z
+DTSTART:20261018T130000Z
+DTEND:20261018T144500Z
+SUMMARY:Rangers 2-0 MC Alger
+DESCRIPTION:CAF Champions League
+LOCATION:MKO Abiola Stadium\, Abeokuta
+END:VEVENT
+BEGIN:VEVENT
+UID:cafcl-20261023-mc-alger-rangers-dia@sportcal
+DTSTAMP:20261218T022655Z
+DTSTART;VALUE=DATE:20261023
+DTEND;VALUE=DATE:20261024
+SUMMARY:RANGERS | CAF CL | Второ коло | ✈️ | MC Alger
+DESCRIPTION:Почеток: 21:00 (Europe/Madrid) · CAF Champions League\n
+ Стадион: Ali La Pointe Stadium\, Algiers
+END:VEVENT
+BEGIN:VEVENT
+UID:cafcl-20261023-mc-alger-rangers@sportcal
+DTSTAMP:20261218T022655Z
+DTSTART:20261023T190000Z
+DTEND:20261023T204500Z
+SUMMARY:MC Alger 3-0 Rangers
+DESCRIPTION:CAF Champions League
+LOCATION:Ali La Pointe Stadium\, Algiers
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20261024-rangers-st-johnstone-dia@sportcal

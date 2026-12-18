@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:KMC · CAF CC
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:cafcc-20190810-as-kigali-kmc-dia@sportcal
+DTSTAMP:20261218T022813Z
+DTSTART;VALUE=DATE:20190810
+DTEND;VALUE=DATE:20190811
+SUMMARY:KMC | CAF CC | Прелиминарно коло | ✈️ | AS Kiga
+ li
+DESCRIPTION:Почеток: 15:00 (Europe/Madrid) · CAF Confederation Cup\
+ nСтадион: Amahoro Stadium\, Kigali
+END:VEVENT
+BEGIN:VEVENT
+UID:cafcc-20190810-as-kigali-kmc@sportcal
+DTSTAMP:20261218T022813Z
+DTSTART:20190810T130000Z
+DTEND:20190810T144500Z
+SUMMARY:AS Kigali 0-0 KMC
+DESCRIPTION:CAF Confederation Cup
+LOCATION:Amahoro Stadium\, Kigali
+END:VEVENT
+BEGIN:VEVENT
+UID:cafcc-20190823-kmc-as-kigali-dia@sportcal
+DTSTAMP:20261218T022813Z
+DTSTART;VALUE=DATE:20190823
+DTEND;VALUE=DATE:20190824
+SUMMARY:KMC | CAF CC | Прелиминарно коло | 🏟️ | AS Kig
+ ali
+DESCRIPTION:Почеток: 13:00 (Europe/Madrid) · CAF Confederation Cup\
+ nСтадион: National Stadium\, Dar es Salaam
+END:VEVENT
+BEGIN:VEVENT
+UID:cafcc-20190823-kmc-as-kigali@sportcal
+DTSTAMP:20261218T022813Z
+DTSTART:20190823T110000Z
+DTEND:20190823T124500Z
+SUMMARY:KMC 1-2 AS Kigali
+DESCRIPTION:CAF Confederation Cup
+LOCATION:National Stadium\, Dar es Salaam
+END:VEVENT
+END:VCALENDAR

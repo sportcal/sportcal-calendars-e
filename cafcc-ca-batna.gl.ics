@@ -1,0 +1,45 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:CA Batna · CAF CC
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:cafcc-20110128-ca-batna-al-nasr-dia@sportcal
+DTSTAMP:20261218T022813Z
+DTSTART;VALUE=DATE:20110128
+DTEND;VALUE=DATE:20110129
+SUMMARY:CA BATNA | CAF CC | Rolda previa | 🏟️ | Al-Nasr
+DESCRIPTION:Inicio: 17:00 (Europe/Madrid) · CAF Confederation Cup\nEstadio
+ : Seffouhi Stadium\, Batna
+END:VEVENT
+BEGIN:VEVENT
+UID:cafcc-20110128-ca-batna-al-nasr@sportcal
+DTSTAMP:20261218T022813Z
+DTSTART:20110128T160000Z
+DTEND:20110128T174500Z
+SUMMARY:CA Batna 2-2 Al-Nasr
+DESCRIPTION:CAF Confederation Cup
+LOCATION:Seffouhi Stadium\, Batna
+END:VEVENT
+BEGIN:VEVENT
+UID:cafcc-20110211-al-nasr-ca-batna-dia@sportcal
+DTSTAMP:20261218T022813Z
+DTSTART;VALUE=DATE:20110211
+DTEND;VALUE=DATE:20110212
+SUMMARY:CA BATNA | CAF CC | Rolda previa | ✈️ | Al-Nasr
+DESCRIPTION:Inicio: 19:00 (Europe/Madrid) · CAF Confederation Cup\nEstadio
+ : Martyrs of February Stadium\, Benghazi
+END:VEVENT
+BEGIN:VEVENT
+UID:cafcc-20110211-al-nasr-ca-batna@sportcal
+DTSTAMP:20261218T022813Z
+DTSTART:20110211T180000Z
+DTEND:20110211T194500Z
+SUMMARY:Al-Nasr 2-2 CA Batna
+DESCRIPTION:CAF Confederation Cup
+LOCATION:Martyrs of February Stadium\, Benghazi
+END:VEVENT
+END:VCALENDAR

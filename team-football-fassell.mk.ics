@@ -1,0 +1,83 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Fassell · Totes les competicions
+X-WR-CALDESC:Totes les competicions: CAF CC\, CAF CL.
+X-SPORTCAL-COMBINED:cafcc,cafcl
+BEGIN:VEVENT
+UID:cafcc-20150215-horoya-fassell-dia@sportcal
+DTSTAMP:20261218T022813Z
+DTSTART;VALUE=DATE:20150215
+DTEND;VALUE=DATE:20150216
+SUMMARY:FASSELL | CAF CC | Прелиминарно коло | ✈️ | Hor
+ oya
+DESCRIPTION:CAF Confederation Cup\nСтадион: Stade du 26 Mars\, Bamak
+ o (Mali)
+END:VEVENT
+BEGIN:VEVENT
+UID:cafcc-20150215-horoya-fassell@sportcal
+DTSTAMP:20261218T022813Z
+DTSTART;VALUE=DATE:20150215
+DTEND;VALUE=DATE:20150216
+SUMMARY:Horoya 1-0 Fassell
+DESCRIPTION:CAF Confederation Cup
+LOCATION:Stade du 26 Mars\, Bamako (Mali)
+END:VEVENT
+BEGIN:VEVENT
+UID:cafcc-20150222-fassell-horoya-dia@sportcal
+DTSTAMP:20261218T022813Z
+DTSTART;VALUE=DATE:20150222
+DTEND;VALUE=DATE:20150223
+SUMMARY:FASSELL | CAF CC | Прелиминарно коло | 🏟️ | Ho
+ roya
+DESCRIPTION:CAF Confederation Cup\nСтадион: Stade du 26 Mars\, Bamak
+ o (Mali)
+END:VEVENT
+BEGIN:VEVENT
+UID:cafcc-20150222-fassell-horoya@sportcal
+DTSTAMP:20261218T022813Z
+DTSTART;VALUE=DATE:20150222
+DTEND;VALUE=DATE:20150223
+SUMMARY:Fassell 3-3 Horoya
+DESCRIPTION:CAF Confederation Cup
+LOCATION:Stade du 26 Mars\, Bamako (Mali)
+END:VEVENT
+BEGIN:VEVENT
+UID:cafcl-20250920-fassell-mc-alger-dia@sportcal
+DTSTAMP:20261218T022655Z
+DTSTART;VALUE=DATE:20250920
+DTEND;VALUE=DATE:20250921
+SUMMARY:FASSELL | CAF CL | Прво коло | 🏟️ | MC Alger
+DESCRIPTION:Почеток: 18:00 (Europe/Madrid) · CAF Champions League\n
+ Стадион: Samuel Kanyon Doe Sports Complex\, Monrovia
+END:VEVENT
+BEGIN:VEVENT
+UID:cafcl-20250920-fassell-mc-alger@sportcal
+DTSTAMP:20261218T022655Z
+DTSTART:20250920T160000Z
+DTEND:20250920T174500Z
+SUMMARY:Fassell 0-0 MC Alger
+DESCRIPTION:CAF Champions League
+LOCATION:Samuel Kanyon Doe Sports Complex\, Monrovia
+END:VEVENT
+BEGIN:VEVENT
+UID:cafcl-20250927-mc-alger-fassell-dia@sportcal
+DTSTAMP:20261218T022655Z
+DTSTART;VALUE=DATE:20250927
+DTEND;VALUE=DATE:20250928
+SUMMARY:FASSELL | CAF CL | Прво коло | ✈️ | MC Alger
+DESCRIPTION:Почеток: 21:00 (Europe/Madrid) · CAF Champions League\n
+ Стадион: Ali La Pointe Stadium\, Algiers
+END:VEVENT
+BEGIN:VEVENT
+UID:cafcl-20250927-mc-alger-fassell@sportcal
+DTSTAMP:20261218T022655Z
+DTSTART:20250927T190000Z
+DTEND:20250927T204500Z
+SUMMARY:MC Alger 3-0 Fassell
+DESCRIPTION:CAF Champions League
+LOCATION:Ali La Pointe Stadium\, Algiers
+END:VEVENT
+END:VCALENDAR

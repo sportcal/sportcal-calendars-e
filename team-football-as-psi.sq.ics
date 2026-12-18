@@ -1,0 +1,81 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:AS PSI · Totes les competicions
+X-WR-CALDESC:Totes les competicions: CAF CC\, CAF CL.
+X-SPORTCAL-COMBINED:cafcc,cafcl
+BEGIN:VEVENT
+UID:cafcl-20240818-as-psi-us-monastir-dia@sportcal
+DTSTAMP:20261218T022655Z
+DTSTART;VALUE=DATE:20240818
+DTEND;VALUE=DATE:20240819
+SUMMARY:AS PSI | CAF CL | Raundi i parë | 🏟️ | US Monastir
+DESCRIPTION:Fillimi: 16:00 (Europe/Madrid) · CAF Champions League\nStadium
+ i: Ahmadou Ahidjo Stadium\, Yaoundé (Cameroon)
+END:VEVENT
+BEGIN:VEVENT
+UID:cafcl-20240818-as-psi-us-monastir@sportcal
+DTSTAMP:20261218T022655Z
+DTSTART:20240818T140000Z
+DTEND:20240818T154500Z
+SUMMARY:AS PSI 0-1 US Monastir
+DESCRIPTION:CAF Champions League
+LOCATION:Ahmadou Ahidjo Stadium\, Yaoundé (Cameroon)
+END:VEVENT
+BEGIN:VEVENT
+UID:cafcl-20240825-us-monastir-as-psi-dia@sportcal
+DTSTAMP:20261218T022655Z
+DTSTART;VALUE=DATE:20240825
+DTEND;VALUE=DATE:20240826
+SUMMARY:AS PSI | CAF CL | Raundi i parë | ✈️ | US Monastir
+DESCRIPTION:Fillimi: 18:00 (Europe/Madrid) · CAF Champions League\nStadium
+ i: Hammadi Agrebi Stadium\, Tunis
+END:VEVENT
+BEGIN:VEVENT
+UID:cafcl-20240825-us-monastir-as-psi@sportcal
+DTSTAMP:20261218T022655Z
+DTSTART:20240825T160000Z
+DTEND:20240825T174500Z
+SUMMARY:US Monastir 2-0 AS PSI
+DESCRIPTION:CAF Champions League
+LOCATION:Hammadi Agrebi Stadium\, Tunis
+END:VEVENT
+BEGIN:VEVENT
+UID:cafcc-20260904-as-psi-co-korhogo-dia@sportcal
+DTSTAMP:20261218T022813Z
+DTSTART;VALUE=DATE:20260904
+DTEND;VALUE=DATE:20260905
+SUMMARY:AS PSI | CAF CC | Raundi i parë | 🏟️ | CO Korhogo
+DESCRIPTION:Fillimi: 16:30 (Europe/Madrid) · CAF Confederation Cup\nStadiu
+ mi: Idriss Déby Itno Stadium\, N'Djamena
+END:VEVENT
+BEGIN:VEVENT
+UID:cafcc-20260904-as-psi-co-korhogo@sportcal
+DTSTAMP:20261218T022813Z
+DTSTART:20260904T143000Z
+DTEND:20260904T161500Z
+SUMMARY:AS PSI 2-2 CO Korhogo
+DESCRIPTION:CAF Confederation Cup
+LOCATION:Idriss Déby Itno Stadium\, N'Djamena
+END:VEVENT
+BEGIN:VEVENT
+UID:cafcc-20260913-co-korhogo-as-psi-dia@sportcal
+DTSTAMP:20261218T022813Z
+DTSTART;VALUE=DATE:20260913
+DTEND;VALUE=DATE:20260914
+SUMMARY:AS PSI | CAF CC | Raundi i parë | ✈️ | CO Korhogo
+DESCRIPTION:Fillimi: 18:00 (Europe/Madrid) · CAF Confederation Cup\nStadiu
+ mi: Amadou Gon Coulibaly Stadium\, Korhogo
+END:VEVENT
+BEGIN:VEVENT
+UID:cafcc-20260913-co-korhogo-as-psi@sportcal
+DTSTAMP:20261218T022813Z
+DTSTART:20260913T160000Z
+DTEND:20260913T174500Z
+SUMMARY:CO Korhogo 2-0 AS PSI
+DESCRIPTION:CAF Confederation Cup
+LOCATION:Amadou Gon Coulibaly Stadium\, Korhogo
+END:VEVENT
+END:VCALENDAR
