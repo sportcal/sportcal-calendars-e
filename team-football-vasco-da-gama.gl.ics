@@ -5,9 +5,9 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Vasco da Gama · Totes les competicions
 X-WR-CALDESC:Totes les competicions: Club World Cup\, Copa do Brasil\, Inte
- rcontinental Cup\, Taça de Portugal.
-X-SPORTCAL-COMBINED:clubworldcup,copadobrasil,intercontinental,tacadeportug
- al
+ rcontinental Cup\, Libertadores\, Sudamericana\, Taça de Portugal.
+X-SPORTCAL-COMBINED:clubworldcup,copadobrasil,intercontinental,libertadores
+ ,sudamericana,tacadeportugal
 BEGIN:VEVENT
 UID:intercontinental-19981201-real-madrid-vasco-da-gama-dia@sportcal
 DTSTAMP:20261217T075950Z
@@ -310,6 +310,338 @@ DTEND;VALUE=DATE:20110609
 SUMMARY:Coritiba 3-2 Vasco da Gama
 DESCRIPTION:Copa do Brasil
 LOCATION:Estádio Major Antônio Couto Pereira\, Curitiba
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20110812-vasco-da-gama-palmeiras-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20110812
+DTEND;VALUE=DATE:20110813
+SUMMARY:VASCO | Sudamericana | Second stage | 🏟️ | Palmeiras 🇧🇷
+DESCRIPTION:Inicio: 02:50 (Europe/Madrid) · Copa Sudamericana\nEstadio: Es
+ tádio São Januário\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20110812-vasco-da-gama-palmeiras@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20110812T005000Z
+DTEND:20110812T023500Z
+SUMMARY:Vasco da Gama 2-0 Palmeiras
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estádio São Januário\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20110826-palmeiras-vasco-da-gama@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20110825T231500Z
+DTEND:20110826T010000Z
+SUMMARY:Palmeiras 3-1 Vasco da Gama
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estádio Municipal Paulo Machado de Carvalho (Pacaembú)\, São Pa
+ ulo
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20110826-palmeiras-vasco-da-gama-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20110826
+DTEND;VALUE=DATE:20110827
+SUMMARY:VASCO | Sudamericana | Second stage | ✈️ | Palmeiras 🇧🇷
+DESCRIPTION:Inicio: 01:15 (Europe/Madrid) · Copa Sudamericana\nEstadio: Es
+ tádio Municipal Paulo Machado de Carvalho (Pacaembú)\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20111006-aurora-vasco-da-gama-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20111006
+DTEND;VALUE=DATE:20111007
+SUMMARY:VASCO | Sudamericana | Oitavos de final | ✈️ | Aurora
+DESCRIPTION:Inicio: 02:50 (Europe/Madrid) · Copa Sudamericana\nEstadio: Es
+ tadio Félix Capriles\, Cochabamba
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20111006-aurora-vasco-da-gama@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20111006T005000Z
+DTEND:20111006T023500Z
+SUMMARY:Aurora 3-1 Vasco da Gama
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Félix Capriles\, Cochabamba
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20111026-vasco-da-gama-aurora-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20111026
+DTEND;VALUE=DATE:20111027
+SUMMARY:VASCO | Sudamericana | Oitavos de final | 🏟️ | Aurora
+DESCRIPTION:Inicio: 23:10 (Europe/Madrid) · Copa Sudamericana\nEstadio: Es
+ tádio São Januário\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20111026-vasco-da-gama-aurora@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20111026T211000Z
+DTEND:20111026T225500Z
+SUMMARY:Vasco da Gama 8-3 Aurora
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estádio São Januário\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20111103-universitario-vasco-da-gama@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20111102T235000Z
+DTEND:20111103T013500Z
+SUMMARY:Universitario 2-0 Vasco da Gama
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Nacional\, Lima
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20111103-universitario-vasco-da-gama-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20111103
+DTEND;VALUE=DATE:20111104
+SUMMARY:VASCO | Sudamericana | Cuartos de final | ✈️ | Universitario 
+ 🇵🇪
+DESCRIPTION:Inicio: 00:50 (Europe/Madrid) · Copa Sudamericana\nEstadio: Es
+ tadio Nacional\, Lima
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20111110-vasco-da-gama-universitario@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20111109T235000Z
+DTEND:20111110T013500Z
+SUMMARY:Vasco da Gama 5-2 Universitario
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estádio São Januário\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20111110-vasco-da-gama-universitario-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20111110
+DTEND;VALUE=DATE:20111111
+SUMMARY:VASCO | Sudamericana | Cuartos de final | 🏟️ | Universitario 
+ 🇵🇪
+DESCRIPTION:Inicio: 00:50 (Europe/Madrid) · Copa Sudamericana\nEstadio: Es
+ tádio São Januário\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20111124-vasco-da-gama-universidad-de-chile@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20111123T235000Z
+DTEND:20111124T013500Z
+SUMMARY:Vasco da Gama 1-1 Universidad de Chile
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estádio São Januário\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20111124-vasco-da-gama-universidad-de-chile-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20111124
+DTEND;VALUE=DATE:20111125
+SUMMARY:VASCO | Sudamericana | Semifinais | 🏟️ | Universidad de Chile 
+ 🇨🇱
+DESCRIPTION:Inicio: 00:50 (Europe/Madrid) · Copa Sudamericana\nEstadio: Es
+ tádio São Januário\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20111201-universidad-de-chile-vasco-da-gama@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20111130T235000Z
+DTEND:20111201T013500Z
+SUMMARY:Universidad de Chile 2-0 Vasco da Gama
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Santa Laura-Universidad SEK\, Santiago
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20111201-universidad-de-chile-vasco-da-gama-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20111201
+DTEND;VALUE=DATE:20111202
+SUMMARY:VASCO | Sudamericana | Semifinais | ✈️ | Universidad de Chile 
+ 🇨🇱
+DESCRIPTION:Inicio: 00:50 (Europe/Madrid) · Copa Sudamericana\nEstadio: Es
+ tadio Santa Laura-Universidad SEK\, Santiago
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20120209-vasco-da-gama-nacional-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20120209
+DTEND;VALUE=DATE:20120210
+SUMMARY:VASCO | Libertadores | Grup 5 | 🏟️ | Nacional 🇺🇾
+DESCRIPTION:Inicio: 01:00 (Europe/Madrid) · Copa Libertadores\nEstadio: Es
+ tádio São Januário\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20120209-vasco-da-gama-nacional@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20120209T000000Z
+DTEND:20120209T014500Z
+SUMMARY:Vasco da Gama 1-2 Nacional
+DESCRIPTION:Copa Libertadores
+LOCATION:Estádio São Januário\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20120307-vasco-da-gama-alianza-lima-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20120307
+DTEND;VALUE=DATE:20120308
+SUMMARY:VASCO | Libertadores | Grup 5 | 🏟️ | Alianza Lima
+DESCRIPTION:Inicio: 01:45 (Europe/Madrid) · Copa Libertadores\nEstadio: Es
+ tádio São Januário\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20120307-vasco-da-gama-alianza-lima@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20120307T004500Z
+DTEND:20120307T023000Z
+SUMMARY:Vasco da Gama 3-2 Alianza Lima
+DESCRIPTION:Copa Libertadores
+LOCATION:Estádio São Januário\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20120315-libertad-vasco-da-gama-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20120315
+DTEND;VALUE=DATE:20120316
+SUMMARY:VASCO | Libertadores | Grup 5 | ✈️ | Libertad 🇵🇾
+DESCRIPTION:Inicio: 02:00 (Europe/Madrid) · Copa Libertadores\nEstadio: Es
+ tadio Dr. Nicolás Léoz\, Asunción
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20120315-libertad-vasco-da-gama@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20120315T010000Z
+DTEND:20120315T024500Z
+SUMMARY:Libertad 1-1 Vasco da Gama
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Dr. Nicolás Léoz\, Asunción
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20120322-vasco-da-gama-libertad-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20120322
+DTEND;VALUE=DATE:20120323
+SUMMARY:VASCO | Libertadores | Grup 5 | 🏟️ | Libertad 🇵🇾
+DESCRIPTION:Inicio: 02:00 (Europe/Madrid) · Copa Libertadores\nEstadio: Es
+ tádio São Januário\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20120322-vasco-da-gama-libertad@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20120322T010000Z
+DTEND:20120322T024500Z
+SUMMARY:Vasco da Gama 2-0 Libertad
+DESCRIPTION:Copa Libertadores
+LOCATION:Estádio São Januário\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20120404-alianza-lima-vasco-da-gama-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20120404
+DTEND;VALUE=DATE:20120405
+SUMMARY:VASCO | Libertadores | Grup 5 | ✈️ | Alianza Lima
+DESCRIPTION:Inicio: 03:00 (Europe/Madrid) · Copa Libertadores\nEstadio: Es
+ tadio Alejandro Villanueva\, Lima
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20120404-alianza-lima-vasco-da-gama@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20120404T010000Z
+DTEND:20120404T024500Z
+SUMMARY:Alianza Lima 1-2 Vasco da Gama
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Alejandro Villanueva\, Lima
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20120413-nacional-vasco-da-gama-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20120413
+DTEND;VALUE=DATE:20120414
+SUMMARY:VASCO | Libertadores | Grup 5 | ✈️ | Nacional 🇺🇾
+DESCRIPTION:Inicio: 02:50 (Europe/Madrid) · Copa Libertadores\nEstadio: Es
+ tadio Gran Parque Central\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20120413-nacional-vasco-da-gama@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20120413T005000Z
+DTEND:20120413T023500Z
+SUMMARY:Nacional 0-1 Vasco da Gama
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Gran Parque Central\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20120503-vasco-da-gama-lanus-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20120503
+DTEND;VALUE=DATE:20120504
+SUMMARY:VASCO | Libertadores | Oitavos de final | 🏟️ | Lanús
+DESCRIPTION:Inicio: 02:50 (Europe/Madrid) · Copa Libertadores\nEstadio: Es
+ tádio São Januário\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20120503-vasco-da-gama-lanus@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20120503T005000Z
+DTEND:20120503T023500Z
+SUMMARY:Vasco da Gama 2-1 Lanús
+DESCRIPTION:Copa Libertadores
+LOCATION:Estádio São Januário\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20120510-lanus-vasco-da-gama-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20120510
+DTEND;VALUE=DATE:20120511
+SUMMARY:VASCO | Libertadores | Oitavos de final | ✈️ | Lanús
+DESCRIPTION:Inicio: 03:00 (Europe/Madrid) · Copa Libertadores\nEstadio: Es
+ tadio Ciudad de Lanús\, Lanús
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20120510-lanus-vasco-da-gama@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20120510T010000Z
+DTEND:20120510T024500Z
+SUMMARY:Lanús 2-1 Vasco da Gama
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Ciudad de Lanús\, Lanús
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20120517-vasco-da-gama-corinthians-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20120517
+DTEND;VALUE=DATE:20120518
+SUMMARY:VASCO | Libertadores | Cuartos de final | 🏟️ | Corinthians 
+ 🇧🇷
+DESCRIPTION:Inicio: 02:50 (Europe/Madrid) · Copa Libertadores\nEstadio: Es
+ tádio São Januário\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20120517-vasco-da-gama-corinthians@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20120517T005000Z
+DTEND:20120517T023500Z
+SUMMARY:Vasco da Gama 0-0 Corinthians
+DESCRIPTION:Copa Libertadores
+LOCATION:Estádio São Januário\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20120524-corinthians-vasco-da-gama-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20120524
+DTEND;VALUE=DATE:20120525
+SUMMARY:VASCO | Libertadores | Cuartos de final | ✈️ | Corinthians 🇧
+ 🇷
+DESCRIPTION:Inicio: 03:00 (Europe/Madrid) · Copa Libertadores\nEstadio: Es
+ tádio Municipal Paulo Machado de Carvalho (Pacaembu)\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20120524-corinthians-vasco-da-gama@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20120524T010000Z
+DTEND:20120524T024500Z
+SUMMARY:Corinthians 1-0 Vasco da Gama
+DESCRIPTION:Copa Libertadores
+LOCATION:Estádio Municipal Paulo Machado de Carvalho (Pacaembu)\, São Pau
+ lo
 END:VEVENT
 BEGIN:VEVENT
 UID:tacadeportugal-20120826-vasco-da-gama-cacadores-das-taipas-dia@sportcal
@@ -992,6 +1324,173 @@ DESCRIPTION:Copa do Brasil
 LOCATION:Barradão\, Salvador
 END:VEVENT
 BEGIN:VEVENT
+UID:libertadores-20180201-universidad-de-concepcion-vasco-da-gama@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20180131T234500Z
+DTEND:20180201T013000Z
+SUMMARY:Universidad de Concepción 0-4 Vasco da Gama
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Ester Roa\, Concepción
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20180201-universidad-de-concepcion-vasco-da-gama-dia@sport
+ cal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20180201
+DTEND;VALUE=DATE:20180202
+SUMMARY:VASCO | Libertadores | Second stage | ✈️ | Universidad de Conce
+ pción
+DESCRIPTION:Inicio: 00:45 (Europe/Madrid) · Copa Libertadores\nEstadio: Es
+ tadio Ester Roa\, Concepción
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20180208-vasco-da-gama-universidad-de-concepcion@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20180207T234500Z
+DTEND:20180208T013000Z
+SUMMARY:Vasco da Gama 2-0 Universidad de Concepción
+DESCRIPTION:Copa Libertadores
+LOCATION:Estádio São Januário\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20180208-vasco-da-gama-universidad-de-concepcion-dia@sport
+ cal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20180208
+DTEND;VALUE=DATE:20180209
+SUMMARY:VASCO | Libertadores | Second stage | 🏟️ | Universidad de Conc
+ epción
+DESCRIPTION:Inicio: 00:45 (Europe/Madrid) · Copa Libertadores\nEstadio: Es
+ tádio São Januário\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20180215-vasco-da-gama-jorge-wilstermann@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20180214T234500Z
+DTEND:20180215T013000Z
+SUMMARY:Vasco da Gama 4-0 Jorge Wilstermann
+DESCRIPTION:Copa Libertadores
+LOCATION:Estádio São Januário\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20180215-vasco-da-gama-jorge-wilstermann-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20180215
+DTEND;VALUE=DATE:20180216
+SUMMARY:VASCO | Libertadores | Third stage | 🏟️ | Jorge Wilstermann
+DESCRIPTION:Inicio: 00:45 (Europe/Madrid) · Copa Libertadores\nEstadio: Es
+ tádio São Januário\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20180222-jorge-wilstermann-vasco-da-gama-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20180222
+DTEND;VALUE=DATE:20180223
+SUMMARY:VASCO | Libertadores | Third stage | ✈️ | Jorge Wilstermann
+DESCRIPTION:Inicio: 01:45 (Europe/Madrid) · Copa Libertadores\nEstadio: Es
+ tadio Olímpico Patria\, Sucre
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20180222-jorge-wilstermann-vasco-da-gama@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20180222T004500Z
+DTEND:20180222T023000Z
+SUMMARY:Jorge Wilstermann 4-0 Vasco da Gama
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Olímpico Patria\, Sucre
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20180314-vasco-da-gama-universidad-de-chile-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20180314
+DTEND;VALUE=DATE:20180315
+SUMMARY:VASCO | Libertadores | Grupo E | 🏟️ | Universidad de Chile 
+ 🇨🇱
+DESCRIPTION:Inicio: 01:30 (Europe/Madrid) · Copa Libertadores\nEstadio: Es
+ tádio São Januário\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20180314-vasco-da-gama-universidad-de-chile@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20180314T003000Z
+DTEND:20180314T021500Z
+SUMMARY:Vasco da Gama 0-1 Universidad de Chile
+DESCRIPTION:Copa Libertadores
+LOCATION:Estádio São Januário\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20180405-cruzeiro-vasco-da-gama-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20180405
+DTEND;VALUE=DATE:20180406
+SUMMARY:VASCO | Libertadores | Grupo E | ✈️ | Cruzeiro 🇧🇷
+DESCRIPTION:Inicio: 02:45 (Europe/Madrid) · Copa Libertadores\nEstadio: Es
+ tádio Mineirão\, Belo Horizonte
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20180405-cruzeiro-vasco-da-gama@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20180405T004500Z
+DTEND:20180405T023000Z
+SUMMARY:Cruzeiro 0-0 Vasco da Gama
+DESCRIPTION:Copa Libertadores
+LOCATION:Estádio Mineirão\, Belo Horizonte
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20180420-racing-vasco-da-gama@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20180419T221500Z
+DTEND:20180420T000000Z
+SUMMARY:Racing 4-0 Vasco da Gama
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Presidente Juan Domingo Perón\, Avellaneda
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20180420-racing-vasco-da-gama-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20180420
+DTEND;VALUE=DATE:20180421
+SUMMARY:VASCO | Libertadores | Grupo E | ✈️ | Racing
+DESCRIPTION:Inicio: 00:15 (Europe/Madrid) · Copa Libertadores\nEstadio: Es
+ tadio Presidente Juan Domingo Perón\, Avellaneda
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20180427-vasco-da-gama-racing-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20180427
+DTEND;VALUE=DATE:20180428
+SUMMARY:VASCO | Libertadores | Grupo E | 🏟️ | Racing
+DESCRIPTION:Inicio: 02:30 (Europe/Madrid) · Copa Libertadores\nEstadio: Es
+ tádio São Januário\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20180427-vasco-da-gama-racing@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20180427T003000Z
+DTEND:20180427T021500Z
+SUMMARY:Vasco da Gama 1-1 Racing
+DESCRIPTION:Copa Libertadores
+LOCATION:Estádio São Januário\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20180503-vasco-da-gama-cruzeiro-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20180503
+DTEND;VALUE=DATE:20180504
+SUMMARY:VASCO | Libertadores | Grupo E | 🏟️ | Cruzeiro 🇧🇷
+DESCRIPTION:Inicio: 02:45 (Europe/Madrid) · Copa Libertadores\nEstadio: Es
+ tádio São Januário\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20180503-vasco-da-gama-cruzeiro@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20180503T004500Z
+DTEND:20180503T023000Z
+SUMMARY:Vasco da Gama 0-4 Cruzeiro
+DESCRIPTION:Copa Libertadores
+LOCATION:Estádio São Januário\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
 UID:copadobrasil-20180510-bahia-vasco-da-gama-dia@sportcal
 DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20180510
@@ -1011,6 +1510,25 @@ DESCRIPTION:Copa do Brasil
 LOCATION:Arena Fonte Nova\, Salvador
 END:VEVENT
 BEGIN:VEVENT
+UID:libertadores-20180523-universidad-de-chile-vasco-da-gama-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20180523
+DTEND;VALUE=DATE:20180524
+SUMMARY:VASCO | Libertadores | Grupo E | ✈️ | Universidad de Chile 🇨
+ 🇱
+DESCRIPTION:Inicio: 02:30 (Europe/Madrid) · Copa Libertadores\nEstadio: Es
+ tadio Nacional Julio Martínez Prádanos\, Santiago
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20180523-universidad-de-chile-vasco-da-gama@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20180523T003000Z
+DTEND:20180523T021500Z
+SUMMARY:Universidad de Chile 0-2 Vasco da Gama
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Nacional Julio Martínez Prádanos\, Santiago
+END:VEVENT
+BEGIN:VEVENT
 UID:copadobrasil-20180717-vasco-da-gama-bahia@sportcal
 DTSTAMP:20261217T075950Z
 DTSTART:20180716T230000Z
@@ -1028,6 +1546,42 @@ SUMMARY:VASCO DA GAMA | Copa do Brasil | Oitavos de final | 🏟️ | Bahia
   🇧🇷
 DESCRIPTION:Inicio: 01:00 (Europe/Madrid) · Copa do Brasil\nEstadio: Está
  dio São Januário\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20180726-ldu-quito-vasco-da-gama@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20180725T223000Z
+DTEND:20180726T001500Z
+SUMMARY:LDU Quito 3-1 Vasco da Gama
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Rodrigo Paz Delgado\, Quito
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20180726-ldu-quito-vasco-da-gama-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20180726
+DTEND;VALUE=DATE:20180727
+SUMMARY:VASCO | Sudamericana | Second stage | ✈️ | LDU Quito 🇪🇨
+DESCRIPTION:Inicio: 00:30 (Europe/Madrid) · Copa Sudamericana\nEstadio: Es
+ tadio Rodrigo Paz Delgado\, Quito
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20180810-vasco-da-gama-ldu-quito@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20180809T223000Z
+DTEND:20180810T001500Z
+SUMMARY:Vasco da Gama 1-0 LDU Quito
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estádio São Januário\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20180810-vasco-da-gama-ldu-quito-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20180810
+DTEND;VALUE=DATE:20180811
+SUMMARY:VASCO | Sudamericana | Second stage | 🏟️ | LDU Quito 🇪🇨
+DESCRIPTION:Inicio: 00:30 (Europe/Madrid) · Copa Sudamericana\nEstadio: Es
+ tádio São Januário\, Rio de Janeiro
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20190207-juazeirense-vasco-da-gama-dia@sportcal
@@ -1144,6 +1698,24 @@ DESCRIPTION:Inicio: 00:15 (Europe/Madrid) · Copa do Brasil\nEstadio: Está
  dio São Januário\, Rio de Janeiro
 END:VEVENT
 BEGIN:VEVENT
+UID:sudamericana-20200206-vasco-da-gama-oriente-petrolero-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20200206
+DTEND;VALUE=DATE:20200207
+SUMMARY:VASCO | Sudamericana | First stage | 🏟️ | Oriente Petrolero
+DESCRIPTION:Inicio: 01:30 (Europe/Madrid) · Copa Sudamericana\nEstadio: Es
+ tádio São Januário\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20200206-vasco-da-gama-oriente-petrolero@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20200206T003000Z
+DTEND:20200206T021500Z
+SUMMARY:Vasco da Gama 1-0 Oriente Petrolero
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estádio São Januário\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
 UID:copadobrasil-20200213-altos-vasco-da-gama-dia@sportcal
 DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20200213
@@ -1161,6 +1733,24 @@ DTEND:20200213T021500Z
 SUMMARY:Altos 1-1 Vasco da Gama
 DESCRIPTION:Copa do Brasil
 LOCATION:Albertão\, Teresina
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20200220-oriente-petrolero-vasco-da-gama-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20200220
+DTEND;VALUE=DATE:20200221
+SUMMARY:VASCO | Sudamericana | First stage | ✈️ | Oriente Petrolero
+DESCRIPTION:Inicio: 01:30 (Europe/Madrid) · Copa Sudamericana\nEstadio: Es
+ tadio Ramón Tahuichi Aguilera\, Santa Cruz de la Sierra
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20200220-oriente-petrolero-vasco-da-gama@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20200220T003000Z
+DTEND:20200220T021500Z
+SUMMARY:Oriente Petrolero 0-0 Vasco da Gama
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Ramón Tahuichi Aguilera\, Santa Cruz de la Sierra
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20200306-vasco-da-gama-abc-dia@sportcal
@@ -1255,6 +1845,80 @@ DTSTART:20200924T003000Z
 DTEND:20200924T021500Z
 SUMMARY:Vasco da Gama 0-0 Botafogo
 DESCRIPTION:Copa do Brasil
+LOCATION:Estádio São Januário\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20201029-vasco-da-gama-caracas-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20201029
+DTEND;VALUE=DATE:20201030
+SUMMARY:VASCO | Sudamericana | Second stage | 🏟️ | Caracas 🇻🇪
+DESCRIPTION:Inicio: 01:30 (Europe/Madrid) · Copa Sudamericana\nEstadio: Es
+ tádio São Januário\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20201029-vasco-da-gama-caracas@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20201029T003000Z
+DTEND:20201029T021500Z
+SUMMARY:Vasco da Gama 1-0 Caracas
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estádio São Januário\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20201105-caracas-vasco-da-gama-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20201105
+DTEND;VALUE=DATE:20201106
+SUMMARY:VASCO | Sudamericana | Second stage | ✈️ | Caracas 🇻🇪
+DESCRIPTION:Inicio: 01:30 (Europe/Madrid) · Copa Sudamericana\nEstadio: Es
+ tadio Olímpico de la UCV\, Caracas
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20201105-caracas-vasco-da-gama@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20201105T003000Z
+DTEND:20201105T021500Z
+SUMMARY:Caracas 0-0 Vasco da Gama
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Olímpico de la UCV\, Caracas
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20201127-defensa-y-justicia-vasco-da-gama-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20201127
+DTEND;VALUE=DATE:20201128
+SUMMARY:VASCO | Sudamericana | Oitavos de final | ✈️ | Defensa y Justic
+ ia
+DESCRIPTION:Inicio: 01:30 (Europe/Madrid) · Copa Sudamericana\nEstadio: Es
+ tadio Norberto Tomaghello\, Gobernador Costa
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20201127-defensa-y-justicia-vasco-da-gama@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20201127T003000Z
+DTEND:20201127T021500Z
+SUMMARY:Defensa y Justicia 1-1 Vasco da Gama
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Norberto Tomaghello\, Gobernador Costa
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20201204-vasco-da-gama-defensa-y-justicia-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20201204
+DTEND;VALUE=DATE:20201205
+SUMMARY:VASCO | Sudamericana | Oitavos de final | 🏟️ | Defensa y Justi
+ cia
+DESCRIPTION:Inicio: 01:30 (Europe/Madrid) · Copa Sudamericana\nEstadio: Es
+ tádio São Januário\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20201204-vasco-da-gama-defensa-y-justicia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20201204T003000Z
+DTEND:20201204T021500Z
+SUMMARY:Vasco da Gama 0-1 Defensa y Justicia
+DESCRIPTION:Copa Sudamericana
 LOCATION:Estádio São Januário\, Rio de Janeiro
 END:VEVENT
 BEGIN:VEVENT
@@ -1448,6 +2112,61 @@ DESCRIPTION:Copa do Brasil
 LOCATION:Nilton Santos\, Rio de Janeiro
 END:VEVENT
 BEGIN:VEVENT
+UID:sudamericana-20250403-melgar-vasco-da-gama@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20250402T220000Z
+DTEND:20250402T234500Z
+SUMMARY:Melgar 3-3 Vasco da Gama
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Monumental de la UNSA\, Arequipa
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20250403-melgar-vasco-da-gama-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20250403
+DTEND;VALUE=DATE:20250404
+SUMMARY:VASCO | Sudamericana | Grupo G | ✈️ | Melgar
+DESCRIPTION:Inicio: 00:00 (Europe/Madrid) · Copa Sudamericana\nEstadio: Es
+ tadio Monumental de la UNSA\, Arequipa
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20250409-vasco-da-gama-academia-puerto-cabello-dia@sportca
+ l
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20250409
+DTEND;VALUE=DATE:20250410
+SUMMARY:VASCO | Sudamericana | Grupo G | 🏟️ | Academia Puerto Cabello
+DESCRIPTION:Inicio: 02:30 (Europe/Madrid) · Copa Sudamericana\nEstadio: Es
+ tádio São Januário\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20250409-vasco-da-gama-academia-puerto-cabello@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20250409T003000Z
+DTEND:20250409T021500Z
+SUMMARY:Vasco da Gama 1-0 Academia Puerto Cabello
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estádio São Januário\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20250423-vasco-da-gama-lanus-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20250423
+DTEND;VALUE=DATE:20250424
+SUMMARY:VASCO | Sudamericana | Grupo G | 🏟️ | Lanús
+DESCRIPTION:Inicio: 02:30 (Europe/Madrid) · Copa Sudamericana\nEstadio: Es
+ tádio São Januário\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20250423-vasco-da-gama-lanus@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20250423T003000Z
+DTEND:20250423T021500Z
+SUMMARY:Vasco da Gama 0-0 Lanús
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estádio São Januário\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
 UID:copadobrasil-20250501-operario-ferroviario-vasco-da-gama-dia@sportcal
 DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20250501
@@ -1467,6 +2186,43 @@ DESCRIPTION:Copa do Brasil
 LOCATION:Germano Krüger\, Ponta Grossa
 END:VEVENT
 BEGIN:VEVENT
+UID:sudamericana-20250508-academia-puerto-cabello-vasco-da-gama@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20250507T220000Z
+DTEND:20250507T234500Z
+SUMMARY:Academia Puerto Cabello 4-1 Vasco da Gama
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Misael Delgado\, Valencia
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20250508-academia-puerto-cabello-vasco-da-gama-dia@sportca
+ l
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20250508
+DTEND;VALUE=DATE:20250509
+SUMMARY:VASCO | Sudamericana | Grupo G | ✈️ | Academia Puerto Cabello
+DESCRIPTION:Inicio: 00:00 (Europe/Madrid) · Copa Sudamericana\nEstadio: Es
+ tadio Misael Delgado\, Valencia
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20250514-lanus-vasco-da-gama-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20250514
+DTEND;VALUE=DATE:20250515
+SUMMARY:VASCO | Sudamericana | Grupo G | ✈️ | Lanús
+DESCRIPTION:Inicio: 02:30 (Europe/Madrid) · Copa Sudamericana\nEstadio: Es
+ tadio Ciudad de Lanús\, Lanús
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20250514-lanus-vasco-da-gama@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20250514T003000Z
+DTEND:20250514T021500Z
+SUMMARY:Lanús 1-0 Vasco da Gama
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Ciudad de Lanús\, Lanús
+END:VEVENT
+BEGIN:VEVENT
 UID:copadobrasil-20250521-vasco-da-gama-operario-ferroviario@sportcal
 DTSTAMP:20261217T075950Z
 DTSTART:20250520T220000Z
@@ -1484,6 +2240,64 @@ SUMMARY:VASCO DA GAMA | Copa do Brasil | Terceira rolda - Volta | 🏟️ |
   Operário Ferroviário 🇧🇷
 DESCRIPTION:Inicio: 00:00 (Europe/Madrid) · Copa do Brasil\nEstadio: São 
  Januário\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20250528-vasco-da-gama-melgar@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20250527T220000Z
+DTEND:20250527T234500Z
+SUMMARY:Vasco da Gama 3-0 Melgar
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estádio São Januário\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20250528-vasco-da-gama-melgar-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20250528
+DTEND;VALUE=DATE:20250529
+SUMMARY:VASCO | Sudamericana | Grupo G | 🏟️ | Melgar
+DESCRIPTION:Inicio: 00:00 (Europe/Madrid) · Copa Sudamericana\nEstadio: Es
+ tádio São Januário\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20250716-independiente-del-valle-vasco-da-gama-dia@sportca
+ l
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20250716
+DTEND;VALUE=DATE:20250717
+SUMMARY:VASCO | Sudamericana | Play-offs eliminatorios | ✈️ | Independi
+ ente del Valle 🇪🇨
+DESCRIPTION:Inicio: 02:30 (Europe/Madrid) · Copa Sudamericana\nEstadio: Es
+ tadio Olímpico Atahualpa\, Quito
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20250716-independiente-del-valle-vasco-da-gama@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20250716T003000Z
+DTEND:20250716T021500Z
+SUMMARY:Independiente del Valle 4-0 Vasco da Gama
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Olímpico Atahualpa\, Quito
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20250723-vasco-da-gama-independiente-del-valle-dia@sportca
+ l
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20250723
+DTEND;VALUE=DATE:20250724
+SUMMARY:VASCO | Sudamericana | Play-offs eliminatorios | 🏟️ | Independ
+ iente del Valle 🇪🇨
+DESCRIPTION:Inicio: 02:30 (Europe/Madrid) · Copa Sudamericana\nEstadio: Es
+ tádio São Januário\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20250723-vasco-da-gama-independiente-del-valle@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20250723T003000Z
+DTEND:20250723T021500Z
+SUMMARY:Vasco da Gama 1-1 Independiente del Valle
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estádio São Januário\, Rio de Janeiro
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20250731-csa-vasco-da-gama@sportcal
@@ -1638,6 +2452,42 @@ DESCRIPTION:Copa do Brasil
 LOCATION:Maracanã\, Rio de Janeiro
 END:VEVENT
 BEGIN:VEVENT
+UID:sudamericana-20260408-barracas-central-vasco-da-gama@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20260407T220000Z
+DTEND:20260407T234500Z
+SUMMARY:Barracas Central 0-0 Vasco da Gama
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Florencio Sola\, Banfield
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20260408-barracas-central-vasco-da-gama-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20260408
+DTEND;VALUE=DATE:20260409
+SUMMARY:VASCO | Sudamericana | Grupo G | ✈️ | Barracas Central
+DESCRIPTION:Inicio: 00:00 (Europe/Madrid) · Copa Sudamericana\nEstadio: Es
+ tadio Florencio Sola\, Banfield
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20260415-vasco-da-gama-audax-italiano-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20260415
+DTEND;VALUE=DATE:20260416
+SUMMARY:VASCO | Sudamericana | Grupo G | 🏟️ | Audax Italiano
+DESCRIPTION:Inicio: 02:00 (Europe/Madrid) · Copa Sudamericana\nEstadio: Es
+ tádio São Januário\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20260415-vasco-da-gama-audax-italiano@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20260415T000000Z
+DTEND:20260415T014500Z
+SUMMARY:Vasco da Gama 1-2 Audax Italiano
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estádio São Januário\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
 UID:copadobrasil-20260422-paysandu-vasco-da-gama-dia@sportcal
 DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260422
@@ -1657,6 +2507,42 @@ DESCRIPTION:Copa do Brasil
 LOCATION:Mangueirão\, Belém
 END:VEVENT
 BEGIN:VEVENT
+UID:sudamericana-20260501-vasco-da-gama-olimpia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20260430T220000Z
+DTEND:20260430T234500Z
+SUMMARY:Vasco da Gama 3-0 Olimpia
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estádio São Januário\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20260501-vasco-da-gama-olimpia-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20260501
+DTEND;VALUE=DATE:20260502
+SUMMARY:VASCO | Sudamericana | Grupo G | 🏟️ | Olimpia 🇵🇾
+DESCRIPTION:Inicio: 00:00 (Europe/Madrid) · Copa Sudamericana\nEstadio: Es
+ tádio São Januário\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20260507-audax-italiano-vasco-da-gama@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20260506T220000Z
+DTEND:20260506T234500Z
+SUMMARY:Audax Italiano 1-2 Vasco da Gama
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Bicentenario de La Florida\, Santiago
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20260507-audax-italiano-vasco-da-gama-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20260507
+DTEND;VALUE=DATE:20260508
+SUMMARY:VASCO | Sudamericana | Grupo G | ✈️ | Audax Italiano
+DESCRIPTION:Inicio: 00:00 (Europe/Madrid) · Copa Sudamericana\nEstadio: Es
+ tadio Bicentenario de La Florida\, Santiago
+END:VEVENT
+BEGIN:VEVENT
 UID:copadobrasil-20260514-vasco-da-gama-paysandu@sportcal
 DTSTAMP:20261217T075950Z
 DTSTART:20260513T220000Z
@@ -1674,6 +2560,80 @@ SUMMARY:VASCO DA GAMA | Copa do Brasil | Quinta rolda | 🏟️ | Paysandu
  🇧🇷
 DESCRIPTION:Inicio: 00:00 (Europe/Madrid) · Copa do Brasil\nEstadio: São 
  Januário\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20260521-olimpia-vasco-da-gama@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20260520T220000Z
+DTEND:20260520T234500Z
+SUMMARY:Olimpia 3-1 Vasco da Gama
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Defensores del Chaco\, Asunción
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20260521-olimpia-vasco-da-gama-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20260521
+DTEND;VALUE=DATE:20260522
+SUMMARY:VASCO | Sudamericana | Grupo G | ✈️ | Olimpia 🇵🇾
+DESCRIPTION:Inicio: 00:00 (Europe/Madrid) · Copa Sudamericana\nEstadio: Es
+ tadio Defensores del Chaco\, Asunción
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20260528-vasco-da-gama-barracas-central@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20260527T220000Z
+DTEND:20260527T234500Z
+SUMMARY:Vasco da Gama 3-0 Barracas Central
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estádio São Januário\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20260528-vasco-da-gama-barracas-central-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20260528
+DTEND;VALUE=DATE:20260529
+SUMMARY:VASCO | Sudamericana | Grupo G | 🏟️ | Barracas Central
+DESCRIPTION:Inicio: 00:00 (Europe/Madrid) · Copa Sudamericana\nEstadio: Es
+ tádio São Januário\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20260723-independiente-medellin-vasco-da-gama@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20260722T220000Z
+DTEND:20260722T234500Z
+SUMMARY:Independiente Medellín 2-2 Vasco da Gama
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Atanasio Girardot\, Medellín
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20260723-independiente-medellin-vasco-da-gama-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20260723
+DTEND;VALUE=DATE:20260724
+SUMMARY:VASCO | Sudamericana | Play-offs eliminatorios | ✈️ | Independi
+ ente Medellín
+DESCRIPTION:Inicio: 00:00 (Europe/Madrid) · Copa Sudamericana\nEstadio: Es
+ tadio Atanasio Girardot\, Medellín
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20260730-vasco-da-gama-independiente-medellin@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20260729T220000Z
+DTEND:20260729T234500Z
+SUMMARY:Vasco da Gama 1-0 Independiente Medellín
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estádio São Januário\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20260730-vasco-da-gama-independiente-medellin-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20260730
+DTEND;VALUE=DATE:20260731
+SUMMARY:VASCO | Sudamericana | Play-offs eliminatorios | 🏟️ | Independ
+ iente Medellín
+DESCRIPTION:Inicio: 00:00 (Europe/Madrid) · Copa Sudamericana\nEstadio: Es
+ tádio São Januário\, Rio de Janeiro
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20260801-vasco-da-gama-fluminense-dia@sportcal
@@ -1714,6 +2674,43 @@ DESCRIPTION:Copa do Brasil
 LOCATION:Maracanã\, Rio de Janeiro
 END:VEVENT
 BEGIN:VEVENT
+UID:sudamericana-20260814-vasco-da-gama-olimpia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20260813T220000Z
+DTEND:20260813T234500Z
+SUMMARY:Vasco da Gama 0-0 Olimpia
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estádio São Januário\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20260814-vasco-da-gama-olimpia-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20260814
+DTEND;VALUE=DATE:20260815
+SUMMARY:VASCO | Sudamericana | Oitavos de final | 🏟️ | Olimpia 🇵
+ 🇾
+DESCRIPTION:Inicio: 00:00 (Europe/Madrid) · Copa Sudamericana\nEstadio: Es
+ tádio São Januário\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20260821-olimpia-vasco-da-gama@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20260820T220000Z
+DTEND:20260820T234500Z
+SUMMARY:Olimpia 1-4 Vasco da Gama
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Defensores del Chaco\, Asunción
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20260821-olimpia-vasco-da-gama-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20260821
+DTEND;VALUE=DATE:20260822
+SUMMARY:VASCO | Sudamericana | Oitavos de final | ✈️ | Olimpia 🇵🇾
+DESCRIPTION:Inicio: 00:00 (Europe/Madrid) · Copa Sudamericana\nEstadio: Es
+ tadio Defensores del Chaco\, Asunción
+END:VEVENT
+BEGIN:VEVENT
 UID:copadobrasil-20260827-vasco-da-gama-vitoria-dia@sportcal
 DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260827
@@ -1750,6 +2747,80 @@ DTEND:20260903T021500Z
 SUMMARY:Vitória 0-2 Vasco da Gama
 DESCRIPTION:Copa do Brasil
 LOCATION:Barradão\, Salvador
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20260909-santa-fe-vasco-da-gama@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20260908T220000Z
+DTEND:20260908T234500Z
+SUMMARY:Santa Fe 0-0 Vasco da Gama
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio El Campín\, Bogotá
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20260909-santa-fe-vasco-da-gama-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20260909
+DTEND;VALUE=DATE:20260910
+SUMMARY:VASCO | Sudamericana | Cuartos de final | ✈️ | Santa Fe 🇨
+ 🇴
+DESCRIPTION:Inicio: 00:00 (Europe/Madrid) · Copa Sudamericana\nEstadio: Es
+ tadio El Campín\, Bogotá
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20260916-vasco-da-gama-santa-fe@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20260915T220000Z
+DTEND:20260915T234500Z
+SUMMARY:Vasco da Gama 2-0 Santa Fe
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estádio São Januário\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20260916-vasco-da-gama-santa-fe-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20260916
+DTEND;VALUE=DATE:20260917
+SUMMARY:VASCO | Sudamericana | Cuartos de final | 🏟️ | Santa Fe 🇨
+ 🇴
+DESCRIPTION:Inicio: 00:00 (Europe/Madrid) · Copa Sudamericana\nEstadio: Es
+ tádio São Januário\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20261014-boca-juniors-vasco-da-gama-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20261014
+DTEND;VALUE=DATE:20261015
+SUMMARY:VASCO | Sudamericana | Semifinais | ✈️ | Boca Juniors
+DESCRIPTION:Inicio: 02:30 (Europe/Madrid) · Copa Sudamericana\nEstadio: La
+  Bombonera\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20261014-boca-juniors-vasco-da-gama@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20261014T003000Z
+DTEND:20261014T021500Z
+SUMMARY:Boca Juniors 0-1 Vasco da Gama
+DESCRIPTION:Copa Sudamericana
+LOCATION:La Bombonera\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20261021-vasco-da-gama-boca-juniors-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20261021
+DTEND;VALUE=DATE:20261022
+SUMMARY:VASCO | Sudamericana | Semifinais | 🏟️ | Boca Juniors
+DESCRIPTION:Inicio: 02:30 (Europe/Madrid) · Copa Sudamericana\nEstadio: Es
+ tádio do Maracanã\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20261021-vasco-da-gama-boca-juniors@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20261021T003000Z
+DTEND:20261021T021500Z
+SUMMARY:Vasco da Gama 1-3 Boca Juniors
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estádio do Maracanã\, Rio de Janeiro
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20261101-palmeiras-vasco-da-gama-dia@sportcal

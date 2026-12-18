@@ -4,8 +4,10 @@ PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Argentinos Juniors · Totes les competicions
-X-WR-CALDESC:Totes les competicions: Copa Argentina\, Intercontinental Cup.
-X-SPORTCAL-COMBINED:copaargentina,intercontinental
+X-WR-CALDESC:Totes les competicions: Copa Argentina\, Intercontinental Cup\
+ , Libertadores\, Sudamericana.
+X-SPORTCAL-COMBINED:copaargentina,intercontinental,libertadores,sudamerican
+ a
 BEGIN:VEVENT
 UID:intercontinental-19851208-juventus-argentinos-juniors-dia@sportcal
 DTSTAMP:20261217T075950Z
@@ -24,6 +26,188 @@ DTEND:19851208T044500Z
 SUMMARY:Juventus 2-2 Argentinos Juniors
 DESCRIPTION:Copa Intercontinental da FIFA\nJuventus won 4–2 on penalties.
 LOCATION:National Stadium\, Tokyo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20110210-fluminense-argentinos-juniors-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20110210
+DTEND;VALUE=DATE:20110211
+SUMMARY:ARGENTINOS | Libertadores | Grup 3 | ✈️ | Fluminense
+DESCRIPTION:Inicio: 01:00 (Europe/Madrid) · Copa Libertadores\nEstadio: Es
+ tádio Olímpico João Havelange (Engenhão)\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20110210-fluminense-argentinos-juniors@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20110210T000000Z
+DTEND:20110210T014500Z
+SUMMARY:Fluminense 2-2 Argentinos Juniors
+DESCRIPTION:Copa Libertadores
+LOCATION:Estádio Olímpico João Havelange (Engenhão)\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20110225-argentinos-juniors-america-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20110225
+DTEND;VALUE=DATE:20110226
+SUMMARY:ARGENTINOS | Libertadores | Grup 3 | 🏟️ | América
+DESCRIPTION:Inicio: 01:30 (Europe/Madrid) · Copa Libertadores\nEstadio: Es
+ tadio Diego Armando Maradona\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20110225-argentinos-juniors-america@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20110225T003000Z
+DTEND:20110225T021500Z
+SUMMARY:Argentinos Juniors 3-1 América
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Diego Armando Maradona\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20110302-nacional-argentinos-juniors-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20110302
+DTEND;VALUE=DATE:20110303
+SUMMARY:ARGENTINOS | Libertadores | Grup 3 | ✈️ | Nacional 🇺🇾
+DESCRIPTION:Inicio: 23:30 (Europe/Madrid) · Copa Libertadores\nEstadio: Es
+ tadio Parque Central\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20110302-nacional-argentinos-juniors@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20110302T223000Z
+DTEND:20110303T001500Z
+SUMMARY:Nacional 0-1 Argentinos Juniors
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Parque Central\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20110316-argentinos-juniors-nacional-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20110316
+DTEND;VALUE=DATE:20110317
+SUMMARY:ARGENTINOS | Libertadores | Grup 3 | 🏟️ | Nacional 🇺🇾
+DESCRIPTION:Inicio: 01:30 (Europe/Madrid) · Copa Libertadores\nEstadio: Es
+ tadio Diego Armando Maradona\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20110316-argentinos-juniors-nacional@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20110316T003000Z
+DTEND:20110316T021500Z
+SUMMARY:Argentinos Juniors 0-1 Nacional
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Diego Armando Maradona\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20110407-america-argentinos-juniors-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20110407
+DTEND;VALUE=DATE:20110408
+SUMMARY:ARGENTINOS | Libertadores | Grup 3 | ✈️ | América
+DESCRIPTION:Inicio: 04:50 (Europe/Madrid) · Copa Libertadores\nEstadio: Es
+ tadio Azteca\, Mexico City
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20110407-america-argentinos-juniors@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20110407T025000Z
+DTEND:20110407T043500Z
+SUMMARY:América 2-1 Argentinos Juniors
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Azteca\, Mexico City
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20110421-argentinos-juniors-fluminense-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20110421
+DTEND;VALUE=DATE:20110422
+SUMMARY:ARGENTINOS | Libertadores | Grup 3 | 🏟️ | Fluminense
+DESCRIPTION:Inicio: 02:50 (Europe/Madrid) · Copa Libertadores\nEstadio: Es
+ tadio Diego Armando Maradona\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20110421-argentinos-juniors-fluminense@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20110421T005000Z
+DTEND:20110421T023500Z
+SUMMARY:Argentinos Juniors 2-4 Fluminense
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Diego Armando Maradona\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20110902-argentinos-juniors-velez-sarsfield@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20110901T231500Z
+DTEND:20110902T010000Z
+SUMMARY:Argentinos Juniors 0-0 Vélez Sarsfield
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Diego Armando Maradona\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20110902-argentinos-juniors-velez-sarsfield-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20110902
+DTEND;VALUE=DATE:20110903
+SUMMARY:ARGENTINOS | Sudamericana | Second stage | 🏟️ | Vélez Sarsfie
+ ld
+DESCRIPTION:Inicio: 01:15 (Europe/Madrid) · Copa Sudamericana\nEstadio: Es
+ tadio Diego Armando Maradona\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20110909-velez-sarsfield-argentinos-juniors@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20110908T221500Z
+DTEND:20110909T000000Z
+SUMMARY:Vélez Sarsfield 4-0 Argentinos Juniors
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio José Amalfitani\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20110909-velez-sarsfield-argentinos-juniors-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20110909
+DTEND;VALUE=DATE:20110910
+SUMMARY:ARGENTINOS | Sudamericana | Second stage | ✈️ | Vélez Sarsfiel
+ d
+DESCRIPTION:Inicio: 00:15 (Europe/Madrid) · Copa Sudamericana\nEstadio: Es
+ tadio José Amalfitani\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20120817-argentinos-juniors-tigre-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20120817
+DTEND;VALUE=DATE:20120818
+SUMMARY:ARGENTINOS | Sudamericana | Second stage | 🏟️ | Tigre
+DESCRIPTION:Inicio: 02:40 (Europe/Madrid) · Copa Sudamericana\nEstadio: Es
+ tadio Diego Armando Maradona\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20120817-argentinos-juniors-tigre@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20120817T004000Z
+DTEND:20120817T022500Z
+SUMMARY:Argentinos Juniors 1-2 Tigre
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Diego Armando Maradona\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20120831-tigre-argentinos-juniors@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20120830T221500Z
+DTEND:20120831T000000Z
+SUMMARY:Tigre 4-1 Argentinos Juniors
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio José Dellagiovanna\, Victoria
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20120831-tigre-argentinos-juniors-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20120831
+DTEND;VALUE=DATE:20120901
+SUMMARY:ARGENTINOS | Sudamericana | Second stage | ✈️ | Tigre
+DESCRIPTION:Inicio: 00:15 (Europe/Madrid) · Copa Sudamericana\nEstadio: Es
+ tadio José Dellagiovanna\, Victoria
 END:VEVENT
 BEGIN:VEVENT
 UID:copaargentina-20130326-argentinos-juniors-sportivo-belgrano-dia@sportca
@@ -277,6 +461,119 @@ DESCRIPTION:Copa Argentina
 LOCATION:Julio Humberto Grondona\, Sarandí\, Pcia. de Buenos Aires
 END:VEVENT
 BEGIN:VEVENT
+UID:sudamericana-20190405-argentinos-juniors-estudiantes-de-merida@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20190404T221500Z
+DTEND:20190405T000000Z
+SUMMARY:Argentinos Juniors 2-0 Estudiantes de Mérida
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Diego Armando Maradona\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20190405-argentinos-juniors-estudiantes-de-merida-dia@spor
+ tcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20190405
+DTEND;VALUE=DATE:20190406
+SUMMARY:ARGENTINOS | Sudamericana | First stage | 🏟️ | Estudiantes de 
+ Mérida
+DESCRIPTION:Inicio: 00:15 (Europe/Madrid) · Copa Sudamericana\nEstadio: Es
+ tadio Diego Armando Maradona\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20190508-estudiantes-de-merida-argentinos-juniors-dia@spor
+ tcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20190508
+DTEND;VALUE=DATE:20190509
+SUMMARY:ARGENTINOS | Sudamericana | First stage | ✈️ | Estudiantes de M
+ érida
+DESCRIPTION:Inicio: 22:00 (Europe/Madrid) · Copa Sudamericana\nEstadio: Es
+ tadio Metropolitano de Mérida\, Mérida
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20190508-estudiantes-de-merida-argentinos-juniors@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20190508T200000Z
+DTEND:20190508T214500Z
+SUMMARY:Estudiantes de Mérida 1-0 Argentinos Juniors
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Metropolitano de Mérida\, Mérida
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20190524-argentinos-juniors-deportes-tolima-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20190524
+DTEND;VALUE=DATE:20190525
+SUMMARY:ARGENTINOS | Sudamericana | Second stage | 🏟️ | Deportes Tolim
+ a
+DESCRIPTION:Inicio: 02:30 (Europe/Madrid) · Copa Sudamericana\nEstadio: Es
+ tadio Diego Armando Maradona\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20190524-argentinos-juniors-deportes-tolima@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20190524T003000Z
+DTEND:20190524T021500Z
+SUMMARY:Argentinos Juniors 1-0 Deportes Tolima
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Diego Armando Maradona\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20190531-deportes-tolima-argentinos-juniors@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20190530T221500Z
+DTEND:20190531T000000Z
+SUMMARY:Deportes Tolima 0-0 Argentinos Juniors
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Manuel Murillo Toro\, Ibagué
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20190531-deportes-tolima-argentinos-juniors-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20190531
+DTEND;VALUE=DATE:20190601
+SUMMARY:ARGENTINOS | Sudamericana | Second stage | ✈️ | Deportes Tolima
+DESCRIPTION:Inicio: 00:15 (Europe/Madrid) · Copa Sudamericana\nEstadio: Es
+ tadio Manuel Murillo Toro\, Ibagué
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20190712-colon-argentinos-juniors-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20190712
+DTEND;VALUE=DATE:20190713
+SUMMARY:ARGENTINOS | Sudamericana | Oitavos de final | ✈️ | Colón
+DESCRIPTION:Inicio: 02:30 (Europe/Madrid) · Copa Sudamericana\nEstadio: Es
+ tadio Brigadier General Estanislao López\, Santa Fe
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20190712-colon-argentinos-juniors@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20190712T003000Z
+DTEND:20190712T021500Z
+SUMMARY:Colón 0-1 Argentinos Juniors
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Brigadier General Estanislao López\, Santa Fe
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20190719-argentinos-juniors-colon-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20190719
+DTEND;VALUE=DATE:20190720
+SUMMARY:ARGENTINOS | Sudamericana | Oitavos de final | 🏟️ | Colón
+DESCRIPTION:Inicio: 02:30 (Europe/Madrid) · Copa Sudamericana\nEstadio: Es
+ tadio Diego Armando Maradona\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20190719-argentinos-juniors-colon@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20190719T003000Z
+DTEND:20190719T021500Z
+SUMMARY:Argentinos Juniors 0-1 Colón
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Diego Armando Maradona\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
 UID:copaargentina-20190822-san-martin-t-argentinos-juniors@sportcal
 DTSTAMP:20261217T075950Z
 DTSTART:20190821T221500Z
@@ -313,6 +610,42 @@ DTEND:20190907T215500Z
 SUMMARY:Lanús 4-1 Argentinos Juniors
 DESCRIPTION:Copa Argentina
 LOCATION:Julio Humberto Grondona\, Sarandí\, Pcia. de Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20200211-argentinos-juniors-sport-huancayo-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20200211
+DTEND;VALUE=DATE:20200212
+SUMMARY:ARGENTINOS | Sudamericana | First stage | 🏟️ | Sport Huancayo
+DESCRIPTION:Inicio: 23:15 (Europe/Madrid) · Copa Sudamericana\nEstadio: Es
+ tadio Diego Armando Maradona\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20200211-argentinos-juniors-sport-huancayo@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20200211T221500Z
+DTEND:20200212T000000Z
+SUMMARY:Argentinos Juniors 1-1 Sport Huancayo
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Diego Armando Maradona\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20200226-sport-huancayo-argentinos-juniors-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20200226
+DTEND;VALUE=DATE:20200227
+SUMMARY:ARGENTINOS | Sudamericana | First stage | ✈️ | Sport Huancayo
+DESCRIPTION:Inicio: 01:30 (Europe/Madrid) · Copa Sudamericana\nEstadio: Es
+ tadio Huancayo\, Huancayo
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20200226-sport-huancayo-argentinos-juniors@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20200226T003000Z
+DTEND:20200226T021500Z
+SUMMARY:Sport Huancayo 0-0 Argentinos Juniors
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Huancayo\, Huancayo
 END:VEVENT
 BEGIN:VEVENT
 UID:copaargentina-20200312-argentinos-juniors-canuelas-dia@sportcal
@@ -352,6 +685,155 @@ SUMMARY:Colón 0-1 Argentinos Juniors
 DESCRIPTION:Copa Argentina
 LOCATION:Único de San Nicolás\, San Nicolás de los Arroyos\, Pcia. de Bu
  enos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20210421-argentinos-juniors-nacional@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20210420T221500Z
+DTEND:20210421T000000Z
+SUMMARY:Argentinos Juniors 2-0 Nacional
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Diego Armando Maradona\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20210421-argentinos-juniors-nacional-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20210421
+DTEND;VALUE=DATE:20210422
+SUMMARY:ARGENTINOS | Libertadores | Grupo F | 🏟️ | Nacional 🇺🇾
+DESCRIPTION:Inicio: 00:15 (Europe/Madrid) · Copa Libertadores\nEstadio: Es
+ tadio Diego Armando Maradona\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20210430-universidad-catolica-argentinos-juniors@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20210429T220000Z
+DTEND:20210429T234500Z
+SUMMARY:Universidad Católica 0-2 Argentinos Juniors
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio San Carlos de Apoquindo\, Santiago
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20210430-universidad-catolica-argentinos-juniors-dia@sport
+ cal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20210430
+DTEND;VALUE=DATE:20210501
+SUMMARY:ARGENTINOS | Libertadores | Grupo F | ✈️ | Universidad Católic
+ a
+DESCRIPTION:Inicio: 00:00 (Europe/Madrid) · Copa Libertadores\nEstadio: Es
+ tadio San Carlos de Apoquindo\, Santiago
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20210507-atletico-nacional-argentinos-juniors@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20210506T220000Z
+DTEND:20210506T234500Z
+SUMMARY:Atlético Nacional 0-2 Argentinos Juniors
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Manuel Ferreira\, Asunción (Paraguay)
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20210507-atletico-nacional-argentinos-juniors-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20210507
+DTEND;VALUE=DATE:20210508
+SUMMARY:ARGENTINOS | Libertadores | Grupo F | ✈️ | Atlético Nacional
+DESCRIPTION:Inicio: 00:00 (Europe/Madrid) · Copa Libertadores\nEstadio: Es
+ tadio Manuel Ferreira\, Asunción (Paraguay)
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20210513-argentinos-juniors-universidad-catolica@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20210512T220000Z
+DTEND:20210512T234500Z
+SUMMARY:Argentinos Juniors 0-1 Universidad Católica
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Diego Armando Maradona\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20210513-argentinos-juniors-universidad-catolica-dia@sport
+ cal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20210513
+DTEND;VALUE=DATE:20210514
+SUMMARY:ARGENTINOS | Libertadores | Grupo F | 🏟️ | Universidad Católi
+ ca
+DESCRIPTION:Inicio: 00:00 (Europe/Madrid) · Copa Libertadores\nEstadio: Es
+ tadio Diego Armando Maradona\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20210521-argentinos-juniors-atletico-nacional@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20210520T220000Z
+DTEND:20210520T234500Z
+SUMMARY:Argentinos Juniors 1-0 Atlético Nacional
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Diego Armando Maradona\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20210521-argentinos-juniors-atletico-nacional-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20210521
+DTEND;VALUE=DATE:20210522
+SUMMARY:ARGENTINOS | Libertadores | Grupo F | 🏟️ | Atlético Nacional
+DESCRIPTION:Inicio: 00:00 (Europe/Madrid) · Copa Libertadores\nEstadio: Es
+ tadio Diego Armando Maradona\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20210527-nacional-argentinos-juniors-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20210527
+DTEND;VALUE=DATE:20210528
+SUMMARY:ARGENTINOS | Libertadores | Grupo F | ✈️ | Nacional 🇺🇾
+DESCRIPTION:Inicio: 04:00 (Europe/Madrid) · Copa Libertadores\nEstadio: Es
+ tadio Gran Parque Central\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20210527-nacional-argentinos-juniors@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20210527T020000Z
+DTEND:20210527T034500Z
+SUMMARY:Nacional 2-0 Argentinos Juniors
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Gran Parque Central\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20210715-river-plate-argentinos-juniors-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20210715
+DTEND;VALUE=DATE:20210716
+SUMMARY:ARGENTINOS | Libertadores | Oitavos de final | ✈️ | River Plate
+DESCRIPTION:Inicio: 02:30 (Europe/Madrid) · Copa Libertadores\nEstadio: Es
+ tadio Monumental Antonio Vespucio Liberti\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20210715-river-plate-argentinos-juniors@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20210715T003000Z
+DTEND:20210715T021500Z
+SUMMARY:River Plate 1-1 Argentinos Juniors
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Monumental Antonio Vespucio Liberti\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20210722-argentinos-juniors-river-plate-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20210722
+DTEND;VALUE=DATE:20210723
+SUMMARY:ARGENTINOS | Libertadores | Oitavos de final | 🏟️ | River Plat
+ e
+DESCRIPTION:Inicio: 02:30 (Europe/Madrid) · Copa Libertadores\nEstadio: Es
+ tadio Diego Armando Maradona\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20210722-argentinos-juniors-river-plate@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20210722T003000Z
+DTEND:20210722T021500Z
+SUMMARY:Argentinos Juniors 0-2 River Plate
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Diego Armando Maradona\, Buenos Aires
 END:VEVENT
 BEGIN:VEVENT
 UID:copaargentina-20210818-gimnasia-y-esgrima-lp-argentinos-juniors-dia@spo
@@ -473,6 +955,121 @@ DESCRIPTION:Copa Argentina
 LOCATION:Juan Carmelo Zerillo\, La Plata\, Pcia. de Buenos Aires
 END:VEVENT
 BEGIN:VEVENT
+UID:libertadores-20230405-argentinos-juniors-independiente-del-valle@sportc
+ al
+DTSTAMP:20261218T031754Z
+DTSTART:20230404T220000Z
+DTEND:20230404T234500Z
+SUMMARY:Argentinos Juniors 1-0 Independiente del Valle
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Diego Armando Maradona\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20230405-argentinos-juniors-independiente-del-valle-dia@sp
+ ortcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20230405
+DTEND;VALUE=DATE:20230406
+SUMMARY:ARGENTINOS | Libertadores | Grupo E | 🏟️ | Independiente del V
+ alle 🇪🇨
+DESCRIPTION:Inicio: 00:00 (Europe/Madrid) · Copa Libertadores\nEstadio: Es
+ tadio Diego Armando Maradona\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20230420-corinthians-argentinos-juniors-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20230420
+DTEND;VALUE=DATE:20230421
+SUMMARY:ARGENTINOS | Libertadores | Grupo E | ✈️ | Corinthians 🇧🇷
+DESCRIPTION:Inicio: 02:30 (Europe/Madrid) · Copa Libertadores\nEstadio: Ne
+ o Química Arena\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20230420-corinthians-argentinos-juniors@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20230420T003000Z
+DTEND:20230420T021500Z
+SUMMARY:Corinthians 0-1 Argentinos Juniors
+DESCRIPTION:Copa Libertadores
+LOCATION:Neo Química Arena\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20230503-liverpool-argentinos-juniors@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20230502T220000Z
+DTEND:20230502T234500Z
+SUMMARY:Liverpool 2-2 Argentinos Juniors
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Centenario\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20230503-liverpool-argentinos-juniors-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20230503
+DTEND;VALUE=DATE:20230504
+SUMMARY:ARGENTINOS | Libertadores | Grupo E | ✈️ | Liverpool 🇬🇧
+DESCRIPTION:Inicio: 00:00 (Europe/Madrid) · Copa Libertadores\nEstadio: Es
+ tadio Centenario\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20230525-argentinos-juniors-corinthians-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20230525
+DTEND;VALUE=DATE:20230526
+SUMMARY:ARGENTINOS | Libertadores | Grupo E | 🏟️ | Corinthians 🇧
+ 🇷
+DESCRIPTION:Inicio: 02:30 (Europe/Madrid) · Copa Libertadores\nEstadio: Es
+ tadio Diego Armando Maradona\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20230525-argentinos-juniors-corinthians@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20230525T003000Z
+DTEND:20230525T021500Z
+SUMMARY:Argentinos Juniors 0-0 Corinthians
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Diego Armando Maradona\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20230608-argentinos-juniors-liverpool@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20230607T220000Z
+DTEND:20230607T234500Z
+SUMMARY:Argentinos Juniors 2-1 Liverpool
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Diego Armando Maradona\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20230608-argentinos-juniors-liverpool-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20230608
+DTEND;VALUE=DATE:20230609
+SUMMARY:ARGENTINOS | Libertadores | Grupo E | 🏟️ | Liverpool 🇬🇧
+DESCRIPTION:Inicio: 00:00 (Europe/Madrid) · Copa Libertadores\nEstadio: Es
+ tadio Diego Armando Maradona\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20230629-independiente-del-valle-argentinos-juniors-dia@sp
+ ortcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20230629
+DTEND;VALUE=DATE:20230630
+SUMMARY:ARGENTINOS | Libertadores | Grupo E | ✈️ | Independiente del Va
+ lle 🇪🇨
+DESCRIPTION:Inicio: 02:30 (Europe/Madrid) · Copa Libertadores\nEstadio: Es
+ tadio Banco Guayaquil\, Quito
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20230629-independiente-del-valle-argentinos-juniors@sportc
+ al
+DTSTAMP:20261218T031754Z
+DTSTART:20230629T003000Z
+DTEND:20230629T021500Z
+SUMMARY:Independiente del Valle 3-2 Argentinos Juniors
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Banco Guayaquil\, Quito
+END:VEVENT
+BEGIN:VEVENT
 UID:copaargentina-20230725-patronato-argentinos-juniors-dia@sportcal
 DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20230725
@@ -490,6 +1087,42 @@ DTEND:20230725T224500Z
 SUMMARY:Patronato 1-2 Argentinos Juniors
 DESCRIPTION:Copa Argentina
 LOCATION:Eva Perón\, Junín\, Pcia. de Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20230802-argentinos-juniors-fluminense@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20230801T220000Z
+DTEND:20230801T234500Z
+SUMMARY:Argentinos Juniors 1-1 Fluminense
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Diego Armando Maradona\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20230802-argentinos-juniors-fluminense-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20230802
+DTEND;VALUE=DATE:20230803
+SUMMARY:ARGENTINOS | Libertadores | Oitavos de final | 🏟️ | Fluminense
+DESCRIPTION:Inicio: 00:00 (Europe/Madrid) · Copa Libertadores\nEstadio: Es
+ tadio Diego Armando Maradona\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20230809-fluminense-argentinos-juniors@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20230808T220000Z
+DTEND:20230808T234500Z
+SUMMARY:Fluminense 2-0 Argentinos Juniors
+DESCRIPTION:Copa Libertadores
+LOCATION:Estádio do Maracanã\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20230809-fluminense-argentinos-juniors-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20230809
+DTEND;VALUE=DATE:20230810
+SUMMARY:ARGENTINOS | Libertadores | Oitavos de final | ✈️ | Fluminense
+DESCRIPTION:Inicio: 00:00 (Europe/Madrid) · Copa Libertadores\nEstadio: Es
+ tádio do Maracanã\, Rio de Janeiro
 END:VEVENT
 BEGIN:VEVENT
 UID:copaargentina-20230830-argentinos-juniors-san-martin-sj-dia@sportcal
@@ -528,6 +1161,115 @@ DTEND:20240316T000000Z
 SUMMARY:Argentinos Juniors 2-1 Gimnasia y Tiro
 DESCRIPTION:Copa Argentina
 LOCATION:Ciudad de Caseros\, Caseros\, Pcia. de Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20240403-nacional-argentinos-juniors@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20240402T220000Z
+DTEND:20240402T234500Z
+SUMMARY:Nacional 2-3 Argentinos Juniors
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Defensores del Chaco\, Asunción
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20240403-nacional-argentinos-juniors-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20240403
+DTEND;VALUE=DATE:20240404
+SUMMARY:ARGENTINOS | Sudamericana | Grupo F | ✈️ | Nacional 🇺🇾
+DESCRIPTION:Inicio: 00:00 (Europe/Madrid) · Copa Sudamericana\nEstadio: Es
+ tadio Defensores del Chaco\, Asunción
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20240410-argentinos-juniors-racing@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20240409T220000Z
+DTEND:20240409T234500Z
+SUMMARY:Argentinos Juniors 0-3 Racing
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Diego Armando Maradona\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20240410-argentinos-juniors-racing-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20240410
+DTEND;VALUE=DATE:20240411
+SUMMARY:ARGENTINOS | Sudamericana | Grupo F | 🏟️ | Racing
+DESCRIPTION:Inicio: 00:00 (Europe/Madrid) · Copa Sudamericana\nEstadio: Es
+ tadio Diego Armando Maradona\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20240424-argentinos-juniors-corinthians-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20240424
+DTEND;VALUE=DATE:20240425
+SUMMARY:ARGENTINOS | Sudamericana | Grupo F | 🏟️ | Corinthians 🇧
+ 🇷
+DESCRIPTION:Inicio: 02:30 (Europe/Madrid) · Copa Sudamericana\nEstadio: Es
+ tadio Diego Armando Maradona\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20240424-argentinos-juniors-corinthians@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20240424T003000Z
+DTEND:20240424T021500Z
+SUMMARY:Argentinos Juniors 1-0 Corinthians
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Diego Armando Maradona\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20240508-racing-argentinos-juniors@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20240507T220000Z
+DTEND:20240507T234500Z
+SUMMARY:Racing 2-1 Argentinos Juniors
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Centenario\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20240508-racing-argentinos-juniors-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20240508
+DTEND;VALUE=DATE:20240509
+SUMMARY:ARGENTINOS | Sudamericana | Grupo F | ✈️ | Racing
+DESCRIPTION:Inicio: 00:00 (Europe/Madrid) · Copa Sudamericana\nEstadio: Es
+ tadio Centenario\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20240515-corinthians-argentinos-juniors-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20240515
+DTEND;VALUE=DATE:20240516
+SUMMARY:ARGENTINOS | Sudamericana | Grupo F | ✈️ | Corinthians 🇧🇷
+DESCRIPTION:Inicio: 02:30 (Europe/Madrid) · Copa Sudamericana\nEstadio: Ne
+ o Química Arena\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20240515-corinthians-argentinos-juniors@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20240515T003000Z
+DTEND:20240515T021500Z
+SUMMARY:Corinthians 4-0 Argentinos Juniors
+DESCRIPTION:Copa Sudamericana
+LOCATION:Neo Química Arena\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20240529-argentinos-juniors-nacional@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20240528T220000Z
+DTEND:20240528T234500Z
+SUMMARY:Argentinos Juniors 2-1 Nacional
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Diego Armando Maradona\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20240529-argentinos-juniors-nacional-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20240529
+DTEND;VALUE=DATE:20240530
+SUMMARY:ARGENTINOS | Sudamericana | Grupo F | 🏟️ | Nacional 🇺🇾
+DESCRIPTION:Inicio: 00:00 (Europe/Madrid) · Copa Sudamericana\nEstadio: Es
+ tadio Diego Armando Maradona\, Buenos Aires
 END:VEVENT
 BEGIN:VEVENT
 UID:copaargentina-20240606-argentinos-juniors-atletico-de-rafaela@sportcal
@@ -705,5 +1447,41 @@ SUMMARY:Argentinos Juniors 1-1 Midland
 DESCRIPTION:Copa Argentina
 LOCATION:Ciudad de Lanús – Néstor Díaz Pérez\, Lanús\, Pcia. de Buen
  os Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20260219-barcelona-sc-argentinos-juniors-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20260219
+DTEND;VALUE=DATE:20260220
+SUMMARY:ARGENTINOS | Libertadores | Second stage | ✈️ | Barcelona SC
+DESCRIPTION:Inicio: 01:30 (Europe/Madrid) · Copa Libertadores\nEstadio: Es
+ tadio Monumental Isidro Romero Carbo\, Guayaquil
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20260219-barcelona-sc-argentinos-juniors@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20260219T003000Z
+DTEND:20260219T021500Z
+SUMMARY:Barcelona SC 0-1 Argentinos Juniors
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Monumental Isidro Romero Carbo\, Guayaquil
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20260226-argentinos-juniors-barcelona-sc-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20260226
+DTEND;VALUE=DATE:20260227
+SUMMARY:ARGENTINOS | Libertadores | Second stage | 🏟️ | Barcelona SC
+DESCRIPTION:Inicio: 01:30 (Europe/Madrid) · Copa Libertadores\nEstadio: Es
+ tadio Diego Armando Maradona\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20260226-argentinos-juniors-barcelona-sc@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20260226T003000Z
+DTEND:20260226T021500Z
+SUMMARY:Argentinos Juniors 0-1 Barcelona SC
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Diego Armando Maradona\, Buenos Aires
 END:VEVENT
 END:VCALENDAR

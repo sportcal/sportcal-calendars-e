@@ -4,8 +4,9 @@ PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:United States · Totes les competicions
-X-WR-CALDESC:Totes les competicions: CONCACAF NL\, Gold Cup.
-X-SPORTCAL-COMBINED:concacafnl,goldcup
+X-WR-CALDESC:Totes les competicions: CONCACAF NL\, Copa América\, Gold Cup
+ .
+X-SPORTCAL-COMBINED:concacafnl,copaamerica,goldcup
 BEGIN:VEVENT
 UID:goldcup-20110608-united-states-canada-dia@sportcal
 DTSTAMP:20261218T015454Z
@@ -345,6 +346,122 @@ DTEND:20150725T214500Z
 SUMMARY:United States 1-1 Panama
 DESCRIPTION:CONCACAF Gold Cup\nPanama won 2–3 on penalties.
 LOCATION:PPL Park\, Chester
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-20160604-united-states-colombia-dia@sportcal
+DTSTAMP:20261218T031826Z
+DTSTART;VALUE=DATE:20160604
+DTEND;VALUE=DATE:20160605
+SUMMARY:UNITED STATES | Copa América | ჯგუფი A | 🏟️ | Colom
+ bia
+DESCRIPTION:დაწყება: 03:30 (Europe/Madrid) · Copa América\n
+ სტადიონი: Levi's Stadium\, Santa Clara\, California
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-20160604-united-states-colombia@sportcal
+DTSTAMP:20261218T031826Z
+DTSTART:20160604T013000Z
+DTEND:20160604T031500Z
+SUMMARY:United States 0-2 Colombia
+DESCRIPTION:Copa América
+LOCATION:Levi's Stadium\, Santa Clara\, California
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-20160608-united-states-costa-rica-dia@sportcal
+DTSTAMP:20261218T031826Z
+DTSTART;VALUE=DATE:20160608
+DTEND;VALUE=DATE:20160609
+SUMMARY:UNITED STATES | Copa América | ჯგუფი A | 🏟️ | Costa
+  Rica
+DESCRIPTION:დაწყება: 02:00 (Europe/Madrid) · Copa América\n
+ სტადიონი: Soldier Field\, Chicago\, Illinois
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-20160608-united-states-costa-rica@sportcal
+DTSTAMP:20261218T031826Z
+DTSTART:20160608T000000Z
+DTEND:20160608T014500Z
+SUMMARY:United States 4-0 Costa Rica
+DESCRIPTION:Copa América
+LOCATION:Soldier Field\, Chicago\, Illinois
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-20160612-united-states-paraguay@sportcal
+DTSTAMP:20261218T031826Z
+DTSTART:20160611T230000Z
+DTEND:20160612T004500Z
+SUMMARY:United States 1-0 Paraguay
+DESCRIPTION:Copa América
+LOCATION:Lincoln Financial Field\, Philadelphia\, Pennsylvania
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-20160612-united-states-paraguay-dia@sportcal
+DTSTAMP:20261218T031826Z
+DTSTART;VALUE=DATE:20160612
+DTEND;VALUE=DATE:20160613
+SUMMARY:UNITED STATES | Copa América | ჯგუფი A | 🏟️ | Parag
+ uay
+DESCRIPTION:დაწყება: 01:00 (Europe/Madrid) · Copa América\n
+ სტადიონი: Lincoln Financial Field\, Philadelphia\, Pennsyl
+ vania
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-20160617-united-states-ecuador-dia@sportcal
+DTSTAMP:20261218T031826Z
+DTSTART;VALUE=DATE:20160617
+DTEND;VALUE=DATE:20160618
+SUMMARY:UNITED STATES | Copa América | მეოთხედფინა
+ ლები | 🏟️ | Ecuador
+DESCRIPTION:დაწყება: 03:30 (Europe/Madrid) · Copa América\n
+ სტადიონი: CenturyLink Field\, Seattle\, Washington
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-20160617-united-states-ecuador@sportcal
+DTSTAMP:20261218T031826Z
+DTSTART:20160617T013000Z
+DTEND:20160617T031500Z
+SUMMARY:United States 2-1 Ecuador
+DESCRIPTION:Copa América
+LOCATION:CenturyLink Field\, Seattle\, Washington
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-20160622-united-states-argentina-dia@sportcal
+DTSTAMP:20261218T031826Z
+DTSTART;VALUE=DATE:20160622
+DTEND;VALUE=DATE:20160623
+SUMMARY:UNITED STATES | Copa América | ნახევარფინა
+ ლები | 🏟️ | Argentina
+DESCRIPTION:დაწყება: 03:00 (Europe/Madrid) · Copa América\n
+ სტადიონი: NRG Stadium\, Houston\, Texas
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-20160622-united-states-argentina@sportcal
+DTSTAMP:20261218T031826Z
+DTSTART:20160622T010000Z
+DTEND:20160622T024500Z
+SUMMARY:United States 0-4 Argentina
+DESCRIPTION:Copa América
+LOCATION:NRG Stadium\, Houston\, Texas
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-20160626-united-states-colombia-dia@sportcal
+DTSTAMP:20261218T031826Z
+DTSTART;VALUE=DATE:20160626
+DTEND;VALUE=DATE:20160627
+SUMMARY:UNITED STATES | Copa América | მატჩი მესამე 
+ ადგილისთვის | 🏟️ | Colombia
+DESCRIPTION:დაწყება: 02:00 (Europe/Madrid) · Copa América\n
+ სტადიონი: University of Phoenix Stadium\, Glendale\, Arizo
+ na
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-20160626-united-states-colombia@sportcal
+DTSTAMP:20261218T031826Z
+DTSTART:20160626T000000Z
+DTEND:20160626T014500Z
+SUMMARY:United States 0-1 Colombia
+DESCRIPTION:Copa América
+LOCATION:University of Phoenix Stadium\, Glendale\, Arizona
 END:VEVENT
 BEGIN:VEVENT
 UID:goldcup-20170708-united-states-panama-dia@sportcal
@@ -1084,6 +1201,62 @@ DTEND:20240325T030000Z
 SUMMARY:Mexico 0-2 United States
 DESCRIPTION:CONCACAF Nations League
 LOCATION:AT&T Stadium\, Arlington
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-20240624-united-states-bolivia@sportcal
+DTSTAMP:20261218T031826Z
+DTSTART:20240623T220000Z
+DTEND:20240623T234500Z
+SUMMARY:United States 2-0 Bolivia
+DESCRIPTION:Copa América
+LOCATION:AT&T Stadium\, Arlington\, Texas
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-20240624-united-states-bolivia-dia@sportcal
+DTSTAMP:20261218T031826Z
+DTSTART;VALUE=DATE:20240624
+DTEND;VALUE=DATE:20240625
+SUMMARY:UNITED STATES | Copa América | ჯგუფი C | 🏟️ | Boliv
+ ia
+DESCRIPTION:დაწყება: 00:00 (Europe/Madrid) · Copa América\n
+ სტადიონი: AT&T Stadium\, Arlington\, Texas
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-20240628-panama-united-states@sportcal
+DTSTAMP:20261218T031826Z
+DTSTART:20240627T220000Z
+DTEND:20240627T234500Z
+SUMMARY:Panama 2-1 United States
+DESCRIPTION:Copa América
+LOCATION:Mercedes-Benz Stadium\, Atlanta\, Georgia
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-20240628-panama-united-states-dia@sportcal
+DTSTAMP:20261218T031826Z
+DTSTART;VALUE=DATE:20240628
+DTEND;VALUE=DATE:20240629
+SUMMARY:UNITED STATES | Copa América | ჯგუფი C | ✈️ | Panama
+DESCRIPTION:დაწყება: 00:00 (Europe/Madrid) · Copa América\n
+ სტადიონი: Mercedes-Benz Stadium\, Atlanta\, Georgia
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-20240702-united-states-uruguay-dia@sportcal
+DTSTAMP:20261218T031826Z
+DTSTART;VALUE=DATE:20240702
+DTEND;VALUE=DATE:20240703
+SUMMARY:UNITED STATES | Copa América | ჯგუფი C | 🏟️ | Urugu
+ ay
+DESCRIPTION:დაწყება: 03:00 (Europe/Madrid) · Copa América\n
+ სტადიონი: Arrowhead Stadium\, Kansas City\, Missouri
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-20240702-united-states-uruguay@sportcal
+DTSTAMP:20261218T031826Z
+DTSTART:20240702T010000Z
+DTEND:20240702T024500Z
+SUMMARY:United States 0-1 Uruguay
+DESCRIPTION:Copa América
+LOCATION:Arrowhead Stadium\, Kansas City\, Missouri
 END:VEVENT
 BEGIN:VEVENT
 UID:concacafnl-20241115-jamaica-united-states-dia@sportcal

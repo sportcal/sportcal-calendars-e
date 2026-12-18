@@ -4,8 +4,194 @@ PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Tijuana · Totes les competicions
-X-WR-CALDESC:Totes les competicions: Champions Cup\, Leagues Cup.
-X-SPORTCAL-COMBINED:concacafcc,leaguescup
+X-WR-CALDESC:Totes les competicions: Champions Cup\, Leagues Cup\, Libertad
+ ores.
+X-SPORTCAL-COMBINED:concacafcc,leaguescup,libertadores
+BEGIN:VEVENT
+UID:libertadores-20130220-millonarios-tijuana-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20130220
+DTEND;VALUE=DATE:20130221
+SUMMARY:TIJUANA | Libertadores | Grup 5 | ✈️ | Millonarios
+DESCRIPTION:Inicio: 01:30 (Europe/Madrid) · Copa Libertadores\nEstadio: Es
+ tadio El Campín\, Bogotá
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20130220-millonarios-tijuana@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20130220T003000Z
+DTEND:20130220T021500Z
+SUMMARY:Millonarios 0-1 Tijuana
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio El Campín\, Bogotá
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20130227-tijuana-san-jose-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20130227
+DTEND;VALUE=DATE:20130228
+SUMMARY:TIJUANA | Libertadores | Grup 5 | 🏟️ | San José
+DESCRIPTION:Inicio: 04:15 (Europe/Madrid) · Copa Libertadores\nEstadio: Es
+ tadio Caliente\, Tijuana
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20130227-tijuana-san-jose@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20130227T031500Z
+DTEND:20130227T050000Z
+SUMMARY:Tijuana 4-0 San José
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Caliente\, Tijuana
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20130307-tijuana-corinthians-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20130307
+DTEND;VALUE=DATE:20130308
+SUMMARY:TIJUANA | Libertadores | Grup 5 | 🏟️ | Corinthians 🇧🇷
+DESCRIPTION:Inicio: 02:00 (Europe/Madrid) · Copa Libertadores\nEstadio: Es
+ tadio Caliente\, Tijuana
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20130307-tijuana-corinthians@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20130307T010000Z
+DTEND:20130307T024500Z
+SUMMARY:Tijuana 1-0 Corinthians
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Caliente\, Tijuana
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20130314-corinthians-tijuana-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20130314
+DTEND;VALUE=DATE:20130315
+SUMMARY:TIJUANA | Libertadores | Grup 5 | ✈️ | Corinthians 🇧🇷
+DESCRIPTION:Inicio: 02:00 (Europe/Madrid) · Copa Libertadores\nEstadio: Es
+ tádio do Pacaembu\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20130314-corinthians-tijuana@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20130314T010000Z
+DTEND:20130314T024500Z
+SUMMARY:Corinthians 3-0 Tijuana
+DESCRIPTION:Copa Libertadores
+LOCATION:Estádio do Pacaembu\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20130404-san-jose-tijuana@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20130403T224500Z
+DTEND:20130404T003000Z
+SUMMARY:San José 1-1 Tijuana
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Jesús Bermúdez\, Oruro
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20130404-san-jose-tijuana-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20130404
+DTEND;VALUE=DATE:20130405
+SUMMARY:TIJUANA | Libertadores | Grup 5 | ✈️ | San José
+DESCRIPTION:Inicio: 00:45 (Europe/Madrid) · Copa Libertadores\nEstadio: Es
+ tadio Jesús Bermúdez\, Oruro
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20130411-tijuana-millonarios-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20130411
+DTEND;VALUE=DATE:20130412
+SUMMARY:TIJUANA | Libertadores | Grup 5 | 🏟️ | Millonarios
+DESCRIPTION:Inicio: 03:00 (Europe/Madrid) · Copa Libertadores\nEstadio: Es
+ tadio Caliente\, Tijuana
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20130411-tijuana-millonarios@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20130411T010000Z
+DTEND:20130411T024500Z
+SUMMARY:Tijuana 1-0 Millonarios
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Caliente\, Tijuana
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20130501-tijuana-palmeiras-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20130501
+DTEND;VALUE=DATE:20130502
+SUMMARY:TIJUANA | Libertadores | Oitavos de final | 🏟️ | Palmeiras 
+ 🇧🇷
+DESCRIPTION:Inicio: 03:30 (Europe/Madrid) · Copa Libertadores\nEstadio: Es
+ tadio Caliente\, Tijuana
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20130501-tijuana-palmeiras@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20130501T013000Z
+DTEND:20130501T031500Z
+SUMMARY:Tijuana 0-0 Palmeiras
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Caliente\, Tijuana
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20130515-palmeiras-tijuana-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20130515
+DTEND;VALUE=DATE:20130516
+SUMMARY:TIJUANA | Libertadores | Oitavos de final | ✈️ | Palmeiras 🇧
+ 🇷
+DESCRIPTION:Inicio: 03:00 (Europe/Madrid) · Copa Libertadores\nEstadio: Es
+ tádio Municipal Paulo Machado de Carvalho (Pacaembu)\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20130515-palmeiras-tijuana@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20130515T010000Z
+DTEND:20130515T024500Z
+SUMMARY:Palmeiras 1-2 Tijuana
+DESCRIPTION:Copa Libertadores
+LOCATION:Estádio Municipal Paulo Machado de Carvalho (Pacaembu)\, São Pau
+ lo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20130524-tijuana-atletico-mineiro-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20130524
+DTEND;VALUE=DATE:20130525
+SUMMARY:TIJUANA | Libertadores | Cuartos de final | 🏟️ | Atlético Min
+ eiro
+DESCRIPTION:Inicio: 02:30 (Europe/Madrid) · Copa Libertadores\nEstadio: Es
+ tadio Caliente\, Tijuana
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20130524-tijuana-atletico-mineiro@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20130524T003000Z
+DTEND:20130524T021500Z
+SUMMARY:Tijuana 2-2 Atlético Mineiro
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Caliente\, Tijuana
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20130531-atletico-mineiro-tijuana-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20130531
+DTEND;VALUE=DATE:20130601
+SUMMARY:TIJUANA | Libertadores | Cuartos de final | ✈️ | Atlético Mine
+ iro
+DESCRIPTION:Inicio: 03:00 (Europe/Madrid) · Copa Libertadores\nEstadio: Es
+ tádio Raimundo Sampaio (Independência)\, Belo Horizonte
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20130531-atletico-mineiro-tijuana@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20130531T010000Z
+DTEND:20130531T024500Z
+SUMMARY:Atlético Mineiro 1-1 Tijuana
+DESCRIPTION:Copa Libertadores
+LOCATION:Estádio Raimundo Sampaio (Independência)\, Belo Horizonte
+END:VEVENT
 BEGIN:VEVENT
 UID:concacafcc-20130807-luis-angel-firpo-tijuana-dia@sportcal
 DTSTAMP:20261218T015731Z

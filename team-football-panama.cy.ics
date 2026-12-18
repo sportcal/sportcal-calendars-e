@@ -4,8 +4,9 @@ PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Panama · Totes les competicions
-X-WR-CALDESC:Totes les competicions: CONCACAF NL\, Gold Cup.
-X-SPORTCAL-COMBINED:concacafnl,goldcup
+X-WR-CALDESC:Totes les competicions: CONCACAF NL\, Copa América\, Gold Cup
+ .
+X-SPORTCAL-COMBINED:concacafnl,copaamerica,goldcup
 BEGIN:VEVENT
 UID:goldcup-20110608-panama-guadeloupe@sportcal
 DTSTAMP:20261218T015454Z
@@ -313,6 +314,60 @@ DTEND:20150725T214500Z
 SUMMARY:United States 1-1 Panama
 DESCRIPTION:CONCACAF Gold Cup\nPanama won 2–3 on penalties.
 LOCATION:PPL Park\, Chester
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-20160607-panama-bolivia@sportcal
+DTSTAMP:20261218T031826Z
+DTSTART:20160606T230000Z
+DTEND:20160607T004500Z
+SUMMARY:Panama 2-1 Bolivia
+DESCRIPTION:Copa América
+LOCATION:Camping World Stadium\, Orlando\, Florida
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-20160607-panama-bolivia-dia@sportcal
+DTSTAMP:20261218T031826Z
+DTSTART;VALUE=DATE:20160607
+DTEND;VALUE=DATE:20160608
+SUMMARY:PANAMA | Copa América | Grŵp D | 🏟️ | Bolivia
+DESCRIPTION:Cic gyntaf: 01:00 (Europe/Madrid) · Copa América\nStadiwm: Ca
+ mping World Stadium\, Orlando\, Florida
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-20160611-argentina-panama-dia@sportcal
+DTSTAMP:20261218T031826Z
+DTSTART;VALUE=DATE:20160611
+DTEND;VALUE=DATE:20160612
+SUMMARY:PANAMA | Copa América | Grŵp D | ✈️ | Argentina
+DESCRIPTION:Cic gyntaf: 03:30 (Europe/Madrid) · Copa América\nStadiwm: So
+ ldier Field\, Chicago\, Illinois
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-20160611-argentina-panama@sportcal
+DTSTAMP:20261218T031826Z
+DTSTART:20160611T013000Z
+DTEND:20160611T031500Z
+SUMMARY:Argentina 5-0 Panama
+DESCRIPTION:Copa América
+LOCATION:Soldier Field\, Chicago\, Illinois
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-20160615-chile-panama-dia@sportcal
+DTSTAMP:20261218T031826Z
+DTSTART;VALUE=DATE:20160615
+DTEND;VALUE=DATE:20160616
+SUMMARY:PANAMA | Copa América | Grŵp D | ✈️ | Chile
+DESCRIPTION:Cic gyntaf: 02:00 (Europe/Madrid) · Copa América\nStadiwm: Li
+ ncoln Financial Field\, Philadelphia\, Pennsylvania
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-20160615-chile-panama@sportcal
+DTSTAMP:20261218T031826Z
+DTSTART:20160615T000000Z
+DTEND:20160615T014500Z
+SUMMARY:Chile 4-2 Panama
+DESCRIPTION:Copa América
+LOCATION:Lincoln Financial Field\, Philadelphia\, Pennsylvania
 END:VEVENT
 BEGIN:VEVENT
 UID:goldcup-20170708-united-states-panama-dia@sportcal
@@ -961,6 +1016,78 @@ DTEND:20240324T234500Z
 SUMMARY:Panama 0-1 Jamaica
 DESCRIPTION:CONCACAF Nations League
 LOCATION:AT&T Stadium\, Arlington
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-20240624-uruguay-panama-dia@sportcal
+DTSTAMP:20261218T031826Z
+DTSTART;VALUE=DATE:20240624
+DTEND;VALUE=DATE:20240625
+SUMMARY:PANAMA | Copa América | Grŵp C | ✈️ | Uruguay
+DESCRIPTION:Cic gyntaf: 03:00 (Europe/Madrid) · Copa América\nStadiwm: Ha
+ rd Rock Stadium\, Miami Gardens\, Florida
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-20240624-uruguay-panama@sportcal
+DTSTAMP:20261218T031826Z
+DTSTART:20240624T010000Z
+DTEND:20240624T024500Z
+SUMMARY:Uruguay 3-1 Panama
+DESCRIPTION:Copa América
+LOCATION:Hard Rock Stadium\, Miami Gardens\, Florida
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-20240628-panama-united-states@sportcal
+DTSTAMP:20261218T031826Z
+DTSTART:20240627T220000Z
+DTEND:20240627T234500Z
+SUMMARY:Panama 2-1 United States
+DESCRIPTION:Copa América
+LOCATION:Mercedes-Benz Stadium\, Atlanta\, Georgia
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-20240628-panama-united-states-dia@sportcal
+DTSTAMP:20261218T031826Z
+DTSTART;VALUE=DATE:20240628
+DTEND;VALUE=DATE:20240629
+SUMMARY:PANAMA | Copa América | Grŵp C | 🏟️ | United States
+DESCRIPTION:Cic gyntaf: 00:00 (Europe/Madrid) · Copa América\nStadiwm: Me
+ rcedes-Benz Stadium\, Atlanta\, Georgia
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-20240702-bolivia-panama-dia@sportcal
+DTSTAMP:20261218T031826Z
+DTSTART;VALUE=DATE:20240702
+DTEND;VALUE=DATE:20240703
+SUMMARY:PANAMA | Copa América | Grŵp C | ✈️ | Bolivia
+DESCRIPTION:Cic gyntaf: 03:00 (Europe/Madrid) · Copa América\nStadiwm: In
+ ter&Co Stadium\, Orlando\, Florida
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-20240702-bolivia-panama@sportcal
+DTSTAMP:20261218T031826Z
+DTSTART:20240702T010000Z
+DTEND:20240702T024500Z
+SUMMARY:Bolivia 1-3 Panama
+DESCRIPTION:Copa América
+LOCATION:Inter&Co Stadium\, Orlando\, Florida
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-20240707-colombia-panama@sportcal
+DTSTAMP:20261218T031826Z
+DTSTART:20240706T220000Z
+DTEND:20240706T234500Z
+SUMMARY:Colombia 5-0 Panama
+DESCRIPTION:Copa América
+LOCATION:State Farm Stadium\, Glendale\, Arizona
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-20240707-colombia-panama-dia@sportcal
+DTSTAMP:20261218T031826Z
+DTSTART;VALUE=DATE:20240707
+DTEND;VALUE=DATE:20240708
+SUMMARY:PANAMA | Copa América | Rownd yr wyth olaf | ✈️ | Colombia
+DESCRIPTION:Cic gyntaf: 00:00 (Europe/Madrid) · Copa América\nStadiwm: St
+ ate Farm Stadium\, Glendale\, Arizona
 END:VEVENT
 BEGIN:VEVENT
 UID:concacafnl-20241115-costa-rica-panama-dia@sportcal

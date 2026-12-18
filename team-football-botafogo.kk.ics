@@ -5,11 +5,12 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Botafogo · Totes les competicions
 X-WR-CALDESC:Totes les competicions: Club World Cup\, Copa do Brasil\, Inte
- rcontinental Cup.
-X-SPORTCAL-COMBINED:clubworldcup,copadobrasil,intercontinental
+ rcontinental Cup\, Libertadores\, Recopa\, Sudamericana.
+X-SPORTCAL-COMBINED:clubworldcup,copadobrasil,intercontinental,libertadores
+ ,recopasud,sudamericana
 BEGIN:VEVENT
 UID:copadobrasil-20110223-river-plate-botafogo-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20110223
 DTEND;VALUE=DATE:20110224
 SUMMARY:BOTAFOGO | Копа ду Бразил | First phase - Grup 25 | ✈
@@ -19,7 +20,7 @@ DESCRIPTION:Копа ду Бразил\nСтадион: Estádio Estadual L
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20110223-river-plate-botafogo@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20110223
 DTEND;VALUE=DATE:20110224
 SUMMARY:River Plate 1-0 Botafogo
@@ -28,7 +29,7 @@ LOCATION:Estádio Estadual Lourival Baptista (Batistão)\, Aracaju
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20110303-botafogo-river-plate-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20110303
 DTEND;VALUE=DATE:20110304
 SUMMARY:BOTAFOGO | Копа ду Бразил | First phase - Grup 25 | 
@@ -38,7 +39,7 @@ DESCRIPTION:Копа ду Бразил\nСтадион: Estádio Olímpico
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20110303-botafogo-river-plate@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20110303
 DTEND;VALUE=DATE:20110304
 SUMMARY:Botafogo 1-0 River Plate
@@ -47,7 +48,7 @@ LOCATION:Estádio Olímpico João Havelange (Engenhão)\, Rio de Janeiro
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20110330-parana-botafogo-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20110330
 DTEND;VALUE=DATE:20110331
 SUMMARY:BOTAFOGO | Копа ду Бразил | Second phase - Grup 45 | 
@@ -57,7 +58,7 @@ DESCRIPTION:Копа ду Бразил\nСтадион: Estádio Durival Br
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20110330-parana-botafogo@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20110330
 DTEND;VALUE=DATE:20110331
 SUMMARY:Paraná 1-2 Botafogo
@@ -66,7 +67,7 @@ LOCATION:Estádio Durival Britto e Silva (Vila Capanema)\, Curitiba
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20110406-botafogo-parana-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20110406
 DTEND;VALUE=DATE:20110407
 SUMMARY:BOTAFOGO | Копа ду Бразил | Second phase - Grup 45 | 
@@ -76,7 +77,7 @@ DESCRIPTION:Копа ду Бразил\nСтадион: Estádio Olímpico
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20110406-botafogo-parana@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20110406
 DTEND;VALUE=DATE:20110407
 SUMMARY:Botafogo 3-0 Paraná
@@ -85,7 +86,7 @@ LOCATION:Estádio Olímpico João Havelange (Engenhão)\, Rio de Janeiro
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20110413-botafogo-avai-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20110413
 DTEND;VALUE=DATE:20110414
 SUMMARY:BOTAFOGO | Копа ду Бразил | 1/8 финал - Grup 55 | 
@@ -95,7 +96,7 @@ DESCRIPTION:Копа ду Бразил\nСтадион: Estádio Olímpico
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20110413-botafogo-avai@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20110413
 DTEND;VALUE=DATE:20110414
 SUMMARY:Botafogo 2-2 Avaí
@@ -104,7 +105,7 @@ LOCATION:Estádio Olímpico João Havelange (Engenhão)\, Rio de Janeiro
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20110420-avai-botafogo-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20110420
 DTEND;VALUE=DATE:20110421
 SUMMARY:BOTAFOGO | Копа ду Бразил | 1/8 финал - Grup 55 | 
@@ -114,7 +115,7 @@ DESCRIPTION:Копа ду Бразил\nСтадион: Estádio Aderbal Ra
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20110420-avai-botafogo@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20110420
 DTEND;VALUE=DATE:20110421
 SUMMARY:Avaí 1-1 Botafogo
@@ -122,8 +123,124 @@ DESCRIPTION:Копа ду Бразил
 LOCATION:Estádio Aderbal Ramos da Silva (Ressacada)\, Florianópolis
 END:VEVENT
 BEGIN:VEVENT
+UID:sudamericana-20110811-atletico-mineiro-botafogo-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20110811
+DTEND;VALUE=DATE:20110812
+SUMMARY:BOTAFOGO | Sudamericana | Second stage | ✈️ | Atlético Mineiro
+DESCRIPTION:Басталуы: 02:50 (Europe/Madrid) · Copa Sudamericana\n
+ Стадион: Ipatingão\, Ipatinga
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20110811-atletico-mineiro-botafogo@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20110811T005000Z
+DTEND:20110811T023500Z
+SUMMARY:Atlético Mineiro 1-2 Botafogo
+DESCRIPTION:Copa Sudamericana
+LOCATION:Ipatingão\, Ipatinga
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20110824-botafogo-atletico-mineiro@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20110823T231500Z
+DTEND:20110824T010000Z
+SUMMARY:Botafogo 1-0 Atlético Mineiro
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estádio Olímpico João Havelange (Engenhão)\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20110824-botafogo-atletico-mineiro-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20110824
+DTEND;VALUE=DATE:20110825
+SUMMARY:BOTAFOGO | Sudamericana | Second stage | 🏟️ | Atlético Mineir
+ o
+DESCRIPTION:Басталуы: 01:15 (Europe/Madrid) · Copa Sudamericana\n
+ Стадион: Estádio Olímpico João Havelange (Engenhão)\, Rio de Ja
+ neiro
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20110930-botafogo-santa-fe-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20110930
+DTEND;VALUE=DATE:20111001
+SUMMARY:BOTAFOGO | Sudamericana | 1/8 финал | 🏟️ | Santa Fe 🇨
+ 🇴
+DESCRIPTION:Басталуы: 02:30 (Europe/Madrid) · Copa Sudamericana\n
+ Стадион: Estádio Olímpico João Havelange (Engenhão)\, Rio de Ja
+ neiro
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20110930-botafogo-santa-fe@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20110930T003000Z
+DTEND:20110930T021500Z
+SUMMARY:Botafogo 1-1 Santa Fe
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estádio Olímpico João Havelange (Engenhão)\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20111026-santa-fe-botafogo-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20111026
+DTEND;VALUE=DATE:20111027
+SUMMARY:BOTAFOGO | Sudamericana | 1/8 финал | ✈️ | Santa Fe 🇨
+ 🇴
+DESCRIPTION:Басталуы: 02:10 (Europe/Madrid) · Copa Sudamericana\n
+ Стадион: Estadio Nemesio Camacho "El Campín"\, Bogotá
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20111026-santa-fe-botafogo@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20111026T001000Z
+DTEND:20111026T015500Z
+SUMMARY:Santa Fe 4-1 Botafogo
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Nemesio Camacho "El Campín"\, Bogotá
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20120802-palmeiras-botafogo-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20120802
+DTEND;VALUE=DATE:20120803
+SUMMARY:BOTAFOGO | Sudamericana | Second stage | ✈️ | Palmeiras 🇧
+ 🇷
+DESCRIPTION:Басталуы: 02:50 (Europe/Madrid) · Copa Sudamericana\n
+ Стадион: Arena Barueri\, Barueri
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20120802-palmeiras-botafogo@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20120802T005000Z
+DTEND:20120802T023500Z
+SUMMARY:Palmeiras 2-0 Botafogo
+DESCRIPTION:Copa Sudamericana
+LOCATION:Arena Barueri\, Barueri
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20120823-botafogo-palmeiras-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20120823
+DTEND;VALUE=DATE:20120824
+SUMMARY:BOTAFOGO | Sudamericana | Second stage | 🏟️ | Palmeiras 🇧
+ 🇷
+DESCRIPTION:Басталуы: 03:00 (Europe/Madrid) · Copa Sudamericana\n
+ Стадион: Estádio Olímpico João Havelange (Engenhão)\, Rio de Ja
+ neiro
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20120823-botafogo-palmeiras@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20120823T010000Z
+DTEND:20120823T024500Z
+SUMMARY:Botafogo 3-1 Palmeiras
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estádio Olímpico João Havelange (Engenhão)\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
 UID:copadobrasil-20130418-sobradinho-botafogo@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART:20130417T223000Z
 DTEND:20130418T001500Z
 SUMMARY:Sobradinho 0-0 Botafogo
@@ -132,7 +249,7 @@ LOCATION:Bezerrão\, Gama
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20130418-sobradinho-botafogo-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20130418
 DTEND;VALUE=DATE:20130419
 SUMMARY:BOTAFOGO | Копа ду Бразил | Бірінші кезең -
@@ -142,7 +259,7 @@ DESCRIPTION:Басталуы: 00:30 (Europe/Madrid) · Копа ду Бра
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20130425-botafogo-sobradinho@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART:20130424T223000Z
 DTEND:20130425T001500Z
 SUMMARY:Botafogo 2-0 Sobradinho
@@ -151,7 +268,7 @@ LOCATION:Estádio Raulino de Oliveira\, Volta Redonda
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20130425-botafogo-sobradinho-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20130425
 DTEND;VALUE=DATE:20130426
 SUMMARY:BOTAFOGO | Копа ду Бразил | Бірінші кезең -
@@ -161,7 +278,7 @@ DESCRIPTION:Басталуы: 00:30 (Europe/Madrid) · Копа ду Бра
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20130503-crb-botafogo@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART:20130502T223000Z
 DTEND:20130503T001500Z
 SUMMARY:CRB 0-0 Botafogo
@@ -170,7 +287,7 @@ LOCATION:Estádio Rei Pelé\, Maceió
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20130503-crb-botafogo-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20130503
 DTEND;VALUE=DATE:20130504
 SUMMARY:BOTAFOGO | Копа ду Бразил | Екінші кезең - 
@@ -180,7 +297,7 @@ DESCRIPTION:Басталуы: 00:30 (Europe/Madrid) · Копа ду Бра
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20130523-botafogo-crb-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20130523
 DTEND;VALUE=DATE:20130524
 SUMMARY:BOTAFOGO | Копа ду Бразил | Екінші кезең - 
@@ -190,7 +307,7 @@ DESCRIPTION:Басталуы: 03:00 (Europe/Madrid) · Копа ду Бра
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20130523-botafogo-crb@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART:20130523T010000Z
 DTEND:20130523T024500Z
 SUMMARY:Botafogo 3-0 CRB
@@ -199,7 +316,7 @@ LOCATION:Estádio Raulino de Oliveira\, Volta Redonda
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20130704-botafogo-figueirense-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20130704
 DTEND;VALUE=DATE:20130705
 SUMMARY:BOTAFOGO | Копа ду Бразил | Үшінші кезең - 
@@ -209,7 +326,7 @@ DESCRIPTION:Басталуы: 02:50 (Europe/Madrid) · Копа ду Бра
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20130704-botafogo-figueirense@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART:20130704T005000Z
 DTEND:20130704T023500Z
 SUMMARY:Botafogo 1-0 Figueirense
@@ -218,7 +335,7 @@ LOCATION:Estádio Raulino de Oliveira\, Volta Redonda
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20130725-figueirense-botafogo-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20130725
 DTEND;VALUE=DATE:20130726
 SUMMARY:BOTAFOGO | Копа ду Бразил | Үшінші кезең - 
@@ -228,7 +345,7 @@ DESCRIPTION:Басталуы: 02:50 (Europe/Madrid) · Копа ду Бра
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20130725-figueirense-botafogo@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART:20130725T005000Z
 DTEND:20130725T023500Z
 SUMMARY:Figueirense 1-0 Botafogo
@@ -237,7 +354,7 @@ LOCATION:Estádio Orlando Scarpelli\, Florianópolis
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20130823-botafogo-atletico-mineiro-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20130823
 DTEND;VALUE=DATE:20130824
 SUMMARY:BOTAFOGO | Копа ду Бразил | 1/8 финал - Бірін
@@ -247,7 +364,7 @@ DESCRIPTION:Басталуы: 02:50 (Europe/Madrid) · Копа ду Бра
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20130823-botafogo-atletico-mineiro@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART:20130823T005000Z
 DTEND:20130823T023500Z
 SUMMARY:Botafogo 4-2 Atlético Mineiro
@@ -256,7 +373,7 @@ LOCATION:Estádio do Maracanã\, Rio de Janeiro
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20130829-atletico-mineiro-botafogo@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART:20130828T223000Z
 DTEND:20130829T001500Z
 SUMMARY:Atlético Mineiro 2-2 Botafogo
@@ -265,7 +382,7 @@ LOCATION:Estádio Independência\, Belo Horizonte
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20130829-atletico-mineiro-botafogo-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20130829
 DTEND;VALUE=DATE:20130830
 SUMMARY:BOTAFOGO | Копа ду Бразил | 1/8 финал - Қарым
@@ -275,7 +392,7 @@ DESCRIPTION:Басталуы: 00:30 (Europe/Madrid) · Копа ду Бра
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20130926-botafogo-flamengo-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20130926
 DTEND;VALUE=DATE:20130927
 SUMMARY:BOTAFOGO | Копа ду Бразил | Ширек финалдар
@@ -285,7 +402,7 @@ DESCRIPTION:Басталуы: 02:50 (Europe/Madrid) · Копа ду Бра
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20130926-botafogo-flamengo@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART:20130926T005000Z
 DTEND:20130926T023500Z
 SUMMARY:Botafogo 1-1 Flamengo
@@ -294,7 +411,7 @@ LOCATION:Estádio do Maracanã\, Rio de Janeiro
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20131024-flamengo-botafogo@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART:20131023T235000Z
 DTEND:20131024T013500Z
 SUMMARY:Flamengo 4-0 Botafogo
@@ -303,7 +420,7 @@ LOCATION:Estádio do Maracanã\, Rio de Janeiro
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20131024-flamengo-botafogo-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20131024
 DTEND;VALUE=DATE:20131025
 SUMMARY:BOTAFOGO | Копа ду Бразил | Ширек финалдар
@@ -312,8 +429,118 @@ DESCRIPTION:Басталуы: 01:50 (Europe/Madrid) · Копа ду Бра
  зил\nСтадион: Estádio do Maracanã\, Rio de Janeiro
 END:VEVENT
 BEGIN:VEVENT
+UID:libertadores-20140130-deportivo-quito-botafogo-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20140130
+DTEND;VALUE=DATE:20140131
+SUMMARY:BOTAFOGO | Libertadores | First stage | ✈️ | Deportivo Quito
+DESCRIPTION:Басталуы: 01:00 (Europe/Madrid) · Copa Libertadores\n
+ Стадион: Estadio Olímpico Atahualpa\, Quito
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20140130-deportivo-quito-botafogo@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20140130T000000Z
+DTEND:20140130T014500Z
+SUMMARY:Deportivo Quito 1-0 Botafogo
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Olímpico Atahualpa\, Quito
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20140206-botafogo-deportivo-quito-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20140206
+DTEND;VALUE=DATE:20140207
+SUMMARY:BOTAFOGO | Libertadores | First stage | 🏟️ | Deportivo Quito
+DESCRIPTION:Басталуы: 01:00 (Europe/Madrid) · Copa Libertadores\n
+ Стадион: Estádio do Maracanã\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20140206-botafogo-deportivo-quito@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20140206T000000Z
+DTEND:20140206T014500Z
+SUMMARY:Botafogo 4-0 Deportivo Quito
+DESCRIPTION:Copa Libertadores
+LOCATION:Estádio do Maracanã\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20140211-botafogo-san-lorenzo-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20140211
+DTEND;VALUE=DATE:20140212
+SUMMARY:BOTAFOGO | Libertadores | Grup 2 | 🏟️ | San Lorenzo
+DESCRIPTION:Басталуы: 23:00 (Europe/Madrid) · Copa Libertadores\n
+ Стадион: Estádio do Maracanã\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20140211-botafogo-san-lorenzo@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20140211T220000Z
+DTEND:20140211T234500Z
+SUMMARY:Botafogo 2-0 San Lorenzo
+DESCRIPTION:Copa Libertadores
+LOCATION:Estádio do Maracanã\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20140226-union-espanola-botafogo-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20140226
+DTEND;VALUE=DATE:20140227
+SUMMARY:BOTAFOGO | Libertadores | Grup 2 | ✈️ | Unión Española
+DESCRIPTION:Басталуы: 23:45 (Europe/Madrid) · Copa Libertadores\n
+ Стадион: Estadio Santa Laura-Universidad SEK\, Independencia
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20140226-union-espanola-botafogo@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20140226T224500Z
+DTEND:20140227T003000Z
+SUMMARY:Unión Española 1-1 Botafogo
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Santa Laura-Universidad SEK\, Independencia
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20140312-independiente-del-valle-botafogo-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20140312
+DTEND;VALUE=DATE:20140313
+SUMMARY:BOTAFOGO | Libertadores | Grup 2 | ✈️ | Independiente del Valle
+  🇪🇨
+DESCRIPTION:Басталуы: 23:45 (Europe/Madrid) · Copa Libertadores\n
+ Стадион: Estadio Rumiñahui\, Sangolquí
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20140312-independiente-del-valle-botafogo@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20140312T224500Z
+DTEND:20140313T003000Z
+SUMMARY:Independiente del Valle 2-1 Botafogo
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Rumiñahui\, Sangolquí
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20140319-botafogo-independiente-del-valle-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20140319
+DTEND;VALUE=DATE:20140320
+SUMMARY:BOTAFOGO | Libertadores | Grup 2 | 🏟️ | Independiente del Vall
+ e 🇪🇨
+DESCRIPTION:Басталуы: 02:00 (Europe/Madrid) · Copa Libertadores\n
+ Стадион: Estádio do Maracanã\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20140319-botafogo-independiente-del-valle@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20140319T010000Z
+DTEND:20140319T024500Z
+SUMMARY:Botafogo 1-0 Independiente del Valle
+DESCRIPTION:Copa Libertadores
+LOCATION:Estádio do Maracanã\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
 UID:copadobrasil-20140403-botafogo-goias@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART:20140402T223000Z
 DTEND:20140403T001500Z
 SUMMARY:Botafogo 2-0 Goiás
@@ -321,8 +548,17 @@ DESCRIPTION:Копа ду Бразил
 LOCATION:Almeidão\, João Pessoa
 END:VEVENT
 BEGIN:VEVENT
+UID:libertadores-20140403-botafogo-union-espanola@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20140402T224500Z
+DTEND:20140403T003000Z
+SUMMARY:Botafogo 0-1 Unión Española
+DESCRIPTION:Copa Libertadores
+LOCATION:Estádio do Maracanã\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
 UID:copadobrasil-20140403-botafogo-goias-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20140403
 DTEND;VALUE=DATE:20140404
 SUMMARY:BOTAFOGO | Копа ду Бразил | Бірінші кезең |
@@ -331,8 +567,35 @@ DESCRIPTION:Басталуы: 00:30 (Europe/Madrid) · Копа ду Бра
  зил\nСтадион: Almeidão\, João Pessoa
 END:VEVENT
 BEGIN:VEVENT
+UID:libertadores-20140403-botafogo-union-espanola-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20140403
+DTEND;VALUE=DATE:20140404
+SUMMARY:BOTAFOGO | Libertadores | Grup 2 | 🏟️ | Unión Española
+DESCRIPTION:Басталуы: 00:45 (Europe/Madrid) · Copa Libertadores\n
+ Стадион: Estádio do Maracanã\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20140410-san-lorenzo-botafogo-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20140410
+DTEND;VALUE=DATE:20140411
+SUMMARY:BOTAFOGO | Libertadores | Grup 2 | ✈️ | San Lorenzo
+DESCRIPTION:Басталуы: 03:00 (Europe/Madrid) · Copa Libertadores\n
+ Стадион: Estadio Pedro Bidegain\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20140410-san-lorenzo-botafogo@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20140410T010000Z
+DTEND:20140410T024500Z
+SUMMARY:San Lorenzo 3-0 Botafogo
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Pedro Bidegain\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
 UID:copadobrasil-20140417-goias-botafogo-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20140417
 DTEND;VALUE=DATE:20140418
 SUMMARY:BOTAFOGO | Копа ду Бразил | Бірінші кезең |
@@ -342,7 +605,7 @@ DESCRIPTION:Басталуы: 03:00 (Europe/Madrid) · Копа ду Бра
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20140417-goias-botafogo@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART:20140417T010000Z
 DTEND:20140417T024500Z
 SUMMARY:Goiás 0-0 Botafogo
@@ -351,7 +614,7 @@ LOCATION:Estádio Serra Dourada\, Goiânia
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20140515-botafogo-santa-cruz-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20140515
 DTEND;VALUE=DATE:20140516
 SUMMARY:BOTAFOGO | Копа ду Бразил | Екінші кезең | 
@@ -361,7 +624,7 @@ DESCRIPTION:Басталуы: 03:00 (Europe/Madrid) · Копа ду Бра
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20140515-botafogo-santa-cruz@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART:20140515T010000Z
 DTEND:20140515T024500Z
 SUMMARY:Botafogo 1-1 Santa Cruz
@@ -370,7 +633,7 @@ LOCATION:Almeidão\, João Pessoa
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20140724-santa-cruz-botafogo-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20140724
 DTEND;VALUE=DATE:20140725
 SUMMARY:BOTAFOGO | Копа ду Бразил | Екінші кезең | 
@@ -380,7 +643,7 @@ DESCRIPTION:Басталуы: 03:00 (Europe/Madrid) · Копа ду Бра
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20140724-santa-cruz-botafogo@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART:20140724T010000Z
 DTEND:20140724T024500Z
 SUMMARY:Santa Cruz 2-1 Botafogo
@@ -389,7 +652,7 @@ LOCATION:Estádio do Arruda\, Recife
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20140828-botafogo-ceara-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20140828
 DTEND;VALUE=DATE:20140829
 SUMMARY:BOTAFOGO | Копа ду Бразил | 1/8 финал | 🏟️ | 
@@ -400,7 +663,7 @@ DESCRIPTION:Басталуы: 03:00 (Europe/Madrid) · Копа ду Бра
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20140828-botafogo-ceara@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART:20140828T010000Z
 DTEND:20140828T024500Z
 SUMMARY:Botafogo 1-2 Ceará
@@ -409,7 +672,7 @@ LOCATION:Estádio Jornalista Mário Filho (Maracanã)\, Rio de Janeiro
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20140904-ceara-botafogo-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20140904
 DTEND;VALUE=DATE:20140905
 SUMMARY:BOTAFOGO | Копа ду Бразил | 1/8 финал | ✈️ | C
@@ -420,7 +683,7 @@ DESCRIPTION:Басталуы: 03:00 (Europe/Madrid) · Копа ду Бра
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20140904-ceara-botafogo@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART:20140904T010000Z
 DTEND:20140904T024500Z
 SUMMARY:Ceará 3-4 Botafogo
@@ -429,7 +692,7 @@ LOCATION:Estádio Governador Plácido Castelo (Castelão)\, Fortaleza
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20141002-botafogo-santos@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART:20141001T223000Z
 DTEND:20141002T001500Z
 SUMMARY:Botafogo 2-3 Santos
@@ -438,7 +701,7 @@ LOCATION:Estádio Jornalista Mário Filho (Maracanã)\, Rio de Janeiro
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20141002-botafogo-santos-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20141002
 DTEND;VALUE=DATE:20141003
 SUMMARY:BOTAFOGO | Копа ду Бразил | Ширек финалдар
@@ -449,7 +712,7 @@ DESCRIPTION:Басталуы: 00:30 (Europe/Madrid) · Копа ду Бра
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20141017-santos-botafogo-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20141017
 DTEND;VALUE=DATE:20141018
 SUMMARY:BOTAFOGO | Копа ду Бразил | Ширек финалдар
@@ -460,7 +723,7 @@ DESCRIPTION:Басталуы: 02:30 (Europe/Madrid) · Копа ду Бра
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20141017-santos-botafogo@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART:20141017T003000Z
 DTEND:20141017T021500Z
 SUMMARY:Santos 5-0 Botafogo
@@ -470,7 +733,7 @@ LOCATION:Estádio Municipal Paulo Machado de Carvalho (Pacaembu)\, São Pau
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20150402-botafogo-botafogo-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20150402
 DTEND;VALUE=DATE:20150403
 SUMMARY:BOTAFOGO | Копа ду Бразил | Бірінші кезең |
@@ -480,7 +743,7 @@ DESCRIPTION:Басталуы: 03:00 (Europe/Madrid) · Копа ду Бра
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20150402-botafogo-botafogo@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART:20150402T010000Z
 DTEND:20150402T024500Z
 SUMMARY:Botafogo 2-2 Botafogo
@@ -489,7 +752,7 @@ LOCATION:Almeidão\, João Pessoa
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20150416-botafogo-botafogo@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART:20150415T223000Z
 DTEND:20150416T001500Z
 SUMMARY:Botafogo 4-2 Botafogo
@@ -498,7 +761,7 @@ LOCATION:Engenhão\, Rio de Janeiro
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20150416-botafogo-botafogo-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20150416
 DTEND;VALUE=DATE:20150417
 SUMMARY:BOTAFOGO | Копа ду Бразил | Бірінші кезең |
@@ -508,7 +771,7 @@ DESCRIPTION:Басталуы: 00:30 (Europe/Madrid) · Копа ду Бра
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20150430-capivariano-botafogo-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20150430
 DTEND;VALUE=DATE:20150501
 SUMMARY:BOTAFOGO | Копа ду Бразил | Екінші кезең | 
@@ -518,7 +781,7 @@ DESCRIPTION:Басталуы: 03:00 (Europe/Madrid) · Копа ду Бра
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20150430-capivariano-botafogo@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART:20150430T010000Z
 DTEND:20150430T024500Z
 SUMMARY:Capivariano 1-2 Botafogo
@@ -527,7 +790,7 @@ LOCATION:Arena Capivari\, Capivari
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20150507-botafogo-capivariano-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20150507
 DTEND;VALUE=DATE:20150508
 SUMMARY:BOTAFOGO | Копа ду Бразил | Екінші кезең | 
@@ -538,7 +801,7 @@ DESCRIPTION:Басталуы: 03:00 (Europe/Madrid) · Копа ду Бра
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20150507-botafogo-capivariano@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART:20150507T010000Z
 DTEND:20150507T024500Z
 SUMMARY:Botafogo 3-0 Capivariano
@@ -547,7 +810,7 @@ LOCATION:Estádio Nílton Santos (Engenhão)\, Rio de Janeiro
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20150521-figueirense-botafogo@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART:20150520T223000Z
 DTEND:20150521T001500Z
 SUMMARY:Figueirense 2-2 Botafogo
@@ -556,7 +819,7 @@ LOCATION:Estádio Orlando Scarpelli\, Florianópolis
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20150521-figueirense-botafogo-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20150521
 DTEND;VALUE=DATE:20150522
 SUMMARY:BOTAFOGO | Копа ду Бразил | Үшінші кезең | 
@@ -566,7 +829,7 @@ DESCRIPTION:Басталуы: 00:30 (Europe/Madrid) · Копа ду Бра
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20150715-botafogo-figueirense-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20150715
 DTEND;VALUE=DATE:20150716
 SUMMARY:BOTAFOGO | Копа ду Бразил | Үшінші кезең | 
@@ -577,7 +840,7 @@ DESCRIPTION:Басталуы: 02:00 (Europe/Madrid) · Копа ду Бра
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20150715-botafogo-figueirense@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART:20150715T000000Z
 DTEND:20150715T014500Z
 SUMMARY:Botafogo 0-1 Figueirense
@@ -586,7 +849,7 @@ LOCATION:Estádio Nílton Santos (Engenhão)\, Rio de Janeiro
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20160316-linense-botafogo-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20160316
 DTEND;VALUE=DATE:20160317
 SUMMARY:BOTAFOGO | Копа ду Бразил | Бірінші кезең |
@@ -596,7 +859,7 @@ DESCRIPTION:Копа ду Бразил\nСтадион: Estádio Gilberto S
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20160316-linense-botafogo@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20160316
 DTEND;VALUE=DATE:20160317
 SUMMARY:Linense 1-1 Botafogo
@@ -605,7 +868,7 @@ LOCATION:Estádio Gilberto Siqueira Lopes\, Lins
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20160405-coruripe-botafogo-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20160405
 DTEND;VALUE=DATE:20160406
 SUMMARY:BOTAFOGO | Копа ду Бразил | Бірінші кезең |
@@ -615,7 +878,7 @@ DESCRIPTION:Копа ду Бразил\nСтадион: Estádio Gerson Ama
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20160405-coruripe-botafogo@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20160405
 DTEND;VALUE=DATE:20160406
 SUMMARY:Coruripe 0-1 Botafogo
@@ -624,7 +887,7 @@ LOCATION:Estádio Gerson Amaral\, Coruripe
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20160406-botafogo-linense-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20160406
 DTEND;VALUE=DATE:20160407
 SUMMARY:BOTAFOGO | Копа ду Бразил | Бірінші кезең |
@@ -634,7 +897,7 @@ DESCRIPTION:Копа ду Бразил\nСтадион: Estádio José Amé
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20160406-botafogo-linense@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20160406
 DTEND;VALUE=DATE:20160407
 SUMMARY:Botafogo 1-1 Linense
@@ -643,7 +906,7 @@ LOCATION:Estádio José Américo de Almeida Filho\, João Pessoa
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20160428-botafogo-coruripe-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20160428
 DTEND;VALUE=DATE:20160429
 SUMMARY:BOTAFOGO | Копа ду Бразил | Бірінші кезең |
@@ -653,7 +916,7 @@ DESCRIPTION:Копа ду Бразил\nСтадион: Estádio de Los Lar
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20160428-botafogo-coruripe@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20160428
 DTEND;VALUE=DATE:20160429
 SUMMARY:Botafogo 1-1 Coruripe
@@ -662,7 +925,7 @@ LOCATION:Estádio de Los Larios\, Duque de Caxias
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20160511-river-botafogo-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20160511
 DTEND;VALUE=DATE:20160512
 SUMMARY:BOTAFOGO | Копа ду Бразил | Екінші кезең | 
@@ -672,7 +935,7 @@ DESCRIPTION:Копа ду Бразил\nСтадион: Albertão\, Teresin
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20160511-river-botafogo@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20160511
 DTEND;VALUE=DATE:20160512
 SUMMARY:Ríver 0-1 Botafogo
@@ -681,7 +944,7 @@ LOCATION:Albertão\, Teresina
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20160512-juazeirense-botafogo-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20160512
 DTEND;VALUE=DATE:20160513
 SUMMARY:BOTAFOGO | Копа ду Бразил | Екінші кезең | 
@@ -691,7 +954,7 @@ DESCRIPTION:Копа ду Бразил\nСтадион: Estádio Municipal
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20160512-juazeirense-botafogo@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20160512
 DTEND;VALUE=DATE:20160513
 SUMMARY:Juazeirense 1-2 Botafogo
@@ -700,7 +963,7 @@ LOCATION:Estádio Municipal Adauto Moraes\, Juazeiro
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20160518-botafogo-river-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20160518
 DTEND;VALUE=DATE:20160519
 SUMMARY:BOTAFOGO | Копа ду Бразил | Екінші кезең | 
@@ -710,7 +973,7 @@ DESCRIPTION:Копа ду Бразил\nСтадион: Almeidão\, João P
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20160518-botafogo-river@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20160518
 DTEND;VALUE=DATE:20160519
 SUMMARY:Botafogo 1-0 Ríver
@@ -719,7 +982,7 @@ LOCATION:Almeidão\, João Pessoa
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20160519-botafogo-juazeirense-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20160519
 DTEND;VALUE=DATE:20160520
 SUMMARY:BOTAFOGO | Копа ду Бразил | Екінші кезең | 
@@ -729,7 +992,7 @@ DESCRIPTION:Копа ду Бразил\nСтадион: Estádio De Los Lar
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20160519-botafogo-juazeirense@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20160519
 DTEND;VALUE=DATE:20160520
 SUMMARY:Botafogo 1-0 Juazeirense
@@ -738,7 +1001,7 @@ LOCATION:Estádio De Los Larios\, Duque de Caxias
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20160713-botafogo-ceara-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20160713
 DTEND;VALUE=DATE:20160714
 SUMMARY:BOTAFOGO | Копа ду Бразил | Үшінші кезең | 
@@ -748,7 +1011,7 @@ DESCRIPTION:Копа ду Бразил\nСтадион: Almeidão\, João P
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20160713-botafogo-ceara@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20160713
 DTEND;VALUE=DATE:20160714
 SUMMARY:Botafogo 3-0 Ceará
@@ -757,7 +1020,7 @@ LOCATION:Almeidão\, João Pessoa
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20160713-bragantino-botafogo-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20160713
 DTEND;VALUE=DATE:20160714
 SUMMARY:BOTAFOGO | Копа ду Бразил | Үшінші кезең | 
@@ -767,7 +1030,7 @@ DESCRIPTION:Копа ду Бразил\nСтадион: Estádio Nabi Abi C
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20160713-bragantino-botafogo@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20160713
 DTEND;VALUE=DATE:20160714
 SUMMARY:Bragantino 2-2 Botafogo
@@ -776,7 +1039,7 @@ LOCATION:Estádio Nabi Abi Chedid\, Bragança Paulista
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20160720-ceara-botafogo-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20160720
 DTEND;VALUE=DATE:20160721
 SUMMARY:BOTAFOGO | Копа ду Бразил | Үшінші кезең | 
@@ -786,7 +1049,7 @@ DESCRIPTION:Копа ду Бразил\nСтадион: Estádio Presidente
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20160720-ceara-botafogo@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20160720
 DTEND;VALUE=DATE:20160721
 SUMMARY:Ceará 0-0 Botafogo
@@ -795,7 +1058,7 @@ LOCATION:Estádio Presidente Vargas\, Fortaleza
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20160727-botafogo-bragantino-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20160727
 DTEND;VALUE=DATE:20160728
 SUMMARY:BOTAFOGO | Копа ду Бразил | Үшінші кезең | 
@@ -805,7 +1068,7 @@ DESCRIPTION:Копа ду Бразил\nСтадион: Arena Botafogo\, Ri
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20160727-botafogo-bragantino@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20160727
 DTEND;VALUE=DATE:20160728
 SUMMARY:Botafogo 1-0 Bragantino
@@ -814,7 +1077,7 @@ LOCATION:Arena Botafogo\, Rio de Janeiro
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20160831-palmeiras-botafogo-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20160831
 DTEND;VALUE=DATE:20160901
 SUMMARY:BOTAFOGO | Копа ду Бразил | 1/8 финал | ✈️ | P
@@ -824,7 +1087,7 @@ DESCRIPTION:Копа ду Бразил\nСтадион: Allianz Parque\, S
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20160831-palmeiras-botafogo@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20160831
 DTEND;VALUE=DATE:20160901
 SUMMARY:Palmeiras 3-0 Botafogo
@@ -833,7 +1096,7 @@ LOCATION:Allianz Parque\, São Paulo
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20160901-botafogo-cruzeiro-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20160901
 DTEND;VALUE=DATE:20160902
 SUMMARY:BOTAFOGO | Копа ду Бразил | 1/8 финал | 🏟️ | 
@@ -843,7 +1106,7 @@ DESCRIPTION:Копа ду Бразил\nСтадион: Estádio Luso-Brasi
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20160901-botafogo-cruzeiro@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20160901
 DTEND;VALUE=DATE:20160902
 SUMMARY:Botafogo 2-5 Cruzeiro
@@ -852,7 +1115,7 @@ LOCATION:Estádio Luso-Brasileiro\, Rio de Janeiro
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20160921-botafogo-palmeiras-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20160921
 DTEND;VALUE=DATE:20160922
 SUMMARY:BOTAFOGO | Копа ду Бразил | 1/8 финал | 🏟️ | 
@@ -862,7 +1125,7 @@ DESCRIPTION:Копа ду Бразил\nСтадион: Almeidão\, João P
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20160921-botafogo-palmeiras@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20160921
 DTEND;VALUE=DATE:20160922
 SUMMARY:Botafogo 1-0 Palmeiras
@@ -871,7 +1134,7 @@ LOCATION:Almeidão\, João Pessoa
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20160921-cruzeiro-botafogo-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20160921
 DTEND;VALUE=DATE:20160922
 SUMMARY:BOTAFOGO | Копа ду Бразил | 1/8 финал | ✈️ | C
@@ -881,7 +1144,7 @@ DESCRIPTION:Копа ду Бразил\nСтадион: Mineirão\, Belo Ho
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20160921-cruzeiro-botafogo@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20160921
 DTEND;VALUE=DATE:20160922
 SUMMARY:Cruzeiro 1-0 Botafogo
@@ -889,8 +1152,27 @@ DESCRIPTION:Копа ду Бразил
 LOCATION:Mineirão\, Belo Horizonte
 END:VEVENT
 BEGIN:VEVENT
+UID:libertadores-20170202-botafogo-colo-colo@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20170201T234500Z
+DTEND:20170202T013000Z
+SUMMARY:Botafogo 2-1 Colo-Colo
+DESCRIPTION:Copa Libertadores
+LOCATION:Estádio Olímpico João Havelange\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20170202-botafogo-colo-colo-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20170202
+DTEND;VALUE=DATE:20170203
+SUMMARY:BOTAFOGO | Libertadores | Second stage | 🏟️ | Colo-Colo 🇨
+ 🇱
+DESCRIPTION:Басталуы: 00:45 (Europe/Madrid) · Copa Libertadores\n
+ Стадион: Estádio Olímpico João Havelange\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
 UID:copadobrasil-20170209-sao-francisco-botafogo@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART:20170208T233000Z
 DTEND:20170209T011500Z
 SUMMARY:São Francisco 3-0 Botafogo
@@ -898,8 +1180,17 @@ DESCRIPTION:Копа ду Бразил
 LOCATION:Estádio Jader Barbalho\, Santarém
 END:VEVENT
 BEGIN:VEVENT
+UID:libertadores-20170209-colo-colo-botafogo@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20170208T234500Z
+DTEND:20170209T013000Z
+SUMMARY:Colo-Colo 1-1 Botafogo
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Monumental David Arellano\, Santiago
+END:VEVENT
+BEGIN:VEVENT
 UID:copadobrasil-20170209-sao-francisco-botafogo-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20170209
 DTEND;VALUE=DATE:20170210
 SUMMARY:BOTAFOGO | Копа ду Бразил | Бірінші кезең |
@@ -908,8 +1199,108 @@ DESCRIPTION:Басталуы: 00:30 (Europe/Madrid) · Копа ду Бра
  зил\nСтадион: Estádio Jader Barbalho\, Santarém
 END:VEVENT
 BEGIN:VEVENT
+UID:libertadores-20170209-colo-colo-botafogo-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20170209
+DTEND;VALUE=DATE:20170210
+SUMMARY:BOTAFOGO | Libertadores | Second stage | ✈️ | Colo-Colo 🇨
+ 🇱
+DESCRIPTION:Басталуы: 00:45 (Europe/Madrid) · Copa Libertadores\n
+ Стадион: Estadio Monumental David Arellano\, Santiago
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20170216-botafogo-olimpia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20170215T234500Z
+DTEND:20170216T013000Z
+SUMMARY:Botafogo 1-0 Olimpia
+DESCRIPTION:Copa Libertadores
+LOCATION:Estádio Olímpico João Havelange\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20170216-botafogo-olimpia-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20170216
+DTEND;VALUE=DATE:20170217
+SUMMARY:BOTAFOGO | Libertadores | Third stage | 🏟️ | Olimpia 🇵🇾
+DESCRIPTION:Басталуы: 00:45 (Europe/Madrid) · Copa Libertadores\n
+ Стадион: Estádio Olímpico João Havelange\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20170223-olimpia-botafogo-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20170223
+DTEND;VALUE=DATE:20170224
+SUMMARY:BOTAFOGO | Libertadores | Third stage | ✈️ | Olimpia 🇵🇾
+DESCRIPTION:Басталуы: 01:45 (Europe/Madrid) · Copa Libertadores\n
+ Стадион: Estadio Defensores del Chaco\, Asunción
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20170223-olimpia-botafogo@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20170223T004500Z
+DTEND:20170223T023000Z
+SUMMARY:Olimpia 1-0 Botafogo
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Defensores del Chaco\, Asunción
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20170315-botafogo-estudiantes-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20170315
+DTEND;VALUE=DATE:20170316
+SUMMARY:BOTAFOGO | Libertadores | Grup 1 | 🏟️ | Estudiantes
+DESCRIPTION:Басталуы: 01:00 (Europe/Madrid) · Copa Libertadores\n
+ Стадион: Estádio Olímpico Nilton Santos\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20170315-botafogo-estudiantes@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20170315T000000Z
+DTEND:20170315T014500Z
+SUMMARY:Botafogo 2-1 Estudiantes
+DESCRIPTION:Copa Libertadores
+LOCATION:Estádio Olímpico Nilton Santos\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20170414-atletico-nacional-botafogo-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20170414
+DTEND;VALUE=DATE:20170415
+SUMMARY:BOTAFOGO | Libertadores | Grup 1 | ✈️ | Atlético Nacional
+DESCRIPTION:Басталуы: 02:45 (Europe/Madrid) · Copa Libertadores\n
+ Стадион: Estadio Atanasio Girardot\, Medellín
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20170414-atletico-nacional-botafogo@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20170414T004500Z
+DTEND:20170414T023000Z
+SUMMARY:Atlético Nacional 0-2 Botafogo
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Atanasio Girardot\, Medellín
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20170421-barcelona-sc-botafogo-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20170421
+DTEND;VALUE=DATE:20170422
+SUMMARY:BOTAFOGO | Libertadores | Grup 1 | ✈️ | Barcelona SC
+DESCRIPTION:Басталуы: 02:45 (Europe/Madrid) · Copa Libertadores\n
+ Стадион: Estadio Monumental Isidro Romero Carbo\, Guayaquil
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20170421-barcelona-sc-botafogo@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20170421T004500Z
+DTEND:20170421T023000Z
+SUMMARY:Barcelona SC 1-1 Botafogo
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Monumental Isidro Romero Carbo\, Guayaquil
+END:VEVENT
+BEGIN:VEVENT
 UID:copadobrasil-20170427-botafogo-sport-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20170427
 DTEND;VALUE=DATE:20170428
 SUMMARY:BOTAFOGO | Копа ду Бразил | Seeding | 🏟️ | Sport 
@@ -919,7 +1310,7 @@ DESCRIPTION:Басталуы: 02:45 (Europe/Madrid) · Копа ду Бра
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20170427-botafogo-sport@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART:20170427T004500Z
 DTEND:20170427T023000Z
 SUMMARY:Botafogo 2-1 Sport
@@ -927,8 +1318,62 @@ DESCRIPTION:Копа ду Бразил
 LOCATION:Estádio Olímpico Nilton Santos\, Rio de Janeiro
 END:VEVENT
 BEGIN:VEVENT
+UID:libertadores-20170503-botafogo-barcelona-sc-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20170503
+DTEND;VALUE=DATE:20170504
+SUMMARY:BOTAFOGO | Libertadores | Grup 1 | 🏟️ | Barcelona SC
+DESCRIPTION:Басталуы: 02:45 (Europe/Madrid) · Copa Libertadores\n
+ Стадион: Estádio Olímpico Nilton Santos\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20170503-botafogo-barcelona-sc@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20170503T004500Z
+DTEND:20170503T023000Z
+SUMMARY:Botafogo 0-2 Barcelona SC
+DESCRIPTION:Copa Libertadores
+LOCATION:Estádio Olímpico Nilton Santos\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20170519-botafogo-atletico-nacional-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20170519
+DTEND;VALUE=DATE:20170520
+SUMMARY:BOTAFOGO | Libertadores | Grup 1 | 🏟️ | Atlético Nacional
+DESCRIPTION:Басталуы: 02:45 (Europe/Madrid) · Copa Libertadores\n
+ Стадион: Estádio Olímpico Nilton Santos\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20170519-botafogo-atletico-nacional@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20170519T004500Z
+DTEND:20170519T023000Z
+SUMMARY:Botafogo 1-0 Atlético Nacional
+DESCRIPTION:Copa Libertadores
+LOCATION:Estádio Olímpico Nilton Santos\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20170526-estudiantes-botafogo-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20170526
+DTEND;VALUE=DATE:20170527
+SUMMARY:BOTAFOGO | Libertadores | Grup 1 | ✈️ | Estudiantes
+DESCRIPTION:Басталуы: 02:45 (Europe/Madrid) · Copa Libertadores\n
+ Стадион: Estadio Centenario Dr. José Luis Meiszner\, Quilmes
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20170526-estudiantes-botafogo@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20170526T004500Z
+DTEND:20170526T023000Z
+SUMMARY:Estudiantes 1-0 Botafogo
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Centenario Dr. José Luis Meiszner\, Quilmes
+END:VEVENT
+BEGIN:VEVENT
 UID:copadobrasil-20170601-sport-botafogo-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20170601
 DTEND;VALUE=DATE:20170602
 SUMMARY:BOTAFOGO | Копа ду Бразил | Seeding | ✈️ | Sport 
@@ -938,7 +1383,7 @@ DESCRIPTION:Басталуы: 02:45 (Europe/Madrid) · Копа ду Бра
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20170601-sport-botafogo@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART:20170601T004500Z
 DTEND:20170601T023000Z
 SUMMARY:Sport 1-1 Botafogo
@@ -947,7 +1392,7 @@ LOCATION:Estádio Ilha do Retiro\, Recife
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20170630-atletico-mineiro-botafogo@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART:20170629T223000Z
 DTEND:20170630T001500Z
 SUMMARY:Atlético Mineiro 1-0 Botafogo
@@ -956,7 +1401,7 @@ LOCATION:Estádio Independência\, Belo Horizonte
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20170630-atletico-mineiro-botafogo-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20170630
 DTEND;VALUE=DATE:20170701
 SUMMARY:BOTAFOGO | Копа ду Бразил | Seeding | ✈️ | Atlétic
@@ -965,8 +1410,27 @@ DESCRIPTION:Басталуы: 00:30 (Europe/Madrid) · Копа ду Бра
  зил\nСтадион: Estádio Independência\, Belo Horizonte
 END:VEVENT
 BEGIN:VEVENT
+UID:libertadores-20170707-nacional-botafogo-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20170707
+DTEND;VALUE=DATE:20170708
+SUMMARY:BOTAFOGO | Libertadores | 1/8 финал | ✈️ | Nacional 🇺
+ 🇾
+DESCRIPTION:Басталуы: 02:45 (Europe/Madrid) · Copa Libertadores\n
+ Стадион: Estadio Gran Parque Central\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20170707-nacional-botafogo@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20170707T004500Z
+DTEND:20170707T023000Z
+SUMMARY:Nacional 0-1 Botafogo
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Gran Parque Central\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
 UID:copadobrasil-20170727-botafogo-atletico-mineiro@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART:20170726T223000Z
 DTEND:20170727T001500Z
 SUMMARY:Botafogo 3-0 Atlético Mineiro
@@ -975,7 +1439,7 @@ LOCATION:Estádio Olímpico Nilton Santos\, Rio de Janeiro
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20170727-botafogo-atletico-mineiro-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20170727
 DTEND;VALUE=DATE:20170728
 SUMMARY:BOTAFOGO | Копа ду Бразил | Seeding | 🏟️ | Atléti
@@ -984,8 +1448,27 @@ DESCRIPTION:Басталуы: 00:30 (Europe/Madrid) · Копа ду Бра
  зил\nСтадион: Estádio Olímpico Nilton Santos\, Rio de Janeiro
 END:VEVENT
 BEGIN:VEVENT
+UID:libertadores-20170811-botafogo-nacional@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20170810T221500Z
+DTEND:20170811T000000Z
+SUMMARY:Botafogo 2-0 Nacional
+DESCRIPTION:Copa Libertadores
+LOCATION:Estádio Olímpico Nilton Santos\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20170811-botafogo-nacional-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20170811
+DTEND;VALUE=DATE:20170812
+SUMMARY:BOTAFOGO | Libertadores | 1/8 финал | 🏟️ | Nacional 🇺
+ 🇾
+DESCRIPTION:Басталуы: 00:15 (Europe/Madrid) · Copa Libertadores\n
+ Стадион: Estádio Olímpico Nilton Santos\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
 UID:copadobrasil-20170817-botafogo-flamengo-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20170817
 DTEND;VALUE=DATE:20170818
 SUMMARY:BOTAFOGO | Копа ду Бразил | Жартылай финал
@@ -995,7 +1478,7 @@ DESCRIPTION:Басталуы: 02:45 (Europe/Madrid) · Копа ду Бра
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20170817-botafogo-flamengo@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART:20170817T004500Z
 DTEND:20170817T023000Z
 SUMMARY:Botafogo 0-0 Flamengo
@@ -1004,7 +1487,7 @@ LOCATION:Estádio Olímpico Nilton Santos\, Rio de Janeiro
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20170824-flamengo-botafogo-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20170824
 DTEND;VALUE=DATE:20170825
 SUMMARY:BOTAFOGO | Копа ду Бразил | Жартылай финал
@@ -1014,7 +1497,7 @@ DESCRIPTION:Басталуы: 02:45 (Europe/Madrid) · Копа ду Бра
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20170824-flamengo-botafogo@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART:20170824T004500Z
 DTEND:20170824T023000Z
 SUMMARY:Flamengo 1-0 Botafogo
@@ -1022,8 +1505,46 @@ DESCRIPTION:Копа ду Бразил
 LOCATION:Maracanã\, Rio de Janeiro
 END:VEVENT
 BEGIN:VEVENT
+UID:libertadores-20170914-botafogo-gremio-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20170914
+DTEND;VALUE=DATE:20170915
+SUMMARY:BOTAFOGO | Libertadores | Ширек финалдар | 🏟️ | G
+ rêmio
+DESCRIPTION:Басталуы: 02:45 (Europe/Madrid) · Copa Libertadores\n
+ Стадион: Estádio Olímpico Nilton Santos\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20170914-botafogo-gremio@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20170914T004500Z
+DTEND:20170914T023000Z
+SUMMARY:Botafogo 0-0 Grêmio
+DESCRIPTION:Copa Libertadores
+LOCATION:Estádio Olímpico Nilton Santos\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20170921-gremio-botafogo-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20170921
+DTEND;VALUE=DATE:20170922
+SUMMARY:BOTAFOGO | Libertadores | Ширек финалдар | ✈️ | Gr
+ êmio
+DESCRIPTION:Басталуы: 02:45 (Europe/Madrid) · Copa Libertadores\n
+ Стадион: Arena do Grêmio\, Porto Alegre
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20170921-gremio-botafogo@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20170921T004500Z
+DTEND:20170921T023000Z
+SUMMARY:Grêmio 1-0 Botafogo
+DESCRIPTION:Copa Libertadores
+LOCATION:Arena do Grêmio\, Porto Alegre
+END:VEVENT
+BEGIN:VEVENT
 UID:copadobrasil-20180201-floresta-botafogo-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20180201
 DTEND;VALUE=DATE:20180202
 SUMMARY:BOTAFOGO | Копа ду Бразил | First Stage | ✈️ | Flor
@@ -1033,7 +1554,7 @@ DESCRIPTION:Басталуы: 01:30 (Europe/Madrid) · Копа ду Бра
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20180201-floresta-botafogo@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART:20180201T003000Z
 DTEND:20180201T021500Z
 SUMMARY:Floresta 0-2 Botafogo
@@ -1042,7 +1563,7 @@ LOCATION:Estádio Presidente Vargas\, Fortaleza
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20180207-aparecidense-botafogo-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20180207
 DTEND;VALUE=DATE:20180208
 SUMMARY:BOTAFOGO | Копа ду Бразил | First Stage | ✈️ | Apar
@@ -1053,7 +1574,7 @@ DESCRIPTION:Басталуы: 01:30 (Europe/Madrid) · Копа ду Бра
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20180207-aparecidense-botafogo@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART:20180207T003000Z
 DTEND:20180207T021500Z
 SUMMARY:Aparecidense 2-1 Botafogo
@@ -1062,7 +1583,7 @@ LOCATION:Estádio Annibal Batista de Toledo\, Aparecida de Goiânia
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20180222-botafogo-atletico-mineiro-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20180222
 DTEND;VALUE=DATE:20180223
 SUMMARY:BOTAFOGO | Копа ду Бразил | Second Stage | 🏟️ | At
@@ -1072,7 +1593,7 @@ DESCRIPTION:Басталуы: 01:45 (Europe/Madrid) · Копа ду Бра
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20180222-botafogo-atletico-mineiro@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART:20180222T004500Z
 DTEND:20180222T023000Z
 SUMMARY:Botafogo 0-4 Atlético Mineiro
@@ -1080,8 +1601,136 @@ DESCRIPTION:Копа ду Бразил
 LOCATION:Almeidão\, João Pessoa
 END:VEVENT
 BEGIN:VEVENT
+UID:sudamericana-20180413-audax-italiano-botafogo@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20180412T221500Z
+DTEND:20180413T000000Z
+SUMMARY:Audax Italiano 1-2 Botafogo
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio San Carlos de Apoquindo\, Las Condes
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20180413-audax-italiano-botafogo-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20180413
+DTEND;VALUE=DATE:20180414
+SUMMARY:BOTAFOGO | Sudamericana | First stage | ✈️ | Audax Italiano
+DESCRIPTION:Басталуы: 00:15 (Europe/Madrid) · Copa Sudamericana\n
+ Стадион: Estadio San Carlos de Apoquindo\, Las Condes
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20180510-botafogo-audax-italiano-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20180510
+DTEND;VALUE=DATE:20180511
+SUMMARY:BOTAFOGO | Sudamericana | First stage | 🏟️ | Audax Italiano
+DESCRIPTION:Басталуы: 02:45 (Europe/Madrid) · Copa Sudamericana\n
+ Стадион: Estádio Olímpico Nilton Santos\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20180510-botafogo-audax-italiano@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20180510T004500Z
+DTEND:20180510T023000Z
+SUMMARY:Botafogo 1-1 Audax Italiano
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estádio Olímpico Nilton Santos\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20180802-nacional-botafogo@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20180801T223000Z
+DTEND:20180802T001500Z
+SUMMARY:Nacional 2-1 Botafogo
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Defensores del Chaco\, Asunción
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20180802-nacional-botafogo-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20180802
+DTEND;VALUE=DATE:20180803
+SUMMARY:BOTAFOGO | Sudamericana | Second stage | ✈️ | Nacional 🇺🇾
+DESCRIPTION:Басталуы: 00:30 (Europe/Madrid) · Copa Sudamericana\n
+ Стадион: Estadio Defensores del Chaco\, Asunción
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20180817-botafogo-nacional@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20180816T223000Z
+DTEND:20180817T001500Z
+SUMMARY:Botafogo 2-0 Nacional
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estádio Olímpico Nilton Santos\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20180817-botafogo-nacional-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20180817
+DTEND;VALUE=DATE:20180818
+SUMMARY:BOTAFOGO | Sudamericana | Second stage | 🏟️ | Nacional 🇺
+ 🇾
+DESCRIPTION:Басталуы: 00:30 (Europe/Madrid) · Copa Sudamericana\n
+ Стадион: Estádio Olímpico Nilton Santos\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20180921-bahia-botafogo-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20180921
+DTEND;VALUE=DATE:20180922
+SUMMARY:BOTAFOGO | Sudamericana | 1/8 финал | ✈️ | Bahia
+DESCRIPTION:Басталуы: 02:45 (Europe/Madrid) · Copa Sudamericana\n
+ Стадион: Arena Fonte Nova\, Salvador
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20180921-bahia-botafogo@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20180921T004500Z
+DTEND:20180921T023000Z
+SUMMARY:Bahia 2-1 Botafogo
+DESCRIPTION:Copa Sudamericana
+LOCATION:Arena Fonte Nova\, Salvador
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20181004-botafogo-bahia-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20181004
+DTEND;VALUE=DATE:20181005
+SUMMARY:BOTAFOGO | Sudamericana | 1/8 финал | 🏟️ | Bahia
+DESCRIPTION:Басталуы: 02:45 (Europe/Madrid) · Copa Sudamericana\n
+ Стадион: Estádio Olímpico Nilton Santos\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20181004-botafogo-bahia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20181004T004500Z
+DTEND:20181004T023000Z
+SUMMARY:Botafogo 2-1 Bahia
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estádio Olímpico Nilton Santos\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20190207-botafogo-defensa-y-justicia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20190206T233000Z
+DTEND:20190207T011500Z
+SUMMARY:Botafogo 1-0 Defensa y Justicia
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estádio Olímpico Nilton Santos\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20190207-botafogo-defensa-y-justicia-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20190207
+DTEND;VALUE=DATE:20190208
+SUMMARY:BOTAFOGO | Sudamericana | First stage | 🏟️ | Defensa y Justici
+ a
+DESCRIPTION:Басталуы: 00:30 (Europe/Madrid) · Copa Sudamericana\n
+ Стадион: Estádio Olímpico Nilton Santos\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
 UID:copadobrasil-20190214-campinense-botafogo-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20190214
 DTEND;VALUE=DATE:20190215
 SUMMARY:BOTAFOGO | Копа ду Бразил | First Stage | ✈️ | Camp
@@ -1091,7 +1740,7 @@ DESCRIPTION:Басталуы: 01:30 (Europe/Madrid) · Копа ду Бра
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20190214-operario-botafogo-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20190214
 DTEND;VALUE=DATE:20190215
 SUMMARY:BOTAFOGO | Копа ду Бразил | First Stage | ✈️ | Oper
@@ -1101,7 +1750,7 @@ DESCRIPTION:Басталуы: 01:30 (Europe/Madrid) · Копа ду Бра
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20190214-campinense-botafogo@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART:20190214T003000Z
 DTEND:20190214T021500Z
 SUMMARY:Campinense 0-2 Botafogo
@@ -1110,7 +1759,7 @@ LOCATION:Amigão\, Campina Grande
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20190214-operario-botafogo@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART:20190214T003000Z
 DTEND:20190214T021500Z
 SUMMARY:Operário 1-4 Botafogo
@@ -1118,8 +1767,26 @@ DESCRIPTION:Копа ду Бразил
 LOCATION:Morenão\, Campo Grande
 END:VEVENT
 BEGIN:VEVENT
+UID:sudamericana-20190221-defensa-y-justicia-botafogo-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20190221
+DTEND;VALUE=DATE:20190222
+SUMMARY:BOTAFOGO | Sudamericana | First stage | ✈️ | Defensa y Justicia
+DESCRIPTION:Басталуы: 01:30 (Europe/Madrid) · Copa Sudamericana\n
+ Стадион: Estadio Norberto Tomaghello\, Gobernador Costa
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20190221-defensa-y-justicia-botafogo@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20190221T003000Z
+DTEND:20190221T021500Z
+SUMMARY:Defensa y Justicia 0-3 Botafogo
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Norberto Tomaghello\, Gobernador Costa
+END:VEVENT
+BEGIN:VEVENT
 UID:copadobrasil-20190228-botafogo-cuiaba-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20190228
 DTEND;VALUE=DATE:20190301
 SUMMARY:BOTAFOGO | Копа ду Бразил | Second Stage | 🏟️ | Cu
@@ -1129,7 +1796,7 @@ DESCRIPTION:Басталуы: 01:30 (Europe/Madrid) · Копа ду Бра
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20190228-tombense-botafogo-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20190228
 DTEND;VALUE=DATE:20190301
 SUMMARY:BOTAFOGO | Копа ду Бразил | Second Stage | ✈️ | Tom
@@ -1139,7 +1806,7 @@ DESCRIPTION:Басталуы: 23:15 (Europe/Madrid) · Копа ду Бра
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20190228-botafogo-cuiaba@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART:20190228T003000Z
 DTEND:20190228T021500Z
 SUMMARY:Botafogo 3-0 Cuiabá
@@ -1148,7 +1815,7 @@ LOCATION:Estádio Olímpico Nilton Santos\, Rio de Janeiro
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20190228-tombense-botafogo@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART:20190228T221500Z
 DTEND:20190301T000000Z
 SUMMARY:Tombense 2-2 Botafogo
@@ -1157,7 +1824,7 @@ LOCATION:Estádio Antônio Guimarães de Almeida\, Tombos
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20190313-botafogo-londrina-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20190313
 DTEND;VALUE=DATE:20190314
 SUMMARY:BOTAFOGO | Копа ду Бразил | Third Stage | 🏟️ | Lon
@@ -1167,7 +1834,7 @@ DESCRIPTION:Басталуы: 23:15 (Europe/Madrid) · Копа ду Бра
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20190313-botafogo-londrina@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART:20190313T221500Z
 DTEND:20190314T000000Z
 SUMMARY:Botafogo 0-2 Londrina
@@ -1176,7 +1843,7 @@ LOCATION:Almeidão\, João Pessoa
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20190404-londrina-botafogo@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART:20190403T233000Z
 DTEND:20190404T011500Z
 SUMMARY:Londrina 3-3 Botafogo
@@ -1185,7 +1852,7 @@ LOCATION:Estádio do Café\, Londrina
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20190404-londrina-botafogo-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20190404
 DTEND;VALUE=DATE:20190405
 SUMMARY:BOTAFOGO | Копа ду Бразил | Third Stage | ✈️ | Lond
@@ -1195,7 +1862,7 @@ DESCRIPTION:Басталуы: 01:30 (Europe/Madrid) · Копа ду Бра
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20190405-botafogo-juventude-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20190405
 DTEND;VALUE=DATE:20190406
 SUMMARY:BOTAFOGO | Копа ду Бразил | Third Stage | 🏟️ | Juv
@@ -1205,7 +1872,7 @@ DESCRIPTION:Басталуы: 02:30 (Europe/Madrid) · Копа ду Бра
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20190405-botafogo-juventude@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART:20190405T003000Z
 DTEND:20190405T021500Z
 SUMMARY:Botafogo 1-1 Juventude
@@ -1214,7 +1881,7 @@ LOCATION:Estádio Olímpico Nilton Santos\, Rio de Janeiro
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20190412-juventude-botafogo@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART:20190411T221500Z
 DTEND:20190412T000000Z
 SUMMARY:Juventude 2-1 Botafogo
@@ -1223,7 +1890,7 @@ LOCATION:Estádio Alfredo Jaconi\, Caxias do Sul
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20190412-juventude-botafogo-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20190412
 DTEND;VALUE=DATE:20190413
 SUMMARY:BOTAFOGO | Копа ду Бразил | Third Stage | ✈️ | Juve
@@ -1232,8 +1899,82 @@ DESCRIPTION:Басталуы: 00:15 (Europe/Madrid) · Копа ду Бра
  зил\nСтадион: Estádio Alfredo Jaconi\, Caxias do Sul
 END:VEVENT
 BEGIN:VEVENT
+UID:sudamericana-20190523-sol-de-america-botafogo@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20190522T221500Z
+DTEND:20190523T000000Z
+SUMMARY:Sol de América 0-1 Botafogo
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Luis Alfonso Giagni\, Villa Elisa
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20190523-sol-de-america-botafogo-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20190523
+DTEND;VALUE=DATE:20190524
+SUMMARY:BOTAFOGO | Sudamericana | Second stage | ✈️ | Sol de América
+DESCRIPTION:Басталуы: 00:15 (Europe/Madrid) · Copa Sudamericana\n
+ Стадион: Estadio Luis Alfonso Giagni\, Villa Elisa
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20190530-botafogo-sol-de-america@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20190529T221500Z
+DTEND:20190530T000000Z
+SUMMARY:Botafogo 4-0 Sol de América
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estádio Olímpico Nilton Santos\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20190530-botafogo-sol-de-america-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20190530
+DTEND;VALUE=DATE:20190531
+SUMMARY:BOTAFOGO | Sudamericana | Second stage | 🏟️ | Sol de América
+DESCRIPTION:Басталуы: 00:15 (Europe/Madrid) · Copa Sudamericana\n
+ Стадион: Estádio Olímpico Nilton Santos\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20190725-botafogo-atletico-mineiro-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20190725
+DTEND;VALUE=DATE:20190726
+SUMMARY:BOTAFOGO | Sudamericana | 1/8 финал | 🏟️ | Atlético Mine
+ iro
+DESCRIPTION:Басталуы: 02:30 (Europe/Madrid) · Copa Sudamericana\n
+ Стадион: Estádio Olímpico Nilton Santos\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20190725-botafogo-atletico-mineiro@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20190725T003000Z
+DTEND:20190725T021500Z
+SUMMARY:Botafogo 0-1 Atlético Mineiro
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estádio Olímpico Nilton Santos\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20190801-atletico-mineiro-botafogo-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20190801
+DTEND;VALUE=DATE:20190802
+SUMMARY:BOTAFOGO | Sudamericana | 1/8 финал | ✈️ | Atlético Minei
+ ro
+DESCRIPTION:Басталуы: 02:30 (Europe/Madrid) · Copa Sudamericana\n
+ Стадион: Estádio Independência\, Belo Horizonte
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20190801-atletico-mineiro-botafogo@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20190801T003000Z
+DTEND:20190801T021500Z
+SUMMARY:Atlético Mineiro 2-0 Botafogo
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estádio Independência\, Belo Horizonte
+END:VEVENT
+BEGIN:VEVENT
 UID:copadobrasil-20200206-caxias-botafogo-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20200206
 DTEND;VALUE=DATE:20200207
 SUMMARY:BOTAFOGO | Копа ду Бразил | First Stage | ✈️ | Caxi
@@ -1243,7 +1984,7 @@ DESCRIPTION:Басталуы: 01:30 (Europe/Madrid) · Копа ду Бра
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20200206-caxias-botafogo@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART:20200206T003000Z
 DTEND:20200206T021500Z
 SUMMARY:Caxias 1-1 Botafogo
@@ -1252,7 +1993,7 @@ LOCATION:Estádio Centenário\, Caxias do Sul
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20200213-atletico-de-alagoinhas-botafogo@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART:20200212T233000Z
 DTEND:20200213T011500Z
 SUMMARY:Atlético de Alagoinhas 0-0 Botafogo
@@ -1261,7 +2002,7 @@ LOCATION:Estádio Municipal Antônio de Figueiredo Carneiro\, Alagoinhas
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20200213-atletico-de-alagoinhas-botafogo-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20200213
 DTEND;VALUE=DATE:20200214
 SUMMARY:BOTAFOGO | Копа ду Бразил | First Stage | ✈️ | Atl
@@ -1272,7 +2013,7 @@ DESCRIPTION:Басталуы: 00:30 (Europe/Madrid) · Копа ду Бра
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20200220-nautico-botafogo-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20200220
 DTEND;VALUE=DATE:20200221
 SUMMARY:BOTAFOGO | Копа ду Бразил | Second Stage | ✈️ | Ná
@@ -1282,7 +2023,7 @@ DESCRIPTION:Басталуы: 01:30 (Europe/Madrid) · Копа ду Бра
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20200220-nautico-botafogo@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART:20200220T003000Z
 DTEND:20200220T021500Z
 SUMMARY:Náutico 1-1 Botafogo
@@ -1291,7 +2032,7 @@ LOCATION:Estádio dos Aflitos\, Recife
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20200304-fluminense-botafogo-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20200304
 DTEND;VALUE=DATE:20200305
 SUMMARY:BOTAFOGO | Копа ду Бразил | Second Stage | ✈️ | Flu
@@ -1301,7 +2042,7 @@ DESCRIPTION:Басталуы: 23:15 (Europe/Madrid) · Копа ду Бра
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20200304-fluminense-botafogo@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART:20200304T221500Z
 DTEND:20200305T000000Z
 SUMMARY:Fluminense 2-0 Botafogo
@@ -1310,7 +2051,7 @@ LOCATION:Maracanã\, Rio de Janeiro
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20200310-botafogo-parana-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20200310
 DTEND;VALUE=DATE:20200311
 SUMMARY:BOTAFOGO | Копа ду Бразил | Third Stage | 🏟️ | Par
@@ -1320,7 +2061,7 @@ DESCRIPTION:Басталуы: 23:15 (Europe/Madrid) · Копа ду Бра
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20200310-botafogo-parana@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART:20200310T221500Z
 DTEND:20200311T000000Z
 SUMMARY:Botafogo 1-0 Paraná
@@ -1329,7 +2070,7 @@ LOCATION:Estádio Olímpico Nilton Santos\, Rio de Janeiro
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20200827-parana-botafogo@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART:20200826T220000Z
 DTEND:20200826T234500Z
 SUMMARY:Paraná 1-2 Botafogo
@@ -1338,7 +2079,7 @@ LOCATION:Estádio Vila Capanema\, Curitiba
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20200827-parana-botafogo-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20200827
 DTEND;VALUE=DATE:20200828
 SUMMARY:BOTAFOGO | Копа ду Бразил | Third Stage | ✈️ | Para
@@ -1348,7 +2089,7 @@ DESCRIPTION:Басталуы: 00:00 (Europe/Madrid) · Копа ду Бра
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20200918-botafogo-vasco-da-gama@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART:20200917T220000Z
 DTEND:20200917T234500Z
 SUMMARY:Botafogo 1-0 Vasco da Gama
@@ -1357,7 +2098,7 @@ LOCATION:Estádio Olímpico Nilton Santos\, Rio de Janeiro
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20200918-botafogo-vasco-da-gama-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20200918
 DTEND;VALUE=DATE:20200919
 SUMMARY:BOTAFOGO | Копа ду Бразил | Fourth Stage | 🏟️ | Va
@@ -1367,7 +2108,7 @@ DESCRIPTION:Басталуы: 00:00 (Europe/Madrid) · Копа ду Бра
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20200924-vasco-da-gama-botafogo-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20200924
 DTEND;VALUE=DATE:20200925
 SUMMARY:BOTAFOGO | Копа ду Бразил | Fourth Stage | ✈️ | Vas
@@ -1377,7 +2118,7 @@ DESCRIPTION:Басталуы: 02:30 (Europe/Madrid) · Копа ду Бра
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20200924-vasco-da-gama-botafogo@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART:20200924T003000Z
 DTEND:20200924T021500Z
 SUMMARY:Vasco da Gama 0-0 Botafogo
@@ -1386,7 +2127,7 @@ LOCATION:Estádio São Januário\, Rio de Janeiro
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20201028-botafogo-cuiaba-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20201028
 DTEND;VALUE=DATE:20201029
 SUMMARY:BOTAFOGO | Копа ду Бразил | 1/8 финал | 🏟️ | 
@@ -1396,7 +2137,7 @@ DESCRIPTION:Басталуы: 01:30 (Europe/Madrid) · Копа ду Бра
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20201028-botafogo-cuiaba@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART:20201028T003000Z
 DTEND:20201028T021500Z
 SUMMARY:Botafogo 0-1 Cuiabá
@@ -1405,7 +2146,7 @@ LOCATION:Estádio Olímpico Nilton Santos\, Rio de Janeiro
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20201103-cuiaba-botafogo-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20201103
 DTEND;VALUE=DATE:20201104
 SUMMARY:BOTAFOGO | Копа ду Бразил | 1/8 финал | ✈️ | C
@@ -1415,7 +2156,7 @@ DESCRIPTION:Басталуы: 23:00 (Europe/Madrid) · Копа ду Бра
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20201103-cuiaba-botafogo@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART:20201103T220000Z
 DTEND:20201103T234500Z
 SUMMARY:Cuiabá 0-0 Botafogo
@@ -1424,7 +2165,7 @@ LOCATION:Arena Pantanal\, Cuiabá
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20210311-moto-club-botafogo-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20210311
 DTEND;VALUE=DATE:20210312
 SUMMARY:BOTAFOGO | Копа ду Бразил | Matches | ✈️ | Moto Clu
@@ -1434,7 +2175,7 @@ DESCRIPTION:Басталуы: 01:30 (Europe/Madrid) · Копа ду Бра
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20210311-moto-club-botafogo@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART:20210311T003000Z
 DTEND:20210311T021500Z
 SUMMARY:Moto Club 0-5 Botafogo
@@ -1443,7 +2184,7 @@ LOCATION:Castelão\, São Luís
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20210415-abc-botafogo-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20210415
 DTEND;VALUE=DATE:20210416
 SUMMARY:BOTAFOGO | Копа ду Бразил | Matches | ✈️ | ABC 🇧
@@ -1453,7 +2194,7 @@ DESCRIPTION:Басталуы: 02:30 (Europe/Madrid) · Копа ду Бра
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20210415-abc-botafogo@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART:20210415T003000Z
 DTEND:20210415T021500Z
 SUMMARY:ABC 1-1 Botafogo
@@ -1462,7 +2203,7 @@ LOCATION:Frasqueirão\, Natal
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20220223-azuriz-botafogo-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20220223
 DTEND;VALUE=DATE:20220224
 SUMMARY:BOTAFOGO | Копа ду Бразил | Matches | ✈️ | Azuriz 
@@ -1472,7 +2213,7 @@ DESCRIPTION:Басталуы: 23:00 (Europe/Madrid) · Копа ду Бра
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20220223-azuriz-botafogo@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART:20220223T220000Z
 DTEND:20220223T234500Z
 SUMMARY:Azuriz 1-0 Botafogo
@@ -1481,7 +2222,7 @@ LOCATION:Estádio Os Pioneiros\, Pato Branco
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20220421-ceilandia-botafogo-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20220421
 DTEND;VALUE=DATE:20220422
 SUMMARY:BOTAFOGO | Копа ду Бразил | Matches | ✈️ | Ceilând
@@ -1491,7 +2232,7 @@ DESCRIPTION:Басталуы: 02:30 (Europe/Madrid) · Копа ду Бра
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20220421-ceilandia-botafogo@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART:20220421T003000Z
 DTEND:20220421T021500Z
 SUMMARY:Ceilândia 0-3 Botafogo
@@ -1500,7 +2241,7 @@ LOCATION:Arena BRB Mané Garrincha\, Brasília
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20220513-botafogo-ceilandia-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20220513
 DTEND;VALUE=DATE:20220514
 SUMMARY:BOTAFOGO | Копа ду Бразил | Matches | 🏟️ | Ceilân
@@ -1510,7 +2251,7 @@ DESCRIPTION:Басталуы: 02:30 (Europe/Madrid) · Копа ду Бра
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20220513-botafogo-ceilandia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART:20220513T003000Z
 DTEND:20220513T021500Z
 SUMMARY:Botafogo 3-0 Ceilândia
@@ -1519,7 +2260,7 @@ LOCATION:Estádio Olímpico Nilton Santos\, Rio de Janeiro
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20220701-america-mineiro-botafogo@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART:20220630T220000Z
 DTEND:20220630T234500Z
 SUMMARY:América Mineiro 3-0 Botafogo
@@ -1528,7 +2269,7 @@ LOCATION:Arena Independência\, Belo Horizonte
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20220701-america-mineiro-botafogo-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20220701
 DTEND;VALUE=DATE:20220702
 SUMMARY:BOTAFOGO | Копа ду Бразил | 1/8 финал | ✈️ | A
@@ -1538,7 +2279,7 @@ DESCRIPTION:Басталуы: 00:00 (Europe/Madrid) · Копа ду Бра
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20220715-botafogo-america-mineiro-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20220715
 DTEND;VALUE=DATE:20220716
 SUMMARY:BOTAFOGO | Копа ду Бразил | 1/8 финал | 🏟️ | 
@@ -1548,7 +2289,7 @@ DESCRIPTION:Басталуы: 02:00 (Europe/Madrid) · Копа ду Бра
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20220715-botafogo-america-mineiro@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART:20220715T000000Z
 DTEND:20220715T014500Z
 SUMMARY:Botafogo 0-2 América Mineiro
@@ -1556,8 +2297,546 @@ DESCRIPTION:Копа ду Бразил
 LOCATION:Estádio Olímpico Nilton Santos\, Rio de Janeiro
 END:VEVENT
 BEGIN:VEVENT
+UID:sudamericana-20230407-magallanes-botafogo-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20230407
+DTEND;VALUE=DATE:20230408
+SUMMARY:BOTAFOGO | Sudamericana | A тобы | ✈️ | Magallanes
+DESCRIPTION:Басталуы: 02:00 (Europe/Madrid) · Copa Sudamericana\n
+ Стадион: Estadio El Teniente\, Rancagua
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20230407-magallanes-botafogo@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20230407T000000Z
+DTEND:20230407T014500Z
+SUMMARY:Magallanes 2-2 Botafogo
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio El Teniente\, Rancagua
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20230421-botafogo-universidad-cesar-vallejo-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20230421
+DTEND;VALUE=DATE:20230422
+SUMMARY:BOTAFOGO | Sudamericana | A тобы | 🏟️ | Universidad César
+  Vallejo
+DESCRIPTION:Басталуы: 02:00 (Europe/Madrid) · Copa Sudamericana\n
+ Стадион: Estádio Olímpico Nilton Santos\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20230421-botafogo-universidad-cesar-vallejo@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20230421T000000Z
+DTEND:20230421T014500Z
+SUMMARY:Botafogo 4-0 Universidad César Vallejo
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estádio Olímpico Nilton Santos\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20230505-botafogo-ldu-quito-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20230505
+DTEND;VALUE=DATE:20230506
+SUMMARY:BOTAFOGO | Sudamericana | A тобы | 🏟️ | LDU Quito 🇪🇨
+DESCRIPTION:Басталуы: 02:00 (Europe/Madrid) · Copa Sudamericana\n
+ Стадион: Estádio Olímpico Nilton Santos\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20230505-botafogo-ldu-quito@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20230505T000000Z
+DTEND:20230505T014500Z
+SUMMARY:Botafogo 0-0 LDU Quito
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estádio Olímpico Nilton Santos\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20230526-universidad-cesar-vallejo-botafogo-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20230526
+DTEND;VALUE=DATE:20230527
+SUMMARY:BOTAFOGO | Sudamericana | A тобы | ✈️ | Universidad César 
+ Vallejo
+DESCRIPTION:Басталуы: 02:00 (Europe/Madrid) · Copa Sudamericana\n
+ Стадион: Estadio Mansiche\, Trujillo
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20230526-universidad-cesar-vallejo-botafogo@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20230526T000000Z
+DTEND:20230526T014500Z
+SUMMARY:Universidad César Vallejo 2-3 Botafogo
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Mansiche\, Trujillo
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20230607-ldu-quito-botafogo-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20230607
+DTEND;VALUE=DATE:20230608
+SUMMARY:BOTAFOGO | Sudamericana | A тобы | ✈️ | LDU Quito 🇪🇨
+DESCRIPTION:Басталуы: 04:00 (Europe/Madrid) · Copa Sudamericana\n
+ Стадион: Estadio Rodrigo Paz Delgado\, Quito
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20230607-ldu-quito-botafogo@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20230607T020000Z
+DTEND:20230607T034500Z
+SUMMARY:LDU Quito 0-0 Botafogo
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Rodrigo Paz Delgado\, Quito
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20230630-botafogo-magallanes-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20230630
+DTEND;VALUE=DATE:20230701
+SUMMARY:BOTAFOGO | Sudamericana | A тобы | 🏟️ | Magallanes
+DESCRIPTION:Басталуы: 02:00 (Europe/Madrid) · Copa Sudamericana\n
+ Стадион: Estádio Olímpico Nilton Santos\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20230630-botafogo-magallanes@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20230630T000000Z
+DTEND:20230630T014500Z
+SUMMARY:Botafogo 1-1 Magallanes
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estádio Olímpico Nilton Santos\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20230713-patronato-botafogo@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20230712T220000Z
+DTEND:20230712T234500Z
+SUMMARY:Patronato 0-2 Botafogo
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Presbítero Bartolomé Grella\, Paraná
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20230713-patronato-botafogo-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20230713
+DTEND;VALUE=DATE:20230714
+SUMMARY:BOTAFOGO | Sudamericana | Плей-офф кезеңінің өтп
+ елі матчтары | ✈️ | Patronato
+DESCRIPTION:Басталуы: 00:00 (Europe/Madrid) · Copa Sudamericana\n
+ Стадион: Estadio Presbítero Bartolomé Grella\, Paraná
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20230720-botafogo-patronato@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20230719T220000Z
+DTEND:20230719T234500Z
+SUMMARY:Botafogo 1-1 Patronato
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estádio Olímpico Nilton Santos\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20230720-botafogo-patronato-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20230720
+DTEND;VALUE=DATE:20230721
+SUMMARY:BOTAFOGO | Sudamericana | Плей-офф кезеңінің өтп
+ елі матчтары | 🏟️ | Patronato
+DESCRIPTION:Басталуы: 00:00 (Europe/Madrid) · Copa Sudamericana\n
+ Стадион: Estádio Olímpico Nilton Santos\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20230803-botafogo-guarani@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20230802T220000Z
+DTEND:20230802T234500Z
+SUMMARY:Botafogo 2-1 Guaraní
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estádio Olímpico Nilton Santos\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20230803-botafogo-guarani-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20230803
+DTEND;VALUE=DATE:20230804
+SUMMARY:BOTAFOGO | Sudamericana | 1/8 финал | 🏟️ | Guaraní
+DESCRIPTION:Басталуы: 00:00 (Europe/Madrid) · Copa Sudamericana\n
+ Стадион: Estádio Olímpico Nilton Santos\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20230810-guarani-botafogo@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20230809T220000Z
+DTEND:20230809T234500Z
+SUMMARY:Guaraní 0-0 Botafogo
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Defensores del Chaco\, Asunción
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20230810-guarani-botafogo-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20230810
+DTEND;VALUE=DATE:20230811
+SUMMARY:BOTAFOGO | Sudamericana | 1/8 финал | ✈️ | Guaraní
+DESCRIPTION:Басталуы: 00:00 (Europe/Madrid) · Copa Sudamericana\n
+ Стадион: Estadio Defensores del Chaco\, Asunción
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20230824-botafogo-defensa-y-justicia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20230823T220000Z
+DTEND:20230823T234500Z
+SUMMARY:Botafogo 1-1 Defensa y Justicia
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estádio Olímpico Nilton Santos\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20230824-botafogo-defensa-y-justicia-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20230824
+DTEND;VALUE=DATE:20230825
+SUMMARY:BOTAFOGO | Sudamericana | Ширек финалдар | 🏟️ | D
+ efensa y Justicia
+DESCRIPTION:Басталуы: 00:00 (Europe/Madrid) · Copa Sudamericana\n
+ Стадион: Estádio Olímpico Nilton Santos\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20230831-defensa-y-justicia-botafogo@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20230830T220000Z
+DTEND:20230830T234500Z
+SUMMARY:Defensa y Justicia 2-1 Botafogo
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Florencio Sola\, Banfield
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20230831-defensa-y-justicia-botafogo-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20230831
+DTEND;VALUE=DATE:20230901
+SUMMARY:BOTAFOGO | Sudamericana | Ширек финалдар | ✈️ | De
+ fensa y Justicia
+DESCRIPTION:Басталуы: 00:00 (Europe/Madrid) · Copa Sudamericana\n
+ Стадион: Estadio Florencio Sola\, Banfield
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20240222-aurora-botafogo-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20240222
+DTEND;VALUE=DATE:20240223
+SUMMARY:BOTAFOGO | Libertadores | Second stage | ✈️ | Aurora
+DESCRIPTION:Басталуы: 01:30 (Europe/Madrid) · Copa Libertadores\n
+ Стадион: Estadio Félix Capriles\, Cochabamba
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20240222-aurora-botafogo@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20240222T003000Z
+DTEND:20240222T021500Z
+SUMMARY:Aurora 1-1 Botafogo
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Félix Capriles\, Cochabamba
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20240229-botafogo-aurora-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20240229
+DTEND;VALUE=DATE:20240301
+SUMMARY:BOTAFOGO | Libertadores | Second stage | 🏟️ | Aurora
+DESCRIPTION:Басталуы: 01:30 (Europe/Madrid) · Copa Libertadores\n
+ Стадион: Estádio Olímpico Nilton Santos\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20240229-botafogo-aurora@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20240229T003000Z
+DTEND:20240229T021500Z
+SUMMARY:Botafogo 6-0 Aurora
+DESCRIPTION:Copa Libertadores
+LOCATION:Estádio Olímpico Nilton Santos\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20240307-botafogo-red-bull-bragantino-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20240307
+DTEND;VALUE=DATE:20240308
+SUMMARY:BOTAFOGO | Libertadores | Third stage | 🏟️ | Red Bull Braganti
+ no
+DESCRIPTION:Басталуы: 01:30 (Europe/Madrid) · Copa Libertadores\n
+ Стадион: Estádio Olímpico Nilton Santos\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20240307-botafogo-red-bull-bragantino@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20240307T003000Z
+DTEND:20240307T021500Z
+SUMMARY:Botafogo 2-1 Red Bull Bragantino
+DESCRIPTION:Copa Libertadores
+LOCATION:Estádio Olímpico Nilton Santos\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20240314-red-bull-bragantino-botafogo-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20240314
+DTEND;VALUE=DATE:20240315
+SUMMARY:BOTAFOGO | Libertadores | Third stage | ✈️ | Red Bull Bragantin
+ o
+DESCRIPTION:Басталуы: 01:30 (Europe/Madrid) · Copa Libertadores\n
+ Стадион: Estádio Nabi Abi Chedid\, Bragança Paulista
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20240314-red-bull-bragantino-botafogo@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20240314T003000Z
+DTEND:20240314T021500Z
+SUMMARY:Red Bull Bragantino 1-1 Botafogo
+DESCRIPTION:Copa Libertadores
+LOCATION:Estádio Nabi Abi Chedid\, Bragança Paulista
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20240404-botafogo-junior@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20240403T220000Z
+DTEND:20240403T234500Z
+SUMMARY:Botafogo 1-3 Junior
+DESCRIPTION:Copa Libertadores
+LOCATION:Estádio Olímpico Nilton Santos\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20240404-botafogo-junior-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20240404
+DTEND;VALUE=DATE:20240405
+SUMMARY:BOTAFOGO | Libertadores | D тобы | 🏟️ | Junior
+DESCRIPTION:Басталуы: 00:00 (Europe/Madrid) · Copa Libertadores\n
+ Стадион: Estádio Olímpico Nilton Santos\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20240412-ldu-quito-botafogo@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20240411T220000Z
+DTEND:20240411T234500Z
+SUMMARY:LDU Quito 1-0 Botafogo
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Rodrigo Paz Delgado\, Quito
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20240412-ldu-quito-botafogo-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20240412
+DTEND;VALUE=DATE:20240413
+SUMMARY:BOTAFOGO | Libertadores | D тобы | ✈️ | LDU Quito 🇪🇨
+DESCRIPTION:Басталуы: 00:00 (Europe/Madrid) · Copa Libertadores\n
+ Стадион: Estadio Rodrigo Paz Delgado\, Quito
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20240425-botafogo-universitario@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20240424T220000Z
+DTEND:20240424T234500Z
+SUMMARY:Botafogo 3-1 Universitario
+DESCRIPTION:Copa Libertadores
+LOCATION:Estádio Olímpico Nilton Santos\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20240425-botafogo-universitario-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20240425
+DTEND;VALUE=DATE:20240426
+SUMMARY:BOTAFOGO | Libertadores | D тобы | 🏟️ | Universitario 🇵
+ 🇪
+DESCRIPTION:Басталуы: 00:00 (Europe/Madrid) · Copa Libertadores\n
+ Стадион: Estádio Olímpico Nilton Santos\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20240509-botafogo-ldu-quito-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20240509
+DTEND;VALUE=DATE:20240510
+SUMMARY:BOTAFOGO | Libertadores | D тобы | 🏟️ | LDU Quito 🇪🇨
+DESCRIPTION:Басталуы: 02:30 (Europe/Madrid) · Copa Libertadores\n
+ Стадион: Estádio Olímpico Nilton Santos\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20240509-botafogo-ldu-quito@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20240509T003000Z
+DTEND:20240509T021500Z
+SUMMARY:Botafogo 2-1 LDU Quito
+DESCRIPTION:Copa Libertadores
+LOCATION:Estádio Olímpico Nilton Santos\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20240517-universitario-botafogo@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20240516T220000Z
+DTEND:20240516T234500Z
+SUMMARY:Universitario 0-1 Botafogo
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Monumental\, Lima
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20240517-universitario-botafogo-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20240517
+DTEND;VALUE=DATE:20240518
+SUMMARY:BOTAFOGO | Libertadores | D тобы | ✈️ | Universitario 🇵
+ 🇪
+DESCRIPTION:Басталуы: 00:00 (Europe/Madrid) · Copa Libertadores\n
+ Стадион: Estadio Monumental\, Lima
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20240529-junior-botafogo@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20240528T220000Z
+DTEND:20240528T234500Z
+SUMMARY:Junior 0-0 Botafogo
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Metropolitano Roberto Meléndez\, Barranquilla
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20240529-junior-botafogo-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20240529
+DTEND;VALUE=DATE:20240530
+SUMMARY:BOTAFOGO | Libertadores | D тобы | ✈️ | Junior
+DESCRIPTION:Басталуы: 00:00 (Europe/Madrid) · Copa Libertadores\n
+ Стадион: Estadio Metropolitano Roberto Meléndez\, Barranquilla
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20240815-botafogo-palmeiras-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20240815
+DTEND;VALUE=DATE:20240816
+SUMMARY:BOTAFOGO | Libertadores | 1/8 финал | 🏟️ | Palmeiras 🇧
+ 🇷
+DESCRIPTION:Басталуы: 02:30 (Europe/Madrid) · Copa Libertadores\n
+ Стадион: Estádio Olímpico Nilton Santos\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20240815-botafogo-palmeiras@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20240815T003000Z
+DTEND:20240815T021500Z
+SUMMARY:Botafogo 2-1 Palmeiras
+DESCRIPTION:Copa Libertadores
+LOCATION:Estádio Olímpico Nilton Santos\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20240822-palmeiras-botafogo-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20240822
+DTEND;VALUE=DATE:20240823
+SUMMARY:BOTAFOGO | Libertadores | 1/8 финал | ✈️ | Palmeiras 🇧
+ 🇷
+DESCRIPTION:Басталуы: 02:30 (Europe/Madrid) · Copa Libertadores\n
+ Стадион: Allianz Parque\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20240822-palmeiras-botafogo@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20240822T003000Z
+DTEND:20240822T021500Z
+SUMMARY:Palmeiras 2-2 Botafogo
+DESCRIPTION:Copa Libertadores
+LOCATION:Allianz Parque\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20240919-botafogo-sao-paulo-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20240919
+DTEND;VALUE=DATE:20240920
+SUMMARY:BOTAFOGO | Libertadores | Ширек финалдар | 🏟️ | S
+ ão Paulo
+DESCRIPTION:Басталуы: 02:30 (Europe/Madrid) · Copa Libertadores\n
+ Стадион: Estádio Olímpico Nilton Santos\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20240919-botafogo-sao-paulo@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20240919T003000Z
+DTEND:20240919T021500Z
+SUMMARY:Botafogo 0-0 São Paulo
+DESCRIPTION:Copa Libertadores
+LOCATION:Estádio Olímpico Nilton Santos\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20240926-sao-paulo-botafogo-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20240926
+DTEND;VALUE=DATE:20240927
+SUMMARY:BOTAFOGO | Libertadores | Ширек финалдар | ✈️ | S
+ ão Paulo
+DESCRIPTION:Басталуы: 02:30 (Europe/Madrid) · Copa Libertadores\n
+ Стадион: Estádio do Morumbi\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20240926-sao-paulo-botafogo@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20240926T003000Z
+DTEND:20240926T021500Z
+SUMMARY:São Paulo 1-1 Botafogo
+DESCRIPTION:Copa Libertadores\nBotafogo won 5–4 on penalties.
+LOCATION:Estádio do Morumbi\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20241024-botafogo-penarol-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20241024
+DTEND;VALUE=DATE:20241025
+SUMMARY:BOTAFOGO | Libertadores | Жартылай финалдар | 🏟
+ ️ | Peñarol
+DESCRIPTION:Басталуы: 02:30 (Europe/Madrid) · Copa Libertadores\n
+ Стадион: Estádio Olímpico Nilton Santos\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20241024-botafogo-penarol@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20241024T003000Z
+DTEND:20241024T021500Z
+SUMMARY:Botafogo 5-0 Peñarol
+DESCRIPTION:Copa Libertadores
+LOCATION:Estádio Olímpico Nilton Santos\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20241031-penarol-botafogo-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20241031
+DTEND;VALUE=DATE:20241101
+SUMMARY:BOTAFOGO | Libertadores | Жартылай финалдар | ✈
+ ️ | Peñarol
+DESCRIPTION:Басталуы: 01:30 (Europe/Madrid) · Copa Libertadores\n
+ Стадион: Estadio Centenario\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20241031-penarol-botafogo@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20241031T003000Z
+DTEND:20241031T021500Z
+SUMMARY:Peñarol 3-1 Botafogo
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Centenario\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20241130-atletico-mineiro-botafogo-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20241130
+DTEND;VALUE=DATE:20241201
+SUMMARY:BOTAFOGO | Libertadores | Финал | ✈️ | Atlético Mineiro
+DESCRIPTION:Басталуы: 21:00 (Europe/Madrid) · Copa Libertadores\n
+ Стадион: Estadio Monumental\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20241130-atletico-mineiro-botafogo@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20241130T200000Z
+DTEND:20241130T214500Z
+SUMMARY:Atlético Mineiro 1-3 Botafogo
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Monumental\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
 UID:intercontinental-20241211-botafogo-pachuca-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20241211
 DTEND;VALUE=DATE:20241212
 SUMMARY:BOTAFOGO | Құрлықаралық кубок | Екінші ке
@@ -1567,7 +2846,7 @@ DESCRIPTION:Басталуы: 18:00 (Europe/Madrid) · ФИФА Құрлы
 END:VEVENT
 BEGIN:VEVENT
 UID:intercontinental-20241211-botafogo-pachuca@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART:20241211T170000Z
 DTEND:20241211T184500Z
 SUMMARY:Botafogo 0-3 Pachuca
@@ -1575,8 +2854,99 @@ DESCRIPTION:ФИФА Құрлықаралық кубогы
 LOCATION:Stadium 974\, Doha
 END:VEVENT
 BEGIN:VEVENT
+UID:recopasud-20250221-racing-botafogo-dia@sportcal
+DTSTAMP:20261218T031816Z
+DTSTART;VALUE=DATE:20250221
+DTEND;VALUE=DATE:20250222
+SUMMARY:BOTAFOGO | Recopa | Бірінші матч | ✈️ | Racing
+DESCRIPTION:Басталуы: 01:30 (Europe/Madrid) · Recopa Sudamericana\
+ nСтадион: Estadio Presidente Perón\, Avellaneda
+END:VEVENT
+BEGIN:VEVENT
+UID:recopasud-20250221-racing-botafogo@sportcal
+DTSTAMP:20261218T031816Z
+DTSTART:20250221T003000Z
+DTEND:20250221T021500Z
+SUMMARY:Racing 2-0 Botafogo
+DESCRIPTION:Recopa Sudamericana
+LOCATION:Estadio Presidente Perón\, Avellaneda
+END:VEVENT
+BEGIN:VEVENT
+UID:recopasud-20250228-botafogo-racing-dia@sportcal
+DTSTAMP:20261218T031816Z
+DTSTART;VALUE=DATE:20250228
+DTEND;VALUE=DATE:20250301
+SUMMARY:BOTAFOGO | Recopa | Қарымта матч | 🏟️ | Racing
+DESCRIPTION:Басталуы: 01:30 (Europe/Madrid) · Recopa Sudamericana\
+ nСтадион: Estádio Olímpico Nilton Santos\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:recopasud-20250228-botafogo-racing@sportcal
+DTSTAMP:20261218T031816Z
+DTSTART:20250228T003000Z
+DTEND:20250228T021500Z
+SUMMARY:Botafogo 0-2 Racing
+DESCRIPTION:Recopa Sudamericana
+LOCATION:Estádio Olímpico Nilton Santos\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20250403-universidad-de-chile-botafogo-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20250403
+DTEND;VALUE=DATE:20250404
+SUMMARY:BOTAFOGO | Libertadores | A тобы | ✈️ | Universidad de Chil
+ e 🇨🇱
+DESCRIPTION:Басталуы: 02:30 (Europe/Madrid) · Copa Libertadores\n
+ Стадион: Estadio Nacional Julio Martínez Prádanos\, Santiago
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20250403-universidad-de-chile-botafogo@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20250403T003000Z
+DTEND:20250403T021500Z
+SUMMARY:Universidad de Chile 1-0 Botafogo
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Nacional Julio Martínez Prádanos\, Santiago
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20250409-botafogo-carabobo@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20250408T220000Z
+DTEND:20250408T234500Z
+SUMMARY:Botafogo 2-0 Carabobo
+DESCRIPTION:Copa Libertadores
+LOCATION:Estádio Olímpico Nilton Santos\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20250409-botafogo-carabobo-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20250409
+DTEND;VALUE=DATE:20250410
+SUMMARY:BOTAFOGO | Libertadores | A тобы | 🏟️ | Carabobo
+DESCRIPTION:Басталуы: 00:00 (Europe/Madrid) · Copa Libertadores\n
+ Стадион: Estádio Olímpico Nilton Santos\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20250424-estudiantes-botafogo-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20250424
+DTEND;VALUE=DATE:20250425
+SUMMARY:BOTAFOGO | Libertadores | A тобы | ✈️ | Estudiantes
+DESCRIPTION:Басталуы: 02:30 (Europe/Madrid) · Copa Libertadores\n
+ Стадион: Estadio Jorge Luis Hirschi\, La Plata
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20250424-estudiantes-botafogo@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20250424T003000Z
+DTEND:20250424T021500Z
+SUMMARY:Estudiantes 1-0 Botafogo
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Jorge Luis Hirschi\, La Plata
+END:VEVENT
+BEGIN:VEVENT
 UID:copadobrasil-20250501-botafogo-capital@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART:20250430T220000Z
 DTEND:20250430T234500Z
 SUMMARY:Botafogo 4-0 Capital
@@ -1585,7 +2955,7 @@ LOCATION:Nilton Santos\, Rio de Janeiro
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20250501-botafogo-capital-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20250501
 DTEND;VALUE=DATE:20250502
 SUMMARY:BOTAFOGO | Копа ду Бразил | Үшінші кезең - 
@@ -1594,8 +2964,44 @@ DESCRIPTION:Басталуы: 00:00 (Europe/Madrid) · Копа ду Бра
  зил\nСтадион: Nilton Santos\, Rio de Janeiro
 END:VEVENT
 BEGIN:VEVENT
+UID:libertadores-20250507-carabobo-botafogo@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20250506T220000Z
+DTEND:20250506T234500Z
+SUMMARY:Carabobo 1-2 Botafogo
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Misael Delgado\, Valencia
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20250507-carabobo-botafogo-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20250507
+DTEND;VALUE=DATE:20250508
+SUMMARY:BOTAFOGO | Libertadores | A тобы | ✈️ | Carabobo
+DESCRIPTION:Басталуы: 00:00 (Europe/Madrid) · Copa Libertadores\n
+ Стадион: Estadio Misael Delgado\, Valencia
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20250515-botafogo-estudiantes-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20250515
+DTEND;VALUE=DATE:20250516
+SUMMARY:BOTAFOGO | Libertadores | A тобы | 🏟️ | Estudiantes
+DESCRIPTION:Басталуы: 02:30 (Europe/Madrid) · Copa Libertadores\n
+ Стадион: Estádio Olímpico Nilton Santos\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20250515-botafogo-estudiantes@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20250515T003000Z
+DTEND:20250515T021500Z
+SUMMARY:Botafogo 3-2 Estudiantes
+DESCRIPTION:Copa Libertadores
+LOCATION:Estádio Olímpico Nilton Santos\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
 UID:copadobrasil-20250523-capital-botafogo-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20250523
 DTEND;VALUE=DATE:20250524
 SUMMARY:BOTAFOGO | Копа ду Бразил | Үшінші кезең - 
@@ -1605,7 +3011,7 @@ DESCRIPTION:Басталуы: 02:30 (Europe/Madrid) · Копа ду Бра
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20250523-capital-botafogo@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART:20250523T003000Z
 DTEND:20250523T021500Z
 SUMMARY:Capital 1-0 Botafogo
@@ -1613,8 +3019,27 @@ DESCRIPTION:Копа ду Бразил
 LOCATION:Mané Garrincha\, Brasília
 END:VEVENT
 BEGIN:VEVENT
+UID:libertadores-20250528-botafogo-universidad-de-chile-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20250528
+DTEND;VALUE=DATE:20250529
+SUMMARY:BOTAFOGO | Libertadores | A тобы | 🏟️ | Universidad de Chi
+ le 🇨🇱
+DESCRIPTION:Басталуы: 02:30 (Europe/Madrid) · Copa Libertadores\n
+ Стадион: Estádio Olímpico Nilton Santos\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20250528-botafogo-universidad-de-chile@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20250528T003000Z
+DTEND:20250528T021500Z
+SUMMARY:Botafogo 1-0 Universidad de Chile
+DESCRIPTION:Copa Libertadores
+LOCATION:Estádio Olímpico Nilton Santos\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
 UID:clubworldcup-20250616-botafogo-seattle-sounders-fc-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20250616
 DTEND;VALUE=DATE:20250617
 SUMMARY:BOTAFOGO | Клубтар арасындағы әлем чемпи
@@ -1625,7 +3050,7 @@ DESCRIPTION:Басталуы: 04:00 (Europe/Madrid) · ФИФА Клубт
 END:VEVENT
 BEGIN:VEVENT
 UID:clubworldcup-20250616-botafogo-seattle-sounders-fc@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART:20250616T020000Z
 DTEND:20250616T034500Z
 SUMMARY:Botafogo 2-1 Seattle Sounders FC
@@ -1635,7 +3060,7 @@ LOCATION:Lumen Field\, Seattle
 END:VEVENT
 BEGIN:VEVENT
 UID:clubworldcup-20250620-paris-saint-germain-botafogo-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20250620
 DTEND;VALUE=DATE:20250621
 SUMMARY:BOTAFOGO | Клубтар арасындағы әлем чемпи
@@ -1646,7 +3071,7 @@ DESCRIPTION:Басталуы: 03:00 (Europe/Madrid) · ФИФА Клубт
 END:VEVENT
 BEGIN:VEVENT
 UID:clubworldcup-20250620-paris-saint-germain-botafogo@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART:20250620T010000Z
 DTEND:20250620T024500Z
 SUMMARY:Paris Saint-Germain 0-1 Botafogo
@@ -1656,7 +3081,7 @@ LOCATION:Rose Bowl\, Pasadena
 END:VEVENT
 BEGIN:VEVENT
 UID:clubworldcup-20250623-atletico-madrid-botafogo-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20250623
 DTEND;VALUE=DATE:20250624
 SUMMARY:BOTAFOGO | Клубтар арасындағы әлем чемпи
@@ -1667,7 +3092,7 @@ DESCRIPTION:Басталуы: 21:00 (Europe/Madrid) · ФИФА Клубт
 END:VEVENT
 BEGIN:VEVENT
 UID:clubworldcup-20250623-atletico-madrid-botafogo@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART:20250623T190000Z
 DTEND:20250623T204500Z
 SUMMARY:Atlético de Madrid 1-0 Botafogo
@@ -1677,7 +3102,7 @@ LOCATION:Rose Bowl\, Pasadena
 END:VEVENT
 BEGIN:VEVENT
 UID:clubworldcup-20250628-palmeiras-botafogo-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20250628
 DTEND;VALUE=DATE:20250629
 SUMMARY:BOTAFOGO | Клубтар арасындағы әлем чемпи
@@ -1688,7 +3113,7 @@ DESCRIPTION:Басталуы: 18:00 (Europe/Madrid) · ФИФА Клубт
 END:VEVENT
 BEGIN:VEVENT
 UID:clubworldcup-20250628-palmeiras-botafogo@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART:20250628T160000Z
 DTEND:20250628T174500Z
 SUMMARY:Palmeiras 1-0 Botafogo
@@ -1698,7 +3123,7 @@ LOCATION:Lincoln Financial Field\, Philadelphia
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20250730-botafogo-red-bull-bragantino@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART:20250729T220000Z
 DTEND:20250729T234500Z
 SUMMARY:Botafogo 2-0 Red Bull Bragantino
@@ -1707,7 +3132,7 @@ LOCATION:Nilton Santos\, Rio de Janeiro
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20250730-botafogo-red-bull-bragantino-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20250730
 DTEND;VALUE=DATE:20250731
 SUMMARY:BOTAFOGO | Копа ду Бразил | 1/8 финал - Бірін
@@ -1717,7 +3142,7 @@ DESCRIPTION:Басталуы: 00:00 (Europe/Madrid) · Копа ду Бра
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20250807-red-bull-bragantino-botafogo@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART:20250806T220000Z
 DTEND:20250806T234500Z
 SUMMARY:Red Bull Bragantino 0-1 Botafogo
@@ -1726,7 +3151,7 @@ LOCATION:Cícero de Souza Marques\, Bragança Paulista
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20250807-red-bull-bragantino-botafogo-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20250807
 DTEND;VALUE=DATE:20250808
 SUMMARY:BOTAFOGO | Копа ду Бразил | 1/8 финал - Қарым
@@ -1735,8 +3160,46 @@ DESCRIPTION:Басталуы: 00:00 (Europe/Madrid) · Копа ду Бра
  зил\nСтадион: Cícero de Souza Marques\, Bragança Paulista
 END:VEVENT
 BEGIN:VEVENT
+UID:libertadores-20250815-botafogo-ldu-quito@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20250814T220000Z
+DTEND:20250814T234500Z
+SUMMARY:Botafogo 1-0 LDU Quito
+DESCRIPTION:Copa Libertadores
+LOCATION:Estádio Olímpico Nilton Santos\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20250815-botafogo-ldu-quito-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20250815
+DTEND;VALUE=DATE:20250816
+SUMMARY:BOTAFOGO | Libertadores | 1/8 финал | 🏟️ | LDU Quito 🇪
+ 🇨
+DESCRIPTION:Басталуы: 00:00 (Europe/Madrid) · Copa Libertadores\n
+ Стадион: Estádio Olímpico Nilton Santos\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20250822-ldu-quito-botafogo@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20250821T220000Z
+DTEND:20250821T234500Z
+SUMMARY:LDU Quito 2-0 Botafogo
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Rodrigo Paz Delgado\, Quito
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20250822-ldu-quito-botafogo-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20250822
+DTEND;VALUE=DATE:20250823
+SUMMARY:BOTAFOGO | Libertadores | 1/8 финал | ✈️ | LDU Quito 🇪
+ 🇨
+DESCRIPTION:Басталуы: 00:00 (Europe/Madrid) · Copa Libertadores\n
+ Стадион: Estadio Rodrigo Paz Delgado\, Quito
+END:VEVENT
+BEGIN:VEVENT
 UID:copadobrasil-20250828-vasco-da-gama-botafogo-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20250828
 DTEND;VALUE=DATE:20250829
 SUMMARY:BOTAFOGO | Копа ду Бразил | Ширек финалдар
@@ -1746,7 +3209,7 @@ DESCRIPTION:Басталуы: 02:30 (Europe/Madrid) · Копа ду Бра
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20250828-vasco-da-gama-botafogo@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART:20250828T003000Z
 DTEND:20250828T021500Z
 SUMMARY:Vasco da Gama 1-1 Botafogo
@@ -1755,7 +3218,7 @@ LOCATION:São Januário\, Rio de Janeiro
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20250912-botafogo-vasco-da-gama-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20250912
 DTEND;VALUE=DATE:20250913
 SUMMARY:BOTAFOGO | Копа ду Бразил | Ширек финалдар
@@ -1765,7 +3228,7 @@ DESCRIPTION:Басталуы: 02:30 (Europe/Madrid) · Копа ду Бра
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20250912-botafogo-vasco-da-gama@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART:20250912T003000Z
 DTEND:20250912T021500Z
 SUMMARY:Botafogo 1-1 Vasco da Gama
@@ -1774,8 +3237,116 @@ DESCRIPTION:Копа ду Бразил\nVasco da Gama won 5–3 on penaltie
 LOCATION:Nilton Santos\, Rio de Janeiro
 END:VEVENT
 BEGIN:VEVENT
+UID:libertadores-20260219-nacional-potosi-botafogo-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20260219
+DTEND;VALUE=DATE:20260220
+SUMMARY:BOTAFOGO | Libertadores | Second stage | ✈️ | Nacional Potosí
+DESCRIPTION:Басталуы: 01:30 (Europe/Madrid) · Copa Libertadores\n
+ Стадион: Estadio Víctor Agustín Ugarte\, Potosí
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20260219-nacional-potosi-botafogo@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20260219T003000Z
+DTEND:20260219T021500Z
+SUMMARY:Nacional Potosí 1-0 Botafogo
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Víctor Agustín Ugarte\, Potosí
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20260226-botafogo-nacional-potosi-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20260226
+DTEND;VALUE=DATE:20260227
+SUMMARY:BOTAFOGO | Libertadores | Second stage | 🏟️ | Nacional Potosí
+DESCRIPTION:Басталуы: 01:30 (Europe/Madrid) · Copa Libertadores\n
+ Стадион: Estádio Olímpico Nilton Santos\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20260226-botafogo-nacional-potosi@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20260226T003000Z
+DTEND:20260226T021500Z
+SUMMARY:Botafogo 2-0 Nacional Potosí
+DESCRIPTION:Copa Libertadores
+LOCATION:Estádio Olímpico Nilton Santos\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20260304-barcelona-sc-botafogo-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20260304
+DTEND;VALUE=DATE:20260305
+SUMMARY:BOTAFOGO | Libertadores | Third stage | ✈️ | Barcelona SC
+DESCRIPTION:Басталуы: 01:30 (Europe/Madrid) · Copa Libertadores\n
+ Стадион: Estadio Monumental Isidro Romero Carbo\, Guayaquil
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20260304-barcelona-sc-botafogo@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20260304T003000Z
+DTEND:20260304T021500Z
+SUMMARY:Barcelona SC 1-1 Botafogo
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Monumental Isidro Romero Carbo\, Guayaquil
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20260311-botafogo-barcelona-sc-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20260311
+DTEND;VALUE=DATE:20260312
+SUMMARY:BOTAFOGO | Libertadores | Third stage | 🏟️ | Barcelona SC
+DESCRIPTION:Басталуы: 01:30 (Europe/Madrid) · Copa Libertadores\n
+ Стадион: Estádio Olímpico Nilton Santos\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20260311-botafogo-barcelona-sc@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20260311T003000Z
+DTEND:20260311T021500Z
+SUMMARY:Botafogo 0-1 Barcelona SC
+DESCRIPTION:Copa Libertadores
+LOCATION:Estádio Olímpico Nilton Santos\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20260410-botafogo-caracas@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20260409T220000Z
+DTEND:20260409T234500Z
+SUMMARY:Botafogo 1-1 Caracas
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estádio Olímpico Nilton Santos\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20260410-botafogo-caracas-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20260410
+DTEND;VALUE=DATE:20260411
+SUMMARY:BOTAFOGO | Sudamericana | E тобы | 🏟️ | Caracas 🇻🇪
+DESCRIPTION:Басталуы: 00:00 (Europe/Madrid) · Copa Sudamericana\n
+ Стадион: Estádio Olímpico Nilton Santos\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20260416-racing-botafogo@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20260415T220000Z
+DTEND:20260415T234500Z
+SUMMARY:Racing 2-3 Botafogo
+DESCRIPTION:Copa Sudamericana
+LOCATION:El Cilindro\, Avellaneda
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20260416-racing-botafogo-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20260416
+DTEND;VALUE=DATE:20260417
+SUMMARY:BOTAFOGO | Sudamericana | E тобы | ✈️ | Racing
+DESCRIPTION:Басталуы: 00:00 (Europe/Madrid) · Copa Sudamericana\n
+ Стадион: El Cilindro\, Avellaneda
+END:VEVENT
+BEGIN:VEVENT
 UID:copadobrasil-20260421-botafogo-chapecoense-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260421
 DTEND;VALUE=DATE:20260422
 SUMMARY:BOTAFOGO | Копа ду Бразил | Бесінші кезең |
@@ -1785,7 +3356,7 @@ DESCRIPTION:Басталуы: 22:00 (Europe/Madrid) · Копа ду Бра
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20260421-botafogo-chapecoense@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART:20260421T200000Z
 DTEND:20260421T214500Z
 SUMMARY:Botafogo 1-0 Chapecoense
@@ -1793,8 +3364,45 @@ DESCRIPTION:Копа ду Бразил
 LOCATION:Nilton Santos\, Rio de Janeiro
 END:VEVENT
 BEGIN:VEVENT
+UID:sudamericana-20260429-botafogo-independiente-petrolero@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20260428T220000Z
+DTEND:20260428T234500Z
+SUMMARY:Botafogo 3-0 Independiente Petrolero
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estádio Olímpico Nilton Santos\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20260429-botafogo-independiente-petrolero-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20260429
+DTEND;VALUE=DATE:20260430
+SUMMARY:BOTAFOGO | Sudamericana | E тобы | 🏟️ | Independiente Petr
+ olero
+DESCRIPTION:Басталуы: 00:00 (Europe/Madrid) · Copa Sudamericana\n
+ Стадион: Estádio Olímpico Nilton Santos\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20260507-botafogo-racing-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20260507
+DTEND;VALUE=DATE:20260508
+SUMMARY:BOTAFOGO | Sudamericana | E тобы | 🏟️ | Racing
+DESCRIPTION:Басталуы: 02:30 (Europe/Madrid) · Copa Sudamericana\n
+ Стадион: Estádio Olímpico Nilton Santos\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20260507-botafogo-racing@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20260507T003000Z
+DTEND:20260507T021500Z
+SUMMARY:Botafogo 2-1 Racing
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estádio Olímpico Nilton Santos\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
 UID:copadobrasil-20260514-chapecoense-botafogo-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260514
 DTEND;VALUE=DATE:20260515
 SUMMARY:BOTAFOGO | Копа ду Бразил | Бесінші кезең |
@@ -1804,11 +3412,84 @@ DESCRIPTION:Басталуы: 23:00 (Europe/Madrid) · Копа ду Бра
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20260514-chapecoense-botafogo@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART:20260514T210000Z
 DTEND:20260514T224500Z
 SUMMARY:Chapecoense 2-0 Botafogo
 DESCRIPTION:Копа ду Бразил
 LOCATION:Arena Condá\, Chapecó
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20260521-independiente-petrolero-botafogo-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20260521
+DTEND;VALUE=DATE:20260522
+SUMMARY:BOTAFOGO | Sudamericana | E тобы | ✈️ | Independiente Petro
+ lero
+DESCRIPTION:Басталуы: 02:00 (Europe/Madrid) · Copa Sudamericana\n
+ Стадион: Estadio La Huerta\, Asunción (Paraguay)
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20260521-independiente-petrolero-botafogo@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20260521T000000Z
+DTEND:20260521T014500Z
+SUMMARY:Independiente Petrolero 0-3 Botafogo
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio La Huerta\, Asunción (Paraguay)
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20260528-caracas-botafogo@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20260527T220000Z
+DTEND:20260527T234500Z
+SUMMARY:Caracas 1-3 Botafogo
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Olímpico de la UCV\, Caracas
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20260528-caracas-botafogo-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20260528
+DTEND;VALUE=DATE:20260529
+SUMMARY:BOTAFOGO | Sudamericana | E тобы | ✈️ | Caracas 🇻🇪
+DESCRIPTION:Басталуы: 00:00 (Europe/Madrid) · Copa Sudamericana\n
+ Стадион: Estadio Olímpico de la UCV\, Caracas
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20260814-cienciano-botafogo-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20260814
+DTEND;VALUE=DATE:20260815
+SUMMARY:BOTAFOGO | Sudamericana | 1/8 финал | ✈️ | Cienciano
+DESCRIPTION:Басталуы: 02:30 (Europe/Madrid) · Copa Sudamericana\n
+ Стадион: Estadio Garcilaso\, Cusco
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20260814-cienciano-botafogo@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20260814T003000Z
+DTEND:20260814T021500Z
+SUMMARY:Cienciano 6-1 Botafogo
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Garcilaso\, Cusco
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20260821-botafogo-cienciano-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20260821
+DTEND;VALUE=DATE:20260822
+SUMMARY:BOTAFOGO | Sudamericana | 1/8 финал | 🏟️ | Cienciano
+DESCRIPTION:Басталуы: 02:30 (Europe/Madrid) · Copa Sudamericana\n
+ Стадион: Estádio Olímpico Nilton Santos\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20260821-botafogo-cienciano@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20260821T003000Z
+DTEND:20260821T021500Z
+SUMMARY:Botafogo 1-0 Cienciano
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estádio Olímpico Nilton Santos\, Rio de Janeiro
 END:VEVENT
 END:VCALENDAR

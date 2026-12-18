@@ -4,8 +4,9 @@ PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Canada · Totes les competicions
-X-WR-CALDESC:Totes les competicions: CONCACAF NL\, Gold Cup.
-X-SPORTCAL-COMBINED:concacafnl,goldcup
+X-WR-CALDESC:Totes les competicions: CONCACAF NL\, Copa América\, Gold Cup
+ .
+X-SPORTCAL-COMBINED:concacafnl,copaamerica,goldcup
 BEGIN:VEVENT
 UID:goldcup-20110608-united-states-canada-dia@sportcal
 DTSTAMP:20261218T015454Z
@@ -693,6 +694,115 @@ DTEND:20231122T021500Z
 SUMMARY:Canada 2-3 Jamaica
 DESCRIPTION:CONCACAF Nations League
 LOCATION:BMO Field\, Toronto
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-20240621-argentina-canada-dia@sportcal
+DTSTAMP:20261218T031826Z
+DTSTART;VALUE=DATE:20240621
+DTEND;VALUE=DATE:20240622
+SUMMARY:CANADA | Copa América | Qrup A | ✈️ | Argentina
+DESCRIPTION:Başlanğıc: 02:00 (Europe/Madrid) · Copa América\nStadion: 
+ Mercedes-Benz Stadium\, Atlanta\, Georgia
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-20240621-argentina-canada@sportcal
+DTSTAMP:20261218T031826Z
+DTSTART:20240621T000000Z
+DTEND:20240621T014500Z
+SUMMARY:Argentina 2-0 Canada
+DESCRIPTION:Copa América
+LOCATION:Mercedes-Benz Stadium\, Atlanta\, Georgia
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-20240626-peru-canada@sportcal
+DTSTAMP:20261218T031826Z
+DTSTART:20240625T220000Z
+DTEND:20240625T234500Z
+SUMMARY:Peru 0-1 Canada
+DESCRIPTION:Copa América
+LOCATION:Children's Mercy Park\, Kansas City\, Kansas
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-20240626-peru-canada-dia@sportcal
+DTSTAMP:20261218T031826Z
+DTSTART;VALUE=DATE:20240626
+DTEND;VALUE=DATE:20240627
+SUMMARY:CANADA | Copa América | Qrup A | ✈️ | Peru
+DESCRIPTION:Başlanğıc: 00:00 (Europe/Madrid) · Copa América\nStadion: 
+ Children's Mercy Park\, Kansas City\, Kansas
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-20240630-canada-chile-dia@sportcal
+DTSTAMP:20261218T031826Z
+DTSTART;VALUE=DATE:20240630
+DTEND;VALUE=DATE:20240701
+SUMMARY:CANADA | Copa América | Qrup A | 🏟️ | Chile
+DESCRIPTION:Başlanğıc: 02:00 (Europe/Madrid) · Copa América\nStadion: 
+ Inter&Co Stadium\, Orlando\, Florida
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-20240630-canada-chile@sportcal
+DTSTAMP:20261218T031826Z
+DTSTART:20240630T000000Z
+DTEND:20240630T014500Z
+SUMMARY:Canada 0-0 Chile
+DESCRIPTION:Copa América
+LOCATION:Inter&Co Stadium\, Orlando\, Florida
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-20240706-venezuela-canada-dia@sportcal
+DTSTAMP:20261218T031826Z
+DTSTART;VALUE=DATE:20240706
+DTEND;VALUE=DATE:20240707
+SUMMARY:CANADA | Copa América | 1/4 final | ✈️ | Venezuela
+DESCRIPTION:Başlanğıc: 03:00 (Europe/Madrid) · Copa América\nStadion: 
+ AT&T Stadium\, Arlington\, Texas
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-20240706-venezuela-canada@sportcal
+DTSTAMP:20261218T031826Z
+DTSTART:20240706T010000Z
+DTEND:20240706T024500Z
+SUMMARY:Venezuela 1-1 Canada
+DESCRIPTION:Copa América\nCanada won 4–3 on penalties.
+LOCATION:AT&T Stadium\, Arlington\, Texas
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-20240710-argentina-canada-dia@sportcal
+DTSTAMP:20261218T031826Z
+DTSTART;VALUE=DATE:20240710
+DTEND;VALUE=DATE:20240711
+SUMMARY:CANADA | Copa América | Yarımfinal | ✈️ | Argentina
+DESCRIPTION:Başlanğıc: 02:00 (Europe/Madrid) · Copa América\nStadion: 
+ MetLife Stadium\, East Rutherford\, New Jersey
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-20240710-argentina-canada@sportcal
+DTSTAMP:20261218T031826Z
+DTSTART:20240710T000000Z
+DTEND:20240710T014500Z
+SUMMARY:Argentina 2-0 Canada
+DESCRIPTION:Copa América
+LOCATION:MetLife Stadium\, East Rutherford\, New Jersey
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-20240714-canada-uruguay-dia@sportcal
+DTSTAMP:20261218T031826Z
+DTSTART;VALUE=DATE:20240714
+DTEND;VALUE=DATE:20240715
+SUMMARY:CANADA | Copa América | Üçüncü yer uğrunda oyun | 🏟️ | U
+ ruguay
+DESCRIPTION:Başlanğıc: 02:00 (Europe/Madrid) · Copa América\nStadion: 
+ Bank of America Stadium\, Charlotte\, North Carolina
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-20240714-canada-uruguay@sportcal
+DTSTAMP:20261218T031826Z
+DTSTART:20240714T000000Z
+DTEND:20240714T014500Z
+SUMMARY:Canada 2-2 Uruguay
+DESCRIPTION:Copa América\nUruguay won 4–3 on penalties.
+LOCATION:Bank of America Stadium\, Charlotte\, North Carolina
 END:VEVENT
 BEGIN:VEVENT
 UID:concacafnl-20241115-suriname-canada-dia@sportcal

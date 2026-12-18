@@ -5,8 +5,9 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Cruz Azul · Totes les competicions
 X-WR-CALDESC:Totes les competicions: Club World Cup\, Champions Cup\, Inter
- continental Cup\, Leagues Cup.
-X-SPORTCAL-COMBINED:clubworldcup,concacafcc,intercontinental,leaguescup
+ continental Cup\, Leagues Cup\, Libertadores.
+X-SPORTCAL-COMBINED:clubworldcup,concacafcc,intercontinental,leaguescup,lib
+ ertadores
 BEGIN:VEVENT
 UID:concacafcc-20100728-san-francisco-cruz-azul-dia@sportcal
 DTSTAMP:20261218T015731Z
@@ -228,6 +229,153 @@ DTEND:20110407T024500Z
 SUMMARY:Cruz Azul 1-1 Monterrey
 DESCRIPTION:CONCACAF Champions Cup
 LOCATION:Estadio Azul\, Mexico City
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20120208-nacional-cruz-azul-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20120208
+DTEND;VALUE=DATE:20120209
+SUMMARY:CRUZ AZUL | Libertadores | Grup 6 | ✈️ | Nacional 🇺🇾
+DESCRIPTION:Inicio: 22:45 (Europe/Madrid) · Copa Libertadores\nEstadio: Es
+ tadio Dr. Nicolás Léoz\, Asunción
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20120208-nacional-cruz-azul@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20120208T214500Z
+DTEND:20120208T233000Z
+SUMMARY:Nacional 1-2 Cruz Azul
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Dr. Nicolás Léoz\, Asunción
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20120222-cruz-azul-deportivo-tachira-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20120222
+DTEND;VALUE=DATE:20120223
+SUMMARY:CRUZ AZUL | Libertadores | Grup 6 | 🏟️ | Deportivo Táchira
+DESCRIPTION:Inicio: 03:45 (Europe/Madrid) · Copa Libertadores\nEstadio: Es
+ tadio Azul\, Mexico City
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20120222-cruz-azul-deportivo-tachira@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20120222T024500Z
+DTEND:20120222T043000Z
+SUMMARY:Cruz Azul 4-0 Deportivo Táchira
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Azul\, Mexico City
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20120315-cruz-azul-corinthians-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20120315
+DTEND;VALUE=DATE:20120316
+SUMMARY:CRUZ AZUL | Libertadores | Grup 6 | 🏟️ | Corinthians 🇧🇷
+DESCRIPTION:Inicio: 02:00 (Europe/Madrid) · Copa Libertadores\nEstadio: Es
+ tadio Azul\, Mexico City
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20120315-cruz-azul-corinthians@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20120315T010000Z
+DTEND:20120315T024500Z
+SUMMARY:Cruz Azul 0-0 Corinthians
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Azul\, Mexico City
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20120322-corinthians-cruz-azul-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20120322
+DTEND;VALUE=DATE:20120323
+SUMMARY:CRUZ AZUL | Libertadores | Grup 6 | ✈️ | Corinthians 🇧🇷
+DESCRIPTION:Inicio: 02:00 (Europe/Madrid) · Copa Libertadores\nEstadio: Es
+ tádio Municipal Paulo Machado de Carvalho (Pacaembu)\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20120322-corinthians-cruz-azul@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20120322T010000Z
+DTEND:20120322T024500Z
+SUMMARY:Corinthians 1-0 Cruz Azul
+DESCRIPTION:Copa Libertadores
+LOCATION:Estádio Municipal Paulo Machado de Carvalho (Pacaembu)\, São Pau
+ lo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20120404-deportivo-tachira-cruz-azul-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20120404
+DTEND;VALUE=DATE:20120405
+SUMMARY:CRUZ AZUL | Libertadores | Grup 6 | ✈️ | Deportivo Táchira
+DESCRIPTION:Inicio: 03:00 (Europe/Madrid) · Copa Libertadores\nEstadio: Es
+ tadio Polideportivo de Pueblo Nuevo\, San Cristóbal
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20120404-deportivo-tachira-cruz-azul@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20120404T010000Z
+DTEND:20120404T024500Z
+SUMMARY:Deportivo Táchira 1-1 Cruz Azul
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Polideportivo de Pueblo Nuevo\, San Cristóbal
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20120419-cruz-azul-nacional-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20120419
+DTEND;VALUE=DATE:20120420
+SUMMARY:CRUZ AZUL | Libertadores | Grup 6 | 🏟️ | Nacional 🇺🇾
+DESCRIPTION:Inicio: 02:50 (Europe/Madrid) · Copa Libertadores\nEstadio: Es
+ tadio Azul\, Mexico City
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20120419-cruz-azul-nacional@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20120419T005000Z
+DTEND:20120419T023500Z
+SUMMARY:Cruz Azul 4-1 Nacional
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Azul\, Mexico City
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20120502-cruz-azul-libertad-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20120502
+DTEND;VALUE=DATE:20120503
+SUMMARY:CRUZ AZUL | Libertadores | Oitavos de final | 🏟️ | Libertad 
+ 🇵🇾
+DESCRIPTION:Inicio: 04:30 (Europe/Madrid) · Copa Libertadores\nEstadio: Es
+ tadio Azul\, Mexico City
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20120502-cruz-azul-libertad@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20120502T023000Z
+DTEND:20120502T041500Z
+SUMMARY:Cruz Azul 1-1 Libertad
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Azul\, Mexico City
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20120509-libertad-cruz-azul-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20120509
+DTEND;VALUE=DATE:20120510
+SUMMARY:CRUZ AZUL | Libertadores | Oitavos de final | ✈️ | Libertad 
+ 🇵🇾
+DESCRIPTION:Inicio: 03:30 (Europe/Madrid) · Copa Libertadores\nEstadio: Es
+ tadio Dr. Nicolás Léoz\, Asunción
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20120509-libertad-cruz-azul@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20120509T013000Z
+DTEND:20120509T031500Z
+SUMMARY:Libertad 2-0 Cruz Azul
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Dr. Nicolás Léoz\, Asunción
 END:VEVENT
 BEGIN:VEVENT
 UID:concacafcc-20130823-cruz-azul-herediano-dia@sportcal

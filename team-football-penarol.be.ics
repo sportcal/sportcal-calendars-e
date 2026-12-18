@@ -5,8 +5,9 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Penarol · Totes les competicions
 X-WR-CALDESC:Totes les competicions: Copa do Brasil\, Costa del Sol\, Inter
- continental Cup.
-X-SPORTCAL-COMBINED:copadobrasil,costadelsol,intercontinental
+ continental Cup\, Libertadores\, Sudamericana.
+X-SPORTCAL-COMBINED:copadobrasil,costadelsol,intercontinental,libertadores,
+ sudamericana
 BEGIN:VEVENT
 UID:intercontinental-19600703-penarol-real-madrid-dia@sportcal
 DTSTAMP:20261217T075950Z
@@ -198,6 +199,33 @@ DESCRIPTION:Копа ду Бразіл
 LOCATION:Estádio Floro de Mendonça\, Itacoatiara
 END:VEVENT
 BEGIN:VEVENT
+UID:libertadores-20110224-independiente-penarol-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20110224
+DTEND;VALUE=DATE:20110225
+SUMMARY:PEÑAROL | Libertadores | Grup 8 | ✈️ | Independiente
+DESCRIPTION:Пачатак: 23:15 (Europe/Madrid) · Copa Libertadores\nС
+ тадыён: Estadio Libertadores de América\, Avellaneda
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20110224-independiente-penarol@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20110224T221500Z
+DTEND:20110225T000000Z
+SUMMARY:Independiente 3-0 Peñarol
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Libertadores de América\, Avellaneda
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20110302-godoy-cruz-penarol@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20110301T231500Z
+DTEND:20110302T010000Z
+SUMMARY:Godoy Cruz 1-3 Peñarol
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Malvinas Argentinas\, Mendoza
+END:VEVENT
+BEGIN:VEVENT
 UID:copadobrasil-20110302-paysandu-penarol-dia@sportcal
 DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20110302
@@ -215,6 +243,238 @@ DTEND;VALUE=DATE:20110303
 SUMMARY:Paysandu 2-2 Penarol
 DESCRIPTION:Копа ду Бразіл
 LOCATION:Estádio Leônidas Sodré de Castro (Curuzu)\, Belém
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20110302-godoy-cruz-penarol-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20110302
+DTEND;VALUE=DATE:20110303
+SUMMARY:PEÑAROL | Libertadores | Grup 8 | ✈️ | Godoy Cruz
+DESCRIPTION:Пачатак: 00:15 (Europe/Madrid) · Copa Libertadores\nС
+ тадыён: Estadio Malvinas Argentinas\, Mendoza
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20110309-penarol-ldu-quito-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20110309
+DTEND;VALUE=DATE:20110310
+SUMMARY:PEÑAROL | Libertadores | Grup 8 | 🏟️ | LDU Quito 🇪🇨
+DESCRIPTION:Пачатак: 23:30 (Europe/Madrid) · Copa Libertadores\nС
+ тадыён: Estadio Centenario\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20110309-penarol-ldu-quito@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20110309T223000Z
+DTEND:20110310T001500Z
+SUMMARY:Peñarol 1-0 LDU Quito
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Centenario\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20110318-ldu-quito-penarol-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20110318
+DTEND;VALUE=DATE:20110319
+SUMMARY:PEÑAROL | Libertadores | Grup 8 | ✈️ | LDU Quito 🇪🇨
+DESCRIPTION:Пачатак: 01:30 (Europe/Madrid) · Copa Libertadores\nС
+ тадыён: Estadio Casa Blanca\, Quito
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20110318-ldu-quito-penarol@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20110318T003000Z
+DTEND:20110318T021500Z
+SUMMARY:LDU Quito 5-0 Peñarol
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Casa Blanca\, Quito
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20110401-penarol-godoy-cruz-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20110401
+DTEND;VALUE=DATE:20110402
+SUMMARY:PEÑAROL | Libertadores | Grup 8 | 🏟️ | Godoy Cruz
+DESCRIPTION:Пачатак: 02:15 (Europe/Madrid) · Copa Libertadores\nС
+ тадыён: Estadio Centenario\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20110401-penarol-godoy-cruz@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20110401T001500Z
+DTEND:20110401T020000Z
+SUMMARY:Peñarol 2-1 Godoy Cruz
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Centenario\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20110413-penarol-independiente@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20110412T221500Z
+DTEND:20110413T000000Z
+SUMMARY:Peñarol 0-1 Independiente
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Centenario\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20110413-penarol-independiente-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20110413
+DTEND;VALUE=DATE:20110414
+SUMMARY:PEÑAROL | Libertadores | Grup 8 | 🏟️ | Independiente
+DESCRIPTION:Пачатак: 00:15 (Europe/Madrid) · Copa Libertadores\nС
+ тадыён: Estadio Centenario\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20110429-penarol-internacional@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20110428T223000Z
+DTEND:20110429T001500Z
+SUMMARY:Peñarol 1-1 Internacional
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Centenario\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20110429-penarol-internacional-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20110429
+DTEND;VALUE=DATE:20110430
+SUMMARY:PEÑAROL | Libertadores | 1/8 фіналу | 🏟️ | Internaciona
+ l
+DESCRIPTION:Пачатак: 00:30 (Europe/Madrid) · Copa Libertadores\nС
+ тадыён: Estadio Centenario\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20110505-internacional-penarol@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20110504T223000Z
+DTEND:20110505T001500Z
+SUMMARY:Internacional 1-2 Peñarol
+DESCRIPTION:Copa Libertadores
+LOCATION:Estádio José Pinheiro Borda (Beira-Rio)\, Porto Alegre
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20110505-internacional-penarol-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20110505
+DTEND;VALUE=DATE:20110506
+SUMMARY:PEÑAROL | Libertadores | 1/8 фіналу | ✈️ | Internacional
+DESCRIPTION:Пачатак: 00:30 (Europe/Madrid) · Copa Libertadores\nС
+ тадыён: Estádio José Pinheiro Borda (Beira-Rio)\, Porto Alegre
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20110512-penarol-universidad-catolica@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20110511T223000Z
+DTEND:20110512T001500Z
+SUMMARY:Peñarol 2-0 Universidad Católica
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Centenario\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20110512-penarol-universidad-catolica-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20110512
+DTEND;VALUE=DATE:20110513
+SUMMARY:PEÑAROL | Libertadores | Чвэрцьфіналы | 🏟️ | Univ
+ ersidad Católica
+DESCRIPTION:Пачатак: 00:30 (Europe/Madrid) · Copa Libertadores\nС
+ тадыён: Estadio Centenario\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20110520-universidad-catolica-penarol@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20110519T230000Z
+DTEND:20110520T004500Z
+SUMMARY:Universidad Católica 2-1 Peñarol
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio San Carlos de Apoquindo\, Santiago
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20110520-universidad-catolica-penarol-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20110520
+DTEND;VALUE=DATE:20110521
+SUMMARY:PEÑAROL | Libertadores | Чвэрцьфіналы | ✈️ | Unive
+ rsidad Católica
+DESCRIPTION:Пачатак: 01:00 (Europe/Madrid) · Copa Libertadores\nС
+ тадыён: Estadio San Carlos de Apoquindo\, Santiago
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20110527-penarol-velez-sarsfield-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20110527
+DTEND;VALUE=DATE:20110528
+SUMMARY:PEÑAROL | Libertadores | Паўфіналы | 🏟️ | Vélez Sar
+ sfield
+DESCRIPTION:Пачатак: 02:50 (Europe/Madrid) · Copa Libertadores\nС
+ тадыён: Estadio Centenario\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20110527-penarol-velez-sarsfield@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20110527T005000Z
+DTEND:20110527T023500Z
+SUMMARY:Peñarol 1-0 Vélez Sarsfield
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Centenario\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20110603-velez-sarsfield-penarol-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20110603
+DTEND;VALUE=DATE:20110604
+SUMMARY:PEÑAROL | Libertadores | Паўфіналы | ✈️ | Vélez Sars
+ field
+DESCRIPTION:Пачатак: 02:50 (Europe/Madrid) · Copa Libertadores\nС
+ тадыён: Estadio José Amalfitani\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20110603-velez-sarsfield-penarol@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20110603T005000Z
+DTEND:20110603T023500Z
+SUMMARY:Vélez Sarsfield 2-1 Peñarol
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio José Amalfitani\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20110616-penarol-santos-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20110616
+DTEND;VALUE=DATE:20110617
+SUMMARY:PEÑAROL | Libertadores | Фінал | 🏟️ | Santos
+DESCRIPTION:Пачатак: 02:50 (Europe/Madrid) · Copa Libertadores\nС
+ тадыён: Estadio Centenario\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20110616-penarol-santos@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20110616T005000Z
+DTEND:20110616T023500Z
+SUMMARY:Peñarol 0-0 Santos
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Centenario\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20110623-santos-penarol-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20110623
+DTEND;VALUE=DATE:20110624
+SUMMARY:PEÑAROL | Libertadores | Фінал | ✈️ | Santos
+DESCRIPTION:Пачатак: 02:50 (Europe/Madrid) · Copa Libertadores\nС
+ тадыён: Estádio Municipal Paulo Machado de Carvalho (Pacaembu)\, S
+ ão Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20110623-santos-penarol@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20110623T005000Z
+DTEND:20110623T023500Z
+SUMMARY:Santos 2-1 Peñarol
+DESCRIPTION:Copa Libertadores
+LOCATION:Estádio Municipal Paulo Machado de Carvalho (Pacaembu)\, São Pau
+ lo
 END:VEVENT
 BEGIN:VEVENT
 UID:costadelsol-20110813-malaga-penarol-dia@sportcal
@@ -236,6 +496,1248 @@ DESCRIPTION:Trofeo Costa del Sol
 LOCATION:La Rosaleda\, Málaga
 END:VEVENT
 BEGIN:VEVENT
+UID:libertadores-20120126-penarol-caracas-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20120126
+DTEND;VALUE=DATE:20120127
+SUMMARY:PEÑAROL | Libertadores | First stage | 🏟️ | Caracas 🇻🇪
+DESCRIPTION:Пачатак: 23:45 (Europe/Madrid) · Copa Libertadores\nС
+ тадыён: Estadio Centenario\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20120126-penarol-caracas@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20120126T224500Z
+DTEND:20120127T003000Z
+SUMMARY:Peñarol 4-0 Caracas
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Centenario\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20120203-caracas-penarol@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20120202T233000Z
+DTEND:20120203T011500Z
+SUMMARY:Caracas 1-1 Peñarol
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Olímpico de la UCV\, Caracas
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20120203-caracas-penarol-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20120203
+DTEND;VALUE=DATE:20120204
+SUMMARY:PEÑAROL | Libertadores | First stage | ✈️ | Caracas 🇻🇪
+DESCRIPTION:Пачатак: 00:30 (Europe/Madrid) · Copa Libertadores\nС
+ тадыён: Estadio Olímpico de la UCV\, Caracas
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20120217-godoy-cruz-penarol-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20120217
+DTEND;VALUE=DATE:20120218
+SUMMARY:PEÑAROL | Libertadores | Grup 8 | ✈️ | Godoy Cruz
+DESCRIPTION:Пачатак: 01:30 (Europe/Madrid) · Copa Libertadores\nС
+ тадыён: Estadio Malvinas Argentinas\, Mendoza
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20120217-godoy-cruz-penarol@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20120217T003000Z
+DTEND:20120217T021500Z
+SUMMARY:Godoy Cruz 1-0 Peñarol
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Malvinas Argentinas\, Mendoza
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20120221-penarol-atletico-nacional-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20120221
+DTEND;VALUE=DATE:20120222
+SUMMARY:PEÑAROL | Libertadores | Grup 8 | 🏟️ | Atlético Nacional
+DESCRIPTION:Пачатак: 23:15 (Europe/Madrid) · Copa Libertadores\nС
+ тадыён: Estadio Centenario\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20120221-penarol-atletico-nacional@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20120221T221500Z
+DTEND:20120222T000000Z
+SUMMARY:Peñarol 0-4 Atlético Nacional
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Centenario\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20120306-penarol-universidad-de-chile-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20120306
+DTEND;VALUE=DATE:20120307
+SUMMARY:PEÑAROL | Libertadores | Grup 8 | 🏟️ | Universidad de Chile 
+ 🇨🇱
+DESCRIPTION:Пачатак: 23:30 (Europe/Madrid) · Copa Libertadores\nС
+ тадыён: Estadio Centenario\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20120306-penarol-universidad-de-chile@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20120306T223000Z
+DTEND:20120307T001500Z
+SUMMARY:Peñarol 1-1 Universidad de Chile
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Centenario\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20120328-universidad-de-chile-penarol-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20120328
+DTEND;VALUE=DATE:20120329
+SUMMARY:PEÑAROL | Libertadores | Grup 8 | ✈️ | Universidad de Chile 
+ 🇨🇱
+DESCRIPTION:Пачатак: 02:30 (Europe/Madrid) · Copa Libertadores\nС
+ тадыён: Estadio Nacional Julio Martínez Prádanos\, Santiago
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20120328-universidad-de-chile-penarol@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20120328T003000Z
+DTEND:20120328T021500Z
+SUMMARY:Universidad de Chile 2-1 Peñarol
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Nacional Julio Martínez Prádanos\, Santiago
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20120411-atletico-nacional-penarol-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20120411
+DTEND;VALUE=DATE:20120412
+SUMMARY:PEÑAROL | Libertadores | Grup 8 | ✈️ | Atlético Nacional
+DESCRIPTION:Пачатак: 04:00 (Europe/Madrid) · Copa Libertadores\nС
+ тадыён: Estadio Atanasio Girardot\, Medellín
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20120411-atletico-nacional-penarol@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20120411T020000Z
+DTEND:20120411T034500Z
+SUMMARY:Atlético Nacional 3-0 Peñarol
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Atanasio Girardot\, Medellín
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20120420-penarol-godoy-cruz-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20120420
+DTEND;VALUE=DATE:20120421
+SUMMARY:PEÑAROL | Libertadores | Grup 8 | 🏟️ | Godoy Cruz
+DESCRIPTION:Пачатак: 03:00 (Europe/Madrid) · Copa Libertadores\nС
+ тадыён: Estadio Centenario\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20120420-penarol-godoy-cruz@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20120420T010000Z
+DTEND:20120420T024500Z
+SUMMARY:Peñarol 4-2 Godoy Cruz
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Centenario\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20130213-deportes-iquique-penarol-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20130213
+DTEND;VALUE=DATE:20130214
+SUMMARY:PEÑAROL | Libertadores | Grup 4 | ✈️ | Deportes Iquique
+DESCRIPTION:Пачатак: 22:30 (Europe/Madrid) · Copa Libertadores\nС
+ тадыён: Estadio Tierra de Campeones\, Iquique
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20130213-deportes-iquique-penarol@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20130213T213000Z
+DTEND:20130213T231500Z
+SUMMARY:Deportes Iquique 1-2 Peñarol
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Tierra de Campeones\, Iquique
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20130219-penarol-emelec-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20130219
+DTEND;VALUE=DATE:20130220
+SUMMARY:PEÑAROL | Libertadores | Grup 4 | 🏟️ | Emelec
+DESCRIPTION:Пачатак: 23:15 (Europe/Madrid) · Copa Libertadores\nС
+ тадыён: Estadio Centenario\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20130219-penarol-emelec@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20130219T221500Z
+DTEND:20130220T000000Z
+SUMMARY:Peñarol 1-0 Emelec
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Centenario\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20130226-penarol-velez-sarsfield-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20130226
+DTEND;VALUE=DATE:20130227
+SUMMARY:PEÑAROL | Libertadores | Grup 4 | 🏟️ | Vélez Sarsfield
+DESCRIPTION:Пачатак: 23:30 (Europe/Madrid) · Copa Libertadores\nС
+ тадыён: Estadio Centenario\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20130226-penarol-velez-sarsfield@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20130226T223000Z
+DTEND:20130227T001500Z
+SUMMARY:Peñarol 0-1 Vélez Sarsfield
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Centenario\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20130312-velez-sarsfield-penarol-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20130312
+DTEND;VALUE=DATE:20130313
+SUMMARY:PEÑAROL | Libertadores | Grup 4 | ✈️ | Vélez Sarsfield
+DESCRIPTION:Пачатак: 23:15 (Europe/Madrid) · Copa Libertadores\nС
+ тадыён: Estadio José Amalfitani\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20130312-velez-sarsfield-penarol@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20130312T221500Z
+DTEND:20130313T000000Z
+SUMMARY:Vélez Sarsfield 3-1 Peñarol
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio José Amalfitani\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20130403-emelec-penarol-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20130403
+DTEND;VALUE=DATE:20130404
+SUMMARY:PEÑAROL | Libertadores | Grup 4 | ✈️ | Emelec
+DESCRIPTION:Пачатак: 04:45 (Europe/Madrid) · Copa Libertadores\nС
+ тадыён: Estadio George Capwell\, Guayaquil
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20130403-emelec-penarol@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20130403T024500Z
+DTEND:20130403T043000Z
+SUMMARY:Emelec 2-0 Peñarol
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio George Capwell\, Guayaquil
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20130410-penarol-deportes-iquique@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20130409T221500Z
+DTEND:20130410T000000Z
+SUMMARY:Peñarol 3-0 Deportes Iquique
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Centenario\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20130410-penarol-deportes-iquique-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20130410
+DTEND;VALUE=DATE:20130411
+SUMMARY:PEÑAROL | Libertadores | Grup 4 | 🏟️ | Deportes Iquique
+DESCRIPTION:Пачатак: 00:15 (Europe/Madrid) · Copa Libertadores\nС
+ тадыён: Estadio Centenario\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20130802-cobreloa-penarol@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20130801T233000Z
+DTEND:20130802T011500Z
+SUMMARY:Cobreloa 0-0 Peñarol
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Regional de Antofagasta\, Antofagasta
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20130802-cobreloa-penarol-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20130802
+DTEND;VALUE=DATE:20130803
+SUMMARY:PEÑAROL | Sudamericana | First stage | ✈️ | Cobreloa
+DESCRIPTION:Пачатак: 01:30 (Europe/Madrid) · Copa Sudamericana\nС
+ тадыён: Estadio Regional de Antofagasta\, Antofagasta
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20130809-penarol-cobreloa@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20130808T231500Z
+DTEND:20130809T010000Z
+SUMMARY:Peñarol 0-2 Cobreloa
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Centenario\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20130809-penarol-cobreloa-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20130809
+DTEND;VALUE=DATE:20130810
+SUMMARY:PEÑAROL | Sudamericana | First stage | 🏟️ | Cobreloa
+DESCRIPTION:Пачатак: 01:15 (Europe/Madrid) · Copa Sudamericana\nС
+ тадыён: Estadio Centenario\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20140212-deportivo-anzoategui-penarol-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20140212
+DTEND;VALUE=DATE:20140213
+SUMMARY:PEÑAROL | Libertadores | Grup 8 | ✈️ | Deportivo Anzoátegui
+DESCRIPTION:Пачатак: 22:45 (Europe/Madrid) · Copa Libertadores\nС
+ тадыён: Estadio José Antonio Anzoátegui\, Puerto la Cruz
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20140212-deportivo-anzoategui-penarol@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20140212T214500Z
+DTEND:20140212T233000Z
+SUMMARY:Deportivo Anzoátegui 1-1 Peñarol
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio José Antonio Anzoátegui\, Puerto la Cruz
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20140219-penarol-santos-laguna@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20140218T231500Z
+DTEND:20140219T010000Z
+SUMMARY:Peñarol 0-2 Santos Laguna
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Centenario\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20140219-penarol-santos-laguna-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20140219
+DTEND;VALUE=DATE:20140220
+SUMMARY:PEÑAROL | Libertadores | Grup 8 | 🏟️ | Santos Laguna
+DESCRIPTION:Пачатак: 00:15 (Europe/Madrid) · Copa Libertadores\nС
+ тадыён: Estadio Centenario\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20140313-arsenal-penarol-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20140313
+DTEND;VALUE=DATE:20140314
+SUMMARY:PEÑAROL | Libertadores | Grup 8 | ✈️ | Arsenal 🇬🇧
+DESCRIPTION:Пачатак: 23:00 (Europe/Madrid) · Copa Libertadores\nС
+ тадыён: Estadio Julio Humberto Grondona\, Sarandí
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20140313-arsenal-penarol@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20140313T220000Z
+DTEND:20140313T234500Z
+SUMMARY:Arsenal 1-0 Peñarol
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Julio Humberto Grondona\, Sarandí
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20140319-penarol-arsenal-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20140319
+DTEND;VALUE=DATE:20140320
+SUMMARY:PEÑAROL | Libertadores | Grup 8 | 🏟️ | Arsenal 🇬🇧
+DESCRIPTION:Пачатак: 23:45 (Europe/Madrid) · Copa Libertadores\nС
+ тадыён: Estadio Centenario\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20140319-penarol-arsenal@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20140319T224500Z
+DTEND:20140320T003000Z
+SUMMARY:Peñarol 2-1 Arsenal
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Centenario\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20140326-santos-laguna-penarol-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20140326
+DTEND;VALUE=DATE:20140327
+SUMMARY:PEÑAROL | Libertadores | Grup 8 | ✈️ | Santos Laguna
+DESCRIPTION:Пачатак: 03:00 (Europe/Madrid) · Copa Libertadores\nС
+ тадыён: Estadio Corona\, Torreón
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20140326-santos-laguna-penarol@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20140326T020000Z
+DTEND:20140326T034500Z
+SUMMARY:Santos Laguna 4-1 Peñarol
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Corona\, Torreón
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20140411-penarol-deportivo-anzoategui@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20140410T224500Z
+DTEND:20140411T003000Z
+SUMMARY:Peñarol 1-1 Deportivo Anzoátegui
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Centenario\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20140411-penarol-deportivo-anzoategui-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20140411
+DTEND;VALUE=DATE:20140412
+SUMMARY:PEÑAROL | Libertadores | Grup 8 | 🏟️ | Deportivo Anzoátegui
+DESCRIPTION:Пачатак: 00:45 (Europe/Madrid) · Copa Libertadores\nС
+ тадыён: Estadio Centenario\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20140821-penarol-jorge-wilstermann@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20140820T231500Z
+DTEND:20140821T010000Z
+SUMMARY:Peñarol 2-0 Jorge Wilstermann
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Centenario\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20140821-penarol-jorge-wilstermann-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20140821
+DTEND;VALUE=DATE:20140822
+SUMMARY:PEÑAROL | Sudamericana | First stage | 🏟️ | Jorge Wilstermann
+DESCRIPTION:Пачатак: 01:15 (Europe/Madrid) · Copa Sudamericana\nС
+ тадыён: Estadio Centenario\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20140829-jorge-wilstermann-penarol-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20140829
+DTEND;VALUE=DATE:20140830
+SUMMARY:PEÑAROL | Sudamericana | First stage | ✈️ | Jorge Wilstermann
+DESCRIPTION:Пачатак: 03:00 (Europe/Madrid) · Copa Sudamericana\nС
+ тадыён: Estadio Félix Capriles\, Cochabamba
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20140829-jorge-wilstermann-penarol@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20140829T010000Z
+DTEND:20140829T024500Z
+SUMMARY:Jorge Wilstermann 0-4 Peñarol
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Félix Capriles\, Cochabamba
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20140917-penarol-deportivo-cali-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20140917
+DTEND;VALUE=DATE:20140918
+SUMMARY:PEÑAROL | Sudamericana | Second stage | 🏟️ | Deportivo Cali 
+ 🇨🇴
+DESCRIPTION:Пачатак: 02:30 (Europe/Madrid) · Copa Sudamericana\nС
+ тадыён: Estadio Centenario\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20140917-penarol-deportivo-cali@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20140917T003000Z
+DTEND:20140917T021500Z
+SUMMARY:Peñarol 2-2 Deportivo Cali
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Centenario\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20140925-deportivo-cali-penarol-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20140925
+DTEND;VALUE=DATE:20140926
+SUMMARY:PEÑAROL | Sudamericana | Second stage | ✈️ | Deportivo Cali 
+ 🇨🇴
+DESCRIPTION:Пачатак: 02:15 (Europe/Madrid) · Copa Sudamericana\nС
+ тадыён: Estadio Olímpico Pascual Guerrero\, Cali
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20140925-deportivo-cali-penarol@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20140925T001500Z
+DTEND:20140925T020000Z
+SUMMARY:Deportivo Cali 0-1 Peñarol
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Olímpico Pascual Guerrero\, Cali
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20141015-estudiantes-penarol@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20141014T221500Z
+DTEND:20141015T000000Z
+SUMMARY:Estudiantes 2-1 Peñarol
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Ciudad de La Plata\, La Plata
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20141015-estudiantes-penarol-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20141015
+DTEND;VALUE=DATE:20141016
+SUMMARY:PEÑAROL | Sudamericana | 1/8 фіналу | ✈️ | Estudiantes
+DESCRIPTION:Пачатак: 00:15 (Europe/Madrid) · Copa Sudamericana\nС
+ тадыён: Estadio Ciudad de La Plata\, La Plata
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20141023-penarol-estudiantes@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20141022T220000Z
+DTEND:20141022T234500Z
+SUMMARY:Peñarol 2-1 Estudiantes
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Centenario\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20141023-penarol-estudiantes-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20141023
+DTEND;VALUE=DATE:20141024
+SUMMARY:PEÑAROL | Sudamericana | 1/8 фіналу | 🏟️ | Estudiantes
+DESCRIPTION:Пачатак: 00:00 (Europe/Madrid) · Copa Sudamericana\nС
+ тадыён: Estadio Centenario\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20160219-sporting-cristal-penarol-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20160219
+DTEND;VALUE=DATE:20160220
+SUMMARY:PEÑAROL | Libertadores | Grup 4 | ✈️ | Sporting Cristal
+DESCRIPTION:Пачатак: 01:45 (Europe/Madrid) · Copa Libertadores\nС
+ тадыён: Estadio Nacional\, Lima
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20160219-sporting-cristal-penarol@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20160219T004500Z
+DTEND:20160219T023000Z
+SUMMARY:Sporting Cristal 1-1 Peñarol
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Nacional\, Lima
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20160302-penarol-huracan-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20160302
+DTEND;VALUE=DATE:20160303
+SUMMARY:PEÑAROL | Libertadores | Grup 4 | 🏟️ | Huracán
+DESCRIPTION:Пачатак: 01:45 (Europe/Madrid) · Copa Libertadores\nС
+ тадыён: Estadio Centenario\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20160302-penarol-huracan@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20160302T004500Z
+DTEND:20160302T023000Z
+SUMMARY:Peñarol 0-1 Huracán
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Centenario\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20160309-atletico-nacional-penarol-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20160309
+DTEND;VALUE=DATE:20160310
+SUMMARY:PEÑAROL | Libertadores | Grup 4 | ✈️ | Atlético Nacional
+DESCRIPTION:Пачатак: 01:45 (Europe/Madrid) · Copa Libertadores\nС
+ тадыён: Estadio Atanasio Girardot\, Medellín
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20160309-atletico-nacional-penarol@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20160309T004500Z
+DTEND:20160309T023000Z
+SUMMARY:Atlético Nacional 2-0 Peñarol
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Atanasio Girardot\, Medellín
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20160316-penarol-atletico-nacional-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20160316
+DTEND;VALUE=DATE:20160317
+SUMMARY:PEÑAROL | Libertadores | Grup 4 | 🏟️ | Atlético Nacional
+DESCRIPTION:Пачатак: 01:45 (Europe/Madrid) · Copa Libertadores\nС
+ тадыён: Estadio Centenario\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20160316-penarol-atletico-nacional@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20160316T004500Z
+DTEND:20160316T023000Z
+SUMMARY:Peñarol 0-4 Atlético Nacional
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Centenario\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20160413-huracan-penarol@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20160412T223000Z
+DTEND:20160413T001500Z
+SUMMARY:Huracán 0-0 Peñarol
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Tomás Adolfo Ducó\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20160413-huracan-penarol-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20160413
+DTEND;VALUE=DATE:20160414
+SUMMARY:PEÑAROL | Libertadores | Grup 4 | ✈️ | Huracán
+DESCRIPTION:Пачатак: 00:30 (Europe/Madrid) · Copa Libertadores\nС
+ тадыён: Estadio Tomás Adolfo Ducó\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20160420-penarol-sporting-cristal@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20160419T223000Z
+DTEND:20160420T001500Z
+SUMMARY:Peñarol 4-3 Sporting Cristal
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Campeón del Siglo\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20160420-penarol-sporting-cristal-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20160420
+DTEND;VALUE=DATE:20160421
+SUMMARY:PEÑAROL | Libertadores | Grup 4 | 🏟️ | Sporting Cristal
+DESCRIPTION:Пачатак: 00:30 (Europe/Madrid) · Copa Libertadores\nС
+ тадыён: Estadio Campeón del Siglo\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20160810-sportivo-luqueno-penarol@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20160809T221500Z
+DTEND:20160810T000000Z
+SUMMARY:Sportivo Luqueño 0-0 Peñarol
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Feliciano Cáceres\, Luque
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20160810-sportivo-luqueno-penarol-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20160810
+DTEND;VALUE=DATE:20160811
+SUMMARY:PEÑAROL | Sudamericana | First stage | ✈️ | Sportivo Luqueño
+DESCRIPTION:Пачатак: 00:15 (Europe/Madrid) · Copa Sudamericana\nС
+ тадыён: Estadio Feliciano Cáceres\, Luque
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20160817-penarol-sportivo-luqueno@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20160816T233000Z
+DTEND:20160817T011500Z
+SUMMARY:Peñarol 1-1 Sportivo Luqueño
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Campeón del Siglo\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20160817-penarol-sportivo-luqueno-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20160817
+DTEND;VALUE=DATE:20160818
+SUMMARY:PEÑAROL | Sudamericana | First stage | 🏟️ | Sportivo Luqueño
+DESCRIPTION:Пачатак: 01:30 (Europe/Madrid) · Copa Sudamericana\nС
+ тадыён: Estadio Campeón del Siglo\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20170307-jorge-wilstermann-penarol-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20170307
+DTEND;VALUE=DATE:20170308
+SUMMARY:PEÑAROL | Libertadores | Grup 5 | ✈️ | Jorge Wilstermann
+DESCRIPTION:Пачатак: 23:30 (Europe/Madrid) · Copa Libertadores\nС
+ тадыён: Estadio Félix Capriles\, Cochabamba
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20170307-jorge-wilstermann-penarol@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20170307T223000Z
+DTEND:20170308T001500Z
+SUMMARY:Jorge Wilstermann 6-2 Peñarol
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Félix Capriles\, Cochabamba
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20170317-penarol-atletico-tucuman-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20170317
+DTEND;VALUE=DATE:20170318
+SUMMARY:PEÑAROL | Libertadores | Grup 5 | 🏟️ | Atlético Tucumán
+DESCRIPTION:Пачатак: 01:00 (Europe/Madrid) · Copa Libertadores\nС
+ тадыён: Estadio Campeón del Siglo\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20170317-penarol-atletico-tucuman@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20170317T000000Z
+DTEND:20170317T014500Z
+SUMMARY:Peñarol 2-1 Atlético Tucumán
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Campeón del Siglo\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20170413-palmeiras-penarol-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20170413
+DTEND;VALUE=DATE:20170414
+SUMMARY:PEÑAROL | Libertadores | Grup 5 | ✈️ | Palmeiras 🇧🇷
+DESCRIPTION:Пачатак: 02:45 (Europe/Madrid) · Copa Libertadores\nС
+ тадыён: Allianz Parque\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20170413-palmeiras-penarol@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20170413T004500Z
+DTEND:20170413T023000Z
+SUMMARY:Palmeiras 3-2 Peñarol
+DESCRIPTION:Copa Libertadores
+LOCATION:Allianz Parque\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20170427-penarol-palmeiras-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20170427
+DTEND;VALUE=DATE:20170428
+SUMMARY:PEÑAROL | Libertadores | Grup 5 | 🏟️ | Palmeiras 🇧🇷
+DESCRIPTION:Пачатак: 02:45 (Europe/Madrid) · Copa Libertadores\nС
+ тадыён: Estadio Campeón del Siglo\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20170427-penarol-palmeiras@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20170427T004500Z
+DTEND:20170427T023000Z
+SUMMARY:Peñarol 2-3 Palmeiras
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Campeón del Siglo\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20170503-atletico-tucuman-penarol@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20170502T223000Z
+DTEND:20170503T001500Z
+SUMMARY:Atlético Tucumán 2-1 Peñarol
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Monumental José Fierro\, Tucumán
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20170503-atletico-tucuman-penarol-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20170503
+DTEND;VALUE=DATE:20170504
+SUMMARY:PEÑAROL | Libertadores | Grup 5 | ✈️ | Atlético Tucumán
+DESCRIPTION:Пачатак: 00:30 (Europe/Madrid) · Copa Libertadores\nС
+ тадыён: Estadio Monumental José Fierro\, Tucumán
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20170525-penarol-jorge-wilstermann-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20170525
+DTEND;VALUE=DATE:20170526
+SUMMARY:PEÑAROL | Libertadores | Grup 5 | 🏟️ | Jorge Wilstermann
+DESCRIPTION:Пачатак: 02:45 (Europe/Madrid) · Copa Libertadores\nС
+ тадыён: Estadio Campeón del Siglo\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20170525-penarol-jorge-wilstermann@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20170525T004500Z
+DTEND:20170525T023000Z
+SUMMARY:Peñarol 2-0 Jorge Wilstermann
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Campeón del Siglo\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20180315-the-strongest-penarol-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20180315
+DTEND;VALUE=DATE:20180316
+SUMMARY:PEÑAROL | Libertadores | Група C | ✈️ | The Strongest
+DESCRIPTION:Пачатак: 23:15 (Europe/Madrid) · Copa Libertadores\nС
+ тадыён: Estadio Hernando Siles\, La Paz
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20180315-the-strongest-penarol@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20180315T221500Z
+DTEND:20180316T000000Z
+SUMMARY:The Strongest 1-0 Peñarol
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Hernando Siles\, La Paz
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20180405-penarol-atletico-tucuman@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20180404T221500Z
+DTEND:20180405T000000Z
+SUMMARY:Peñarol 3-1 Atlético Tucumán
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Campeón del Siglo\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20180405-penarol-atletico-tucuman-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20180405
+DTEND;VALUE=DATE:20180406
+SUMMARY:PEÑAROL | Libertadores | Група C | 🏟️ | Atlético Tucum
+ án
+DESCRIPTION:Пачатак: 00:15 (Europe/Madrid) · Copa Libertadores\nС
+ тадыён: Estadio Campeón del Siglo\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20180419-libertad-penarol-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20180419
+DTEND;VALUE=DATE:20180420
+SUMMARY:PEÑAROL | Libertadores | Група C | ✈️ | Libertad 🇵🇾
+DESCRIPTION:Пачатак: 02:45 (Europe/Madrid) · Copa Libertadores\nС
+ тадыён: Estadio Dr. Nicolás Léoz\, Asunción
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20180419-libertad-penarol@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20180419T004500Z
+DTEND:20180419T023000Z
+SUMMARY:Libertad 2-1 Peñarol
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Dr. Nicolás Léoz\, Asunción
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20180427-penarol-libertad-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20180427
+DTEND;VALUE=DATE:20180428
+SUMMARY:PEÑAROL | Libertadores | Група C | 🏟️ | Libertad 🇵
+ 🇾
+DESCRIPTION:Пачатак: 02:30 (Europe/Madrid) · Copa Libertadores\nС
+ тадыён: Estadio Campeón del Siglo\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20180427-penarol-libertad@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20180427T003000Z
+DTEND:20180427T021500Z
+SUMMARY:Peñarol 2-0 Libertad
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Campeón del Siglo\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20180503-atletico-tucuman-penarol@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20180502T221500Z
+DTEND:20180503T000000Z
+SUMMARY:Atlético Tucumán 1-0 Peñarol
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Monumental José Fierro\, Tucumán
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20180503-atletico-tucuman-penarol-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20180503
+DTEND;VALUE=DATE:20180504
+SUMMARY:PEÑAROL | Libertadores | Група C | ✈️ | Atlético Tucumá
+ n
+DESCRIPTION:Пачатак: 00:15 (Europe/Madrid) · Copa Libertadores\nС
+ тадыён: Estadio Monumental José Fierro\, Tucumán
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20180518-penarol-the-strongest@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20180517T221500Z
+DTEND:20180518T000000Z
+SUMMARY:Peñarol 2-0 The Strongest
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Campeón del Siglo\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20180518-penarol-the-strongest-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20180518
+DTEND;VALUE=DATE:20180519
+SUMMARY:PEÑAROL | Libertadores | Група C | 🏟️ | The Strongest
+DESCRIPTION:Пачатак: 00:15 (Europe/Madrid) · Copa Libertadores\nС
+ тадыён: Estadio Campeón del Siglo\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20180727-athletico-paranaense-penarol@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20180726T223000Z
+DTEND:20180727T001500Z
+SUMMARY:Athletico Paranaense 2-0 Peñarol
+DESCRIPTION:Copa Sudamericana
+LOCATION:Arena da Baixada\, Curitiba
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20180727-athletico-paranaense-penarol-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20180727
+DTEND;VALUE=DATE:20180728
+SUMMARY:PEÑAROL | Sudamericana | Second stage | ✈️ | Athletico Paranae
+ nse
+DESCRIPTION:Пачатак: 00:30 (Europe/Madrid) · Copa Sudamericana\nС
+ тадыён: Arena da Baixada\, Curitiba
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20180808-penarol-athletico-paranaense@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20180807T223000Z
+DTEND:20180808T001500Z
+SUMMARY:Peñarol 1-4 Athletico Paranaense
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Campeón del Siglo\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20180808-penarol-athletico-paranaense-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20180808
+DTEND;VALUE=DATE:20180809
+SUMMARY:PEÑAROL | Sudamericana | Second stage | 🏟️ | Athletico Parana
+ ense
+DESCRIPTION:Пачатак: 00:30 (Europe/Madrid) · Copa Sudamericana\nС
+ тадыён: Estadio Campeón del Siglo\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20190308-ldu-quito-penarol-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20190308
+DTEND;VALUE=DATE:20190309
+SUMMARY:PEÑAROL | Libertadores | Група D | ✈️ | LDU Quito 🇪
+ 🇨
+DESCRIPTION:Пачатак: 01:00 (Europe/Madrid) · Copa Libertadores\nС
+ тадыён: Estadio Rodrigo Paz Delgado\, Quito
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20190308-ldu-quito-penarol@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20190308T000000Z
+DTEND:20190308T014500Z
+SUMMARY:LDU Quito 2-0 Peñarol
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Rodrigo Paz Delgado\, Quito
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20190314-penarol-san-jose-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20190314
+DTEND;VALUE=DATE:20190315
+SUMMARY:PEÑAROL | Libertadores | Група D | 🏟️ | San José
+DESCRIPTION:Пачатак: 23:00 (Europe/Madrid) · Copa Libertadores\nС
+ тадыён: Estadio Campeón del Siglo\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20190314-penarol-san-jose@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20190314T220000Z
+DTEND:20190314T234500Z
+SUMMARY:Peñarol 4-0 San José
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Campeón del Siglo\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20190404-flamengo-penarol-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20190404
+DTEND;VALUE=DATE:20190405
+SUMMARY:PEÑAROL | Libertadores | Група D | ✈️ | Flamengo
+DESCRIPTION:Пачатак: 02:30 (Europe/Madrid) · Copa Libertadores\nС
+ тадыён: Estádio do Maracanã\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20190404-flamengo-penarol@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20190404T003000Z
+DTEND:20190404T021500Z
+SUMMARY:Flamengo 0-1 Peñarol
+DESCRIPTION:Copa Libertadores
+LOCATION:Estádio do Maracanã\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20190410-penarol-ldu-quito-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20190410
+DTEND;VALUE=DATE:20190411
+SUMMARY:PEÑAROL | Libertadores | Група D | 🏟️ | LDU Quito 🇪
+ 🇨
+DESCRIPTION:Пачатак: 02:30 (Europe/Madrid) · Copa Libertadores\nС
+ тадыён: Estadio Campeón del Siglo\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20190410-penarol-ldu-quito@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20190410T003000Z
+DTEND:20190410T021500Z
+SUMMARY:Peñarol 1-0 LDU Quito
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Campeón del Siglo\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20190425-san-jose-penarol-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20190425
+DTEND;VALUE=DATE:20190426
+SUMMARY:PEÑAROL | Libertadores | Група D | ✈️ | San José
+DESCRIPTION:Пачатак: 02:30 (Europe/Madrid) · Copa Libertadores\nС
+ тадыён: Estadio Jesús Bermúdez\, Oruro
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20190425-san-jose-penarol@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20190425T003000Z
+DTEND:20190425T021500Z
+SUMMARY:San José 3-1 Peñarol
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Jesús Bermúdez\, Oruro
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20190509-penarol-flamengo-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20190509
+DTEND;VALUE=DATE:20190510
+SUMMARY:PEÑAROL | Libertadores | Група D | 🏟️ | Flamengo
+DESCRIPTION:Пачатак: 02:30 (Europe/Madrid) · Copa Libertadores\nС
+ тадыён: Estadio Campeón del Siglo\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20190509-penarol-flamengo@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20190509T003000Z
+DTEND:20190509T021500Z
+SUMMARY:Peñarol 0-0 Flamengo
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Campeón del Siglo\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20190523-deportivo-cali-penarol@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20190522T221500Z
+DTEND:20190523T000000Z
+SUMMARY:Deportivo Cali 1-1 Peñarol
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Deportivo Cali\, Palmira
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20190523-deportivo-cali-penarol-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20190523
+DTEND;VALUE=DATE:20190524
+SUMMARY:PEÑAROL | Sudamericana | Second stage | ✈️ | Deportivo Cali 
+ 🇨🇴
+DESCRIPTION:Пачатак: 00:15 (Europe/Madrid) · Copa Sudamericana\nС
+ тадыён: Estadio Deportivo Cali\, Palmira
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20190530-penarol-deportivo-cali@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20190529T221500Z
+DTEND:20190530T000000Z
+SUMMARY:Peñarol 2-0 Deportivo Cali
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Campeón del Siglo\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20190530-penarol-deportivo-cali-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20190530
+DTEND;VALUE=DATE:20190531
+SUMMARY:PEÑAROL | Sudamericana | Second stage | 🏟️ | Deportivo Cali 
+ 🇨🇴
+DESCRIPTION:Пачатак: 00:15 (Europe/Madrid) · Copa Sudamericana\nС
+ тадыён: Estadio Campeón del Siglo\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20190724-penarol-fluminense-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20190724
+DTEND;VALUE=DATE:20190725
+SUMMARY:PEÑAROL | Sudamericana | 1/8 фіналу | 🏟️ | Fluminense
+DESCRIPTION:Пачатак: 02:30 (Europe/Madrid) · Copa Sudamericana\nС
+ тадыён: Estadio Campeón del Siglo\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20190724-penarol-fluminense@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20190724T003000Z
+DTEND:20190724T021500Z
+SUMMARY:Peñarol 1-2 Fluminense
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Campeón del Siglo\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20190731-fluminense-penarol-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20190731
+DTEND;VALUE=DATE:20190801
+SUMMARY:PEÑAROL | Sudamericana | 1/8 фіналу | ✈️ | Fluminense
+DESCRIPTION:Пачатак: 02:30 (Europe/Madrid) · Copa Sudamericana\nС
+ тадыён: Estádio do Maracanã\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20190731-fluminense-penarol@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20190731T003000Z
+DTEND:20190731T021500Z
+SUMMARY:Fluminense 3-1 Peñarol
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estádio do Maracanã\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20200304-athletico-paranaense-penarol-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20200304
+DTEND;VALUE=DATE:20200305
+SUMMARY:PEÑAROL | Libertadores | Група C | ✈️ | Athletico Paranae
+ nse
+DESCRIPTION:Пачатак: 01:30 (Europe/Madrid) · Copa Libertadores\nС
+ тадыён: Arena da Baixada\, Curitiba
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20200304-athletico-paranaense-penarol@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20200304T003000Z
+DTEND:20200304T021500Z
+SUMMARY:Athletico Paranaense 1-0 Peñarol
+DESCRIPTION:Copa Libertadores
+LOCATION:Arena da Baixada\, Curitiba
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20200311-penarol-jorge-wilstermann-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20200311
+DTEND;VALUE=DATE:20200312
+SUMMARY:PEÑAROL | Libertadores | Група C | 🏟️ | Jorge Wilsterman
+ n
+DESCRIPTION:Пачатак: 23:15 (Europe/Madrid) · Copa Libertadores\nС
+ тадыён: Estadio Campeón del Siglo\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20200311-penarol-jorge-wilstermann@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20200311T221500Z
+DTEND:20200312T000000Z
+SUMMARY:Peñarol 1-0 Jorge Wilstermann
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Campeón del Siglo\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20200916-colo-colo-penarol@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20200915T221500Z
+DTEND:20200916T000000Z
+SUMMARY:Colo-Colo 2-1 Peñarol
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Monumental David Arellano\, Santiago
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20200916-colo-colo-penarol-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20200916
+DTEND;VALUE=DATE:20200917
+SUMMARY:PEÑAROL | Libertadores | Група C | ✈️ | Colo-Colo 🇨
+ 🇱
+DESCRIPTION:Пачатак: 00:15 (Europe/Madrid) · Copa Libertadores\nС
+ тадыён: Estadio Monumental David Arellano\, Santiago
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20200925-jorge-wilstermann-penarol@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20200924T220000Z
+DTEND:20200924T234500Z
+SUMMARY:Jorge Wilstermann 3-1 Peñarol
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Félix Capriles\, Cochabamba
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20200925-jorge-wilstermann-penarol-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20200925
+DTEND;VALUE=DATE:20200926
+SUMMARY:PEÑAROL | Libertadores | Група C | ✈️ | Jorge Wilstermann
+DESCRIPTION:Пачатак: 00:00 (Europe/Madrid) · Copa Libertadores\nС
+ тадыён: Estadio Félix Capriles\, Cochabamba
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20200930-penarol-colo-colo@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20200929T221500Z
+DTEND:20200930T000000Z
+SUMMARY:Peñarol 3-0 Colo-Colo
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Campeón del Siglo\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20200930-penarol-colo-colo-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20200930
+DTEND;VALUE=DATE:20201001
+SUMMARY:PEÑAROL | Libertadores | Група C | 🏟️ | Colo-Colo 🇨
+ 🇱
+DESCRIPTION:Пачатак: 00:15 (Europe/Madrid) · Copa Libertadores\nС
+ тадыён: Estadio Campeón del Siglo\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20201021-penarol-athletico-paranaense-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20201021
+DTEND;VALUE=DATE:20201022
+SUMMARY:PEÑAROL | Libertadores | Група C | 🏟️ | Athletico Parana
+ ense
+DESCRIPTION:Пачатак: 02:30 (Europe/Madrid) · Copa Libertadores\nС
+ тадыён: Estadio Campeón del Siglo\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20201021-penarol-athletico-paranaense@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20201021T003000Z
+DTEND:20201021T021500Z
+SUMMARY:Peñarol 3-2 Athletico Paranaense
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Campeón del Siglo\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20201029-velez-sarsfield-penarol-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20201029
+DTEND;VALUE=DATE:20201030
+SUMMARY:PEÑAROL | Sudamericana | Second stage | ✈️ | Vélez Sarsfield
+DESCRIPTION:Пачатак: 01:30 (Europe/Madrid) · Copa Sudamericana\nС
+ тадыён: Estadio José Amalfitani\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20201029-velez-sarsfield-penarol@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20201029T003000Z
+DTEND:20201029T021500Z
+SUMMARY:Vélez Sarsfield 0-0 Peñarol
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio José Amalfitani\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20201105-penarol-velez-sarsfield-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20201105
+DTEND;VALUE=DATE:20201106
+SUMMARY:PEÑAROL | Sudamericana | Second stage | 🏟️ | Vélez Sarsfield
+DESCRIPTION:Пачатак: 01:30 (Europe/Madrid) · Copa Sudamericana\nС
+ тадыён: Estadio Campeón del Siglo\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20201105-penarol-velez-sarsfield@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20201105T003000Z
+DTEND:20201105T021500Z
+SUMMARY:Peñarol 1-1 Vélez Sarsfield
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Campeón del Siglo\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
 UID:copadobrasil-20210319-penarol-ypiranga@sportcal
 DTSTAMP:20261217T075950Z
 DTSTART:20210318T230000Z
@@ -253,5 +1755,978 @@ SUMMARY:PENAROL | Копа ду Бразіл | Matches | 🏟️ | Ypiranga
   🇧🇷
 DESCRIPTION:Пачатак: 00:00 (Europe/Madrid) · Копа ду Браз
  іл\nСтадыён: Arena da Amazônia\, Manaus
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20210407-cerro-largo-penarol-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20210407
+DTEND;VALUE=DATE:20210408
+SUMMARY:PEÑAROL | Sudamericana | First stage | ✈️ | Cerro Largo
+DESCRIPTION:Пачатак: 02:30 (Europe/Madrid) · Copa Sudamericana\nС
+ тадыён: Parque Alfredo Víctor Viera\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20210407-cerro-largo-penarol@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20210407T003000Z
+DTEND:20210407T021500Z
+SUMMARY:Cerro Largo 2-2 Peñarol
+DESCRIPTION:Copa Sudamericana
+LOCATION:Parque Alfredo Víctor Viera\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20210414-penarol-cerro-largo-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20210414
+DTEND;VALUE=DATE:20210415
+SUMMARY:PEÑAROL | Sudamericana | First stage | 🏟️ | Cerro Largo
+DESCRIPTION:Пачатак: 02:30 (Europe/Madrid) · Copa Sudamericana\nС
+ тадыён: Estadio Campeón del Siglo\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20210414-penarol-cerro-largo@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20210414T003000Z
+DTEND:20210414T021500Z
+SUMMARY:Peñarol 4-1 Cerro Largo
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Campeón del Siglo\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20210423-penarol-sport-huancayo-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20210423
+DTEND;VALUE=DATE:20210424
+SUMMARY:PEÑAROL | Sudamericana | Група E | 🏟️ | Sport Huancayo
+DESCRIPTION:Пачатак: 02:30 (Europe/Madrid) · Copa Sudamericana\nС
+ тадыён: Estadio Campeón del Siglo\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20210423-penarol-sport-huancayo@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20210423T003000Z
+DTEND:20210423T021500Z
+SUMMARY:Peñarol 5-1 Sport Huancayo
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Campeón del Siglo\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20210430-corinthians-penarol@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20210429T221500Z
+DTEND:20210430T000000Z
+SUMMARY:Corinthians 0-2 Peñarol
+DESCRIPTION:Copa Sudamericana
+LOCATION:Arena Corinthians\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20210430-corinthians-penarol-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20210430
+DTEND;VALUE=DATE:20210501
+SUMMARY:PEÑAROL | Sudamericana | Група E | ✈️ | Corinthians 🇧
+ 🇷
+DESCRIPTION:Пачатак: 00:15 (Europe/Madrid) · Copa Sudamericana\nС
+ тадыён: Arena Corinthians\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20210507-penarol-river-plate-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20210507
+DTEND;VALUE=DATE:20210508
+SUMMARY:PEÑAROL | Sudamericana | Група E | 🏟️ | River Plate
+DESCRIPTION:Пачатак: 02:30 (Europe/Madrid) · Copa Sudamericana\nС
+ тадыён: Estadio Campeón del Siglo\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20210507-penarol-river-plate@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20210507T003000Z
+DTEND:20210507T021500Z
+SUMMARY:Peñarol 3-0 River Plate
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Campeón del Siglo\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20210514-penarol-corinthians-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20210514
+DTEND;VALUE=DATE:20210515
+SUMMARY:PEÑAROL | Sudamericana | Група E | 🏟️ | Corinthians 🇧
+ 🇷
+DESCRIPTION:Пачатак: 02:30 (Europe/Madrid) · Copa Sudamericana\nС
+ тадыён: Estadio Campeón del Siglo\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20210514-penarol-corinthians@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20210514T003000Z
+DTEND:20210514T021500Z
+SUMMARY:Peñarol 4-0 Corinthians
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Campeón del Siglo\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20210519-river-plate-penarol@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20210518T221500Z
+DTEND:20210519T000000Z
+SUMMARY:River Plate 2-1 Peñarol
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Defensores del Chaco\, Asunción
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20210519-river-plate-penarol-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20210519
+DTEND;VALUE=DATE:20210520
+SUMMARY:PEÑAROL | Sudamericana | Група E | ✈️ | River Plate
+DESCRIPTION:Пачатак: 00:15 (Europe/Madrid) · Copa Sudamericana\nС
+ тадыён: Estadio Defensores del Chaco\, Asunción
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20210527-sport-huancayo-penarol-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20210527
+DTEND;VALUE=DATE:20210528
+SUMMARY:PEÑAROL | Sudamericana | Група E | ✈️ | Sport Huancayo
+DESCRIPTION:Пачатак: 02:30 (Europe/Madrid) · Copa Sudamericana\nС
+ тадыён: Estadio Monumental\, Lima
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20210527-sport-huancayo-penarol@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20210527T003000Z
+DTEND:20210527T021500Z
+SUMMARY:Sport Huancayo 0-0 Peñarol
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Monumental\, Lima
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20210716-nacional-penarol-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20210716
+DTEND;VALUE=DATE:20210717
+SUMMARY:PEÑAROL | Sudamericana | 1/8 фіналу | ✈️ | Nacional 🇺
+ 🇾
+DESCRIPTION:Пачатак: 02:30 (Europe/Madrid) · Copa Sudamericana\nС
+ тадыён: Estadio Gran Parque Central\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20210716-nacional-penarol@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20210716T003000Z
+DTEND:20210716T021500Z
+SUMMARY:Nacional 1-2 Peñarol
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Gran Parque Central\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20210723-penarol-nacional-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20210723
+DTEND;VALUE=DATE:20210724
+SUMMARY:PEÑAROL | Sudamericana | 1/8 фіналу | 🏟️ | Nacional 
+ 🇺🇾
+DESCRIPTION:Пачатак: 02:30 (Europe/Madrid) · Copa Sudamericana\nС
+ тадыён: Estadio Campeón del Siglo\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20210723-penarol-nacional@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20210723T003000Z
+DTEND:20210723T021500Z
+SUMMARY:Peñarol 0-1 Nacional
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Campeón del Siglo\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20210812-sporting-cristal-penarol@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20210811T221500Z
+DTEND:20210812T000000Z
+SUMMARY:Sporting Cristal 1-3 Peñarol
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Nacional\, Lima
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20210812-sporting-cristal-penarol-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20210812
+DTEND;VALUE=DATE:20210813
+SUMMARY:PEÑAROL | Sudamericana | Чвэрцьфіналы | ✈️ | Sport
+ ing Cristal
+DESCRIPTION:Пачатак: 00:15 (Europe/Madrid) · Copa Sudamericana\nС
+ тадыён: Estadio Nacional\, Lima
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20210819-penarol-sporting-cristal@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20210818T221500Z
+DTEND:20210819T000000Z
+SUMMARY:Peñarol 1-0 Sporting Cristal
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Campeón del Siglo\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20210819-penarol-sporting-cristal-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20210819
+DTEND;VALUE=DATE:20210820
+SUMMARY:PEÑAROL | Sudamericana | Чвэрцьфіналы | 🏟️ | Spor
+ ting Cristal
+DESCRIPTION:Пачатак: 00:15 (Europe/Madrid) · Copa Sudamericana\nС
+ тадыён: Estadio Campeón del Siglo\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20210924-penarol-athletico-paranaense-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20210924
+DTEND;VALUE=DATE:20210925
+SUMMARY:PEÑAROL | Sudamericana | Паўфіналы | 🏟️ | Athletico 
+ Paranaense
+DESCRIPTION:Пачатак: 02:30 (Europe/Madrid) · Copa Sudamericana\nС
+ тадыён: Estadio Campeón del Siglo\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20210924-penarol-athletico-paranaense@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20210924T003000Z
+DTEND:20210924T021500Z
+SUMMARY:Peñarol 1-2 Athletico Paranaense
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Campeón del Siglo\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20211001-athletico-paranaense-penarol-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20211001
+DTEND;VALUE=DATE:20211002
+SUMMARY:PEÑAROL | Sudamericana | Паўфіналы | ✈️ | Athletico P
+ aranaense
+DESCRIPTION:Пачатак: 02:30 (Europe/Madrid) · Copa Sudamericana\nС
+ тадыён: Arena da Baixada\, Curitiba
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20211001-athletico-paranaense-penarol@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20211001T003000Z
+DTEND:20211001T021500Z
+SUMMARY:Athletico Paranaense 2-0 Peñarol
+DESCRIPTION:Copa Sudamericana
+LOCATION:Arena da Baixada\, Curitiba
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20220406-colon-penarol@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20220405T221500Z
+DTEND:20220406T000000Z
+SUMMARY:Colón 2-1 Peñarol
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Brigadier General Estanislao López\, Santa Fe
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20220406-colon-penarol-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20220406
+DTEND;VALUE=DATE:20220407
+SUMMARY:PEÑAROL | Libertadores | Група G | ✈️ | Colón
+DESCRIPTION:Пачатак: 00:15 (Europe/Madrid) · Copa Libertadores\nС
+ тадыён: Estadio Brigadier General Estanislao López\, Santa Fe
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20220413-penarol-olimpia-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20220413
+DTEND;VALUE=DATE:20220414
+SUMMARY:PEÑAROL | Libertadores | Група G | 🏟️ | Olimpia 🇵🇾
+DESCRIPTION:Пачатак: 02:30 (Europe/Madrid) · Copa Libertadores\nС
+ тадыён: Estadio Campeón del Siglo\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20220413-penarol-olimpia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20220413T003000Z
+DTEND:20220413T021500Z
+SUMMARY:Peñarol 2-1 Olimpia
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Campeón del Siglo\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20220428-cerro-porteno-penarol-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20220428
+DTEND;VALUE=DATE:20220429
+SUMMARY:PEÑAROL | Libertadores | Група G | ✈️ | Cerro Porteño
+DESCRIPTION:Пачатак: 02:00 (Europe/Madrid) · Copa Libertadores\nС
+ тадыён: Estadio General Pablo Rojas\, Asunción
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20220428-cerro-porteno-penarol@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20220428T000000Z
+DTEND:20220428T014500Z
+SUMMARY:Cerro Porteño 1-0 Peñarol
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio General Pablo Rojas\, Asunción
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20220505-olimpia-penarol-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20220505
+DTEND;VALUE=DATE:20220506
+SUMMARY:PEÑAROL | Libertadores | Група G | ✈️ | Olimpia 🇵🇾
+DESCRIPTION:Пачатак: 02:00 (Europe/Madrid) · Copa Libertadores\nС
+ тадыён: Estadio Defensores del Chaco\, Asunción
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20220505-olimpia-penarol@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20220505T000000Z
+DTEND:20220505T014500Z
+SUMMARY:Olimpia 1-0 Peñarol
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Defensores del Chaco\, Asunción
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20220518-penarol-cerro-porteno@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20220517T221500Z
+DTEND:20220518T000000Z
+SUMMARY:Peñarol 0-0 Cerro Porteño
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Campeón del Siglo\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20220518-penarol-cerro-porteno-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20220518
+DTEND;VALUE=DATE:20220519
+SUMMARY:PEÑAROL | Libertadores | Група G | 🏟️ | Cerro Porteño
+DESCRIPTION:Пачатак: 00:15 (Europe/Madrid) · Copa Libertadores\nС
+ тадыён: Estadio Campeón del Siglo\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20220526-penarol-colon-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20220526
+DTEND;VALUE=DATE:20220527
+SUMMARY:PEÑAROL | Libertadores | Група G | 🏟️ | Colón
+DESCRIPTION:Пачатак: 02:00 (Europe/Madrid) · Copa Libertadores\nС
+ тадыён: Estadio Campeón del Siglo\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20220526-penarol-colon@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20220526T000000Z
+DTEND:20220526T014500Z
+SUMMARY:Peñarol 2-1 Colón
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Campeón del Siglo\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20230308-river-plate-penarol-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20230308
+DTEND;VALUE=DATE:20230309
+SUMMARY:PEÑAROL | Sudamericana | First stage | ✈️ | River Plate
+DESCRIPTION:Пачатак: 01:00 (Europe/Madrid) · Copa Sudamericana\nС
+ тадыён: Estadio Domingo Burgueño\, Maldonado
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20230308-river-plate-penarol@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20230308T000000Z
+DTEND:20230308T014500Z
+SUMMARY:River Plate 0-4 Peñarol
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Domingo Burgueño\, Maldonado
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20230406-america-mineiro-penarol-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20230406
+DTEND;VALUE=DATE:20230407
+SUMMARY:PEÑAROL | Sudamericana | Група F | ✈️ | América Mineiro
+DESCRIPTION:Пачатак: 02:00 (Europe/Madrid) · Copa Sudamericana\nС
+ тадыён: Arena Independência\, Belo Horizonte
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20230406-america-mineiro-penarol@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20230406T000000Z
+DTEND:20230406T014500Z
+SUMMARY:América Mineiro 4-1 Peñarol
+DESCRIPTION:Copa Sudamericana
+LOCATION:Arena Independência\, Belo Horizonte
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20230421-penarol-millonarios@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20230420T220000Z
+DTEND:20230420T234500Z
+SUMMARY:Peñarol 0-2 Millonarios
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Campeón del Siglo\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20230421-penarol-millonarios-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20230421
+DTEND;VALUE=DATE:20230422
+SUMMARY:PEÑAROL | Sudamericana | Група F | 🏟️ | Millonarios
+DESCRIPTION:Пачатак: 00:00 (Europe/Madrid) · Copa Sudamericana\nС
+ тадыён: Estadio Campeón del Siglo\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20230505-defensa-y-justicia-penarol-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20230505
+DTEND;VALUE=DATE:20230506
+SUMMARY:PEÑAROL | Sudamericana | Група F | ✈️ | Defensa y Justici
+ a
+DESCRIPTION:Пачатак: 02:00 (Europe/Madrid) · Copa Sudamericana\nС
+ тадыён: Estadio Norberto Tomaghello\, Gobernador Costa
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20230505-defensa-y-justicia-penarol@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20230505T000000Z
+DTEND:20230505T014500Z
+SUMMARY:Defensa y Justicia 4-1 Peñarol
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Norberto Tomaghello\, Gobernador Costa
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20230524-millonarios-penarol-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20230524
+DTEND;VALUE=DATE:20230525
+SUMMARY:PEÑAROL | Sudamericana | Група F | ✈️ | Millonarios
+DESCRIPTION:Пачатак: 04:00 (Europe/Madrid) · Copa Sudamericana\nС
+ тадыён: Estadio El Campín\, Bogotá
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20230524-millonarios-penarol@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20230524T020000Z
+DTEND:20230524T034500Z
+SUMMARY:Millonarios 3-1 Peñarol
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio El Campín\, Bogotá
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20230607-penarol-defensa-y-justicia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20230606T220000Z
+DTEND:20230606T234500Z
+SUMMARY:Peñarol 0-3 Defensa y Justicia
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Campeón del Siglo\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20230607-penarol-defensa-y-justicia-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20230607
+DTEND;VALUE=DATE:20230608
+SUMMARY:PEÑAROL | Sudamericana | Група F | 🏟️ | Defensa y Justic
+ ia
+DESCRIPTION:Пачатак: 00:00 (Europe/Madrid) · Copa Sudamericana\nС
+ тадыён: Estadio Campeón del Siglo\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20230630-penarol-america-mineiro-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20230630
+DTEND;VALUE=DATE:20230701
+SUMMARY:PEÑAROL | Sudamericana | Група F | 🏟️ | América Mineiro
+DESCRIPTION:Пачатак: 02:00 (Europe/Madrid) · Copa Sudamericana\nС
+ тадыён: Estadio Centenario\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20230630-penarol-america-mineiro@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20230630T000000Z
+DTEND:20230630T014500Z
+SUMMARY:Peñarol 1-2 América Mineiro
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Centenario\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20240405-rosario-central-penarol@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20240404T220000Z
+DTEND:20240404T234500Z
+SUMMARY:Rosario Central 1-0 Peñarol
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Gigante de Arroyito\, Rosario
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20240405-rosario-central-penarol-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20240405
+DTEND;VALUE=DATE:20240406
+SUMMARY:PEÑAROL | Libertadores | Група G | ✈️ | Rosario Central
+DESCRIPTION:Пачатак: 00:00 (Europe/Madrid) · Copa Libertadores\nС
+ тадыён: Estadio Gigante de Arroyito\, Rosario
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20240411-penarol-caracas-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20240411
+DTEND;VALUE=DATE:20240412
+SUMMARY:PEÑAROL | Libertadores | Група G | 🏟️ | Caracas 🇻🇪
+DESCRIPTION:Пачатак: 02:00 (Europe/Madrid) · Copa Libertadores\nС
+ тадыён: Estadio Campeón del Siglo\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20240411-penarol-caracas@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20240411T000000Z
+DTEND:20240411T014500Z
+SUMMARY:Peñarol 5-0 Caracas
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Campeón del Siglo\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20240424-atletico-mineiro-penarol-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20240424
+DTEND;VALUE=DATE:20240425
+SUMMARY:PEÑAROL | Libertadores | Група G | ✈️ | Atlético Mineiro
+DESCRIPTION:Пачатак: 02:00 (Europe/Madrid) · Copa Libertadores\nС
+ тадыён: Arena MRV\, Belo Horizonte
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20240424-atletico-mineiro-penarol@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20240424T000000Z
+DTEND:20240424T014500Z
+SUMMARY:Atlético Mineiro 3-2 Peñarol
+DESCRIPTION:Copa Libertadores
+LOCATION:Arena MRV\, Belo Horizonte
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20240508-caracas-penarol@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20240507T220000Z
+DTEND:20240507T234500Z
+SUMMARY:Caracas 0-1 Peñarol
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Olímpico de la UCV\, Caracas
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20240508-caracas-penarol-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20240508
+DTEND;VALUE=DATE:20240509
+SUMMARY:PEÑAROL | Libertadores | Група G | ✈️ | Caracas 🇻🇪
+DESCRIPTION:Пачатак: 00:00 (Europe/Madrid) · Copa Libertadores\nС
+ тадыён: Estadio Olímpico de la UCV\, Caracas
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20240515-penarol-atletico-mineiro@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20240514T220000Z
+DTEND:20240514T234500Z
+SUMMARY:Peñarol 2-0 Atlético Mineiro
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Campeón del Siglo\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20240515-penarol-atletico-mineiro-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20240515
+DTEND;VALUE=DATE:20240516
+SUMMARY:PEÑAROL | Libertadores | Група G | 🏟️ | Atlético Mineir
+ o
+DESCRIPTION:Пачатак: 00:00 (Europe/Madrid) · Copa Libertadores\nС
+ тадыён: Estadio Campeón del Siglo\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20240529-penarol-rosario-central@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20240528T220000Z
+DTEND:20240528T234500Z
+SUMMARY:Peñarol 2-1 Rosario Central
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Campeón del Siglo\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20240529-penarol-rosario-central-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20240529
+DTEND;VALUE=DATE:20240530
+SUMMARY:PEÑAROL | Libertadores | Група G | 🏟️ | Rosario Central
+DESCRIPTION:Пачатак: 00:00 (Europe/Madrid) · Copa Libertadores\nС
+ тадыён: Estadio Campeón del Siglo\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20240815-penarol-the-strongest@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20240814T220000Z
+DTEND:20240814T234500Z
+SUMMARY:Peñarol 4-0 The Strongest
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Campeón del Siglo\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20240815-penarol-the-strongest-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20240815
+DTEND;VALUE=DATE:20240816
+SUMMARY:PEÑAROL | Libertadores | 1/8 фіналу | 🏟️ | The Stronges
+ t
+DESCRIPTION:Пачатак: 00:00 (Europe/Madrid) · Copa Libertadores\nС
+ тадыён: Estadio Campeón del Siglo\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20240822-the-strongest-penarol@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20240821T220000Z
+DTEND:20240821T234500Z
+SUMMARY:The Strongest 1-0 Peñarol
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Hernando Siles\, La Paz
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20240822-the-strongest-penarol-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20240822
+DTEND;VALUE=DATE:20240823
+SUMMARY:PEÑAROL | Libertadores | 1/8 фіналу | ✈️ | The Strongest
+DESCRIPTION:Пачатак: 00:00 (Europe/Madrid) · Copa Libertadores\nС
+ тадыён: Estadio Hernando Siles\, La Paz
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20240920-flamengo-penarol@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20240919T220000Z
+DTEND:20240919T234500Z
+SUMMARY:Flamengo 0-1 Peñarol
+DESCRIPTION:Copa Libertadores
+LOCATION:Estádio do Maracanã\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20240920-flamengo-penarol-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20240920
+DTEND;VALUE=DATE:20240921
+SUMMARY:PEÑAROL | Libertadores | Чвэрцьфіналы | ✈️ | Flame
+ ngo
+DESCRIPTION:Пачатак: 00:00 (Europe/Madrid) · Copa Libertadores\nС
+ тадыён: Estádio do Maracanã\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20240927-penarol-flamengo@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20240926T220000Z
+DTEND:20240926T234500Z
+SUMMARY:Peñarol 0-0 Flamengo
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Campeón del Siglo\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20240927-penarol-flamengo-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20240927
+DTEND;VALUE=DATE:20240928
+SUMMARY:PEÑAROL | Libertadores | Чвэрцьфіналы | 🏟️ | Flam
+ engo
+DESCRIPTION:Пачатак: 00:00 (Europe/Madrid) · Copa Libertadores\nС
+ тадыён: Estadio Campeón del Siglo\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20241024-botafogo-penarol-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20241024
+DTEND;VALUE=DATE:20241025
+SUMMARY:PEÑAROL | Libertadores | Паўфіналы | ✈️ | Botafogo
+DESCRIPTION:Пачатак: 02:30 (Europe/Madrid) · Copa Libertadores\nС
+ тадыён: Estádio Olímpico Nilton Santos\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20241024-botafogo-penarol@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20241024T003000Z
+DTEND:20241024T021500Z
+SUMMARY:Botafogo 5-0 Peñarol
+DESCRIPTION:Copa Libertadores
+LOCATION:Estádio Olímpico Nilton Santos\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20241031-penarol-botafogo-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20241031
+DTEND;VALUE=DATE:20241101
+SUMMARY:PEÑAROL | Libertadores | Паўфіналы | 🏟️ | Botafogo
+DESCRIPTION:Пачатак: 01:30 (Europe/Madrid) · Copa Libertadores\nС
+ тадыён: Estadio Centenario\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20241031-penarol-botafogo@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20241031T003000Z
+DTEND:20241031T021500Z
+SUMMARY:Peñarol 3-1 Botafogo
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Centenario\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20250403-velez-sarsfield-penarol@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20250402T220000Z
+DTEND:20250402T234500Z
+SUMMARY:Vélez Sarsfield 2-1 Peñarol
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio José Amalfitani\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20250403-velez-sarsfield-penarol-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20250403
+DTEND;VALUE=DATE:20250404
+SUMMARY:PEÑAROL | Libertadores | Група H | ✈️ | Vélez Sarsfield
+DESCRIPTION:Пачатак: 00:00 (Europe/Madrid) · Copa Libertadores\nС
+ тадыён: Estadio José Amalfitani\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20250409-penarol-san-antonio-bulo-bulo-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20250409
+DTEND;VALUE=DATE:20250410
+SUMMARY:PEÑAROL | Libertadores | Група H | 🏟️ | San Antonio Bulo
+  Bulo
+DESCRIPTION:Пачатак: 02:00 (Europe/Madrid) · Copa Libertadores\nС
+ тадыён: Estadio Campeón del Siglo\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20250409-penarol-san-antonio-bulo-bulo@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20250409T000000Z
+DTEND:20250409T014500Z
+SUMMARY:Peñarol 2-0 San Antonio Bulo Bulo
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Campeón del Siglo\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20250424-olimpia-penarol@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20250423T220000Z
+DTEND:20250423T234500Z
+SUMMARY:Olimpia 0-0 Peñarol
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Defensores del Chaco\, Asunción
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20250424-olimpia-penarol-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20250424
+DTEND;VALUE=DATE:20250425
+SUMMARY:PEÑAROL | Libertadores | Група H | ✈️ | Olimpia 🇵🇾
+DESCRIPTION:Пачатак: 00:00 (Europe/Madrid) · Copa Libertadores\nС
+ тадыён: Estadio Defensores del Chaco\, Asunción
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20250507-san-antonio-bulo-bulo-penarol-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20250507
+DTEND;VALUE=DATE:20250508
+SUMMARY:PEÑAROL | Libertadores | Група H | ✈️ | San Antonio Bulo 
+ Bulo
+DESCRIPTION:Пачатак: 04:00 (Europe/Madrid) · Copa Libertadores\nС
+ тадыён: Estadio Félix Capriles\, Cochabamba
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20250507-san-antonio-bulo-bulo-penarol@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20250507T020000Z
+DTEND:20250507T034500Z
+SUMMARY:San Antonio Bulo Bulo 0-3 Peñarol
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Félix Capriles\, Cochabamba
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20250515-penarol-olimpia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20250514T220000Z
+DTEND:20250514T234500Z
+SUMMARY:Peñarol 3-2 Olimpia
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Campeón del Siglo\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20250515-penarol-olimpia-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20250515
+DTEND;VALUE=DATE:20250516
+SUMMARY:PEÑAROL | Libertadores | Група H | 🏟️ | Olimpia 🇵🇾
+DESCRIPTION:Пачатак: 00:00 (Europe/Madrid) · Copa Libertadores\nС
+ тадыён: Estadio Campeón del Siglo\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20250530-penarol-velez-sarsfield@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20250529T220000Z
+DTEND:20250529T234500Z
+SUMMARY:Peñarol 0-0 Vélez Sarsfield
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Campeón del Siglo\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20250530-penarol-velez-sarsfield-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20250530
+DTEND;VALUE=DATE:20250531
+SUMMARY:PEÑAROL | Libertadores | Група H | 🏟️ | Vélez Sarsfield
+DESCRIPTION:Пачатак: 00:00 (Europe/Madrid) · Copa Libertadores\nС
+ тадыён: Estadio Campeón del Siglo\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20250813-penarol-racing-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20250813
+DTEND;VALUE=DATE:20250814
+SUMMARY:PEÑAROL | Libertadores | 1/8 фіналу | 🏟️ | Racing
+DESCRIPTION:Пачатак: 02:30 (Europe/Madrid) · Copa Libertadores\nС
+ тадыён: Estadio Campeón del Siglo\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20250813-penarol-racing@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20250813T003000Z
+DTEND:20250813T021500Z
+SUMMARY:Peñarol 1-0 Racing
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Campeón del Siglo\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20250820-racing-penarol-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20250820
+DTEND;VALUE=DATE:20250821
+SUMMARY:PEÑAROL | Libertadores | 1/8 фіналу | ✈️ | Racing
+DESCRIPTION:Пачатак: 02:30 (Europe/Madrid) · Copa Libertadores\nС
+ тадыён: El Cilindro\, Avellaneda
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20250820-racing-penarol@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20250820T003000Z
+DTEND:20250820T021500Z
+SUMMARY:Racing 3-1 Peñarol
+DESCRIPTION:Copa Libertadores
+LOCATION:El Cilindro\, Avellaneda
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20260410-santa-fe-penarol-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20260410
+DTEND;VALUE=DATE:20260411
+SUMMARY:PEÑAROL | Libertadores | Група E | ✈️ | Santa Fe 🇨🇴
+DESCRIPTION:Пачатак: 04:00 (Europe/Madrid) · Copa Libertadores\nС
+ тадыён: Estadio El Campín\, Bogotá
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20260410-santa-fe-penarol@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20260410T020000Z
+DTEND:20260410T034500Z
+SUMMARY:Santa Fe 1-1 Peñarol
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio El Campín\, Bogotá
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20260417-penarol-platense-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20260417
+DTEND;VALUE=DATE:20260418
+SUMMARY:PEÑAROL | Libertadores | Група E | 🏟️ | Platense
+DESCRIPTION:Пачатак: 02:30 (Europe/Madrid) · Copa Libertadores\nС
+ тадыён: Estadio Campeón del Siglo\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20260417-penarol-platense@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20260417T003000Z
+DTEND:20260417T021500Z
+SUMMARY:Peñarol 1-2 Platense
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Campeón del Siglo\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20260501-corinthians-penarol-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20260501
+DTEND;VALUE=DATE:20260502
+SUMMARY:PEÑAROL | Libertadores | Група E | ✈️ | Corinthians 🇧
+ 🇷
+DESCRIPTION:Пачатак: 02:00 (Europe/Madrid) · Copa Libertadores\nС
+ тадыён: Neo Química Arena\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20260501-corinthians-penarol@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20260501T000000Z
+DTEND:20260501T014500Z
+SUMMARY:Corinthians 2-0 Peñarol
+DESCRIPTION:Copa Libertadores
+LOCATION:Neo Química Arena\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20260508-platense-penarol@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20260507T220000Z
+DTEND:20260507T234500Z
+SUMMARY:Platense 1-1 Peñarol
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Ciudad de Vicente López\, Florida
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20260508-platense-penarol-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20260508
+DTEND;VALUE=DATE:20260509
+SUMMARY:PEÑAROL | Libertadores | Група E | ✈️ | Platense
+DESCRIPTION:Пачатак: 00:00 (Europe/Madrid) · Copa Libertadores\nС
+ тадыён: Estadio Ciudad de Vicente López\, Florida
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20260522-penarol-corinthians-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20260522
+DTEND;VALUE=DATE:20260523
+SUMMARY:PEÑAROL | Libertadores | Група E | 🏟️ | Corinthians 🇧
+ 🇷
+DESCRIPTION:Пачатак: 02:30 (Europe/Madrid) · Copa Libertadores\nС
+ тадыён: Estadio Campeón del Siglo\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20260522-penarol-corinthians@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20260522T003000Z
+DTEND:20260522T021500Z
+SUMMARY:Peñarol 1-1 Corinthians
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Campeón del Siglo\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20260528-penarol-santa-fe-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20260528
+DTEND;VALUE=DATE:20260529
+SUMMARY:PEÑAROL | Libertadores | Група E | 🏟️ | Santa Fe 🇨
+ 🇴
+DESCRIPTION:Пачатак: 02:30 (Europe/Madrid) · Copa Libertadores\nС
+ тадыён: Estadio Campeón del Siglo\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20260528-penarol-santa-fe@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20260528T003000Z
+DTEND:20260528T021500Z
+SUMMARY:Peñarol 0-1 Santa Fe
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Campeón del Siglo\, Montevideo
 END:VEVENT
 END:VCALENDAR

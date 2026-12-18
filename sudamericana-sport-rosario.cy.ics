@@ -1,0 +1,45 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Sport Rosario · Sudamericana
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:sudamericana-20180220-sport-rosario-cerro-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20180220
+DTEND;VALUE=DATE:20180221
+SUMMARY:SPORT ROSARIO | Sudamericana | First stage | 🏟️ | Cerro
+DESCRIPTION:Cic gyntaf: 23:15 (Europe/Madrid) · Copa Sudamericana\nStadiwm
+ : Estadio Rosas Pampa\, Huaraz
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20180220-sport-rosario-cerro@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20180220T221500Z
+DTEND:20180221T000000Z
+SUMMARY:Sport Rosario 0-0 Cerro
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Rosas Pampa\, Huaraz
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20180307-cerro-sport-rosario-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20180307
+DTEND;VALUE=DATE:20180308
+SUMMARY:SPORT ROSARIO | Sudamericana | First stage | ✈️ | Cerro
+DESCRIPTION:Cic gyntaf: 23:15 (Europe/Madrid) · Copa Sudamericana\nStadiwm
+ : Estadio Luis Tróccoli\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20180307-cerro-sport-rosario@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20180307T221500Z
+DTEND:20180308T000000Z
+SUMMARY:Cerro 2-0 Sport Rosario
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Luis Tróccoli\, Montevideo
+END:VEVENT
+END:VCALENDAR

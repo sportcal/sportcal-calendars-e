@@ -5,8 +5,9 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Nacional · Totes les competicions
 X-WR-CALDESC:Totes les competicions: Copa do Brasil\, Europa League\, Inter
- continental Cup\, Taça da Liga.
-X-SPORTCAL-COMBINED:copadobrasil,europa,intercontinental,tacadaliga
+ continental Cup\, Libertadores\, Sudamericana\, Taça da Liga.
+X-SPORTCAL-COMBINED:copadobrasil,europa,intercontinental,libertadores,sudam
+ ericana,tacadaliga
 BEGIN:VEVENT
 UID:intercontinental-19711215-panathinaikos-nacional-dia@sportcal
 DTSTAMP:20261217T075950Z
@@ -266,6 +267,224 @@ DESCRIPTION:UEFA Avropa Liqası
 LOCATION:Estádio da Madeira\, Funchal
 END:VEVENT
 BEGIN:VEVENT
+UID:libertadores-20110216-america-nacional-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20110216
+DTEND;VALUE=DATE:20110217
+SUMMARY:NACIONAL | Libertadores | Grup 3 | ✈️ | América
+DESCRIPTION:Başlanğıc: 04:00 (Europe/Madrid) · Copa Libertadores\nStadi
+ on: Estadio Azteca\, Mexico City
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20110216-america-nacional@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20110216T030000Z
+DTEND:20110216T044500Z
+SUMMARY:América 2-0 Nacional
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Azteca\, Mexico City
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20110224-fluminense-nacional-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20110224
+DTEND;VALUE=DATE:20110225
+SUMMARY:NACIONAL | Libertadores | Grup 3 | ✈️ | Fluminense
+DESCRIPTION:Başlanğıc: 01:50 (Europe/Madrid) · Copa Libertadores\nStadi
+ on: Estádio Olímpico João Havelange (Engenhão)\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20110224-fluminense-nacional@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20110224T005000Z
+DTEND:20110224T023500Z
+SUMMARY:Fluminense 0-0 Nacional
+DESCRIPTION:Copa Libertadores
+LOCATION:Estádio Olímpico João Havelange (Engenhão)\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20110302-nacional-argentinos-juniors-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20110302
+DTEND;VALUE=DATE:20110303
+SUMMARY:NACIONAL | Libertadores | Grup 3 | 🏟️ | Argentinos Juniors
+DESCRIPTION:Başlanğıc: 23:30 (Europe/Madrid) · Copa Libertadores\nStadi
+ on: Estadio Parque Central\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20110302-nacional-argentinos-juniors@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20110302T223000Z
+DTEND:20110303T001500Z
+SUMMARY:Nacional 0-1 Argentinos Juniors
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Parque Central\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20110316-argentinos-juniors-nacional-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20110316
+DTEND;VALUE=DATE:20110317
+SUMMARY:NACIONAL | Libertadores | Grup 3 | ✈️ | Argentinos Juniors
+DESCRIPTION:Başlanğıc: 01:30 (Europe/Madrid) · Copa Libertadores\nStadi
+ on: Estadio Diego Armando Maradona\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20110316-argentinos-juniors-nacional@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20110316T003000Z
+DTEND:20110316T021500Z
+SUMMARY:Argentinos Juniors 0-1 Nacional
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Diego Armando Maradona\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20110407-nacional-fluminense-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20110407
+DTEND;VALUE=DATE:20110408
+SUMMARY:NACIONAL | Libertadores | Grup 3 | 🏟️ | Fluminense
+DESCRIPTION:Başlanğıc: 02:45 (Europe/Madrid) · Copa Libertadores\nStadi
+ on: Estadio Centenario\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20110407-nacional-fluminense@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20110407T004500Z
+DTEND:20110407T023000Z
+SUMMARY:Nacional 2-0 Fluminense
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Centenario\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20110421-nacional-america-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20110421
+DTEND;VALUE=DATE:20110422
+SUMMARY:NACIONAL | Libertadores | Grup 3 | 🏟️ | América
+DESCRIPTION:Başlanğıc: 02:50 (Europe/Madrid) · Copa Libertadores\nStadi
+ on: Estadio Centenario\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20110421-nacional-america@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20110421T005000Z
+DTEND:20110421T023500Z
+SUMMARY:Nacional 0-0 América
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Centenario\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20110804-san-jose-nacional@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20110803T220000Z
+DTEND:20110803T234500Z
+SUMMARY:San José 0-0 Nacional
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Jesús Bermúdez\, Oruro
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20110804-san-jose-nacional-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20110804
+DTEND;VALUE=DATE:20110805
+SUMMARY:NACIONAL | Sudamericana | First stage | ✈️ | San José
+DESCRIPTION:Başlanğıc: 00:00 (Europe/Madrid) · Copa Sudamericana\nStadi
+ on: Estadio Jesús Bermúdez\, Oruro
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20110818-nacional-san-jose-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20110818
+DTEND;VALUE=DATE:20110819
+SUMMARY:NACIONAL | Sudamericana | First stage | 🏟️ | San José
+DESCRIPTION:Başlanğıc: 03:00 (Europe/Madrid) · Copa Sudamericana\nStadi
+ on: Estadio Defensores del Chaco\, Asunción
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20110818-nacional-san-jose@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20110818T010000Z
+DTEND:20110818T024500Z
+SUMMARY:Nacional 1-0 San José
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Defensores del Chaco\, Asunción
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20110831-nacional-aurora@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20110830T220000Z
+DTEND:20110830T234500Z
+SUMMARY:Nacional 1-1 Aurora
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Defensores del Chaco\, Asunción
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20110831-nacional-aurora-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20110831
+DTEND;VALUE=DATE:20110901
+SUMMARY:NACIONAL | Sudamericana | Second stage | 🏟️ | Aurora
+DESCRIPTION:Başlanğıc: 00:00 (Europe/Madrid) · Copa Sudamericana\nStadi
+ on: Estadio Defensores del Chaco\, Asunción
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20110914-universidad-de-chile-nacional-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20110914
+DTEND;VALUE=DATE:20110915
+SUMMARY:NACIONAL | Sudamericana | Second stage | ✈️ | Universidad de Ch
+ ile 🇨🇱
+DESCRIPTION:Başlanğıc: 02:15 (Europe/Madrid) · Copa Sudamericana\nStadi
+ on: Estadio Nacional Julio Martínez Prádanos\, Santiago
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20110914-universidad-de-chile-nacional@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20110914T001500Z
+DTEND:20110914T020000Z
+SUMMARY:Universidad de Chile 1-0 Nacional
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Nacional Julio Martínez Prádanos\, Santiago
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20110921-aurora-nacional@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20110920T221500Z
+DTEND:20110921T000000Z
+SUMMARY:Aurora 5-2 Nacional
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Félix Capriles\, Cochabamba
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20110921-aurora-nacional-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20110921
+DTEND;VALUE=DATE:20110922
+SUMMARY:NACIONAL | Sudamericana | Second stage | ✈️ | Aurora
+DESCRIPTION:Başlanğıc: 00:15 (Europe/Madrid) · Copa Sudamericana\nStadi
+ on: Estadio Félix Capriles\, Cochabamba
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20110922-nacional-universidad-de-chile@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20110921T221500Z
+DTEND:20110922T000000Z
+SUMMARY:Nacional 0-2 Universidad de Chile
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Gran Parque Central\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20110922-nacional-universidad-de-chile-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20110922
+DTEND;VALUE=DATE:20110923
+SUMMARY:NACIONAL | Sudamericana | Second stage | 🏟️ | Universidad de C
+ hile 🇨🇱
+DESCRIPTION:Başlanğıc: 00:15 (Europe/Madrid) · Copa Sudamericana\nStadi
+ on: Estadio Gran Parque Central\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
 UID:tacadaliga-20120103-nacional-braga-dia@sportcal
 DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20120103
@@ -321,6 +540,295 @@ DTEND:20120204T201500Z
 SUMMARY:Penafiel 1-2 Nacional
 DESCRIPTION:Taça da Liga
 LOCATION:Estádio Municipal 25 de Abril\, Penafiel\, Portugal
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20120208-nacional-cruz-azul-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20120208
+DTEND;VALUE=DATE:20120209
+SUMMARY:NACIONAL | Libertadores | Grup 6 | 🏟️ | Cruz Azul
+DESCRIPTION:Başlanğıc: 22:45 (Europe/Madrid) · Copa Libertadores\nStadi
+ on: Estadio Dr. Nicolás Léoz\, Asunción
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20120208-nacional-cruz-azul@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20120208T214500Z
+DTEND:20120208T233000Z
+SUMMARY:Nacional 1-2 Cruz Azul
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Dr. Nicolás Léoz\, Asunción
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20120209-vasco-da-gama-nacional-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20120209
+DTEND;VALUE=DATE:20120210
+SUMMARY:NACIONAL | Libertadores | Grup 5 | ✈️ | Vasco da Gama
+DESCRIPTION:Başlanğıc: 01:00 (Europe/Madrid) · Copa Libertadores\nStadi
+ on: Estádio São Januário\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20120209-vasco-da-gama-nacional@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20120209T000000Z
+DTEND:20120209T014500Z
+SUMMARY:Vasco da Gama 1-2 Nacional
+DESCRIPTION:Copa Libertadores
+LOCATION:Estádio São Januário\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20120216-nacional-libertad-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20120216
+DTEND;VALUE=DATE:20120217
+SUMMARY:NACIONAL | Libertadores | Grup 5 | 🏟️ | Libertad 🇵🇾
+DESCRIPTION:Başlanğıc: 23:15 (Europe/Madrid) · Copa Libertadores\nStadi
+ on: Estadio Gran Parque Central\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20120216-nacional-libertad@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20120216T221500Z
+DTEND:20120217T000000Z
+SUMMARY:Nacional 1-2 Libertad
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Gran Parque Central\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20120308-corinthians-nacional-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20120308
+DTEND;VALUE=DATE:20120309
+SUMMARY:NACIONAL | Libertadores | Grup 6 | ✈️ | Corinthians 🇧🇷
+DESCRIPTION:Başlanğıc: 02:00 (Europe/Madrid) · Copa Libertadores\nStadi
+ on: Estádio Municipal Paulo Machado de Carvalho (Pacaembu)\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20120308-corinthians-nacional@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20120308T010000Z
+DTEND:20120308T024500Z
+SUMMARY:Corinthians 2-0 Nacional
+DESCRIPTION:Copa Libertadores
+LOCATION:Estádio Municipal Paulo Machado de Carvalho (Pacaembu)\, São Pau
+ lo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20120313-nacional-deportivo-tachira-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20120313
+DTEND;VALUE=DATE:20120314
+SUMMARY:NACIONAL | Libertadores | Grup 6 | 🏟️ | Deportivo Táchira
+DESCRIPTION:Başlanğıc: 23:45 (Europe/Madrid) · Copa Libertadores\nStadi
+ on: Estadio Feliciano Cáceres\, Luque
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20120313-nacional-deportivo-tachira@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20120313T224500Z
+DTEND:20120314T003000Z
+SUMMARY:Nacional 3-2 Deportivo Táchira
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Feliciano Cáceres\, Luque
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20120314-alianza-lima-nacional-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20120314
+DTEND;VALUE=DATE:20120315
+SUMMARY:NACIONAL | Libertadores | Grup 5 | ✈️ | Alianza Lima
+DESCRIPTION:Başlanğıc: 02:00 (Europe/Madrid) · Copa Libertadores\nStadi
+ on: Estadio Nacional\, Lima
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20120314-alianza-lima-nacional@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20120314T010000Z
+DTEND:20120314T024500Z
+SUMMARY:Alianza Lima 1-0 Nacional
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Nacional\, Lima
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20120328-nacional-alianza-lima@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20120327T221500Z
+DTEND:20120328T000000Z
+SUMMARY:Nacional 1-0 Alianza Lima
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Centenario\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20120328-deportivo-tachira-nacional-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20120328
+DTEND;VALUE=DATE:20120329
+SUMMARY:NACIONAL | Libertadores | Grup 6 | ✈️ | Deportivo Táchira
+DESCRIPTION:Başlanğıc: 02:30 (Europe/Madrid) · Copa Libertadores\nStadi
+ on: Estadio Polideportivo de Pueblo Nuevo\, San Cristóbal
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20120328-nacional-alianza-lima-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20120328
+DTEND;VALUE=DATE:20120329
+SUMMARY:NACIONAL | Libertadores | Grup 5 | 🏟️ | Alianza Lima
+DESCRIPTION:Başlanğıc: 00:15 (Europe/Madrid) · Copa Libertadores\nStadi
+ on: Estadio Centenario\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20120328-deportivo-tachira-nacional@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20120328T003000Z
+DTEND:20120328T021500Z
+SUMMARY:Deportivo Táchira 0-0 Nacional
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Polideportivo de Pueblo Nuevo\, San Cristóbal
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20120406-libertad-nacional@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20120405T231500Z
+DTEND:20120406T010000Z
+SUMMARY:Libertad 2-1 Nacional
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Dr. Nicolás Léoz\, Asunción
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20120406-libertad-nacional-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20120406
+DTEND;VALUE=DATE:20120407
+SUMMARY:NACIONAL | Libertadores | Grup 5 | ✈️ | Libertad 🇵🇾
+DESCRIPTION:Başlanğıc: 01:15 (Europe/Madrid) · Copa Libertadores\nStadi
+ on: Estadio Dr. Nicolás Léoz\, Asunción
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20120412-nacional-corinthians-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20120412
+DTEND;VALUE=DATE:20120413
+SUMMARY:NACIONAL | Libertadores | Grup 6 | 🏟️ | Corinthians 🇧🇷
+DESCRIPTION:Başlanğıc: 03:00 (Europe/Madrid) · Copa Libertadores\nStadi
+ on: Estadio Antonio Oddone Sarubbi\, Ciudad del Este
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20120412-nacional-corinthians@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20120412T010000Z
+DTEND:20120412T024500Z
+SUMMARY:Nacional 1-3 Corinthians
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Antonio Oddone Sarubbi\, Ciudad del Este
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20120413-nacional-vasco-da-gama-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20120413
+DTEND;VALUE=DATE:20120414
+SUMMARY:NACIONAL | Libertadores | Grup 5 | 🏟️ | Vasco da Gama
+DESCRIPTION:Başlanğıc: 02:50 (Europe/Madrid) · Copa Libertadores\nStadi
+ on: Estadio Gran Parque Central\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20120413-nacional-vasco-da-gama@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20120413T005000Z
+DTEND:20120413T023500Z
+SUMMARY:Nacional 0-1 Vasco da Gama
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Gran Parque Central\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20120419-cruz-azul-nacional-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20120419
+DTEND;VALUE=DATE:20120420
+SUMMARY:NACIONAL | Libertadores | Grup 6 | ✈️ | Cruz Azul
+DESCRIPTION:Başlanğıc: 02:50 (Europe/Madrid) · Copa Libertadores\nStadi
+ on: Estadio Azul\, Mexico City
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20120419-cruz-azul-nacional@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20120419T005000Z
+DTEND:20120419T023500Z
+SUMMARY:Cruz Azul 4-1 Nacional
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Azul\, Mexico City
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20120801-deportes-iquique-nacional@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20120731T220000Z
+DTEND:20120731T234500Z
+SUMMARY:Deportes Iquique 2-0 Nacional
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Tierra de Campeones\, Iquique
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20120801-deportes-iquique-nacional-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20120801
+DTEND;VALUE=DATE:20120802
+SUMMARY:NACIONAL | Sudamericana | First stage | ✈️ | Deportes Iquique
+DESCRIPTION:Başlanğıc: 00:00 (Europe/Madrid) · Copa Sudamericana\nStadi
+ on: Estadio Tierra de Campeones\, Iquique
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20120815-nacional-deportes-iquique-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20120815
+DTEND;VALUE=DATE:20120816
+SUMMARY:NACIONAL | Sudamericana | First stage | 🏟️ | Deportes Iquique
+DESCRIPTION:Başlanğıc: 02:00 (Europe/Madrid) · Copa Sudamericana\nStadi
+ on: Estadio Centenario\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20120815-nacional-deportes-iquique@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20120815T000000Z
+DTEND:20120815T014500Z
+SUMMARY:Nacional 4-0 Deportes Iquique
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Centenario\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20120830-ldu-loja-nacional@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20120829T221500Z
+DTEND:20120830T000000Z
+SUMMARY:LDU Loja 0-1 Nacional
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Federativo Reina del Cisne\, Loja
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20120830-ldu-loja-nacional-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20120830
+DTEND;VALUE=DATE:20120831
+SUMMARY:NACIONAL | Sudamericana | Second stage | ✈️ | LDU Loja
+DESCRIPTION:Başlanğıc: 00:15 (Europe/Madrid) · Copa Sudamericana\nStadi
+ on: Estadio Federativo Reina del Cisne\, Loja
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20120919-nacional-ldu-loja@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20120918T231500Z
+DTEND:20120919T010000Z
+SUMMARY:Nacional 1-2 LDU Loja
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Centenario\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20120919-nacional-ldu-loja-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20120919
+DTEND;VALUE=DATE:20120920
+SUMMARY:NACIONAL | Sudamericana | Second stage | 🏟️ | LDU Loja
+DESCRIPTION:Başlanğıc: 01:15 (Europe/Madrid) · Copa Sudamericana\nStadi
+ on: Estadio Centenario\, Montevideo
 END:VEVENT
 BEGIN:VEVENT
 UID:tacadaliga-20121219-nacional-porto-dia@sportcal
@@ -380,6 +888,222 @@ DESCRIPTION:Taça da Liga
 LOCATION:Estádio da Madeira\, Madeira
 END:VEVENT
 BEGIN:VEVENT
+UID:libertadores-20130212-nacional-barcelona-sc-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20130212
+DTEND;VALUE=DATE:20130213
+SUMMARY:NACIONAL | Libertadores | Grup 1 | 🏟️ | Barcelona SC
+DESCRIPTION:Başlanğıc: 23:15 (Europe/Madrid) · Copa Libertadores\nStadi
+ on: Estadio Gran Parque Central\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20130212-nacional-barcelona-sc@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20130212T221500Z
+DTEND:20130213T000000Z
+SUMMARY:Nacional 2-2 Barcelona SC
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Gran Parque Central\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20130220-toluca-nacional-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20130220
+DTEND;VALUE=DATE:20130221
+SUMMARY:NACIONAL | Libertadores | Grup 1 | ✈️ | Toluca
+DESCRIPTION:Başlanğıc: 03:45 (Europe/Madrid) · Copa Libertadores\nStadi
+ on: Estadio Nemesio Díez\, Toluca
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20130220-toluca-nacional@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20130220T024500Z
+DTEND:20130220T043000Z
+SUMMARY:Toluca 2-3 Nacional
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Nemesio Díez\, Toluca
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20130308-boca-juniors-nacional-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20130308
+DTEND;VALUE=DATE:20130309
+SUMMARY:NACIONAL | Libertadores | Grup 1 | ✈️ | Boca Juniors
+DESCRIPTION:Başlanğıc: 01:30 (Europe/Madrid) · Copa Libertadores\nStadi
+ on: Estadio Alberto J. Armando\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20130308-boca-juniors-nacional@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20130308T003000Z
+DTEND:20130308T021500Z
+SUMMARY:Boca Juniors 0-1 Nacional
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Alberto J. Armando\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20130314-nacional-boca-juniors-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20130314
+DTEND;VALUE=DATE:20130315
+SUMMARY:NACIONAL | Libertadores | Grup 1 | 🏟️ | Boca Juniors
+DESCRIPTION:Başlanğıc: 23:15 (Europe/Madrid) · Copa Libertadores\nStadi
+ on: Estadio Centenario\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20130314-nacional-boca-juniors@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20130314T221500Z
+DTEND:20130315T000000Z
+SUMMARY:Nacional 0-1 Boca Juniors
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Centenario\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20130405-nacional-toluca@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20130404T221500Z
+DTEND:20130405T000000Z
+SUMMARY:Nacional 4-0 Toluca
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Gran Parque Central\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20130405-nacional-toluca-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20130405
+DTEND;VALUE=DATE:20130406
+SUMMARY:NACIONAL | Libertadores | Grup 1 | 🏟️ | Toluca
+DESCRIPTION:Başlanğıc: 00:15 (Europe/Madrid) · Copa Libertadores\nStadi
+ on: Estadio Gran Parque Central\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20130418-barcelona-sc-nacional@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20130417T224500Z
+DTEND:20130418T003000Z
+SUMMARY:Barcelona SC 1-0 Nacional
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Monumental Isidro Romero Carbo\, Guayaquil
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20130418-barcelona-sc-nacional-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20130418
+DTEND;VALUE=DATE:20130419
+SUMMARY:NACIONAL | Libertadores | Grup 1 | ✈️ | Barcelona SC
+DESCRIPTION:Başlanğıc: 00:45 (Europe/Madrid) · Copa Libertadores\nStadi
+ on: Estadio Monumental Isidro Romero Carbo\, Guayaquil
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20130426-real-garcilaso-nacional-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20130426
+DTEND;VALUE=DATE:20130427
+SUMMARY:NACIONAL | Libertadores | 1/8 final | ✈️ | Real Garcilaso
+DESCRIPTION:Başlanğıc: 03:15 (Europe/Madrid) · Copa Libertadores\nStadi
+ on: Estadio Garcilaso\, Cusco
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20130426-real-garcilaso-nacional@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20130426T011500Z
+DTEND:20130426T030000Z
+SUMMARY:Real Garcilaso 1-0 Nacional
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Garcilaso\, Cusco
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20130510-nacional-real-garcilaso-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20130510
+DTEND;VALUE=DATE:20130511
+SUMMARY:NACIONAL | Libertadores | 1/8 final | 🏟️ | Real Garcilaso
+DESCRIPTION:Başlanğıc: 02:15 (Europe/Madrid) · Copa Libertadores\nStadi
+ on: Estadio Centenario\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20130510-nacional-real-garcilaso@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20130510T001500Z
+DTEND:20130510T020000Z
+SUMMARY:Nacional 1-0 Real Garcilaso
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Centenario\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20130731-nacional-the-strongest@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20130730T233000Z
+DTEND:20130731T011500Z
+SUMMARY:Nacional 0-0 The Strongest
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Defensores del Chaco\, Asunción
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20130731-nacional-the-strongest-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20130731
+DTEND;VALUE=DATE:20130801
+SUMMARY:NACIONAL | Sudamericana | First stage | 🏟️ | The Strongest
+DESCRIPTION:Başlanğıc: 01:30 (Europe/Madrid) · Copa Sudamericana\nStadi
+ on: Estadio Defensores del Chaco\, Asunción
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20130807-the-strongest-nacional-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20130807
+DTEND;VALUE=DATE:20130808
+SUMMARY:NACIONAL | Sudamericana | First stage | ✈️ | The Strongest
+DESCRIPTION:Başlanğıc: 22:45 (Europe/Madrid) · Copa Sudamericana\nStadi
+ on: Estadio Hernando Siles\, La Paz
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20130807-the-strongest-nacional@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20130807T204500Z
+DTEND:20130807T223000Z
+SUMMARY:The Strongest 1-1 Nacional
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Hernando Siles\, La Paz
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20130823-ldu-loja-nacional@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20130822T224000Z
+DTEND:20130823T002500Z
+SUMMARY:LDU Loja 0-0 Nacional
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Federativo Reina del Cisne\, Loja
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20130823-ldu-loja-nacional-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20130823
+DTEND;VALUE=DATE:20130824
+SUMMARY:NACIONAL | Sudamericana | Second stage | ✈️ | LDU Loja
+DESCRIPTION:Başlanğıc: 00:40 (Europe/Madrid) · Copa Sudamericana\nStadi
+ on: Estadio Federativo Reina del Cisne\, Loja
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20130830-nacional-ldu-loja@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20130829T223000Z
+DTEND:20130830T001500Z
+SUMMARY:Nacional 0-1 LDU Loja
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Defensores del Chaco\, Asunción
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20130830-nacional-ldu-loja-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20130830
+DTEND;VALUE=DATE:20130831
+SUMMARY:NACIONAL | Sudamericana | Second stage | 🏟️ | LDU Loja
+DESCRIPTION:Başlanğıc: 00:30 (Europe/Madrid) · Copa Sudamericana\nStadi
+ on: Estadio Defensores del Chaco\, Asunción
+END:VEVENT
+BEGIN:VEVENT
 UID:tacadaliga-20131230-nacional-benfica-dia@sportcal
 DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20131230
@@ -437,6 +1161,132 @@ DESCRIPTION:Taça da Liga
 LOCATION:Estádio do Mar\, Matosinhos
 END:VEVENT
 BEGIN:VEVENT
+UID:libertadores-20140129-oriente-petrolero-nacional@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20140128T230000Z
+DTEND:20140129T004500Z
+SUMMARY:Oriente Petrolero 1-0 Nacional
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Ramón Tahuichi Aguilera\, Santa Cruz
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20140129-oriente-petrolero-nacional-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20140129
+DTEND;VALUE=DATE:20140130
+SUMMARY:NACIONAL | Libertadores | First stage | ✈️ | Oriente Petrolero
+DESCRIPTION:Başlanğıc: 00:00 (Europe/Madrid) · Copa Libertadores\nStadi
+ on: Estadio Ramón Tahuichi Aguilera\, Santa Cruz
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20140205-nacional-oriente-petrolero@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20140204T230000Z
+DTEND:20140205T004500Z
+SUMMARY:Nacional 2-0 Oriente Petrolero
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Gran Parque Central\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20140205-nacional-oriente-petrolero-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20140205
+DTEND;VALUE=DATE:20140206
+SUMMARY:NACIONAL | Libertadores | First stage | 🏟️ | Oriente Petrolero
+DESCRIPTION:Başlanğıc: 00:00 (Europe/Madrid) · Copa Libertadores\nStadi
+ on: Estadio Gran Parque Central\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20140212-santa-fe-nacional-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20140212
+DTEND;VALUE=DATE:20140213
+SUMMARY:NACIONAL | Libertadores | Grup 4 | ✈️ | Santa Fe 🇨🇴
+DESCRIPTION:Başlanğıc: 03:30 (Europe/Madrid) · Copa Libertadores\nStadi
+ on: Estadio El Campín\, Bogotá
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20140212-santa-fe-nacional@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20140212T023000Z
+DTEND:20140212T041500Z
+SUMMARY:Santa Fe 3-1 Nacional
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio El Campín\, Bogotá
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20140214-nacional-gremio-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20140214
+DTEND;VALUE=DATE:20140215
+SUMMARY:NACIONAL | Libertadores | Grup 6 | 🏟️ | Grêmio
+DESCRIPTION:Başlanğıc: 01:15 (Europe/Madrid) · Copa Libertadores\nStadi
+ on: Estadio Gran Parque Central\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20140214-nacional-gremio@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20140214T001500Z
+DTEND:20140214T020000Z
+SUMMARY:Nacional 0-1 Grêmio
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Gran Parque Central\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20140221-nacional-zamora-cf@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20140220T230000Z
+DTEND:20140221T004500Z
+SUMMARY:Nacional 1-0 Zamora CF
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Defensores del Chaco\, Asunción
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20140221-nacional-zamora-cf-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20140221
+DTEND;VALUE=DATE:20140222
+SUMMARY:NACIONAL | Libertadores | Grup 4 | 🏟️ | Zamora CF
+DESCRIPTION:Başlanğıc: 00:00 (Europe/Madrid) · Copa Libertadores\nStadi
+ on: Estadio Defensores del Chaco\, Asunción
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20140228-newell-s-old-boys-nacional-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20140228
+DTEND;VALUE=DATE:20140301
+SUMMARY:NACIONAL | Libertadores | Grup 6 | ✈️ | Newell's Old Boys
+DESCRIPTION:Başlanğıc: 01:45 (Europe/Madrid) · Copa Libertadores\nStadi
+ on: Estadio Marcelo Bielsa\, Rosario
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20140228-newell-s-old-boys-nacional@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20140228T004500Z
+DTEND:20140228T023000Z
+SUMMARY:Newell's Old Boys 4-0 Nacional
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Marcelo Bielsa\, Rosario
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20140312-atletico-nacional-nacional-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20140312
+DTEND;VALUE=DATE:20140313
+SUMMARY:NACIONAL | Libertadores | Grup 6 | ✈️ | Atlético Nacional
+DESCRIPTION:Başlanğıc: 01:15 (Europe/Madrid) · Copa Libertadores\nStadi
+ on: Estadio Atanasio Girardot\, Medellín
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20140312-atletico-nacional-nacional@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20140312T001500Z
+DTEND:20140312T020000Z
+SUMMARY:Atlético Nacional 2-2 Nacional
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Atanasio Girardot\, Medellín
+END:VEVENT
+BEGIN:VEVENT
 UID:copadobrasil-20140313-sao-luiz-nacional@sportcal
 DTSTAMP:20261217T075950Z
 DTSTART:20140312T233000Z
@@ -456,6 +1306,96 @@ DESCRIPTION:Başlanğıc: 00:30 (Europe/Madrid) · Copa do Brasil\nStadion:
   Estádio 19 de Outubro\, Ijuí
 END:VEVENT
 BEGIN:VEVENT
+UID:libertadores-20140313-nacional-atletico-mineiro-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20140313
+DTEND;VALUE=DATE:20140314
+SUMMARY:NACIONAL | Libertadores | Grup 4 | 🏟️ | Atlético Mineiro
+DESCRIPTION:Başlanğıc: 02:00 (Europe/Madrid) · Copa Libertadores\nStadi
+ on: Estadio Antonio Oddone Sarubbi\, Ciudad del Este
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20140313-nacional-atletico-mineiro@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20140313T010000Z
+DTEND:20140313T024500Z
+SUMMARY:Nacional 2-2 Atlético Mineiro
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Antonio Oddone Sarubbi\, Ciudad del Este
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20140318-nacional-atletico-nacional-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20140318
+DTEND;VALUE=DATE:20140319
+SUMMARY:NACIONAL | Libertadores | Grup 6 | 🏟️ | Atlético Nacional
+DESCRIPTION:Başlanğıc: 23:45 (Europe/Madrid) · Copa Libertadores\nStadi
+ on: Estadio Gran Parque Central\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20140318-nacional-atletico-nacional@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20140318T224500Z
+DTEND:20140319T003000Z
+SUMMARY:Nacional 0-1 Atlético Nacional
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Gran Parque Central\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20140319-atletico-mineiro-nacional-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20140319
+DTEND;VALUE=DATE:20140320
+SUMMARY:NACIONAL | Libertadores | Grup 4 | ✈️ | Atlético Mineiro
+DESCRIPTION:Başlanğıc: 23:45 (Europe/Madrid) · Copa Libertadores\nStadi
+ on: Estádio Independência\, Belo Horizonte
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20140319-atletico-mineiro-nacional@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20140319T224500Z
+DTEND:20140320T003000Z
+SUMMARY:Atlético Mineiro 1-1 Nacional
+DESCRIPTION:Copa Libertadores
+LOCATION:Estádio Independência\, Belo Horizonte
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20140326-zamora-cf-nacional@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20140325T234500Z
+DTEND:20140326T013000Z
+SUMMARY:Zamora CF 2-0 Nacional
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Agustín Tovar\, Barinas
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20140326-nacional-newell-s-old-boys-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20140326
+DTEND;VALUE=DATE:20140327
+SUMMARY:NACIONAL | Libertadores | Grup 6 | 🏟️ | Newell's Old Boys
+DESCRIPTION:Başlanğıc: 23:45 (Europe/Madrid) · Copa Libertadores\nStadi
+ on: Estadio Centenario\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20140326-zamora-cf-nacional-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20140326
+DTEND;VALUE=DATE:20140327
+SUMMARY:NACIONAL | Libertadores | Grup 4 | ✈️ | Zamora CF
+DESCRIPTION:Başlanğıc: 00:45 (Europe/Madrid) · Copa Libertadores\nStadi
+ on: Estadio Agustín Tovar\, Barinas
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20140326-nacional-newell-s-old-boys@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20140326T224500Z
+DTEND:20140327T003000Z
+SUMMARY:Nacional 2-4 Newell's Old Boys
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Centenario\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
 UID:copadobrasil-20140410-nacional-sao-luiz-dia@sportcal
 DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20140410
@@ -466,6 +1406,15 @@ DESCRIPTION:Başlanğıc: 02:30 (Europe/Madrid) · Copa do Brasil\nStadion:
   Arena da Amazônia\, Manaus
 END:VEVENT
 BEGIN:VEVENT
+UID:libertadores-20140410-nacional-santa-fe-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20140410
+DTEND;VALUE=DATE:20140411
+SUMMARY:NACIONAL | Libertadores | Grup 4 | 🏟️ | Santa Fe 🇨🇴
+DESCRIPTION:Başlanğıc: 22:30 (Europe/Madrid) · Copa Libertadores\nStadi
+ on: Estadio Defensores del Chaco\, Asunción
+END:VEVENT
+BEGIN:VEVENT
 UID:copadobrasil-20140410-nacional-sao-luiz@sportcal
 DTSTAMP:20261217T075950Z
 DTSTART:20140410T003000Z
@@ -473,6 +1422,69 @@ DTEND:20140410T021500Z
 SUMMARY:Nacional 2-1 São Luiz
 DESCRIPTION:Copa do Brasil
 LOCATION:Arena da Amazônia\, Manaus
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20140410-nacional-santa-fe@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20140410T203000Z
+DTEND:20140410T221500Z
+SUMMARY:Nacional 3-2 Santa Fe
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Defensores del Chaco\, Asunción
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20140411-gremio-nacional-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20140411
+DTEND;VALUE=DATE:20140412
+SUMMARY:NACIONAL | Libertadores | Grup 6 | ✈️ | Grêmio
+DESCRIPTION:Başlanğıc: 03:00 (Europe/Madrid) · Copa Libertadores\nStadi
+ on: Arena do Grêmio\, Porto Alegre
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20140411-gremio-nacional@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20140411T010000Z
+DTEND:20140411T024500Z
+SUMMARY:Grêmio 1-0 Nacional
+DESCRIPTION:Copa Libertadores
+LOCATION:Arena do Grêmio\, Porto Alegre
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20140424-nacional-velez-sarsfield@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20140423T224500Z
+DTEND:20140424T003000Z
+SUMMARY:Nacional 1-0 Vélez Sarsfield
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Defensores del Chaco\, Asunción
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20140424-nacional-velez-sarsfield-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20140424
+DTEND;VALUE=DATE:20140425
+SUMMARY:NACIONAL | Libertadores | 1/8 final | 🏟️ | Vélez Sarsfield
+DESCRIPTION:Başlanğıc: 00:45 (Europe/Madrid) · Copa Libertadores\nStadi
+ on: Estadio Defensores del Chaco\, Asunción
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20140430-velez-sarsfield-nacional-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20140430
+DTEND;VALUE=DATE:20140501
+SUMMARY:NACIONAL | Libertadores | 1/8 final | ✈️ | Vélez Sarsfield
+DESCRIPTION:Başlanğıc: 02:45 (Europe/Madrid) · Copa Libertadores\nStadi
+ on: Estadio José Amalfitani\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20140430-velez-sarsfield-nacional@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20140430T004500Z
+DTEND:20140430T023000Z
+SUMMARY:Vélez Sarsfield 2-2 Nacional
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio José Amalfitani\, Buenos Aires
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20140501-nacional-corinthians-dia@sportcal
@@ -492,6 +1504,114 @@ DTEND:20140501T024500Z
 SUMMARY:Nacional 0-3 Corinthians
 DESCRIPTION:Copa do Brasil
 LOCATION:Arena da Amazônia\, Manaus
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20140508-nacional-arsenal@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20140507T224500Z
+DTEND:20140508T003000Z
+SUMMARY:Nacional 1-0 Arsenal
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Defensores del Chaco\, Asunción
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20140508-nacional-arsenal-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20140508
+DTEND;VALUE=DATE:20140509
+SUMMARY:NACIONAL | Libertadores | 1/4 final | 🏟️ | Arsenal 🇬🇧
+DESCRIPTION:Başlanğıc: 00:45 (Europe/Madrid) · Copa Libertadores\nStadi
+ on: Estadio Defensores del Chaco\, Asunción
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20140515-arsenal-nacional@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20140514T223000Z
+DTEND:20140515T001500Z
+SUMMARY:Arsenal 0-0 Nacional
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Julio Humberto Grondona\, Sarandí
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20140515-arsenal-nacional-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20140515
+DTEND;VALUE=DATE:20140516
+SUMMARY:NACIONAL | Libertadores | 1/4 final | ✈️ | Arsenal 🇬🇧
+DESCRIPTION:Başlanğıc: 00:30 (Europe/Madrid) · Copa Libertadores\nStadi
+ on: Estadio Julio Humberto Grondona\, Sarandí
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20140723-nacional-defensor-sporting-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20140723
+DTEND;VALUE=DATE:20140724
+SUMMARY:NACIONAL | Libertadores | Yarımfinal | 🏟️ | Defensor Sporting
+DESCRIPTION:Başlanğıc: 02:15 (Europe/Madrid) · Copa Libertadores\nStadi
+ on: Estadio Defensores del Chaco\, Asunción
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20140723-nacional-defensor-sporting@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20140723T001500Z
+DTEND:20140723T020000Z
+SUMMARY:Nacional 2-0 Defensor Sporting
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Defensores del Chaco\, Asunción
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20140730-defensor-sporting-nacional-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20140730
+DTEND;VALUE=DATE:20140731
+SUMMARY:NACIONAL | Libertadores | Yarımfinal | ✈️ | Defensor Sporting
+DESCRIPTION:Başlanğıc: 02:15 (Europe/Madrid) · Copa Libertadores\nStadi
+ on: Estadio Centenario\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20140730-defensor-sporting-nacional@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20140730T001500Z
+DTEND:20140730T020000Z
+SUMMARY:Defensor Sporting 1-0 Nacional
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Centenario\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20140807-nacional-san-lorenzo-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20140807
+DTEND;VALUE=DATE:20140808
+SUMMARY:NACIONAL | Libertadores | Final | 🏟️ | San Lorenzo
+DESCRIPTION:Başlanğıc: 02:15 (Europe/Madrid) · Copa Libertadores\nStadi
+ on: Estadio Defensores del Chaco\, Asunción
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20140807-nacional-san-lorenzo@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20140807T001500Z
+DTEND:20140807T020000Z
+SUMMARY:Nacional 1-1 San Lorenzo
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Defensores del Chaco\, Asunción
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20140814-san-lorenzo-nacional-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20140814
+DTEND;VALUE=DATE:20140815
+SUMMARY:NACIONAL | Libertadores | Final | ✈️ | San Lorenzo
+DESCRIPTION:Başlanğıc: 02:15 (Europe/Madrid) · Copa Libertadores\nStadi
+ on: Estadio Pedro Bidegain\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20140814-san-lorenzo-nacional@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20140814T001500Z
+DTEND:20140814T020000Z
+SUMMARY:San Lorenzo 1-0 Nacional
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Pedro Bidegain\, Buenos Aires
 END:VEVENT
 BEGIN:VEVENT
 UID:tacadaliga-20141230-benfica-nacional-dia@sportcal
@@ -551,6 +1671,42 @@ DESCRIPTION:Taça da Liga
 LOCATION:Estádio Municipal de Arouca\, Arouca
 END:VEVENT
 BEGIN:VEVENT
+UID:libertadores-20150205-palestino-nacional-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20150205
+DTEND;VALUE=DATE:20150206
+SUMMARY:NACIONAL | Libertadores | First stage | ✈️ | Palestino
+DESCRIPTION:Başlanğıc: 23:45 (Europe/Madrid) · Copa Libertadores\nStadi
+ on: Estadio Santa Laura-Universidad SEK\, Independencia
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20150205-palestino-nacional@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20150205T224500Z
+DTEND:20150206T003000Z
+SUMMARY:Palestino 1-0 Nacional
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Santa Laura-Universidad SEK\, Independencia
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20150212-nacional-palestino-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20150212
+DTEND;VALUE=DATE:20150213
+SUMMARY:NACIONAL | Libertadores | First stage | 🏟️ | Palestino
+DESCRIPTION:Başlanğıc: 23:15 (Europe/Madrid) · Copa Libertadores\nStadi
+ on: Estadio Gran Parque Central\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20150212-nacional-palestino@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20150212T221500Z
+DTEND:20150213T000000Z
+SUMMARY:Nacional 2-1 Palestino
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Gran Parque Central\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
 UID:copadobrasil-20150403-nacional-bahia-dia@sportcal
 DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20150403
@@ -587,6 +1743,155 @@ SUMMARY:NACIONAL | Copa do Brasil | Birinci mərhələ | ✈️ | Bahia
  🇧🇷
 DESCRIPTION:Başlanğıc: 00:30 (Europe/Madrid) · Copa do Brasil\nStadion:
   Estádio Fonte Nova\, Salvador
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20150812-oriente-petrolero-nacional-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20150812
+DTEND;VALUE=DATE:20150813
+SUMMARY:NACIONAL | Sudamericana | First stage | ✈️ | Oriente Petrolero
+DESCRIPTION:Başlanğıc: 02:15 (Europe/Madrid) · Copa Sudamericana\nStadi
+ on: Estadio Ramón Tahuichi Aguilera\, Santa Cruz
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20150812-oriente-petrolero-nacional@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20150812T001500Z
+DTEND:20150812T020000Z
+SUMMARY:Oriente Petrolero 0-3 Nacional
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Ramón Tahuichi Aguilera\, Santa Cruz
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20150813-nacional-universidad-de-concepcion-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20150813
+DTEND;VALUE=DATE:20150814
+SUMMARY:NACIONAL | Sudamericana | First stage | 🏟️ | Universidad de Co
+ ncepción
+DESCRIPTION:Başlanğıc: 23:45 (Europe/Madrid) · Copa Sudamericana\nStadi
+ on: Estadio Defensores del Chaco\, Asunción
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20150813-nacional-universidad-de-concepcion@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20150813T214500Z
+DTEND:20150813T233000Z
+SUMMARY:Nacional 2-1 Universidad de Concepción
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Defensores del Chaco\, Asunción
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20150820-universidad-de-concepcion-nacional-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20150820
+DTEND;VALUE=DATE:20150821
+SUMMARY:NACIONAL | Sudamericana | First stage | ✈️ | Universidad de Con
+ cepción
+DESCRIPTION:Başlanğıc: 23:30 (Europe/Madrid) · Copa Sudamericana\nStadi
+ on: Estadio Municipal Germán Becker\, Temuco
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20150820-universidad-de-concepcion-nacional@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20150820T213000Z
+DTEND:20150820T231500Z
+SUMMARY:Universidad de Concepción 1-3 Nacional
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Municipal Germán Becker\, Temuco
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20150821-nacional-oriente-petrolero-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20150821
+DTEND;VALUE=DATE:20150822
+SUMMARY:NACIONAL | Sudamericana | First stage | 🏟️ | Oriente Petrolero
+DESCRIPTION:Başlanğıc: 02:00 (Europe/Madrid) · Copa Sudamericana\nStadi
+ on: Estadio Gran Parque Central\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20150821-nacional-oriente-petrolero@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20150821T000000Z
+DTEND:20150821T014500Z
+SUMMARY:Nacional 0-0 Oriente Petrolero
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Gran Parque Central\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20150826-ldu-quito-nacional-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20150826
+DTEND;VALUE=DATE:20150827
+SUMMARY:NACIONAL | Sudamericana | Second stage | ✈️ | LDU Quito 🇪
+ 🇨
+DESCRIPTION:Başlanğıc: 23:45 (Europe/Madrid) · Copa Sudamericana\nStadi
+ on: Estadio de Liga Deportiva Universitaria\, Quito
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20150826-ldu-quito-nacional@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20150826T214500Z
+DTEND:20150826T233000Z
+SUMMARY:LDU Quito 1-0 Nacional
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio de Liga Deportiva Universitaria\, Quito
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20150828-nacional-santa-fe@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20150827T220000Z
+DTEND:20150827T234500Z
+SUMMARY:Nacional 0-2 Santa Fe
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Gran Parque Central\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20150828-nacional-santa-fe-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20150828
+DTEND;VALUE=DATE:20150829
+SUMMARY:NACIONAL | Sudamericana | Second stage | 🏟️ | Santa Fe 🇨
+ 🇴
+DESCRIPTION:Başlanğıc: 00:00 (Europe/Madrid) · Copa Sudamericana\nStadi
+ on: Estadio Gran Parque Central\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20150917-nacional-ldu-quito@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20150916T220000Z
+DTEND:20150916T234500Z
+SUMMARY:Nacional 0-1 LDU Quito
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Defensores del Chaco\, Asunción
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20150917-nacional-ldu-quito-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20150917
+DTEND;VALUE=DATE:20150918
+SUMMARY:NACIONAL | Sudamericana | Second stage | 🏟️ | LDU Quito 🇪
+ 🇨
+DESCRIPTION:Başlanğıc: 00:00 (Europe/Madrid) · Copa Sudamericana\nStadi
+ on: Estadio Defensores del Chaco\, Asunción
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20150917-santa-fe-nacional-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20150917
+DTEND;VALUE=DATE:20150918
+SUMMARY:NACIONAL | Sudamericana | Second stage | ✈️ | Santa Fe 🇨🇴
+DESCRIPTION:Başlanğıc: 02:00 (Europe/Madrid) · Copa Sudamericana\nStadi
+ on: Estadio El Campín\, Bogotá
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20150917-santa-fe-nacional@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20150917T000000Z
+DTEND:20150917T014500Z
+SUMMARY:Santa Fe 0-1 Nacional
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio El Campín\, Bogotá
 END:VEVENT
 BEGIN:VEVENT
 UID:tacadaliga-20151010-tondela-nacional-dia@sportcal
@@ -667,6 +1972,114 @@ DESCRIPTION:Taça da Liga
 LOCATION:Estádio da Madeira\, Funchal\, Madeira
 END:VEVENT
 BEGIN:VEVENT
+UID:libertadores-20160225-rosario-central-nacional-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20160225
+DTEND;VALUE=DATE:20160226
+SUMMARY:NACIONAL | Libertadores | Grup 2 | ✈️ | Rosario Central
+DESCRIPTION:Başlanğıc: 23:30 (Europe/Madrid) · Copa Libertadores\nStadi
+ on: Estadio Gigante de Arroyito\, Rosario
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20160225-rosario-central-nacional@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20160225T223000Z
+DTEND:20160226T001500Z
+SUMMARY:Rosario Central 1-1 Nacional
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Gigante de Arroyito\, Rosario
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20160302-nacional-river-plate-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20160302
+DTEND;VALUE=DATE:20160303
+SUMMARY:NACIONAL | Libertadores | Grup 2 | 🏟️ | River Plate
+DESCRIPTION:Başlanğıc: 23:30 (Europe/Madrid) · Copa Libertadores\nStadi
+ on: Gran Parque Central\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20160302-nacional-river-plate@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20160302T223000Z
+DTEND:20160303T001500Z
+SUMMARY:Nacional 0-0 River Plate
+DESCRIPTION:Copa Libertadores
+LOCATION:Gran Parque Central\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20160310-palmeiras-nacional-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20160310
+DTEND;VALUE=DATE:20160311
+SUMMARY:NACIONAL | Libertadores | Grup 2 | ✈️ | Palmeiras 🇧🇷
+DESCRIPTION:Başlanğıc: 01:45 (Europe/Madrid) · Copa Libertadores\nStadi
+ on: Allianz Parque\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20160310-palmeiras-nacional@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20160310T004500Z
+DTEND:20160310T023000Z
+SUMMARY:Palmeiras 1-2 Nacional
+DESCRIPTION:Copa Libertadores
+LOCATION:Allianz Parque\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20160318-nacional-palmeiras-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20160318
+DTEND;VALUE=DATE:20160319
+SUMMARY:NACIONAL | Libertadores | Grup 2 | 🏟️ | Palmeiras 🇧🇷
+DESCRIPTION:Başlanğıc: 01:45 (Europe/Madrid) · Copa Libertadores\nStadi
+ on: Gran Parque Central\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20160318-nacional-palmeiras@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20160318T004500Z
+DTEND:20160318T023000Z
+SUMMARY:Nacional 1-0 Palmeiras
+DESCRIPTION:Copa Libertadores
+LOCATION:Gran Parque Central\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20160408-river-plate-nacional@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20160407T223000Z
+DTEND:20160408T001500Z
+SUMMARY:River Plate 2-2 Nacional
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Centenario\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20160408-river-plate-nacional-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20160408
+DTEND;VALUE=DATE:20160409
+SUMMARY:NACIONAL | Libertadores | Grup 2 | ✈️ | River Plate
+DESCRIPTION:Başlanğıc: 00:30 (Europe/Madrid) · Copa Libertadores\nStadi
+ on: Estadio Centenario\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20160415-nacional-rosario-central-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20160415
+DTEND;VALUE=DATE:20160416
+SUMMARY:NACIONAL | Libertadores | Grup 2 | 🏟️ | Rosario Central
+DESCRIPTION:Başlanğıc: 02:45 (Europe/Madrid) · Copa Libertadores\nStadi
+ on: Gran Parque Central\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20160415-nacional-rosario-central@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20160415T004500Z
+DTEND:20160415T023000Z
+SUMMARY:Nacional 0-2 Rosario Central
+DESCRIPTION:Copa Libertadores
+LOCATION:Gran Parque Central\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
 UID:copadobrasil-20160420-dom-bosco-nacional-dia@sportcal
 DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20160420
@@ -703,6 +2116,79 @@ DESCRIPTION:Copa do Brasil
 LOCATION:Arena da Amazônia\, Manaus
 END:VEVENT
 BEGIN:VEVENT
+UID:libertadores-20160428-nacional-corinthians-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20160428
+DTEND;VALUE=DATE:20160429
+SUMMARY:NACIONAL | Libertadores | 1/8 final | 🏟️ | Corinthians 🇧
+ 🇷
+DESCRIPTION:Başlanğıc: 02:45 (Europe/Madrid) · Copa Libertadores\nStadi
+ on: Gran Parque Central\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20160428-nacional-corinthians@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20160428T004500Z
+DTEND:20160428T023000Z
+SUMMARY:Nacional 0-0 Corinthians
+DESCRIPTION:Copa Libertadores
+LOCATION:Gran Parque Central\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20160505-corinthians-nacional-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20160505
+DTEND;VALUE=DATE:20160506
+SUMMARY:NACIONAL | Libertadores | 1/8 final | ✈️ | Corinthians 🇧🇷
+DESCRIPTION:Başlanğıc: 02:45 (Europe/Madrid) · Copa Libertadores\nStadi
+ on: Arena Corinthians\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20160505-corinthians-nacional@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20160505T004500Z
+DTEND:20160505T023000Z
+SUMMARY:Corinthians 2-2 Nacional
+DESCRIPTION:Copa Libertadores
+LOCATION:Arena Corinthians\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20160513-nacional-boca-juniors@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20160512T223000Z
+DTEND:20160513T001500Z
+SUMMARY:Nacional 1-1 Boca Juniors
+DESCRIPTION:Copa Libertadores
+LOCATION:Gran Parque Central\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20160513-nacional-boca-juniors-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20160513
+DTEND;VALUE=DATE:20160514
+SUMMARY:NACIONAL | Libertadores | 1/4 final | 🏟️ | Boca Juniors
+DESCRIPTION:Başlanğıc: 00:30 (Europe/Madrid) · Copa Libertadores\nStadi
+ on: Gran Parque Central\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20160520-boca-juniors-nacional@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20160519T231500Z
+DTEND:20160520T010000Z
+SUMMARY:Boca Juniors 1-1 Nacional
+DESCRIPTION:Copa Libertadores\nBoca Juniors won 4–3 on penalties.
+LOCATION:Estadio Alberto J. Armando\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20160520-boca-juniors-nacional-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20160520
+DTEND;VALUE=DATE:20160521
+SUMMARY:NACIONAL | Libertadores | 1/4 final | ✈️ | Boca Juniors
+DESCRIPTION:Başlanğıc: 01:15 (Europe/Madrid) · Copa Libertadores\nStadi
+ on: Estadio Alberto J. Armando\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
 UID:tacadaliga-20161025-pacos-de-ferreira-nacional-dia@sportcal
 DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20161025
@@ -720,6 +2206,188 @@ DTEND:20161025T161500Z
 SUMMARY:Paços de Ferreira 4-0 Nacional
 DESCRIPTION:Taça da Liga
 LOCATION:Estádio Capital do Móvel\, Paços de Ferreira
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20170310-lanus-nacional-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20170310
+DTEND;VALUE=DATE:20170311
+SUMMARY:NACIONAL | Libertadores | Grup 7 | ✈️ | Lanús
+DESCRIPTION:Başlanğıc: 01:00 (Europe/Madrid) · Copa Libertadores\nStadi
+ on: Estadio Ciudad de Lanús\, Lanús
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20170310-lanus-nacional@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20170310T000000Z
+DTEND:20170310T014500Z
+SUMMARY:Lanús 0-1 Nacional
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Ciudad de Lanús\, Lanús
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20170315-nacional-zulia-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20170315
+DTEND;VALUE=DATE:20170316
+SUMMARY:NACIONAL | Libertadores | Grup 7 | 🏟️ | Zulia
+DESCRIPTION:Başlanğıc: 23:30 (Europe/Madrid) · Copa Libertadores\nStadi
+ on: Estadio Gran Parque Central\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20170315-nacional-zulia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20170315T223000Z
+DTEND:20170316T001500Z
+SUMMARY:Nacional 0-1 Zulia
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Gran Parque Central\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20170405-cruzeiro-nacional-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20170405
+DTEND;VALUE=DATE:20170406
+SUMMARY:NACIONAL | Sudamericana | Elimination phase | ✈️ | Cruzeiro 
+ 🇧🇷
+DESCRIPTION:Başlanğıc: 02:45 (Europe/Madrid) · Copa Sudamericana\nStadi
+ on: Estádio Mineirão\, Belo Horizonte
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20170405-cruzeiro-nacional@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20170405T004500Z
+DTEND:20170405T023000Z
+SUMMARY:Cruzeiro 2-1 Nacional
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estádio Mineirão\, Belo Horizonte
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20170419-chapecoense-nacional-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20170419
+DTEND;VALUE=DATE:20170420
+SUMMARY:NACIONAL | Libertadores | Grup 7 | ✈️ | Chapecoense
+DESCRIPTION:Başlanğıc: 02:45 (Europe/Madrid) · Copa Libertadores\nStadi
+ on: Arena Condá\, Chapecó
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20170419-chapecoense-nacional@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20170419T004500Z
+DTEND:20170419T023000Z
+SUMMARY:Chapecoense 1-1 Nacional
+DESCRIPTION:Copa Libertadores
+LOCATION:Arena Condá\, Chapecó
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20170428-nacional-chapecoense@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20170427T223000Z
+DTEND:20170428T001500Z
+SUMMARY:Nacional 3-0 Chapecoense
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Gran Parque Central\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20170428-nacional-chapecoense-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20170428
+DTEND;VALUE=DATE:20170429
+SUMMARY:NACIONAL | Libertadores | Grup 7 | 🏟️ | Chapecoense
+DESCRIPTION:Başlanğıc: 00:30 (Europe/Madrid) · Copa Libertadores\nStadi
+ on: Estadio Gran Parque Central\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20170511-nacional-cruzeiro@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20170510T221500Z
+DTEND:20170511T000000Z
+SUMMARY:Nacional 2-1 Cruzeiro
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Defensores del Chaco\, Asunción
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20170511-nacional-cruzeiro-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20170511
+DTEND;VALUE=DATE:20170512
+SUMMARY:NACIONAL | Sudamericana | Elimination phase | 🏟️ | Cruzeiro 
+ 🇧🇷
+DESCRIPTION:Başlanğıc: 00:15 (Europe/Madrid) · Copa Sudamericana\nStadi
+ on: Estadio Defensores del Chaco\, Asunción
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20170517-zulia-nacional@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20170516T223000Z
+DTEND:20170517T001500Z
+SUMMARY:Zulia 0-0 Nacional
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio José Pachencho Romero\, Maracaibo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20170517-zulia-nacional-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20170517
+DTEND;VALUE=DATE:20170518
+SUMMARY:NACIONAL | Libertadores | Grup 7 | ✈️ | Zulia
+DESCRIPTION:Başlanğıc: 00:30 (Europe/Madrid) · Copa Libertadores\nStadi
+ on: Estadio José Pachencho Romero\, Maracaibo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20170524-nacional-lanus@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20170523T223000Z
+DTEND:20170524T001500Z
+SUMMARY:Nacional 0-1 Lanús
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Gran Parque Central\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20170524-nacional-lanus-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20170524
+DTEND;VALUE=DATE:20170525
+SUMMARY:NACIONAL | Libertadores | Grup 7 | 🏟️ | Lanús
+DESCRIPTION:Başlanğıc: 00:30 (Europe/Madrid) · Copa Libertadores\nStadi
+ on: Estadio Gran Parque Central\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20170707-nacional-botafogo-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20170707
+DTEND;VALUE=DATE:20170708
+SUMMARY:NACIONAL | Libertadores | 1/8 final | 🏟️ | Botafogo
+DESCRIPTION:Başlanğıc: 02:45 (Europe/Madrid) · Copa Libertadores\nStadi
+ on: Estadio Gran Parque Central\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20170707-nacional-botafogo@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20170707T004500Z
+DTEND:20170707T023000Z
+SUMMARY:Nacional 0-1 Botafogo
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Gran Parque Central\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20170713-nacional-olimpia-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20170713
+DTEND;VALUE=DATE:20170714
+SUMMARY:NACIONAL | Sudamericana | Second stage | 🏟️ | Olimpia 🇵🇾
+DESCRIPTION:Başlanğıc: 02:45 (Europe/Madrid) · Copa Sudamericana\nStadi
+ on: Estadio Defensores del Chaco\, Asunción
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20170713-nacional-olimpia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20170713T004500Z
+DTEND:20170713T023000Z
+SUMMARY:Nacional 1-1 Olimpia
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Defensores del Chaco\, Asunción
 END:VEVENT
 BEGIN:VEVENT
 UID:tacadaliga-20170723-cova-da-piedade-nacional-dia@sportcal
@@ -741,6 +2409,132 @@ DESCRIPTION:Taça da Liga
 LOCATION:Estádio Municipal José Martins Vieira\, Cova da Piedade
 END:VEVENT
 BEGIN:VEVENT
+UID:sudamericana-20170803-olimpia-nacional-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20170803
+DTEND;VALUE=DATE:20170804
+SUMMARY:NACIONAL | Sudamericana | Second stage | ✈️ | Olimpia 🇵🇾
+DESCRIPTION:Başlanğıc: 02:45 (Europe/Madrid) · Copa Sudamericana\nStadi
+ on: Estadio Defensores del Chaco\, Asunción
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20170803-olimpia-nacional@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20170803T004500Z
+DTEND:20170803T023000Z
+SUMMARY:Olimpia 2-2 Nacional
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Defensores del Chaco\, Asunción
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20170811-botafogo-nacional@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20170810T221500Z
+DTEND:20170811T000000Z
+SUMMARY:Botafogo 2-0 Nacional
+DESCRIPTION:Copa Libertadores
+LOCATION:Estádio Olímpico Nilton Santos\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20170811-botafogo-nacional-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20170811
+DTEND;VALUE=DATE:20170812
+SUMMARY:NACIONAL | Libertadores | 1/8 final | ✈️ | Botafogo
+DESCRIPTION:Başlanğıc: 00:15 (Europe/Madrid) · Copa Libertadores\nStadi
+ on: Estádio Olímpico Nilton Santos\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20170824-nacional-estudiantes-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20170824
+DTEND;VALUE=DATE:20170825
+SUMMARY:NACIONAL | Sudamericana | 1/8 final | 🏟️ | Estudiantes
+DESCRIPTION:Başlanğıc: 02:45 (Europe/Madrid) · Copa Sudamericana\nStadi
+ on: Estadio Defensores del Chaco\, Asunción
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20170824-nacional-estudiantes@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20170824T004500Z
+DTEND:20170824T023000Z
+SUMMARY:Nacional 1-0 Estudiantes
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Defensores del Chaco\, Asunción
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20170920-estudiantes-nacional@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20170919T221500Z
+DTEND:20170920T000000Z
+SUMMARY:Estudiantes 0-1 Nacional
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Ciudad de La Plata\, La Plata
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20170920-estudiantes-nacional-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20170920
+DTEND;VALUE=DATE:20170921
+SUMMARY:NACIONAL | Sudamericana | 1/8 final | ✈️ | Estudiantes
+DESCRIPTION:Başlanğıc: 00:15 (Europe/Madrid) · Copa Sudamericana\nStadi
+ on: Estadio Ciudad de La Plata\, La Plata
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20171026-nacional-independiente@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20171025T221500Z
+DTEND:20171026T000000Z
+SUMMARY:Nacional 1-4 Independiente
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Defensores del Chaco\, Asunción
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20171026-nacional-independiente-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20171026
+DTEND;VALUE=DATE:20171027
+SUMMARY:NACIONAL | Sudamericana | 1/4 final | 🏟️ | Independiente
+DESCRIPTION:Başlanğıc: 00:15 (Europe/Madrid) · Copa Sudamericana\nStadi
+ on: Estadio Defensores del Chaco\, Asunción
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20171102-independiente-nacional-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20171102
+DTEND;VALUE=DATE:20171103
+SUMMARY:NACIONAL | Sudamericana | 1/4 final | ✈️ | Independiente
+DESCRIPTION:Başlanğıc: 23:15 (Europe/Madrid) · Copa Sudamericana\nStadi
+ on: Estadio Libertadores de América\, Avellaneda
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20171102-independiente-nacional@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20171102T221500Z
+DTEND:20171103T000000Z
+SUMMARY:Independiente 2-0 Nacional
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Libertadores de América\, Avellaneda
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20180201-chapecoense-nacional@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20180131T234500Z
+DTEND:20180201T013000Z
+SUMMARY:Chapecoense 0-1 Nacional
+DESCRIPTION:Copa Libertadores
+LOCATION:Arena Condá\, Chapecó
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20180201-chapecoense-nacional-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20180201
+DTEND;VALUE=DATE:20180202
+SUMMARY:NACIONAL | Libertadores | Second stage | ✈️ | Chapecoense
+DESCRIPTION:Başlanğıc: 00:45 (Europe/Madrid) · Copa Libertadores\nStadi
+ on: Arena Condá\, Chapecó
+END:VEVENT
+BEGIN:VEVENT
 UID:copadobrasil-20180206-nacional-ponte-preta-dia@sportcal
 DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20180206
@@ -758,6 +2552,222 @@ DTEND:20180207T000000Z
 SUMMARY:Nacional 0-0 Ponte Preta
 DESCRIPTION:Copa do Brasil
 LOCATION:Arena da Amazônia\, Manaus
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20180208-nacional-chapecoense@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20180207T234500Z
+DTEND:20180208T013000Z
+SUMMARY:Nacional 1-0 Chapecoense
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Gran Parque Central\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20180208-nacional-chapecoense-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20180208
+DTEND;VALUE=DATE:20180209
+SUMMARY:NACIONAL | Libertadores | Second stage | 🏟️ | Chapecoense
+DESCRIPTION:Başlanğıc: 00:45 (Europe/Madrid) · Copa Libertadores\nStadi
+ on: Estadio Gran Parque Central\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20180214-banfield-nacional-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20180214
+DTEND;VALUE=DATE:20180215
+SUMMARY:NACIONAL | Libertadores | Third stage | ✈️ | Banfield
+DESCRIPTION:Başlanğıc: 23:00 (Europe/Madrid) · Copa Libertadores\nStadi
+ on: Estadio Florencio Sola\, Banfield
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20180214-banfield-nacional@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20180214T220000Z
+DTEND:20180214T234500Z
+SUMMARY:Banfield 2-2 Nacional
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Florencio Sola\, Banfield
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20180215-nacional-mineros-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20180215
+DTEND;VALUE=DATE:20180216
+SUMMARY:NACIONAL | Sudamericana | First stage | 🏟️ | Mineros
+DESCRIPTION:Başlanğıc: 23:15 (Europe/Madrid) · Copa Sudamericana\nStadi
+ on: Estadio Defensores del Chaco\, Asunción
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20180215-nacional-mineros@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20180215T221500Z
+DTEND:20180216T000000Z
+SUMMARY:Nacional 0-0 Mineros
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Defensores del Chaco\, Asunción
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20180222-nacional-banfield-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20180222
+DTEND;VALUE=DATE:20180223
+SUMMARY:NACIONAL | Libertadores | Third stage | 🏟️ | Banfield
+DESCRIPTION:Başlanğıc: 01:45 (Europe/Madrid) · Copa Libertadores\nStadi
+ on: Estadio Gran Parque Central\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20180222-nacional-banfield@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20180222T004500Z
+DTEND:20180222T023000Z
+SUMMARY:Nacional 1-0 Banfield
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Gran Parque Central\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20180228-nacional-estudiantes-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20180228
+DTEND;VALUE=DATE:20180301
+SUMMARY:NACIONAL | Libertadores | Qrup F | 🏟️ | Estudiantes
+DESCRIPTION:Başlanğıc: 23:15 (Europe/Madrid) · Copa Libertadores\nStadi
+ on: Estadio Gran Parque Central\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20180228-nacional-estudiantes@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20180228T221500Z
+DTEND:20180301T000000Z
+SUMMARY:Nacional 0-0 Estudiantes
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Gran Parque Central\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20180308-mineros-nacional-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20180308
+DTEND;VALUE=DATE:20180309
+SUMMARY:NACIONAL | Sudamericana | First stage | ✈️ | Mineros
+DESCRIPTION:Başlanğıc: 23:15 (Europe/Madrid) · Copa Sudamericana\nStadi
+ on: Estadio Cachamay\, Puerto Ordaz
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20180308-mineros-nacional@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20180308T221500Z
+DTEND:20180309T000000Z
+SUMMARY:Mineros 0-0 Nacional
+DESCRIPTION:Copa Sudamericana\nNacional won 4–3 on penalties.
+LOCATION:Estadio Cachamay\, Puerto Ordaz
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20180315-santos-nacional-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20180315
+DTEND;VALUE=DATE:20180316
+SUMMARY:NACIONAL | Libertadores | Qrup F | ✈️ | Santos
+DESCRIPTION:Başlanğıc: 23:15 (Europe/Madrid) · Copa Libertadores\nStadi
+ on: Estádio do Pacaembu\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20180315-santos-nacional@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20180315T221500Z
+DTEND:20180316T000000Z
+SUMMARY:Santos 3-1 Nacional
+DESCRIPTION:Copa Libertadores
+LOCATION:Estádio do Pacaembu\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20180404-real-garcilaso-nacional@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20180403T221500Z
+DTEND:20180404T000000Z
+SUMMARY:Real Garcilaso 0-0 Nacional
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Garcilaso\, Cusco
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20180404-real-garcilaso-nacional-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20180404
+DTEND;VALUE=DATE:20180405
+SUMMARY:NACIONAL | Libertadores | Qrup F | ✈️ | Real Garcilaso
+DESCRIPTION:Başlanğıc: 00:15 (Europe/Madrid) · Copa Libertadores\nStadi
+ on: Estadio Garcilaso\, Cusco
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20180426-nacional-real-garcilaso@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20180425T221500Z
+DTEND:20180426T000000Z
+SUMMARY:Nacional 4-0 Real Garcilaso
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Gran Parque Central\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20180426-nacional-real-garcilaso-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20180426
+DTEND;VALUE=DATE:20180427
+SUMMARY:NACIONAL | Libertadores | Qrup F | 🏟️ | Real Garcilaso
+DESCRIPTION:Başlanğıc: 00:15 (Europe/Madrid) · Copa Libertadores\nStadi
+ on: Estadio Gran Parque Central\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20180502-nacional-santos-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20180502
+DTEND;VALUE=DATE:20180503
+SUMMARY:NACIONAL | Libertadores | Qrup F | 🏟️ | Santos
+DESCRIPTION:Başlanğıc: 02:30 (Europe/Madrid) · Copa Libertadores\nStadi
+ on: Estadio Gran Parque Central\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20180502-nacional-santos@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20180502T003000Z
+DTEND:20180502T021500Z
+SUMMARY:Nacional 1-0 Santos
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Gran Parque Central\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20180525-estudiantes-nacional@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20180524T221500Z
+DTEND:20180525T000000Z
+SUMMARY:Estudiantes 3-1 Nacional
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Ciudad de La Plata\, La Plata
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20180525-estudiantes-nacional-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20180525
+DTEND;VALUE=DATE:20180526
+SUMMARY:NACIONAL | Libertadores | Qrup F | ✈️ | Estudiantes
+DESCRIPTION:Başlanğıc: 00:15 (Europe/Madrid) · Copa Libertadores\nStadi
+ on: Estadio Ciudad de La Plata\, La Plata
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20180719-sol-de-america-nacional-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20180719
+DTEND;VALUE=DATE:20180720
+SUMMARY:NACIONAL | Sudamericana | Second stage | ✈️ | Sol de América
+DESCRIPTION:Başlanğıc: 02:45 (Europe/Madrid) · Copa Sudamericana\nStadi
+ on: Estadio Defensores del Chaco\, Asunción
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20180719-sol-de-america-nacional@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20180719T004500Z
+DTEND:20180719T023000Z
+SUMMARY:Sol de América 0-0 Nacional
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Defensores del Chaco\, Asunción
 END:VEVENT
 BEGIN:VEVENT
 UID:tacadaliga-20180729-nacional-boavista-dia@sportcal
@@ -779,6 +2789,78 @@ DESCRIPTION:Taça da Liga
 LOCATION:Estádio da Madeira\, Funchal
 END:VEVENT
 BEGIN:VEVENT
+UID:sudamericana-20180802-nacional-botafogo@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20180801T223000Z
+DTEND:20180802T001500Z
+SUMMARY:Nacional 2-1 Botafogo
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Defensores del Chaco\, Asunción
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20180802-nacional-botafogo-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20180802
+DTEND;VALUE=DATE:20180803
+SUMMARY:NACIONAL | Sudamericana | Second stage | 🏟️ | Botafogo
+DESCRIPTION:Başlanğıc: 00:30 (Europe/Madrid) · Copa Sudamericana\nStadi
+ on: Estadio Defensores del Chaco\, Asunción
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20180815-nacional-sol-de-america-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20180815
+DTEND;VALUE=DATE:20180816
+SUMMARY:NACIONAL | Sudamericana | Second stage | 🏟️ | Sol de América
+DESCRIPTION:Başlanğıc: 02:45 (Europe/Madrid) · Copa Sudamericana\nStadi
+ on: Estadio Gran Parque Central\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20180815-nacional-sol-de-america@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20180815T004500Z
+DTEND:20180815T023000Z
+SUMMARY:Nacional 1-0 Sol de América
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Gran Parque Central\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20180817-botafogo-nacional@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20180816T223000Z
+DTEND:20180817T001500Z
+SUMMARY:Botafogo 2-0 Nacional
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estádio Olímpico Nilton Santos\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20180817-botafogo-nacional-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20180817
+DTEND;VALUE=DATE:20180818
+SUMMARY:NACIONAL | Sudamericana | Second stage | ✈️ | Botafogo
+DESCRIPTION:Başlanğıc: 00:30 (Europe/Madrid) · Copa Sudamericana\nStadi
+ on: Estádio Olímpico Nilton Santos\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20180823-san-lorenzo-nacional@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20180822T223000Z
+DTEND:20180823T001500Z
+SUMMARY:San Lorenzo 3-1 Nacional
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Pedro Bidegain\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20180823-san-lorenzo-nacional-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20180823
+DTEND;VALUE=DATE:20180824
+SUMMARY:NACIONAL | Sudamericana | 1/8 final | ✈️ | San Lorenzo
+DESCRIPTION:Başlanğıc: 00:30 (Europe/Madrid) · Copa Sudamericana\nStadi
+ on: Estadio Pedro Bidegain\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
 UID:tacadaliga-20180916-nacional-vitoria-de-setubal-dia@sportcal
 DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20180916
@@ -796,6 +2878,42 @@ DTEND:20180916T154500Z
 SUMMARY:Nacional 3-3 Vitória de Setúbal
 DESCRIPTION:Taça da Liga
 LOCATION:Estádio da Madeira\, Funchal
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20180926-nacional-san-lorenzo-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20180926
+DTEND;VALUE=DATE:20180927
+SUMMARY:NACIONAL | Sudamericana | 1/8 final | 🏟️ | San Lorenzo
+DESCRIPTION:Başlanğıc: 02:15 (Europe/Madrid) · Copa Sudamericana\nStadi
+ on: Estadio Gran Parque Central\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20180926-nacional-san-lorenzo@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20180926T001500Z
+DTEND:20180926T020000Z
+SUMMARY:Nacional 2-0 San Lorenzo
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Gran Parque Central\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20181025-fluminense-nacional@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20181024T223000Z
+DTEND:20181025T001500Z
+SUMMARY:Fluminense 1-1 Nacional
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estádio Olímpico Nilton Santos\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20181025-fluminense-nacional-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20181025
+DTEND;VALUE=DATE:20181026
+SUMMARY:NACIONAL | Sudamericana | 1/4 final | ✈️ | Fluminense
+DESCRIPTION:Başlanğıc: 00:30 (Europe/Madrid) · Copa Sudamericana\nStadi
+ on: Estádio Olímpico Nilton Santos\, Rio de Janeiro
 END:VEVENT
 BEGIN:VEVENT
 UID:tacadaliga-20181030-braga-nacional-dia@sportcal
@@ -817,6 +2935,24 @@ DESCRIPTION:Taça da Liga
 LOCATION:Estádio Municipal de Braga\, Braga
 END:VEVENT
 BEGIN:VEVENT
+UID:sudamericana-20181031-nacional-fluminense-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20181031
+DTEND;VALUE=DATE:20181101
+SUMMARY:NACIONAL | Sudamericana | 1/4 final | 🏟️ | Fluminense
+DESCRIPTION:Başlanğıc: 23:30 (Europe/Madrid) · Copa Sudamericana\nStadi
+ on: Estadio Gran Parque Central\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20181031-nacional-fluminense@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20181031T223000Z
+DTEND:20181101T001500Z
+SUMMARY:Nacional 0-1 Fluminense
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Gran Parque Central\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
 UID:tacadaliga-20181228-tondela-nacional-dia@sportcal
 DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20181228
@@ -834,6 +2970,186 @@ DTEND:20181228T204500Z
 SUMMARY:Tondela 2-1 Nacional
 DESCRIPTION:Taça da Liga
 LOCATION:Estádio João Cardoso\, Tondela
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20190123-delfin-nacional@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20190122T233000Z
+DTEND:20190123T011500Z
+SUMMARY:Delfín 3-0 Nacional
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Jocay\, Manta
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20190123-delfin-nacional-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20190123
+DTEND;VALUE=DATE:20190124
+SUMMARY:NACIONAL | Libertadores | First stage | ✈️ | Delfín
+DESCRIPTION:Başlanğıc: 00:30 (Europe/Madrid) · Copa Libertadores\nStadi
+ on: Estadio Jocay\, Manta
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20190130-nacional-delfin-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20190130
+DTEND;VALUE=DATE:20190131
+SUMMARY:NACIONAL | Libertadores | First stage | 🏟️ | Delfín
+DESCRIPTION:Başlanğıc: 22:15 (Europe/Madrid) · Copa Libertadores\nStadi
+ on: Estadio Defensores del Chaco\, Asunción
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20190130-nacional-delfin@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20190130T211500Z
+DTEND:20190130T230000Z
+SUMMARY:Nacional 1-2 Delfín
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Defensores del Chaco\, Asunción
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20190307-zamora-cf-nacional-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20190307
+DTEND;VALUE=DATE:20190308
+SUMMARY:NACIONAL | Libertadores | Qrup E | ✈️ | Zamora CF
+DESCRIPTION:Başlanğıc: 01:30 (Europe/Madrid) · Copa Libertadores\nStadi
+ on: Estadio Agustín Tovar\, Barinas
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20190307-zamora-cf-nacional@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20190307T003000Z
+DTEND:20190307T021500Z
+SUMMARY:Zamora CF 0-1 Nacional
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Agustín Tovar\, Barinas
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20190313-nacional-atletico-mineiro-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20190313
+DTEND;VALUE=DATE:20190314
+SUMMARY:NACIONAL | Libertadores | Qrup E | 🏟️ | Atlético Mineiro
+DESCRIPTION:Başlanğıc: 01:30 (Europe/Madrid) · Copa Libertadores\nStadi
+ on: Estadio Gran Parque Central\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20190313-nacional-atletico-mineiro@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20190313T003000Z
+DTEND:20190313T021500Z
+SUMMARY:Nacional 1-0 Atlético Mineiro
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Gran Parque Central\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20190403-cerro-porteno-nacional@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20190402T221500Z
+DTEND:20190403T000000Z
+SUMMARY:Cerro Porteño 1-0 Nacional
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio General Pablo Rojas\, Asunción
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20190403-cerro-porteno-nacional-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20190403
+DTEND;VALUE=DATE:20190404
+SUMMARY:NACIONAL | Libertadores | Qrup E | ✈️ | Cerro Porteño
+DESCRIPTION:Başlanğıc: 00:15 (Europe/Madrid) · Copa Libertadores\nStadi
+ on: Estadio General Pablo Rojas\, Asunción
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20190411-nacional-zamora-cf@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20190410T221500Z
+DTEND:20190411T000000Z
+SUMMARY:Nacional 1-0 Zamora CF
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Gran Parque Central\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20190411-nacional-zamora-cf-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20190411
+DTEND;VALUE=DATE:20190412
+SUMMARY:NACIONAL | Libertadores | Qrup E | 🏟️ | Zamora CF
+DESCRIPTION:Başlanğıc: 00:15 (Europe/Madrid) · Copa Libertadores\nStadi
+ on: Estadio Gran Parque Central\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20190424-atletico-mineiro-nacional-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20190424
+DTEND;VALUE=DATE:20190425
+SUMMARY:NACIONAL | Libertadores | Qrup E | ✈️ | Atlético Mineiro
+DESCRIPTION:Başlanğıc: 02:30 (Europe/Madrid) · Copa Libertadores\nStadi
+ on: Estádio Mineirão\, Belo Horizonte
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20190424-atletico-mineiro-nacional@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20190424T003000Z
+DTEND:20190424T021500Z
+SUMMARY:Atlético Mineiro 0-1 Nacional
+DESCRIPTION:Copa Libertadores
+LOCATION:Estádio Mineirão\, Belo Horizonte
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20190508-nacional-cerro-porteno@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20190507T221500Z
+DTEND:20190508T000000Z
+SUMMARY:Nacional 1-1 Cerro Porteño
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Gran Parque Central\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20190508-nacional-cerro-porteno-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20190508
+DTEND;VALUE=DATE:20190509
+SUMMARY:NACIONAL | Libertadores | Qrup E | 🏟️ | Cerro Porteño
+DESCRIPTION:Başlanğıc: 00:15 (Europe/Madrid) · Copa Libertadores\nStadi
+ on: Estadio Gran Parque Central\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20190725-nacional-internacional@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20190724T221500Z
+DTEND:20190725T000000Z
+SUMMARY:Nacional 0-1 Internacional
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Gran Parque Central\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20190725-nacional-internacional-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20190725
+DTEND;VALUE=DATE:20190726
+SUMMARY:NACIONAL | Libertadores | 1/8 final | 🏟️ | Internacional
+DESCRIPTION:Başlanğıc: 00:15 (Europe/Madrid) · Copa Libertadores\nStadi
+ on: Estadio Gran Parque Central\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20190801-internacional-nacional@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20190731T221500Z
+DTEND:20190801T000000Z
+SUMMARY:Internacional 2-0 Nacional
+DESCRIPTION:Copa Libertadores
+LOCATION:Estádio Beira-Rio\, Porto Alegre
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20190801-internacional-nacional-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20190801
+DTEND;VALUE=DATE:20190802
+SUMMARY:NACIONAL | Libertadores | 1/8 final | ✈️ | Internacional
+DESCRIPTION:Başlanğıc: 00:15 (Europe/Madrid) · Copa Libertadores\nStadi
+ on: Estádio Beira-Rio\, Porto Alegre
 END:VEVENT
 BEGIN:VEVENT
 UID:tacadaliga-20190803-nacional-chaves-dia@sportcal
@@ -855,6 +3171,404 @@ DESCRIPTION:Taça da Liga\nChaves won 4–3 on penalties.
 LOCATION:Estádio da Madeira\, Funchal
 END:VEVENT
 BEGIN:VEVENT
+UID:sudamericana-20200213-bahia-nacional-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20200213
+DTEND;VALUE=DATE:20200214
+SUMMARY:NACIONAL | Sudamericana | First stage | ✈️ | Bahia
+DESCRIPTION:Başlanğıc: 01:30 (Europe/Madrid) · Copa Sudamericana\nStadi
+ on: Itaipava Arena Fonte Nova\, Salvador
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20200213-bahia-nacional@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20200213T003000Z
+DTEND:20200213T021500Z
+SUMMARY:Bahia 3-0 Nacional
+DESCRIPTION:Copa Sudamericana
+LOCATION:Itaipava Arena Fonte Nova\, Salvador
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20200226-nacional-bahia-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20200226
+DTEND;VALUE=DATE:20200227
+SUMMARY:NACIONAL | Sudamericana | First stage | 🏟️ | Bahia
+DESCRIPTION:Başlanğıc: 23:15 (Europe/Madrid) · Copa Sudamericana\nStadi
+ on: Estadio Luis Alfonso Giagni\, Villa Elisa
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20200226-nacional-bahia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20200226T221500Z
+DTEND:20200227T000000Z
+SUMMARY:Nacional 1-3 Bahia
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Luis Alfonso Giagni\, Villa Elisa
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20200306-alianza-lima-nacional-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20200306
+DTEND;VALUE=DATE:20200307
+SUMMARY:NACIONAL | Libertadores | Qrup F | ✈️ | Alianza Lima
+DESCRIPTION:Başlanğıc: 03:00 (Europe/Madrid) · Copa Libertadores\nStadi
+ on: Estadio Alejandro Villanueva\, Lima
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20200306-alianza-lima-nacional@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20200306T020000Z
+DTEND:20200306T034500Z
+SUMMARY:Alianza Lima 0-1 Nacional
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Alejandro Villanueva\, Lima
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20200312-nacional-estudiantes-de-merida-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20200312
+DTEND;VALUE=DATE:20200313
+SUMMARY:NACIONAL | Libertadores | Qrup F | 🏟️ | Estudiantes de Mérida
+DESCRIPTION:Başlanğıc: 23:00 (Europe/Madrid) · Copa Libertadores\nStadi
+ on: Estadio Gran Parque Central\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20200312-nacional-estudiantes-de-merida@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20200312T220000Z
+DTEND:20200312T234500Z
+SUMMARY:Nacional 1-0 Estudiantes de Mérida
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Gran Parque Central\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20200917-racing-nacional-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20200917
+DTEND;VALUE=DATE:20200918
+SUMMARY:NACIONAL | Libertadores | Qrup F | ✈️ | Racing
+DESCRIPTION:Başlanğıc: 22:00 (Europe/Madrid) · Copa Libertadores\nStadi
+ on: Estadio Presidente Juan Domingo Perón\, Avellaneda
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20200917-racing-nacional@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20200917T200000Z
+DTEND:20200917T214500Z
+SUMMARY:Racing 0-1 Nacional
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Presidente Juan Domingo Perón\, Avellaneda
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20200923-estudiantes-de-merida-nacional@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20200922T221500Z
+DTEND:20200923T000000Z
+SUMMARY:Estudiantes de Mérida 1-3 Nacional
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Metropolitano de Mérida\, Mérida
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20200923-estudiantes-de-merida-nacional-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20200923
+DTEND;VALUE=DATE:20200924
+SUMMARY:NACIONAL | Libertadores | Qrup F | ✈️ | Estudiantes de Mérida
+DESCRIPTION:Başlanğıc: 00:15 (Europe/Madrid) · Copa Libertadores\nStadi
+ on: Estadio Metropolitano de Mérida\, Mérida
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20201001-nacional-racing@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20200930T221500Z
+DTEND:20201001T000000Z
+SUMMARY:Nacional 1-2 Racing
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Gran Parque Central\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20201001-nacional-racing-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20201001
+DTEND;VALUE=DATE:20201002
+SUMMARY:NACIONAL | Libertadores | Qrup F | 🏟️ | Racing
+DESCRIPTION:Başlanğıc: 00:15 (Europe/Madrid) · Copa Libertadores\nStadi
+ on: Estadio Gran Parque Central\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20201022-nacional-alianza-lima@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20201021T221500Z
+DTEND:20201022T000000Z
+SUMMARY:Nacional 2-0 Alianza Lima
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Gran Parque Central\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20201022-nacional-alianza-lima-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20201022
+DTEND;VALUE=DATE:20201023
+SUMMARY:NACIONAL | Libertadores | Qrup F | 🏟️ | Alianza Lima
+DESCRIPTION:Başlanğıc: 00:15 (Europe/Madrid) · Copa Libertadores\nStadi
+ on: Estadio Gran Parque Central\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20201125-independiente-del-valle-nacional-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20201125
+DTEND;VALUE=DATE:20201126
+SUMMARY:NACIONAL | Libertadores | 1/8 final | ✈️ | Independiente del Va
+ lle 🇪🇨
+DESCRIPTION:Başlanğıc: 23:15 (Europe/Madrid) · Copa Libertadores\nStadi
+ on: Estadio Rodrigo Paz Delgado\, Quito
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20201125-independiente-del-valle-nacional@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20201125T221500Z
+DTEND:20201126T000000Z
+SUMMARY:Independiente del Valle 0-0 Nacional
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Rodrigo Paz Delgado\, Quito
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20201202-nacional-independiente-del-valle-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20201202
+DTEND;VALUE=DATE:20201203
+SUMMARY:NACIONAL | Libertadores | 1/8 final | 🏟️ | Independiente del V
+ alle 🇪🇨
+DESCRIPTION:Başlanğıc: 23:15 (Europe/Madrid) · Copa Libertadores\nStadi
+ on: Estadio Gran Parque Central\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20201202-nacional-independiente-del-valle@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20201202T221500Z
+DTEND:20201203T000000Z
+SUMMARY:Nacional 0-0 Independiente del Valle
+DESCRIPTION:Copa Libertadores\nNacional won 4–2 on penalties.
+LOCATION:Estadio Gran Parque Central\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20201211-river-plate-nacional-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20201211
+DTEND;VALUE=DATE:20201212
+SUMMARY:NACIONAL | Libertadores | 1/4 final | ✈️ | River Plate
+DESCRIPTION:Başlanğıc: 01:30 (Europe/Madrid) · Copa Libertadores\nStadi
+ on: Estadio Libertadores de América\, Avellaneda
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20201211-river-plate-nacional@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20201211T003000Z
+DTEND:20201211T021500Z
+SUMMARY:River Plate 2-0 Nacional
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Libertadores de América\, Avellaneda
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20201218-nacional-river-plate-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20201218
+DTEND;VALUE=DATE:20201219
+SUMMARY:NACIONAL | Libertadores | 1/4 final | 🏟️ | River Plate
+DESCRIPTION:Başlanğıc: 01:30 (Europe/Madrid) · Copa Libertadores\nStadi
+ on: Estadio Gran Parque Central\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20201218-nacional-river-plate@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20201218T003000Z
+DTEND:20201218T021500Z
+SUMMARY:Nacional 2-6 River Plate
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Gran Parque Central\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20210316-12-de-octubre-nacional-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20210316
+DTEND;VALUE=DATE:20210317
+SUMMARY:NACIONAL | Sudamericana | First stage | ✈️ | 12 de Octubre
+DESCRIPTION:Başlanğıc: 23:15 (Europe/Madrid) · Copa Sudamericana\nStadi
+ on: Estadio Luis Alfonso Giagni\, Villa Elisa
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20210316-12-de-octubre-nacional@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20210316T221500Z
+DTEND:20210317T000000Z
+SUMMARY:12 de Octubre 0-0 Nacional
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Luis Alfonso Giagni\, Villa Elisa
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20210407-nacional-12-de-octubre@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20210406T221500Z
+DTEND:20210407T000000Z
+SUMMARY:Nacional 0-0 12 de Octubre
+DESCRIPTION:Copa Sudamericana\n12 de Octubre won 5–4 on penalties.
+LOCATION:Estadio Defensores del Chaco\, Asunción
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20210407-nacional-12-de-octubre-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20210407
+DTEND;VALUE=DATE:20210408
+SUMMARY:NACIONAL | Sudamericana | First stage | 🏟️ | 12 de Octubre
+DESCRIPTION:Başlanğıc: 00:15 (Europe/Madrid) · Copa Sudamericana\nStadi
+ on: Estadio Defensores del Chaco\, Asunción
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20210421-argentinos-juniors-nacional@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20210420T221500Z
+DTEND:20210421T000000Z
+SUMMARY:Argentinos Juniors 2-0 Nacional
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Diego Armando Maradona\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20210421-argentinos-juniors-nacional-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20210421
+DTEND;VALUE=DATE:20210422
+SUMMARY:NACIONAL | Libertadores | Qrup F | ✈️ | Argentinos Juniors
+DESCRIPTION:Başlanğıc: 00:15 (Europe/Madrid) · Copa Libertadores\nStadi
+ on: Estadio Diego Armando Maradona\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20210429-nacional-atletico-nacional@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20210428T220000Z
+DTEND:20210428T234500Z
+SUMMARY:Nacional 4-4 Atlético Nacional
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Gran Parque Central\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20210429-nacional-atletico-nacional-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20210429
+DTEND;VALUE=DATE:20210430
+SUMMARY:NACIONAL | Libertadores | Qrup F | 🏟️ | Atlético Nacional
+DESCRIPTION:Başlanğıc: 00:00 (Europe/Madrid) · Copa Libertadores\nStadi
+ on: Estadio Gran Parque Central\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20210506-universidad-catolica-nacional-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20210506
+DTEND;VALUE=DATE:20210507
+SUMMARY:NACIONAL | Libertadores | Qrup F | ✈️ | Universidad Católica
+DESCRIPTION:Başlanğıc: 04:00 (Europe/Madrid) · Copa Libertadores\nStadi
+ on: Estadio San Carlos de Apoquindo\, Santiago
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20210506-universidad-catolica-nacional@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20210506T020000Z
+DTEND:20210506T034500Z
+SUMMARY:Universidad Católica 3-1 Nacional
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio San Carlos de Apoquindo\, Santiago
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20210513-atletico-nacional-nacional-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20210513
+DTEND;VALUE=DATE:20210514
+SUMMARY:NACIONAL | Libertadores | Qrup F | ✈️ | Atlético Nacional
+DESCRIPTION:Başlanğıc: 05:00 (Europe/Madrid) · Copa Libertadores\nStadi
+ on: Estadio Hernán Ramírez Villegas\, Pereira
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20210513-atletico-nacional-nacional@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20210513T030000Z
+DTEND:20210513T044500Z
+SUMMARY:Atlético Nacional 0-0 Nacional
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Hernán Ramírez Villegas\, Pereira
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20210519-nacional-universidad-catolica@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20210518T221500Z
+DTEND:20210519T000000Z
+SUMMARY:Nacional 1-0 Universidad Católica
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Gran Parque Central\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20210519-nacional-universidad-catolica-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20210519
+DTEND;VALUE=DATE:20210520
+SUMMARY:NACIONAL | Libertadores | Qrup F | 🏟️ | Universidad Católica
+DESCRIPTION:Başlanğıc: 00:15 (Europe/Madrid) · Copa Libertadores\nStadi
+ on: Estadio Gran Parque Central\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20210527-nacional-argentinos-juniors-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20210527
+DTEND;VALUE=DATE:20210528
+SUMMARY:NACIONAL | Libertadores | Qrup F | 🏟️ | Argentinos Juniors
+DESCRIPTION:Başlanğıc: 04:00 (Europe/Madrid) · Copa Libertadores\nStadi
+ on: Estadio Gran Parque Central\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20210527-nacional-argentinos-juniors@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20210527T020000Z
+DTEND:20210527T034500Z
+SUMMARY:Nacional 2-0 Argentinos Juniors
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Gran Parque Central\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20210716-nacional-penarol-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20210716
+DTEND;VALUE=DATE:20210717
+SUMMARY:NACIONAL | Sudamericana | 1/8 final | 🏟️ | Peñarol
+DESCRIPTION:Başlanğıc: 02:30 (Europe/Madrid) · Copa Sudamericana\nStadi
+ on: Estadio Gran Parque Central\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20210716-nacional-penarol@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20210716T003000Z
+DTEND:20210716T021500Z
+SUMMARY:Nacional 1-2 Peñarol
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Gran Parque Central\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20210723-penarol-nacional-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20210723
+DTEND;VALUE=DATE:20210724
+SUMMARY:NACIONAL | Sudamericana | 1/8 final | ✈️ | Peñarol
+DESCRIPTION:Başlanğıc: 02:30 (Europe/Madrid) · Copa Sudamericana\nStadi
+ on: Estadio Campeón del Siglo\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20210723-penarol-nacional@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20210723T003000Z
+DTEND:20210723T021500Z
+SUMMARY:Peñarol 0-1 Nacional
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Campeón del Siglo\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
 UID:tacadaliga-20210725-nacional-estoril-dia@sportcal
 DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20210725
@@ -872,6 +3586,223 @@ DTEND:20210725T184500Z
 SUMMARY:Nacional 1-2 Estoril
 DESCRIPTION:Taça da Liga
 LOCATION:Estádio da Madeira\, Funchal
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20220310-nacional-guairena-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20220310
+DTEND;VALUE=DATE:20220311
+SUMMARY:NACIONAL | Sudamericana | First stage | 🏟️ | Guaireña
+DESCRIPTION:Başlanğıc: 23:15 (Europe/Madrid) · Copa Sudamericana\nStadi
+ on: Estadio Defensores del Chaco\, Asunción
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20220310-nacional-guairena@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20220310T221500Z
+DTEND:20220311T000000Z
+SUMMARY:Nacional 0-1 Guaireña
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Defensores del Chaco\, Asunción
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20220317-guairena-nacional-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20220317
+DTEND;VALUE=DATE:20220318
+SUMMARY:NACIONAL | Sudamericana | First stage | ✈️ | Guaireña
+DESCRIPTION:Başlanğıc: 23:15 (Europe/Madrid) · Copa Sudamericana\nStadi
+ on: Estadio Defensores del Chaco\, Asunción
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20220317-guairena-nacional@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20220317T221500Z
+DTEND:20220318T000000Z
+SUMMARY:Guaireña 0-0 Nacional
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Defensores del Chaco\, Asunción
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20220407-red-bull-bragantino-nacional@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20220406T220000Z
+DTEND:20220406T234500Z
+SUMMARY:Red Bull Bragantino 2-0 Nacional
+DESCRIPTION:Copa Libertadores
+LOCATION:Estádio Nabi Abi Chedid\, Bragança Paulista
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20220407-red-bull-bragantino-nacional-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20220407
+DTEND;VALUE=DATE:20220408
+SUMMARY:NACIONAL | Libertadores | Qrup C | ✈️ | Red Bull Bragantino
+DESCRIPTION:Başlanğıc: 00:00 (Europe/Madrid) · Copa Libertadores\nStadi
+ on: Estádio Nabi Abi Chedid\, Bragança Paulista
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20220414-nacional-estudiantes-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20220414
+DTEND;VALUE=DATE:20220415
+SUMMARY:NACIONAL | Libertadores | Qrup C | 🏟️ | Estudiantes
+DESCRIPTION:Başlanğıc: 02:00 (Europe/Madrid) · Copa Libertadores\nStadi
+ on: Estadio Gran Parque Central\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20220414-nacional-estudiantes@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20220414T000000Z
+DTEND:20220414T014500Z
+SUMMARY:Nacional 0-0 Estudiantes
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Gran Parque Central\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20220427-velez-sarsfield-nacional@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20220426T221500Z
+DTEND:20220427T000000Z
+SUMMARY:Vélez Sarsfield 1-2 Nacional
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio José Amalfitani\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20220427-velez-sarsfield-nacional-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20220427
+DTEND;VALUE=DATE:20220428
+SUMMARY:NACIONAL | Libertadores | Qrup C | ✈️ | Vélez Sarsfield
+DESCRIPTION:Başlanğıc: 00:15 (Europe/Madrid) · Copa Libertadores\nStadi
+ on: Estadio José Amalfitani\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20220504-estudiantes-nacional-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20220504
+DTEND;VALUE=DATE:20220505
+SUMMARY:NACIONAL | Libertadores | Qrup C | ✈️ | Estudiantes
+DESCRIPTION:Başlanğıc: 02:30 (Europe/Madrid) · Copa Libertadores\nStadi
+ on: Estadio Jorge Luis Hirschi\, La Plata
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20220504-estudiantes-nacional@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20220504T003000Z
+DTEND:20220504T021500Z
+SUMMARY:Estudiantes 1-0 Nacional
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Jorge Luis Hirschi\, La Plata
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20220519-nacional-velez-sarsfield@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20220518T220000Z
+DTEND:20220518T234500Z
+SUMMARY:Nacional 2-3 Vélez Sarsfield
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Gran Parque Central\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20220519-nacional-velez-sarsfield-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20220519
+DTEND;VALUE=DATE:20220520
+SUMMARY:NACIONAL | Libertadores | Qrup C | 🏟️ | Vélez Sarsfield
+DESCRIPTION:Başlanğıc: 00:00 (Europe/Madrid) · Copa Libertadores\nStadi
+ on: Estadio Gran Parque Central\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20220525-nacional-red-bull-bragantino@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20220524T221500Z
+DTEND:20220525T000000Z
+SUMMARY:Nacional 3-0 Red Bull Bragantino
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Gran Parque Central\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20220525-nacional-red-bull-bragantino-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20220525
+DTEND;VALUE=DATE:20220526
+SUMMARY:NACIONAL | Libertadores | Qrup C | 🏟️ | Red Bull Bragantino
+DESCRIPTION:Başlanğıc: 00:15 (Europe/Madrid) · Copa Libertadores\nStadi
+ on: Estadio Gran Parque Central\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20220629-nacional-union@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20220628T221500Z
+DTEND:20220629T000000Z
+SUMMARY:Nacional 2-0 Unión
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Gran Parque Central\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20220629-nacional-union-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20220629
+DTEND;VALUE=DATE:20220630
+SUMMARY:NACIONAL | Sudamericana | 1/8 final | 🏟️ | Unión
+DESCRIPTION:Başlanğıc: 00:15 (Europe/Madrid) · Copa Sudamericana\nStadi
+ on: Estadio Gran Parque Central\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20220706-union-nacional@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20220705T221500Z
+DTEND:20220706T000000Z
+SUMMARY:Unión 1-2 Nacional
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio 15 de Abril\, Santa Fe
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20220706-union-nacional-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20220706
+DTEND;VALUE=DATE:20220707
+SUMMARY:NACIONAL | Sudamericana | 1/8 final | ✈️ | Unión
+DESCRIPTION:Başlanğıc: 00:15 (Europe/Madrid) · Copa Sudamericana\nStadi
+ on: Estadio 15 de Abril\, Santa Fe
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20220803-nacional-atletico-goianiense@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20220802T221500Z
+DTEND:20220803T000000Z
+SUMMARY:Nacional 0-1 Atlético Goianiense
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Gran Parque Central\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20220803-nacional-atletico-goianiense-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20220803
+DTEND;VALUE=DATE:20220804
+SUMMARY:NACIONAL | Sudamericana | 1/4 final | 🏟️ | Atlético Goianiens
+ e
+DESCRIPTION:Başlanğıc: 00:15 (Europe/Madrid) · Copa Sudamericana\nStadi
+ on: Estadio Gran Parque Central\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20220810-atletico-goianiense-nacional@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20220809T221500Z
+DTEND:20220810T000000Z
+SUMMARY:Atlético Goianiense 3-0 Nacional
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estádio Serra Dourada\, Goiânia
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20220810-atletico-goianiense-nacional-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20220810
+DTEND;VALUE=DATE:20220811
+SUMMARY:NACIONAL | Sudamericana | 1/4 final | ✈️ | Atlético Goianiense
+DESCRIPTION:Başlanğıc: 00:15 (Europe/Madrid) · Copa Sudamericana\nStadi
+ on: Estádio Serra Dourada\, Goiânia
 END:VEVENT
 BEGIN:VEVENT
 UID:tacadaliga-20221119-nacional-portimonense-dia@sportcal
@@ -931,6 +3862,187 @@ DESCRIPTION:Taça da Liga
 LOCATION:Estádio Municipal José dos Santos Pinto\, Covilhã
 END:VEVENT
 BEGIN:VEVENT
+UID:libertadores-20230208-sport-huancayo-nacional-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20230208
+DTEND;VALUE=DATE:20230209
+SUMMARY:NACIONAL | Libertadores | First stage | ✈️ | Sport Huancayo
+DESCRIPTION:Başlanğıc: 01:00 (Europe/Madrid) · Copa Libertadores\nStadi
+ on: Estadio Huancayo\, Huancayo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20230208-sport-huancayo-nacional@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20230208T000000Z
+DTEND:20230208T014500Z
+SUMMARY:Sport Huancayo 2-1 Nacional
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Huancayo\, Huancayo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20230215-nacional-sport-huancayo-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20230215
+DTEND;VALUE=DATE:20230216
+SUMMARY:NACIONAL | Libertadores | First stage | 🏟️ | Sport Huancayo
+DESCRIPTION:Başlanğıc: 01:00 (Europe/Madrid) · Copa Libertadores\nStadi
+ on: Estadio Defensores del Chaco\, Asunción
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20230215-nacional-sport-huancayo@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20230215T000000Z
+DTEND:20230215T014500Z
+SUMMARY:Nacional 3-1 Sport Huancayo
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Defensores del Chaco\, Asunción
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20230221-nacional-sporting-cristal-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20230221
+DTEND;VALUE=DATE:20230222
+SUMMARY:NACIONAL | Libertadores | Second stage | 🏟️ | Sporting Cristal
+DESCRIPTION:Başlanğıc: 23:00 (Europe/Madrid) · Copa Libertadores\nStadi
+ on: Estadio Defensores del Chaco\, Asunción
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20230221-nacional-sporting-cristal@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20230221T220000Z
+DTEND:20230221T234500Z
+SUMMARY:Nacional 2-0 Sporting Cristal
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Defensores del Chaco\, Asunción
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20230301-sporting-cristal-nacional-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20230301
+DTEND;VALUE=DATE:20230302
+SUMMARY:NACIONAL | Libertadores | Second stage | ✈️ | Sporting Cristal
+DESCRIPTION:Başlanğıc: 01:00 (Europe/Madrid) · Copa Libertadores\nStadi
+ on: Estadio Nacional\, Lima
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20230301-sporting-cristal-nacional@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20230301T000000Z
+DTEND:20230301T014500Z
+SUMMARY:Sporting Cristal 5-1 Nacional
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Nacional\, Lima
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20230405-metropolitanos-nacional-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20230405
+DTEND;VALUE=DATE:20230406
+SUMMARY:NACIONAL | Libertadores | Qrup B | ✈️ | Metropolitanos
+DESCRIPTION:Başlanğıc: 04:00 (Europe/Madrid) · Copa Libertadores\nStadi
+ on: Estadio Olímpico de la UCV\, Caracas
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20230405-metropolitanos-nacional@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20230405T020000Z
+DTEND:20230405T034500Z
+SUMMARY:Metropolitanos 1-2 Nacional
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Olímpico de la UCV\, Caracas
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20230420-nacional-independiente-medellin@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20230419T220000Z
+DTEND:20230419T234500Z
+SUMMARY:Nacional 2-1 Independiente Medellín
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Gran Parque Central\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20230420-nacional-independiente-medellin-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20230420
+DTEND;VALUE=DATE:20230421
+SUMMARY:NACIONAL | Libertadores | Qrup B | 🏟️ | Independiente Medellí
+ n
+DESCRIPTION:Başlanğıc: 00:00 (Europe/Madrid) · Copa Libertadores\nStadi
+ on: Estadio Gran Parque Central\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20230504-internacional-nacional@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20230503T220000Z
+DTEND:20230503T234500Z
+SUMMARY:Internacional 2-2 Nacional
+DESCRIPTION:Copa Libertadores
+LOCATION:Estádio Beira-Rio\, Porto Alegre
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20230504-internacional-nacional-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20230504
+DTEND;VALUE=DATE:20230505
+SUMMARY:NACIONAL | Libertadores | Qrup B | ✈️ | Internacional
+DESCRIPTION:Başlanğıc: 00:00 (Europe/Madrid) · Copa Libertadores\nStadi
+ on: Estádio Beira-Rio\, Porto Alegre
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20230524-independiente-medellin-nacional-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20230524
+DTEND;VALUE=DATE:20230525
+SUMMARY:NACIONAL | Libertadores | Qrup B | ✈️ | Independiente Medellín
+DESCRIPTION:Başlanğıc: 02:00 (Europe/Madrid) · Copa Libertadores\nStadi
+ on: Estadio Atanasio Girardot\, Medellín
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20230524-independiente-medellin-nacional@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20230524T000000Z
+DTEND:20230524T014500Z
+SUMMARY:Independiente Medellín 2-1 Nacional
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Atanasio Girardot\, Medellín
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20230608-nacional-internacional@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20230607T220000Z
+DTEND:20230607T234500Z
+SUMMARY:Nacional 1-1 Internacional
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Gran Parque Central\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20230608-nacional-internacional-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20230608
+DTEND;VALUE=DATE:20230609
+SUMMARY:NACIONAL | Libertadores | Qrup B | 🏟️ | Internacional
+DESCRIPTION:Başlanğıc: 00:00 (Europe/Madrid) · Copa Libertadores\nStadi
+ on: Estadio Gran Parque Central\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20230629-nacional-metropolitanos@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20230628T220000Z
+DTEND:20230628T234500Z
+SUMMARY:Nacional 1-0 Metropolitanos
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Gran Parque Central\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20230629-nacional-metropolitanos-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20230629
+DTEND;VALUE=DATE:20230630
+SUMMARY:NACIONAL | Libertadores | Qrup B | 🏟️ | Metropolitanos
+DESCRIPTION:Başlanğıc: 00:00 (Europe/Madrid) · Copa Libertadores\nStadi
+ on: Estadio Gran Parque Central\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
 UID:tacadaliga-20230722-nacional-penafiel-dia@sportcal
 DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20230722
@@ -967,6 +4079,42 @@ DTEND:20230730T114500Z
 SUMMARY:União de Leiria 3-3 Nacional
 DESCRIPTION:Taça da Liga\nNacional won 5–4 on penalties.
 LOCATION:Estádio Municipal de Leiria\, Leiria
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20230803-nacional-boca-juniors-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20230803
+DTEND;VALUE=DATE:20230804
+SUMMARY:NACIONAL | Libertadores | 1/8 final | 🏟️ | Boca Juniors
+DESCRIPTION:Başlanğıc: 02:00 (Europe/Madrid) · Copa Libertadores\nStadi
+ on: Estadio Gran Parque Central\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20230803-nacional-boca-juniors@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20230803T000000Z
+DTEND:20230803T014500Z
+SUMMARY:Nacional 0-0 Boca Juniors
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Gran Parque Central\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20230810-boca-juniors-nacional-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20230810
+DTEND;VALUE=DATE:20230811
+SUMMARY:NACIONAL | Libertadores | 1/8 final | ✈️ | Boca Juniors
+DESCRIPTION:Başlanğıc: 02:00 (Europe/Madrid) · Copa Libertadores\nStadi
+ on: Estadio Alberto J. Armando\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20230810-boca-juniors-nacional@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20230810T000000Z
+DTEND:20230810T014500Z
+SUMMARY:Boca Juniors 2-2 Nacional
+DESCRIPTION:Copa Libertadores\nBoca Juniors won 4–2 on penalties.
+LOCATION:Estadio Alberto J. Armando\, Buenos Aires
 END:VEVENT
 BEGIN:VEVENT
 UID:tacadaliga-20230928-casa-pia-nacional-dia@sportcal
@@ -1007,6 +4155,442 @@ DESCRIPTION:Taça da Liga
 LOCATION:Estádio da Madeira\, Funchal
 END:VEVENT
 BEGIN:VEVENT
+UID:libertadores-20240209-aucas-nacional-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20240209
+DTEND;VALUE=DATE:20240210
+SUMMARY:NACIONAL | Libertadores | First stage | ✈️ | Aucas
+DESCRIPTION:Başlanğıc: 01:30 (Europe/Madrid) · Copa Libertadores\nStadi
+ on: Estadio Gonzalo Pozo Ripalda\, Quito
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20240209-aucas-nacional@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20240209T003000Z
+DTEND:20240209T021500Z
+SUMMARY:Aucas 1-0 Nacional
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Gonzalo Pozo Ripalda\, Quito
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20240216-nacional-aucas-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20240216
+DTEND;VALUE=DATE:20240217
+SUMMARY:NACIONAL | Libertadores | First stage | 🏟️ | Aucas
+DESCRIPTION:Başlanğıc: 01:30 (Europe/Madrid) · Copa Libertadores\nStadi
+ on: Estadio Defensores del Chaco\, Asunción
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20240216-nacional-aucas@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20240216T003000Z
+DTEND:20240216T021500Z
+SUMMARY:Nacional 3-0 Aucas
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Defensores del Chaco\, Asunción
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20240221-academia-puerto-cabello-nacional-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20240221
+DTEND;VALUE=DATE:20240222
+SUMMARY:NACIONAL | Libertadores | Second stage | ✈️ | Academia Puerto C
+ abello
+DESCRIPTION:Başlanğıc: 23:00 (Europe/Madrid) · Copa Libertadores\nStadi
+ on: Estadio Misael Delgado\, Valencia
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20240221-academia-puerto-cabello-nacional@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20240221T220000Z
+DTEND:20240221T234500Z
+SUMMARY:Academia Puerto Cabello 0-2 Nacional
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Misael Delgado\, Valencia
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20240222-nacional-atletico-nacional-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20240222
+DTEND;VALUE=DATE:20240223
+SUMMARY:NACIONAL | Libertadores | Second stage | 🏟️ | Atlético Nacion
+ al
+DESCRIPTION:Başlanğıc: 01:30 (Europe/Madrid) · Copa Libertadores\nStadi
+ on: Estadio Defensores del Chaco\, Asunción
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20240222-nacional-atletico-nacional@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20240222T003000Z
+DTEND:20240222T021500Z
+SUMMARY:Nacional 1-0 Atlético Nacional
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Defensores del Chaco\, Asunción
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20240228-nacional-academia-puerto-cabello-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20240228
+DTEND;VALUE=DATE:20240229
+SUMMARY:NACIONAL | Libertadores | Second stage | 🏟️ | Academia Puerto 
+ Cabello
+DESCRIPTION:Başlanğıc: 23:00 (Europe/Madrid) · Copa Libertadores\nStadi
+ on: Estadio Gran Parque Central\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20240228-nacional-academia-puerto-cabello@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20240228T220000Z
+DTEND:20240228T234500Z
+SUMMARY:Nacional 2-0 Academia Puerto Cabello
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Gran Parque Central\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20240229-atletico-nacional-nacional-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20240229
+DTEND;VALUE=DATE:20240301
+SUMMARY:NACIONAL | Libertadores | Second stage | ✈️ | Atlético Naciona
+ l
+DESCRIPTION:Başlanğıc: 01:30 (Europe/Madrid) · Copa Libertadores\nStadi
+ on: Estadio Atanasio Girardot\, Medellín
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20240229-atletico-nacional-nacional@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20240229T003000Z
+DTEND:20240229T021500Z
+SUMMARY:Atlético Nacional 0-3 Nacional
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Atanasio Girardot\, Medellín
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20240306-nacional-palestino-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20240306
+DTEND;VALUE=DATE:20240307
+SUMMARY:NACIONAL | Libertadores | Third stage | 🏟️ | Palestino
+DESCRIPTION:Başlanğıc: 01:30 (Europe/Madrid) · Copa Libertadores\nStadi
+ on: Estadio Defensores del Chaco\, Asunción
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20240306-nacional-palestino@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20240306T003000Z
+DTEND:20240306T021500Z
+SUMMARY:Nacional 0-2 Palestino
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Defensores del Chaco\, Asunción
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20240308-always-ready-nacional-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20240308
+DTEND;VALUE=DATE:20240309
+SUMMARY:NACIONAL | Libertadores | Third stage | ✈️ | Always Ready
+DESCRIPTION:Başlanğıc: 01:30 (Europe/Madrid) · Copa Libertadores\nStadi
+ on: Estadio Municipal de Villa Ingenio\, El Alto
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20240308-always-ready-nacional@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20240308T003000Z
+DTEND:20240308T021500Z
+SUMMARY:Always Ready 1-0 Nacional
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Municipal de Villa Ingenio\, El Alto
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20240313-palestino-nacional-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20240313
+DTEND;VALUE=DATE:20240314
+SUMMARY:NACIONAL | Libertadores | Third stage | ✈️ | Palestino
+DESCRIPTION:Başlanğıc: 01:30 (Europe/Madrid) · Copa Libertadores\nStadi
+ on: Estadio El Teniente\, Rancagua
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20240313-palestino-nacional@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20240313T003000Z
+DTEND:20240313T021500Z
+SUMMARY:Palestino 1-3 Nacional
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio El Teniente\, Rancagua
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20240315-nacional-always-ready-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20240315
+DTEND;VALUE=DATE:20240316
+SUMMARY:NACIONAL | Libertadores | Third stage | 🏟️ | Always Ready
+DESCRIPTION:Başlanğıc: 01:30 (Europe/Madrid) · Copa Libertadores\nStadi
+ on: Estadio Gran Parque Central\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20240315-nacional-always-ready@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20240315T003000Z
+DTEND:20240315T021500Z
+SUMMARY:Nacional 2-1 Always Ready
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Gran Parque Central\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20240403-nacional-argentinos-juniors@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20240402T220000Z
+DTEND:20240402T234500Z
+SUMMARY:Nacional 2-3 Argentinos Juniors
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Defensores del Chaco\, Asunción
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20240403-nacional-argentinos-juniors-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20240403
+DTEND;VALUE=DATE:20240404
+SUMMARY:NACIONAL | Sudamericana | Qrup F | 🏟️ | Argentinos Juniors
+DESCRIPTION:Başlanğıc: 00:00 (Europe/Madrid) · Copa Sudamericana\nStadi
+ on: Estadio Defensores del Chaco\, Asunción
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20240404-nacional-libertad@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20240403T220000Z
+DTEND:20240403T234500Z
+SUMMARY:Nacional 2-0 Libertad
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Gran Parque Central\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20240404-nacional-libertad-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20240404
+DTEND;VALUE=DATE:20240405
+SUMMARY:NACIONAL | Libertadores | Qrup H | 🏟️ | Libertad 🇵🇾
+DESCRIPTION:Başlanğıc: 00:00 (Europe/Madrid) · Copa Libertadores\nStadi
+ on: Estadio Gran Parque Central\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20240410-corinthians-nacional@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20240409T220000Z
+DTEND:20240409T234500Z
+SUMMARY:Corinthians 4-0 Nacional
+DESCRIPTION:Copa Sudamericana
+LOCATION:Neo Química Arena\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20240410-corinthians-nacional-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20240410
+DTEND;VALUE=DATE:20240411
+SUMMARY:NACIONAL | Sudamericana | Qrup F | ✈️ | Corinthians 🇧🇷
+DESCRIPTION:Başlanğıc: 00:00 (Europe/Madrid) · Copa Sudamericana\nStadi
+ on: Neo Química Arena\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20240412-river-plate-nacional-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20240412
+DTEND;VALUE=DATE:20240413
+SUMMARY:NACIONAL | Libertadores | Qrup H | ✈️ | River Plate
+DESCRIPTION:Başlanğıc: 02:00 (Europe/Madrid) · Copa Libertadores\nStadi
+ on: Estadio Monumental\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20240412-river-plate-nacional@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20240412T000000Z
+DTEND:20240412T014500Z
+SUMMARY:River Plate 2-0 Nacional
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Monumental\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20240425-nacional-deportivo-tachira@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20240424T220000Z
+DTEND:20240424T234500Z
+SUMMARY:Nacional 2-1 Deportivo Táchira
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Gran Parque Central\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20240425-nacional-deportivo-tachira-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20240425
+DTEND;VALUE=DATE:20240426
+SUMMARY:NACIONAL | Libertadores | Qrup H | 🏟️ | Deportivo Táchira
+DESCRIPTION:Başlanğıc: 00:00 (Europe/Madrid) · Copa Libertadores\nStadi
+ on: Estadio Gran Parque Central\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20240426-nacional-racing@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20240425T220000Z
+DTEND:20240425T234500Z
+SUMMARY:Nacional 2-2 Racing
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Defensores del Chaco\, Asunción
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20240426-nacional-racing-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20240426
+DTEND;VALUE=DATE:20240427
+SUMMARY:NACIONAL | Sudamericana | Qrup F | 🏟️ | Racing
+DESCRIPTION:Başlanğıc: 00:00 (Europe/Madrid) · Copa Sudamericana\nStadi
+ on: Estadio Defensores del Chaco\, Asunción
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20240508-nacional-corinthians@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20240507T220000Z
+DTEND:20240507T234500Z
+SUMMARY:Nacional 0-2 Corinthians
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Defensores del Chaco\, Asunción
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20240508-nacional-river-plate-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20240508
+DTEND;VALUE=DATE:20240509
+SUMMARY:NACIONAL | Libertadores | Qrup H | 🏟️ | River Plate
+DESCRIPTION:Başlanğıc: 02:00 (Europe/Madrid) · Copa Libertadores\nStadi
+ on: Estadio Gran Parque Central\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20240508-nacional-corinthians-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20240508
+DTEND;VALUE=DATE:20240509
+SUMMARY:NACIONAL | Sudamericana | Qrup F | 🏟️ | Corinthians 🇧🇷
+DESCRIPTION:Başlanğıc: 00:00 (Europe/Madrid) · Copa Sudamericana\nStadi
+ on: Estadio Defensores del Chaco\, Asunción
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20240508-nacional-river-plate@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20240508T000000Z
+DTEND:20240508T014500Z
+SUMMARY:Nacional 2-2 River Plate
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Gran Parque Central\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20240515-racing-nacional@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20240514T220000Z
+DTEND:20240514T234500Z
+SUMMARY:Racing 2-1 Nacional
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Centenario\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20240515-racing-nacional-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20240515
+DTEND;VALUE=DATE:20240516
+SUMMARY:NACIONAL | Sudamericana | Qrup F | ✈️ | Racing
+DESCRIPTION:Başlanğıc: 00:00 (Europe/Madrid) · Copa Sudamericana\nStadi
+ on: Estadio Centenario\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20240516-deportivo-tachira-nacional@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20240515T220000Z
+DTEND:20240515T234500Z
+SUMMARY:Deportivo Táchira 0-1 Nacional
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Polideportivo de Pueblo Nuevo\, San Cristóbal
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20240516-deportivo-tachira-nacional-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20240516
+DTEND;VALUE=DATE:20240517
+SUMMARY:NACIONAL | Libertadores | Qrup H | ✈️ | Deportivo Táchira
+DESCRIPTION:Başlanğıc: 00:00 (Europe/Madrid) · Copa Libertadores\nStadi
+ on: Estadio Polideportivo de Pueblo Nuevo\, San Cristóbal
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20240529-argentinos-juniors-nacional@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20240528T220000Z
+DTEND:20240528T234500Z
+SUMMARY:Argentinos Juniors 2-1 Nacional
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Diego Armando Maradona\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20240529-argentinos-juniors-nacional-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20240529
+DTEND;VALUE=DATE:20240530
+SUMMARY:NACIONAL | Sudamericana | Qrup F | ✈️ | Argentinos Juniors
+DESCRIPTION:Başlanğıc: 00:00 (Europe/Madrid) · Copa Sudamericana\nStadi
+ on: Estadio Diego Armando Maradona\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20240531-libertad-nacional-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20240531
+DTEND;VALUE=DATE:20240601
+SUMMARY:NACIONAL | Libertadores | Qrup H | ✈️ | Libertad 🇵🇾
+DESCRIPTION:Başlanğıc: 02:00 (Europe/Madrid) · Copa Libertadores\nStadi
+ on: Estadio La Huerta\, Asunción
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20240531-libertad-nacional@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20240531T000000Z
+DTEND:20240531T014500Z
+SUMMARY:Libertad 2-1 Nacional
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio La Huerta\, Asunción
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20240816-nacional-sao-paulo@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20240815T220000Z
+DTEND:20240815T234500Z
+SUMMARY:Nacional 0-0 São Paulo
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Gran Parque Central\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20240816-nacional-sao-paulo-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20240816
+DTEND;VALUE=DATE:20240817
+SUMMARY:NACIONAL | Libertadores | 1/8 final | 🏟️ | São Paulo
+DESCRIPTION:Başlanğıc: 00:00 (Europe/Madrid) · Copa Libertadores\nStadi
+ on: Estadio Gran Parque Central\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20240823-sao-paulo-nacional@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20240822T220000Z
+DTEND:20240822T234500Z
+SUMMARY:São Paulo 2-0 Nacional
+DESCRIPTION:Copa Libertadores
+LOCATION:Estádio do Morumbi\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20240823-sao-paulo-nacional-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20240823
+DTEND;VALUE=DATE:20240824
+SUMMARY:NACIONAL | Libertadores | 1/8 final | ✈️ | São Paulo
+DESCRIPTION:Başlanğıc: 00:00 (Europe/Madrid) · Copa Libertadores\nStadi
+ on: Estádio do Morumbi\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
 UID:tacadaliga-20241029-sporting-cp-nacional-dia@sportcal
 DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20241029
@@ -1024,5 +4608,311 @@ DTEND:20241029T220000Z
 SUMMARY:Sporting CP 3-1 Nacional
 DESCRIPTION:Taça da Liga
 LOCATION:Estádio de Alvalade\, Lisbon
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20250206-nacional-alianza-lima-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20250206
+DTEND;VALUE=DATE:20250207
+SUMMARY:NACIONAL | Libertadores | First stage | 🏟️ | Alianza Lima
+DESCRIPTION:Başlanğıc: 01:30 (Europe/Madrid) · Copa Libertadores\nStadi
+ on: Estadio Arsenio Erico\, Asunción
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20250206-nacional-alianza-lima@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20250206T003000Z
+DTEND:20250206T021500Z
+SUMMARY:Nacional 1-1 Alianza Lima
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Arsenio Erico\, Asunción
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20250213-alianza-lima-nacional-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20250213
+DTEND;VALUE=DATE:20250214
+SUMMARY:NACIONAL | Libertadores | First stage | ✈️ | Alianza Lima
+DESCRIPTION:Başlanğıc: 01:30 (Europe/Madrid) · Copa Libertadores\nStadi
+ on: Estadio Alejandro Villanueva\, Lima
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20250213-alianza-lima-nacional@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20250213T003000Z
+DTEND:20250213T021500Z
+SUMMARY:Alianza Lima 3-1 Nacional
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Alejandro Villanueva\, Lima
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20250403-atletico-nacional-nacional-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20250403
+DTEND;VALUE=DATE:20250404
+SUMMARY:NACIONAL | Libertadores | Qrup F | ✈️ | Atlético Nacional
+DESCRIPTION:Başlanğıc: 04:00 (Europe/Madrid) · Copa Libertadores\nStadi
+ on: Estadio Atanasio Girardot\, Medellín
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20250403-atletico-nacional-nacional@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20250403T020000Z
+DTEND:20250403T034500Z
+SUMMARY:Atlético Nacional 3-0 Nacional
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Atanasio Girardot\, Medellín
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20250410-nacional-bahia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20250409T220000Z
+DTEND:20250409T234500Z
+SUMMARY:Nacional 0-1 Bahia
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Gran Parque Central\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20250410-nacional-bahia-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20250410
+DTEND;VALUE=DATE:20250411
+SUMMARY:NACIONAL | Libertadores | Qrup F | 🏟️ | Bahia
+DESCRIPTION:Başlanğıc: 00:00 (Europe/Madrid) · Copa Libertadores\nStadi
+ on: Estadio Gran Parque Central\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20250423-internacional-nacional-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20250423
+DTEND;VALUE=DATE:20250424
+SUMMARY:NACIONAL | Libertadores | Qrup F | ✈️ | Internacional
+DESCRIPTION:Başlanğıc: 02:30 (Europe/Madrid) · Copa Libertadores\nStadi
+ on: Estádio Beira-Rio\, Porto Alegre
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20250423-internacional-nacional@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20250423T003000Z
+DTEND:20250423T021500Z
+SUMMARY:Internacional 3-3 Nacional
+DESCRIPTION:Copa Libertadores
+LOCATION:Estádio Beira-Rio\, Porto Alegre
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20250508-bahia-nacional@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20250507T220000Z
+DTEND:20250507T234500Z
+SUMMARY:Bahia 1-3 Nacional
+DESCRIPTION:Copa Libertadores
+LOCATION:Arena Fonte Nova\, Salvador
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20250508-bahia-nacional-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20250508
+DTEND;VALUE=DATE:20250509
+SUMMARY:NACIONAL | Libertadores | Qrup F | ✈️ | Bahia
+DESCRIPTION:Başlanğıc: 00:00 (Europe/Madrid) · Copa Libertadores\nStadi
+ on: Arena Fonte Nova\, Salvador
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20250516-nacional-internacional@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20250515T220000Z
+DTEND:20250515T234500Z
+SUMMARY:Nacional 0-2 Internacional
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Gran Parque Central\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20250516-nacional-internacional-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20250516
+DTEND;VALUE=DATE:20250517
+SUMMARY:NACIONAL | Libertadores | Qrup F | 🏟️ | Internacional
+DESCRIPTION:Başlanğıc: 00:00 (Europe/Madrid) · Copa Libertadores\nStadi
+ on: Estadio Gran Parque Central\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20250529-nacional-atletico-nacional@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20250528T220000Z
+DTEND:20250528T234500Z
+SUMMARY:Nacional 1-0 Atlético Nacional
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Gran Parque Central\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20250529-nacional-atletico-nacional-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20250529
+DTEND;VALUE=DATE:20250530
+SUMMARY:NACIONAL | Libertadores | Qrup F | 🏟️ | Atlético Nacional
+DESCRIPTION:Başlanğıc: 00:00 (Europe/Madrid) · Copa Libertadores\nStadi
+ on: Estadio Gran Parque Central\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20260305-nacional-recoleta-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20260305
+DTEND;VALUE=DATE:20260306
+SUMMARY:NACIONAL | Sudamericana | First stage | 🏟️ | Recoleta
+DESCRIPTION:Başlanğıc: 23:00 (Europe/Madrid) · Copa Sudamericana\nStadi
+ on: Estadio Defensores del Chaco\, Asunción
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20260305-nacional-recoleta@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20260305T220000Z
+DTEND:20260305T234500Z
+SUMMARY:Nacional 1-1 Recoleta
+DESCRIPTION:Copa Sudamericana\nRecoleta won 5–4 on penalties.
+LOCATION:Estadio Defensores del Chaco\, Asunción
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20260409-coquimbo-unido-nacional@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20260408T220000Z
+DTEND:20260408T234500Z
+SUMMARY:Coquimbo Unido 1-1 Nacional
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Municipal Francisco Sánchez Rumoroso\, Coquimbo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20260409-coquimbo-unido-nacional-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20260409
+DTEND;VALUE=DATE:20260410
+SUMMARY:NACIONAL | Libertadores | Qrup B | ✈️ | Coquimbo Unido
+DESCRIPTION:Başlanğıc: 00:00 (Europe/Madrid) · Copa Libertadores\nStadi
+ on: Estadio Municipal Francisco Sánchez Rumoroso\, Coquimbo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20260415-nacional-deportes-tolima@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20260414T220000Z
+DTEND:20260414T234500Z
+SUMMARY:Nacional 3-1 Deportes Tolima
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Gran Parque Central\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20260415-nacional-deportes-tolima-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20260415
+DTEND;VALUE=DATE:20260416
+SUMMARY:NACIONAL | Libertadores | Qrup B | 🏟️ | Deportes Tolima
+DESCRIPTION:Başlanğıc: 00:00 (Europe/Madrid) · Copa Libertadores\nStadi
+ on: Estadio Gran Parque Central\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20260430-universitario-nacional-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20260430
+DTEND;VALUE=DATE:20260501
+SUMMARY:NACIONAL | Libertadores | Qrup B | ✈️ | Universitario 🇵🇪
+DESCRIPTION:Başlanğıc: 04:00 (Europe/Madrid) · Copa Libertadores\nStadi
+ on: Estadio Monumental\, Lima
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20260430-universitario-nacional@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20260430T020000Z
+DTEND:20260430T034500Z
+SUMMARY:Universitario 4-2 Nacional
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Monumental\, Lima
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20260507-deportes-tolima-nacional-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20260507
+DTEND;VALUE=DATE:20260508
+SUMMARY:NACIONAL | Libertadores | Qrup B | ✈️ | Deportes Tolima
+DESCRIPTION:Başlanğıc: 04:00 (Europe/Madrid) · Copa Libertadores\nStadi
+ on: Estadio Manuel Murillo Toro\, Ibagué
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20260507-deportes-tolima-nacional@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20260507T020000Z
+DTEND:20260507T034500Z
+SUMMARY:Deportes Tolima 3-0 Nacional
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Manuel Murillo Toro\, Ibagué
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20260521-nacional-universitario@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20260520T220000Z
+DTEND:20260520T234500Z
+SUMMARY:Nacional 0-0 Universitario
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Gran Parque Central\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20260521-nacional-universitario-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20260521
+DTEND;VALUE=DATE:20260522
+SUMMARY:NACIONAL | Libertadores | Qrup B | 🏟️ | Universitario 🇵🇪
+DESCRIPTION:Başlanğıc: 00:00 (Europe/Madrid) · Copa Libertadores\nStadi
+ on: Estadio Gran Parque Central\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20260527-nacional-coquimbo-unido-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20260527
+DTEND;VALUE=DATE:20260528
+SUMMARY:NACIONAL | Libertadores | Qrup B | 🏟️ | Coquimbo Unido
+DESCRIPTION:Başlanğıc: 02:30 (Europe/Madrid) · Copa Libertadores\nStadi
+ on: Estadio Gran Parque Central\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20260527-nacional-coquimbo-unido@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20260527T003000Z
+DTEND:20260527T021500Z
+SUMMARY:Nacional 1-0 Coquimbo Unido
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Gran Parque Central\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20260722-nacional-tigre@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20260721T220000Z
+DTEND:20260721T234500Z
+SUMMARY:Nacional 0-3 Tigre
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Gran Parque Central\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20260722-nacional-tigre-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20260722
+DTEND;VALUE=DATE:20260723
+SUMMARY:NACIONAL | Sudamericana | Pley-off mərhələsi | 🏟️ | Tigre
+DESCRIPTION:Başlanğıc: 00:00 (Europe/Madrid) · Copa Sudamericana\nStadi
+ on: Estadio Gran Parque Central\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20260729-tigre-nacional@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20260728T220000Z
+DTEND:20260728T234500Z
+SUMMARY:Tigre 1-2 Nacional
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio José Dellagiovanna\, Victoria
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20260729-tigre-nacional-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20260729
+DTEND;VALUE=DATE:20260730
+SUMMARY:NACIONAL | Sudamericana | Pley-off mərhələsi | ✈️ | Tigre
+DESCRIPTION:Başlanğıc: 00:00 (Europe/Madrid) · Copa Sudamericana\nStadi
+ on: Estadio José Dellagiovanna\, Victoria
 END:VEVENT
 END:VCALENDAR

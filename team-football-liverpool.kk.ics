@@ -6,9 +6,11 @@ METHOD:PUBLISH
 X-WR-CALNAME:Liverpool · Totes les competicions
 X-WR-CALDESC:Totes les competicions: Champions\, Club World Cup\, Community
   Shield\, Cup Winners' Cup\, Europa League\, FA Cup\, Fairs Cup\, Intercon
- tinental Cup\, League Cup\, Premier League\, UEFA Super Cup.
+ tinental Cup\, League Cup\, Libertadores\, Premier League\, Sudamericana\,
+  UEFA Super Cup.
 X-SPORTCAL-COMBINED:champions,clubworldcup,communityshield,cupwinnerscup,eu
- ropa,facup,fairscup,intercontinental,leaguecup,premier,uefasupercup
+ ropa,facup,fairscup,intercontinental,leaguecup,libertadores,premier,sudame
+ ricana,uefasupercup
 BEGIN:VEVENT
 UID:champions-19640817-kr-liverpool-dia@sportcal
 DTSTAMP:20261217T075950Z
@@ -6279,6 +6281,24 @@ LOCATION:Anfield\, Liverpool
 X-SPORTCAL-ROUND:2010-11
 END:VEVENT
 BEGIN:VEVENT
+UID:libertadores-20110127-liverpool-gremio-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20110127
+DTEND;VALUE=DATE:20110128
+SUMMARY:LIVERPOOL | Libertadores | First stage | 🏟️ | Grêmio
+DESCRIPTION:Басталуы: 01:00 (Europe/Madrid) · Copa Libertadores\n
+ Стадион: Estadio Centenario\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20110127-liverpool-gremio@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20110127T000000Z
+DTEND:20110127T014500Z
+SUMMARY:Liverpool 2-2 Grêmio
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Centenario\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
 UID:premier-hist-20110202-liverpool-stoke-city-dia@sportcal
 DTSTAMP:20261217T084956Z
 DTSTART;VALUE=DATE:20110202
@@ -6298,6 +6318,24 @@ DESCRIPTION:Нәтиже: 2 – 0 · Стадион: Anfield · Премь
  ер-лига
 LOCATION:Anfield\, Liverpool
 X-SPORTCAL-ROUND:2010-11
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20110203-gremio-liverpool-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20110203
+DTEND;VALUE=DATE:20110204
+SUMMARY:LIVERPOOL | Libertadores | First stage | ✈️ | Grêmio
+DESCRIPTION:Басталуы: 01:00 (Europe/Madrid) · Copa Libertadores\n
+ Стадион: Estádio Olímpico Monumental\, Porto Alegre
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20110203-gremio-liverpool@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20110203T000000Z
+DTEND:20110203T014500Z
+SUMMARY:Grêmio 3-1 Liverpool
+DESCRIPTION:Copa Libertadores
+LOCATION:Estádio Olímpico Monumental\, Porto Alegre
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20110206-chelsea-liverpool-dia@sportcal
@@ -7693,6 +7731,44 @@ LOCATION:Liberty Stadium\, Swansea
 X-SPORTCAL-ROUND:2011-12
 END:VEVENT
 BEGIN:VEVENT
+UID:sudamericana-20120726-liverpool-universitario-de-sucre@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20120725T221500Z
+DTEND:20120726T000000Z
+SUMMARY:Liverpool 3-0 Universitario de Sucre
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Luis Franzini\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20120726-liverpool-universitario-de-sucre-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20120726
+DTEND;VALUE=DATE:20120727
+SUMMARY:LIVERPOOL | Sudamericana | First stage | 🏟️ | Universitario de
+  Sucre
+DESCRIPTION:Басталуы: 00:15 (Europe/Madrid) · Copa Sudamericana\n
+ Стадион: Estadio Luis Franzini\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20120817-universitario-de-sucre-liverpool@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20120816T220000Z
+DTEND:20120816T234500Z
+SUMMARY:Universitario de Sucre 1-2 Liverpool
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Olímpico Patria\, Sucre
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20120817-universitario-de-sucre-liverpool-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20120817
+DTEND;VALUE=DATE:20120818
+SUMMARY:LIVERPOOL | Sudamericana | First stage | ✈️ | Universitario de 
+ Sucre
+DESCRIPTION:Басталуы: 00:00 (Europe/Madrid) · Copa Sudamericana\n
+ Стадион: Estadio Olímpico Patria\, Sucre
+END:VEVENT
+BEGIN:VEVENT
 UID:premier-hist-20120818-west-bromwich-albion-liverpool-dia@sportcal
 DTSTAMP:20261217T084956Z
 DTSTART;VALUE=DATE:20120818
@@ -7733,6 +7809,24 @@ DESCRIPTION:Нәтиже: 2 – 2 · Стадион: Anfield · Премь
  ер-лига
 LOCATION:Anfield\, Liverpool
 X-SPORTCAL-ROUND:2012-13
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20120829-envigado-liverpool-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20120829
+DTEND;VALUE=DATE:20120830
+SUMMARY:LIVERPOOL | Sudamericana | Second stage | ✈️ | Envigado
+DESCRIPTION:Басталуы: 02:45 (Europe/Madrid) · Copa Sudamericana\n
+ Стадион: Estadio Polideportivo Sur\, Envigado
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20120829-envigado-liverpool@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20120829T004500Z
+DTEND:20120829T023000Z
+SUMMARY:Envigado 1-1 Liverpool
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Polideportivo Sur\, Envigado
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20120902-liverpool-arsenal-dia@sportcal
@@ -7795,6 +7889,24 @@ DESCRIPTION:УЕФА Еуропа лигасы
 LOCATION:Stade de Suisse\, Bern
 END:VEVENT
 BEGIN:VEVENT
+UID:sudamericana-20120921-liverpool-envigado@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20120920T231500Z
+DTEND:20120921T010000Z
+SUMMARY:Liverpool 1-0 Envigado
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Luis Franzini\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20120921-liverpool-envigado-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20120921
+DTEND;VALUE=DATE:20120922
+SUMMARY:LIVERPOOL | Sudamericana | Second stage | 🏟️ | Envigado
+DESCRIPTION:Басталуы: 01:15 (Europe/Madrid) · Copa Sudamericana\n
+ Стадион: Estadio Luis Franzini\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
 UID:premier-hist-20120923-liverpool-manchester-united-dia@sportcal
 DTSTAMP:20261217T084956Z
 DTSTART;VALUE=DATE:20120923
@@ -7824,6 +7936,24 @@ SUMMARY:LIVERPOOL | Лига кубогы | Үшінші кезең | ✈
  ️ | West Bromwich Albion 🇬🇧
 DESCRIPTION:Басталуы: 21:00 (Europe/Madrid) · Лига кубог
  ы\nСтадион: The Hawthorns\, West Bromwich
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20120926-independiente-liverpool-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20120926
+DTEND;VALUE=DATE:20120927
+SUMMARY:LIVERPOOL | Sudamericana | 1/8 финал | ✈️ | Independiente
+DESCRIPTION:Басталуы: 02:30 (Europe/Madrid) · Copa Sudamericana\n
+ Стадион: Estadio Libertadores de América\, Avellaneda
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20120926-independiente-liverpool@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20120926T003000Z
+DTEND:20120926T021500Z
+SUMMARY:Independiente 2-1 Liverpool
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Libertadores de América\, Avellaneda
 END:VEVENT
 BEGIN:VEVENT
 UID:leaguecup-20120926-west-bromwich-albion-liverpool@sportcal
@@ -7933,6 +8063,24 @@ DTEND:20121025T205000Z
 SUMMARY:Liverpool 1-0 Anzhi Makhachkala
 DESCRIPTION:УЕФА Еуропа лигасы
 LOCATION:Anfield\, Liverpool
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20121026-liverpool-independiente@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20121025T221500Z
+DTEND:20121026T000000Z
+SUMMARY:Liverpool 1-2 Independiente
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Centenario\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20121026-liverpool-independiente-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20121026
+DTEND;VALUE=DATE:20121027
+SUMMARY:LIVERPOOL | Sudamericana | 1/8 финал | 🏟️ | Independiente
+DESCRIPTION:Басталуы: 00:15 (Europe/Madrid) · Copa Sudamericana\n
+ Стадион: Estadio Centenario\, Montevideo
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20121028-everton-liverpool-dia@sportcal
@@ -12873,6 +13021,24 @@ LOCATION:Anfield\, Liverpool
 X-SPORTCAL-ROUND:2016-17
 END:VEVENT
 BEGIN:VEVENT
+UID:sudamericana-20170406-fluminense-liverpool-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20170406
+DTEND;VALUE=DATE:20170407
+SUMMARY:LIVERPOOL | Sudamericana | Elimination phase | ✈️ | Fluminense
+DESCRIPTION:Басталуы: 02:45 (Europe/Madrid) · Copa Sudamericana\n
+ Стадион: Estádio do Maracanã\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20170406-fluminense-liverpool@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20170406T004500Z
+DTEND:20170406T023000Z
+SUMMARY:Fluminense 2-0 Liverpool
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estádio do Maracanã\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
 UID:premier-hist-20170408-stoke-city-liverpool-dia@sportcal
 DTSTAMP:20261217T084956Z
 DTSTART;VALUE=DATE:20170408
@@ -12976,6 +13142,24 @@ DESCRIPTION:Нәтиже: 0 – 0 · Стадион: Anfield · Премь
  ер-лига
 LOCATION:Anfield\, Liverpool
 X-SPORTCAL-ROUND:2016-17
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20170511-liverpool-fluminense-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20170511
+DTEND;VALUE=DATE:20170512
+SUMMARY:LIVERPOOL | Sudamericana | Elimination phase | 🏟️ | Fluminense
+DESCRIPTION:Басталуы: 02:45 (Europe/Madrid) · Copa Sudamericana\n
+ Стадион: Estadio Centenario\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20170511-liverpool-fluminense@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20170511T004500Z
+DTEND:20170511T023000Z
+SUMMARY:Liverpool 1-0 Fluminense
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Centenario\, Montevideo
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20170514-west-ham-united-liverpool-dia@sportcal
@@ -14795,6 +14979,24 @@ LOCATION:London Stadium\, London
 X-SPORTCAL-ROUND:2018-19
 END:VEVENT
 BEGIN:VEVENT
+UID:sudamericana-20190207-bahia-liverpool-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20190207
+DTEND;VALUE=DATE:20190208
+SUMMARY:LIVERPOOL | Sudamericana | First stage | ✈️ | Bahia
+DESCRIPTION:Басталуы: 22:15 (Europe/Madrid) · Copa Sudamericana\n
+ Стадион: Arena Fonte Nova\, Salvador
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20190207-bahia-liverpool@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20190207T211500Z
+DTEND:20190207T230000Z
+SUMMARY:Bahia 0-1 Liverpool
+DESCRIPTION:Copa Sudamericana
+LOCATION:Arena Fonte Nova\, Salvador
+END:VEVENT
+BEGIN:VEVENT
 UID:premier-hist-20190209-liverpool-afc-bournemouth-dia@sportcal
 DTSTAMP:20261217T084956Z
 DTSTART;VALUE=DATE:20190209
@@ -14833,6 +15035,24 @@ DTEND:20190219T214500Z
 SUMMARY:Liverpool 0-0 Bayern München
 DESCRIPTION:УЕФА Чемпиондар лигасы
 LOCATION:Anfield\, Liverpool
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20190221-liverpool-bahia-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20190221
+DTEND;VALUE=DATE:20190222
+SUMMARY:LIVERPOOL | Sudamericana | First stage | 🏟️ | Bahia
+DESCRIPTION:Басталуы: 23:15 (Europe/Madrid) · Copa Sudamericana\n
+ Стадион: Estadio Luis Franzini\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20190221-liverpool-bahia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20190221T221500Z
+DTEND:20190222T000000Z
+SUMMARY:Liverpool 0-0 Bahia
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Luis Franzini\, Montevideo
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20190224-manchester-united-liverpool-dia@sportcal
@@ -15180,6 +15400,43 @@ DESCRIPTION:Нәтиже: 2 – 0 · Стадион: Anfield · Премь
  ер-лига
 LOCATION:Anfield\, Liverpool
 X-SPORTCAL-ROUND:2018-19
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20190523-liverpool-caracas-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20190523
+DTEND;VALUE=DATE:20190524
+SUMMARY:LIVERPOOL | Sudamericana | Second stage | 🏟️ | Caracas 🇻
+ 🇪
+DESCRIPTION:Басталуы: 02:30 (Europe/Madrid) · Copa Sudamericana\n
+ Стадион: Estadio Luis Franzini\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20190523-liverpool-caracas@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20190523T003000Z
+DTEND:20190523T021500Z
+SUMMARY:Liverpool 1-0 Caracas
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Luis Franzini\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20190528-caracas-liverpool-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20190528
+DTEND;VALUE=DATE:20190529
+SUMMARY:LIVERPOOL | Sudamericana | Second stage | ✈️ | Caracas 🇻🇪
+DESCRIPTION:Басталуы: 22:00 (Europe/Madrid) · Copa Sudamericana\n
+ Стадион: Estadio Olímpico de la UCV\, Caracas
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20190528-caracas-liverpool@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20190528T200000Z
+DTEND:20190528T214500Z
+SUMMARY:Caracas 2-0 Liverpool
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Olímpico de la UCV\, Caracas
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20190601-tottenham-hotspur-liverpool-dia@sportcal
@@ -16032,6 +16289,24 @@ DESCRIPTION:Англия кубогы
 LOCATION:Anfield\, Liverpool
 END:VEVENT
 BEGIN:VEVENT
+UID:sudamericana-20200213-llaneros-liverpool-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20200213
+DTEND;VALUE=DATE:20200214
+SUMMARY:LIVERPOOL | Sudamericana | First stage | ✈️ | Llaneros
+DESCRIPTION:Басталуы: 01:30 (Europe/Madrid) · Copa Sudamericana\n
+ Стадион: Estadio Agustín Tovar\, Barinas
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20200213-llaneros-liverpool@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20200213T003000Z
+DTEND:20200213T021500Z
+SUMMARY:Llaneros 0-2 Liverpool
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Agustín Tovar\, Barinas
+END:VEVENT
+BEGIN:VEVENT
 UID:premier-hist-20200215-norwich-city-liverpool-dia@sportcal
 DTSTAMP:20261217T084956Z
 DTSTART;VALUE=DATE:20200215
@@ -16091,6 +16366,24 @@ DESCRIPTION:Нәтиже: 3 – 2 · Стадион: Anfield · Премь
  ер-лига
 LOCATION:Anfield\, Liverpool
 X-SPORTCAL-ROUND:2019-20
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20200226-liverpool-llaneros-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20200226
+DTEND;VALUE=DATE:20200227
+SUMMARY:LIVERPOOL | Sudamericana | First stage | 🏟️ | Llaneros
+DESCRIPTION:Басталуы: 23:15 (Europe/Madrid) · Copa Sudamericana\n
+ Стадион: Estadio Luis Franzini\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20200226-liverpool-llaneros@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20200226T221500Z
+DTEND:20200227T000000Z
+SUMMARY:Liverpool 5-0 Llaneros
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Luis Franzini\, Montevideo
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20200229-watford-fc-liverpool-dia@sportcal
@@ -16573,6 +16866,15 @@ DESCRIPTION:Басталуы: 21:00 (Europe/Madrid) · УЕФА Чемпи
  ондар лигасы\nСтадион: Anfield\, Liverpool
 END:VEVENT
 BEGIN:VEVENT
+UID:sudamericana-20201027-sport-huancayo-liverpool-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20201027
+DTEND;VALUE=DATE:20201028
+SUMMARY:LIVERPOOL | Sudamericana | Second stage | ✈️ | Sport Huancayo
+DESCRIPTION:Басталуы: 23:15 (Europe/Madrid) · Copa Sudamericana\n
+ Стадион: Estadio Nacional\, Lima
+END:VEVENT
+BEGIN:VEVENT
 UID:champions-20201027-liverpool-fc-midtjylland@sportcal
 DTSTAMP:20261217T075950Z
 DTSTART:20201027T200000Z
@@ -16580,6 +16882,15 @@ DTEND:20201027T214500Z
 SUMMARY:Liverpool 2-0 FC Midtjylland
 DESCRIPTION:УЕФА Чемпиондар лигасы
 LOCATION:Anfield\, Liverpool
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20201027-sport-huancayo-liverpool@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20201027T221500Z
+DTEND:20201028T000000Z
+SUMMARY:Sport Huancayo 1-1 Liverpool
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Nacional\, Lima
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20201031-liverpool-west-ham-united-dia@sportcal
@@ -16613,12 +16924,30 @@ DESCRIPTION:Басталуы: 21:00 (Europe/Madrid) · УЕФА Чемпи
  ондар лигасы
 END:VEVENT
 BEGIN:VEVENT
+UID:sudamericana-20201103-liverpool-sport-huancayo-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20201103
+DTEND;VALUE=DATE:20201104
+SUMMARY:LIVERPOOL | Sudamericana | Second stage | 🏟️ | Sport Huancayo
+DESCRIPTION:Басталуы: 23:15 (Europe/Madrid) · Copa Sudamericana\n
+ Стадион: Estadio Luis Franzini\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
 UID:champions-20201103-atalanta-liverpool@sportcal
 DTSTAMP:20261217T075950Z
 DTSTART:20201103T200000Z
 DTEND:20201103T214500Z
 SUMMARY:Atalanta 0-5 Liverpool
 DESCRIPTION:УЕФА Чемпиондар лигасы
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20201103-liverpool-sport-huancayo@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20201103T221500Z
+DTEND:20201104T000000Z
+SUMMARY:Liverpool 1-2 Sport Huancayo
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Luis Franzini\, Montevideo
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20201108-manchester-city-liverpool-dia@sportcal
@@ -17112,6 +17441,25 @@ LOCATION:Anfield\, Liverpool
 X-SPORTCAL-ROUND:2020-21
 END:VEVENT
 BEGIN:VEVENT
+UID:libertadores-20210224-liverpool-universidad-catolica-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20210224
+DTEND;VALUE=DATE:20210225
+SUMMARY:LIVERPOOL | Libertadores | First stage | 🏟️ | Universidad Cat
+ ólica
+DESCRIPTION:Басталуы: 01:30 (Europe/Madrid) · Copa Libertadores\n
+ Стадион: Parque Alfredo Víctor Viera\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20210224-liverpool-universidad-catolica@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20210224T003000Z
+DTEND:20210224T021500Z
+SUMMARY:Liverpool 2-1 Universidad Católica
+DESCRIPTION:Copa Libertadores
+LOCATION:Parque Alfredo Víctor Viera\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
 UID:premier-hist-20210228-sheffield-united-liverpool-dia@sportcal
 DTSTAMP:20261217T084956Z
 DTSTART;VALUE=DATE:20210228
@@ -17131,6 +17479,25 @@ DESCRIPTION:Нәтиже: 0 – 2 · Стадион: Bramall Lane · Пре
  мьер-лига
 LOCATION:Bramall Lane\, Sheffield
 X-SPORTCAL-ROUND:2020-21
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20210303-universidad-catolica-liverpool-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20210303
+DTEND;VALUE=DATE:20210304
+SUMMARY:LIVERPOOL | Libertadores | First stage | ✈️ | Universidad Cató
+ lica
+DESCRIPTION:Басталуы: 01:30 (Europe/Madrid) · Copa Libertadores\n
+ Стадион: Estadio Olímpico Atahualpa\, Quito
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20210303-universidad-catolica-liverpool@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20210303T003000Z
+DTEND:20210303T021500Z
+SUMMARY:Universidad Católica 3-0 Liverpool
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Olímpico Atahualpa\, Quito
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20210304-liverpool-chelsea-dia@sportcal
@@ -18331,6 +18698,24 @@ DESCRIPTION:УЕФА Чемпиондар лигасы
 LOCATION:Anfield\, Liverpool
 END:VEVENT
 BEGIN:VEVENT
+UID:sudamericana-20220309-liverpool-river-plate-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20220309
+DTEND;VALUE=DATE:20220310
+SUMMARY:LIVERPOOL | Sudamericana | First stage | 🏟️ | River Plate
+DESCRIPTION:Басталуы: 23:15 (Europe/Madrid) · Copa Sudamericana\n
+ Стадион: Estadio Centenario\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20220309-liverpool-river-plate@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20220309T221500Z
+DTEND:20220310T000000Z
+SUMMARY:Liverpool 0-1 River Plate
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Centenario\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
 UID:premier-hist-20220312-brighton-hove-albion-fc-liverpool-dia@sportcal
 DTSTAMP:20261217T084956Z
 DTSTART;VALUE=DATE:20220312
@@ -18362,6 +18747,15 @@ DESCRIPTION:Басталуы: 21:15 (Europe/Madrid) · Премьер-ли
  га\nСтадион: Emirates Stadium
 END:VEVENT
 BEGIN:VEVENT
+UID:sudamericana-20220316-river-plate-liverpool-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20220316
+DTEND;VALUE=DATE:20220317
+SUMMARY:LIVERPOOL | Sudamericana | First stage | ✈️ | River Plate
+DESCRIPTION:Басталуы: 23:15 (Europe/Madrid) · Copa Sudamericana\n
+ Стадион: Estadio Centenario\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
 UID:premier-hist-20220316-arsenal-liverpool@sportcal
 DTSTAMP:20261217T084956Z
 DTSTART:20220316T201500Z
@@ -18371,6 +18765,15 @@ DESCRIPTION:Нәтиже: 0 – 2 · Стадион: Emirates Stadium · П
  ремьер-лига
 LOCATION:Emirates Stadium\, London
 X-SPORTCAL-ROUND:2021-22
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20220316-river-plate-liverpool@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20220316T221500Z
+DTEND:20220317T000000Z
+SUMMARY:River Plate 2-0 Liverpool
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Centenario\, Montevideo
 END:VEVENT
 BEGIN:VEVENT
 UID:facup-20220320-nottingham-forest-liverpool-dia@sportcal
@@ -19566,6 +19969,25 @@ LOCATION:Stamford Bridge\, Fulham
 X-SPORTCAL-ROUND:2022-23
 END:VEVENT
 BEGIN:VEVENT
+UID:libertadores-20230407-liverpool-corinthians@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20230406T220000Z
+DTEND:20230406T234500Z
+SUMMARY:Liverpool 0-3 Corinthians
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Centenario\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20230407-liverpool-corinthians-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20230407
+DTEND;VALUE=DATE:20230408
+SUMMARY:LIVERPOOL | Libertadores | E тобы | 🏟️ | Corinthians 🇧
+ 🇷
+DESCRIPTION:Басталуы: 00:00 (Europe/Madrid) · Copa Libertadores\n
+ Стадион: Estadio Centenario\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
 UID:premier-hist-20230409-liverpool-arsenal-dia@sportcal
 DTSTAMP:20261217T084956Z
 DTSTART;VALUE=DATE:20230409
@@ -19606,6 +20028,25 @@ DESCRIPTION:Нәтиже: 1 – 6 · Стадион: Elland Road · Пре
  мьер-лига
 LOCATION:Elland Road\, Leeds
 X-SPORTCAL-ROUND:2022-23
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20230419-independiente-del-valle-liverpool-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20230419
+DTEND;VALUE=DATE:20230420
+SUMMARY:LIVERPOOL | Libertadores | E тобы | ✈️ | Independiente del 
+ Valle 🇪🇨
+DESCRIPTION:Басталуы: 04:00 (Europe/Madrid) · Copa Libertadores\n
+ Стадион: Estadio Banco Guayaquil\, Quito
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20230419-independiente-del-valle-liverpool@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20230419T020000Z
+DTEND:20230419T034500Z
+SUMMARY:Independiente del Valle 2-0 Liverpool
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Banco Guayaquil\, Quito
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20230422-liverpool-nottingham-forest-dia@sportcal
@@ -19669,6 +20110,25 @@ DESCRIPTION:Нәтиже: 4 – 3 · Стадион: Anfield · Премь
  ер-лига
 LOCATION:Anfield\, Liverpool
 X-SPORTCAL-ROUND:2022-23
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20230503-liverpool-argentinos-juniors@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20230502T220000Z
+DTEND:20230502T234500Z
+SUMMARY:Liverpool 2-2 Argentinos Juniors
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Centenario\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20230503-liverpool-argentinos-juniors-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20230503
+DTEND;VALUE=DATE:20230504
+SUMMARY:LIVERPOOL | Libertadores | E тобы | 🏟️ | Argentinos Junior
+ s
+DESCRIPTION:Басталуы: 00:00 (Europe/Madrid) · Copa Libertadores\n
+ Стадион: Estadio Centenario\, Montevideo
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20230503-liverpool-fulham-dia@sportcal
@@ -19755,6 +20215,25 @@ LOCATION:Anfield\, Liverpool
 X-SPORTCAL-ROUND:2022-23
 END:VEVENT
 BEGIN:VEVENT
+UID:libertadores-20230525-liverpool-independiente-del-valle@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20230524T220000Z
+DTEND:20230524T234500Z
+SUMMARY:Liverpool 1-0 Independiente del Valle
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Centenario\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20230525-liverpool-independiente-del-valle-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20230525
+DTEND;VALUE=DATE:20230526
+SUMMARY:LIVERPOOL | Libertadores | E тобы | 🏟️ | Independiente del
+  Valle 🇪🇨
+DESCRIPTION:Басталуы: 00:00 (Europe/Madrid) · Copa Libertadores\n
+ Стадион: Estadio Centenario\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
 UID:premier-hist-20230528-southampton-liverpool-dia@sportcal
 DTSTAMP:20261217T084956Z
 DTSTART;VALUE=DATE:20230528
@@ -19774,6 +20253,43 @@ DESCRIPTION:Нәтиже: 4 – 4 · Стадион: St Mary's Stadium ·
  Премьер-лига
 LOCATION:St Mary's Stadium\, Southampton
 X-SPORTCAL-ROUND:2022-23
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20230608-argentinos-juniors-liverpool@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20230607T220000Z
+DTEND:20230607T234500Z
+SUMMARY:Argentinos Juniors 2-1 Liverpool
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Diego Armando Maradona\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20230608-argentinos-juniors-liverpool-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20230608
+DTEND;VALUE=DATE:20230609
+SUMMARY:LIVERPOOL | Libertadores | E тобы | ✈️ | Argentinos Juniors
+DESCRIPTION:Басталуы: 00:00 (Europe/Madrid) · Copa Libertadores\n
+ Стадион: Estadio Diego Armando Maradona\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20230629-corinthians-liverpool-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20230629
+DTEND;VALUE=DATE:20230630
+SUMMARY:LIVERPOOL | Libertadores | E тобы | ✈️ | Corinthians 🇧
+ 🇷
+DESCRIPTION:Басталуы: 02:30 (Europe/Madrid) · Copa Libertadores\n
+ Стадион: Neo Química Arena\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20230629-corinthians-liverpool@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20230629T003000Z
+DTEND:20230629T021500Z
+SUMMARY:Corinthians 3-0 Liverpool
+DESCRIPTION:Copa Libertadores
+LOCATION:Neo Química Arena\, São Paulo
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20230813-chelsea-liverpool-dia@sportcal
@@ -20740,6 +21256,25 @@ LOCATION:Anfield\, Liverpool
 X-SPORTCAL-ROUND:2023-24
 END:VEVENT
 BEGIN:VEVENT
+UID:libertadores-20240405-liverpool-independiente-del-valle-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20240405
+DTEND;VALUE=DATE:20240406
+SUMMARY:LIVERPOOL | Libertadores | F тобы | 🏟️ | Independiente del
+  Valle 🇪🇨
+DESCRIPTION:Басталуы: 02:00 (Europe/Madrid) · Copa Libertadores\n
+ Стадион: Estadio Centenario\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20240405-liverpool-independiente-del-valle@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20240405T000000Z
+DTEND:20240405T014500Z
+SUMMARY:Liverpool 1-1 Independiente del Valle
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Centenario\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
 UID:premier-hist-20240407-manchester-united-liverpool-dia@sportcal
 DTSTAMP:20261217T084956Z
 DTSTART;VALUE=DATE:20240407
@@ -20777,6 +21312,24 @@ DTSTART:20240411T190000Z
 DTEND:20240411T204500Z
 SUMMARY:Liverpool 0-3 Atalanta
 DESCRIPTION:УЕФА Еуропа лигасы
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20240412-palmeiras-liverpool-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20240412
+DTEND;VALUE=DATE:20240413
+SUMMARY:LIVERPOOL | Libertadores | F тобы | ✈️ | Palmeiras 🇧🇷
+DESCRIPTION:Басталуы: 02:00 (Europe/Madrid) · Copa Libertadores\n
+ Стадион: Allianz Parque\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20240412-palmeiras-liverpool@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20240412T000000Z
+DTEND:20240412T014500Z
+SUMMARY:Palmeiras 3-1 Liverpool
+DESCRIPTION:Copa Libertadores
+LOCATION:Allianz Parque\, São Paulo
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20240414-liverpool-crystal-palace-dia@sportcal
@@ -20839,6 +21392,15 @@ LOCATION:Craven Cottage\, Fulham
 X-SPORTCAL-ROUND:2023-24
 END:VEVENT
 BEGIN:VEVENT
+UID:libertadores-20240424-liverpool-san-lorenzo-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20240424
+DTEND;VALUE=DATE:20240425
+SUMMARY:LIVERPOOL | Libertadores | F тобы | 🏟️ | San Lorenzo
+DESCRIPTION:Басталуы: 02:00 (Europe/Madrid) · Copa Libertadores\n
+ Стадион: Estadio Centenario\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
 UID:premier-hist-20240424-everton-liverpool-dia@sportcal
 DTSTAMP:20261217T084956Z
 DTSTART;VALUE=DATE:20240424
@@ -20847,6 +21409,15 @@ SUMMARY:LIVERPOOL | Премьер-лига | Т34 | ✈️ | Everton 🇬
  🇧
 DESCRIPTION:Басталуы: 21:00 (Europe/Madrid) · Премьер-ли
  га\nСтадион: Goodison Park
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20240424-liverpool-san-lorenzo@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20240424T000000Z
+DTEND:20240424T014500Z
+SUMMARY:Liverpool 1-0 San Lorenzo
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Centenario\, Montevideo
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20240424-everton-liverpool@sportcal
@@ -20902,6 +21473,25 @@ LOCATION:Anfield\, Liverpool
 X-SPORTCAL-ROUND:2023-24
 END:VEVENT
 BEGIN:VEVENT
+UID:libertadores-20240510-liverpool-palmeiras@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20240509T220000Z
+DTEND:20240509T234500Z
+SUMMARY:Liverpool 0-5 Palmeiras
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Centenario\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20240510-liverpool-palmeiras-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20240510
+DTEND;VALUE=DATE:20240511
+SUMMARY:LIVERPOOL | Libertadores | F тобы | 🏟️ | Palmeiras 🇧
+ 🇷
+DESCRIPTION:Басталуы: 00:00 (Europe/Madrid) · Copa Libertadores\n
+ Стадион: Estadio Centenario\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
 UID:premier-hist-20240513-aston-villa-liverpool-dia@sportcal
 DTSTAMP:20261217T084956Z
 DTSTART;VALUE=DATE:20240513
@@ -20923,6 +21513,24 @@ LOCATION:Villa Park\, Birmingham
 X-SPORTCAL-ROUND:2023-24
 END:VEVENT
 BEGIN:VEVENT
+UID:libertadores-20240517-san-lorenzo-liverpool-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20240517
+DTEND;VALUE=DATE:20240518
+SUMMARY:LIVERPOOL | Libertadores | F тобы | ✈️ | San Lorenzo
+DESCRIPTION:Басталуы: 02:00 (Europe/Madrid) · Copa Libertadores\n
+ Стадион: Estadio Pedro Bidegain\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20240517-san-lorenzo-liverpool@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20240517T000000Z
+DTEND:20240517T014500Z
+SUMMARY:San Lorenzo 3-2 Liverpool
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Pedro Bidegain\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
 UID:premier-hist-20240519-liverpool-wolverhampton-wanderers-dia@sportcal
 DTSTAMP:20261217T084956Z
 DTSTART;VALUE=DATE:20240519
@@ -20942,6 +21550,25 @@ DESCRIPTION:Нәтиже: 2 – 0 · Стадион: Anfield · Премь
  ер-лига
 LOCATION:Anfield\, Liverpool
 X-SPORTCAL-ROUND:2023-24
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20240531-independiente-del-valle-liverpool@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20240530T220000Z
+DTEND:20240530T234500Z
+SUMMARY:Independiente del Valle 2-1 Liverpool
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Banco Guayaquil\, Quito
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20240531-independiente-del-valle-liverpool-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20240531
+DTEND;VALUE=DATE:20240601
+SUMMARY:LIVERPOOL | Libertadores | F тобы | ✈️ | Independiente del 
+ Valle 🇪🇨
+DESCRIPTION:Басталуы: 00:00 (Europe/Madrid) · Copa Libertadores\n
+ Стадион: Estadio Banco Guayaquil\, Quito
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20240817-ipswich-town-liverpool-dia@sportcal
@@ -22873,6 +23500,25 @@ DESCRIPTION:Англия кубогы
 LOCATION:Anfield\, Liverpool
 END:VEVENT
 BEGIN:VEVENT
+UID:libertadores-20260218-liverpool-independiente-medellin-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20260218
+DTEND;VALUE=DATE:20260219
+SUMMARY:LIVERPOOL | Libertadores | Second stage | 🏟️ | Independiente M
+ edellín
+DESCRIPTION:Басталуы: 01:30 (Europe/Madrid) · Copa Libertadores\n
+ Стадион: Parque Alfredo Víctor Viera\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20260218-liverpool-independiente-medellin@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20260218T003000Z
+DTEND:20260218T021500Z
+SUMMARY:Liverpool 1-2 Independiente Medellín
+DESCRIPTION:Copa Libertadores
+LOCATION:Parque Alfredo Víctor Viera\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
 UID:premier-hist-20260222-nottingham-forest-liverpool-dia@sportcal
 DTSTAMP:20261217T084956Z
 DTSTART;VALUE=DATE:20260222
@@ -22892,6 +23538,25 @@ DESCRIPTION:Нәтиже: 0 – 1 · Стадион: City Ground · Пре
  мьер-лига
 LOCATION:City Ground\, West Bridgford
 X-SPORTCAL-ROUND:2025-26
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20260225-independiente-medellin-liverpool-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20260225
+DTEND;VALUE=DATE:20260226
+SUMMARY:LIVERPOOL | Libertadores | Second stage | ✈️ | Independiente Me
+ dellín
+DESCRIPTION:Басталуы: 01:30 (Europe/Madrid) · Copa Libertadores\n
+ Стадион: Estadio Atanasio Girardot\, Medellín
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20260225-independiente-medellin-liverpool@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20260225T003000Z
+DTEND:20260225T021500Z
+SUMMARY:Independiente Medellín 0-0 Liverpool
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Atanasio Girardot\, Medellín
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20260228-liverpool-west-ham-united-dia@sportcal

@@ -5,8 +5,9 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:São Paulo · Totes les competicions
 X-WR-CALDESC:Totes les competicions: Club World Cup\, Copa do Brasil\, Inte
- rcontinental Cup.
-X-SPORTCAL-COMBINED:clubworldcup,copadobrasil,intercontinental
+ rcontinental Cup\, Libertadores\, Recopa\, Sudamericana.
+X-SPORTCAL-COMBINED:clubworldcup,copadobrasil,intercontinental,libertadores
+ ,recopasud,sudamericana
 BEGIN:VEVENT
 UID:intercontinental-19921212-fc-barcelona-sao-paulo-dia@sportcal
 DTSTAMP:20261217T075950Z
@@ -215,6 +216,592 @@ DESCRIPTION:Copa do Brasil
 LOCATION:Estádio Aderbal Ramos da Silva (Ressacada)\, Florianópolis
 END:VEVENT
 BEGIN:VEVENT
+UID:sudamericana-20110811-ceara-sao-paulo@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20110810T223000Z
+DTEND:20110811T001500Z
+SUMMARY:Ceará 2-1 São Paulo
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estádio Presidente Vargas\, Fortaleza
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20110811-ceara-sao-paulo-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20110811
+DTEND;VALUE=DATE:20110812
+SUMMARY:SÃO PAULO | Sudamericana | Second stage | ✈️ | Ceará
+DESCRIPTION:Başlanğıc: 00:30 (Europe/Madrid) · Copa Sudamericana\nStadi
+ on: Estádio Presidente Vargas\, Fortaleza
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20110825-sao-paulo-ceara-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20110825
+DTEND;VALUE=DATE:20110826
+SUMMARY:SÃO PAULO | Sudamericana | Second stage | 🏟️ | Ceará
+DESCRIPTION:Başlanğıc: 02:50 (Europe/Madrid) · Copa Sudamericana\nStadi
+ on: Estádio Cícero Pompeu de Toledo (Morumbi)\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20110825-sao-paulo-ceara@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20110825T005000Z
+DTEND:20110825T023500Z
+SUMMARY:São Paulo 3-0 Ceará
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estádio Cícero Pompeu de Toledo (Morumbi)\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20111020-sao-paulo-libertad@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20111019T235000Z
+DTEND:20111020T013500Z
+SUMMARY:São Paulo 1-0 Libertad
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estádio Cícero Pompeu de Toledo (Morumbi)\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20111020-sao-paulo-libertad-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20111020
+DTEND;VALUE=DATE:20111021
+SUMMARY:SÃO PAULO | Sudamericana | 1/8 final | 🏟️ | Libertad 🇵🇾
+DESCRIPTION:Başlanğıc: 01:50 (Europe/Madrid) · Copa Sudamericana\nStadi
+ on: Estádio Cícero Pompeu de Toledo (Morumbi)\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20111027-libertad-sao-paulo@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20111026T235000Z
+DTEND:20111027T013500Z
+SUMMARY:Libertad 2-0 São Paulo
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Dr. Nicolás Léoz\, Asunción
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20111027-libertad-sao-paulo-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20111027
+DTEND;VALUE=DATE:20111028
+SUMMARY:SÃO PAULO | Sudamericana | 1/8 final | ✈️ | Libertad 🇵🇾
+DESCRIPTION:Başlanğıc: 01:50 (Europe/Madrid) · Copa Sudamericana\nStadi
+ on: Estadio Dr. Nicolás Léoz\, Asunción
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20120802-bahia-sao-paulo-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20120802
+DTEND;VALUE=DATE:20120803
+SUMMARY:SÃO PAULO | Sudamericana | Second stage | ✈️ | Bahia
+DESCRIPTION:Başlanğıc: 02:50 (Europe/Madrid) · Copa Sudamericana\nStadi
+ on: Estádio Metropolitano Roberto Santos (Pituaçu)\, Salvador
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20120802-bahia-sao-paulo@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20120802T005000Z
+DTEND:20120802T023500Z
+SUMMARY:Bahia 0-2 São Paulo
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estádio Metropolitano Roberto Santos (Pituaçu)\, Salvador
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20120822-sao-paulo-bahia-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20120822
+DTEND;VALUE=DATE:20120823
+SUMMARY:SÃO PAULO | Sudamericana | Second stage | 🏟️ | Bahia
+DESCRIPTION:Başlanğıc: 02:15 (Europe/Madrid) · Copa Sudamericana\nStadi
+ on: Estádio Cícero Pompeu de Toledo (Morumbi)\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20120822-sao-paulo-bahia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20120822T001500Z
+DTEND:20120822T020000Z
+SUMMARY:São Paulo 2-0 Bahia
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estádio Cícero Pompeu de Toledo (Morumbi)\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20120927-ldu-loja-sao-paulo-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20120927
+DTEND;VALUE=DATE:20120928
+SUMMARY:SÃO PAULO | Sudamericana | 1/8 final | ✈️ | LDU Loja
+DESCRIPTION:Başlanğıc: 03:00 (Europe/Madrid) · Copa Sudamericana\nStadi
+ on: Estadio Federativo Reina del Cisne\, Loja
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20120927-ldu-loja-sao-paulo@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20120927T010000Z
+DTEND:20120927T024500Z
+SUMMARY:LDU Loja 1-1 São Paulo
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Federativo Reina del Cisne\, Loja
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20121025-sao-paulo-ldu-loja-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20121025
+DTEND;VALUE=DATE:20121026
+SUMMARY:SÃO PAULO | Sudamericana | 1/8 final | 🏟️ | LDU Loja
+DESCRIPTION:Başlanğıc: 02:00 (Europe/Madrid) · Copa Sudamericana\nStadi
+ on: Estádio Cícero Pompeu de Toledo (Morumbi)\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20121025-sao-paulo-ldu-loja@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20121025T000000Z
+DTEND:20121025T014500Z
+SUMMARY:São Paulo 0-0 LDU Loja
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estádio Cícero Pompeu de Toledo (Morumbi)\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20121101-universidad-de-chile-sao-paulo@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20121031T235000Z
+DTEND:20121101T013500Z
+SUMMARY:Universidad de Chile 0-2 São Paulo
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Nacional Julio Martínez Prádanos\, Santiago
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20121101-universidad-de-chile-sao-paulo-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20121101
+DTEND;VALUE=DATE:20121102
+SUMMARY:SÃO PAULO | Sudamericana | 1/4 final | ✈️ | Universidad de Chi
+ le 🇨🇱
+DESCRIPTION:Başlanğıc: 00:50 (Europe/Madrid) · Copa Sudamericana\nStadi
+ on: Estadio Nacional Julio Martínez Prádanos\, Santiago
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20121108-sao-paulo-universidad-de-chile@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20121107T235000Z
+DTEND:20121108T013500Z
+SUMMARY:São Paulo 5-0 Universidad de Chile
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estádio Municipal Paulo Machado de Carvalho (Pacaembu)\, São Pau
+ lo
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20121108-sao-paulo-universidad-de-chile-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20121108
+DTEND;VALUE=DATE:20121109
+SUMMARY:SÃO PAULO | Sudamericana | 1/4 final | 🏟️ | Universidad de Ch
+ ile 🇨🇱
+DESCRIPTION:Başlanğıc: 00:50 (Europe/Madrid) · Copa Sudamericana\nStadi
+ on: Estádio Municipal Paulo Machado de Carvalho (Pacaembu)\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20121122-universidad-catolica-sao-paulo-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20121122
+DTEND;VALUE=DATE:20121123
+SUMMARY:SÃO PAULO | Sudamericana | Yarımfinal | ✈️ | Universidad Cat
+ ólica
+DESCRIPTION:Başlanğıc: 23:15 (Europe/Madrid) · Copa Sudamericana\nStadi
+ on: Estadio San Carlos de Apoquindo\, Santiago
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20121122-universidad-catolica-sao-paulo@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20121122T221500Z
+DTEND:20121123T000000Z
+SUMMARY:Universidad Católica 1-1 São Paulo
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio San Carlos de Apoquindo\, Santiago
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20121129-sao-paulo-universidad-catolica@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20121128T235000Z
+DTEND:20121129T013500Z
+SUMMARY:São Paulo 0-0 Universidad Católica
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estádio Cícero Pompeu de Toledo (Morumbi)\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20121129-sao-paulo-universidad-catolica-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20121129
+DTEND;VALUE=DATE:20121130
+SUMMARY:SÃO PAULO | Sudamericana | Yarımfinal | 🏟️ | Universidad Cat
+ ólica
+DESCRIPTION:Başlanğıc: 00:50 (Europe/Madrid) · Copa Sudamericana\nStadi
+ on: Estádio Cícero Pompeu de Toledo (Morumbi)\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20121206-tigre-sao-paulo@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20121205T235000Z
+DTEND:20121206T013500Z
+SUMMARY:Tigre 0-0 São Paulo
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Alberto J. Armando (La Bombonera)\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20121206-tigre-sao-paulo-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20121206
+DTEND;VALUE=DATE:20121207
+SUMMARY:SÃO PAULO | Sudamericana | Final | ✈️ | Tigre
+DESCRIPTION:Başlanğıc: 00:50 (Europe/Madrid) · Copa Sudamericana\nStadi
+ on: Estadio Alberto J. Armando (La Bombonera)\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20121213-sao-paulo-tigre@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20121212T235000Z
+DTEND:20121213T013500Z
+SUMMARY:São Paulo 2-0 Tigre
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estádio Cícero Pompeu de Toledo (Morumbi)\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20121213-sao-paulo-tigre-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20121213
+DTEND;VALUE=DATE:20121214
+SUMMARY:SÃO PAULO | Sudamericana | Final | 🏟️ | Tigre
+DESCRIPTION:Başlanğıc: 00:50 (Europe/Madrid) · Copa Sudamericana\nStadi
+ on: Estádio Cícero Pompeu de Toledo (Morumbi)\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20130124-sao-paulo-bolivar-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20130124
+DTEND;VALUE=DATE:20130125
+SUMMARY:SÃO PAULO | Libertadores | First stage | 🏟️ | Bolívar 🇧
+ 🇴
+DESCRIPTION:Başlanğıc: 01:00 (Europe/Madrid) · Copa Libertadores\nStadi
+ on: Estádio do Morumbi\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20130124-sao-paulo-bolivar@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20130124T000000Z
+DTEND:20130124T014500Z
+SUMMARY:São Paulo 5-0 Bolívar
+DESCRIPTION:Copa Libertadores
+LOCATION:Estádio do Morumbi\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20130131-bolivar-sao-paulo-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20130131
+DTEND;VALUE=DATE:20130201
+SUMMARY:SÃO PAULO | Libertadores | First stage | ✈️ | Bolívar 🇧
+ 🇴
+DESCRIPTION:Başlanğıc: 01:00 (Europe/Madrid) · Copa Libertadores\nStadi
+ on: Estadio Hernando Siles\, La Paz
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20130131-bolivar-sao-paulo@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20130131T000000Z
+DTEND:20130131T014500Z
+SUMMARY:Bolívar 4-3 São Paulo
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Hernando Siles\, La Paz
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20130214-atletico-mineiro-sao-paulo-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20130214
+DTEND;VALUE=DATE:20130215
+SUMMARY:SÃO PAULO | Libertadores | Grup 3 | ✈️ | Atlético Mineiro
+DESCRIPTION:Başlanğıc: 01:00 (Europe/Madrid) · Copa Libertadores\nStadi
+ on: Estádio Independência\, Belo Horizonte
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20130214-atletico-mineiro-sao-paulo@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20130214T000000Z
+DTEND:20130214T014500Z
+SUMMARY:Atlético Mineiro 2-1 São Paulo
+DESCRIPTION:Copa Libertadores
+LOCATION:Estádio Independência\, Belo Horizonte
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20130301-sao-paulo-the-strongest-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20130301
+DTEND;VALUE=DATE:20130302
+SUMMARY:SÃO PAULO | Libertadores | Grup 3 | 🏟️ | The Strongest
+DESCRIPTION:Başlanğıc: 01:30 (Europe/Madrid) · Copa Libertadores\nStadi
+ on: Estádio do Morumbi\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20130301-sao-paulo-the-strongest@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20130301T003000Z
+DTEND:20130301T021500Z
+SUMMARY:São Paulo 2-1 The Strongest
+DESCRIPTION:Copa Libertadores
+LOCATION:Estádio do Morumbi\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20130307-sao-paulo-arsenal-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20130307
+DTEND;VALUE=DATE:20130308
+SUMMARY:SÃO PAULO | Libertadores | Grup 3 | 🏟️ | Arsenal 🇬🇧
+DESCRIPTION:Başlanğıc: 23:15 (Europe/Madrid) · Copa Libertadores\nStadi
+ on: Estádio do Pacaembu\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20130307-sao-paulo-arsenal@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20130307T221500Z
+DTEND:20130308T000000Z
+SUMMARY:São Paulo 1-1 Arsenal
+DESCRIPTION:Copa Libertadores
+LOCATION:Estádio do Pacaembu\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20130315-arsenal-sao-paulo-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20130315
+DTEND;VALUE=DATE:20130316
+SUMMARY:SÃO PAULO | Libertadores | Grup 3 | ✈️ | Arsenal 🇬🇧
+DESCRIPTION:Başlanğıc: 01:30 (Europe/Madrid) · Copa Libertadores\nStadi
+ on: Estadio Julio Humberto Grondona\, Sarandí
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20130315-arsenal-sao-paulo@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20130315T003000Z
+DTEND:20130315T021500Z
+SUMMARY:Arsenal 2-1 São Paulo
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Julio Humberto Grondona\, Sarandí
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20130405-the-strongest-sao-paulo-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20130405
+DTEND;VALUE=DATE:20130406
+SUMMARY:SÃO PAULO | Libertadores | Grup 3 | ✈️ | The Strongest
+DESCRIPTION:Başlanğıc: 02:30 (Europe/Madrid) · Copa Libertadores\nStadi
+ on: Estadio Hernando Siles\, La Paz
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20130405-the-strongest-sao-paulo@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20130405T003000Z
+DTEND:20130405T021500Z
+SUMMARY:The Strongest 2-1 São Paulo
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Hernando Siles\, La Paz
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20130418-sao-paulo-atletico-mineiro-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20130418
+DTEND;VALUE=DATE:20130419
+SUMMARY:SÃO PAULO | Libertadores | Grup 3 | 🏟️ | Atlético Mineiro
+DESCRIPTION:Başlanğıc: 03:00 (Europe/Madrid) · Copa Libertadores\nStadi
+ on: Estádio do Morumbi\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20130418-sao-paulo-atletico-mineiro@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20130418T010000Z
+DTEND:20130418T024500Z
+SUMMARY:São Paulo 2-0 Atlético Mineiro
+DESCRIPTION:Copa Libertadores
+LOCATION:Estádio do Morumbi\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20130503-sao-paulo-atletico-mineiro@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20130502T231500Z
+DTEND:20130503T010000Z
+SUMMARY:São Paulo 1-2 Atlético Mineiro
+DESCRIPTION:Copa Libertadores
+LOCATION:Estádio Cícero Pompeu de Toledo (Morumbi)\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20130503-sao-paulo-atletico-mineiro-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20130503
+DTEND;VALUE=DATE:20130504
+SUMMARY:SÃO PAULO | Libertadores | 1/8 final | 🏟️ | Atlético Mineiro
+DESCRIPTION:Başlanğıc: 01:15 (Europe/Madrid) · Copa Libertadores\nStadi
+ on: Estádio Cícero Pompeu de Toledo (Morumbi)\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20130509-atletico-mineiro-sao-paulo-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20130509
+DTEND;VALUE=DATE:20130510
+SUMMARY:SÃO PAULO | Libertadores | 1/8 final | ✈️ | Atlético Mineiro
+DESCRIPTION:Başlanğıc: 03:00 (Europe/Madrid) · Copa Libertadores\nStadi
+ on: Estádio Raimundo Sampaio (Independência)\, Belo Horizonte
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20130509-atletico-mineiro-sao-paulo@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20130509T010000Z
+DTEND:20130509T024500Z
+SUMMARY:Atlético Mineiro 4-1 São Paulo
+DESCRIPTION:Copa Libertadores
+LOCATION:Estádio Raimundo Sampaio (Independência)\, Belo Horizonte
+END:VEVENT
+BEGIN:VEVENT
+UID:recopasud-20130704-sao-paulo-corinthians-dia@sportcal
+DTSTAMP:20261218T031816Z
+DTSTART;VALUE=DATE:20130704
+DTEND;VALUE=DATE:20130705
+SUMMARY:SÃO PAULO | Recopa | İlk oyun | 🏟️ | Corinthians 🇧🇷
+DESCRIPTION:Başlanğıc: 02:50 (Europe/Madrid) · Recopa Sudamericana\nSta
+ dion: Estádio do Morumbi\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:recopasud-20130704-sao-paulo-corinthians@sportcal
+DTSTAMP:20261218T031816Z
+DTSTART:20130704T005000Z
+DTEND:20130704T023500Z
+SUMMARY:São Paulo 1-2 Corinthians
+DESCRIPTION:Recopa Sudamericana
+LOCATION:Estádio do Morumbi\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:recopasud-20130718-corinthians-sao-paulo-dia@sportcal
+DTSTAMP:20261218T031816Z
+DTSTART;VALUE=DATE:20130718
+DTEND;VALUE=DATE:20130719
+SUMMARY:SÃO PAULO | Recopa | Cavab oyunu | ✈️ | Corinthians 🇧🇷
+DESCRIPTION:Başlanğıc: 02:50 (Europe/Madrid) · Recopa Sudamericana\nSta
+ dion: Estádio do Pacaembu\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:recopasud-20130718-corinthians-sao-paulo@sportcal
+DTSTAMP:20261218T031816Z
+DTSTART:20130718T005000Z
+DTEND:20130718T023500Z
+SUMMARY:Corinthians 2-0 São Paulo
+DESCRIPTION:Recopa Sudamericana
+LOCATION:Estádio do Pacaembu\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20130927-sao-paulo-universidad-catolica-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20130927
+DTEND;VALUE=DATE:20130928
+SUMMARY:SÃO PAULO | Sudamericana | 1/8 final | 🏟️ | Universidad Cató
+ lica
+DESCRIPTION:Başlanğıc: 03:00 (Europe/Madrid) · Copa Sudamericana\nStadi
+ on: Estádio do Morumbi\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20130927-sao-paulo-universidad-catolica@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20130927T010000Z
+DTEND:20130927T024500Z
+SUMMARY:São Paulo 1-1 Universidad Católica
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estádio do Morumbi\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20131024-universidad-catolica-sao-paulo@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20131023T235000Z
+DTEND:20131024T013500Z
+SUMMARY:Universidad Católica 3-4 São Paulo
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio San Carlos de Apoquindo\, Santiago
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20131024-universidad-catolica-sao-paulo-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20131024
+DTEND;VALUE=DATE:20131025
+SUMMARY:SÃO PAULO | Sudamericana | 1/8 final | ✈️ | Universidad Catól
+ ica
+DESCRIPTION:Başlanğıc: 01:50 (Europe/Madrid) · Copa Sudamericana\nStadi
+ on: Estadio San Carlos de Apoquindo\, Santiago
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20131031-sao-paulo-atletico-nacional@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20131030T235000Z
+DTEND:20131031T013500Z
+SUMMARY:São Paulo 3-2 Atlético Nacional
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estádio do Morumbi\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20131031-sao-paulo-atletico-nacional-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20131031
+DTEND;VALUE=DATE:20131101
+SUMMARY:SÃO PAULO | Sudamericana | 1/4 final | 🏟️ | Atlético Naciona
+ l
+DESCRIPTION:Başlanğıc: 00:50 (Europe/Madrid) · Copa Sudamericana\nStadi
+ on: Estádio do Morumbi\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20131107-atletico-nacional-sao-paulo@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20131106T235000Z
+DTEND:20131107T013500Z
+SUMMARY:Atlético Nacional 0-0 São Paulo
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Atanasio Girardot\, Medellín
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20131107-atletico-nacional-sao-paulo-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20131107
+DTEND;VALUE=DATE:20131108
+SUMMARY:SÃO PAULO | Sudamericana | 1/4 final | ✈️ | Atlético Nacional
+DESCRIPTION:Başlanğıc: 00:50 (Europe/Madrid) · Copa Sudamericana\nStadi
+ on: Estadio Atanasio Girardot\, Medellín
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20131121-sao-paulo-ponte-preta@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20131120T235000Z
+DTEND:20131121T013500Z
+SUMMARY:São Paulo 1-3 Ponte Preta
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estádio do Morumbi\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20131121-sao-paulo-ponte-preta-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20131121
+DTEND;VALUE=DATE:20131122
+SUMMARY:SÃO PAULO | Sudamericana | Yarımfinal | 🏟️ | Ponte Preta
+DESCRIPTION:Başlanğıc: 00:50 (Europe/Madrid) · Copa Sudamericana\nStadi
+ on: Estádio do Morumbi\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20131128-ponte-preta-sao-paulo@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20131127T235000Z
+DTEND:20131128T013500Z
+SUMMARY:Ponte Preta 1-1 São Paulo
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estádio Romildo Vitor Gomes Ferreira\, Mogi Mirim
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20131128-ponte-preta-sao-paulo-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20131128
+DTEND;VALUE=DATE:20131129
+SUMMARY:SÃO PAULO | Sudamericana | Yarımfinal | ✈️ | Ponte Preta
+DESCRIPTION:Başlanğıc: 00:50 (Europe/Madrid) · Copa Sudamericana\nStadi
+ on: Estádio Romildo Vitor Gomes Ferreira\, Mogi Mirim
+END:VEVENT
+BEGIN:VEVENT
 UID:copadobrasil-20140313-csa-sao-paulo-dia@sportcal
 DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20140313
@@ -330,6 +917,296 @@ DESCRIPTION:Copa do Brasil
 LOCATION:Estádio Cícero Pompeu de Toledo (Morumbi)\, São Paulo
 END:VEVENT
 BEGIN:VEVENT
+UID:sudamericana-20140829-criciuma-sao-paulo@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20140828T230000Z
+DTEND:20140829T004500Z
+SUMMARY:Criciúma 2-1 São Paulo
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estádio Heriberto Hülse\, Criciúma
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20140829-criciuma-sao-paulo-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20140829
+DTEND;VALUE=DATE:20140830
+SUMMARY:SÃO PAULO | Sudamericana | Second stage | ✈️ | Criciúma
+DESCRIPTION:Başlanğıc: 01:00 (Europe/Madrid) · Copa Sudamericana\nStadi
+ on: Estádio Heriberto Hülse\, Criciúma
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20140905-sao-paulo-criciuma@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20140904T230000Z
+DTEND:20140905T004500Z
+SUMMARY:São Paulo 2-0 Criciúma
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estádio Cícero Pompeu de Toledo\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20140905-sao-paulo-criciuma-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20140905
+DTEND;VALUE=DATE:20140906
+SUMMARY:SÃO PAULO | Sudamericana | Second stage | 🏟️ | Criciúma
+DESCRIPTION:Başlanğıc: 01:00 (Europe/Madrid) · Copa Sudamericana\nStadi
+ on: Estádio Cícero Pompeu de Toledo\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20141001-sao-paulo-huachipato@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20140930T233000Z
+DTEND:20141001T011500Z
+SUMMARY:São Paulo 1-0 Huachipato
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estádio Cícero Pompeu de Toledo\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20141001-sao-paulo-huachipato-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20141001
+DTEND;VALUE=DATE:20141002
+SUMMARY:SÃO PAULO | Sudamericana | 1/8 final | 🏟️ | Huachipato
+DESCRIPTION:Başlanğıc: 01:30 (Europe/Madrid) · Copa Sudamericana\nStadi
+ on: Estádio Cícero Pompeu de Toledo\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20141016-huachipato-sao-paulo@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20141015T223000Z
+DTEND:20141016T001500Z
+SUMMARY:Huachipato 2-3 São Paulo
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio CAP\, Talcahuano
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20141016-huachipato-sao-paulo-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20141016
+DTEND;VALUE=DATE:20141017
+SUMMARY:SÃO PAULO | Sudamericana | 1/8 final | ✈️ | Huachipato
+DESCRIPTION:Başlanğıc: 00:30 (Europe/Madrid) · Copa Sudamericana\nStadi
+ on: Estadio CAP\, Talcahuano
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20141030-sao-paulo-emelec-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20141030
+DTEND;VALUE=DATE:20141031
+SUMMARY:SÃO PAULO | Sudamericana | 1/4 final | 🏟️ | Emelec
+DESCRIPTION:Başlanğıc: 23:15 (Europe/Madrid) · Copa Sudamericana\nStadi
+ on: Estádio Cícero Pompeu de Toledo\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20141030-sao-paulo-emelec@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20141030T221500Z
+DTEND:20141031T000000Z
+SUMMARY:São Paulo 4-2 Emelec
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estádio Cícero Pompeu de Toledo\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20141106-emelec-sao-paulo-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20141106
+DTEND;VALUE=DATE:20141107
+SUMMARY:SÃO PAULO | Sudamericana | 1/4 final | ✈️ | Emelec
+DESCRIPTION:Başlanğıc: 01:00 (Europe/Madrid) · Copa Sudamericana\nStadi
+ on: Estadio George Capwell\, Guayaquil
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20141106-emelec-sao-paulo@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20141106T000000Z
+DTEND:20141106T014500Z
+SUMMARY:Emelec 3-2 São Paulo
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio George Capwell\, Guayaquil
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20141120-atletico-nacional-sao-paulo-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20141120
+DTEND;VALUE=DATE:20141121
+SUMMARY:SÃO PAULO | Sudamericana | Yarımfinal | ✈️ | Atlético Nacion
+ al
+DESCRIPTION:Başlanğıc: 01:00 (Europe/Madrid) · Copa Sudamericana\nStadi
+ on: Estadio Atanasio Girardot\, Medellín
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20141120-atletico-nacional-sao-paulo@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20141120T000000Z
+DTEND:20141120T014500Z
+SUMMARY:Atlético Nacional 1-0 São Paulo
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Atanasio Girardot\, Medellín
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20141127-sao-paulo-atletico-nacional-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20141127
+DTEND;VALUE=DATE:20141128
+SUMMARY:SÃO PAULO | Sudamericana | Yarımfinal | 🏟️ | Atlético Nacio
+ nal
+DESCRIPTION:Başlanğıc: 01:00 (Europe/Madrid) · Copa Sudamericana\nStadi
+ on: Estádio Cícero Pompeu de Toledo\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20141127-sao-paulo-atletico-nacional@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20141127T000000Z
+DTEND:20141127T014500Z
+SUMMARY:São Paulo 1-0 Atlético Nacional
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estádio Cícero Pompeu de Toledo\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20150219-corinthians-sao-paulo-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20150219
+DTEND;VALUE=DATE:20150220
+SUMMARY:SÃO PAULO | Libertadores | Grup 2 | ✈️ | Corinthians 🇧🇷
+DESCRIPTION:Başlanğıc: 01:00 (Europe/Madrid) · Copa Libertadores\nStadi
+ on: Arena Corinthians\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20150219-corinthians-sao-paulo@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20150219T000000Z
+DTEND:20150219T014500Z
+SUMMARY:Corinthians 2-0 São Paulo
+DESCRIPTION:Copa Libertadores
+LOCATION:Arena Corinthians\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20150226-sao-paulo-danubio-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20150226
+DTEND;VALUE=DATE:20150227
+SUMMARY:SÃO PAULO | Libertadores | Grup 2 | 🏟️ | Danubio
+DESCRIPTION:Başlanğıc: 02:00 (Europe/Madrid) · Copa Libertadores\nStadi
+ on: Estádio do Morumbi\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20150226-sao-paulo-danubio@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20150226T010000Z
+DTEND:20150226T024500Z
+SUMMARY:São Paulo 4-0 Danubio
+DESCRIPTION:Copa Libertadores
+LOCATION:Estádio do Morumbi\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20150319-sao-paulo-san-lorenzo-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20150319
+DTEND;VALUE=DATE:20150320
+SUMMARY:SÃO PAULO | Libertadores | Grup 2 | 🏟️ | San Lorenzo
+DESCRIPTION:Başlanğıc: 02:00 (Europe/Madrid) · Copa Libertadores\nStadi
+ on: Estádio do Morumbi\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20150319-sao-paulo-san-lorenzo@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20150319T010000Z
+DTEND:20150319T024500Z
+SUMMARY:São Paulo 1-0 San Lorenzo
+DESCRIPTION:Copa Libertadores
+LOCATION:Estádio do Morumbi\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20150402-san-lorenzo-sao-paulo@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20150401T224500Z
+DTEND:20150402T003000Z
+SUMMARY:San Lorenzo 1-0 São Paulo
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Pedro Bidegain\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20150402-san-lorenzo-sao-paulo-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20150402
+DTEND;VALUE=DATE:20150403
+SUMMARY:SÃO PAULO | Libertadores | Grup 2 | ✈️ | San Lorenzo
+DESCRIPTION:Başlanğıc: 00:45 (Europe/Madrid) · Copa Libertadores\nStadi
+ on: Estadio Pedro Bidegain\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20150416-danubio-sao-paulo-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20150416
+DTEND;VALUE=DATE:20150417
+SUMMARY:SÃO PAULO | Libertadores | Grup 2 | ✈️ | Danubio
+DESCRIPTION:Başlanğıc: 03:00 (Europe/Madrid) · Copa Libertadores\nStadi
+ on: Estadio Luis Franzini\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20150416-danubio-sao-paulo@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20150416T010000Z
+DTEND:20150416T024500Z
+SUMMARY:Danubio 1-2 São Paulo
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Luis Franzini\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20150423-sao-paulo-corinthians-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20150423
+DTEND;VALUE=DATE:20150424
+SUMMARY:SÃO PAULO | Libertadores | Grup 2 | 🏟️ | Corinthians 🇧🇷
+DESCRIPTION:Başlanğıc: 03:00 (Europe/Madrid) · Copa Libertadores\nStadi
+ on: Estádio do Morumbi\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20150423-sao-paulo-corinthians@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20150423T010000Z
+DTEND:20150423T024500Z
+SUMMARY:São Paulo 2-0 Corinthians
+DESCRIPTION:Copa Libertadores
+LOCATION:Estádio do Morumbi\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20150507-sao-paulo-cruzeiro-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20150507
+DTEND;VALUE=DATE:20150508
+SUMMARY:SÃO PAULO | Libertadores | 1/8 final | 🏟️ | Cruzeiro 🇧🇷
+DESCRIPTION:Başlanğıc: 03:00 (Europe/Madrid) · Copa Libertadores\nStadi
+ on: Estádio do Morumbi\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20150507-sao-paulo-cruzeiro@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20150507T010000Z
+DTEND:20150507T024500Z
+SUMMARY:São Paulo 1-0 Cruzeiro
+DESCRIPTION:Copa Libertadores
+LOCATION:Estádio do Morumbi\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20150514-cruzeiro-sao-paulo@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20150513T223000Z
+DTEND:20150514T001500Z
+SUMMARY:Cruzeiro 1-0 São Paulo
+DESCRIPTION:Copa Libertadores
+LOCATION:Estádio Mineirão\, Belo Horizonte
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20150514-cruzeiro-sao-paulo-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20150514
+DTEND;VALUE=DATE:20150515
+SUMMARY:SÃO PAULO | Libertadores | 1/8 final | ✈️ | Cruzeiro 🇧🇷
+DESCRIPTION:Başlanğıc: 00:30 (Europe/Madrid) · Copa Libertadores\nStadi
+ on: Estádio Mineirão\, Belo Horizonte
+END:VEVENT
+BEGIN:VEVENT
 UID:copadobrasil-20150821-sao-paulo-ceara-dia@sportcal
 DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20150821
@@ -438,6 +1315,262 @@ DTEND:20151029T014500Z
 SUMMARY:Santos 3-1 São Paulo
 DESCRIPTION:Copa do Brasil
 LOCATION:Vila Belmiro\, Santos
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20160204-universidad-cesar-vallejo-sao-paulo@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20160203T234500Z
+DTEND:20160204T013000Z
+SUMMARY:Universidad César Vallejo 1-1 São Paulo
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Mansiche\, Trujillo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20160204-universidad-cesar-vallejo-sao-paulo-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20160204
+DTEND;VALUE=DATE:20160205
+SUMMARY:SÃO PAULO | Libertadores | First stage | ✈️ | Universidad Cés
+ ar Vallejo
+DESCRIPTION:Başlanğıc: 00:45 (Europe/Madrid) · Copa Libertadores\nStadi
+ on: Estadio Mansiche\, Trujillo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20160211-sao-paulo-universidad-cesar-vallejo@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20160210T234500Z
+DTEND:20160211T013000Z
+SUMMARY:São Paulo 1-0 Universidad César Vallejo
+DESCRIPTION:Copa Libertadores
+LOCATION:Estádio do Pacaembu\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20160211-sao-paulo-universidad-cesar-vallejo-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20160211
+DTEND;VALUE=DATE:20160212
+SUMMARY:SÃO PAULO | Libertadores | First stage | 🏟️ | Universidad Cé
+ sar Vallejo
+DESCRIPTION:Başlanğıc: 00:45 (Europe/Madrid) · Copa Libertadores\nStadi
+ on: Estádio do Pacaembu\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20160217-sao-paulo-the-strongest-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20160217
+DTEND;VALUE=DATE:20160218
+SUMMARY:SÃO PAULO | Libertadores | Grup 1 | 🏟️ | The Strongest
+DESCRIPTION:Başlanğıc: 22:30 (Europe/Madrid) · Copa Libertadores\nStadi
+ on: Estádio do Pacaembu\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20160217-sao-paulo-the-strongest@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20160217T213000Z
+DTEND:20160217T231500Z
+SUMMARY:São Paulo 0-1 The Strongest
+DESCRIPTION:Copa Libertadores
+LOCATION:Estádio do Pacaembu\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20160310-river-plate-sao-paulo-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20160310
+DTEND;VALUE=DATE:20160311
+SUMMARY:SÃO PAULO | Libertadores | Grup 1 | ✈️ | River Plate
+DESCRIPTION:Başlanğıc: 23:30 (Europe/Madrid) · Copa Libertadores\nStadi
+ on: Estadio Antonio Vespucio Liberti\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20160310-river-plate-sao-paulo@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20160310T223000Z
+DTEND:20160311T001500Z
+SUMMARY:River Plate 1-1 São Paulo
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Antonio Vespucio Liberti\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20160316-trujillanos-sao-paulo-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20160316
+DTEND;VALUE=DATE:20160317
+SUMMARY:SÃO PAULO | Libertadores | Grup 1 | ✈️ | Trujillanos
+DESCRIPTION:Başlanğıc: 22:30 (Europe/Madrid) · Copa Libertadores\nStadi
+ on: Estadio José Alberto Pérez\, Valera
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20160316-trujillanos-sao-paulo@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20160316T213000Z
+DTEND:20160316T231500Z
+SUMMARY:Trujillanos 1-1 São Paulo
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio José Alberto Pérez\, Valera
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20160406-sao-paulo-trujillanos-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20160406
+DTEND;VALUE=DATE:20160407
+SUMMARY:SÃO PAULO | Libertadores | Grup 1 | 🏟️ | Trujillanos
+DESCRIPTION:Başlanğıc: 02:45 (Europe/Madrid) · Copa Libertadores\nStadi
+ on: Estádio do Morumbi\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20160406-sao-paulo-trujillanos@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20160406T004500Z
+DTEND:20160406T023000Z
+SUMMARY:São Paulo 6-0 Trujillanos
+DESCRIPTION:Copa Libertadores
+LOCATION:Estádio do Morumbi\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20160414-sao-paulo-river-plate-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20160414
+DTEND;VALUE=DATE:20160415
+SUMMARY:SÃO PAULO | Libertadores | Grup 1 | 🏟️ | River Plate
+DESCRIPTION:Başlanğıc: 02:45 (Europe/Madrid) · Copa Libertadores\nStadi
+ on: Estádio do Morumbi\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20160414-sao-paulo-river-plate@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20160414T004500Z
+DTEND:20160414T023000Z
+SUMMARY:São Paulo 2-1 River Plate
+DESCRIPTION:Copa Libertadores
+LOCATION:Estádio do Morumbi\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20160422-the-strongest-sao-paulo-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20160422
+DTEND;VALUE=DATE:20160423
+SUMMARY:SÃO PAULO | Libertadores | Grup 1 | ✈️ | The Strongest
+DESCRIPTION:Başlanğıc: 02:45 (Europe/Madrid) · Copa Libertadores\nStadi
+ on: Estadio Hernando Siles\, La Paz
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20160422-the-strongest-sao-paulo@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20160422T004500Z
+DTEND:20160422T023000Z
+SUMMARY:The Strongest 1-1 São Paulo
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Hernando Siles\, La Paz
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20160429-sao-paulo-toluca-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20160429
+DTEND;VALUE=DATE:20160430
+SUMMARY:SÃO PAULO | Libertadores | 1/8 final | 🏟️ | Toluca
+DESCRIPTION:Başlanğıc: 02:45 (Europe/Madrid) · Copa Libertadores\nStadi
+ on: Estádio do Morumbi\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20160429-sao-paulo-toluca@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20160429T004500Z
+DTEND:20160429T023000Z
+SUMMARY:São Paulo 4-0 Toluca
+DESCRIPTION:Copa Libertadores
+LOCATION:Estádio do Morumbi\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20160505-toluca-sao-paulo@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20160504T221500Z
+DTEND:20160505T000000Z
+SUMMARY:Toluca 3-1 São Paulo
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Nemesio Díez\, Toluca
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20160505-toluca-sao-paulo-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20160505
+DTEND;VALUE=DATE:20160506
+SUMMARY:SÃO PAULO | Libertadores | 1/8 final | ✈️ | Toluca
+DESCRIPTION:Başlanğıc: 00:15 (Europe/Madrid) · Copa Libertadores\nStadi
+ on: Estadio Nemesio Díez\, Toluca
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20160512-sao-paulo-atletico-mineiro-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20160512
+DTEND;VALUE=DATE:20160513
+SUMMARY:SÃO PAULO | Libertadores | 1/4 final | 🏟️ | Atlético Mineiro
+DESCRIPTION:Başlanğıc: 02:45 (Europe/Madrid) · Copa Libertadores\nStadi
+ on: Estádio do Morumbi\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20160512-sao-paulo-atletico-mineiro@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20160512T004500Z
+DTEND:20160512T023000Z
+SUMMARY:São Paulo 1-0 Atlético Mineiro
+DESCRIPTION:Copa Libertadores
+LOCATION:Estádio do Morumbi\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20160519-atletico-mineiro-sao-paulo-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20160519
+DTEND;VALUE=DATE:20160520
+SUMMARY:SÃO PAULO | Libertadores | 1/4 final | ✈️ | Atlético Mineiro
+DESCRIPTION:Başlanğıc: 02:45 (Europe/Madrid) · Copa Libertadores\nStadi
+ on: Estádio Independência\, Belo Horizonte
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20160519-atletico-mineiro-sao-paulo@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20160519T004500Z
+DTEND:20160519T023000Z
+SUMMARY:Atlético Mineiro 2-1 São Paulo
+DESCRIPTION:Copa Libertadores
+LOCATION:Estádio Independência\, Belo Horizonte
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20160707-sao-paulo-atletico-nacional-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20160707
+DTEND;VALUE=DATE:20160708
+SUMMARY:SÃO PAULO | Libertadores | Yarımfinal | 🏟️ | Atlético Nacio
+ nal
+DESCRIPTION:Başlanğıc: 02:45 (Europe/Madrid) · Copa Libertadores\nStadi
+ on: Estádio do Morumbi\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20160707-sao-paulo-atletico-nacional@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20160707T004500Z
+DTEND:20160707T023000Z
+SUMMARY:São Paulo 0-2 Atlético Nacional
+DESCRIPTION:Copa Libertadores
+LOCATION:Estádio do Morumbi\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20160714-atletico-nacional-sao-paulo-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20160714
+DTEND;VALUE=DATE:20160715
+SUMMARY:SÃO PAULO | Libertadores | Yarımfinal | ✈️ | Atlético Nacion
+ al
+DESCRIPTION:Başlanğıc: 02:45 (Europe/Madrid) · Copa Libertadores\nStadi
+ on: Estadio Atanasio Girardot\, Medellín
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20160714-atletico-nacional-sao-paulo@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20160714T004500Z
+DTEND:20160714T023000Z
+SUMMARY:Atlético Nacional 2-1 São Paulo
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Atanasio Girardot\, Medellín
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20160824-sao-paulo-juventude-dia@sportcal
@@ -553,6 +1686,25 @@ DESCRIPTION:Copa do Brasil
 LOCATION:Frasqueirão\, Natal
 END:VEVENT
 BEGIN:VEVENT
+UID:sudamericana-20170406-defensa-y-justicia-sao-paulo@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20170405T221500Z
+DTEND:20170406T000000Z
+SUMMARY:Defensa y Justicia 0-0 São Paulo
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Ciudad de Lanús\, Lanús
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20170406-defensa-y-justicia-sao-paulo-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20170406
+DTEND;VALUE=DATE:20170407
+SUMMARY:SÃO PAULO | Sudamericana | Elimination phase | ✈️ | Defensa y 
+ Justicia
+DESCRIPTION:Başlanğıc: 00:15 (Europe/Madrid) · Copa Sudamericana\nStadi
+ on: Estadio Ciudad de Lanús\, Lanús
+END:VEVENT
+BEGIN:VEVENT
 UID:copadobrasil-20170414-sao-paulo-cruzeiro-dia@sportcal
 DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20170414
@@ -589,6 +1741,25 @@ SUMMARY:SÃO PAULO | Copa do Brasil | Dördüncü mərhələ | ✈️ | Cru
  zeiro 🇧🇷
 DESCRIPTION:Başlanğıc: 00:30 (Europe/Madrid) · Copa do Brasil\nStadion:
   Mineirão\, Belo Horizonte
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20170512-sao-paulo-defensa-y-justicia-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20170512
+DTEND;VALUE=DATE:20170513
+SUMMARY:SÃO PAULO | Sudamericana | Elimination phase | 🏟️ | Defensa y
+  Justicia
+DESCRIPTION:Başlanğıc: 02:45 (Europe/Madrid) · Copa Sudamericana\nStadi
+ on: Estádio do Morumbi\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20170512-sao-paulo-defensa-y-justicia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20170512T004500Z
+DTEND:20170512T023000Z
+SUMMARY:São Paulo 1-1 Defensa y Justicia
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estádio do Morumbi\, São Paulo
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20180201-madureira-sao-paulo-dia@sportcal
@@ -683,6 +1854,24 @@ DESCRIPTION:Copa do Brasil
 LOCATION:Arena da Baixada\, Curitiba
 END:VEVENT
 BEGIN:VEVENT
+UID:sudamericana-20180413-rosario-central-sao-paulo-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20180413
+DTEND;VALUE=DATE:20180414
+SUMMARY:SÃO PAULO | Sudamericana | First stage | ✈️ | Rosario Central
+DESCRIPTION:Başlanğıc: 02:30 (Europe/Madrid) · Copa Sudamericana\nStadi
+ on: Estadio Gigante de Arroyito\, Rosario
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20180413-rosario-central-sao-paulo@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20180413T003000Z
+DTEND:20180413T021500Z
+SUMMARY:Rosario Central 0-0 São Paulo
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Gigante de Arroyito\, Rosario
+END:VEVENT
+BEGIN:VEVENT
 UID:copadobrasil-20180420-sao-paulo-atletico-paranaense@sportcal
 DTSTAMP:20261217T075950Z
 DTSTART:20180419T221500Z
@@ -700,6 +1889,96 @@ SUMMARY:SÃO PAULO | Copa do Brasil | Fourth Stage | 🏟️ | Atlético Pa
  ranaense 🇧🇷
 DESCRIPTION:Başlanğıc: 00:15 (Europe/Madrid) · Copa do Brasil\nStadion:
   Estádio do Morumbi\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20180510-sao-paulo-rosario-central-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20180510
+DTEND;VALUE=DATE:20180511
+SUMMARY:SÃO PAULO | Sudamericana | First stage | 🏟️ | Rosario Central
+DESCRIPTION:Başlanğıc: 02:45 (Europe/Madrid) · Copa Sudamericana\nStadi
+ on: Estádio do Morumbi\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20180510-sao-paulo-rosario-central@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20180510T004500Z
+DTEND:20180510T023000Z
+SUMMARY:São Paulo 1-0 Rosario Central
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estádio do Morumbi\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20180803-sao-paulo-colon@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20180802T223000Z
+DTEND:20180803T001500Z
+SUMMARY:São Paulo 0-1 Colón
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estádio do Morumbi\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20180803-sao-paulo-colon-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20180803
+DTEND;VALUE=DATE:20180804
+SUMMARY:SÃO PAULO | Sudamericana | Second stage | 🏟️ | Colón
+DESCRIPTION:Başlanğıc: 00:30 (Europe/Madrid) · Copa Sudamericana\nStadi
+ on: Estádio do Morumbi\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20180817-colon-sao-paulo-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20180817
+DTEND;VALUE=DATE:20180818
+SUMMARY:SÃO PAULO | Sudamericana | Second stage | ✈️ | Colón
+DESCRIPTION:Başlanğıc: 02:45 (Europe/Madrid) · Copa Sudamericana\nStadi
+ on: Estadio Brigadier General Estanislao López\, Santa Fe
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20180817-colon-sao-paulo@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20180817T004500Z
+DTEND:20180817T023000Z
+SUMMARY:Colón 0-1 São Paulo
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Brigadier General Estanislao López\, Santa Fe
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20190207-talleres-sao-paulo@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20190206T233000Z
+DTEND:20190207T011500Z
+SUMMARY:Talleres 2-0 São Paulo
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Mario Alberto Kempes\, Córdoba
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20190207-talleres-sao-paulo-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20190207
+DTEND;VALUE=DATE:20190208
+SUMMARY:SÃO PAULO | Libertadores | Second stage | ✈️ | Talleres
+DESCRIPTION:Başlanğıc: 00:30 (Europe/Madrid) · Copa Libertadores\nStadi
+ on: Estadio Mario Alberto Kempes\, Córdoba
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20190214-sao-paulo-talleres@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20190213T233000Z
+DTEND:20190214T011500Z
+SUMMARY:São Paulo 0-0 Talleres
+DESCRIPTION:Copa Libertadores
+LOCATION:Estádio do Morumbi\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20190214-sao-paulo-talleres-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20190214
+DTEND;VALUE=DATE:20190215
+SUMMARY:SÃO PAULO | Libertadores | Second stage | 🏟️ | Talleres
+DESCRIPTION:Başlanğıc: 00:30 (Europe/Madrid) · Copa Libertadores\nStadi
+ on: Estádio do Morumbi\, São Paulo
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20190523-sao-paulo-bahia-dia@sportcal
@@ -738,6 +2017,96 @@ DESCRIPTION:Copa do Brasil
 LOCATION:Arena Fonte Nova\, Salvador
 END:VEVENT
 BEGIN:VEVENT
+UID:libertadores-20200306-binacional-sao-paulo-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20200306
+DTEND;VALUE=DATE:20200307
+SUMMARY:SÃO PAULO | Libertadores | Qrup D | ✈️ | Binacional
+DESCRIPTION:Başlanğıc: 01:00 (Europe/Madrid) · Copa Libertadores\nStadi
+ on: Estadio Guillermo Briceño Rosamedina\, Juliaca
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20200306-binacional-sao-paulo@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20200306T000000Z
+DTEND:20200306T014500Z
+SUMMARY:Binacional 2-1 São Paulo
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Guillermo Briceño Rosamedina\, Juliaca
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20200312-sao-paulo-ldu-quito-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20200312
+DTEND;VALUE=DATE:20200313
+SUMMARY:SÃO PAULO | Libertadores | Qrup D | 🏟️ | LDU Quito 🇪🇨
+DESCRIPTION:Başlanğıc: 01:30 (Europe/Madrid) · Copa Libertadores\nStadi
+ on: Estádio do Morumbi\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20200312-sao-paulo-ldu-quito@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20200312T003000Z
+DTEND:20200312T021500Z
+SUMMARY:São Paulo 3-0 LDU Quito
+DESCRIPTION:Copa Libertadores
+LOCATION:Estádio do Morumbi\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20200918-sao-paulo-river-plate@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20200917T220000Z
+DTEND:20200917T234500Z
+SUMMARY:São Paulo 2-2 River Plate
+DESCRIPTION:Copa Libertadores
+LOCATION:Estádio do Morumbi\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20200918-sao-paulo-river-plate-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20200918
+DTEND;VALUE=DATE:20200919
+SUMMARY:SÃO PAULO | Libertadores | Qrup D | 🏟️ | River Plate
+DESCRIPTION:Başlanğıc: 00:00 (Europe/Madrid) · Copa Libertadores\nStadi
+ on: Estádio do Morumbi\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20200923-ldu-quito-sao-paulo-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20200923
+DTEND;VALUE=DATE:20200924
+SUMMARY:SÃO PAULO | Libertadores | Qrup D | ✈️ | LDU Quito 🇪🇨
+DESCRIPTION:Başlanğıc: 02:30 (Europe/Madrid) · Copa Libertadores\nStadi
+ on: Estadio Rodrigo Paz Delgado\, Quito
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20200923-ldu-quito-sao-paulo@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20200923T003000Z
+DTEND:20200923T021500Z
+SUMMARY:LDU Quito 4-2 São Paulo
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Rodrigo Paz Delgado\, Quito
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20201001-river-plate-sao-paulo-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20201001
+DTEND;VALUE=DATE:20201002
+SUMMARY:SÃO PAULO | Libertadores | Qrup D | ✈️ | River Plate
+DESCRIPTION:Başlanğıc: 02:30 (Europe/Madrid) · Copa Libertadores\nStadi
+ on: Estadio Libertadores de América\, Avellaneda
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20201001-river-plate-sao-paulo@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20201001T003000Z
+DTEND:20201001T021500Z
+SUMMARY:River Plate 2-1 São Paulo
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Libertadores de América\, Avellaneda
+END:VEVENT
+BEGIN:VEVENT
 UID:copadobrasil-20201015-fortaleza-sao-paulo@sportcal
 DTSTAMP:20261217T075950Z
 DTSTART:20201014T221500Z
@@ -757,6 +2126,24 @@ DESCRIPTION:Başlanğıc: 00:15 (Europe/Madrid) · Copa do Brasil\nStadion:
   Castelão\, Fortaleza
 END:VEVENT
 BEGIN:VEVENT
+UID:libertadores-20201021-sao-paulo-binacional-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20201021
+DTEND;VALUE=DATE:20201022
+SUMMARY:SÃO PAULO | Libertadores | Qrup D | 🏟️ | Binacional
+DESCRIPTION:Başlanğıc: 02:30 (Europe/Madrid) · Copa Libertadores\nStadi
+ on: Estádio do Morumbi\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20201021-sao-paulo-binacional@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20201021T003000Z
+DTEND:20201021T021500Z
+SUMMARY:São Paulo 5-1 Binacional
+DESCRIPTION:Copa Libertadores
+LOCATION:Estádio do Morumbi\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
 UID:copadobrasil-20201026-sao-paulo-fortaleza@sportcal
 DTSTAMP:20261217T075950Z
 DTSTART:20201025T233000Z
@@ -774,6 +2161,42 @@ SUMMARY:SÃO PAULO | Copa do Brasil | 1/8 final | 🏟️ | Fortaleza 🇧
  🇷
 DESCRIPTION:Başlanğıc: 00:30 (Europe/Madrid) · Copa do Brasil\nStadion:
   Estádio do Morumbi\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20201028-lanus-sao-paulo-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20201028
+DTEND;VALUE=DATE:20201029
+SUMMARY:SÃO PAULO | Sudamericana | Second stage | ✈️ | Lanús
+DESCRIPTION:Başlanğıc: 23:15 (Europe/Madrid) · Copa Sudamericana\nStadi
+ on: Estadio Ciudad de Lanús\, Lanús
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20201028-lanus-sao-paulo@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20201028T221500Z
+DTEND:20201029T000000Z
+SUMMARY:Lanús 3-2 São Paulo
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Ciudad de Lanús\, Lanús
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20201104-sao-paulo-lanus-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20201104
+DTEND;VALUE=DATE:20201105
+SUMMARY:SÃO PAULO | Sudamericana | Second stage | 🏟️ | Lanús
+DESCRIPTION:Başlanğıc: 23:15 (Europe/Madrid) · Copa Sudamericana\nStadi
+ on: Estádio do Morumbi\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20201104-sao-paulo-lanus@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20201104T221500Z
+DTEND:20201105T000000Z
+SUMMARY:São Paulo 4-3 Lanús
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estádio do Morumbi\, São Paulo
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20201112-flamengo-sao-paulo-dia@sportcal
@@ -852,6 +2275,114 @@ DESCRIPTION:Copa do Brasil
 LOCATION:Estádio do Morumbi\, São Paulo
 END:VEVENT
 BEGIN:VEVENT
+UID:libertadores-20210421-sporting-cristal-sao-paulo-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20210421
+DTEND;VALUE=DATE:20210422
+SUMMARY:SÃO PAULO | Libertadores | Qrup E | ✈️ | Sporting Cristal
+DESCRIPTION:Başlanğıc: 02:30 (Europe/Madrid) · Copa Libertadores\nStadi
+ on: Estadio Nacional\, Lima
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20210421-sporting-cristal-sao-paulo@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20210421T003000Z
+DTEND:20210421T021500Z
+SUMMARY:Sporting Cristal 0-3 São Paulo
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Nacional\, Lima
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20210430-sao-paulo-rentistas-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20210430
+DTEND;VALUE=DATE:20210501
+SUMMARY:SÃO PAULO | Libertadores | Qrup E | 🏟️ | Rentistas
+DESCRIPTION:Başlanğıc: 02:00 (Europe/Madrid) · Copa Libertadores\nStadi
+ on: Estádio do Morumbi\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20210430-sao-paulo-rentistas@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20210430T000000Z
+DTEND:20210430T014500Z
+SUMMARY:São Paulo 2-0 Rentistas
+DESCRIPTION:Copa Libertadores
+LOCATION:Estádio do Morumbi\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20210506-racing-sao-paulo@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20210505T220000Z
+DTEND:20210505T234500Z
+SUMMARY:Racing 0-0 São Paulo
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Presidente Juan Domingo Perón\, Avellaneda
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20210506-racing-sao-paulo-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20210506
+DTEND;VALUE=DATE:20210507
+SUMMARY:SÃO PAULO | Libertadores | Qrup E | ✈️ | Racing
+DESCRIPTION:Başlanğıc: 00:00 (Europe/Madrid) · Copa Libertadores\nStadi
+ on: Estadio Presidente Juan Domingo Perón\, Avellaneda
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20210513-rentistas-sao-paulo@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20210512T220000Z
+DTEND:20210512T234500Z
+SUMMARY:Rentistas 1-1 São Paulo
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Centenario\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20210513-rentistas-sao-paulo-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20210513
+DTEND;VALUE=DATE:20210514
+SUMMARY:SÃO PAULO | Libertadores | Qrup E | ✈️ | Rentistas
+DESCRIPTION:Başlanğıc: 00:00 (Europe/Madrid) · Copa Libertadores\nStadi
+ on: Estadio Centenario\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20210519-sao-paulo-racing-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20210519
+DTEND;VALUE=DATE:20210520
+SUMMARY:SÃO PAULO | Libertadores | Qrup E | 🏟️ | Racing
+DESCRIPTION:Başlanğıc: 02:30 (Europe/Madrid) · Copa Libertadores\nStadi
+ on: Estádio do Morumbi\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20210519-sao-paulo-racing@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20210519T003000Z
+DTEND:20210519T021500Z
+SUMMARY:São Paulo 0-1 Racing
+DESCRIPTION:Copa Libertadores
+LOCATION:Estádio do Morumbi\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20210526-sao-paulo-sporting-cristal-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20210526
+DTEND;VALUE=DATE:20210527
+SUMMARY:SÃO PAULO | Libertadores | Qrup E | 🏟️ | Sporting Cristal
+DESCRIPTION:Başlanğıc: 02:30 (Europe/Madrid) · Copa Libertadores\nStadi
+ on: Estádio do Morumbi\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20210526-sao-paulo-sporting-cristal@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20210526T003000Z
+DTEND:20210526T021500Z
+SUMMARY:São Paulo 3-0 Sporting Cristal
+DESCRIPTION:Copa Libertadores
+LOCATION:Estádio do Morumbi\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
 UID:copadobrasil-20210602-4-de-julho-sao-paulo-dia@sportcal
 DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20210602
@@ -890,6 +2421,42 @@ DESCRIPTION:Başlanğıc: 00:00 (Europe/Madrid) · Copa do Brasil\nStadion:
   Estádio do Morumbi\, São Paulo
 END:VEVENT
 BEGIN:VEVENT
+UID:libertadores-20210714-sao-paulo-racing-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20210714
+DTEND;VALUE=DATE:20210715
+SUMMARY:SÃO PAULO | Libertadores | 1/8 final | 🏟️ | Racing
+DESCRIPTION:Başlanğıc: 02:30 (Europe/Madrid) · Copa Libertadores\nStadi
+ on: Estádio do Morumbi\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20210714-sao-paulo-racing@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20210714T003000Z
+DTEND:20210714T021500Z
+SUMMARY:São Paulo 1-1 Racing
+DESCRIPTION:Copa Libertadores
+LOCATION:Estádio do Morumbi\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20210721-racing-sao-paulo-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20210721
+DTEND;VALUE=DATE:20210722
+SUMMARY:SÃO PAULO | Libertadores | 1/8 final | ✈️ | Racing
+DESCRIPTION:Başlanğıc: 02:30 (Europe/Madrid) · Copa Libertadores\nStadi
+ on: Estadio Presidente Juan Domingo Perón\, Avellaneda
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20210721-racing-sao-paulo@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20210721T003000Z
+DTEND:20210721T021500Z
+SUMMARY:Racing 1-3 São Paulo
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Presidente Juan Domingo Perón\, Avellaneda
+END:VEVENT
+BEGIN:VEVENT
 UID:copadobrasil-20210729-sao-paulo-vasco-da-gama-dia@sportcal
 DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20210729
@@ -926,6 +2493,43 @@ DTEND:20210805T021500Z
 SUMMARY:Vasco da Gama 1-2 São Paulo
 DESCRIPTION:Copa do Brasil
 LOCATION:Estádio São Januário\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20210811-sao-paulo-palmeiras-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20210811
+DTEND;VALUE=DATE:20210812
+SUMMARY:SÃO PAULO | Libertadores | 1/4 final | 🏟️ | Palmeiras 🇧
+ 🇷
+DESCRIPTION:Başlanğıc: 02:30 (Europe/Madrid) · Copa Libertadores\nStadi
+ on: Estádio do Morumbi\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20210811-sao-paulo-palmeiras@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20210811T003000Z
+DTEND:20210811T021500Z
+SUMMARY:São Paulo 1-1 Palmeiras
+DESCRIPTION:Copa Libertadores
+LOCATION:Estádio do Morumbi\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20210818-palmeiras-sao-paulo-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20210818
+DTEND;VALUE=DATE:20210819
+SUMMARY:SÃO PAULO | Libertadores | 1/4 final | ✈️ | Palmeiras 🇧🇷
+DESCRIPTION:Başlanğıc: 02:30 (Europe/Madrid) · Copa Libertadores\nStadi
+ on: Allianz Parque\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20210818-palmeiras-sao-paulo@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20210818T003000Z
+DTEND:20210818T021500Z
+SUMMARY:Palmeiras 3-0 São Paulo
+DESCRIPTION:Copa Libertadores
+LOCATION:Allianz Parque\, São Paulo
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20210826-sao-paulo-fortaleza-dia@sportcal
@@ -1003,6 +2607,42 @@ DESCRIPTION:Copa do Brasil
 LOCATION:Estádio do Morumbi\, São Paulo
 END:VEVENT
 BEGIN:VEVENT
+UID:sudamericana-20220408-ayacucho-sao-paulo-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20220408
+DTEND;VALUE=DATE:20220409
+SUMMARY:SÃO PAULO | Sudamericana | Qrup D | ✈️ | Ayacucho
+DESCRIPTION:Başlanğıc: 02:30 (Europe/Madrid) · Copa Sudamericana\nStadi
+ on: Estadio Nacional\, Lima
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20220408-ayacucho-sao-paulo@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20220408T003000Z
+DTEND:20220408T021500Z
+SUMMARY:Ayacucho 2-3 São Paulo
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Nacional\, Lima
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20220415-sao-paulo-everton@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20220414T221500Z
+DTEND:20220415T000000Z
+SUMMARY:São Paulo 2-0 Everton
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estádio do Morumbi\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20220415-sao-paulo-everton-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20220415
+DTEND;VALUE=DATE:20220416
+SUMMARY:SÃO PAULO | Sudamericana | Qrup D | 🏟️ | Everton
+DESCRIPTION:Başlanğıc: 00:15 (Europe/Madrid) · Copa Sudamericana\nStadi
+ on: Estádio do Morumbi\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
 UID:copadobrasil-20220421-juventude-sao-paulo@sportcal
 DTSTAMP:20261217T075950Z
 DTSTART:20220420T223000Z
@@ -1019,6 +2659,42 @@ DTEND;VALUE=DATE:20220422
 SUMMARY:SÃO PAULO | Copa do Brasil | Matches | ✈️ | Juventude 🇧🇷
 DESCRIPTION:Başlanğıc: 00:30 (Europe/Madrid) · Copa do Brasil\nStadion:
   Estádio Alfredo Jaconi\, Caxias do Sul
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20220429-jorge-wilstermann-sao-paulo@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20220428T221500Z
+DTEND:20220429T000000Z
+SUMMARY:Jorge Wilstermann 1-3 São Paulo
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Félix Capriles\, Cochabamba
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20220429-jorge-wilstermann-sao-paulo-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20220429
+DTEND;VALUE=DATE:20220430
+SUMMARY:SÃO PAULO | Sudamericana | Qrup D | ✈️ | Jorge Wilstermann
+DESCRIPTION:Başlanğıc: 00:15 (Europe/Madrid) · Copa Sudamericana\nStadi
+ on: Estadio Félix Capriles\, Cochabamba
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20220506-everton-sao-paulo@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20220505T221500Z
+DTEND:20220506T000000Z
+SUMMARY:Everton 0-0 São Paulo
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Sausalito\, Viña del Mar
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20220506-everton-sao-paulo-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20220506
+DTEND;VALUE=DATE:20220507
+SUMMARY:SÃO PAULO | Sudamericana | Qrup D | ✈️ | Everton
+DESCRIPTION:Başlanğıc: 00:15 (Europe/Madrid) · Copa Sudamericana\nStadi
+ on: Estadio Sausalito\, Viña del Mar
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20220513-sao-paulo-juventude@sportcal
@@ -1040,6 +2716,42 @@ DESCRIPTION:Başlanğıc: 00:30 (Europe/Madrid) · Copa do Brasil\nStadion:
   Arena Barueri\, Barueri
 END:VEVENT
 BEGIN:VEVENT
+UID:sudamericana-20220520-sao-paulo-jorge-wilstermann-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20220520
+DTEND;VALUE=DATE:20220521
+SUMMARY:SÃO PAULO | Sudamericana | Qrup D | 🏟️ | Jorge Wilstermann
+DESCRIPTION:Başlanğıc: 02:30 (Europe/Madrid) · Copa Sudamericana\nStadi
+ on: Estádio do Morumbi\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20220520-sao-paulo-jorge-wilstermann@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20220520T003000Z
+DTEND:20220520T021500Z
+SUMMARY:São Paulo 3-0 Jorge Wilstermann
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estádio do Morumbi\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20220526-sao-paulo-ayacucho@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20220525T221500Z
+DTEND:20220526T000000Z
+SUMMARY:São Paulo 1-0 Ayacucho
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estádio do Morumbi\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20220526-sao-paulo-ayacucho-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20220526
+DTEND;VALUE=DATE:20220527
+SUMMARY:SÃO PAULO | Sudamericana | Qrup D | 🏟️ | Ayacucho
+DESCRIPTION:Başlanğıc: 00:15 (Europe/Madrid) · Copa Sudamericana\nStadi
+ on: Estádio do Morumbi\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
 UID:copadobrasil-20220624-sao-paulo-palmeiras@sportcal
 DTSTAMP:20261217T075950Z
 DTSTART:20220623T230000Z
@@ -1057,6 +2769,44 @@ SUMMARY:SÃO PAULO | Copa do Brasil | 1/8 final | 🏟️ | Palmeiras 🇧
  🇷
 DESCRIPTION:Başlanğıc: 01:00 (Europe/Madrid) · Copa do Brasil\nStadion:
   Estádio do Morumbi\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20220701-universidad-catolica-sao-paulo-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20220701
+DTEND;VALUE=DATE:20220702
+SUMMARY:SÃO PAULO | Sudamericana | 1/8 final | ✈️ | Universidad Catól
+ ica
+DESCRIPTION:Başlanğıc: 02:30 (Europe/Madrid) · Copa Sudamericana\nStadi
+ on: Estadio San Carlos de Apoquindo\, Santiago
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20220701-universidad-catolica-sao-paulo@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20220701T003000Z
+DTEND:20220701T021500Z
+SUMMARY:Universidad Católica 2-4 São Paulo
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio San Carlos de Apoquindo\, Santiago
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20220708-sao-paulo-universidad-catolica-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20220708
+DTEND;VALUE=DATE:20220709
+SUMMARY:SÃO PAULO | Sudamericana | 1/8 final | 🏟️ | Universidad Cató
+ lica
+DESCRIPTION:Başlanğıc: 02:30 (Europe/Madrid) · Copa Sudamericana\nStadi
+ on: Estádio do Morumbi\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20220708-sao-paulo-universidad-catolica@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20220708T003000Z
+DTEND:20220708T021500Z
+SUMMARY:São Paulo 4-1 Universidad Católica
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estádio do Morumbi\, São Paulo
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20220715-palmeiras-sao-paulo@sportcal
@@ -1097,6 +2847,42 @@ DESCRIPTION:Başlanğıc: 01:00 (Europe/Madrid) · Copa do Brasil\nStadion:
   Estádio do Morumbi\, São Paulo
 END:VEVENT
 BEGIN:VEVENT
+UID:sudamericana-20220804-sao-paulo-ceara@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20220803T221500Z
+DTEND:20220804T000000Z
+SUMMARY:São Paulo 1-0 Ceará
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estádio do Morumbi\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20220804-sao-paulo-ceara-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20220804
+DTEND;VALUE=DATE:20220805
+SUMMARY:SÃO PAULO | Sudamericana | 1/4 final | 🏟️ | Ceará
+DESCRIPTION:Başlanğıc: 00:15 (Europe/Madrid) · Copa Sudamericana\nStadi
+ on: Estádio do Morumbi\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20220811-ceara-sao-paulo@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20220810T221500Z
+DTEND:20220811T000000Z
+SUMMARY:Ceará 2-1 São Paulo
+DESCRIPTION:Copa Sudamericana
+LOCATION:Castelão\, Fortaleza
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20220811-ceara-sao-paulo-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20220811
+DTEND;VALUE=DATE:20220812
+SUMMARY:SÃO PAULO | Sudamericana | 1/4 final | ✈️ | Ceará
+DESCRIPTION:Başlanğıc: 00:15 (Europe/Madrid) · Copa Sudamericana\nStadi
+ on: Castelão\, Fortaleza
+END:VEVENT
+BEGIN:VEVENT
 UID:copadobrasil-20220819-america-mineiro-sao-paulo-dia@sportcal
 DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20220819
@@ -1135,6 +2921,44 @@ DESCRIPTION:Copa do Brasil
 LOCATION:Estádio do Morumbi\, São Paulo
 END:VEVENT
 BEGIN:VEVENT
+UID:sudamericana-20220902-atletico-goianiense-sao-paulo-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20220902
+DTEND;VALUE=DATE:20220903
+SUMMARY:SÃO PAULO | Sudamericana | Yarımfinal | ✈️ | Atlético Goiani
+ ense
+DESCRIPTION:Başlanğıc: 02:30 (Europe/Madrid) · Copa Sudamericana\nStadi
+ on: Estádio Serra Dourada\, Goiânia
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20220902-atletico-goianiense-sao-paulo@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20220902T003000Z
+DTEND:20220902T021500Z
+SUMMARY:Atlético Goianiense 3-1 São Paulo
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estádio Serra Dourada\, Goiânia
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20220909-sao-paulo-atletico-goianiense-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20220909
+DTEND;VALUE=DATE:20220910
+SUMMARY:SÃO PAULO | Sudamericana | Yarımfinal | 🏟️ | Atlético Goian
+ iense
+DESCRIPTION:Başlanğıc: 02:30 (Europe/Madrid) · Copa Sudamericana\nStadi
+ on: Estádio do Morumbi\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20220909-sao-paulo-atletico-goianiense@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20220909T003000Z
+DTEND:20220909T021500Z
+SUMMARY:São Paulo 2-0 Atlético Goianiense
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estádio do Morumbi\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
 UID:copadobrasil-20220915-flamengo-sao-paulo-dia@sportcal
 DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20220915
@@ -1152,6 +2976,442 @@ DTEND:20220915T023000Z
 SUMMARY:Flamengo 1-0 São Paulo
 DESCRIPTION:Copa do Brasil
 LOCATION:Maracanã\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20221001-sao-paulo-independiente-del-valle-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20221001
+DTEND;VALUE=DATE:20221002
+SUMMARY:SÃO PAULO | Sudamericana | Final | 🏟️ | Independiente del Val
+ le 🇪🇨
+DESCRIPTION:Başlanğıc: 22:00 (Europe/Madrid) · Copa Sudamericana\nStadi
+ on: Estadio Mario Alberto Kempes\, Córdoba
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20221001-sao-paulo-independiente-del-valle@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20221001T200000Z
+DTEND:20221001T214500Z
+SUMMARY:São Paulo 0-2 Independiente del Valle
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Mario Alberto Kempes\, Córdoba
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20230407-tigre-sao-paulo-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20230407
+DTEND;VALUE=DATE:20230408
+SUMMARY:SÃO PAULO | Sudamericana | Qrup D | ✈️ | Tigre
+DESCRIPTION:Başlanğıc: 02:00 (Europe/Madrid) · Copa Sudamericana\nStadi
+ on: Estadio José Dellagiovanna\, Victoria
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20230407-tigre-sao-paulo@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20230407T000000Z
+DTEND:20230407T014500Z
+SUMMARY:Tigre 0-2 São Paulo
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio José Dellagiovanna\, Victoria
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20230419-sao-paulo-academia-puerto-cabello-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20230419
+DTEND;VALUE=DATE:20230420
+SUMMARY:SÃO PAULO | Sudamericana | Qrup D | 🏟️ | Academia Puerto Cabe
+ llo
+DESCRIPTION:Başlanğıc: 02:30 (Europe/Madrid) · Copa Sudamericana\nStadi
+ on: Estádio do Morumbi\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20230419-sao-paulo-academia-puerto-cabello@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20230419T003000Z
+DTEND:20230419T021500Z
+SUMMARY:São Paulo 2-0 Academia Puerto Cabello
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estádio do Morumbi\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20230503-deportes-tolima-sao-paulo@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20230502T220000Z
+DTEND:20230502T234500Z
+SUMMARY:Deportes Tolima 0-0 São Paulo
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Manuel Murillo Toro\, Ibagué
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20230503-deportes-tolima-sao-paulo-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20230503
+DTEND;VALUE=DATE:20230504
+SUMMARY:SÃO PAULO | Sudamericana | Qrup D | ✈️ | Deportes Tolima
+DESCRIPTION:Başlanğıc: 00:00 (Europe/Madrid) · Copa Sudamericana\nStadi
+ on: Estadio Manuel Murillo Toro\, Ibagué
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20230524-academia-puerto-cabello-sao-paulo-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20230524
+DTEND;VALUE=DATE:20230525
+SUMMARY:SÃO PAULO | Sudamericana | Qrup D | ✈️ | Academia Puerto Cabel
+ lo
+DESCRIPTION:Başlanğıc: 02:30 (Europe/Madrid) · Copa Sudamericana\nStadi
+ on: Estadio Misael Delgado\, Valencia
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20230524-academia-puerto-cabello-sao-paulo@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20230524T003000Z
+DTEND:20230524T021500Z
+SUMMARY:Academia Puerto Cabello 0-2 São Paulo
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Misael Delgado\, Valencia
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20230609-sao-paulo-deportes-tolima@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20230608T220000Z
+DTEND:20230608T234500Z
+SUMMARY:São Paulo 5-0 Deportes Tolima
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estádio do Morumbi\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20230609-sao-paulo-deportes-tolima-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20230609
+DTEND;VALUE=DATE:20230610
+SUMMARY:SÃO PAULO | Sudamericana | Qrup D | 🏟️ | Deportes Tolima
+DESCRIPTION:Başlanğıc: 00:00 (Europe/Madrid) · Copa Sudamericana\nStadi
+ on: Estádio do Morumbi\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20230628-sao-paulo-tigre-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20230628
+DTEND;VALUE=DATE:20230629
+SUMMARY:SÃO PAULO | Sudamericana | Qrup D | 🏟️ | Tigre
+DESCRIPTION:Başlanğıc: 02:30 (Europe/Madrid) · Copa Sudamericana\nStadi
+ on: Estádio do Morumbi\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20230628-sao-paulo-tigre@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20230628T003000Z
+DTEND:20230628T021500Z
+SUMMARY:São Paulo 2-0 Tigre
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estádio do Morumbi\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20230804-san-lorenzo-sao-paulo@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20230803T220000Z
+DTEND:20230803T234500Z
+SUMMARY:San Lorenzo 1-0 São Paulo
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Pedro Bidegain\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20230804-san-lorenzo-sao-paulo-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20230804
+DTEND;VALUE=DATE:20230805
+SUMMARY:SÃO PAULO | Sudamericana | 1/8 final | ✈️ | San Lorenzo
+DESCRIPTION:Başlanğıc: 00:00 (Europe/Madrid) · Copa Sudamericana\nStadi
+ on: Estadio Pedro Bidegain\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20230811-sao-paulo-san-lorenzo@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20230810T220000Z
+DTEND:20230810T234500Z
+SUMMARY:São Paulo 2-0 San Lorenzo
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estádio do Morumbi\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20230811-sao-paulo-san-lorenzo-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20230811
+DTEND;VALUE=DATE:20230812
+SUMMARY:SÃO PAULO | Sudamericana | 1/8 final | 🏟️ | San Lorenzo
+DESCRIPTION:Başlanğıc: 00:00 (Europe/Madrid) · Copa Sudamericana\nStadi
+ on: Estádio do Morumbi\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20230825-ldu-quito-sao-paulo@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20230824T220000Z
+DTEND:20230824T234500Z
+SUMMARY:LDU Quito 2-1 São Paulo
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Rodrigo Paz Delgado\, Quito
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20230825-ldu-quito-sao-paulo-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20230825
+DTEND;VALUE=DATE:20230826
+SUMMARY:SÃO PAULO | Sudamericana | 1/4 final | ✈️ | LDU Quito 🇪🇨
+DESCRIPTION:Başlanğıc: 00:00 (Europe/Madrid) · Copa Sudamericana\nStadi
+ on: Estadio Rodrigo Paz Delgado\, Quito
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20230901-sao-paulo-ldu-quito@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20230831T220000Z
+DTEND:20230831T234500Z
+SUMMARY:São Paulo 1-0 LDU Quito
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estádio do Morumbi\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20230901-sao-paulo-ldu-quito-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20230901
+DTEND;VALUE=DATE:20230902
+SUMMARY:SÃO PAULO | Sudamericana | 1/4 final | 🏟️ | LDU Quito 🇪
+ 🇨
+DESCRIPTION:Başlanğıc: 00:00 (Europe/Madrid) · Copa Sudamericana\nStadi
+ on: Estádio do Morumbi\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20240405-talleres-sao-paulo-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20240405
+DTEND;VALUE=DATE:20240406
+SUMMARY:SÃO PAULO | Libertadores | Qrup B | ✈️ | Talleres
+DESCRIPTION:Başlanğıc: 02:00 (Europe/Madrid) · Copa Libertadores\nStadi
+ on: Estadio Mario Alberto Kempes\, Córdoba
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20240405-talleres-sao-paulo@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20240405T000000Z
+DTEND:20240405T014500Z
+SUMMARY:Talleres 2-1 São Paulo
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Mario Alberto Kempes\, Córdoba
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20240411-sao-paulo-cobresal-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20240411
+DTEND;VALUE=DATE:20240412
+SUMMARY:SÃO PAULO | Libertadores | Qrup B | 🏟️ | Cobresal
+DESCRIPTION:Başlanğıc: 02:30 (Europe/Madrid) · Copa Libertadores\nStadi
+ on: Estádio do Morumbi\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20240411-sao-paulo-cobresal@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20240411T003000Z
+DTEND:20240411T021500Z
+SUMMARY:São Paulo 2-0 Cobresal
+DESCRIPTION:Copa Libertadores
+LOCATION:Estádio do Morumbi\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20240426-barcelona-sc-sao-paulo-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20240426
+DTEND;VALUE=DATE:20240427
+SUMMARY:SÃO PAULO | Libertadores | Qrup B | ✈️ | Barcelona SC
+DESCRIPTION:Başlanğıc: 02:00 (Europe/Madrid) · Copa Libertadores\nStadi
+ on: Estadio Monumental Isidro Romero Carbo\, Guayaquil
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20240426-barcelona-sc-sao-paulo@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20240426T000000Z
+DTEND:20240426T014500Z
+SUMMARY:Barcelona SC 0-2 São Paulo
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Monumental Isidro Romero Carbo\, Guayaquil
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20240509-cobresal-sao-paulo-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20240509
+DTEND;VALUE=DATE:20240510
+SUMMARY:SÃO PAULO | Libertadores | Qrup B | ✈️ | Cobresal
+DESCRIPTION:Başlanğıc: 02:30 (Europe/Madrid) · Copa Libertadores\nStadi
+ on: Estadio Zorros del Desierto\, Calama
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20240509-cobresal-sao-paulo@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20240509T003000Z
+DTEND:20240509T021500Z
+SUMMARY:Cobresal 1-3 São Paulo
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Zorros del Desierto\, Calama
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20240517-sao-paulo-barcelona-sc-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20240517
+DTEND;VALUE=DATE:20240518
+SUMMARY:SÃO PAULO | Libertadores | Qrup B | 🏟️ | Barcelona SC
+DESCRIPTION:Başlanğıc: 02:00 (Europe/Madrid) · Copa Libertadores\nStadi
+ on: Estádio do Morumbi\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20240517-sao-paulo-barcelona-sc@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20240517T000000Z
+DTEND:20240517T014500Z
+SUMMARY:São Paulo 0-0 Barcelona SC
+DESCRIPTION:Copa Libertadores
+LOCATION:Estádio do Morumbi\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20240530-sao-paulo-talleres-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20240530
+DTEND;VALUE=DATE:20240531
+SUMMARY:SÃO PAULO | Libertadores | Qrup B | 🏟️ | Talleres
+DESCRIPTION:Başlanğıc: 02:30 (Europe/Madrid) · Copa Libertadores\nStadi
+ on: Estádio do Morumbi\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20240530-sao-paulo-talleres@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20240530T003000Z
+DTEND:20240530T021500Z
+SUMMARY:São Paulo 2-0 Talleres
+DESCRIPTION:Copa Libertadores
+LOCATION:Estádio do Morumbi\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20240816-nacional-sao-paulo@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20240815T220000Z
+DTEND:20240815T234500Z
+SUMMARY:Nacional 0-0 São Paulo
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Gran Parque Central\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20240816-nacional-sao-paulo-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20240816
+DTEND;VALUE=DATE:20240817
+SUMMARY:SÃO PAULO | Libertadores | 1/8 final | ✈️ | Nacional 🇺🇾
+DESCRIPTION:Başlanğıc: 00:00 (Europe/Madrid) · Copa Libertadores\nStadi
+ on: Estadio Gran Parque Central\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20240823-sao-paulo-nacional@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20240822T220000Z
+DTEND:20240822T234500Z
+SUMMARY:São Paulo 2-0 Nacional
+DESCRIPTION:Copa Libertadores
+LOCATION:Estádio do Morumbi\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20240823-sao-paulo-nacional-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20240823
+DTEND;VALUE=DATE:20240824
+SUMMARY:SÃO PAULO | Libertadores | 1/8 final | 🏟️ | Nacional 🇺🇾
+DESCRIPTION:Başlanğıc: 00:00 (Europe/Madrid) · Copa Libertadores\nStadi
+ on: Estádio do Morumbi\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20240919-botafogo-sao-paulo-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20240919
+DTEND;VALUE=DATE:20240920
+SUMMARY:SÃO PAULO | Libertadores | 1/4 final | ✈️ | Botafogo
+DESCRIPTION:Başlanğıc: 02:30 (Europe/Madrid) · Copa Libertadores\nStadi
+ on: Estádio Olímpico Nilton Santos\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20240919-botafogo-sao-paulo@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20240919T003000Z
+DTEND:20240919T021500Z
+SUMMARY:Botafogo 0-0 São Paulo
+DESCRIPTION:Copa Libertadores
+LOCATION:Estádio Olímpico Nilton Santos\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20240926-sao-paulo-botafogo-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20240926
+DTEND;VALUE=DATE:20240927
+SUMMARY:SÃO PAULO | Libertadores | 1/4 final | 🏟️ | Botafogo
+DESCRIPTION:Başlanğıc: 02:30 (Europe/Madrid) · Copa Libertadores\nStadi
+ on: Estádio do Morumbi\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20240926-sao-paulo-botafogo@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20240926T003000Z
+DTEND:20240926T021500Z
+SUMMARY:São Paulo 1-1 Botafogo
+DESCRIPTION:Copa Libertadores\nBotafogo won 5–4 on penalties.
+LOCATION:Estádio do Morumbi\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20250403-talleres-sao-paulo-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20250403
+DTEND;VALUE=DATE:20250404
+SUMMARY:SÃO PAULO | Libertadores | Qrup D | ✈️ | Talleres
+DESCRIPTION:Başlanğıc: 02:30 (Europe/Madrid) · Copa Libertadores\nStadi
+ on: Estadio Mario Alberto Kempes\, Córdoba
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20250403-talleres-sao-paulo@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20250403T003000Z
+DTEND:20250403T021500Z
+SUMMARY:Talleres 0-1 São Paulo
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Mario Alberto Kempes\, Córdoba
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20250411-sao-paulo-alianza-lima-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20250411
+DTEND;VALUE=DATE:20250412
+SUMMARY:SÃO PAULO | Libertadores | Qrup D | 🏟️ | Alianza Lima
+DESCRIPTION:Başlanğıc: 02:30 (Europe/Madrid) · Copa Libertadores\nStadi
+ on: Estádio do Morumbi\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20250411-sao-paulo-alianza-lima@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20250411T003000Z
+DTEND:20250411T021500Z
+SUMMARY:São Paulo 2-2 Alianza Lima
+DESCRIPTION:Copa Libertadores
+LOCATION:Estádio do Morumbi\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20250424-libertad-sao-paulo-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20250424
+DTEND;VALUE=DATE:20250425
+SUMMARY:SÃO PAULO | Libertadores | Qrup D | ✈️ | Libertad 🇵🇾
+DESCRIPTION:Başlanğıc: 02:30 (Europe/Madrid) · Copa Libertadores\nStadi
+ on: Estadio La Huerta\, Asunción
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20250424-libertad-sao-paulo@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20250424T003000Z
+DTEND:20250424T021500Z
+SUMMARY:Libertad 0-2 São Paulo
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio La Huerta\, Asunción
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20250430-sao-paulo-nautico-dia@sportcal
@@ -1173,6 +3433,42 @@ DESCRIPTION:Copa do Brasil
 LOCATION:Morumbi\, São Paulo
 END:VEVENT
 BEGIN:VEVENT
+UID:libertadores-20250507-alianza-lima-sao-paulo@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20250506T220000Z
+DTEND:20250506T234500Z
+SUMMARY:Alianza Lima 0-2 São Paulo
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Alejandro Villanueva\, Lima
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20250507-alianza-lima-sao-paulo-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20250507
+DTEND;VALUE=DATE:20250508
+SUMMARY:SÃO PAULO | Libertadores | Qrup D | ✈️ | Alianza Lima
+DESCRIPTION:Başlanğıc: 00:00 (Europe/Madrid) · Copa Libertadores\nStadi
+ on: Estadio Alejandro Villanueva\, Lima
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20250515-sao-paulo-libertad-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20250515
+DTEND;VALUE=DATE:20250516
+SUMMARY:SÃO PAULO | Libertadores | Qrup D | 🏟️ | Libertad 🇵🇾
+DESCRIPTION:Başlanğıc: 02:30 (Europe/Madrid) · Copa Libertadores\nStadi
+ on: Estádio do Morumbi\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20250515-sao-paulo-libertad@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20250515T003000Z
+DTEND:20250515T021500Z
+SUMMARY:São Paulo 1-1 Libertad
+DESCRIPTION:Copa Libertadores
+LOCATION:Estádio do Morumbi\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
 UID:copadobrasil-20250521-nautico-sao-paulo-dia@sportcal
 DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20250521
@@ -1190,6 +3486,24 @@ DTEND:20250521T021500Z
 SUMMARY:Náutico 1-2 São Paulo
 DESCRIPTION:Copa do Brasil
 LOCATION:Aflitos\, Recife
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20250528-sao-paulo-talleres@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20250527T220000Z
+DTEND:20250527T234500Z
+SUMMARY:São Paulo 2-1 Talleres
+DESCRIPTION:Copa Libertadores
+LOCATION:Estádio do Morumbi\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20250528-sao-paulo-talleres-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20250528
+DTEND;VALUE=DATE:20250529
+SUMMARY:SÃO PAULO | Libertadores | Qrup D | 🏟️ | Talleres
+DESCRIPTION:Başlanğıc: 00:00 (Europe/Madrid) · Copa Libertadores\nStadi
+ on: Estádio do Morumbi\, São Paulo
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20250801-sao-paulo-athletico-paranaense@sportcal
@@ -1230,6 +3544,116 @@ DESCRIPTION:Başlanğıc: 00:30 (Europe/Madrid) · Copa do Brasil\nStadion:
   Arena da Baixada\, Curitiba
 END:VEVENT
 BEGIN:VEVENT
+UID:libertadores-20250813-atletico-nacional-sao-paulo-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20250813
+DTEND;VALUE=DATE:20250814
+SUMMARY:SÃO PAULO | Libertadores | 1/8 final | ✈️ | Atlético Nacional
+DESCRIPTION:Başlanğıc: 02:30 (Europe/Madrid) · Copa Libertadores\nStadi
+ on: Estadio Atanasio Girardot\, Medellín
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20250813-atletico-nacional-sao-paulo@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20250813T003000Z
+DTEND:20250813T021500Z
+SUMMARY:Atlético Nacional 0-0 São Paulo
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Atanasio Girardot\, Medellín
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20250820-sao-paulo-atletico-nacional-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20250820
+DTEND;VALUE=DATE:20250821
+SUMMARY:SÃO PAULO | Libertadores | 1/8 final | 🏟️ | Atlético Naciona
+ l
+DESCRIPTION:Başlanğıc: 02:30 (Europe/Madrid) · Copa Libertadores\nStadi
+ on: Estádio do Morumbi\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20250820-sao-paulo-atletico-nacional@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20250820T003000Z
+DTEND:20250820T021500Z
+SUMMARY:São Paulo 1-1 Atlético Nacional
+DESCRIPTION:Copa Libertadores\nSão Paulo won 4–3 on penalties.
+LOCATION:Estádio do Morumbi\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20250919-ldu-quito-sao-paulo@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20250918T220000Z
+DTEND:20250918T234500Z
+SUMMARY:LDU Quito 2-0 São Paulo
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Rodrigo Paz Delgado\, Quito
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20250919-ldu-quito-sao-paulo-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20250919
+DTEND;VALUE=DATE:20250920
+SUMMARY:SÃO PAULO | Libertadores | 1/4 final | ✈️ | LDU Quito 🇪🇨
+DESCRIPTION:Başlanğıc: 00:00 (Europe/Madrid) · Copa Libertadores\nStadi
+ on: Estadio Rodrigo Paz Delgado\, Quito
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20250926-sao-paulo-ldu-quito@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20250925T220000Z
+DTEND:20250925T234500Z
+SUMMARY:São Paulo 0-1 LDU Quito
+DESCRIPTION:Copa Libertadores
+LOCATION:Estádio do Morumbi\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20250926-sao-paulo-ldu-quito-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20250926
+DTEND;VALUE=DATE:20250927
+SUMMARY:SÃO PAULO | Libertadores | 1/4 final | 🏟️ | LDU Quito 🇪
+ 🇨
+DESCRIPTION:Başlanğıc: 00:00 (Europe/Madrid) · Copa Libertadores\nStadi
+ on: Estádio do Morumbi\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20260408-boston-river-sao-paulo-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20260408
+DTEND;VALUE=DATE:20260409
+SUMMARY:SÃO PAULO | Sudamericana | Qrup C | ✈️ | Boston River
+DESCRIPTION:Başlanğıc: 02:30 (Europe/Madrid) · Copa Sudamericana\nStadi
+ on: Estadio Centenario\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20260408-boston-river-sao-paulo@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20260408T003000Z
+DTEND:20260408T021500Z
+SUMMARY:Boston River 0-1 São Paulo
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Centenario\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20260415-sao-paulo-o-higgins@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20260414T220000Z
+DTEND:20260414T234500Z
+SUMMARY:São Paulo 2-0 O'Higgins
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estádio do Morumbi\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20260415-sao-paulo-o-higgins-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20260415
+DTEND;VALUE=DATE:20260416
+SUMMARY:SÃO PAULO | Sudamericana | Qrup C | 🏟️ | O'Higgins
+DESCRIPTION:Başlanğıc: 00:00 (Europe/Madrid) · Copa Sudamericana\nStadi
+ on: Estádio do Morumbi\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
 UID:copadobrasil-20260422-sao-paulo-juventude@sportcal
 DTSTAMP:20261217T075950Z
 DTSTART:20260421T221500Z
@@ -1249,6 +3673,42 @@ DESCRIPTION:Başlanğıc: 00:15 (Europe/Madrid) · Copa do Brasil\nStadion:
   Morumbi\, São Paulo
 END:VEVENT
 BEGIN:VEVENT
+UID:sudamericana-20260429-millonarios-sao-paulo-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20260429
+DTEND;VALUE=DATE:20260430
+SUMMARY:SÃO PAULO | Sudamericana | Qrup C | ✈️ | Millonarios
+DESCRIPTION:Başlanğıc: 02:30 (Europe/Madrid) · Copa Sudamericana\nStadi
+ on: Estadio El Campín\, Bogotá
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20260429-millonarios-sao-paulo@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20260429T003000Z
+DTEND:20260429T021500Z
+SUMMARY:Millonarios 0-0 São Paulo
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio El Campín\, Bogotá
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20260508-o-higgins-sao-paulo@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20260507T220000Z
+DTEND:20260507T234500Z
+SUMMARY:O'Higgins 0-0 São Paulo
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio El Teniente\, Rancagua
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20260508-o-higgins-sao-paulo-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20260508
+DTEND;VALUE=DATE:20260509
+SUMMARY:SÃO PAULO | Sudamericana | Qrup C | ✈️ | O'Higgins
+DESCRIPTION:Başlanğıc: 00:00 (Europe/Madrid) · Copa Sudamericana\nStadi
+ on: Estadio El Teniente\, Rancagua
+END:VEVENT
+BEGIN:VEVENT
 UID:copadobrasil-20260514-juventude-sao-paulo@sportcal
 DTSTAMP:20261217T075950Z
 DTSTART:20260513T220000Z
@@ -1266,5 +3726,113 @@ SUMMARY:SÃO PAULO | Copa do Brasil | Beşinci mərhələ | ✈️ | Juvent
  ude 🇧🇷
 DESCRIPTION:Başlanğıc: 00:00 (Europe/Madrid) · Copa do Brasil\nStadion:
   Alfredo Jaconi\, Caxias do Sul
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20260520-sao-paulo-millonarios-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20260520
+DTEND;VALUE=DATE:20260521
+SUMMARY:SÃO PAULO | Sudamericana | Qrup C | 🏟️ | Millonarios
+DESCRIPTION:Başlanğıc: 02:30 (Europe/Madrid) · Copa Sudamericana\nStadi
+ on: Estádio do Morumbi\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20260520-sao-paulo-millonarios@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20260520T003000Z
+DTEND:20260520T021500Z
+SUMMARY:São Paulo 1-1 Millonarios
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estádio do Morumbi\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20260527-sao-paulo-boston-river@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20260526T220000Z
+DTEND:20260526T234500Z
+SUMMARY:São Paulo 2-0 Boston River
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estádio do Morumbi\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20260527-sao-paulo-boston-river-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20260527
+DTEND;VALUE=DATE:20260528
+SUMMARY:SÃO PAULO | Sudamericana | Qrup C | 🏟️ | Boston River
+DESCRIPTION:Başlanğıc: 00:00 (Europe/Madrid) · Copa Sudamericana\nStadi
+ on: Estádio do Morumbi\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20260812-bolivar-sao-paulo-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20260812
+DTEND;VALUE=DATE:20260813
+SUMMARY:SÃO PAULO | Sudamericana | 1/8 final | ✈️ | Bolívar 🇧🇴
+DESCRIPTION:Başlanğıc: 02:30 (Europe/Madrid) · Copa Sudamericana\nStadi
+ on: Estadio Hernando Siles\, La Paz
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20260812-bolivar-sao-paulo@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20260812T003000Z
+DTEND:20260812T021500Z
+SUMMARY:Bolívar 1-1 São Paulo
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Hernando Siles\, La Paz
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20260819-sao-paulo-bolivar-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20260819
+DTEND;VALUE=DATE:20260820
+SUMMARY:SÃO PAULO | Sudamericana | 1/8 final | 🏟️ | Bolívar 🇧🇴
+DESCRIPTION:Başlanğıc: 02:30 (Europe/Madrid) · Copa Sudamericana\nStadi
+ on: Estádio do Morumbi\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20260819-sao-paulo-bolivar@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20260819T003000Z
+DTEND:20260819T021500Z
+SUMMARY:São Paulo 3-1 Bolívar
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estádio do Morumbi\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20260909-boca-juniors-sao-paulo-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20260909
+DTEND;VALUE=DATE:20260910
+SUMMARY:SÃO PAULO | Sudamericana | 1/4 final | ✈️ | Boca Juniors
+DESCRIPTION:Başlanğıc: 02:30 (Europe/Madrid) · Copa Sudamericana\nStadi
+ on: La Bombonera\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20260909-boca-juniors-sao-paulo@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20260909T003000Z
+DTEND:20260909T021500Z
+SUMMARY:Boca Juniors 1-0 São Paulo
+DESCRIPTION:Copa Sudamericana
+LOCATION:La Bombonera\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20260916-sao-paulo-boca-juniors-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20260916
+DTEND;VALUE=DATE:20260917
+SUMMARY:SÃO PAULO | Sudamericana | 1/4 final | 🏟️ | Boca Juniors
+DESCRIPTION:Başlanğıc: 02:30 (Europe/Madrid) · Copa Sudamericana\nStadi
+ on: Estádio do Morumbi\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20260916-sao-paulo-boca-juniors@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20260916T003000Z
+DTEND:20260916T021500Z
+SUMMARY:São Paulo 1-1 Boca Juniors
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estádio do Morumbi\, São Paulo
 END:VEVENT
 END:VCALENDAR

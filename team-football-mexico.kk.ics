@@ -4,8 +4,9 @@ PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Mexico · Totes les competicions
-X-WR-CALDESC:Totes les competicions: CONCACAF NL\, Gold Cup.
-X-SPORTCAL-COMBINED:concacafnl,goldcup
+X-WR-CALDESC:Totes les competicions: CONCACAF NL\, Copa América\, Gold Cup
+ .
+X-SPORTCAL-COMBINED:concacafnl,copaamerica,goldcup
 BEGIN:VEVENT
 UID:goldcup-20110606-mexico-el-salvador-dia@sportcal
 DTSTAMP:20261218T015454Z
@@ -117,6 +118,60 @@ DESCRIPTION:CONCACAF Gold Cup
 LOCATION:Rose Bowl\, Pasadena
 END:VEVENT
 BEGIN:VEVENT
+UID:copaamerica-20110705-chile-mexico-dia@sportcal
+DTSTAMP:20261218T031826Z
+DTSTART;VALUE=DATE:20110705
+DTEND;VALUE=DATE:20110706
+SUMMARY:MEXICO | Copa América | C тобы | ✈️ | Chile
+DESCRIPTION:Басталуы: 02:45 (Europe/Madrid) · Copa América\nСт
+ адион: Estadio del Bicentenario\, San Juan
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-20110705-chile-mexico@sportcal
+DTSTAMP:20261218T031826Z
+DTSTART:20110705T004500Z
+DTEND:20110705T023000Z
+SUMMARY:Chile 2-1 Mexico
+DESCRIPTION:Copa América
+LOCATION:Estadio del Bicentenario\, San Juan
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-20110709-peru-mexico-dia@sportcal
+DTSTAMP:20261218T031826Z
+DTSTART;VALUE=DATE:20110709
+DTEND;VALUE=DATE:20110710
+SUMMARY:MEXICO | Copa América | C тобы | ✈️ | Peru
+DESCRIPTION:Басталуы: 02:45 (Europe/Madrid) · Copa América\nСт
+ адион: Estadio Malvinas Argentinas\, Mendoza
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-20110709-peru-mexico@sportcal
+DTSTAMP:20261218T031826Z
+DTSTART:20110709T004500Z
+DTEND:20110709T023000Z
+SUMMARY:Peru 1-0 Mexico
+DESCRIPTION:Copa América
+LOCATION:Estadio Malvinas Argentinas\, Mendoza
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-20110713-uruguay-mexico-dia@sportcal
+DTSTAMP:20261218T031826Z
+DTSTART;VALUE=DATE:20110713
+DTEND;VALUE=DATE:20110714
+SUMMARY:MEXICO | Copa América | C тобы | ✈️ | Uruguay
+DESCRIPTION:Басталуы: 02:45 (Europe/Madrid) · Copa América\nСт
+ адион: Estadio Ciudad de La Plata\, La Plata
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-20110713-uruguay-mexico@sportcal
+DTSTAMP:20261218T031826Z
+DTSTART:20110713T004500Z
+DTEND:20110713T023000Z
+SUMMARY:Uruguay 1-0 Mexico
+DESCRIPTION:Copa América
+LOCATION:Estadio Ciudad de La Plata\, La Plata
+END:VEVENT
+BEGIN:VEVENT
 UID:goldcup-20130708-mexico-panama-dia@sportcal
 DTSTAMP:20261218T015454Z
 DTSTART;VALUE=DATE:20130708
@@ -207,6 +262,60 @@ DTEND:20130725T044500Z
 SUMMARY:Panama 2-1 Mexico
 DESCRIPTION:CONCACAF Gold Cup
 LOCATION:Cowboys Stadium\, Arlington
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-20150613-mexico-bolivia@sportcal
+DTSTAMP:20261218T031826Z
+DTSTART:20150612T233000Z
+DTEND:20150613T011500Z
+SUMMARY:Mexico 0-0 Bolivia
+DESCRIPTION:Copa América
+LOCATION:Estadio Sausalito\, Viña del Mar
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-20150613-mexico-bolivia-dia@sportcal
+DTSTAMP:20261218T031826Z
+DTSTART;VALUE=DATE:20150613
+DTEND;VALUE=DATE:20150614
+SUMMARY:MEXICO | Copa América | A тобы | 🏟️ | Bolivia
+DESCRIPTION:Басталуы: 01:30 (Europe/Madrid) · Copa América\nСт
+ адион: Estadio Sausalito\, Viña del Mar
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-20150616-chile-mexico@sportcal
+DTSTAMP:20261218T031826Z
+DTSTART:20150615T233000Z
+DTEND:20150616T011500Z
+SUMMARY:Chile 3-3 Mexico
+DESCRIPTION:Copa América
+LOCATION:Estadio Nacional\, Santiago
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-20150616-chile-mexico-dia@sportcal
+DTSTAMP:20261218T031826Z
+DTSTART;VALUE=DATE:20150616
+DTEND;VALUE=DATE:20150617
+SUMMARY:MEXICO | Copa América | A тобы | ✈️ | Chile
+DESCRIPTION:Басталуы: 01:30 (Europe/Madrid) · Copa América\nСт
+ адион: Estadio Nacional\, Santiago
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-20150619-mexico-ecuador-dia@sportcal
+DTSTAMP:20261218T031826Z
+DTSTART;VALUE=DATE:20150619
+DTEND;VALUE=DATE:20150620
+SUMMARY:MEXICO | Copa América | A тобы | 🏟️ | Ecuador
+DESCRIPTION:Басталуы: 23:00 (Europe/Madrid) · Copa América\nСт
+ адион: Estadio El Teniente\, Rancagua
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-20150619-mexico-ecuador@sportcal
+DTSTAMP:20261218T031826Z
+DTSTART:20150619T210000Z
+DTEND:20150619T224500Z
+SUMMARY:Mexico 1-2 Ecuador
+DESCRIPTION:Copa América
+LOCATION:Estadio El Teniente\, Rancagua
 END:VEVENT
 BEGIN:VEVENT
 UID:goldcup-20150710-mexico-cuba-dia@sportcal
@@ -318,6 +427,79 @@ DTEND:20150727T014500Z
 SUMMARY:Jamaica 1-3 Mexico
 DESCRIPTION:CONCACAF Gold Cup
 LOCATION:Lincoln Financial Field\, Philadelphia
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-20160606-mexico-uruguay-dia@sportcal
+DTSTAMP:20261218T031826Z
+DTSTART;VALUE=DATE:20160606
+DTEND;VALUE=DATE:20160607
+SUMMARY:MEXICO | Copa América | C тобы | 🏟️ | Uruguay
+DESCRIPTION:Басталуы: 02:00 (Europe/Madrid) · Copa América\nСт
+ адион: University of Phoenix Stadium\, Glendale\, Arizona
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-20160606-mexico-uruguay@sportcal
+DTSTAMP:20261218T031826Z
+DTSTART:20160606T000000Z
+DTEND:20160606T014500Z
+SUMMARY:Mexico 3-1 Uruguay
+DESCRIPTION:Copa América
+LOCATION:University of Phoenix Stadium\, Glendale\, Arizona
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-20160610-mexico-jamaica-dia@sportcal
+DTSTAMP:20261218T031826Z
+DTSTART;VALUE=DATE:20160610
+DTEND;VALUE=DATE:20160611
+SUMMARY:MEXICO | Copa América | C тобы | 🏟️ | Jamaica
+DESCRIPTION:Басталуы: 04:00 (Europe/Madrid) · Copa América\nСт
+ адион: Rose Bowl\, Pasadena\, California
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-20160610-mexico-jamaica@sportcal
+DTSTAMP:20261218T031826Z
+DTSTART:20160610T020000Z
+DTEND:20160610T034500Z
+SUMMARY:Mexico 2-0 Jamaica
+DESCRIPTION:Copa América
+LOCATION:Rose Bowl\, Pasadena\, California
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-20160614-mexico-venezuela-dia@sportcal
+DTSTAMP:20261218T031826Z
+DTSTART;VALUE=DATE:20160614
+DTEND;VALUE=DATE:20160615
+SUMMARY:MEXICO | Copa América | C тобы | 🏟️ | Venezuela
+DESCRIPTION:Басталуы: 02:00 (Europe/Madrid) · Copa América\nСт
+ адион: NRG Stadium\, Houston\, Texas
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-20160614-mexico-venezuela@sportcal
+DTSTAMP:20261218T031826Z
+DTSTART:20160614T000000Z
+DTEND:20160614T014500Z
+SUMMARY:Mexico 1-1 Venezuela
+DESCRIPTION:Copa América
+LOCATION:NRG Stadium\, Houston\, Texas
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-20160619-mexico-chile-dia@sportcal
+DTSTAMP:20261218T031826Z
+DTSTART;VALUE=DATE:20160619
+DTEND;VALUE=DATE:20160620
+SUMMARY:MEXICO | Copa América | Ширек финалдар | 🏟️ | Ch
+ ile
+DESCRIPTION:Басталуы: 04:00 (Europe/Madrid) · Copa América\nСт
+ адион: Levi's Stadium\, Santa Clara\, California
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-20160619-mexico-chile@sportcal
+DTSTAMP:20261218T031826Z
+DTSTART:20160619T020000Z
+DTEND:20160619T034500Z
+SUMMARY:Mexico 0-7 Chile
+DESCRIPTION:Copa América
+LOCATION:Levi's Stadium\, Santa Clara\, California
 END:VEVENT
 BEGIN:VEVENT
 UID:goldcup-20170710-mexico-el-salvador-dia@sportcal
@@ -1046,6 +1228,60 @@ DTEND:20240325T030000Z
 SUMMARY:Mexico 0-2 United States
 DESCRIPTION:CONCACAF Nations League
 LOCATION:AT&T Stadium\, Arlington
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-20240623-mexico-jamaica-dia@sportcal
+DTSTAMP:20261218T031826Z
+DTSTART;VALUE=DATE:20240623
+DTEND;VALUE=DATE:20240624
+SUMMARY:MEXICO | Copa América | B тобы | 🏟️ | Jamaica
+DESCRIPTION:Басталуы: 03:00 (Europe/Madrid) · Copa América\nСт
+ адион: NRG Stadium\, Houston\, Texas
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-20240623-mexico-jamaica@sportcal
+DTSTAMP:20261218T031826Z
+DTSTART:20240623T010000Z
+DTEND:20240623T024500Z
+SUMMARY:Mexico 1-0 Jamaica
+DESCRIPTION:Copa América
+LOCATION:NRG Stadium\, Houston\, Texas
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-20240627-venezuela-mexico-dia@sportcal
+DTSTAMP:20261218T031826Z
+DTSTART;VALUE=DATE:20240627
+DTEND;VALUE=DATE:20240628
+SUMMARY:MEXICO | Copa América | B тобы | ✈️ | Venezuela
+DESCRIPTION:Басталуы: 03:00 (Europe/Madrid) · Copa América\nСт
+ адион: SoFi Stadium\, Inglewood\, California
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-20240627-venezuela-mexico@sportcal
+DTSTAMP:20261218T031826Z
+DTSTART:20240627T010000Z
+DTEND:20240627T024500Z
+SUMMARY:Venezuela 1-0 Mexico
+DESCRIPTION:Copa América
+LOCATION:SoFi Stadium\, Inglewood\, California
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-20240701-mexico-ecuador-dia@sportcal
+DTSTAMP:20261218T031826Z
+DTSTART;VALUE=DATE:20240701
+DTEND;VALUE=DATE:20240702
+SUMMARY:MEXICO | Copa América | B тобы | 🏟️ | Ecuador
+DESCRIPTION:Басталуы: 02:00 (Europe/Madrid) · Copa América\nСт
+ адион: State Farm Stadium\, Glendale\, Arizona
+END:VEVENT
+BEGIN:VEVENT
+UID:copaamerica-20240701-mexico-ecuador@sportcal
+DTSTAMP:20261218T031826Z
+DTSTART:20240701T000000Z
+DTEND:20240701T014500Z
+SUMMARY:Mexico 0-0 Ecuador
+DESCRIPTION:Copa América
+LOCATION:State Farm Stadium\, Glendale\, Arizona
 END:VEVENT
 BEGIN:VEVENT
 UID:concacafnl-20241116-honduras-mexico-dia@sportcal

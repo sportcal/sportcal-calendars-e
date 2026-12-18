@@ -1,0 +1,61 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Jaguares · Totes les competicions
+X-WR-CALDESC:Totes les competicions: Primera A\, Sudamericana.
+X-SPORTCAL-COMBINED:colombia,sudamericana
+BEGIN:VEVENT
+UID:sudamericana-20180411-jaguares-boston-river@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20180410T221500Z
+DTEND:20180411T000000Z
+SUMMARY:Jaguares 2-1 Boston River
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Jaraguay\, Montería
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20180411-jaguares-boston-river-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20180411
+DTEND;VALUE=DATE:20180412
+SUMMARY:JAGUARES | Sudamericana | First stage | 🏟️ | Boston River
+DESCRIPTION:Cic gyntaf: 00:15 (Europe/Madrid) · Copa Sudamericana\nStadiwm
+ : Estadio Jaraguay\, Montería
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20180511-boston-river-jaguares@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20180510T221500Z
+DTEND:20180511T000000Z
+SUMMARY:Boston River 3-0 Jaguares
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Luis Franzini\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20180511-boston-river-jaguares-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20180511
+DTEND;VALUE=DATE:20180512
+SUMMARY:JAGUARES | Sudamericana | First stage | ✈️ | Boston River
+DESCRIPTION:Cic gyntaf: 00:15 (Europe/Madrid) · Copa Sudamericana\nStadiwm
+ : Estadio Luis Franzini\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:colombia-20261114-cucuta-deportivo-jaguares-dia@sportcal
+DTSTAMP:20261113T230656Z
+DTSTART;VALUE=DATE:20261114
+DTEND;VALUE=DATE:20261115
+SUMMARY:JAGUARES | Primera A | R19 | ✈️ | Cúcuta Deportivo 🇨🇴
+DESCRIPTION:Cic gyntaf: 21:30 (Europe/Madrid) · Categoría Primera A
+END:VEVENT
+BEGIN:VEVENT
+UID:colombia-20261114-cucuta-deportivo-jaguares@sportcal
+DTSTAMP:20261113T230656Z
+DTSTART:20261114T203000Z
+DTEND:20261114T221500Z
+SUMMARY:Cúcuta Deportivo - Jaguares
+DESCRIPTION:Categoría Primera A
+END:VEVENT
+END:VCALENDAR

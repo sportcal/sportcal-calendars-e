@@ -4,8 +4,9 @@ PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Pumas UNAM · Totes les competicions
-X-WR-CALDESC:Totes les competicions: Champions Cup\, Leagues Cup.
-X-SPORTCAL-COMBINED:concacafcc,leaguescup
+X-WR-CALDESC:Totes les competicions: Champions Cup\, Leagues Cup\, Libertad
+ ores.
+X-SPORTCAL-COMBINED:concacafcc,leaguescup,libertadores
 BEGIN:VEVENT
 UID:concacafcc-20110818-pumas-unam-fc-dallas-dia@sportcal
 DTSTAMP:20261218T015731Z
@@ -187,6 +188,190 @@ DTSTART:20120405T030000Z
 DTEND:20120405T044500Z
 SUMMARY:Pumas UNAM 1-1 Monterrey
 DESCRIPTION:CONCACAF Champions Cup
+LOCATION:Estadio Olímpico Universitario\, Mexico City
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20160219-pumas-unam-emelec-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20160219
+DTEND;VALUE=DATE:20160220
+SUMMARY:PUMAS | Libertadores | Grup 7 | 🏟️ | Emelec
+DESCRIPTION:Почеток: 04:00 (Europe/Madrid) · Copa Libertadores\nС
+ тадион: Estadio Olímpico Universitario\, Mexico City
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20160219-pumas-unam-emelec@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20160219T030000Z
+DTEND:20160219T044500Z
+SUMMARY:Pumas UNAM 4-2 Emelec
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Olímpico Universitario\, Mexico City
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20160301-olimpia-pumas-unam-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20160301
+DTEND;VALUE=DATE:20160302
+SUMMARY:PUMAS | Libertadores | Grup 7 | ✈️ | Olimpia 🇵🇾
+DESCRIPTION:Почеток: 23:30 (Europe/Madrid) · Copa Libertadores\nС
+ тадион: Estadio Defensores del Chaco\, Asunción
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20160301-olimpia-pumas-unam@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20160301T223000Z
+DTEND:20160302T001500Z
+SUMMARY:Olimpia 0-2 Pumas UNAM
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Defensores del Chaco\, Asunción
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20160310-deportivo-tachira-pumas-unam@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20160309T234500Z
+DTEND:20160310T013000Z
+SUMMARY:Deportivo Táchira 2-0 Pumas UNAM
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Polideportivo de Pueblo Nuevo\, San Cristóbal
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20160310-deportivo-tachira-pumas-unam-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20160310
+DTEND;VALUE=DATE:20160311
+SUMMARY:PUMAS | Libertadores | Grup 7 | ✈️ | Deportivo Táchira
+DESCRIPTION:Почеток: 00:45 (Europe/Madrid) · Copa Libertadores\nС
+ тадион: Estadio Polideportivo de Pueblo Nuevo\, San Cristóbal
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20160318-pumas-unam-deportivo-tachira-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20160318
+DTEND;VALUE=DATE:20160319
+SUMMARY:PUMAS | Libertadores | Grup 7 | 🏟️ | Deportivo Táchira
+DESCRIPTION:Почеток: 04:00 (Europe/Madrid) · Copa Libertadores\nС
+ тадион: Estadio Olímpico Universitario\, Mexico City
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20160318-pumas-unam-deportivo-tachira@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20160318T030000Z
+DTEND:20160318T044500Z
+SUMMARY:Pumas UNAM 4-1 Deportivo Táchira
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Olímpico Universitario\, Mexico City
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20160407-pumas-unam-olimpia-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20160407
+DTEND;VALUE=DATE:20160408
+SUMMARY:PUMAS | Libertadores | Grup 7 | 🏟️ | Olimpia 🇵🇾
+DESCRIPTION:Почеток: 05:00 (Europe/Madrid) · Copa Libertadores\nС
+ тадион: Estadio Olímpico Universitario\, Mexico City
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20160407-pumas-unam-olimpia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20160407T030000Z
+DTEND:20160407T044500Z
+SUMMARY:Pumas UNAM 4-1 Olimpia
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Olímpico Universitario\, Mexico City
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20160414-emelec-pumas-unam@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20160413T223000Z
+DTEND:20160414T001500Z
+SUMMARY:Emelec 2-3 Pumas UNAM
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Jocay\, Manta
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20160414-emelec-pumas-unam-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20160414
+DTEND;VALUE=DATE:20160415
+SUMMARY:PUMAS | Libertadores | Grup 7 | ✈️ | Emelec
+DESCRIPTION:Почеток: 00:30 (Europe/Madrid) · Copa Libertadores\nС
+ тадион: Estadio Jocay\, Manta
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20160427-deportivo-tachira-pumas-unam@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20160426T234500Z
+DTEND:20160427T013000Z
+SUMMARY:Deportivo Táchira 1-0 Pumas UNAM
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Polideportivo de Pueblo Nuevo\, San Cristóbal
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20160427-deportivo-tachira-pumas-unam-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20160427
+DTEND;VALUE=DATE:20160428
+SUMMARY:PUMAS | Libertadores | Осминафинале | ✈️ | Deportiv
+ o Táchira
+DESCRIPTION:Почеток: 01:45 (Europe/Madrid) · Copa Libertadores\nС
+ тадион: Estadio Polideportivo de Pueblo Nuevo\, San Cristóbal
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20160504-pumas-unam-deportivo-tachira-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20160504
+DTEND;VALUE=DATE:20160505
+SUMMARY:PUMAS | Libertadores | Осминафинале | 🏟️ | Deporti
+ vo Táchira
+DESCRIPTION:Почеток: 04:45 (Europe/Madrid) · Copa Libertadores\nС
+ тадион: Estadio Olímpico Universitario\, Mexico City
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20160504-pumas-unam-deportivo-tachira@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20160504T024500Z
+DTEND:20160504T043000Z
+SUMMARY:Pumas UNAM 2-0 Deportivo Táchira
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Olímpico Universitario\, Mexico City
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20160518-independiente-del-valle-pumas-unam-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20160518
+DTEND;VALUE=DATE:20160519
+SUMMARY:PUMAS | Libertadores | Четвртфиналиња | ✈️ | Inde
+ pendiente del Valle 🇪🇨
+DESCRIPTION:Почеток: 02:45 (Europe/Madrid) · Copa Libertadores\nС
+ тадион: Estadio Olímpico Atahualpa\, Quito
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20160518-independiente-del-valle-pumas-unam@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20160518T004500Z
+DTEND:20160518T023000Z
+SUMMARY:Independiente del Valle 2-1 Pumas UNAM
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Olímpico Atahualpa\, Quito
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20160525-pumas-unam-independiente-del-valle-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20160525
+DTEND;VALUE=DATE:20160526
+SUMMARY:PUMAS | Libertadores | Четвртфиналиња | 🏟️ | Ind
+ ependiente del Valle 🇪🇨
+DESCRIPTION:Почеток: 02:45 (Europe/Madrid) · Copa Libertadores\nС
+ тадион: Estadio Olímpico Universitario\, Mexico City
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20160525-pumas-unam-independiente-del-valle@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20160525T004500Z
+DTEND:20160525T023000Z
+SUMMARY:Pumas UNAM 2-1 Independiente del Valle
+DESCRIPTION:Copa Libertadores
 LOCATION:Estadio Olímpico Universitario\, Mexico City
 END:VEVENT
 BEGIN:VEVENT

@@ -6,9 +6,9 @@ METHOD:PUBLISH
 X-WR-CALNAME:Everton · Totes les competicions
 X-WR-CALDESC:Totes les competicions: Champions\, Copa Argentina\, Costa del
   Sol\, Cup Winners' Cup\, Europa League\, FA Cup\, FAI Cup\, Fairs Cup\, L
- eague Cup\, Premier League.
+ eague Cup\, Libertadores\, Premier League\, Sudamericana.
 X-SPORTCAL-COMBINED:champions,copaargentina,costadelsol,cupwinnerscup,europ
- a,facup,faicup,fairscup,leaguecup,premier
+ a,facup,faicup,fairscup,leaguecup,libertadores,premier,sudamericana
 BEGIN:VEVENT
 UID:fairscup-19621024-everton-dunfermline-athletic-dia@sportcal
 DTSTAMP:20261217T075950Z
@@ -7727,6 +7727,24 @@ LOCATION:Old Trafford\, Trafford
 X-SPORTCAL-ROUND:2016-17
 END:VEVENT
 BEGIN:VEVENT
+UID:sudamericana-20170406-everton-patriotas@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20170405T221500Z
+DTEND:20170406T000000Z
+SUMMARY:Everton 1-0 Patriotas
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Sausalito\, Viña del Mar
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20170406-everton-patriotas-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20170406
+DTEND;VALUE=DATE:20170407
+SUMMARY:EVERTON | Sudamericana | Elimination phase | 🏟️ | Patriotas
+DESCRIPTION:Inicio: 00:15 (Europe/Madrid) · Copa Sudamericana\nEstadio: Es
+ tadio Sausalito\, Viña del Mar
+END:VEVENT
+BEGIN:VEVENT
 UID:premier-hist-20170409-everton-leicester-city-dia@sportcal
 DTSTAMP:20261217T084956Z
 DTSTART;VALUE=DATE:20170409
@@ -7889,6 +7907,24 @@ DESCRIPTION:Resultado: 3 – 1 · Estadio: Emirates Stadium · Liga Premier
   de Belarús
 LOCATION:Emirates Stadium\, London
 X-SPORTCAL-ROUND:2016-17
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20170531-patriotas-everton-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20170531
+DTEND;VALUE=DATE:20170601
+SUMMARY:EVERTON | Sudamericana | Elimination phase | ✈️ | Patriotas
+DESCRIPTION:Inicio: 02:45 (Europe/Madrid) · Copa Sudamericana\nEstadio: Es
+ tadio La Independencia\, Tunja
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20170531-patriotas-everton@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20170531T004500Z
+DTEND:20170531T023000Z
+SUMMARY:Patriotas 1-0 Everton
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio La Independencia\, Tunja
 END:VEVENT
 BEGIN:VEVENT
 UID:faicup-20170812-bangor-celtic-everton-dia@sportcal
@@ -8637,6 +8673,24 @@ LOCATION:Goodison Park\, Liverpool
 X-SPORTCAL-ROUND:2017-18
 END:VEVENT
 BEGIN:VEVENT
+UID:sudamericana-20180223-everton-caracas-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20180223
+DTEND;VALUE=DATE:20180224
+SUMMARY:EVERTON | Sudamericana | First stage | 🏟️ | Caracas 🇻🇪
+DESCRIPTION:Inicio: 01:30 (Europe/Madrid) · Copa Sudamericana\nEstadio: Es
+ tadio Sausalito\, Viña del Mar
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20180223-everton-caracas@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20180223T003000Z
+DTEND:20180223T021500Z
+SUMMARY:Everton 1-2 Caracas
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Sausalito\, Viña del Mar
+END:VEVENT
+BEGIN:VEVENT
 UID:premier-hist-20180224-watford-fc-everton-dia@sportcal
 DTSTAMP:20261217T084956Z
 DTSTART;VALUE=DATE:20180224
@@ -8677,6 +8731,24 @@ DESCRIPTION:Resultado: 2 – 1 · Estadio: Turf Moor · Liga Premier de Bel
  arús
 LOCATION:Turf Moor\, Burnley
 X-SPORTCAL-ROUND:2017-18
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20180307-caracas-everton-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20180307
+DTEND;VALUE=DATE:20180308
+SUMMARY:EVERTON | Sudamericana | First stage | ✈️ | Caracas 🇻🇪
+DESCRIPTION:Inicio: 01:45 (Europe/Madrid) · Copa Sudamericana\nEstadio: Es
+ tadio Metropolitano de Cabudare\, Cabudare
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20180307-caracas-everton@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20180307T004500Z
+DTEND:20180307T023000Z
+SUMMARY:Caracas 0-1 Everton
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Metropolitano de Cabudare\, Cabudare
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20180310-everton-brighton-hove-albion-fc-dia@sportcal
@@ -12156,6 +12228,24 @@ LOCATION:St Mary's Stadium\, Southampton
 X-SPORTCAL-ROUND:2021-22
 END:VEVENT
 BEGIN:VEVENT
+UID:libertadores-20220222-everton-monagas-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20220222
+DTEND;VALUE=DATE:20220223
+SUMMARY:EVERTON | Libertadores | Second stage | 🏟️ | Monagas
+DESCRIPTION:Inicio: 23:15 (Europe/Madrid) · Copa Libertadores\nEstadio: Es
+ tadio Sausalito\, Viña del Mar
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20220222-everton-monagas@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20220222T221500Z
+DTEND:20220223T000000Z
+SUMMARY:Everton 3-0 Monagas
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Sausalito\, Viña del Mar
+END:VEVENT
+BEGIN:VEVENT
 UID:premier-hist-20220226-everton-manchester-city-dia@sportcal
 DTSTAMP:20261217T084956Z
 DTSTART;VALUE=DATE:20220226
@@ -12175,6 +12265,24 @@ DESCRIPTION:Resultado: 0 – 1 · Estadio: Goodison Park · Liga Premier de
   Belarús
 LOCATION:Goodison Park\, Liverpool
 X-SPORTCAL-ROUND:2021-22
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20220301-monagas-everton-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20220301
+DTEND;VALUE=DATE:20220302
+SUMMARY:EVERTON | Libertadores | Second stage | ✈️ | Monagas
+DESCRIPTION:Inicio: 23:15 (Europe/Madrid) · Copa Libertadores\nEstadio: Es
+ tadio Monumental\, Maturín
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20220301-monagas-everton@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20220301T221500Z
+DTEND:20220302T000000Z
+SUMMARY:Monagas 1-0 Everton
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Monumental\, Maturín
 END:VEVENT
 BEGIN:VEVENT
 UID:facup-20220303-everton-boreham-wood-dia@sportcal
@@ -12216,6 +12324,24 @@ LOCATION:Tottenham Hotspur Stadium\, Tottenham
 X-SPORTCAL-ROUND:2021-22
 END:VEVENT
 BEGIN:VEVENT
+UID:libertadores-20220309-everton-estudiantes-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20220309
+DTEND;VALUE=DATE:20220310
+SUMMARY:EVERTON | Libertadores | Third stage | 🏟️ | Estudiantes
+DESCRIPTION:Inicio: 23:15 (Europe/Madrid) · Copa Libertadores\nEstadio: Es
+ tadio Sausalito\, Viña del Mar
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20220309-everton-estudiantes@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20220309T221500Z
+DTEND:20220310T000000Z
+SUMMARY:Everton 0-1 Estudiantes
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Sausalito\, Viña del Mar
+END:VEVENT
+BEGIN:VEVENT
 UID:premier-hist-20220313-everton-wolverhampton-wanderers-dia@sportcal
 DTSTAMP:20261217T084956Z
 DTSTART;VALUE=DATE:20220313
@@ -12235,6 +12361,24 @@ DESCRIPTION:Resultado: 0 – 1 · Estadio: Goodison Park · Liga Premier de
   Belarús
 LOCATION:Goodison Park\, Liverpool
 X-SPORTCAL-ROUND:2021-22
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20220316-estudiantes-everton-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20220316
+DTEND;VALUE=DATE:20220317
+SUMMARY:EVERTON | Libertadores | Third stage | ✈️ | Estudiantes
+DESCRIPTION:Inicio: 23:15 (Europe/Madrid) · Copa Libertadores\nEstadio: Es
+ tadio Jorge Luis Hirschi\, La Plata
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20220316-estudiantes-everton@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20220316T221500Z
+DTEND:20220317T000000Z
+SUMMARY:Estudiantes 1-0 Everton
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Jorge Luis Hirschi\, La Plata
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20220317-everton-newcastle-united-dia@sportcal
@@ -12308,6 +12452,24 @@ DESCRIPTION:Inicio: 20:30 (Europe/Madrid) · Liga Premier de Belarús\nEsta
  dio: Turf Moor
 END:VEVENT
 BEGIN:VEVENT
+UID:sudamericana-20220406-everton-jorge-wilstermann-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20220406
+DTEND;VALUE=DATE:20220407
+SUMMARY:EVERTON | Sudamericana | Grupo D | 🏟️ | Jorge Wilstermann
+DESCRIPTION:Inicio: 02:30 (Europe/Madrid) · Copa Sudamericana\nEstadio: Es
+ tadio Sausalito\, Viña del Mar
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20220406-everton-jorge-wilstermann@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20220406T003000Z
+DTEND:20220406T021500Z
+SUMMARY:Everton 1-1 Jorge Wilstermann
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Sausalito\, Viña del Mar
+END:VEVENT
+BEGIN:VEVENT
 UID:premier-hist-20220406-burnley-fc-everton@sportcal
 DTSTAMP:20261217T084956Z
 DTSTART:20220406T183000Z
@@ -12338,6 +12500,24 @@ DESCRIPTION:Resultado: 1 – 0 · Estadio: Goodison Park · Liga Premier de
   Belarús
 LOCATION:Goodison Park\, Liverpool
 X-SPORTCAL-ROUND:2021-22
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20220415-sao-paulo-everton@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20220414T221500Z
+DTEND:20220415T000000Z
+SUMMARY:São Paulo 2-0 Everton
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estádio do Morumbi\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20220415-sao-paulo-everton-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20220415
+DTEND;VALUE=DATE:20220416
+SUMMARY:EVERTON | Sudamericana | Grupo D | ✈️ | São Paulo
+DESCRIPTION:Inicio: 00:15 (Europe/Madrid) · Copa Sudamericana\nEstadio: Es
+ tádio do Morumbi\, São Paulo
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20220420-everton-leicester-city-dia@sportcal
@@ -12382,6 +12562,24 @@ LOCATION:Anfield\, Liverpool
 X-SPORTCAL-ROUND:2021-22
 END:VEVENT
 BEGIN:VEVENT
+UID:sudamericana-20220427-everton-ayacucho-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20220427
+DTEND;VALUE=DATE:20220428
+SUMMARY:EVERTON | Sudamericana | Grupo D | 🏟️ | Ayacucho
+DESCRIPTION:Inicio: 02:30 (Europe/Madrid) · Copa Sudamericana\nEstadio: Es
+ tadio Sausalito\, Viña del Mar
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20220427-everton-ayacucho@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20220427T003000Z
+DTEND:20220427T021500Z
+SUMMARY:Everton 2-1 Ayacucho
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Sausalito\, Viña del Mar
+END:VEVENT
+BEGIN:VEVENT
 UID:premier-hist-20220501-everton-chelsea-dia@sportcal
 DTSTAMP:20261217T084956Z
 DTSTART;VALUE=DATE:20220501
@@ -12401,6 +12599,24 @@ DESCRIPTION:Resultado: 1 – 0 · Estadio: Goodison Park · Liga Premier de
   Belarús
 LOCATION:Goodison Park\, Liverpool
 X-SPORTCAL-ROUND:2021-22
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20220506-everton-sao-paulo@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20220505T221500Z
+DTEND:20220506T000000Z
+SUMMARY:Everton 0-0 São Paulo
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Sausalito\, Viña del Mar
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20220506-everton-sao-paulo-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20220506
+DTEND;VALUE=DATE:20220507
+SUMMARY:EVERTON | Sudamericana | Grupo D | 🏟️ | São Paulo
+DESCRIPTION:Inicio: 00:15 (Europe/Madrid) · Copa Sudamericana\nEstadio: Es
+ tadio Sausalito\, Viña del Mar
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20220508-leicester-city-everton-dia@sportcal
@@ -12476,6 +12692,24 @@ DESCRIPTION:Inicio: 20:45 (Europe/Madrid) · Liga Premier de Belarús\nEsta
  dio: Goodison Park
 END:VEVENT
 BEGIN:VEVENT
+UID:sudamericana-20220519-ayacucho-everton-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20220519
+DTEND;VALUE=DATE:20220520
+SUMMARY:EVERTON | Sudamericana | Grupo D | ✈️ | Ayacucho
+DESCRIPTION:Inicio: 02:30 (Europe/Madrid) · Copa Sudamericana\nEstadio: Es
+ tadio Garcilaso\, Cusco
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20220519-ayacucho-everton@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20220519T003000Z
+DTEND:20220519T021500Z
+SUMMARY:Ayacucho 0-2 Everton
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Garcilaso\, Cusco
+END:VEVENT
+BEGIN:VEVENT
 UID:premier-hist-20220519-everton-crystal-palace@sportcal
 DTSTAMP:20261217T084956Z
 DTSTART:20220519T184500Z
@@ -12506,6 +12740,24 @@ DESCRIPTION:Resultado: 5 – 1 · Estadio: Emirates Stadium · Liga Premier
   de Belarús
 LOCATION:Emirates Stadium\, London
 X-SPORTCAL-ROUND:2021-22
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20220526-jorge-wilstermann-everton@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20220525T221500Z
+DTEND:20220526T000000Z
+SUMMARY:Jorge Wilstermann 0-2 Everton
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Félix Capriles\, Cochabamba
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20220526-jorge-wilstermann-everton-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20220526
+DTEND;VALUE=DATE:20220527
+SUMMARY:EVERTON | Sudamericana | Grupo D | ✈️ | Jorge Wilstermann
+DESCRIPTION:Inicio: 00:15 (Europe/Madrid) · Copa Sudamericana\nEstadio: Es
+ tadio Félix Capriles\, Cochabamba
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20220806-everton-chelsea-dia@sportcal
@@ -14059,6 +14311,24 @@ LOCATION:Goodison Park\, Liverpool
 X-SPORTCAL-ROUND:2023-24
 END:VEVENT
 BEGIN:VEVENT
+UID:sudamericana-20240306-everton-union-la-calera-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20240306
+DTEND;VALUE=DATE:20240307
+SUMMARY:EVERTON | Sudamericana | First stage | 🏟️ | Unión La Calera
+DESCRIPTION:Inicio: 23:00 (Europe/Madrid) · Copa Sudamericana\nEstadio: Es
+ tadio El Teniente\, Rancagua
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20240306-everton-union-la-calera@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20240306T220000Z
+DTEND:20240306T234500Z
+SUMMARY:Everton 0-1 Unión La Calera
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio El Teniente\, Rancagua
+END:VEVENT
+BEGIN:VEVENT
 UID:premier-hist-20240309-manchester-united-everton-dia@sportcal
 DTSTAMP:20261217T084956Z
 DTSTART;VALUE=DATE:20240309
@@ -14930,6 +15200,24 @@ DESCRIPTION:Resultado: 1 – 1 · Estadio: Brentford Community Stadium · L
  iga Premier de Belarús
 LOCATION:Brentford Community Stadium\, London
 X-SPORTCAL-ROUND:2024-25
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20250305-union-espanola-everton-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20250305
+DTEND;VALUE=DATE:20250306
+SUMMARY:EVERTON | Sudamericana | First stage | ✈️ | Unión Española
+DESCRIPTION:Inicio: 23:00 (Europe/Madrid) · Copa Sudamericana\nEstadio: Es
+ tadio Bicentenario de La Florida\, Santiago
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20250305-union-espanola-everton@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20250305T220000Z
+DTEND:20250305T234500Z
+SUMMARY:Unión Española 2-2 Everton
+DESCRIPTION:Copa Sudamericana\nUnión Española won 3–1 on penalties.
+LOCATION:Estadio Bicentenario de La Florida\, Santiago
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20250308-wolverhampton-wanderers-everton-dia@sportcal

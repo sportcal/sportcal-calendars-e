@@ -1,0 +1,45 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Botafogo · Recopa
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:recopasud-20250221-racing-botafogo-dia@sportcal
+DTSTAMP:20261218T031816Z
+DTSTART;VALUE=DATE:20250221
+DTEND;VALUE=DATE:20250222
+SUMMARY:BOTAFOGO | Recopa | Прв натпревар | ✈️ | Racing
+DESCRIPTION:Почеток: 01:30 (Europe/Madrid) · Recopa Sudamericana\n
+ Стадион: Estadio Presidente Perón\, Avellaneda
+END:VEVENT
+BEGIN:VEVENT
+UID:recopasud-20250221-racing-botafogo@sportcal
+DTSTAMP:20261218T031816Z
+DTSTART:20250221T003000Z
+DTEND:20250221T021500Z
+SUMMARY:Racing 2-0 Botafogo
+DESCRIPTION:Recopa Sudamericana
+LOCATION:Estadio Presidente Perón\, Avellaneda
+END:VEVENT
+BEGIN:VEVENT
+UID:recopasud-20250228-botafogo-racing-dia@sportcal
+DTSTAMP:20261218T031816Z
+DTSTART;VALUE=DATE:20250228
+DTEND;VALUE=DATE:20250301
+SUMMARY:BOTAFOGO | Recopa | Реванш | 🏟️ | Racing
+DESCRIPTION:Почеток: 01:30 (Europe/Madrid) · Recopa Sudamericana\n
+ Стадион: Estádio Olímpico Nilton Santos\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:recopasud-20250228-botafogo-racing@sportcal
+DTSTAMP:20261218T031816Z
+DTSTART:20250228T003000Z
+DTEND:20250228T021500Z
+SUMMARY:Botafogo 0-2 Racing
+DESCRIPTION:Recopa Sudamericana
+LOCATION:Estádio Olímpico Nilton Santos\, Rio de Janeiro
+END:VEVENT
+END:VCALENDAR

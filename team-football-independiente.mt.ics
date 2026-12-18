@@ -4,8 +4,10 @@ PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Independiente · Totes les competicions
-X-WR-CALDESC:Totes les competicions: Copa Argentina\, Intercontinental Cup.
-X-SPORTCAL-COMBINED:copaargentina,intercontinental
+X-WR-CALDESC:Totes les competicions: Copa Argentina\, Intercontinental Cup\
+ , Libertadores\, Recopa\, Sudamericana.
+X-SPORTCAL-COMBINED:copaargentina,intercontinental,libertadores,recopasud,s
+ udamericana
 BEGIN:VEVENT
 UID:intercontinental-19640909-independiente-inter-dia@sportcal
 DTSTAMP:20261217T075950Z
@@ -214,6 +216,340 @@ DESCRIPTION:Tazza Interkontinentali tal-FIFA
 LOCATION:National Stadium\, Tokyo
 END:VEVENT
 BEGIN:VEVENT
+UID:libertadores-20110126-independiente-deportivo-quito-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20110126
+DTEND;VALUE=DATE:20110127
+SUMMARY:INDEPENDIENTE | Libertadores | First stage | 🏟️ | Deportivo Qu
+ ito
+DESCRIPTION:Bidu tal-logħba: 01:15 (Europe/Madrid) · Copa Libertadores\nS
+ tadjum: Estadio Libertadores de América\, Avellaneda
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20110126-independiente-deportivo-quito@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20110126T001500Z
+DTEND:20110126T020000Z
+SUMMARY:Independiente 2-0 Deportivo Quito
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Libertadores de América\, Avellaneda
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20110202-deportivo-quito-independiente-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20110202
+DTEND;VALUE=DATE:20110203
+SUMMARY:INDEPENDIENTE | Libertadores | First stage | ✈️ | Deportivo Qui
+ to
+DESCRIPTION:Bidu tal-logħba: 01:45 (Europe/Madrid) · Copa Libertadores\nS
+ tadjum: Estadio Olímpico Atahualpa\, Quito
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20110202-deportivo-quito-independiente@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20110202T004500Z
+DTEND:20110202T023000Z
+SUMMARY:Deportivo Quito 1-0 Independiente
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Olímpico Atahualpa\, Quito
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20110224-independiente-penarol-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20110224
+DTEND;VALUE=DATE:20110225
+SUMMARY:INDEPENDIENTE | Libertadores | Grup 8 | 🏟️ | Peñarol
+DESCRIPTION:Bidu tal-logħba: 23:15 (Europe/Madrid) · Copa Libertadores\nS
+ tadjum: Estadio Libertadores de América\, Avellaneda
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20110224-independiente-penarol@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20110224T221500Z
+DTEND:20110225T000000Z
+SUMMARY:Independiente 3-0 Peñarol
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Libertadores de América\, Avellaneda
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20110304-ldu-quito-independiente-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20110304
+DTEND;VALUE=DATE:20110305
+SUMMARY:INDEPENDIENTE | Libertadores | Grup 8 | ✈️ | LDU Quito 🇪🇨
+DESCRIPTION:Bidu tal-logħba: 02:30 (Europe/Madrid) · Copa Libertadores\nS
+ tadjum: Estadio Casa Blanca\, Quito
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20110304-ldu-quito-independiente@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20110304T013000Z
+DTEND:20110304T031500Z
+SUMMARY:LDU Quito 3-0 Independiente
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Casa Blanca\, Quito
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20110311-independiente-godoy-cruz-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20110311
+DTEND;VALUE=DATE:20110312
+SUMMARY:INDEPENDIENTE | Libertadores | Grup 8 | 🏟️ | Godoy Cruz
+DESCRIPTION:Bidu tal-logħba: 01:45 (Europe/Madrid) · Copa Libertadores\nS
+ tadjum: Estadio Libertadores de América\, Avellaneda
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20110311-independiente-godoy-cruz@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20110311T004500Z
+DTEND:20110311T023000Z
+SUMMARY:Independiente 1-3 Godoy Cruz
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Libertadores de América\, Avellaneda
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20110323-godoy-cruz-independiente-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20110323
+DTEND;VALUE=DATE:20110324
+SUMMARY:INDEPENDIENTE | Libertadores | Grup 8 | ✈️ | Godoy Cruz
+DESCRIPTION:Bidu tal-logħba: 23:30 (Europe/Madrid) · Copa Libertadores\nS
+ tadjum: Estadio Malvinas Argentinas\, Mendoza
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20110323-godoy-cruz-independiente@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20110323T223000Z
+DTEND:20110324T001500Z
+SUMMARY:Godoy Cruz 1-1 Independiente
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Malvinas Argentinas\, Mendoza
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20110406-independiente-ldu-quito-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20110406
+DTEND;VALUE=DATE:20110407
+SUMMARY:INDEPENDIENTE | Libertadores | Grup 8 | 🏟️ | LDU Quito 🇪
+ 🇨
+DESCRIPTION:Bidu tal-logħba: 02:15 (Europe/Madrid) · Copa Libertadores\nS
+ tadjum: Estadio Libertadores de América\, Avellaneda
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20110406-independiente-ldu-quito@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20110406T001500Z
+DTEND:20110406T020000Z
+SUMMARY:Independiente 1-1 LDU Quito
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Libertadores de América\, Avellaneda
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20110413-penarol-independiente@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20110412T221500Z
+DTEND:20110413T000000Z
+SUMMARY:Peñarol 0-1 Independiente
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Centenario\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20110413-penarol-independiente-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20110413
+DTEND;VALUE=DATE:20110414
+SUMMARY:INDEPENDIENTE | Libertadores | Grup 8 | ✈️ | Peñarol
+DESCRIPTION:Bidu tal-logħba: 00:15 (Europe/Madrid) · Copa Libertadores\nS
+ tadjum: Estadio Centenario\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:recopasud-20110811-independiente-internacional-dia@sportcal
+DTSTAMP:20261218T031816Z
+DTSTART;VALUE=DATE:20110811
+DTEND;VALUE=DATE:20110812
+SUMMARY:INDEPENDIENTE | Recopa | L-ewwel leg | 🏟️ | Internacional
+DESCRIPTION:Bidu tal-logħba: 02:50 (Europe/Madrid) · Recopa Sudamericana\
+ nStadjum: Estadio Libertadores de América\, Avellaneda
+END:VEVENT
+BEGIN:VEVENT
+UID:recopasud-20110811-independiente-internacional@sportcal
+DTSTAMP:20261218T031816Z
+DTSTART:20110811T005000Z
+DTEND:20110811T023500Z
+SUMMARY:Independiente 2-1 Internacional
+DESCRIPTION:Recopa Sudamericana
+LOCATION:Estadio Libertadores de América\, Avellaneda
+END:VEVENT
+BEGIN:VEVENT
+UID:recopasud-20110825-internacional-independiente-dia@sportcal
+DTSTAMP:20261218T031816Z
+DTSTART;VALUE=DATE:20110825
+DTEND;VALUE=DATE:20110826
+SUMMARY:INDEPENDIENTE | Recopa | It-tieni leg | ✈️ | Internacional
+DESCRIPTION:Bidu tal-logħba: 02:50 (Europe/Madrid) · Recopa Sudamericana\
+ nStadjum: Estádio Beira-Rio\, Porto Alegre
+END:VEVENT
+BEGIN:VEVENT
+UID:recopasud-20110825-internacional-independiente@sportcal
+DTSTAMP:20261218T031816Z
+DTSTART:20110825T005000Z
+DTEND:20110825T023500Z
+SUMMARY:Internacional 3-1 Independiente
+DESCRIPTION:Recopa Sudamericana
+LOCATION:Estádio Beira-Rio\, Porto Alegre
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20110929-ldu-quito-independiente@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20110928T221500Z
+DTEND:20110929T000000Z
+SUMMARY:LDU Quito 2-0 Independiente
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Casa Blanca\, Quito
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20110929-ldu-quito-independiente-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20110929
+DTEND;VALUE=DATE:20110930
+SUMMARY:INDEPENDIENTE | Sudamericana | Ottavi tal-finali | ✈️ | LDU Qui
+ to 🇪🇨
+DESCRIPTION:Bidu tal-logħba: 00:15 (Europe/Madrid) · Copa Sudamericana\nS
+ tadjum: Estadio Casa Blanca\, Quito
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20111013-independiente-ldu-quito-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20111013
+DTEND;VALUE=DATE:20111014
+SUMMARY:INDEPENDIENTE | Sudamericana | Ottavi tal-finali | 🏟️ | LDU Qu
+ ito 🇪🇨
+DESCRIPTION:Bidu tal-logħba: 02:15 (Europe/Madrid) · Copa Sudamericana\nS
+ tadjum: Estadio Libertadores de América\, Avellaneda
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20111013-independiente-ldu-quito@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20111013T001500Z
+DTEND:20111013T020000Z
+SUMMARY:Independiente 1-0 LDU Quito
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Libertadores de América\, Avellaneda
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20120823-boca-juniors-independiente@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20120822T223000Z
+DTEND:20120823T001500Z
+SUMMARY:Boca Juniors 3-3 Independiente
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Alberto J. Armando (La Bombonera)\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20120823-boca-juniors-independiente-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20120823
+DTEND;VALUE=DATE:20120824
+SUMMARY:INDEPENDIENTE | Sudamericana | Second stage | ✈️ | Boca Juniors
+DESCRIPTION:Bidu tal-logħba: 00:30 (Europe/Madrid) · Copa Sudamericana\nS
+ tadjum: Estadio Alberto J. Armando (La Bombonera)\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20120830-independiente-boca-juniors@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20120829T221500Z
+DTEND:20120830T000000Z
+SUMMARY:Independiente 0-0 Boca Juniors
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Libertadores de América\, Avellaneda
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20120830-independiente-boca-juniors-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20120830
+DTEND;VALUE=DATE:20120831
+SUMMARY:INDEPENDIENTE | Sudamericana | Second stage | 🏟️ | Boca Junior
+ s
+DESCRIPTION:Bidu tal-logħba: 00:15 (Europe/Madrid) · Copa Sudamericana\nS
+ tadjum: Estadio Libertadores de América\, Avellaneda
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20120926-independiente-liverpool-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20120926
+DTEND;VALUE=DATE:20120927
+SUMMARY:INDEPENDIENTE | Sudamericana | Ottavi tal-finali | 🏟️ | Liverp
+ ool 🇬🇧
+DESCRIPTION:Bidu tal-logħba: 02:30 (Europe/Madrid) · Copa Sudamericana\nS
+ tadjum: Estadio Libertadores de América\, Avellaneda
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20120926-independiente-liverpool@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20120926T003000Z
+DTEND:20120926T021500Z
+SUMMARY:Independiente 2-1 Liverpool
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Libertadores de América\, Avellaneda
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20121026-liverpool-independiente@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20121025T221500Z
+DTEND:20121026T000000Z
+SUMMARY:Liverpool 1-2 Independiente
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Centenario\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20121026-liverpool-independiente-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20121026
+DTEND;VALUE=DATE:20121027
+SUMMARY:INDEPENDIENTE | Sudamericana | Ottavi tal-finali | ✈️ | Liverpo
+ ol 🇬🇧
+DESCRIPTION:Bidu tal-logħba: 00:15 (Europe/Madrid) · Copa Sudamericana\nS
+ tadjum: Estadio Centenario\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20121102-independiente-universidad-catolica-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20121102
+DTEND;VALUE=DATE:20121103
+SUMMARY:INDEPENDIENTE | Sudamericana | Kwarti tal-finali | 🏟️ | Univer
+ sidad Católica
+DESCRIPTION:Bidu tal-logħba: 01:45 (Europe/Madrid) · Copa Sudamericana\nS
+ tadjum: Estadio Libertadores de América\, Avellaneda
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20121102-independiente-universidad-catolica@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20121102T004500Z
+DTEND:20121102T023000Z
+SUMMARY:Independiente 2-2 Universidad Católica
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Libertadores de América\, Avellaneda
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20121108-universidad-catolica-independiente-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20121108
+DTEND;VALUE=DATE:20121109
+SUMMARY:INDEPENDIENTE | Sudamericana | Kwarti tal-finali | ✈️ | Univers
+ idad Católica
+DESCRIPTION:Bidu tal-logħba: 23:15 (Europe/Madrid) · Copa Sudamericana\nS
+ tadjum: Estadio San Carlos de Apoquindo\, Santiago
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20121108-universidad-catolica-independiente@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20121108T221500Z
+DTEND:20121109T000000Z
+SUMMARY:Universidad Católica 2-1 Independiente
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio San Carlos de Apoquindo\, Santiago
+END:VEVENT
+BEGIN:VEVENT
 UID:copaargentina-20140409-independiente-santamarina-dia@sportcal
 DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20140409
@@ -329,6 +665,120 @@ DESCRIPTION:Copa Argentina
 LOCATION:Estadio Único\, La Plata\, Pcia. de Buenos Aires
 END:VEVENT
 BEGIN:VEVENT
+UID:sudamericana-20150827-arsenal-independiente@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20150826T220000Z
+DTEND:20150826T234500Z
+SUMMARY:Arsenal 1-1 Independiente
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Julio Humberto Grondona\, Sarandí
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20150827-arsenal-independiente-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20150827
+DTEND;VALUE=DATE:20150828
+SUMMARY:INDEPENDIENTE | Sudamericana | Second stage | ✈️ | Arsenal 🇬
+ 🇧
+DESCRIPTION:Bidu tal-logħba: 00:00 (Europe/Madrid) · Copa Sudamericana\nS
+ tadjum: Estadio Julio Humberto Grondona\, Sarandí
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20150917-independiente-arsenal-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20150917
+DTEND;VALUE=DATE:20150918
+SUMMARY:INDEPENDIENTE | Sudamericana | Second stage | 🏟️ | Arsenal 
+ 🇬🇧
+DESCRIPTION:Bidu tal-logħba: 02:30 (Europe/Madrid) · Copa Sudamericana\nS
+ tadjum: Estadio Libertadores de América\, Avellaneda
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20150917-independiente-arsenal@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20150917T003000Z
+DTEND:20150917T021500Z
+SUMMARY:Independiente 1-0 Arsenal
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Libertadores de América\, Avellaneda
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20150924-independiente-olimpia-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20150924
+DTEND;VALUE=DATE:20150925
+SUMMARY:INDEPENDIENTE | Sudamericana | Ottavi tal-finali | 🏟️ | Olimpi
+ a 🇵🇾
+DESCRIPTION:Bidu tal-logħba: 02:15 (Europe/Madrid) · Copa Sudamericana\nS
+ tadjum: Estadio Libertadores de América\, Avellaneda
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20150924-independiente-olimpia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20150924T001500Z
+DTEND:20150924T020000Z
+SUMMARY:Independiente 1-0 Olimpia
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Libertadores de América\, Avellaneda
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20151001-olimpia-independiente-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20151001
+DTEND;VALUE=DATE:20151002
+SUMMARY:INDEPENDIENTE | Sudamericana | Ottavi tal-finali | ✈️ | Olimpia
+  🇵🇾
+DESCRIPTION:Bidu tal-logħba: 02:00 (Europe/Madrid) · Copa Sudamericana\nS
+ tadjum: Estadio Defensores del Chaco\, Asunción
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20151001-olimpia-independiente@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20151001T000000Z
+DTEND:20151001T014500Z
+SUMMARY:Olimpia 0-0 Independiente
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Defensores del Chaco\, Asunción
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20151023-independiente-santa-fe@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20151022T234500Z
+DTEND:20151023T013000Z
+SUMMARY:Independiente 0-1 Santa Fe
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Libertadores de América\, Avellaneda
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20151023-independiente-santa-fe-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20151023
+DTEND;VALUE=DATE:20151024
+SUMMARY:INDEPENDIENTE | Sudamericana | Kwarti tal-finali | 🏟️ | Santa 
+ Fe 🇨🇴
+DESCRIPTION:Bidu tal-logħba: 01:45 (Europe/Madrid) · Copa Sudamericana\nS
+ tadjum: Estadio Libertadores de América\, Avellaneda
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20151030-santa-fe-independiente-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20151030
+DTEND;VALUE=DATE:20151031
+SUMMARY:INDEPENDIENTE | Sudamericana | Kwarti tal-finali | ✈️ | Santa F
+ e 🇨🇴
+DESCRIPTION:Bidu tal-logħba: 01:00 (Europe/Madrid) · Copa Sudamericana\nS
+ tadjum: Estadio El Campín\, Bogotá
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20151030-santa-fe-independiente@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20151030T000000Z
+DTEND:20151030T014500Z
+SUMMARY:Santa Fe 1-1 Independiente
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio El Campín\, Bogotá
+END:VEVENT
+BEGIN:VEVENT
 UID:copaargentina-20160505-independiente-san-telmo-dia@sportcal
 DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20160505
@@ -367,6 +817,99 @@ DESCRIPTION:Bidu tal-logħba: 01:10 (Europe/Madrid) · Copa Argentina\nStad
  jum: Estadio Florencio Sola\, Banfield\, Pcia. de Buenos Aires
 END:VEVENT
 BEGIN:VEVENT
+UID:sudamericana-20160826-lanus-independiente@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20160825T221500Z
+DTEND:20160826T000000Z
+SUMMARY:Lanús 0-2 Independiente
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Ciudad de Lanús\, Lanús
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20160826-lanus-independiente-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20160826
+DTEND;VALUE=DATE:20160827
+SUMMARY:INDEPENDIENTE | Sudamericana | Second stage | ✈️ | Lanús
+DESCRIPTION:Bidu tal-logħba: 00:15 (Europe/Madrid) · Copa Sudamericana\nS
+ tadjum: Estadio Ciudad de Lanús\, Lanús
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20160915-independiente-lanus@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20160914T221500Z
+DTEND:20160915T000000Z
+SUMMARY:Independiente 1-0 Lanús
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Libertadores de América\, Avellaneda
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20160915-independiente-lanus-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20160915
+DTEND;VALUE=DATE:20160916
+SUMMARY:INDEPENDIENTE | Sudamericana | Second stage | 🏟️ | Lanús
+DESCRIPTION:Bidu tal-logħba: 00:15 (Europe/Madrid) · Copa Sudamericana\nS
+ tadjum: Estadio Libertadores de América\, Avellaneda
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20160922-independiente-chapecoense@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20160921T221500Z
+DTEND:20160922T000000Z
+SUMMARY:Independiente 0-0 Chapecoense
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Libertadores de América\, Avellaneda
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20160922-independiente-chapecoense-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20160922
+DTEND;VALUE=DATE:20160923
+SUMMARY:INDEPENDIENTE | Sudamericana | Ottavi tal-finali | 🏟️ | Chapec
+ oense
+DESCRIPTION:Bidu tal-logħba: 00:15 (Europe/Madrid) · Copa Sudamericana\nS
+ tadjum: Estadio Libertadores de América\, Avellaneda
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20160929-chapecoense-independiente@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20160928T221500Z
+DTEND:20160929T000000Z
+SUMMARY:Chapecoense 0-0 Independiente
+DESCRIPTION:Copa Sudamericana\nChapecoense won 5–4 on penalties.
+LOCATION:Arena Condá\, Chapecó
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20160929-chapecoense-independiente-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20160929
+DTEND;VALUE=DATE:20160930
+SUMMARY:INDEPENDIENTE | Sudamericana | Ottavi tal-finali | ✈️ | Chapeco
+ ense
+DESCRIPTION:Bidu tal-logħba: 00:15 (Europe/Madrid) · Copa Sudamericana\nS
+ tadjum: Arena Condá\, Chapecó
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20170405-independiente-alianza-lima-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20170405
+DTEND;VALUE=DATE:20170406
+SUMMARY:INDEPENDIENTE | Sudamericana | Elimination phase | 🏟️ | Alianz
+ a Lima
+DESCRIPTION:Bidu tal-logħba: 02:45 (Europe/Madrid) · Copa Sudamericana\nS
+ tadjum: Estadio Libertadores de América\, Avellaneda
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20170405-independiente-alianza-lima@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20170405T004500Z
+DTEND:20170405T023000Z
+SUMMARY:Independiente 0-0 Alianza Lima
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Libertadores de América\, Avellaneda
+END:VEVENT
+BEGIN:VEVENT
 UID:copaargentina-20170518-independiente-deportivo-camioneros-dia@sportcal
 DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20170518
@@ -385,6 +928,101 @@ SUMMARY:Independiente 0-0 Deportivo Camioneros
 DESCRIPTION:Copa Argentina\nIndependiente won 5–4 on penalties.
 LOCATION:Centenario Dr. José Luis Meiszner\, Quilmes\, Pcia. de Buenos Air
  es
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20170601-alianza-lima-independiente-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20170601
+DTEND;VALUE=DATE:20170602
+SUMMARY:INDEPENDIENTE | Sudamericana | Elimination phase | ✈️ | Alianza
+  Lima
+DESCRIPTION:Bidu tal-logħba: 02:45 (Europe/Madrid) · Copa Sudamericana\nS
+ tadjum: Estadio Alejandro Villanueva\, Lima
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20170601-alianza-lima-independiente@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20170601T004500Z
+DTEND:20170601T023000Z
+SUMMARY:Alianza Lima 0-1 Independiente
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Alejandro Villanueva\, Lima
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20170713-independiente-deportes-iquique-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20170713
+DTEND;VALUE=DATE:20170714
+SUMMARY:INDEPENDIENTE | Sudamericana | Second stage | 🏟️ | Deportes Iq
+ uique
+DESCRIPTION:Bidu tal-logħba: 02:45 (Europe/Madrid) · Copa Sudamericana\nS
+ tadjum: Estadio Libertadores de América\, Avellaneda
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20170713-independiente-deportes-iquique@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20170713T004500Z
+DTEND:20170713T023000Z
+SUMMARY:Independiente 4-2 Deportes Iquique
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Libertadores de América\, Avellaneda
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20170803-deportes-iquique-independiente-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20170803
+DTEND;VALUE=DATE:20170804
+SUMMARY:INDEPENDIENTE | Sudamericana | Second stage | ✈️ | Deportes Iqu
+ ique
+DESCRIPTION:Bidu tal-logħba: 02:45 (Europe/Madrid) · Copa Sudamericana\nS
+ tadjum: Estadio Zorros del Desierto\, Calama
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20170803-deportes-iquique-independiente@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20170803T004500Z
+DTEND:20170803T023000Z
+SUMMARY:Deportes Iquique 1-2 Independiente
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Zorros del Desierto\, Calama
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20170823-atletico-tucuman-independiente-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20170823
+DTEND;VALUE=DATE:20170824
+SUMMARY:INDEPENDIENTE | Sudamericana | Ottavi tal-finali | ✈️ | Atléti
+ co Tucumán
+DESCRIPTION:Bidu tal-logħba: 02:45 (Europe/Madrid) · Copa Sudamericana\nS
+ tadjum: Estadio Monumental José Fierro\, Tucumán
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20170823-atletico-tucuman-independiente@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20170823T004500Z
+DTEND:20170823T023000Z
+SUMMARY:Atlético Tucumán 1-0 Independiente
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Monumental José Fierro\, Tucumán
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20170913-independiente-atletico-tucuman-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20170913
+DTEND;VALUE=DATE:20170914
+SUMMARY:INDEPENDIENTE | Sudamericana | Ottavi tal-finali | 🏟️ | Atlét
+ ico Tucumán
+DESCRIPTION:Bidu tal-logħba: 02:45 (Europe/Madrid) · Copa Sudamericana\nS
+ tadjum: Estadio Libertadores de América\, Avellaneda
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20170913-independiente-atletico-tucuman@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20170913T004500Z
+DTEND:20170913T023000Z
+SUMMARY:Independiente 2-0 Atlético Tucumán
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Libertadores de América\, Avellaneda
 END:VEVENT
 BEGIN:VEVENT
 UID:copaargentina-20170920-independiente-atletico-tucuman-dia@sportcal
@@ -406,6 +1044,264 @@ DESCRIPTION:Copa Argentina
 LOCATION:Malvinas Argentinas\, Mendoza\, Pcia. de Mendoza
 END:VEVENT
 BEGIN:VEVENT
+UID:sudamericana-20171026-nacional-independiente@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20171025T221500Z
+DTEND:20171026T000000Z
+SUMMARY:Nacional 1-4 Independiente
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Defensores del Chaco\, Asunción
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20171026-nacional-independiente-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20171026
+DTEND;VALUE=DATE:20171027
+SUMMARY:INDEPENDIENTE | Sudamericana | Kwarti tal-finali | ✈️ | Naciona
+ l 🇺🇾
+DESCRIPTION:Bidu tal-logħba: 00:15 (Europe/Madrid) · Copa Sudamericana\nS
+ tadjum: Estadio Defensores del Chaco\, Asunción
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20171102-independiente-nacional-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20171102
+DTEND;VALUE=DATE:20171103
+SUMMARY:INDEPENDIENTE | Sudamericana | Kwarti tal-finali | 🏟️ | Nacion
+ al 🇺🇾
+DESCRIPTION:Bidu tal-logħba: 23:15 (Europe/Madrid) · Copa Sudamericana\nS
+ tadjum: Estadio Libertadores de América\, Avellaneda
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20171102-independiente-nacional@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20171102T221500Z
+DTEND:20171103T000000Z
+SUMMARY:Independiente 2-0 Nacional
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Libertadores de América\, Avellaneda
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20171122-libertad-independiente-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20171122
+DTEND;VALUE=DATE:20171123
+SUMMARY:INDEPENDIENTE | Sudamericana | Semifinali | ✈️ | Libertad 🇵
+ 🇾
+DESCRIPTION:Bidu tal-logħba: 01:15 (Europe/Madrid) · Copa Sudamericana\nS
+ tadjum: Estadio Defensores del Chaco\, Asunción
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20171122-libertad-independiente@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20171122T001500Z
+DTEND:20171122T020000Z
+SUMMARY:Libertad 1-0 Independiente
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Defensores del Chaco\, Asunción
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20171129-independiente-libertad-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20171129
+DTEND;VALUE=DATE:20171130
+SUMMARY:INDEPENDIENTE | Sudamericana | Semifinali | 🏟️ | Libertad 🇵
+ 🇾
+DESCRIPTION:Bidu tal-logħba: 01:15 (Europe/Madrid) · Copa Sudamericana\nS
+ tadjum: Estadio Libertadores de América\, Avellaneda
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20171129-independiente-libertad@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20171129T001500Z
+DTEND:20171129T020000Z
+SUMMARY:Independiente 3-1 Libertad
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Libertadores de América\, Avellaneda
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20171207-independiente-flamengo@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20171206T234500Z
+DTEND:20171207T013000Z
+SUMMARY:Independiente 2-1 Flamengo
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Libertadores de América\, Avellaneda
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20171207-independiente-flamengo-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20171207
+DTEND;VALUE=DATE:20171208
+SUMMARY:INDEPENDIENTE | Sudamericana | Finali | 🏟️ | Flamengo
+DESCRIPTION:Bidu tal-logħba: 00:45 (Europe/Madrid) · Copa Sudamericana\nS
+ tadjum: Estadio Libertadores de América\, Avellaneda
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20171214-flamengo-independiente@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20171213T234500Z
+DTEND:20171214T013000Z
+SUMMARY:Flamengo 1-1 Independiente
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estádio do Maracanã\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20171214-flamengo-independiente-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20171214
+DTEND;VALUE=DATE:20171215
+SUMMARY:INDEPENDIENTE | Sudamericana | Finali | ✈️ | Flamengo
+DESCRIPTION:Bidu tal-logħba: 00:45 (Europe/Madrid) · Copa Sudamericana\nS
+ tadjum: Estádio do Maracanã\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:recopasud-20180215-independiente-gremio-dia@sportcal
+DTSTAMP:20261218T031816Z
+DTSTART;VALUE=DATE:20180215
+DTEND;VALUE=DATE:20180216
+SUMMARY:INDEPENDIENTE | Recopa | L-ewwel leg | 🏟️ | Grêmio
+DESCRIPTION:Bidu tal-logħba: 01:00 (Europe/Madrid) · Recopa Sudamericana\
+ nStadjum: Estadio Libertadores de América\, Avellaneda
+END:VEVENT
+BEGIN:VEVENT
+UID:recopasud-20180215-independiente-gremio@sportcal
+DTSTAMP:20261218T031816Z
+DTSTART:20180215T000000Z
+DTEND:20180215T014500Z
+SUMMARY:Independiente 1-1 Grêmio
+DESCRIPTION:Recopa Sudamericana
+LOCATION:Estadio Libertadores de América\, Avellaneda
+END:VEVENT
+BEGIN:VEVENT
+UID:recopasud-20180222-gremio-independiente-dia@sportcal
+DTSTAMP:20261218T031816Z
+DTSTART;VALUE=DATE:20180222
+DTEND;VALUE=DATE:20180223
+SUMMARY:INDEPENDIENTE | Recopa | It-tieni leg | ✈️ | Grêmio
+DESCRIPTION:Bidu tal-logħba: 01:45 (Europe/Madrid) · Recopa Sudamericana\
+ nStadjum: Arena do Grêmio\, Porto Alegre
+END:VEVENT
+BEGIN:VEVENT
+UID:recopasud-20180222-gremio-independiente@sportcal
+DTSTAMP:20261218T031816Z
+DTSTART:20180222T004500Z
+DTEND:20180222T023000Z
+SUMMARY:Grêmio 0-0 Independiente
+DESCRIPTION:Recopa Sudamericana\nGrêmio won 5–4 on penalties.
+LOCATION:Arena do Grêmio\, Porto Alegre
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20180301-deportivo-lara-independiente-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20180301
+DTEND;VALUE=DATE:20180302
+SUMMARY:INDEPENDIENTE | Libertadores | Grupp G | ✈️ | Deportivo Lara
+DESCRIPTION:Bidu tal-logħba: 23:15 (Europe/Madrid) · Copa Libertadores\nS
+ tadjum: Estadio Metropolitano de Cabudare\, Cabudare
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20180301-deportivo-lara-independiente@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20180301T221500Z
+DTEND:20180302T000000Z
+SUMMARY:Deportivo Lara 1-0 Independiente
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Metropolitano de Cabudare\, Cabudare
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20180316-independiente-millonarios-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20180316
+DTEND;VALUE=DATE:20180317
+SUMMARY:INDEPENDIENTE | Libertadores | Grupp G | 🏟️ | Millonarios
+DESCRIPTION:Bidu tal-logħba: 01:30 (Europe/Madrid) · Copa Libertadores\nS
+ tadjum: Estadio Libertadores de América\, Avellaneda
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20180316-independiente-millonarios@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20180316T003000Z
+DTEND:20180316T021500Z
+SUMMARY:Independiente 1-0 Millonarios
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Libertadores de América\, Avellaneda
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20180419-independiente-corinthians-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20180419
+DTEND;VALUE=DATE:20180420
+SUMMARY:INDEPENDIENTE | Libertadores | Grupp G | 🏟️ | Corinthians 🇧
+ 🇷
+DESCRIPTION:Bidu tal-logħba: 02:45 (Europe/Madrid) · Copa Libertadores\nS
+ tadjum: Estadio Libertadores de América\, Avellaneda
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20180419-independiente-corinthians@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20180419T004500Z
+DTEND:20180419T023000Z
+SUMMARY:Independiente 0-1 Corinthians
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Libertadores de América\, Avellaneda
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20180503-corinthians-independiente-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20180503
+DTEND;VALUE=DATE:20180504
+SUMMARY:INDEPENDIENTE | Libertadores | Grupp G | ✈️ | Corinthians 🇧
+ 🇷
+DESCRIPTION:Bidu tal-logħba: 02:45 (Europe/Madrid) · Copa Libertadores\nS
+ tadjum: Arena Corinthians\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20180503-corinthians-independiente@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20180503T004500Z
+DTEND:20180503T023000Z
+SUMMARY:Corinthians 1-2 Independiente
+DESCRIPTION:Copa Libertadores
+LOCATION:Arena Corinthians\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20180518-millonarios-independiente-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20180518
+DTEND;VALUE=DATE:20180519
+SUMMARY:INDEPENDIENTE | Libertadores | Grupp G | ✈️ | Millonarios
+DESCRIPTION:Bidu tal-logħba: 02:30 (Europe/Madrid) · Copa Libertadores\nS
+ tadjum: Estadio El Campín\, Bogotá
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20180518-millonarios-independiente@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20180518T003000Z
+DTEND:20180518T021500Z
+SUMMARY:Millonarios 1-1 Independiente
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio El Campín\, Bogotá
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20180525-independiente-deportivo-lara-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20180525
+DTEND;VALUE=DATE:20180526
+SUMMARY:INDEPENDIENTE | Libertadores | Grupp G | 🏟️ | Deportivo Lara
+DESCRIPTION:Bidu tal-logħba: 02:30 (Europe/Madrid) · Copa Libertadores\nS
+ tadjum: Estadio Libertadores de América\, Avellaneda
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20180525-independiente-deportivo-lara@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20180525T003000Z
+DTEND:20180525T021500Z
+SUMMARY:Independiente 2-0 Deportivo Lara
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Libertadores de América\, Avellaneda
+END:VEVENT
+BEGIN:VEVENT
 UID:copaargentina-20180721-independiente-central-ballester-dia@sportcal
 DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20180721
@@ -423,6 +1319,42 @@ DTEND:20180721T015500Z
 SUMMARY:Independiente 8-0 Central Ballester
 DESCRIPTION:Copa Argentina
 LOCATION:Antonio Romero\, Formosa\, Pcia. de Formosa
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20180822-independiente-santos-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20180822
+DTEND;VALUE=DATE:20180823
+SUMMARY:INDEPENDIENTE | Libertadores | Ottavi tal-finali | 🏟️ | Santos
+DESCRIPTION:Bidu tal-logħba: 02:45 (Europe/Madrid) · Copa Libertadores\nS
+ tadjum: Estadio Libertadores de América\, Avellaneda
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20180822-independiente-santos@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20180822T004500Z
+DTEND:20180822T023000Z
+SUMMARY:Independiente 3-0 Santos
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Libertadores de América\, Avellaneda
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20180829-santos-independiente@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20180828T223000Z
+DTEND:20180829T001500Z
+SUMMARY:Santos 0-0 Independiente
+DESCRIPTION:Copa Libertadores
+LOCATION:Estádio do Pacaembu\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20180829-santos-independiente-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20180829
+DTEND;VALUE=DATE:20180830
+SUMMARY:INDEPENDIENTE | Libertadores | Ottavi tal-finali | ✈️ | Santos
+DESCRIPTION:Bidu tal-logħba: 00:30 (Europe/Madrid) · Copa Libertadores\nS
+ tadjum: Estádio do Pacaembu\, São Paulo
 END:VEVENT
 BEGIN:VEVENT
 UID:copaargentina-20180911-independiente-brown-dia@sportcal
@@ -444,6 +1376,44 @@ DESCRIPTION:Copa Argentina\nBrown won 4–3 on penalties.
 LOCATION:Ciudad de Lanús\, Lanús\, Pcia. de Buenos Aires
 END:VEVENT
 BEGIN:VEVENT
+UID:libertadores-20180920-independiente-river-plate@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20180919T223000Z
+DTEND:20180920T001500Z
+SUMMARY:Independiente 0-0 River Plate
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Libertadores de América\, Avellaneda
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20180920-independiente-river-plate-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20180920
+DTEND;VALUE=DATE:20180921
+SUMMARY:INDEPENDIENTE | Libertadores | Kwarti tal-finali | 🏟️ | River 
+ Plate
+DESCRIPTION:Bidu tal-logħba: 00:30 (Europe/Madrid) · Copa Libertadores\nS
+ tadjum: Estadio Libertadores de América\, Avellaneda
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20181003-river-plate-independiente@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20181002T223000Z
+DTEND:20181003T001500Z
+SUMMARY:River Plate 3-1 Independiente
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Monumental Antonio Vespucio Liberti\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20181003-river-plate-independiente-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20181003
+DTEND;VALUE=DATE:20181004
+SUMMARY:INDEPENDIENTE | Libertadores | Kwarti tal-finali | ✈️ | River P
+ late
+DESCRIPTION:Bidu tal-logħba: 00:30 (Europe/Madrid) · Copa Libertadores\nS
+ tadjum: Estadio Monumental Antonio Vespucio Liberti\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
 UID:copaargentina-20190306-independiente-atlas-dia@sportcal
 DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20190306
@@ -461,6 +1431,194 @@ DTEND:20190307T001500Z
 SUMMARY:Independiente 4-0 Atlas
 DESCRIPTION:Copa Argentina
 LOCATION:Florencio Sola\, Banfield\, Pcia. de Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20190321-independiente-la-equidad-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20190321
+DTEND;VALUE=DATE:20190322
+SUMMARY:INDEPENDIENTE | Sudamericana | First stage | 🏟️ | La Equidad
+DESCRIPTION:Bidu tal-logħba: 01:30 (Europe/Madrid) · Copa Sudamericana\nS
+ tadjum: Estadio Defensores del Chaco\, Asunción
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20190321-independiente-la-equidad@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20190321T003000Z
+DTEND:20190321T021500Z
+SUMMARY:Independiente 0-0 La Equidad
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Defensores del Chaco\, Asunción
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20190404-independiente-binacional-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20190404
+DTEND;VALUE=DATE:20190405
+SUMMARY:INDEPENDIENTE | Sudamericana | First stage | 🏟️ | Binacional
+DESCRIPTION:Bidu tal-logħba: 02:30 (Europe/Madrid) · Copa Sudamericana\nS
+ tadjum: Estadio Libertadores de América\, Avellaneda
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20190404-independiente-binacional@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20190404T003000Z
+DTEND:20190404T021500Z
+SUMMARY:Independiente 4-1 Binacional
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Libertadores de América\, Avellaneda
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20190417-la-equidad-independiente-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20190417
+DTEND;VALUE=DATE:20190418
+SUMMARY:INDEPENDIENTE | Sudamericana | First stage | ✈️ | La Equidad
+DESCRIPTION:Bidu tal-logħba: 02:30 (Europe/Madrid) · Copa Sudamericana\nS
+ tadjum: Estadio El Campín\, Bogotá
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20190417-la-equidad-independiente@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20190417T003000Z
+DTEND:20190417T021500Z
+SUMMARY:La Equidad 0-0 Independiente
+DESCRIPTION:Copa Sudamericana\nLa Equidad won 4–3 on penalties.
+LOCATION:Estadio El Campín\, Bogotá
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20190502-binacional-independiente-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20190502
+DTEND;VALUE=DATE:20190503
+SUMMARY:INDEPENDIENTE | Sudamericana | First stage | ✈️ | Binacional
+DESCRIPTION:Bidu tal-logħba: 02:30 (Europe/Madrid) · Copa Sudamericana\nS
+ tadjum: Estadio Monumental de la UNSA\, Arequipa
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20190502-binacional-independiente@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20190502T003000Z
+DTEND:20190502T021500Z
+SUMMARY:Binacional 1-2 Independiente
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Monumental de la UNSA\, Arequipa
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20190522-rionegro-aguilas-independiente-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20190522
+DTEND;VALUE=DATE:20190523
+SUMMARY:INDEPENDIENTE | Sudamericana | Second stage | ✈️ | Rionegro Ág
+ uilas
+DESCRIPTION:Bidu tal-logħba: 02:30 (Europe/Madrid) · Copa Sudamericana\nS
+ tadjum: Estadio Alberto Grisales\, Rionegro
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20190522-rionegro-aguilas-independiente@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20190522T003000Z
+DTEND:20190522T021500Z
+SUMMARY:Rionegro Águilas 3-2 Independiente
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Alberto Grisales\, Rionegro
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20190529-independiente-rionegro-aguilas@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20190528T221500Z
+DTEND:20190529T000000Z
+SUMMARY:Independiente 2-0 Rionegro Águilas
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Libertadores de América\, Avellaneda
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20190529-independiente-rionegro-aguilas-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20190529
+DTEND;VALUE=DATE:20190530
+SUMMARY:INDEPENDIENTE | Sudamericana | Second stage | 🏟️ | Rionegro Á
+ guilas
+DESCRIPTION:Bidu tal-logħba: 00:15 (Europe/Madrid) · Copa Sudamericana\nS
+ tadjum: Estadio Libertadores de América\, Avellaneda
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20190726-independiente-universidad-catolica-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20190726
+DTEND;VALUE=DATE:20190727
+SUMMARY:INDEPENDIENTE | Sudamericana | Ottavi tal-finali | 🏟️ | Univer
+ sidad Católica
+DESCRIPTION:Bidu tal-logħba: 02:30 (Europe/Madrid) · Copa Sudamericana\nS
+ tadjum: Estadio Libertadores de América\, Avellaneda
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20190726-independiente-universidad-catolica@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20190726T003000Z
+DTEND:20190726T021500Z
+SUMMARY:Independiente 1-0 Universidad Católica
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Libertadores de América\, Avellaneda
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20190802-universidad-catolica-independiente-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20190802
+DTEND;VALUE=DATE:20190803
+SUMMARY:INDEPENDIENTE | Sudamericana | Ottavi tal-finali | ✈️ | Univers
+ idad Católica
+DESCRIPTION:Bidu tal-logħba: 02:30 (Europe/Madrid) · Copa Sudamericana\nS
+ tadjum: Estadio Olímpico Atahualpa\, Quito
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20190802-universidad-catolica-independiente@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20190802T003000Z
+DTEND:20190802T021500Z
+SUMMARY:Universidad Católica 3-2 Independiente
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Olímpico Atahualpa\, Quito
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20190807-independiente-independiente-del-valle-dia@sportca
+ l
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20190807
+DTEND;VALUE=DATE:20190808
+SUMMARY:INDEPENDIENTE | Sudamericana | Kwarti tal-finali | 🏟️ | Indepe
+ ndiente del Valle 🇪🇨
+DESCRIPTION:Bidu tal-logħba: 02:30 (Europe/Madrid) · Copa Sudamericana\nS
+ tadjum: Estadio Libertadores de América\, Avellaneda
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20190807-independiente-independiente-del-valle@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20190807T003000Z
+DTEND:20190807T021500Z
+SUMMARY:Independiente 2-1 Independiente del Valle
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Libertadores de América\, Avellaneda
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20190814-independiente-del-valle-independiente-dia@sportca
+ l
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20190814
+DTEND;VALUE=DATE:20190815
+SUMMARY:INDEPENDIENTE | Sudamericana | Kwarti tal-finali | ✈️ | Indepen
+ diente del Valle 🇪🇨
+DESCRIPTION:Bidu tal-logħba: 02:30 (Europe/Madrid) · Copa Sudamericana\nS
+ tadjum: Estadio Olímpico Atahualpa\, Quito
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20190814-independiente-del-valle-independiente@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20190814T003000Z
+DTEND:20190814T021500Z
+SUMMARY:Independiente del Valle 1-0 Independiente
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Olímpico Atahualpa\, Quito
 END:VEVENT
 BEGIN:VEVENT
 UID:copaargentina-20190828-patronato-independiente-dia@sportcal
@@ -520,6 +1678,152 @@ DESCRIPTION:Copa Argentina
 LOCATION:Marcelo Bielsa\, Rosario\, Pcia. de Santa Fe
 END:VEVENT
 BEGIN:VEVENT
+UID:sudamericana-20200214-independiente-fortaleza-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20200214
+DTEND;VALUE=DATE:20200215
+SUMMARY:INDEPENDIENTE | Sudamericana | First stage | 🏟️ | Fortaleza
+DESCRIPTION:Bidu tal-logħba: 01:30 (Europe/Madrid) · Copa Sudamericana\nS
+ tadjum: Estadio Libertadores de América\, Avellaneda
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20200214-independiente-fortaleza@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20200214T003000Z
+DTEND:20200214T021500Z
+SUMMARY:Independiente 1-0 Fortaleza
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Libertadores de América\, Avellaneda
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20200228-fortaleza-independiente-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20200228
+DTEND;VALUE=DATE:20200229
+SUMMARY:INDEPENDIENTE | Sudamericana | First stage | ✈️ | Fortaleza
+DESCRIPTION:Bidu tal-logħba: 01:30 (Europe/Madrid) · Copa Sudamericana\nS
+ tadjum: Estádio Castelão\, Fortaleza
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20200228-fortaleza-independiente@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20200228T003000Z
+DTEND:20200228T021500Z
+SUMMARY:Fortaleza 2-1 Independiente
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estádio Castelão\, Fortaleza
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20201030-independiente-atletico-tucuman-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20201030
+DTEND;VALUE=DATE:20201031
+SUMMARY:INDEPENDIENTE | Sudamericana | Second stage | 🏟️ | Atlético T
+ ucumán
+DESCRIPTION:Bidu tal-logħba: 01:30 (Europe/Madrid) · Copa Sudamericana\nS
+ tadjum: Estadio Libertadores de América\, Avellaneda
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20201030-independiente-atletico-tucuman@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20201030T003000Z
+DTEND:20201030T021500Z
+SUMMARY:Independiente 1-0 Atlético Tucumán
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Libertadores de América\, Avellaneda
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20201106-atletico-tucuman-independiente-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20201106
+DTEND;VALUE=DATE:20201107
+SUMMARY:INDEPENDIENTE | Sudamericana | Second stage | ✈️ | Atlético Tu
+ cumán
+DESCRIPTION:Bidu tal-logħba: 01:30 (Europe/Madrid) · Copa Sudamericana\nS
+ tadjum: Estadio Monumental José Fierro\, Tucumán
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20201106-atletico-tucuman-independiente@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20201106T003000Z
+DTEND:20201106T021500Z
+SUMMARY:Atlético Tucumán 1-1 Independiente
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Monumental José Fierro\, Tucumán
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20201126-fenix-independiente-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20201126
+DTEND;VALUE=DATE:20201127
+SUMMARY:INDEPENDIENTE | Sudamericana | Ottavi tal-finali | ✈️ | Fénix
+DESCRIPTION:Bidu tal-logħba: 01:30 (Europe/Madrid) · Copa Sudamericana\nS
+ tadjum: Parque Alfredo Víctor Viera\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20201126-fenix-independiente@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20201126T003000Z
+DTEND:20201126T021500Z
+SUMMARY:Fénix 1-4 Independiente
+DESCRIPTION:Copa Sudamericana
+LOCATION:Parque Alfredo Víctor Viera\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20201203-independiente-fenix-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20201203
+DTEND;VALUE=DATE:20201204
+SUMMARY:INDEPENDIENTE | Sudamericana | Ottavi tal-finali | 🏟️ | Fénix
+DESCRIPTION:Bidu tal-logħba: 01:30 (Europe/Madrid) · Copa Sudamericana\nS
+ tadjum: Estadio Libertadores de América\, Avellaneda
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20201203-independiente-fenix@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20201203T003000Z
+DTEND:20201203T021500Z
+SUMMARY:Independiente 1-0 Fénix
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Libertadores de América\, Avellaneda
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20201210-lanus-independiente-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20201210
+DTEND;VALUE=DATE:20201211
+SUMMARY:INDEPENDIENTE | Sudamericana | Kwarti tal-finali | ✈️ | Lanús
+DESCRIPTION:Bidu tal-logħba: 23:15 (Europe/Madrid) · Copa Sudamericana\nS
+ tadjum: Estadio Ciudad de Lanús\, Lanús
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20201210-lanus-independiente@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20201210T221500Z
+DTEND:20201211T000000Z
+SUMMARY:Lanús 0-0 Independiente
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Ciudad de Lanús\, Lanús
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20201217-independiente-lanus-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20201217
+DTEND;VALUE=DATE:20201218
+SUMMARY:INDEPENDIENTE | Sudamericana | Kwarti tal-finali | 🏟️ | Lanús
+DESCRIPTION:Bidu tal-logħba: 23:15 (Europe/Madrid) · Copa Sudamericana\nS
+ tadjum: Estadio Libertadores de América\, Avellaneda
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20201217-independiente-lanus@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20201217T221500Z
+DTEND:20201218T000000Z
+SUMMARY:Independiente 1-3 Lanús
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Libertadores de América\, Avellaneda
+END:VEVENT
+BEGIN:VEVENT
 UID:copaargentina-20210311-independiente-villa-mitre-dia@sportcal
 DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20210311
@@ -537,6 +1841,152 @@ DTEND:20210311T021500Z
 SUMMARY:Independiente 1-0 Villa Mitre
 DESCRIPTION:Copa Argentina
 LOCATION:José María Minella\, Mar del Plata\, Pcia. de Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20210422-guabira-independiente-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20210422
+DTEND;VALUE=DATE:20210423
+SUMMARY:INDEPENDIENTE | Sudamericana | Grupp B | ✈️ | Guabirá
+DESCRIPTION:Bidu tal-logħba: 02:30 (Europe/Madrid) · Copa Sudamericana\nS
+ tadjum: Estadio Gilberto Parada\, Montero
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20210422-guabira-independiente@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20210422T003000Z
+DTEND:20210422T021500Z
+SUMMARY:Guabirá 1-3 Independiente
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Gilberto Parada\, Montero
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20210429-independiente-montevideo-city-torque@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20210428T221500Z
+DTEND:20210429T000000Z
+SUMMARY:Independiente 3-1 Montevideo City Torque
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Libertadores de América\, Avellaneda
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20210429-independiente-montevideo-city-torque-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20210429
+DTEND;VALUE=DATE:20210430
+SUMMARY:INDEPENDIENTE | Sudamericana | Grupp B | 🏟️ | Montevideo City 
+ Torque
+DESCRIPTION:Bidu tal-logħba: 00:15 (Europe/Madrid) · Copa Sudamericana\nS
+ tadjum: Estadio Libertadores de América\, Avellaneda
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20210505-bahia-independiente@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20210504T221500Z
+DTEND:20210505T000000Z
+SUMMARY:Bahia 2-2 Independiente
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estádio de Pituaçu\, Salvador
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20210505-bahia-independiente-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20210505
+DTEND;VALUE=DATE:20210506
+SUMMARY:INDEPENDIENTE | Sudamericana | Grupp B | ✈️ | Bahia
+DESCRIPTION:Bidu tal-logħba: 00:15 (Europe/Madrid) · Copa Sudamericana\nS
+ tadjum: Estádio de Pituaçu\, Salvador
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20210512-montevideo-city-torque-independiente-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20210512
+DTEND;VALUE=DATE:20210513
+SUMMARY:INDEPENDIENTE | Sudamericana | Grupp B | ✈️ | Montevideo City T
+ orque
+DESCRIPTION:Bidu tal-logħba: 02:30 (Europe/Madrid) · Copa Sudamericana\nS
+ tadjum: Parque Alfredo Víctor Viera\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20210512-montevideo-city-torque-independiente@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20210512T003000Z
+DTEND:20210512T021500Z
+SUMMARY:Montevideo City Torque 1-1 Independiente
+DESCRIPTION:Copa Sudamericana
+LOCATION:Parque Alfredo Víctor Viera\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20210519-independiente-bahia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20210518T221500Z
+DTEND:20210519T000000Z
+SUMMARY:Independiente 1-0 Bahia
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Libertadores de América\, Avellaneda
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20210519-independiente-bahia-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20210519
+DTEND;VALUE=DATE:20210520
+SUMMARY:INDEPENDIENTE | Sudamericana | Grupp B | 🏟️ | Bahia
+DESCRIPTION:Bidu tal-logħba: 00:15 (Europe/Madrid) · Copa Sudamericana\nS
+ tadjum: Estadio Libertadores de América\, Avellaneda
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20210527-independiente-guabira@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20210526T221500Z
+DTEND:20210527T000000Z
+SUMMARY:Independiente 1-0 Guabirá
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Libertadores de América\, Avellaneda
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20210527-independiente-guabira-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20210527
+DTEND;VALUE=DATE:20210528
+SUMMARY:INDEPENDIENTE | Sudamericana | Grupp B | 🏟️ | Guabirá
+DESCRIPTION:Bidu tal-logħba: 00:15 (Europe/Madrid) · Copa Sudamericana\nS
+ tadjum: Estadio Libertadores de América\, Avellaneda
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20210716-santos-independiente@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20210715T221500Z
+DTEND:20210716T000000Z
+SUMMARY:Santos 1-0 Independiente
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estádio Urbano Caldeira\, Santos
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20210716-santos-independiente-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20210716
+DTEND;VALUE=DATE:20210717
+SUMMARY:INDEPENDIENTE | Sudamericana | Ottavi tal-finali | ✈️ | Santos
+DESCRIPTION:Bidu tal-logħba: 00:15 (Europe/Madrid) · Copa Sudamericana\nS
+ tadjum: Estádio Urbano Caldeira\, Santos
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20210723-independiente-santos@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20210722T221500Z
+DTEND:20210723T000000Z
+SUMMARY:Independiente 1-1 Santos
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Libertadores de América\, Avellaneda
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20210723-independiente-santos-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20210723
+DTEND;VALUE=DATE:20210724
+SUMMARY:INDEPENDIENTE | Sudamericana | Ottavi tal-finali | 🏟️ | Santos
+DESCRIPTION:Bidu tal-logħba: 00:15 (Europe/Madrid) · Copa Sudamericana\nS
+ tadjum: Estadio Libertadores de América\, Avellaneda
 END:VEVENT
 BEGIN:VEVENT
 UID:copaargentina-20210804-tigre-independiente-dia@sportcal
@@ -577,6 +2027,118 @@ SUMMARY:INDEPENDIENTE | Copa Argentina | 1/32 tal-finali | 🏟️ | Centra
  l Norte (S) 🇦🇷
 DESCRIPTION:Bidu tal-logħba: 00:00 (Europe/Madrid) · Copa Argentina\nStad
  jum: Mario Alberto Kempes\, Córdoba\, Pcia. de Córdoba
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20220406-ceara-independiente@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20220405T221500Z
+DTEND:20220406T000000Z
+SUMMARY:Ceará 2-1 Independiente
+DESCRIPTION:Copa Sudamericana
+LOCATION:Castelão\, Fortaleza
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20220406-ceara-independiente-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20220406
+DTEND;VALUE=DATE:20220407
+SUMMARY:INDEPENDIENTE | Sudamericana | Grupp G | ✈️ | Ceará
+DESCRIPTION:Bidu tal-logħba: 00:15 (Europe/Madrid) · Copa Sudamericana\nS
+ tadjum: Castelão\, Fortaleza
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20220413-independiente-general-caballero-jlm-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20220413
+DTEND;VALUE=DATE:20220414
+SUMMARY:INDEPENDIENTE | Sudamericana | Grupp G | 🏟️ | General Caballer
+ o (JLM)
+DESCRIPTION:Bidu tal-logħba: 02:30 (Europe/Madrid) · Copa Sudamericana\nS
+ tadjum: Estadio Libertadores de América\, Avellaneda
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20220413-independiente-general-caballero-jlm@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20220413T003000Z
+DTEND:20220413T021500Z
+SUMMARY:Independiente 2-0 General Caballero (JLM)
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Libertadores de América\, Avellaneda
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20220427-deportivo-la-guaira-independiente@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20220426T221500Z
+DTEND:20220427T000000Z
+SUMMARY:Deportivo La Guaira 0-2 Independiente
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Olímpico de la UCV\, Caracas
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20220427-deportivo-la-guaira-independiente-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20220427
+DTEND;VALUE=DATE:20220428
+SUMMARY:INDEPENDIENTE | Sudamericana | Grupp G | ✈️ | Deportivo La Guai
+ ra
+DESCRIPTION:Bidu tal-logħba: 00:15 (Europe/Madrid) · Copa Sudamericana\nS
+ tadjum: Estadio Olímpico de la UCV\, Caracas
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20220504-general-caballero-jlm-independiente-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20220504
+DTEND;VALUE=DATE:20220505
+SUMMARY:INDEPENDIENTE | Sudamericana | Grupp G | ✈️ | General Caballero
+  (JLM)
+DESCRIPTION:Bidu tal-logħba: 02:30 (Europe/Madrid) · Copa Sudamericana\nS
+ tadjum: Estadio Manuel Ferreira\, Asunción
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20220504-general-caballero-jlm-independiente@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20220504T003000Z
+DTEND:20220504T021500Z
+SUMMARY:General Caballero (JLM) 0-4 Independiente
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Manuel Ferreira\, Asunción
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20220520-independiente-deportivo-la-guaira@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20220519T221500Z
+DTEND:20220520T000000Z
+SUMMARY:Independiente 4-0 Deportivo La Guaira
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Libertadores de América\, Avellaneda
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20220520-independiente-deportivo-la-guaira-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20220520
+DTEND;VALUE=DATE:20220521
+SUMMARY:INDEPENDIENTE | Sudamericana | Grupp G | 🏟️ | Deportivo La Gua
+ ira
+DESCRIPTION:Bidu tal-logħba: 00:15 (Europe/Madrid) · Copa Sudamericana\nS
+ tadjum: Estadio Libertadores de América\, Avellaneda
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20220526-independiente-ceara-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20220526
+DTEND;VALUE=DATE:20220527
+SUMMARY:INDEPENDIENTE | Sudamericana | Grupp G | 🏟️ | Ceará
+DESCRIPTION:Bidu tal-logħba: 02:30 (Europe/Madrid) · Copa Sudamericana\nS
+ tadjum: Estadio Libertadores de América\, Avellaneda
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20220526-independiente-ceara@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20220526T003000Z
+DTEND:20220526T021500Z
+SUMMARY:Independiente 0-2 Ceará
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Libertadores de América\, Avellaneda
 END:VEVENT
 BEGIN:VEVENT
 UID:copaargentina-20220624-atletico-tucuman-independiente@sportcal
@@ -798,6 +2360,114 @@ LOCATION:Único de San Nicolás\, San Nicolás de los Arroyos\, Pcia. de Bu
  enos Aires
 END:VEVENT
 BEGIN:VEVENT
+UID:sudamericana-20250402-nacional-potosi-independiente@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20250401T220000Z
+DTEND:20250401T234500Z
+SUMMARY:Nacional Potosí 2-0 Independiente
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Víctor Agustín Ugarte\, Potosí
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20250402-nacional-potosi-independiente-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20250402
+DTEND;VALUE=DATE:20250403
+SUMMARY:INDEPENDIENTE | Sudamericana | Grupp A | ✈️ | Nacional Potosí
+DESCRIPTION:Bidu tal-logħba: 00:00 (Europe/Madrid) · Copa Sudamericana\nS
+ tadjum: Estadio Víctor Agustín Ugarte\, Potosí
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20250409-independiente-boston-river@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20250408T220000Z
+DTEND:20250408T234500Z
+SUMMARY:Independiente 2-1 Boston River
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Libertadores de América\, Avellaneda
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20250409-independiente-boston-river-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20250409
+DTEND;VALUE=DATE:20250410
+SUMMARY:INDEPENDIENTE | Sudamericana | Grupp A | 🏟️ | Boston River
+DESCRIPTION:Bidu tal-logħba: 00:00 (Europe/Madrid) · Copa Sudamericana\nS
+ tadjum: Estadio Libertadores de América\, Avellaneda
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20250423-guarani-independiente@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20250422T220000Z
+DTEND:20250422T234500Z
+SUMMARY:Guaraní 2-1 Independiente
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Defensores del Chaco\, Asunción
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20250423-guarani-independiente-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20250423
+DTEND;VALUE=DATE:20250424
+SUMMARY:INDEPENDIENTE | Sudamericana | Grupp A | ✈️ | Guaraní
+DESCRIPTION:Bidu tal-logħba: 00:00 (Europe/Madrid) · Copa Sudamericana\nS
+ tadjum: Estadio Defensores del Chaco\, Asunción
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20250507-boston-river-independiente-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20250507
+DTEND;VALUE=DATE:20250508
+SUMMARY:INDEPENDIENTE | Sudamericana | Grupp A | ✈️ | Boston River
+DESCRIPTION:Bidu tal-logħba: 02:30 (Europe/Madrid) · Copa Sudamericana\nS
+ tadjum: Estadio Centenario\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20250507-boston-river-independiente@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20250507T003000Z
+DTEND:20250507T021500Z
+SUMMARY:Boston River 1-5 Independiente
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Centenario\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20250516-independiente-guarani@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20250515T220000Z
+DTEND:20250515T234500Z
+SUMMARY:Independiente 1-0 Guaraní
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Libertadores de América\, Avellaneda
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20250516-independiente-guarani-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20250516
+DTEND;VALUE=DATE:20250517
+SUMMARY:INDEPENDIENTE | Sudamericana | Grupp A | 🏟️ | Guaraní
+DESCRIPTION:Bidu tal-logħba: 00:00 (Europe/Madrid) · Copa Sudamericana\nS
+ tadjum: Estadio Libertadores de América\, Avellaneda
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20250529-independiente-nacional-potosi@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20250528T220000Z
+DTEND:20250528T234500Z
+SUMMARY:Independiente 7-0 Nacional Potosí
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Libertadores de América\, Avellaneda
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20250529-independiente-nacional-potosi-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20250529
+DTEND;VALUE=DATE:20250530
+SUMMARY:INDEPENDIENTE | Sudamericana | Grupp A | 🏟️ | Nacional Potosí
+DESCRIPTION:Bidu tal-logħba: 00:00 (Europe/Madrid) · Copa Sudamericana\nS
+ tadjum: Estadio Libertadores de América\, Avellaneda
+END:VEVENT
+BEGIN:VEVENT
 UID:copaargentina-20250629-gimnasia-y-esgrima-m-independiente-dia@sportcal
 DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20250629
@@ -834,6 +2504,44 @@ DTEND:20250801T230000Z
 SUMMARY:Belgrano 2-0 Independiente
 DESCRIPTION:Copa Argentina
 LOCATION:Gigante de Arroyito\, Rosario\, Pcia. de Santa Fe
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20250814-universidad-de-chile-independiente-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20250814
+DTEND;VALUE=DATE:20250815
+SUMMARY:INDEPENDIENTE | Sudamericana | Ottavi tal-finali | ✈️ | Univers
+ idad de Chile 🇨🇱
+DESCRIPTION:Bidu tal-logħba: 02:30 (Europe/Madrid) · Copa Sudamericana\nS
+ tadjum: Estadio Nacional Julio Martínez Prádanos\, Santiago
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20250814-universidad-de-chile-independiente@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20250814T003000Z
+DTEND:20250814T021500Z
+SUMMARY:Universidad de Chile 1-0 Independiente
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Nacional Julio Martínez Prádanos\, Santiago
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20250821-independiente-universidad-de-chile-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20250821
+DTEND;VALUE=DATE:20250822
+SUMMARY:INDEPENDIENTE | Sudamericana | Ottavi tal-finali | 🏟️ | Univer
+ sidad de Chile 🇨🇱
+DESCRIPTION:Bidu tal-logħba: 02:30 (Europe/Madrid) · Copa Sudamericana\nS
+ tadjum: Estadio Libertadores de América\, Avellaneda
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20250821-independiente-universidad-de-chile@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20250821T003000Z
+DTEND:20250821T021500Z
+SUMMARY:Independiente 1-1 Universidad de Chile
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Libertadores de América\, Avellaneda
 END:VEVENT
 BEGIN:VEVENT
 UID:copaargentina-20260327-independiente-atenas-rc-dia@sportcal

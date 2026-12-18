@@ -5,9 +5,9 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:River Plate · Totes les competicions
 X-WR-CALDESC:Totes les competicions: Club World Cup\, Copa Argentina\, Copa
-  do Brasil\, Intercontinental Cup.
+  do Brasil\, Intercontinental Cup\, Libertadores\, Recopa\, Sudamericana.
 X-SPORTCAL-COMBINED:clubworldcup,copaargentina,copadobrasil,intercontinenta
- l
+ l,libertadores,recopasud,sudamericana
 BEGIN:VEVENT
 UID:intercontinental-19861214-fcsb-river-plate-dia@sportcal
 DTSTAMP:20261217T075950Z
@@ -102,6 +102,186 @@ DESCRIPTION:Inicio: 00:00 (Europe/Madrid) · Copa Argentina\nEstadio: Estad
  io Padre Ernesto Martearena\, Salta
 END:VEVENT
 BEGIN:VEVENT
+UID:sudamericana-20130801-blooming-river-plate@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20130731T233000Z
+DTEND:20130801T011500Z
+SUMMARY:Blooming 0-1 River Plate
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Ramón Tahuichi Aguilera\, Santa Cruz
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20130801-blooming-river-plate-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20130801
+DTEND;VALUE=DATE:20130802
+SUMMARY:RIVER | Sudamericana | First stage | ✈️ | Blooming
+DESCRIPTION:Inicio: 01:30 (Europe/Madrid) · Copa Sudamericana\nEstadio: Es
+ tadio Ramón Tahuichi Aguilera\, Santa Cruz
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20130806-river-plate-blooming-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20130806
+DTEND;VALUE=DATE:20130807
+SUMMARY:RIVER | Sudamericana | First stage | 🏟️ | Blooming
+DESCRIPTION:Inicio: 22:45 (Europe/Madrid) · Copa Sudamericana\nEstadio: Es
+ tadio Luis Franzini\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20130806-river-plate-blooming@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20130806T204500Z
+DTEND:20130806T223000Z
+SUMMARY:River Plate 4-0 Blooming
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Luis Franzini\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20130821-itagui-river-plate-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20130821
+DTEND;VALUE=DATE:20130822
+SUMMARY:RIVER | Sudamericana | Second stage | ✈️ | Itagüí
+DESCRIPTION:Inicio: 23:00 (Europe/Madrid) · Copa Sudamericana\nEstadio: Es
+ tadio Metropolitano Ciudad de Itagüí\, Itagüí
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20130821-itagui-river-plate@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20130821T210000Z
+DTEND:20130821T224500Z
+SUMMARY:Itagüí 1-0 River Plate
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Metropolitano Ciudad de Itagüí\, Itagüí
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20130823-san-lorenzo-river-plate@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20130822T224000Z
+DTEND:20130823T002500Z
+SUMMARY:San Lorenzo 0-1 River Plate
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Pedro Bidegain\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20130823-san-lorenzo-river-plate-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20130823
+DTEND;VALUE=DATE:20130824
+SUMMARY:RIVER | Sudamericana | Second stage | ✈️ | San Lorenzo
+DESCRIPTION:Inicio: 00:40 (Europe/Madrid) · Copa Sudamericana\nEstadio: Es
+ tadio Pedro Bidegain\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20130829-river-plate-itagui@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20130828T223000Z
+DTEND:20130829T001500Z
+SUMMARY:River Plate 0-0 Itagüí
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Luis Franzini\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20130829-river-plate-itagui-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20130829
+DTEND;VALUE=DATE:20130830
+SUMMARY:RIVER | Sudamericana | Second stage | 🏟️ | Itagüí
+DESCRIPTION:Inicio: 00:30 (Europe/Madrid) · Copa Sudamericana\nEstadio: Es
+ tadio Luis Franzini\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20130906-river-plate-san-lorenzo-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20130906
+DTEND;VALUE=DATE:20130907
+SUMMARY:RIVER | Sudamericana | Second stage | 🏟️ | San Lorenzo
+DESCRIPTION:Inicio: 02:15 (Europe/Madrid) · Copa Sudamericana\nEstadio: Es
+ tadio Monumental Antonio Vespucio Liberti\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20130906-river-plate-san-lorenzo@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20130906T001500Z
+DTEND:20130906T020000Z
+SUMMARY:River Plate 0-0 San Lorenzo
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Monumental Antonio Vespucio Liberti\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20130920-ldu-loja-river-plate-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20130920
+DTEND;VALUE=DATE:20130921
+SUMMARY:RIVER | Sudamericana | Oitavos de final | ✈️ | LDU Loja
+DESCRIPTION:Inicio: 02:15 (Europe/Madrid) · Copa Sudamericana\nEstadio: Es
+ tadio Federativo Reina del Cisne\, Loja
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20130920-ldu-loja-river-plate@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20130920T001500Z
+DTEND:20130920T020000Z
+SUMMARY:LDU Loja 2-1 River Plate
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Federativo Reina del Cisne\, Loja
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20130927-river-plate-ldu-loja@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20130926T223000Z
+DTEND:20130927T001500Z
+SUMMARY:River Plate 2-0 LDU Loja
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Monumental Antonio Vespucio Liberti\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20130927-river-plate-ldu-loja-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20130927
+DTEND;VALUE=DATE:20130928
+SUMMARY:RIVER | Sudamericana | Oitavos de final | 🏟️ | LDU Loja
+DESCRIPTION:Inicio: 00:30 (Europe/Madrid) · Copa Sudamericana\nEstadio: Es
+ tadio Monumental Antonio Vespucio Liberti\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20131030-lanus-river-plate@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20131029T231500Z
+DTEND:20131030T010000Z
+SUMMARY:Lanús 0-0 River Plate
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Ciudad de Lanús\, Lanús
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20131030-lanus-river-plate-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20131030
+DTEND;VALUE=DATE:20131031
+SUMMARY:RIVER | Sudamericana | Cuartos de final | ✈️ | Lanús
+DESCRIPTION:Inicio: 00:15 (Europe/Madrid) · Copa Sudamericana\nEstadio: Es
+ tadio Ciudad de Lanús\, Lanús
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20131107-river-plate-lanus@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20131106T235000Z
+DTEND:20131107T013500Z
+SUMMARY:River Plate 1-3 Lanús
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Monumental Antonio Vespucio Liberti\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20131107-river-plate-lanus-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20131107
+DTEND;VALUE=DATE:20131108
+SUMMARY:RIVER | Sudamericana | Cuartos de final | 🏟️ | Lanús
+DESCRIPTION:Inicio: 00:50 (Europe/Madrid) · Copa Sudamericana\nEstadio: Es
+ tadio Monumental Antonio Vespucio Liberti\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
 UID:copaargentina-20140728-river-plate-ferro-carril-oeste-dia@sportcal
 DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20140728
@@ -141,6 +321,115 @@ DESCRIPTION:Inicio: 01:30 (Europe/Madrid) · Copa Argentina\nEstadio: Estad
  io Provincial Juan Gilberto Funes\, La Punta\, Pcia. de San Luis
 END:VEVENT
 BEGIN:VEVENT
+UID:sudamericana-20140822-universidad-catolica-river-plate-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20140822
+DTEND;VALUE=DATE:20140823
+SUMMARY:RIVER | Sudamericana | First stage | ✈️ | Universidad Católica
+DESCRIPTION:Inicio: 02:50 (Europe/Madrid) · Copa Sudamericana\nEstadio: Es
+ tadio San Carlos de Apoquindo\, Santiago
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20140822-universidad-catolica-river-plate@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20140822T005000Z
+DTEND:20140822T023500Z
+SUMMARY:Universidad Católica 0-1 River Plate
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio San Carlos de Apoquindo\, Santiago
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20140828-river-plate-universidad-catolica@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20140827T233000Z
+DTEND:20140828T011500Z
+SUMMARY:River Plate 3-0 Universidad Católica
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Luis Franzini\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20140828-river-plate-universidad-catolica-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20140828
+DTEND;VALUE=DATE:20140829
+SUMMARY:RIVER | Sudamericana | First stage | 🏟️ | Universidad Católic
+ a
+DESCRIPTION:Inicio: 01:30 (Europe/Madrid) · Copa Sudamericana\nEstadio: Es
+ tadio Luis Franzini\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20140904-godoy-cruz-river-plate-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20140904
+DTEND;VALUE=DATE:20140905
+SUMMARY:RIVER | Sudamericana | Second stage | ✈️ | Godoy Cruz
+DESCRIPTION:Inicio: 02:15 (Europe/Madrid) · Copa Sudamericana\nEstadio: Es
+ tadio Malvinas Argentinas\, Mendoza
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20140904-godoy-cruz-river-plate@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20140904T001500Z
+DTEND:20140904T020000Z
+SUMMARY:Godoy Cruz 0-1 River Plate
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Malvinas Argentinas\, Mendoza
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20140918-river-plate-godoy-cruz-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20140918
+DTEND;VALUE=DATE:20140919
+SUMMARY:RIVER | Sudamericana | Second stage | 🏟️ | Godoy Cruz
+DESCRIPTION:Inicio: 02:15 (Europe/Madrid) · Copa Sudamericana\nEstadio: Es
+ tadio Antonio Vespucio Liberti\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20140918-river-plate-godoy-cruz@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20140918T001500Z
+DTEND:20140918T020000Z
+SUMMARY:River Plate 2-0 Godoy Cruz
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Antonio Vespucio Liberti\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20140919-emelec-river-plate-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20140919
+DTEND;VALUE=DATE:20140920
+SUMMARY:RIVER | Sudamericana | Second stage | ✈️ | Emelec
+DESCRIPTION:Inicio: 02:15 (Europe/Madrid) · Copa Sudamericana\nEstadio: Es
+ tadio George Capwell\, Guayaquil
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20140919-emelec-river-plate@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20140919T001500Z
+DTEND:20140919T020000Z
+SUMMARY:Emelec 2-1 River Plate
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio George Capwell\, Guayaquil
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20140926-river-plate-emelec-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20140926
+DTEND;VALUE=DATE:20140927
+SUMMARY:RIVER | Sudamericana | Second stage | 🏟️ | Emelec
+DESCRIPTION:Inicio: 02:15 (Europe/Madrid) · Copa Sudamericana\nEstadio: Es
+ tadio Luis Franzini\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20140926-river-plate-emelec@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20140926T001500Z
+DTEND:20140926T020000Z
+SUMMARY:River Plate 1-1 Emelec
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Luis Franzini\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
 UID:copaargentina-20141010-river-plate-rosario-central@sportcal
 DTSTAMP:20261217T075950Z
 DTSTART:20141009T231000Z
@@ -158,6 +447,370 @@ SUMMARY:RIVER | Copa Argentina | Cuartos de final | 🏟️ | Rosario Centr
  al 🇦🇷
 DESCRIPTION:Inicio: 01:10 (Europe/Madrid) · Copa Argentina\nEstadio: Estad
  io del Bicentenario\, San Juan\, Pcia. de San Juan
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20141017-libertad-river-plate-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20141017
+DTEND;VALUE=DATE:20141018
+SUMMARY:RIVER | Sudamericana | Oitavos de final | ✈️ | Libertad 🇵
+ 🇾
+DESCRIPTION:Inicio: 02:30 (Europe/Madrid) · Copa Sudamericana\nEstadio: Es
+ tadio Dr. Nicolás Léoz\, Asunción
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20141017-libertad-river-plate@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20141017T003000Z
+DTEND:20141017T021500Z
+SUMMARY:Libertad 1-3 River Plate
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Dr. Nicolás Léoz\, Asunción
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20141023-river-plate-libertad-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20141023
+DTEND;VALUE=DATE:20141024
+SUMMARY:RIVER | Sudamericana | Oitavos de final | 🏟️ | Libertad 🇵
+ 🇾
+DESCRIPTION:Inicio: 02:30 (Europe/Madrid) · Copa Sudamericana\nEstadio: Es
+ tadio Antonio Vespucio Liberti\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20141023-river-plate-libertad@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20141023T003000Z
+DTEND:20141023T021500Z
+SUMMARY:River Plate 2-0 Libertad
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Antonio Vespucio Liberti\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20141030-estudiantes-river-plate@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20141029T231500Z
+DTEND:20141030T010000Z
+SUMMARY:Estudiantes 1-2 River Plate
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Ciudad de La Plata\, La Plata
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20141030-estudiantes-river-plate-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20141030
+DTEND;VALUE=DATE:20141031
+SUMMARY:RIVER | Sudamericana | Cuartos de final | ✈️ | Estudiantes
+DESCRIPTION:Inicio: 00:15 (Europe/Madrid) · Copa Sudamericana\nEstadio: Es
+ tadio Ciudad de La Plata\, La Plata
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20141107-river-plate-estudiantes-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20141107
+DTEND;VALUE=DATE:20141108
+SUMMARY:RIVER | Sudamericana | Cuartos de final | 🏟️ | Estudiantes
+DESCRIPTION:Inicio: 01:30 (Europe/Madrid) · Copa Sudamericana\nEstadio: Es
+ tadio Antonio Vespucio Liberti\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20141107-river-plate-estudiantes@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20141107T003000Z
+DTEND:20141107T021500Z
+SUMMARY:River Plate 3-2 Estudiantes
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Antonio Vespucio Liberti\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20141121-boca-juniors-river-plate@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20141120T234500Z
+DTEND:20141121T013000Z
+SUMMARY:Boca Juniors 0-0 River Plate
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Alberto J. Armando\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20141121-boca-juniors-river-plate-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20141121
+DTEND;VALUE=DATE:20141122
+SUMMARY:RIVER | Sudamericana | Semifinais | ✈️ | Boca Juniors
+DESCRIPTION:Inicio: 00:45 (Europe/Madrid) · Copa Sudamericana\nEstadio: Es
+ tadio Alberto J. Armando\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20141128-river-plate-boca-juniors@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20141127T234500Z
+DTEND:20141128T013000Z
+SUMMARY:River Plate 1-0 Boca Juniors
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Antonio Vespucio Liberti\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20141128-river-plate-boca-juniors-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20141128
+DTEND;VALUE=DATE:20141129
+SUMMARY:RIVER | Sudamericana | Semifinais | 🏟️ | Boca Juniors
+DESCRIPTION:Inicio: 00:45 (Europe/Madrid) · Copa Sudamericana\nEstadio: Es
+ tadio Antonio Vespucio Liberti\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20141204-atletico-nacional-river-plate-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20141204
+DTEND;VALUE=DATE:20141205
+SUMMARY:RIVER | Sudamericana | Final | ✈️ | Atlético Nacional
+DESCRIPTION:Inicio: 01:15 (Europe/Madrid) · Copa Sudamericana\nEstadio: Es
+ tadio Atanasio Girardot\, Medellín
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20141204-atletico-nacional-river-plate@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20141204T001500Z
+DTEND:20141204T020000Z
+SUMMARY:Atlético Nacional 1-1 River Plate
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Atanasio Girardot\, Medellín
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20141211-river-plate-atletico-nacional-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20141211
+DTEND;VALUE=DATE:20141212
+SUMMARY:RIVER | Sudamericana | Final | 🏟️ | Atlético Nacional
+DESCRIPTION:Inicio: 01:15 (Europe/Madrid) · Copa Sudamericana\nEstadio: Es
+ tadio Antonio Vespucio Liberti\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20141211-river-plate-atletico-nacional@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20141211T001500Z
+DTEND:20141211T020000Z
+SUMMARY:River Plate 2-0 Atlético Nacional
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Antonio Vespucio Liberti\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:recopasud-20150207-river-plate-san-lorenzo-dia@sportcal
+DTSTAMP:20261218T031816Z
+DTSTART;VALUE=DATE:20150207
+DTEND;VALUE=DATE:20150208
+SUMMARY:RIVER | Recopa | Ida | 🏟️ | San Lorenzo
+DESCRIPTION:Inicio: 01:00 (Europe/Madrid) · Recopa Sudamericana\nEstadio: 
+ Estadio Monumental\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:recopasud-20150207-river-plate-san-lorenzo@sportcal
+DTSTAMP:20261218T031816Z
+DTSTART:20150207T000000Z
+DTEND:20150207T014500Z
+SUMMARY:River Plate 1-0 San Lorenzo
+DESCRIPTION:Recopa Sudamericana
+LOCATION:Estadio Monumental\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:recopasud-20150212-san-lorenzo-river-plate-dia@sportcal
+DTSTAMP:20261218T031816Z
+DTSTART;VALUE=DATE:20150212
+DTEND;VALUE=DATE:20150213
+SUMMARY:RIVER | Recopa | Volta | ✈️ | San Lorenzo
+DESCRIPTION:Inicio: 01:00 (Europe/Madrid) · Recopa Sudamericana\nEstadio: 
+ Estadio Nuevo Gasómetro\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:recopasud-20150212-san-lorenzo-river-plate@sportcal
+DTSTAMP:20261218T031816Z
+DTSTART:20150212T000000Z
+DTEND:20150212T014500Z
+SUMMARY:San Lorenzo 0-1 River Plate
+DESCRIPTION:Recopa Sudamericana
+LOCATION:Estadio Nuevo Gasómetro\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20150220-san-jose-river-plate-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20150220
+DTEND;VALUE=DATE:20150221
+SUMMARY:RIVER | Libertadores | Grup 6 | ✈️ | San José
+DESCRIPTION:Inicio: 02:00 (Europe/Madrid) · Copa Libertadores\nEstadio: Es
+ tadio Jesús Bermúdez\, Oruro
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20150220-san-jose-river-plate@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20150220T010000Z
+DTEND:20150220T024500Z
+SUMMARY:San José 2-0 River Plate
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Jesús Bermúdez\, Oruro
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20150306-river-plate-tigres-uanl@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20150305T231500Z
+DTEND:20150306T010000Z
+SUMMARY:River Plate 1-1 Tigres UANL
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Antonio Vespucio Liberti\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20150306-river-plate-tigres-uanl-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20150306
+DTEND;VALUE=DATE:20150307
+SUMMARY:RIVER | Libertadores | Grup 6 | 🏟️ | Tigres UANL
+DESCRIPTION:Inicio: 00:15 (Europe/Madrid) · Copa Libertadores\nEstadio: Es
+ tadio Antonio Vespucio Liberti\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20150313-juan-aurich-river-plate-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20150313
+DTEND;VALUE=DATE:20150314
+SUMMARY:RIVER | Libertadores | Grup 6 | ✈️ | Juan Aurich
+DESCRIPTION:Inicio: 02:15 (Europe/Madrid) · Copa Libertadores\nEstadio: Es
+ tadio Elías Aguirre\, Chiclayo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20150313-juan-aurich-river-plate@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20150313T011500Z
+DTEND:20150313T030000Z
+SUMMARY:Juan Aurich 1-1 River Plate
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Elías Aguirre\, Chiclayo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20150320-river-plate-juan-aurich@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20150319T230000Z
+DTEND:20150320T004500Z
+SUMMARY:River Plate 1-1 Juan Aurich
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Antonio Vespucio Liberti\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20150320-river-plate-juan-aurich-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20150320
+DTEND;VALUE=DATE:20150321
+SUMMARY:RIVER | Libertadores | Grup 6 | 🏟️ | Juan Aurich
+DESCRIPTION:Inicio: 00:00 (Europe/Madrid) · Copa Libertadores\nEstadio: Es
+ tadio Antonio Vespucio Liberti\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20150409-tigres-uanl-river-plate-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20150409
+DTEND;VALUE=DATE:20150410
+SUMMARY:RIVER | Libertadores | Grup 6 | ✈️ | Tigres UANL
+DESCRIPTION:Inicio: 03:00 (Europe/Madrid) · Copa Libertadores\nEstadio: Es
+ tadio Universitario\, San Nicolás de los Garza
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20150409-tigres-uanl-river-plate@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20150409T010000Z
+DTEND:20150409T024500Z
+SUMMARY:Tigres UANL 2-2 River Plate
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Universitario\, San Nicolás de los Garza
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20150416-river-plate-san-jose@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20150415T224500Z
+DTEND:20150416T003000Z
+SUMMARY:River Plate 3-0 San José
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Antonio Vespucio Liberti\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20150416-river-plate-san-jose-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20150416
+DTEND;VALUE=DATE:20150417
+SUMMARY:RIVER | Libertadores | Grup 6 | 🏟️ | San José
+DESCRIPTION:Inicio: 00:45 (Europe/Madrid) · Copa Libertadores\nEstadio: Es
+ tadio Antonio Vespucio Liberti\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20150508-river-plate-boca-juniors-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20150508
+DTEND;VALUE=DATE:20150509
+SUMMARY:RIVER | Libertadores | Oitavos de final | 🏟️ | Boca Juniors
+DESCRIPTION:Inicio: 02:00 (Europe/Madrid) · Copa Libertadores\nEstadio: Es
+ tadio Antonio Vespucio Liberti\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20150508-river-plate-boca-juniors@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20150508T000000Z
+DTEND:20150508T014500Z
+SUMMARY:River Plate 1-0 Boca Juniors
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Antonio Vespucio Liberti\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20150515-boca-juniors-river-plate-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20150515
+DTEND;VALUE=DATE:20150516
+SUMMARY:RIVER | Libertadores | Oitavos de final | ✈️ | Boca Juniors
+DESCRIPTION:Inicio: 02:00 (Europe/Madrid) · Copa Libertadores\nEstadio: Es
+ tadio Alberto J. Armando\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20150515-boca-juniors-river-plate@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20150515T000000Z
+DTEND:20150515T014500Z
+SUMMARY:Boca Juniors 0-0 River Plate
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Alberto J. Armando\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20150522-river-plate-cruzeiro-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20150522
+DTEND;VALUE=DATE:20150523
+SUMMARY:RIVER | Libertadores | Cuartos de final | 🏟️ | Cruzeiro 🇧
+ 🇷
+DESCRIPTION:Inicio: 03:00 (Europe/Madrid) · Copa Libertadores\nEstadio: Es
+ tadio Antonio Vespucio Liberti\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20150522-river-plate-cruzeiro@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20150522T010000Z
+DTEND:20150522T024500Z
+SUMMARY:River Plate 0-1 Cruzeiro
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Antonio Vespucio Liberti\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20150528-cruzeiro-river-plate-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20150528
+DTEND;VALUE=DATE:20150529
+SUMMARY:RIVER | Libertadores | Cuartos de final | ✈️ | Cruzeiro 🇧
+ 🇷
+DESCRIPTION:Inicio: 03:00 (Europe/Madrid) · Copa Libertadores\nEstadio: Es
+ tádio Mineirão\, Belo Horizonte
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20150528-cruzeiro-river-plate@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20150528T010000Z
+DTEND:20150528T024500Z
+SUMMARY:Cruzeiro 0-3 River Plate
+DESCRIPTION:Copa Libertadores
+LOCATION:Estádio Mineirão\, Belo Horizonte
 END:VEVENT
 BEGIN:VEVENT
 UID:copaargentina-20150604-river-plate-liniers-bb-dia@sportcal
@@ -198,6 +851,188 @@ DESCRIPTION:Copa Argentina
 LOCATION:Estadio del Bicentenario\, San Juan\, Pcia. de San Juan
 END:VEVENT
 BEGIN:VEVENT
+UID:libertadores-20150715-river-plate-guarani-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20150715
+DTEND;VALUE=DATE:20150716
+SUMMARY:RIVER | Libertadores | Semifinais | 🏟️ | Guaraní
+DESCRIPTION:Inicio: 02:00 (Europe/Madrid) · Copa Libertadores\nEstadio: Es
+ tadio Antonio Vespucio Liberti\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20150715-river-plate-guarani@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20150715T000000Z
+DTEND:20150715T014500Z
+SUMMARY:River Plate 2-0 Guaraní
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Antonio Vespucio Liberti\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20150722-guarani-river-plate-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20150722
+DTEND;VALUE=DATE:20150723
+SUMMARY:RIVER | Libertadores | Semifinais | ✈️ | Guaraní
+DESCRIPTION:Inicio: 02:00 (Europe/Madrid) · Copa Libertadores\nEstadio: Es
+ tadio Defensores del Chaco\, Asunción
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20150722-guarani-river-plate@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20150722T000000Z
+DTEND:20150722T014500Z
+SUMMARY:Guaraní 1-1 River Plate
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Defensores del Chaco\, Asunción
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20150730-tigres-uanl-river-plate-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20150730
+DTEND;VALUE=DATE:20150731
+SUMMARY:RIVER | Libertadores | Final | ✈️ | Tigres UANL
+DESCRIPTION:Inicio: 03:00 (Europe/Madrid) · Copa Libertadores\nEstadio: Es
+ tadio Universitario\, San Nicolás de los Garza
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20150730-tigres-uanl-river-plate@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20150730T010000Z
+DTEND:20150730T024500Z
+SUMMARY:Tigres UANL 0-0 River Plate
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Universitario\, San Nicolás de los Garza
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20150806-river-plate-tigres-uanl-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20150806
+DTEND;VALUE=DATE:20150807
+SUMMARY:RIVER | Libertadores | Final | 🏟️ | Tigres UANL
+DESCRIPTION:Inicio: 03:00 (Europe/Madrid) · Copa Libertadores\nEstadio: Es
+ tadio Antonio Vespucio Liberti\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20150806-river-plate-tigres-uanl@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20150806T010000Z
+DTEND:20150806T024500Z
+SUMMARY:River Plate 3-0 Tigres UANL
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Antonio Vespucio Liberti\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20150924-river-plate-ldu-quito@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20150923T220000Z
+DTEND:20150923T234500Z
+SUMMARY:River Plate 2-0 LDU Quito
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Antonio Vespucio Liberti\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20150924-river-plate-ldu-quito-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20150924
+DTEND;VALUE=DATE:20150925
+SUMMARY:RIVER | Sudamericana | Oitavos de final | 🏟️ | LDU Quito 🇪
+ 🇨
+DESCRIPTION:Inicio: 00:00 (Europe/Madrid) · Copa Sudamericana\nEstadio: Es
+ tadio Antonio Vespucio Liberti\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20151001-ldu-quito-river-plate@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20150930T224500Z
+DTEND:20151001T003000Z
+SUMMARY:LDU Quito 1-0 River Plate
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio de Liga Deportiva Universitaria\, Quito
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20151001-ldu-quito-river-plate-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20151001
+DTEND;VALUE=DATE:20151002
+SUMMARY:RIVER | Sudamericana | Oitavos de final | ✈️ | LDU Quito 🇪
+ 🇨
+DESCRIPTION:Inicio: 00:45 (Europe/Madrid) · Copa Sudamericana\nEstadio: Es
+ tadio de Liga Deportiva Universitaria\, Quito
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20151022-river-plate-chapecoense-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20151022
+DTEND;VALUE=DATE:20151023
+SUMMARY:RIVER | Sudamericana | Cuartos de final | 🏟️ | Chapecoense
+DESCRIPTION:Inicio: 02:00 (Europe/Madrid) · Copa Sudamericana\nEstadio: Es
+ tadio Antonio Vespucio Liberti\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20151022-river-plate-chapecoense@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20151022T000000Z
+DTEND:20151022T014500Z
+SUMMARY:River Plate 3-1 Chapecoense
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Antonio Vespucio Liberti\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20151029-chapecoense-river-plate-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20151029
+DTEND;VALUE=DATE:20151030
+SUMMARY:RIVER | Sudamericana | Cuartos de final | ✈️ | Chapecoense
+DESCRIPTION:Inicio: 01:00 (Europe/Madrid) · Copa Sudamericana\nEstadio: Ar
+ ena Condá\, Chapecó
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20151029-chapecoense-river-plate@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20151029T000000Z
+DTEND:20151029T014500Z
+SUMMARY:Chapecoense 2-1 River Plate
+DESCRIPTION:Copa Sudamericana
+LOCATION:Arena Condá\, Chapecó
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20151106-river-plate-huracan@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20151105T234500Z
+DTEND:20151106T013000Z
+SUMMARY:River Plate 0-1 Huracán
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Antonio Vespucio Liberti\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20151106-river-plate-huracan-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20151106
+DTEND;VALUE=DATE:20151107
+SUMMARY:RIVER | Sudamericana | Semifinais | 🏟️ | Huracán
+DESCRIPTION:Inicio: 00:45 (Europe/Madrid) · Copa Sudamericana\nEstadio: Es
+ tadio Antonio Vespucio Liberti\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20151127-huracan-river-plate@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20151126T234500Z
+DTEND:20151127T013000Z
+SUMMARY:Huracán 2-2 River Plate
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Tomás Adolfo Ducó\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20151127-huracan-river-plate-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20151127
+DTEND;VALUE=DATE:20151128
+SUMMARY:RIVER | Sudamericana | Semifinais | ✈️ | Huracán
+DESCRIPTION:Inicio: 00:45 (Europe/Madrid) · Copa Sudamericana\nEstadio: Es
+ tadio Tomás Adolfo Ducó\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
 UID:clubworldcup-20151216-sanfrecce-hiroshima-river-plate-dia@sportcal
 DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20151216
@@ -233,6 +1068,298 @@ DTEND;VALUE=DATE:20151221
 SUMMARY:River Plate 0-3 FC Barcelona
 DESCRIPTION:Mundial de Clubs da FIFA
 LOCATION:International Stadium Yokohama\, Yokohama
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20160203-river-plate-universidad-de-chile-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20160203
+DTEND;VALUE=DATE:20160204
+SUMMARY:RIVER | Libertadores | First stage | 🏟️ | Universidad de Chile
+  🇨🇱
+DESCRIPTION:Inicio: 01:45 (Europe/Madrid) · Copa Libertadores\nEstadio: Es
+ tadio Domingo Burgueño\, Maldonado
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20160203-river-plate-universidad-de-chile@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20160203T004500Z
+DTEND:20160203T023000Z
+SUMMARY:River Plate 2-0 Universidad de Chile
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Domingo Burgueño\, Maldonado
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20160209-universidad-de-chile-river-plate-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20160209
+DTEND;VALUE=DATE:20160210
+SUMMARY:RIVER | Libertadores | First stage | ✈️ | Universidad de Chile 
+ 🇨🇱
+DESCRIPTION:Inicio: 23:30 (Europe/Madrid) · Copa Libertadores\nEstadio: Es
+ tadio Nacional\, Santiago
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20160209-universidad-de-chile-river-plate@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20160209T223000Z
+DTEND:20160210T001500Z
+SUMMARY:Universidad de Chile 0-0 River Plate
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Nacional\, Santiago
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20160217-river-plate-palmeiras@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20160216T234500Z
+DTEND:20160217T013000Z
+SUMMARY:River Plate 2-2 Palmeiras
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Domingo Burgueño\, Maldonado
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20160217-river-plate-palmeiras-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20160217
+DTEND;VALUE=DATE:20160218
+SUMMARY:RIVER | Libertadores | Grup 2 | 🏟️ | Palmeiras 🇧🇷
+DESCRIPTION:Inicio: 00:45 (Europe/Madrid) · Copa Libertadores\nEstadio: Es
+ tadio Domingo Burgueño\, Maldonado
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20160226-trujillanos-river-plate@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20160225T234500Z
+DTEND:20160226T013000Z
+SUMMARY:Trujillanos 0-4 River Plate
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio José Alberto Pérez\, Valera
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20160226-trujillanos-river-plate-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20160226
+DTEND;VALUE=DATE:20160227
+SUMMARY:RIVER | Libertadores | Grup 1 | ✈️ | Trujillanos
+DESCRIPTION:Inicio: 00:45 (Europe/Madrid) · Copa Libertadores\nEstadio: Es
+ tadio José Alberto Pérez\, Valera
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20160302-nacional-river-plate-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20160302
+DTEND;VALUE=DATE:20160303
+SUMMARY:RIVER | Libertadores | Grup 2 | ✈️ | Nacional 🇺🇾
+DESCRIPTION:Inicio: 23:30 (Europe/Madrid) · Copa Libertadores\nEstadio: Gr
+ an Parque Central\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20160302-nacional-river-plate@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20160302T223000Z
+DTEND:20160303T001500Z
+SUMMARY:Nacional 0-0 River Plate
+DESCRIPTION:Copa Libertadores
+LOCATION:Gran Parque Central\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20160309-rosario-central-river-plate-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20160309
+DTEND;VALUE=DATE:20160310
+SUMMARY:RIVER | Libertadores | Grup 2 | ✈️ | Rosario Central
+DESCRIPTION:Inicio: 23:30 (Europe/Madrid) · Copa Libertadores\nEstadio: Es
+ tadio Gigante de Arroyito\, Rosario
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20160309-rosario-central-river-plate@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20160309T223000Z
+DTEND:20160310T001500Z
+SUMMARY:Rosario Central 4-1 River Plate
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Gigante de Arroyito\, Rosario
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20160310-river-plate-sao-paulo-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20160310
+DTEND;VALUE=DATE:20160311
+SUMMARY:RIVER | Libertadores | Grup 1 | 🏟️ | São Paulo
+DESCRIPTION:Inicio: 23:30 (Europe/Madrid) · Copa Libertadores\nEstadio: Es
+ tadio Antonio Vespucio Liberti\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20160310-river-plate-sao-paulo@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20160310T223000Z
+DTEND:20160311T001500Z
+SUMMARY:River Plate 1-1 São Paulo
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Antonio Vespucio Liberti\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20160316-the-strongest-river-plate-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20160316
+DTEND;VALUE=DATE:20160317
+SUMMARY:RIVER | Libertadores | Grup 1 | ✈️ | The Strongest
+DESCRIPTION:Inicio: 23:30 (Europe/Madrid) · Copa Libertadores\nEstadio: Es
+ tadio Hernando Siles\, La Paz
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20160316-the-strongest-river-plate@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20160316T223000Z
+DTEND:20160317T001500Z
+SUMMARY:The Strongest 1-1 River Plate
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Hernando Siles\, La Paz
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20160317-river-plate-rosario-central-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20160317
+DTEND;VALUE=DATE:20160318
+SUMMARY:RIVER | Libertadores | Grup 2 | 🏟️ | Rosario Central
+DESCRIPTION:Inicio: 23:30 (Europe/Madrid) · Copa Libertadores\nEstadio: Es
+ tadio Centenario\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20160317-river-plate-rosario-central@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20160317T223000Z
+DTEND:20160318T001500Z
+SUMMARY:River Plate 1-3 Rosario Central
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Centenario\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20160407-river-plate-the-strongest@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20160406T223000Z
+DTEND:20160407T001500Z
+SUMMARY:River Plate 6-0 The Strongest
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Antonio Vespucio Liberti\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20160407-river-plate-the-strongest-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20160407
+DTEND;VALUE=DATE:20160408
+SUMMARY:RIVER | Libertadores | Grup 1 | 🏟️ | The Strongest
+DESCRIPTION:Inicio: 00:30 (Europe/Madrid) · Copa Libertadores\nEstadio: Es
+ tadio Antonio Vespucio Liberti\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20160408-river-plate-nacional@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20160407T223000Z
+DTEND:20160408T001500Z
+SUMMARY:River Plate 2-2 Nacional
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Centenario\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20160408-river-plate-nacional-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20160408
+DTEND;VALUE=DATE:20160409
+SUMMARY:RIVER | Libertadores | Grup 2 | 🏟️ | Nacional 🇺🇾
+DESCRIPTION:Inicio: 00:30 (Europe/Madrid) · Copa Libertadores\nEstadio: Es
+ tadio Centenario\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20160414-sao-paulo-river-plate-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20160414
+DTEND;VALUE=DATE:20160415
+SUMMARY:RIVER | Libertadores | Grup 1 | ✈️ | São Paulo
+DESCRIPTION:Inicio: 02:45 (Europe/Madrid) · Copa Libertadores\nEstadio: Es
+ tádio do Morumbi\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20160414-sao-paulo-river-plate@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20160414T004500Z
+DTEND:20160414T023000Z
+SUMMARY:São Paulo 2-1 River Plate
+DESCRIPTION:Copa Libertadores
+LOCATION:Estádio do Morumbi\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20160415-palmeiras-river-plate-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20160415
+DTEND;VALUE=DATE:20160416
+SUMMARY:RIVER | Libertadores | Grup 2 | ✈️ | Palmeiras 🇧🇷
+DESCRIPTION:Inicio: 02:45 (Europe/Madrid) · Copa Libertadores\nEstadio: Al
+ lianz Parque\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20160415-palmeiras-river-plate@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20160415T004500Z
+DTEND:20160415T023000Z
+SUMMARY:Palmeiras 4-0 River Plate
+DESCRIPTION:Copa Libertadores
+LOCATION:Allianz Parque\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20160422-river-plate-trujillanos-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20160422
+DTEND;VALUE=DATE:20160423
+SUMMARY:RIVER | Libertadores | Grup 1 | 🏟️ | Trujillanos
+DESCRIPTION:Inicio: 02:45 (Europe/Madrid) · Copa Libertadores\nEstadio: Es
+ tadio Antonio Vespucio Liberti\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20160422-river-plate-trujillanos@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20160422T004500Z
+DTEND:20160422T023000Z
+SUMMARY:River Plate 4-3 Trujillanos
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Antonio Vespucio Liberti\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20160429-independiente-del-valle-river-plate@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20160428T223000Z
+DTEND:20160429T001500Z
+SUMMARY:Independiente del Valle 2-0 River Plate
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Olímpico Atahualpa\, Quito
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20160429-independiente-del-valle-river-plate-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20160429
+DTEND;VALUE=DATE:20160430
+SUMMARY:RIVER | Libertadores | Oitavos de final | ✈️ | Independiente de
+ l Valle 🇪🇨
+DESCRIPTION:Inicio: 00:30 (Europe/Madrid) · Copa Libertadores\nEstadio: Es
+ tadio Olímpico Atahualpa\, Quito
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20160505-river-plate-independiente-del-valle@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20160504T221500Z
+DTEND:20160505T000000Z
+SUMMARY:River Plate 1-0 Independiente del Valle
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Antonio Vespucio Liberti\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20160505-river-plate-independiente-del-valle-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20160505
+DTEND;VALUE=DATE:20160506
+SUMMARY:RIVER | Libertadores | Oitavos de final | 🏟️ | Independiente d
+ el Valle 🇪🇨
+DESCRIPTION:Inicio: 00:15 (Europe/Madrid) · Copa Libertadores\nEstadio: Es
+ tadio Antonio Vespucio Liberti\, Buenos Aires
 END:VEVENT
 BEGIN:VEVENT
 UID:copaargentina-20160731-river-plate-sportivo-rivadavia-dia@sportcal
@@ -271,6 +1398,42 @@ SUMMARY:RIVER | Copa Argentina | Dezaseisavos de final | 🏟️ | Estudian
  tes (SL) 🇦🇷
 DESCRIPTION:Inicio: 01:10 (Europe/Madrid) · Copa Argentina\nEstadio: Estad
  io Padre Ernesto Martearena\, Salta\, Pcia. de Salta
+END:VEVENT
+BEGIN:VEVENT
+UID:recopasud-20160819-santa-fe-river-plate-dia@sportcal
+DTSTAMP:20261218T031816Z
+DTSTART;VALUE=DATE:20160819
+DTEND;VALUE=DATE:20160820
+SUMMARY:RIVER | Recopa | Ida | ✈️ | Santa Fe 🇨🇴
+DESCRIPTION:Inicio: 02:45 (Europe/Madrid) · Recopa Sudamericana\nEstadio: 
+ Estadio El Campín\, Bogotá
+END:VEVENT
+BEGIN:VEVENT
+UID:recopasud-20160819-santa-fe-river-plate@sportcal
+DTSTAMP:20261218T031816Z
+DTSTART:20160819T004500Z
+DTEND:20160819T023000Z
+SUMMARY:Santa Fe 0-0 River Plate
+DESCRIPTION:Recopa Sudamericana
+LOCATION:Estadio El Campín\, Bogotá
+END:VEVENT
+BEGIN:VEVENT
+UID:recopasud-20160826-river-plate-santa-fe-dia@sportcal
+DTSTAMP:20261218T031816Z
+DTSTART;VALUE=DATE:20160826
+DTEND;VALUE=DATE:20160827
+SUMMARY:RIVER | Recopa | Volta | 🏟️ | Santa Fe 🇨🇴
+DESCRIPTION:Inicio: 02:15 (Europe/Madrid) · Recopa Sudamericana\nEstadio: 
+ Estadio Monumental\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:recopasud-20160826-river-plate-santa-fe@sportcal
+DTSTAMP:20261218T031816Z
+DTSTART:20160826T001500Z
+DTEND:20160826T020000Z
+SUMMARY:River Plate 2-1 Santa Fe
+DESCRIPTION:Recopa Sudamericana
+LOCATION:Estadio Monumental\, Buenos Aires
 END:VEVENT
 BEGIN:VEVENT
 UID:copaargentina-20160923-river-plate-arsenal@sportcal
@@ -348,6 +1511,150 @@ DESCRIPTION:Copa Argentina
 LOCATION:Estadio Mario Alberto Kempes\, Córdoba
 END:VEVENT
 BEGIN:VEVENT
+UID:libertadores-20170316-independiente-medellin-river-plate-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20170316
+DTEND;VALUE=DATE:20170317
+SUMMARY:RIVER | Libertadores | Grup 3 | ✈️ | Independiente Medellín
+DESCRIPTION:Inicio: 01:00 (Europe/Madrid) · Copa Libertadores\nEstadio: Es
+ tadio Atanasio Girardot\, Medellín
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20170316-independiente-medellin-river-plate@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20170316T000000Z
+DTEND:20170316T014500Z
+SUMMARY:Independiente Medellín 1-3 River Plate
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Atanasio Girardot\, Medellín
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20170414-river-plate-melgar-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20170414
+DTEND;VALUE=DATE:20170415
+SUMMARY:RIVER | Libertadores | Grup 3 | 🏟️ | Melgar
+DESCRIPTION:Inicio: 02:00 (Europe/Madrid) · Copa Libertadores\nEstadio: Es
+ tadio Monumental Antonio Vespucio Liberti\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20170414-river-plate-melgar@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20170414T000000Z
+DTEND:20170414T014500Z
+SUMMARY:River Plate 4-2 Melgar
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Monumental Antonio Vespucio Liberti\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20170428-emelec-river-plate-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20170428
+DTEND;VALUE=DATE:20170429
+SUMMARY:RIVER | Libertadores | Grup 3 | ✈️ | Emelec
+DESCRIPTION:Inicio: 02:00 (Europe/Madrid) · Copa Libertadores\nEstadio: Es
+ tadio George Capwell\, Guayaquil
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20170428-emelec-river-plate@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20170428T000000Z
+DTEND:20170428T014500Z
+SUMMARY:Emelec 1-2 River Plate
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio George Capwell\, Guayaquil
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20170511-river-plate-emelec@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20170510T221500Z
+DTEND:20170511T000000Z
+SUMMARY:River Plate 1-1 Emelec
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Monumental Antonio Vespucio Liberti\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20170511-river-plate-emelec-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20170511
+DTEND;VALUE=DATE:20170512
+SUMMARY:RIVER | Libertadores | Grup 3 | 🏟️ | Emelec
+DESCRIPTION:Inicio: 00:15 (Europe/Madrid) · Copa Libertadores\nEstadio: Es
+ tadio Monumental Antonio Vespucio Liberti\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20170519-melgar-river-plate-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20170519
+DTEND;VALUE=DATE:20170520
+SUMMARY:RIVER | Libertadores | Grup 3 | ✈️ | Melgar
+DESCRIPTION:Inicio: 02:00 (Europe/Madrid) · Copa Libertadores\nEstadio: Es
+ tadio Monumental de la UNSA\, Arequipa
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20170519-melgar-river-plate@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20170519T000000Z
+DTEND:20170519T014500Z
+SUMMARY:Melgar 2-3 River Plate
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Monumental de la UNSA\, Arequipa
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20170526-river-plate-independiente-medellin@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20170525T223000Z
+DTEND:20170526T001500Z
+SUMMARY:River Plate 1-2 Independiente Medellín
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Monumental Antonio Vespucio Liberti\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20170526-river-plate-independiente-medellin-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20170526
+DTEND;VALUE=DATE:20170527
+SUMMARY:RIVER | Libertadores | Grup 3 | 🏟️ | Independiente Medellín
+DESCRIPTION:Inicio: 00:30 (Europe/Madrid) · Copa Libertadores\nEstadio: Es
+ tadio Monumental Antonio Vespucio Liberti\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20170705-guarani-river-plate-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20170705
+DTEND;VALUE=DATE:20170706
+SUMMARY:RIVER | Libertadores | Oitavos de final | ✈️ | Guaraní
+DESCRIPTION:Inicio: 02:45 (Europe/Madrid) · Copa Libertadores\nEstadio: Es
+ tadio Defensores del Chaco\, Asunción
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20170705-guarani-river-plate@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20170705T004500Z
+DTEND:20170705T023000Z
+SUMMARY:Guaraní 0-2 River Plate
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Defensores del Chaco\, Asunción
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20170809-river-plate-guarani-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20170809
+DTEND;VALUE=DATE:20170810
+SUMMARY:RIVER | Libertadores | Oitavos de final | 🏟️ | Guaraní
+DESCRIPTION:Inicio: 02:45 (Europe/Madrid) · Copa Libertadores\nEstadio: Es
+ tadio Monumental Antonio Vespucio Liberti\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20170809-river-plate-guarani@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20170809T004500Z
+DTEND:20170809T023000Z
+SUMMARY:River Plate 1-1 Guaraní
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Monumental Antonio Vespucio Liberti\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
 UID:copaargentina-20170816-river-plate-atlas-dia@sportcal
 DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20170816
@@ -384,6 +1691,44 @@ DTEND:20170821T015500Z
 SUMMARY:River Plate 4-1 Instituto
 DESCRIPTION:Copa Argentina
 LOCATION:José María Minella\, Mar del Plata\, Pcia. de Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20170915-jorge-wilstermann-river-plate-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20170915
+DTEND;VALUE=DATE:20170916
+SUMMARY:RIVER | Libertadores | Cuartos de final | ✈️ | Jorge Wilsterman
+ n
+DESCRIPTION:Inicio: 02:45 (Europe/Madrid) · Copa Libertadores\nEstadio: Es
+ tadio Félix Capriles\, Cochabamba
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20170915-jorge-wilstermann-river-plate@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20170915T004500Z
+DTEND:20170915T023000Z
+SUMMARY:Jorge Wilstermann 3-0 River Plate
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Félix Capriles\, Cochabamba
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20170922-river-plate-jorge-wilstermann@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20170921T221500Z
+DTEND:20170922T000000Z
+SUMMARY:River Plate 8-0 Jorge Wilstermann
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Monumental Antonio Vespucio Liberti\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20170922-river-plate-jorge-wilstermann-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20170922
+DTEND;VALUE=DATE:20170923
+SUMMARY:RIVER | Libertadores | Cuartos de final | 🏟️ | Jorge Wilsterma
+ nn
+DESCRIPTION:Inicio: 00:15 (Europe/Madrid) · Copa Libertadores\nEstadio: Es
+ tadio Monumental Antonio Vespucio Liberti\, Buenos Aires
 END:VEVENT
 BEGIN:VEVENT
 UID:copaargentina-20171008-river-plate-defensa-y-justicia@sportcal
@@ -424,6 +1769,42 @@ DESCRIPTION:Copa Argentina
 LOCATION:San Juan del Bicentenario\, San Juan\, Pcia. de San Juan
 END:VEVENT
 BEGIN:VEVENT
+UID:libertadores-20171025-river-plate-lanus@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20171024T221500Z
+DTEND:20171025T000000Z
+SUMMARY:River Plate 1-0 Lanús
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Monumental Antonio Vespucio Liberti\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20171025-river-plate-lanus-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20171025
+DTEND;VALUE=DATE:20171026
+SUMMARY:RIVER | Libertadores | Semifinais | 🏟️ | Lanús
+DESCRIPTION:Inicio: 00:15 (Europe/Madrid) · Copa Libertadores\nEstadio: Es
+ tadio Monumental Antonio Vespucio Liberti\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20171101-lanus-river-plate-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20171101
+DTEND;VALUE=DATE:20171102
+SUMMARY:RIVER | Libertadores | Semifinais | ✈️ | Lanús
+DESCRIPTION:Inicio: 01:15 (Europe/Madrid) · Copa Libertadores\nEstadio: Es
+ tadio Ciudad de Lanús\, Lanús
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20171101-lanus-river-plate@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20171101T001500Z
+DTEND:20171101T020000Z
+SUMMARY:Lanús 4-2 River Plate
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Ciudad de Lanús\, Lanús
+END:VEVENT
+BEGIN:VEVENT
 UID:copaargentina-20171113-river-plate-deportivo-moron@sportcal
 DTSTAMP:20261217T075950Z
 DTSTART:20171112T233000Z
@@ -460,6 +1841,114 @@ DTEND:20171210T000000Z
 SUMMARY:River Plate 2-1 Atlético Tucumán
 DESCRIPTION:Copa Argentina
 LOCATION:Malvinas Argentinas\, Mendoza
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20180301-flamengo-river-plate-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20180301
+DTEND;VALUE=DATE:20180302
+SUMMARY:RIVER | Libertadores | Grupo D | ✈️ | Flamengo
+DESCRIPTION:Inicio: 01:45 (Europe/Madrid) · Copa Libertadores\nEstadio: Es
+ tádio Olímpico Nilton Santos\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20180301-flamengo-river-plate@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20180301T004500Z
+DTEND:20180301T023000Z
+SUMMARY:Flamengo 2-2 River Plate
+DESCRIPTION:Copa Libertadores
+LOCATION:Estádio Olímpico Nilton Santos\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20180406-river-plate-santa-fe@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20180405T221500Z
+DTEND:20180406T000000Z
+SUMMARY:River Plate 0-0 Santa Fe
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Monumental Antonio Vespucio Liberti\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20180406-river-plate-santa-fe-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20180406
+DTEND;VALUE=DATE:20180407
+SUMMARY:RIVER | Libertadores | Grupo D | 🏟️ | Santa Fe 🇨🇴
+DESCRIPTION:Inicio: 00:15 (Europe/Madrid) · Copa Libertadores\nEstadio: Es
+ tadio Monumental Antonio Vespucio Liberti\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20180420-emelec-river-plate-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20180420
+DTEND;VALUE=DATE:20180421
+SUMMARY:RIVER | Libertadores | Grupo D | ✈️ | Emelec
+DESCRIPTION:Inicio: 02:30 (Europe/Madrid) · Copa Libertadores\nEstadio: Es
+ tadio George Capwell\, Guayaquil
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20180420-emelec-river-plate@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20180420T003000Z
+DTEND:20180420T021500Z
+SUMMARY:Emelec 0-1 River Plate
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio George Capwell\, Guayaquil
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20180427-river-plate-emelec@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20180426T221500Z
+DTEND:20180427T000000Z
+SUMMARY:River Plate 2-1 Emelec
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Monumental Antonio Vespucio Liberti\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20180427-river-plate-emelec-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20180427
+DTEND;VALUE=DATE:20180428
+SUMMARY:RIVER | Libertadores | Grupo D | 🏟️ | Emelec
+DESCRIPTION:Inicio: 00:15 (Europe/Madrid) · Copa Libertadores\nEstadio: Es
+ tadio Monumental Antonio Vespucio Liberti\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20180504-santa-fe-river-plate-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20180504
+DTEND;VALUE=DATE:20180505
+SUMMARY:RIVER | Libertadores | Grupo D | ✈️ | Santa Fe 🇨🇴
+DESCRIPTION:Inicio: 02:30 (Europe/Madrid) · Copa Libertadores\nEstadio: Es
+ tadio El Campín\, Bogotá
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20180504-santa-fe-river-plate@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20180504T003000Z
+DTEND:20180504T021500Z
+SUMMARY:Santa Fe 0-1 River Plate
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio El Campín\, Bogotá
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20180524-river-plate-flamengo-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20180524
+DTEND;VALUE=DATE:20180525
+SUMMARY:RIVER | Libertadores | Grupo D | 🏟️ | Flamengo
+DESCRIPTION:Inicio: 02:45 (Europe/Madrid) · Copa Libertadores\nEstadio: Es
+ tadio Monumental Antonio Vespucio Liberti\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20180524-river-plate-flamengo@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20180524T004500Z
+DTEND:20180524T023000Z
+SUMMARY:River Plate 0-0 Flamengo
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Monumental Antonio Vespucio Liberti\, Buenos Aires
 END:VEVENT
 BEGIN:VEVENT
 UID:copaargentina-20180722-river-plate-central-norte-dia@sportcal
@@ -500,6 +1989,42 @@ DESCRIPTION:Inicio: 00:10 (Europe/Madrid) · Copa Argentina\nEstadio: Anton
  io Romero\, Formosa\, Pcia. de Formosa
 END:VEVENT
 BEGIN:VEVENT
+UID:libertadores-20180810-racing-river-plate@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20180809T223000Z
+DTEND:20180810T001500Z
+SUMMARY:Racing 0-0 River Plate
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Presidente Juan Domingo Perón\, Avellaneda
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20180810-racing-river-plate-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20180810
+DTEND;VALUE=DATE:20180811
+SUMMARY:RIVER | Libertadores | Oitavos de final | ✈️ | Racing
+DESCRIPTION:Inicio: 00:30 (Europe/Madrid) · Copa Libertadores\nEstadio: Es
+ tadio Presidente Juan Domingo Perón\, Avellaneda
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20180830-river-plate-racing@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20180829T223000Z
+DTEND:20180830T001500Z
+SUMMARY:River Plate 3-0 Racing
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Monumental Antonio Vespucio Liberti\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20180830-river-plate-racing-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20180830
+DTEND;VALUE=DATE:20180831
+SUMMARY:RIVER | Libertadores | Oitavos de final | 🏟️ | Racing
+DESCRIPTION:Inicio: 00:30 (Europe/Madrid) · Copa Libertadores\nEstadio: Es
+ tadio Monumental Antonio Vespucio Liberti\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
 UID:copaargentina-20180913-river-plate-platense@sportcal
 DTSTAMP:20261217T075950Z
 DTSTART:20180912T231000Z
@@ -517,6 +2042,42 @@ SUMMARY:RIVER | Copa Argentina | Oitavos de final | 🏟️ | Platense 🇦
  🇷
 DESCRIPTION:Inicio: 01:10 (Europe/Madrid) · Copa Argentina\nEstadio: Ciuda
  d de Lanús\, Lanús\, Pcia. de Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20180920-independiente-river-plate@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20180919T223000Z
+DTEND:20180920T001500Z
+SUMMARY:Independiente 0-0 River Plate
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Libertadores de América\, Avellaneda
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20180920-independiente-river-plate-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20180920
+DTEND;VALUE=DATE:20180921
+SUMMARY:RIVER | Libertadores | Cuartos de final | ✈️ | Independiente
+DESCRIPTION:Inicio: 00:30 (Europe/Madrid) · Copa Libertadores\nEstadio: Es
+ tadio Libertadores de América\, Avellaneda
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20181003-river-plate-independiente@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20181002T223000Z
+DTEND:20181003T001500Z
+SUMMARY:River Plate 3-1 Independiente
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Monumental Antonio Vespucio Liberti\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20181003-river-plate-independiente-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20181003
+DTEND;VALUE=DATE:20181004
+SUMMARY:RIVER | Libertadores | Cuartos de final | 🏟️ | Independiente
+DESCRIPTION:Inicio: 00:30 (Europe/Madrid) · Copa Libertadores\nEstadio: Es
+ tadio Monumental Antonio Vespucio Liberti\, Buenos Aires
 END:VEVENT
 BEGIN:VEVENT
 UID:copaargentina-20181007-river-plate-sarmiento-r-dia@sportcal
@@ -538,6 +2099,60 @@ DESCRIPTION:Copa Argentina
 LOCATION:Malvinas Argentinas\, Mendoza\, Pcia. de Mendoza
 END:VEVENT
 BEGIN:VEVENT
+UID:libertadores-20181024-river-plate-gremio-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20181024
+DTEND;VALUE=DATE:20181025
+SUMMARY:RIVER | Libertadores | Semifinais | 🏟️ | Grêmio
+DESCRIPTION:Inicio: 02:45 (Europe/Madrid) · Copa Libertadores\nEstadio: Es
+ tadio Monumental Antonio Vespucio Liberti\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20181024-river-plate-gremio@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20181024T004500Z
+DTEND:20181024T023000Z
+SUMMARY:River Plate 0-1 Grêmio
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Monumental Antonio Vespucio Liberti\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20181031-gremio-river-plate-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20181031
+DTEND;VALUE=DATE:20181101
+SUMMARY:RIVER | Libertadores | Semifinais | ✈️ | Grêmio
+DESCRIPTION:Inicio: 01:45 (Europe/Madrid) · Copa Libertadores\nEstadio: Ar
+ ena do Grêmio\, Porto Alegre
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20181031-gremio-river-plate@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20181031T004500Z
+DTEND:20181031T023000Z
+SUMMARY:Grêmio 1-2 River Plate
+DESCRIPTION:Copa Libertadores
+LOCATION:Arena do Grêmio\, Porto Alegre
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20181111-boca-juniors-river-plate-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20181111
+DTEND;VALUE=DATE:20181112
+SUMMARY:RIVER | Libertadores | Final | ✈️ | Boca Juniors
+DESCRIPTION:Inicio: 20:00 (Europe/Madrid) · Copa Libertadores\nEstadio: Es
+ tadio Alberto J. Armando\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20181111-boca-juniors-river-plate@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20181111T190000Z
+DTEND:20181111T204500Z
+SUMMARY:Boca Juniors 2-2 River Plate
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Alberto J. Armando\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
 UID:copaargentina-20181129-river-plate-gimnasia-y-esgrima-lp-dia@sportcal
 DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20181129
@@ -555,6 +2170,24 @@ DTEND:20181129T015500Z
 SUMMARY:River Plate 2-2 Gimnasia y Esgrima (LP)
 DESCRIPTION:Copa Argentina\nGimnasia y Esgrima (LP) won 5–4 on penalties.
 LOCATION:José María Minella\, Mar del Plata\, Pcia. de Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20181209-river-plate-boca-juniors-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20181209
+DTEND;VALUE=DATE:20181210
+SUMMARY:RIVER | Libertadores | Final | 🏟️ | Boca Juniors
+DESCRIPTION:Inicio: 20:30 (Europe/Madrid) · Copa Libertadores\nEstadio: Sa
+ ntiago Bernabéu Stadium\, Madrid
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20181209-river-plate-boca-juniors@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20181209T193000Z
+DTEND:20181209T211500Z
+SUMMARY:River Plate 3-1 Boca Juniors
+DESCRIPTION:Copa Libertadores
+LOCATION:Santiago Bernabéu Stadium\, Madrid
 END:VEVENT
 BEGIN:VEVENT
 UID:clubworldcup-20181218-river-plate-al-ain-dia@sportcal
@@ -594,6 +2227,114 @@ DESCRIPTION:Mundial de Clubs da FIFA
 LOCATION:Zayed Sports City Stadium\, Abu Dhabi
 END:VEVENT
 BEGIN:VEVENT
+UID:sudamericana-20190212-river-plate-santos-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20190212
+DTEND;VALUE=DATE:20190213
+SUMMARY:RIVER | Sudamericana | First stage | 🏟️ | Santos
+DESCRIPTION:Inicio: 22:15 (Europe/Madrid) · Copa Sudamericana\nEstadio: Es
+ tadio Luis Franzini\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20190212-river-plate-santos@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20190212T211500Z
+DTEND:20190212T230000Z
+SUMMARY:River Plate 0-0 Santos
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Luis Franzini\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20190226-santos-river-plate-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20190226
+DTEND;VALUE=DATE:20190227
+SUMMARY:RIVER | Sudamericana | First stage | ✈️ | Santos
+DESCRIPTION:Inicio: 23:15 (Europe/Madrid) · Copa Sudamericana\nEstadio: Es
+ tádio do Pacaembu\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20190226-santos-river-plate@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20190226T221500Z
+DTEND:20190227T000000Z
+SUMMARY:Santos 1-1 River Plate
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estádio do Pacaembu\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20190307-alianza-lima-river-plate-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20190307
+DTEND;VALUE=DATE:20190308
+SUMMARY:RIVER | Libertadores | Grupo A | ✈️ | Alianza Lima
+DESCRIPTION:Inicio: 01:30 (Europe/Madrid) · Copa Libertadores\nEstadio: Es
+ tadio Nacional\, Lima
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20190307-alianza-lima-river-plate@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20190307T003000Z
+DTEND:20190307T021500Z
+SUMMARY:Alianza Lima 1-1 River Plate
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Nacional\, Lima
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20190314-river-plate-palestino-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20190314
+DTEND;VALUE=DATE:20190315
+SUMMARY:RIVER | Libertadores | Grupo A | 🏟️ | Palestino
+DESCRIPTION:Inicio: 01:30 (Europe/Madrid) · Copa Libertadores\nEstadio: Es
+ tadio Monumental Antonio Vespucio Liberti\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20190314-river-plate-palestino@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20190314T003000Z
+DTEND:20190314T021500Z
+SUMMARY:River Plate 0-0 Palestino
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Monumental Antonio Vespucio Liberti\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20190404-internacional-river-plate@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20190403T221500Z
+DTEND:20190404T000000Z
+SUMMARY:Internacional 2-2 River Plate
+DESCRIPTION:Copa Libertadores
+LOCATION:Estádio Beira-Rio\, Porto Alegre
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20190404-internacional-river-plate-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20190404
+DTEND;VALUE=DATE:20190405
+SUMMARY:RIVER | Libertadores | Grupo A | ✈️ | Internacional
+DESCRIPTION:Inicio: 00:15 (Europe/Madrid) · Copa Libertadores\nEstadio: Es
+ tádio Beira-Rio\, Porto Alegre
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20190412-river-plate-alianza-lima@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20190411T220000Z
+DTEND:20190411T234500Z
+SUMMARY:River Plate 3-0 Alianza Lima
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Monumental Antonio Vespucio Liberti\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20190412-river-plate-alianza-lima-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20190412
+DTEND;VALUE=DATE:20190413
+SUMMARY:RIVER | Libertadores | Grupo A | 🏟️ | Alianza Lima
+DESCRIPTION:Inicio: 00:00 (Europe/Madrid) · Copa Libertadores\nEstadio: Es
+ tadio Monumental Antonio Vespucio Liberti\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
 UID:copaargentina-20190418-river-plate-argentino-m-dia@sportcal
 DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20190418
@@ -613,6 +2354,114 @@ DESCRIPTION:Copa Argentina
 LOCATION:Padre Ernesto Martearena\, Salta\, Pcia. de Salta
 END:VEVENT
 BEGIN:VEVENT
+UID:libertadores-20190425-palestino-river-plate@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20190424T221500Z
+DTEND:20190425T000000Z
+SUMMARY:Palestino 0-2 River Plate
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Monumental David Arellano\, Santiago
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20190425-palestino-river-plate-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20190425
+DTEND;VALUE=DATE:20190426
+SUMMARY:RIVER | Libertadores | Grupo A | ✈️ | Palestino
+DESCRIPTION:Inicio: 00:15 (Europe/Madrid) · Copa Libertadores\nEstadio: Es
+ tadio Monumental David Arellano\, Santiago
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20190508-river-plate-internacional-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20190508
+DTEND;VALUE=DATE:20190509
+SUMMARY:RIVER | Libertadores | Grupo A | 🏟️ | Internacional
+DESCRIPTION:Inicio: 02:30 (Europe/Madrid) · Copa Libertadores\nEstadio: Es
+ tadio Monumental Antonio Vespucio Liberti\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20190508-river-plate-internacional@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20190508T003000Z
+DTEND:20190508T021500Z
+SUMMARY:River Plate 2-2 Internacional
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Monumental Antonio Vespucio Liberti\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20190522-river-plate-colon@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20190521T221500Z
+DTEND:20190522T000000Z
+SUMMARY:River Plate 0-0 Colón
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Centenario\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20190522-river-plate-colon-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20190522
+DTEND;VALUE=DATE:20190523
+SUMMARY:RIVER | Sudamericana | Second stage | 🏟️ | Colón
+DESCRIPTION:Inicio: 00:15 (Europe/Madrid) · Copa Sudamericana\nEstadio: Es
+ tadio Centenario\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:recopasud-20190523-athletico-paranaense-river-plate-dia@sportcal
+DTSTAMP:20261218T031816Z
+DTSTART;VALUE=DATE:20190523
+DTEND;VALUE=DATE:20190524
+SUMMARY:RIVER | Recopa | Ida | ✈️ | Athletico Paranaense
+DESCRIPTION:Inicio: 02:30 (Europe/Madrid) · Recopa Sudamericana\nEstadio: 
+ Arena da Baixada\, Curitiba
+END:VEVENT
+BEGIN:VEVENT
+UID:recopasud-20190523-athletico-paranaense-river-plate@sportcal
+DTSTAMP:20261218T031816Z
+DTSTART:20190523T003000Z
+DTEND:20190523T021500Z
+SUMMARY:Athletico Paranaense 1-0 River Plate
+DESCRIPTION:Recopa Sudamericana
+LOCATION:Arena da Baixada\, Curitiba
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20190529-colon-river-plate@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20190528T221500Z
+DTEND:20190529T000000Z
+SUMMARY:Colón 3-1 River Plate
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Brigadier General Estanislao López\, Santa Fe
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20190529-colon-river-plate-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20190529
+DTEND;VALUE=DATE:20190530
+SUMMARY:RIVER | Sudamericana | Second stage | ✈️ | Colón
+DESCRIPTION:Inicio: 00:15 (Europe/Madrid) · Copa Sudamericana\nEstadio: Es
+ tadio Brigadier General Estanislao López\, Santa Fe
+END:VEVENT
+BEGIN:VEVENT
+UID:recopasud-20190531-river-plate-athletico-paranaense-dia@sportcal
+DTSTAMP:20261218T031816Z
+DTSTART;VALUE=DATE:20190531
+DTEND;VALUE=DATE:20190601
+SUMMARY:RIVER | Recopa | Volta | 🏟️ | Athletico Paranaense
+DESCRIPTION:Inicio: 02:30 (Europe/Madrid) · Recopa Sudamericana\nEstadio: 
+ Estadio Monumental\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:recopasud-20190531-river-plate-athletico-paranaense@sportcal
+DTSTAMP:20261218T031816Z
+DTSTART:20190531T003000Z
+DTEND:20190531T021500Z
+SUMMARY:River Plate 3-0 Athletico Paranaense
+DESCRIPTION:Recopa Sudamericana
+LOCATION:Estadio Monumental\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
 UID:copaargentina-20190717-gimnasia-y-esgrima-m-river-plate-dia@sportcal
 DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20190717
@@ -630,6 +2479,80 @@ DTEND:20190717T015500Z
 SUMMARY:Gimnasia y Esgrima (M) 1-1 River Plate
 DESCRIPTION:Copa Argentina\nRiver Plate won 5–4 on penalties.
 LOCATION:Único de Villa Mercedes\, Villa Mercedes\, Pcia. de San Luis
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20190724-river-plate-cruzeiro@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20190723T221500Z
+DTEND:20190724T000000Z
+SUMMARY:River Plate 0-0 Cruzeiro
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Monumental Antonio Vespucio Liberti\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20190724-river-plate-cruzeiro-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20190724
+DTEND;VALUE=DATE:20190725
+SUMMARY:RIVER | Libertadores | Oitavos de final | 🏟️ | Cruzeiro 🇧
+ 🇷
+DESCRIPTION:Inicio: 00:15 (Europe/Madrid) · Copa Libertadores\nEstadio: Es
+ tadio Monumental Antonio Vespucio Liberti\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20190731-cruzeiro-river-plate@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20190730T221500Z
+DTEND:20190731T000000Z
+SUMMARY:Cruzeiro 0-0 River Plate
+DESCRIPTION:Copa Libertadores\nRiver Plate won 4–2 on penalties.
+LOCATION:Estádio Mineirão\, Belo Horizonte
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20190731-cruzeiro-river-plate-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20190731
+DTEND;VALUE=DATE:20190801
+SUMMARY:RIVER | Libertadores | Oitavos de final | ✈️ | Cruzeiro 🇧
+ 🇷
+DESCRIPTION:Inicio: 00:15 (Europe/Madrid) · Copa Libertadores\nEstadio: Es
+ tádio Mineirão\, Belo Horizonte
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20190823-river-plate-cerro-porteno@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20190822T221500Z
+DTEND:20190823T000000Z
+SUMMARY:River Plate 2-0 Cerro Porteño
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Monumental Antonio Vespucio Liberti\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20190823-river-plate-cerro-porteno-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20190823
+DTEND;VALUE=DATE:20190824
+SUMMARY:RIVER | Libertadores | Cuartos de final | 🏟️ | Cerro Porteño
+DESCRIPTION:Inicio: 00:15 (Europe/Madrid) · Copa Libertadores\nEstadio: Es
+ tadio Monumental Antonio Vespucio Liberti\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20190830-cerro-porteno-river-plate@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20190829T221500Z
+DTEND:20190830T000000Z
+SUMMARY:Cerro Porteño 1-1 River Plate
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio General Pablo Rojas\, Asunción
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20190830-cerro-porteno-river-plate-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20190830
+DTEND;VALUE=DATE:20190831
+SUMMARY:RIVER | Libertadores | Cuartos de final | ✈️ | Cerro Porteño
+DESCRIPTION:Inicio: 00:15 (Europe/Madrid) · Copa Libertadores\nEstadio: Es
+ tadio General Pablo Rojas\, Asunción
 END:VEVENT
 BEGIN:VEVENT
 UID:copaargentina-20190919-godoy-cruz-river-plate-dia@sportcal
@@ -652,6 +2575,24 @@ LOCATION:Ciudad de Lanús – Néstor Díaz Pérez\, Lanús\, Pcia. de Buen
  os Aires
 END:VEVENT
 BEGIN:VEVENT
+UID:libertadores-20191002-river-plate-boca-juniors-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20191002
+DTEND;VALUE=DATE:20191003
+SUMMARY:RIVER | Libertadores | Semifinais | 🏟️ | Boca Juniors
+DESCRIPTION:Inicio: 02:30 (Europe/Madrid) · Copa Libertadores\nEstadio: Es
+ tadio Monumental Antonio Vespucio Liberti\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20191002-river-plate-boca-juniors@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20191002T003000Z
+DTEND:20191002T021500Z
+SUMMARY:River Plate 2-0 Boca Juniors
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Monumental Antonio Vespucio Liberti\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
 UID:copaargentina-20191012-river-plate-almagro@sportcal
 DTSTAMP:20261217T075950Z
 DTSTART:20191011T233000Z
@@ -669,6 +2610,24 @@ SUMMARY:RIVER | Copa Argentina | Cuartos de final | 🏟️ | Almagro 🇦
  🇷
 DESCRIPTION:Inicio: 01:30 (Europe/Madrid) · Copa Argentina\nEstadio: Malvi
  nas Argentinas\, Mendoza\, Pcia. de Mendoza
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20191023-boca-juniors-river-plate-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20191023
+DTEND;VALUE=DATE:20191024
+SUMMARY:RIVER | Libertadores | Semifinais | ✈️ | Boca Juniors
+DESCRIPTION:Inicio: 02:30 (Europe/Madrid) · Copa Libertadores\nEstadio: Es
+ tadio Alberto J. Armando\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20191023-boca-juniors-river-plate@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20191023T003000Z
+DTEND:20191023T021500Z
+SUMMARY:Boca Juniors 1-0 River Plate
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Alberto J. Armando\, Buenos Aires
 END:VEVENT
 BEGIN:VEVENT
 UID:copaargentina-20191115-river-plate-estudiantes-ba-dia@sportcal
@@ -690,6 +2649,24 @@ DESCRIPTION:Copa Argentina
 LOCATION:Mario Alberto Kempes\, Córdoba\, Pcia. de Córdoba
 END:VEVENT
 BEGIN:VEVENT
+UID:libertadores-20191123-flamengo-river-plate-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20191123
+DTEND;VALUE=DATE:20191124
+SUMMARY:RIVER | Libertadores | Final | ✈️ | Flamengo
+DESCRIPTION:Inicio: 21:00 (Europe/Madrid) · Copa Libertadores\nEstadio: Es
+ tadio Monumental\, Lima
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20191123-flamengo-river-plate@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20191123T200000Z
+DTEND:20191123T214500Z
+SUMMARY:Flamengo 2-1 River Plate
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Monumental\, Lima
+END:VEVENT
+BEGIN:VEVENT
 UID:copaargentina-20191214-central-cordoba-sde-river-plate-dia@sportcal
 DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20191214
@@ -707,6 +2684,374 @@ DTEND:20191214T015500Z
 SUMMARY:Central Córdoba (SdE) 0-3 River Plate
 DESCRIPTION:Copa Argentina
 LOCATION:Malvinas Argentinas\, Mendoza
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20200211-atletico-grau-river-plate-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20200211
+DTEND;VALUE=DATE:20200212
+SUMMARY:RIVER | Sudamericana | First stage | ✈️ | Atlético Grau
+DESCRIPTION:Inicio: 23:15 (Europe/Madrid) · Copa Sudamericana\nEstadio: Es
+ tadio Monumental\, Lima
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20200211-atletico-grau-river-plate@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20200211T221500Z
+DTEND:20200212T000000Z
+SUMMARY:Atlético Grau 1-2 River Plate
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Monumental\, Lima
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20200212-deportivo-cali-river-plate-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20200212
+DTEND;VALUE=DATE:20200213
+SUMMARY:RIVER | Sudamericana | First stage | ✈️ | Deportivo Cali 🇨
+ 🇴
+DESCRIPTION:Inicio: 01:30 (Europe/Madrid) · Copa Sudamericana\nEstadio: Es
+ tadio Deportivo Cali\, Palmira
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20200212-deportivo-cali-river-plate@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20200212T003000Z
+DTEND:20200212T021500Z
+SUMMARY:Deportivo Cali 2-1 River Plate
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Deportivo Cali\, Palmira
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20200225-river-plate-atletico-grau-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20200225
+DTEND;VALUE=DATE:20200226
+SUMMARY:RIVER | Sudamericana | First stage | 🏟️ | Atlético Grau
+DESCRIPTION:Inicio: 23:15 (Europe/Madrid) · Copa Sudamericana\nEstadio: Pa
+ rque Alfredo Víctor Viera\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20200225-river-plate-atletico-grau@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20200225T221500Z
+DTEND:20200226T000000Z
+SUMMARY:River Plate 1-0 Atlético Grau
+DESCRIPTION:Copa Sudamericana
+LOCATION:Parque Alfredo Víctor Viera\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20200226-river-plate-deportivo-cali-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20200226
+DTEND;VALUE=DATE:20200227
+SUMMARY:RIVER | Sudamericana | First stage | 🏟️ | Deportivo Cali 🇨
+ 🇴
+DESCRIPTION:Inicio: 01:30 (Europe/Madrid) · Copa Sudamericana\nEstadio: Es
+ tadio Luis Alfonso Giagni\, Villa Elisa
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20200226-river-plate-deportivo-cali@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20200226T003000Z
+DTEND:20200226T021500Z
+SUMMARY:River Plate 1-3 Deportivo Cali
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Luis Alfonso Giagni\, Villa Elisa
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20200305-ldu-quito-river-plate-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20200305
+DTEND;VALUE=DATE:20200306
+SUMMARY:RIVER | Libertadores | Grupo D | ✈️ | LDU Quito 🇪🇨
+DESCRIPTION:Inicio: 01:30 (Europe/Madrid) · Copa Libertadores\nEstadio: Es
+ tadio Rodrigo Paz Delgado\, Quito
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20200305-ldu-quito-river-plate@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20200305T003000Z
+DTEND:20200305T021500Z
+SUMMARY:LDU Quito 3-0 River Plate
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Rodrigo Paz Delgado\, Quito
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20200311-river-plate-binacional-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20200311
+DTEND;VALUE=DATE:20200312
+SUMMARY:RIVER | Libertadores | Grupo D | 🏟️ | Binacional
+DESCRIPTION:Inicio: 23:15 (Europe/Madrid) · Copa Libertadores\nEstadio: Es
+ tadio Monumental Antonio Vespucio Liberti\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20200311-river-plate-binacional@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20200311T221500Z
+DTEND:20200312T000000Z
+SUMMARY:River Plate 8-0 Binacional
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Monumental Antonio Vespucio Liberti\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20200918-sao-paulo-river-plate@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20200917T220000Z
+DTEND:20200917T234500Z
+SUMMARY:São Paulo 2-2 River Plate
+DESCRIPTION:Copa Libertadores
+LOCATION:Estádio do Morumbi\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20200918-sao-paulo-river-plate-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20200918
+DTEND;VALUE=DATE:20200919
+SUMMARY:RIVER | Libertadores | Grupo D | ✈️ | São Paulo
+DESCRIPTION:Inicio: 00:00 (Europe/Madrid) · Copa Libertadores\nEstadio: Es
+ tádio do Morumbi\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20200923-binacional-river-plate-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20200923
+DTEND;VALUE=DATE:20200924
+SUMMARY:RIVER | Libertadores | Grupo D | ✈️ | Binacional
+DESCRIPTION:Inicio: 02:30 (Europe/Madrid) · Copa Libertadores\nEstadio: Es
+ tadio Nacional\, Lima
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20200923-binacional-river-plate@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20200923T003000Z
+DTEND:20200923T021500Z
+SUMMARY:Binacional 0-6 River Plate
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Nacional\, Lima
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20201001-river-plate-sao-paulo-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20201001
+DTEND;VALUE=DATE:20201002
+SUMMARY:RIVER | Libertadores | Grupo D | 🏟️ | São Paulo
+DESCRIPTION:Inicio: 02:30 (Europe/Madrid) · Copa Libertadores\nEstadio: Es
+ tadio Libertadores de América\, Avellaneda
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20201001-river-plate-sao-paulo@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20201001T003000Z
+DTEND:20201001T021500Z
+SUMMARY:River Plate 2-1 São Paulo
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Libertadores de América\, Avellaneda
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20201021-river-plate-ldu-quito-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20201021
+DTEND;VALUE=DATE:20201022
+SUMMARY:RIVER | Libertadores | Grupo D | 🏟️ | LDU Quito 🇪🇨
+DESCRIPTION:Inicio: 02:30 (Europe/Madrid) · Copa Libertadores\nEstadio: Es
+ tadio Libertadores de América\, Avellaneda
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20201021-river-plate-ldu-quito@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20201021T003000Z
+DTEND:20201021T021500Z
+SUMMARY:River Plate 3-0 LDU Quito
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Libertadores de América\, Avellaneda
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20201028-atletico-nacional-river-plate-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20201028
+DTEND;VALUE=DATE:20201029
+SUMMARY:RIVER | Sudamericana | Second stage | ✈️ | Atlético Nacional
+DESCRIPTION:Inicio: 23:15 (Europe/Madrid) · Copa Sudamericana\nEstadio: Es
+ tadio Atanasio Girardot\, Medellín
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20201028-atletico-nacional-river-plate@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20201028T221500Z
+DTEND:20201029T000000Z
+SUMMARY:Atlético Nacional 1-1 River Plate
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Atanasio Girardot\, Medellín
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20201104-river-plate-atletico-nacional-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20201104
+DTEND;VALUE=DATE:20201105
+SUMMARY:RIVER | Sudamericana | Second stage | 🏟️ | Atlético Nacional
+DESCRIPTION:Inicio: 23:15 (Europe/Madrid) · Copa Sudamericana\nEstadio: Pa
+ rque Alfredo Víctor Viera\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20201104-river-plate-atletico-nacional@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20201104T221500Z
+DTEND:20201105T000000Z
+SUMMARY:River Plate 3-1 Atlético Nacional
+DESCRIPTION:Copa Sudamericana
+LOCATION:Parque Alfredo Víctor Viera\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20201124-athletico-paranaense-river-plate-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20201124
+DTEND;VALUE=DATE:20201125
+SUMMARY:RIVER | Libertadores | Oitavos de final | ✈️ | Athletico Parana
+ ense
+DESCRIPTION:Inicio: 23:15 (Europe/Madrid) · Copa Libertadores\nEstadio: Ar
+ ena da Baixada\, Curitiba
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20201124-athletico-paranaense-river-plate@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20201124T221500Z
+DTEND:20201125T000000Z
+SUMMARY:Athletico Paranaense 1-1 River Plate
+DESCRIPTION:Copa Libertadores
+LOCATION:Arena da Baixada\, Curitiba
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20201126-river-plate-universidad-catolica-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20201126
+DTEND;VALUE=DATE:20201127
+SUMMARY:RIVER | Sudamericana | Oitavos de final | 🏟️ | Universidad Cat
+ ólica
+DESCRIPTION:Inicio: 23:15 (Europe/Madrid) · Copa Sudamericana\nEstadio: Pa
+ rque Alfredo Víctor Viera\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20201126-river-plate-universidad-catolica@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20201126T221500Z
+DTEND:20201127T000000Z
+SUMMARY:River Plate 1-2 Universidad Católica
+DESCRIPTION:Copa Sudamericana
+LOCATION:Parque Alfredo Víctor Viera\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20201201-river-plate-athletico-paranaense-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20201201
+DTEND;VALUE=DATE:20201202
+SUMMARY:RIVER | Libertadores | Oitavos de final | 🏟️ | Athletico Paran
+ aense
+DESCRIPTION:Inicio: 23:15 (Europe/Madrid) · Copa Libertadores\nEstadio: Es
+ tadio Libertadores de América\, Avellaneda
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20201201-river-plate-athletico-paranaense@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20201201T221500Z
+DTEND:20201202T000000Z
+SUMMARY:River Plate 1-0 Athletico Paranaense
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Libertadores de América\, Avellaneda
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20201204-universidad-catolica-river-plate-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20201204
+DTEND;VALUE=DATE:20201205
+SUMMARY:RIVER | Sudamericana | Oitavos de final | ✈️ | Universidad Cat
+ ólica
+DESCRIPTION:Inicio: 01:30 (Europe/Madrid) · Copa Sudamericana\nEstadio: Es
+ tadio San Carlos de Apoquindo\, Santiago
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20201204-universidad-catolica-river-plate@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20201204T003000Z
+DTEND:20201204T021500Z
+SUMMARY:Universidad Católica 0-1 River Plate
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio San Carlos de Apoquindo\, Santiago
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20201211-river-plate-nacional-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20201211
+DTEND;VALUE=DATE:20201212
+SUMMARY:RIVER | Libertadores | Cuartos de final | 🏟️ | Nacional 🇺
+ 🇾
+DESCRIPTION:Inicio: 01:30 (Europe/Madrid) · Copa Libertadores\nEstadio: Es
+ tadio Libertadores de América\, Avellaneda
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20201211-river-plate-nacional@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20201211T003000Z
+DTEND:20201211T021500Z
+SUMMARY:River Plate 2-0 Nacional
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Libertadores de América\, Avellaneda
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20201218-nacional-river-plate-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20201218
+DTEND;VALUE=DATE:20201219
+SUMMARY:RIVER | Libertadores | Cuartos de final | ✈️ | Nacional 🇺
+ 🇾
+DESCRIPTION:Inicio: 01:30 (Europe/Madrid) · Copa Libertadores\nEstadio: Es
+ tadio Gran Parque Central\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20201218-nacional-river-plate@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20201218T003000Z
+DTEND:20201218T021500Z
+SUMMARY:Nacional 2-6 River Plate
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Gran Parque Central\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20210106-river-plate-palmeiras-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20210106
+DTEND;VALUE=DATE:20210107
+SUMMARY:RIVER | Libertadores | Semifinais | 🏟️ | Palmeiras 🇧🇷
+DESCRIPTION:Inicio: 01:30 (Europe/Madrid) · Copa Libertadores\nEstadio: Es
+ tadio Libertadores de América\, Avellaneda
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20210106-river-plate-palmeiras@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20210106T003000Z
+DTEND:20210106T021500Z
+SUMMARY:River Plate 0-3 Palmeiras
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Libertadores de América\, Avellaneda
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20210113-palmeiras-river-plate-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20210113
+DTEND;VALUE=DATE:20210114
+SUMMARY:RIVER | Libertadores | Semifinais | ✈️ | Palmeiras 🇧🇷
+DESCRIPTION:Inicio: 01:30 (Europe/Madrid) · Copa Libertadores\nEstadio: Al
+ lianz Parque\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20210113-palmeiras-river-plate@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20210113T003000Z
+DTEND:20210113T021500Z
+SUMMARY:Palmeiras 0-2 River Plate
+DESCRIPTION:Copa Libertadores
+LOCATION:Allianz Parque\, São Paulo
 END:VEVENT
 BEGIN:VEVENT
 UID:copaargentina-20210211-river-plate-defensores-p-dia@sportcal
@@ -728,6 +3073,24 @@ DESCRIPTION:Copa Argentina
 LOCATION:Florencio Sola\, Banfield\, Pcia. de Buenos Aires
 END:VEVENT
 BEGIN:VEVENT
+UID:sudamericana-20210318-guairena-river-plate-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20210318
+DTEND;VALUE=DATE:20210319
+SUMMARY:RIVER | Sudamericana | First stage | ✈️ | Guaireña
+DESCRIPTION:Inicio: 23:15 (Europe/Madrid) · Copa Sudamericana\nEstadio: Es
+ tadio Defensores del Chaco\, Asunción
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20210318-guairena-river-plate@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20210318T221500Z
+DTEND:20210319T000000Z
+SUMMARY:Guaireña 1-2 River Plate
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Defensores del Chaco\, Asunción
+END:VEVENT
+BEGIN:VEVENT
 UID:copaargentina-20210408-atletico-tucuman-river-plate@sportcal
 DTSTAMP:20261217T075950Z
 DTSTART:20210407T233000Z
@@ -745,6 +3108,278 @@ SUMMARY:RIVER | Copa Argentina | Dezaseisavos de final | ✈️ | Atlético
   Tucumán 🇦🇷
 DESCRIPTION:Inicio: 01:30 (Europe/Madrid) · Copa Argentina\nEstadio: Ciuda
  d de La Plata\, La Plata\, Pcia. de Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20210409-river-plate-guairena@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20210408T221500Z
+DTEND:20210409T000000Z
+SUMMARY:River Plate 4-2 Guaireña
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Defensores del Chaco\, Asunción
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20210409-river-plate-guairena-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20210409
+DTEND;VALUE=DATE:20210410
+SUMMARY:RIVER | Sudamericana | First stage | 🏟️ | Guaireña
+DESCRIPTION:Inicio: 00:15 (Europe/Madrid) · Copa Sudamericana\nEstadio: Es
+ tadio Defensores del Chaco\, Asunción
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20210423-fluminense-river-plate@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20210422T220000Z
+DTEND:20210422T234500Z
+SUMMARY:Fluminense 1-1 River Plate
+DESCRIPTION:Copa Libertadores
+LOCATION:Estádio do Maracanã\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20210423-fluminense-river-plate-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20210423
+DTEND;VALUE=DATE:20210424
+SUMMARY:RIVER | Libertadores | Grupo D | ✈️ | Fluminense
+DESCRIPTION:Inicio: 00:00 (Europe/Madrid) · Copa Libertadores\nEstadio: Es
+ tádio do Maracanã\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20210423-river-plate-corinthians-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20210423
+DTEND;VALUE=DATE:20210424
+SUMMARY:RIVER | Sudamericana | Grupo E | 🏟️ | Corinthians 🇧🇷
+DESCRIPTION:Inicio: 02:30 (Europe/Madrid) · Copa Sudamericana\nEstadio: Es
+ tadio Defensores del Chaco\, Asunción
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20210423-river-plate-corinthians@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20210423T003000Z
+DTEND:20210423T021500Z
+SUMMARY:River Plate 0-0 Corinthians
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Defensores del Chaco\, Asunción
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20210429-river-plate-junior-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20210429
+DTEND;VALUE=DATE:20210430
+SUMMARY:RIVER | Libertadores | Grupo D | 🏟️ | Junior
+DESCRIPTION:Inicio: 02:00 (Europe/Madrid) · Copa Libertadores\nEstadio: Es
+ tadio Monumental Antonio Vespucio Liberti\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20210429-river-plate-junior@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20210429T000000Z
+DTEND:20210429T014500Z
+SUMMARY:River Plate 2-1 Junior
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Monumental Antonio Vespucio Liberti\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20210430-sport-huancayo-river-plate@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20210429T221500Z
+DTEND:20210430T000000Z
+SUMMARY:Sport Huancayo 1-2 River Plate
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Nacional\, Lima
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20210430-sport-huancayo-river-plate-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20210430
+DTEND;VALUE=DATE:20210501
+SUMMARY:RIVER | Sudamericana | Grupo E | ✈️ | Sport Huancayo
+DESCRIPTION:Inicio: 00:15 (Europe/Madrid) · Copa Sudamericana\nEstadio: Es
+ tadio Nacional\, Lima
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20210507-santa-fe-river-plate-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20210507
+DTEND;VALUE=DATE:20210508
+SUMMARY:RIVER | Libertadores | Grupo D | ✈️ | Santa Fe 🇨🇴
+DESCRIPTION:Inicio: 02:00 (Europe/Madrid) · Copa Libertadores\nEstadio: Es
+ tadio General Pablo Rojas\, Asunción (Paraguay)
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20210507-penarol-river-plate-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20210507
+DTEND;VALUE=DATE:20210508
+SUMMARY:RIVER | Sudamericana | Grupo E | ✈️ | Peñarol
+DESCRIPTION:Inicio: 02:30 (Europe/Madrid) · Copa Sudamericana\nEstadio: Es
+ tadio Campeón del Siglo\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20210507-santa-fe-river-plate@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20210507T000000Z
+DTEND:20210507T014500Z
+SUMMARY:Santa Fe 0-0 River Plate
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio General Pablo Rojas\, Asunción (Paraguay)
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20210507-penarol-river-plate@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20210507T003000Z
+DTEND:20210507T021500Z
+SUMMARY:Peñarol 3-0 River Plate
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Campeón del Siglo\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20210513-junior-river-plate-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20210513
+DTEND;VALUE=DATE:20210514
+SUMMARY:RIVER | Libertadores | Grupo D | ✈️ | Junior
+DESCRIPTION:Inicio: 02:00 (Europe/Madrid) · Copa Libertadores\nEstadio: Es
+ tadio Romelio Martínez\, Barranquilla
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20210513-junior-river-plate@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20210513T000000Z
+DTEND:20210513T014500Z
+SUMMARY:Junior 1-1 River Plate
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Romelio Martínez\, Barranquilla
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20210514-river-plate-sport-huancayo-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20210514
+DTEND;VALUE=DATE:20210515
+SUMMARY:RIVER | Sudamericana | Grupo E | 🏟️ | Sport Huancayo
+DESCRIPTION:Inicio: 02:30 (Europe/Madrid) · Copa Sudamericana\nEstadio: Es
+ tadio Defensores del Chaco\, Asunción
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20210514-river-plate-sport-huancayo@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20210514T003000Z
+DTEND:20210514T021500Z
+SUMMARY:River Plate 2-1 Sport Huancayo
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Defensores del Chaco\, Asunción
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20210519-river-plate-penarol@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20210518T221500Z
+DTEND:20210519T000000Z
+SUMMARY:River Plate 2-1 Peñarol
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Defensores del Chaco\, Asunción
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20210519-river-plate-penarol-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20210519
+DTEND;VALUE=DATE:20210520
+SUMMARY:RIVER | Sudamericana | Grupo E | 🏟️ | Peñarol
+DESCRIPTION:Inicio: 00:15 (Europe/Madrid) · Copa Sudamericana\nEstadio: Es
+ tadio Defensores del Chaco\, Asunción
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20210520-river-plate-santa-fe-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20210520
+DTEND;VALUE=DATE:20210521
+SUMMARY:RIVER | Libertadores | Grupo D | 🏟️ | Santa Fe 🇨🇴
+DESCRIPTION:Inicio: 02:00 (Europe/Madrid) · Copa Libertadores\nEstadio: Es
+ tadio Monumental Antonio Vespucio Liberti\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20210520-river-plate-santa-fe@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20210520T000000Z
+DTEND:20210520T014500Z
+SUMMARY:River Plate 2-1 Santa Fe
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Monumental Antonio Vespucio Liberti\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20210526-river-plate-fluminense@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20210525T221500Z
+DTEND:20210526T000000Z
+SUMMARY:River Plate 1-3 Fluminense
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Monumental Antonio Vespucio Liberti\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20210526-river-plate-fluminense-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20210526
+DTEND;VALUE=DATE:20210527
+SUMMARY:RIVER | Libertadores | Grupo D | 🏟️ | Fluminense
+DESCRIPTION:Inicio: 00:15 (Europe/Madrid) · Copa Libertadores\nEstadio: Es
+ tadio Monumental Antonio Vespucio Liberti\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20210527-corinthians-river-plate-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20210527
+DTEND;VALUE=DATE:20210528
+SUMMARY:RIVER | Sudamericana | Grupo E | ✈️ | Corinthians 🇧🇷
+DESCRIPTION:Inicio: 02:30 (Europe/Madrid) · Copa Sudamericana\nEstadio: Ar
+ ena Corinthians\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20210527-corinthians-river-plate@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20210527T003000Z
+DTEND:20210527T021500Z
+SUMMARY:Corinthians 4-0 River Plate
+DESCRIPTION:Copa Sudamericana
+LOCATION:Arena Corinthians\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20210715-river-plate-argentinos-juniors-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20210715
+DTEND;VALUE=DATE:20210716
+SUMMARY:RIVER | Libertadores | Oitavos de final | 🏟️ | Argentinos Juni
+ ors
+DESCRIPTION:Inicio: 02:30 (Europe/Madrid) · Copa Libertadores\nEstadio: Es
+ tadio Monumental Antonio Vespucio Liberti\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20210715-river-plate-argentinos-juniors@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20210715T003000Z
+DTEND:20210715T021500Z
+SUMMARY:River Plate 1-1 Argentinos Juniors
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Monumental Antonio Vespucio Liberti\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20210722-argentinos-juniors-river-plate-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20210722
+DTEND;VALUE=DATE:20210723
+SUMMARY:RIVER | Libertadores | Oitavos de final | ✈️ | Argentinos Junio
+ rs
+DESCRIPTION:Inicio: 02:30 (Europe/Madrid) · Copa Libertadores\nEstadio: Es
+ tadio Diego Armando Maradona\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20210722-argentinos-juniors-river-plate@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20210722T003000Z
+DTEND:20210722T021500Z
+SUMMARY:Argentinos Juniors 0-2 River Plate
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Diego Armando Maradona\, Buenos Aires
 END:VEVENT
 BEGIN:VEVENT
 UID:copaargentina-20210805-boca-juniors-river-plate@sportcal
@@ -766,6 +3401,62 @@ DESCRIPTION:Inicio: 00:00 (Europe/Madrid) · Copa Argentina\nEstadio: Ciuda
  d de La Plata\, La Plata\, Pcia. de Buenos Aires
 END:VEVENT
 BEGIN:VEVENT
+UID:libertadores-20210812-river-plate-atletico-mineiro-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20210812
+DTEND;VALUE=DATE:20210813
+SUMMARY:RIVER | Libertadores | Cuartos de final | 🏟️ | Atlético Minei
+ ro
+DESCRIPTION:Inicio: 02:30 (Europe/Madrid) · Copa Libertadores\nEstadio: Es
+ tadio Monumental Antonio Vespucio Liberti\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20210812-river-plate-atletico-mineiro@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20210812T003000Z
+DTEND:20210812T021500Z
+SUMMARY:River Plate 0-1 Atlético Mineiro
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Monumental Antonio Vespucio Liberti\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20210819-atletico-mineiro-river-plate-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20210819
+DTEND;VALUE=DATE:20210820
+SUMMARY:RIVER | Libertadores | Cuartos de final | ✈️ | Atlético Mineir
+ o
+DESCRIPTION:Inicio: 02:30 (Europe/Madrid) · Copa Libertadores\nEstadio: Es
+ tádio Mineirão\, Belo Horizonte
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20210819-atletico-mineiro-river-plate@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20210819T003000Z
+DTEND:20210819T021500Z
+SUMMARY:Atlético Mineiro 3-0 River Plate
+DESCRIPTION:Copa Libertadores
+LOCATION:Estádio Mineirão\, Belo Horizonte
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20220309-liverpool-river-plate-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20220309
+DTEND;VALUE=DATE:20220310
+SUMMARY:RIVER | Sudamericana | First stage | ✈️ | Liverpool 🇬🇧
+DESCRIPTION:Inicio: 23:15 (Europe/Madrid) · Copa Sudamericana\nEstadio: Es
+ tadio Centenario\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20220309-liverpool-river-plate@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20220309T221500Z
+DTEND:20220310T000000Z
+SUMMARY:Liverpool 0-1 River Plate
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Centenario\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
 UID:copaargentina-20220310-river-plate-laferrere-dia@sportcal
 DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20220310
@@ -783,6 +3474,277 @@ DTEND:20220310T015500Z
 SUMMARY:River Plate 5-0 Laferrere
 DESCRIPTION:Copa Argentina
 LOCATION:Padre Ernesto Martearena\, Salta\, Pcia. de Salta
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20220316-river-plate-liverpool-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20220316
+DTEND;VALUE=DATE:20220317
+SUMMARY:RIVER | Sudamericana | First stage | 🏟️ | Liverpool 🇬🇧
+DESCRIPTION:Inicio: 23:15 (Europe/Madrid) · Copa Sudamericana\nEstadio: Es
+ tadio Centenario\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20220316-river-plate-liverpool@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20220316T221500Z
+DTEND:20220317T000000Z
+SUMMARY:River Plate 2-0 Liverpool
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Centenario\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20220407-alianza-lima-river-plate-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20220407
+DTEND;VALUE=DATE:20220408
+SUMMARY:RIVER | Libertadores | Grupo F | ✈️ | Alianza Lima
+DESCRIPTION:Inicio: 02:00 (Europe/Madrid) · Copa Libertadores\nEstadio: Es
+ tadio Nacional\, Lima
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20220407-alianza-lima-river-plate@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20220407T000000Z
+DTEND:20220407T014500Z
+SUMMARY:Alianza Lima 0-1 River Plate
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Nacional\, Lima
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20220408-river-plate-racing@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20220407T221500Z
+DTEND:20220408T000000Z
+SUMMARY:River Plate 0-1 Racing
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Centenario\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20220408-river-plate-racing-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20220408
+DTEND;VALUE=DATE:20220409
+SUMMARY:RIVER | Sudamericana | Grupo B | 🏟️ | Racing
+DESCRIPTION:Inicio: 00:15 (Europe/Madrid) · Copa Sudamericana\nEstadio: Es
+ tadio Centenario\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20220414-melgar-river-plate@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20220413T221500Z
+DTEND:20220414T000000Z
+SUMMARY:Melgar 2-0 River Plate
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Monumental de la UNSA\, Arequipa
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20220414-river-plate-fortaleza-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20220414
+DTEND;VALUE=DATE:20220415
+SUMMARY:RIVER | Libertadores | Grupo F | 🏟️ | Fortaleza
+DESCRIPTION:Inicio: 02:00 (Europe/Madrid) · Copa Libertadores\nEstadio: Es
+ tadio Monumental Antonio Vespucio Liberti\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20220414-melgar-river-plate-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20220414
+DTEND;VALUE=DATE:20220415
+SUMMARY:RIVER | Sudamericana | Grupo B | ✈️ | Melgar
+DESCRIPTION:Inicio: 00:15 (Europe/Madrid) · Copa Sudamericana\nEstadio: Es
+ tadio Monumental de la UNSA\, Arequipa
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20220414-river-plate-fortaleza@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20220414T000000Z
+DTEND:20220414T014500Z
+SUMMARY:River Plate 2-0 Fortaleza
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Monumental Antonio Vespucio Liberti\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20220428-cuiaba-river-plate@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20220427T221500Z
+DTEND:20220428T000000Z
+SUMMARY:Cuiabá 1-2 River Plate
+DESCRIPTION:Copa Sudamericana
+LOCATION:Arena Pantanal\, Cuiabá
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20220428-colo-colo-river-plate-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20220428
+DTEND;VALUE=DATE:20220429
+SUMMARY:RIVER | Libertadores | Grupo F | ✈️ | Colo-Colo 🇨🇱
+DESCRIPTION:Inicio: 02:00 (Europe/Madrid) · Copa Libertadores\nEstadio: Es
+ tadio Monumental David Arellano\, Santiago
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20220428-cuiaba-river-plate-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20220428
+DTEND;VALUE=DATE:20220429
+SUMMARY:RIVER | Sudamericana | Grupo B | ✈️ | Cuiabá
+DESCRIPTION:Inicio: 00:15 (Europe/Madrid) · Copa Sudamericana\nEstadio: Ar
+ ena Pantanal\, Cuiabá
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20220428-colo-colo-river-plate@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20220428T000000Z
+DTEND:20220428T014500Z
+SUMMARY:Colo-Colo 1-2 River Plate
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Monumental David Arellano\, Santiago
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20220504-river-plate-melgar@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20220503T221500Z
+DTEND:20220504T000000Z
+SUMMARY:River Plate 1-2 Melgar
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Centenario\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20220504-river-plate-melgar-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20220504
+DTEND;VALUE=DATE:20220505
+SUMMARY:RIVER | Sudamericana | Grupo B | 🏟️ | Melgar
+DESCRIPTION:Inicio: 00:15 (Europe/Madrid) · Copa Sudamericana\nEstadio: Es
+ tadio Centenario\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20220506-fortaleza-river-plate@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20220505T220000Z
+DTEND:20220505T234500Z
+SUMMARY:Fortaleza 1-1 River Plate
+DESCRIPTION:Copa Libertadores
+LOCATION:Castelão\, Fortaleza
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20220506-fortaleza-river-plate-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20220506
+DTEND;VALUE=DATE:20220507
+SUMMARY:RIVER | Libertadores | Grupo F | ✈️ | Fortaleza
+DESCRIPTION:Inicio: 00:00 (Europe/Madrid) · Copa Libertadores\nEstadio: Ca
+ stelão\, Fortaleza
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20220519-river-plate-cuiaba@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20220518T221500Z
+DTEND:20220519T000000Z
+SUMMARY:River Plate 1-2 Cuiabá
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Centenario\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20220519-river-plate-cuiaba-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20220519
+DTEND;VALUE=DATE:20220520
+SUMMARY:RIVER | Sudamericana | Grupo B | 🏟️ | Cuiabá
+DESCRIPTION:Inicio: 00:15 (Europe/Madrid) · Copa Sudamericana\nEstadio: Es
+ tadio Centenario\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20220520-river-plate-colo-colo-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20220520
+DTEND;VALUE=DATE:20220521
+SUMMARY:RIVER | Libertadores | Grupo F | 🏟️ | Colo-Colo 🇨🇱
+DESCRIPTION:Inicio: 02:00 (Europe/Madrid) · Copa Libertadores\nEstadio: Es
+ tadio Monumental Antonio Vespucio Liberti\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20220520-river-plate-colo-colo@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20220520T000000Z
+DTEND:20220520T014500Z
+SUMMARY:River Plate 4-0 Colo-Colo
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Monumental Antonio Vespucio Liberti\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20220526-river-plate-alianza-lima@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20220525T220000Z
+DTEND:20220525T234500Z
+SUMMARY:River Plate 8-1 Alianza Lima
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Monumental Antonio Vespucio Liberti\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20220526-river-plate-alianza-lima-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20220526
+DTEND;VALUE=DATE:20220527
+SUMMARY:RIVER | Libertadores | Grupo F | 🏟️ | Alianza Lima
+DESCRIPTION:Inicio: 00:00 (Europe/Madrid) · Copa Libertadores\nEstadio: Es
+ tadio Monumental Antonio Vespucio Liberti\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20220527-racing-river-plate@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20220526T221500Z
+DTEND:20220527T000000Z
+SUMMARY:Racing 0-1 River Plate
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Presidente Juan Domingo Perón\, Avellaneda
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20220527-racing-river-plate-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20220527
+DTEND;VALUE=DATE:20220528
+SUMMARY:RIVER | Sudamericana | Grupo B | ✈️ | Racing
+DESCRIPTION:Inicio: 00:15 (Europe/Madrid) · Copa Sudamericana\nEstadio: Es
+ tadio Presidente Juan Domingo Perón\, Avellaneda
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20220630-velez-sarsfield-river-plate-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20220630
+DTEND;VALUE=DATE:20220701
+SUMMARY:RIVER | Libertadores | Oitavos de final | ✈️ | Vélez Sarsfield
+DESCRIPTION:Inicio: 02:30 (Europe/Madrid) · Copa Libertadores\nEstadio: Es
+ tadio José Amalfitani\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20220630-velez-sarsfield-river-plate@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20220630T003000Z
+DTEND:20220630T021500Z
+SUMMARY:Vélez Sarsfield 1-0 River Plate
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio José Amalfitani\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20220707-river-plate-velez-sarsfield-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20220707
+DTEND;VALUE=DATE:20220708
+SUMMARY:RIVER | Libertadores | Oitavos de final | 🏟️ | Vélez Sarsfiel
+ d
+DESCRIPTION:Inicio: 02:30 (Europe/Madrid) · Copa Libertadores\nEstadio: Es
+ tadio Monumental Antonio Vespucio Liberti\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20220707-river-plate-velez-sarsfield@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20220707T003000Z
+DTEND:20220707T021500Z
+SUMMARY:River Plate 0-0 Vélez Sarsfield
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Monumental Antonio Vespucio Liberti\, Buenos Aires
 END:VEVENT
 BEGIN:VEVENT
 UID:copaargentina-20220714-barracas-central-river-plate-dia@sportcal
@@ -842,6 +3804,24 @@ DESCRIPTION:Inicio: 00:00 (Europe/Madrid) · Copa Argentina\nEstadio: Carlo
  s Augusto Mercado Luna\, La Rioja\, Pcia. de La Rioja
 END:VEVENT
 BEGIN:VEVENT
+UID:sudamericana-20230308-river-plate-penarol-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20230308
+DTEND;VALUE=DATE:20230309
+SUMMARY:RIVER | Sudamericana | First stage | 🏟️ | Peñarol
+DESCRIPTION:Inicio: 01:00 (Europe/Madrid) · Copa Sudamericana\nEstadio: Es
+ tadio Domingo Burgueño\, Maldonado
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20230308-river-plate-penarol@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20230308T000000Z
+DTEND:20230308T014500Z
+SUMMARY:River Plate 0-4 Peñarol
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Domingo Burgueño\, Maldonado
+END:VEVENT
+BEGIN:VEVENT
 UID:copaargentina-20230309-river-plate-racing-c-dia@sportcal
 DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20230309
@@ -860,6 +3840,114 @@ SUMMARY:River Plate 3-0 Racing (C)
 DESCRIPTION:Copa Argentina
 LOCATION:Único Madre de Ciudades\, Santiago del Estero\, Pcia. de Santiago
   del Estero
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20230405-the-strongest-river-plate@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20230404T220000Z
+DTEND:20230404T234500Z
+SUMMARY:The Strongest 3-1 River Plate
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Hernando Siles\, La Paz
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20230405-the-strongest-river-plate-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20230405
+DTEND;VALUE=DATE:20230406
+SUMMARY:RIVER | Libertadores | Grupo D | ✈️ | The Strongest
+DESCRIPTION:Inicio: 00:00 (Europe/Madrid) · Copa Libertadores\nEstadio: Es
+ tadio Hernando Siles\, La Paz
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20230420-river-plate-sporting-cristal-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20230420
+DTEND;VALUE=DATE:20230421
+SUMMARY:RIVER | Libertadores | Grupo D | 🏟️ | Sporting Cristal
+DESCRIPTION:Inicio: 02:00 (Europe/Madrid) · Copa Libertadores\nEstadio: Es
+ tadio Monumental\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20230420-river-plate-sporting-cristal@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20230420T000000Z
+DTEND:20230420T014500Z
+SUMMARY:River Plate 4-2 Sporting Cristal
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Monumental\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20230503-fluminense-river-plate-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20230503
+DTEND;VALUE=DATE:20230504
+SUMMARY:RIVER | Libertadores | Grupo D | ✈️ | Fluminense
+DESCRIPTION:Inicio: 02:00 (Europe/Madrid) · Copa Libertadores\nEstadio: Es
+ tádio do Maracanã\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20230503-fluminense-river-plate@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20230503T000000Z
+DTEND:20230503T014500Z
+SUMMARY:Fluminense 5-1 River Plate
+DESCRIPTION:Copa Libertadores
+LOCATION:Estádio do Maracanã\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20230526-sporting-cristal-river-plate-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20230526
+DTEND;VALUE=DATE:20230527
+SUMMARY:RIVER | Libertadores | Grupo D | ✈️ | Sporting Cristal
+DESCRIPTION:Inicio: 02:00 (Europe/Madrid) · Copa Libertadores\nEstadio: Es
+ tadio Nacional\, Lima
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20230526-sporting-cristal-river-plate@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20230526T000000Z
+DTEND:20230526T014500Z
+SUMMARY:Sporting Cristal 1-1 River Plate
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Nacional\, Lima
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20230608-river-plate-fluminense-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20230608
+DTEND;VALUE=DATE:20230609
+SUMMARY:RIVER | Libertadores | Grupo D | 🏟️ | Fluminense
+DESCRIPTION:Inicio: 02:30 (Europe/Madrid) · Copa Libertadores\nEstadio: Es
+ tadio Monumental\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20230608-river-plate-fluminense@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20230608T003000Z
+DTEND:20230608T021500Z
+SUMMARY:River Plate 2-0 Fluminense
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Monumental\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20230628-river-plate-the-strongest-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20230628
+DTEND;VALUE=DATE:20230629
+SUMMARY:RIVER | Libertadores | Grupo D | 🏟️ | The Strongest
+DESCRIPTION:Inicio: 02:00 (Europe/Madrid) · Copa Libertadores\nEstadio: Es
+ tadio Monumental\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20230628-river-plate-the-strongest@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20230628T000000Z
+DTEND:20230628T014500Z
+SUMMARY:River Plate 2-0 The Strongest
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Monumental\, Buenos Aires
 END:VEVENT
 BEGIN:VEVENT
 UID:copaargentina-20230721-river-plate-talleres-c-dia@sportcal
@@ -881,6 +3969,42 @@ DESCRIPTION:Copa Argentina
 LOCATION:Malvinas Argentinas\, Mendoza\, Pcia. de Mendoza
 END:VEVENT
 BEGIN:VEVENT
+UID:libertadores-20230802-river-plate-internacional-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20230802
+DTEND;VALUE=DATE:20230803
+SUMMARY:RIVER | Libertadores | Oitavos de final | 🏟️ | Internacional
+DESCRIPTION:Inicio: 02:00 (Europe/Madrid) · Copa Libertadores\nEstadio: Es
+ tadio Monumental\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20230802-river-plate-internacional@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20230802T000000Z
+DTEND:20230802T014500Z
+SUMMARY:River Plate 2-1 Internacional
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Monumental\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20230809-internacional-river-plate-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20230809
+DTEND;VALUE=DATE:20230810
+SUMMARY:RIVER | Libertadores | Oitavos de final | ✈️ | Internacional
+DESCRIPTION:Inicio: 02:00 (Europe/Madrid) · Copa Libertadores\nEstadio: Es
+ tádio Beira-Rio\, Porto Alegre
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20230809-internacional-river-plate@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20230809T000000Z
+DTEND:20230809T014500Z
+SUMMARY:Internacional 2-1 River Plate
+DESCRIPTION:Copa Libertadores
+LOCATION:Estádio Beira-Rio\, Porto Alegre
+END:VEVENT
+BEGIN:VEVENT
 UID:copaargentina-20240208-river-plate-excursionistas-dia@sportcal
 DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20240208
@@ -898,6 +4022,96 @@ DTEND:20240208T023000Z
 SUMMARY:River Plate 3-0 Excursionistas
 DESCRIPTION:Copa Argentina
 LOCATION:Brigadier General Estanislao López\, Santa Fe\, Pcia. de Santa Fe
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20240403-deportivo-tachira-river-plate-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20240403
+DTEND;VALUE=DATE:20240404
+SUMMARY:RIVER | Libertadores | Grupo H | ✈️ | Deportivo Táchira
+DESCRIPTION:Inicio: 02:00 (Europe/Madrid) · Copa Libertadores\nEstadio: Es
+ tadio Polideportivo de Pueblo Nuevo\, San Cristóbal
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20240403-deportivo-tachira-river-plate@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20240403T000000Z
+DTEND:20240403T014500Z
+SUMMARY:Deportivo Táchira 0-2 River Plate
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Polideportivo de Pueblo Nuevo\, San Cristóbal
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20240412-river-plate-nacional-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20240412
+DTEND;VALUE=DATE:20240413
+SUMMARY:RIVER | Libertadores | Grupo H | 🏟️ | Nacional 🇺🇾
+DESCRIPTION:Inicio: 02:00 (Europe/Madrid) · Copa Libertadores\nEstadio: Es
+ tadio Monumental\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20240412-river-plate-nacional@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20240412T000000Z
+DTEND:20240412T014500Z
+SUMMARY:River Plate 2-0 Nacional
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Monumental\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20240425-libertad-river-plate-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20240425
+DTEND;VALUE=DATE:20240426
+SUMMARY:RIVER | Libertadores | Grupo H | ✈️ | Libertad 🇵🇾
+DESCRIPTION:Inicio: 02:30 (Europe/Madrid) · Copa Libertadores\nEstadio: Es
+ tadio Defensores del Chaco\, Asunción
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20240425-libertad-river-plate@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20240425T003000Z
+DTEND:20240425T021500Z
+SUMMARY:Libertad 1-2 River Plate
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Defensores del Chaco\, Asunción
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20240508-nacional-river-plate-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20240508
+DTEND;VALUE=DATE:20240509
+SUMMARY:RIVER | Libertadores | Grupo H | ✈️ | Nacional 🇺🇾
+DESCRIPTION:Inicio: 02:00 (Europe/Madrid) · Copa Libertadores\nEstadio: Es
+ tadio Gran Parque Central\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20240508-nacional-river-plate@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20240508T000000Z
+DTEND:20240508T014500Z
+SUMMARY:Nacional 2-2 River Plate
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Gran Parque Central\, Montevideo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20240515-river-plate-libertad-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20240515
+DTEND;VALUE=DATE:20240516
+SUMMARY:RIVER | Libertadores | Grupo H | 🏟️ | Libertad 🇵🇾
+DESCRIPTION:Inicio: 02:30 (Europe/Madrid) · Copa Libertadores\nEstadio: Es
+ tadio Monumental\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20240515-river-plate-libertad@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20240515T003000Z
+DTEND:20240515T021500Z
+SUMMARY:River Plate 2-0 Libertad
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Monumental\, Buenos Aires
 END:VEVENT
 BEGIN:VEVENT
 UID:copaargentina-20240522-temperley-river-plate-dia@sportcal
@@ -919,6 +4133,134 @@ DESCRIPTION:Copa Argentina\nTemperley won 5–4 on penalties.
 LOCATION:Malvinas Argentinas\, Mendoza\, Pcia. de Mendoza
 END:VEVENT
 BEGIN:VEVENT
+UID:libertadores-20240531-river-plate-deportivo-tachira-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20240531
+DTEND;VALUE=DATE:20240601
+SUMMARY:RIVER | Libertadores | Grupo H | 🏟️ | Deportivo Táchira
+DESCRIPTION:Inicio: 02:00 (Europe/Madrid) · Copa Libertadores\nEstadio: Es
+ tadio Monumental\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20240531-river-plate-deportivo-tachira@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20240531T000000Z
+DTEND:20240531T014500Z
+SUMMARY:River Plate 2-0 Deportivo Táchira
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Monumental\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20240815-talleres-river-plate-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20240815
+DTEND;VALUE=DATE:20240816
+SUMMARY:RIVER | Libertadores | Oitavos de final | ✈️ | Talleres
+DESCRIPTION:Inicio: 02:30 (Europe/Madrid) · Copa Libertadores\nEstadio: Es
+ tadio Mario Alberto Kempes\, Córdoba
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20240815-talleres-river-plate@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20240815T003000Z
+DTEND:20240815T021500Z
+SUMMARY:Talleres 0-1 River Plate
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Mario Alberto Kempes\, Córdoba
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20240822-river-plate-talleres-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20240822
+DTEND;VALUE=DATE:20240823
+SUMMARY:RIVER | Libertadores | Oitavos de final | 🏟️ | Talleres
+DESCRIPTION:Inicio: 02:30 (Europe/Madrid) · Copa Libertadores\nEstadio: Es
+ tadio Monumental\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20240822-river-plate-talleres@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20240822T003000Z
+DTEND:20240822T021500Z
+SUMMARY:River Plate 2-1 Talleres
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Monumental\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20240918-colo-colo-river-plate-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20240918
+DTEND;VALUE=DATE:20240919
+SUMMARY:RIVER | Libertadores | Cuartos de final | ✈️ | Colo-Colo 🇨
+ 🇱
+DESCRIPTION:Inicio: 02:30 (Europe/Madrid) · Copa Libertadores\nEstadio: Es
+ tadio Monumental David Arellano\, Santiago
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20240918-colo-colo-river-plate@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20240918T003000Z
+DTEND:20240918T021500Z
+SUMMARY:Colo-Colo 1-1 River Plate
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Monumental David Arellano\, Santiago
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20240925-river-plate-colo-colo-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20240925
+DTEND;VALUE=DATE:20240926
+SUMMARY:RIVER | Libertadores | Cuartos de final | 🏟️ | Colo-Colo 🇨
+ 🇱
+DESCRIPTION:Inicio: 02:30 (Europe/Madrid) · Copa Libertadores\nEstadio: Es
+ tadio Monumental\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20240925-river-plate-colo-colo@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20240925T003000Z
+DTEND:20240925T021500Z
+SUMMARY:River Plate 1-0 Colo-Colo
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Monumental\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20241023-atletico-mineiro-river-plate-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20241023
+DTEND;VALUE=DATE:20241024
+SUMMARY:RIVER | Libertadores | Semifinais | ✈️ | Atlético Mineiro
+DESCRIPTION:Inicio: 02:30 (Europe/Madrid) · Copa Libertadores\nEstadio: Ar
+ ena MRV\, Belo Horizonte
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20241023-atletico-mineiro-river-plate@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20241023T003000Z
+DTEND:20241023T021500Z
+SUMMARY:Atlético Mineiro 3-0 River Plate
+DESCRIPTION:Copa Libertadores
+LOCATION:Arena MRV\, Belo Horizonte
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20241030-river-plate-atletico-mineiro-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20241030
+DTEND;VALUE=DATE:20241031
+SUMMARY:RIVER | Libertadores | Semifinais | 🏟️ | Atlético Mineiro
+DESCRIPTION:Inicio: 01:30 (Europe/Madrid) · Copa Libertadores\nEstadio: Es
+ tadio Monumental\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20241030-river-plate-atletico-mineiro@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20241030T003000Z
+DTEND:20241030T021500Z
+SUMMARY:River Plate 0-0 Atlético Mineiro
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Monumental\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
 UID:copaargentina-20250320-river-plate-ciudad-de-bolivar-dia@sportcal
 DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20250320
@@ -937,6 +4279,116 @@ SUMMARY:River Plate 2-0 Ciudad de Bolivar
 DESCRIPTION:Copa Argentina
 LOCATION:Único Madre de Ciudades\, Santiago del Estero\, Pcia. de Santiago
   del Estero
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20250403-universitario-river-plate-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20250403
+DTEND;VALUE=DATE:20250404
+SUMMARY:RIVER | Libertadores | Grupo B | ✈️ | Universitario 🇵🇪
+DESCRIPTION:Inicio: 02:30 (Europe/Madrid) · Copa Libertadores\nEstadio: Es
+ tadio Monumental\, Lima
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20250403-universitario-river-plate@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20250403T003000Z
+DTEND:20250403T021500Z
+SUMMARY:Universitario 0-1 River Plate
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Monumental\, Lima
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20250409-river-plate-barcelona-sc-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20250409
+DTEND;VALUE=DATE:20250410
+SUMMARY:RIVER | Libertadores | Grupo B | 🏟️ | Barcelona SC
+DESCRIPTION:Inicio: 02:30 (Europe/Madrid) · Copa Libertadores\nEstadio: Es
+ tadio Monumental\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20250409-river-plate-barcelona-sc@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20250409T003000Z
+DTEND:20250409T021500Z
+SUMMARY:River Plate 0-0 Barcelona SC
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Monumental\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20250424-independiente-del-valle-river-plate-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20250424
+DTEND;VALUE=DATE:20250425
+SUMMARY:RIVER | Libertadores | Grupo B | ✈️ | Independiente del Valle 
+ 🇪🇨
+DESCRIPTION:Inicio: 02:30 (Europe/Madrid) · Copa Libertadores\nEstadio: Es
+ tadio Banco Guayaquil\, Quito
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20250424-independiente-del-valle-river-plate@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20250424T003000Z
+DTEND:20250424T021500Z
+SUMMARY:Independiente del Valle 2-2 River Plate
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Banco Guayaquil\, Quito
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20250509-barcelona-sc-river-plate-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20250509
+DTEND;VALUE=DATE:20250510
+SUMMARY:RIVER | Libertadores | Grupo B | ✈️ | Barcelona SC
+DESCRIPTION:Inicio: 02:30 (Europe/Madrid) · Copa Libertadores\nEstadio: Es
+ tadio Monumental Isidro Romero Carbo\, Guayaquil
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20250509-barcelona-sc-river-plate@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20250509T003000Z
+DTEND:20250509T021500Z
+SUMMARY:Barcelona SC 2-3 River Plate
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Monumental Isidro Romero Carbo\, Guayaquil
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20250516-river-plate-independiente-del-valle-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20250516
+DTEND;VALUE=DATE:20250517
+SUMMARY:RIVER | Libertadores | Grupo B | 🏟️ | Independiente del Valle 
+ 🇪🇨
+DESCRIPTION:Inicio: 02:30 (Europe/Madrid) · Copa Libertadores\nEstadio: Es
+ tadio Monumental\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20250516-river-plate-independiente-del-valle@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20250516T003000Z
+DTEND:20250516T021500Z
+SUMMARY:River Plate 6-2 Independiente del Valle
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Monumental\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20250528-river-plate-universitario-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20250528
+DTEND;VALUE=DATE:20250529
+SUMMARY:RIVER | Libertadores | Grupo B | 🏟️ | Universitario 🇵🇪
+DESCRIPTION:Inicio: 02:30 (Europe/Madrid) · Copa Libertadores\nEstadio: Es
+ tadio Monumental\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20250528-river-plate-universitario@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20250528T003000Z
+DTEND:20250528T021500Z
+SUMMARY:River Plate 1-1 Universitario
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Monumental\, Buenos Aires
 END:VEVENT
 BEGIN:VEVENT
 UID:clubworldcup-20250617-river-plate-urawa-red-diamonds-dia@sportcal
@@ -1013,6 +4465,44 @@ LOCATION:Único Madre de Ciudades\, Santiago del Estero\, Pcia. de Santiago
   del Estero
 END:VEVENT
 BEGIN:VEVENT
+UID:libertadores-20250815-libertad-river-plate-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20250815
+DTEND;VALUE=DATE:20250816
+SUMMARY:RIVER | Libertadores | Oitavos de final | ✈️ | Libertad 🇵
+ 🇾
+DESCRIPTION:Inicio: 02:30 (Europe/Madrid) · Copa Libertadores\nEstadio: Es
+ tadio La Huerta\, Asunción
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20250815-libertad-river-plate@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20250815T003000Z
+DTEND:20250815T021500Z
+SUMMARY:Libertad 0-0 River Plate
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio La Huerta\, Asunción
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20250822-river-plate-libertad-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20250822
+DTEND;VALUE=DATE:20250823
+SUMMARY:RIVER | Libertadores | Oitavos de final | 🏟️ | Libertad 🇵
+ 🇾
+DESCRIPTION:Inicio: 02:30 (Europe/Madrid) · Copa Libertadores\nEstadio: Es
+ tadio Monumental\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20250822-river-plate-libertad@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20250822T003000Z
+DTEND:20250822T021500Z
+SUMMARY:River Plate 1-1 Libertad
+DESCRIPTION:Copa Libertadores\nRiver Plate won 3–1 on penalties.
+LOCATION:Estadio Monumental\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
 UID:copaargentina-20250829-union-river-plate-dia@sportcal
 DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20250829
@@ -1030,6 +4520,44 @@ DTEND:20250829T020000Z
 SUMMARY:Unión 0-0 River Plate
 DESCRIPTION:Copa Argentina\nRiver Plate won 4–3 on penalties.
 LOCATION:Malvinas Argentinas\, Mendoza\, Pcia. de Mendoza
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20250918-river-plate-palmeiras-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20250918
+DTEND;VALUE=DATE:20250919
+SUMMARY:RIVER | Libertadores | Cuartos de final | 🏟️ | Palmeiras 🇧
+ 🇷
+DESCRIPTION:Inicio: 02:30 (Europe/Madrid) · Copa Libertadores\nEstadio: Es
+ tadio Monumental\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20250918-river-plate-palmeiras@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20250918T003000Z
+DTEND:20250918T021500Z
+SUMMARY:River Plate 1-2 Palmeiras
+DESCRIPTION:Copa Libertadores
+LOCATION:Estadio Monumental\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20250925-palmeiras-river-plate-dia@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART;VALUE=DATE:20250925
+DTEND;VALUE=DATE:20250926
+SUMMARY:RIVER | Libertadores | Cuartos de final | ✈️ | Palmeiras 🇧
+ 🇷
+DESCRIPTION:Inicio: 02:30 (Europe/Madrid) · Copa Libertadores\nEstadio: Al
+ lianz Parque\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:libertadores-20250925-palmeiras-river-plate@sportcal
+DTSTAMP:20261218T031754Z
+DTSTART:20250925T003000Z
+DTEND:20250925T021500Z
+SUMMARY:Palmeiras 3-1 River Plate
+DESCRIPTION:Copa Libertadores
+LOCATION:Allianz Parque\, São Paulo
 END:VEVENT
 BEGIN:VEVENT
 UID:copaargentina-20251002-racing-river-plate-dia@sportcal
@@ -1089,6 +4617,114 @@ DESCRIPTION:Copa Argentina
 LOCATION:Único de Villa Mercedes\, Villa Mercedes\, Pcia. de San Luis
 END:VEVENT
 BEGIN:VEVENT
+UID:sudamericana-20260409-blooming-river-plate-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20260409
+DTEND;VALUE=DATE:20260410
+SUMMARY:RIVER | Sudamericana | Grupo H | ✈️ | Blooming
+DESCRIPTION:Inicio: 02:30 (Europe/Madrid) · Copa Sudamericana\nEstadio: Es
+ tadio Ramón Tahuichi Aguilera\, Santa Cruz de la Sierra
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20260409-blooming-river-plate@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20260409T003000Z
+DTEND:20260409T021500Z
+SUMMARY:Blooming 1-1 River Plate
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Ramón Tahuichi Aguilera\, Santa Cruz de la Sierra
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20260416-river-plate-carabobo-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20260416
+DTEND;VALUE=DATE:20260417
+SUMMARY:RIVER | Sudamericana | Grupo H | 🏟️ | Carabobo
+DESCRIPTION:Inicio: 02:30 (Europe/Madrid) · Copa Sudamericana\nEstadio: Es
+ tadio Monumental\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20260416-river-plate-carabobo@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20260416T003000Z
+DTEND:20260416T021500Z
+SUMMARY:River Plate 1-0 Carabobo
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Monumental\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20260501-red-bull-bragantino-river-plate-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20260501
+DTEND;VALUE=DATE:20260502
+SUMMARY:RIVER | Sudamericana | Grupo H | ✈️ | Red Bull Bragantino
+DESCRIPTION:Inicio: 02:30 (Europe/Madrid) · Copa Sudamericana\nEstadio: Es
+ tádio Cícero de Souza Marques\, Bragança Paulista
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20260501-red-bull-bragantino-river-plate@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20260501T003000Z
+DTEND:20260501T021500Z
+SUMMARY:Red Bull Bragantino 0-1 River Plate
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estádio Cícero de Souza Marques\, Bragança Paulista
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20260508-carabobo-river-plate-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20260508
+DTEND;VALUE=DATE:20260509
+SUMMARY:RIVER | Sudamericana | Grupo H | ✈️ | Carabobo
+DESCRIPTION:Inicio: 02:30 (Europe/Madrid) · Copa Sudamericana\nEstadio: Es
+ tadio Misael Delgado\, Valencia
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20260508-carabobo-river-plate@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20260508T003000Z
+DTEND:20260508T021500Z
+SUMMARY:Carabobo 1-2 River Plate
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Misael Delgado\, Valencia
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20260521-river-plate-red-bull-bragantino-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20260521
+DTEND;VALUE=DATE:20260522
+SUMMARY:RIVER | Sudamericana | Grupo H | 🏟️ | Red Bull Bragantino
+DESCRIPTION:Inicio: 02:30 (Europe/Madrid) · Copa Sudamericana\nEstadio: Es
+ tadio Monumental\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20260521-river-plate-red-bull-bragantino@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20260521T003000Z
+DTEND:20260521T021500Z
+SUMMARY:River Plate 1-1 Red Bull Bragantino
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Monumental\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20260528-river-plate-blooming-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20260528
+DTEND;VALUE=DATE:20260529
+SUMMARY:RIVER | Sudamericana | Grupo H | 🏟️ | Blooming
+DESCRIPTION:Inicio: 02:30 (Europe/Madrid) · Copa Sudamericana\nEstadio: Es
+ tadio Monumental\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20260528-river-plate-blooming@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20260528T003000Z
+DTEND:20260528T021500Z
+SUMMARY:River Plate 3-0 Blooming
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio Monumental\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
 UID:copaargentina-20260718-river-plate-aldosivi-dia@sportcal
 DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260718
@@ -1106,5 +4742,43 @@ DTEND:20260718T023000Z
 SUMMARY:River Plate 1-3 Aldosivi
 DESCRIPTION:Copa Argentina
 LOCATION:Padre Ernesto Martearena\, Salta\, Pcia. de Salta
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20260820-santa-fe-river-plate-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20260820
+DTEND;VALUE=DATE:20260821
+SUMMARY:RIVER | Sudamericana | Oitavos de final | ✈️ | Santa Fe 🇨
+ 🇴
+DESCRIPTION:Inicio: 02:30 (Europe/Madrid) · Copa Sudamericana\nEstadio: Es
+ tadio El Campín\, Bogotá
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20260820-santa-fe-river-plate@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20260820T003000Z
+DTEND:20260820T021500Z
+SUMMARY:Santa Fe 0-0 River Plate
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estadio El Campín\, Bogotá
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20260827-river-plate-santa-fe-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20260827
+DTEND;VALUE=DATE:20260828
+SUMMARY:RIVER | Sudamericana | Oitavos de final | 🏟️ | Santa Fe 🇨
+ 🇴
+DESCRIPTION:Inicio: 02:30 (Europe/Madrid) · Copa Sudamericana\nEstadio: Es
+ tadio Monumental\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20260827-river-plate-santa-fe@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20260827T003000Z
+DTEND:20260827T021500Z
+SUMMARY:River Plate 1-1 Santa Fe
+DESCRIPTION:Copa Sudamericana\nSanta Fe won 8–7 on penalties.
+LOCATION:Estadio Monumental\, Buenos Aires
 END:VEVENT
 END:VCALENDAR
