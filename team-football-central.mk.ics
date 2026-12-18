@@ -4,9 +4,8 @@ PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Central · Totes les competicions
-X-WR-CALDESC:Totes les competicions: Caribbean Cup\, Champions Cup\, Copa d
- o Brasil.
-X-SPORTCAL-COMBINED:concacafcarib,concacafcc,copadobrasil
+X-WR-CALDESC:Totes les competicions: Caribbean Cup\, Champions Cup.
+X-SPORTCAL-COMBINED:concacafcarib,concacafcc
 BEGIN:VEVENT
 UID:concacafcc-20150807-la-galaxy-central-dia@sportcal
 DTSTAMP:20261218T015731Z
@@ -156,27 +155,8 @@ DESCRIPTION:CONCACAF Champions Cup
 LOCATION:Children's Mercy Park\, Kansas City
 END:VEVENT
 BEGIN:VEVENT
-UID:copadobrasil-20190207-central-ceara-dia@sportcal
-DTSTAMP:20261217T075950Z
-DTSTART;VALUE=DATE:20190207
-DTEND;VALUE=DATE:20190208
-SUMMARY:CENTRAL | Копа до Бразил | First Stage | 🏟️ | Cear
- á 🇧🇷
-DESCRIPTION:Почеток: 02:15 (Europe/Madrid) · Копа до Браз
- ил\nСтадион: Lacerdão\, Caruaru
-END:VEVENT
-BEGIN:VEVENT
-UID:copadobrasil-20190207-central-ceara@sportcal
-DTSTAMP:20261217T075950Z
-DTSTART:20190207T011500Z
-DTEND:20190207T030000Z
-SUMMARY:Central 1-1 Ceará
-DESCRIPTION:Копа до Бразил
-LOCATION:Lacerdão\, Caruaru
-END:VEVENT
-BEGIN:VEVENT
 UID:concacafcarib-20250821-o-m-central-dia@sportcal
-DTSTAMP:20261218T015537Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20250821
 DTEND;VALUE=DATE:20250822
 SUMMARY:CENTRAL | Caribbean Cup | Група A | ✈️ | O&M
@@ -185,7 +165,7 @@ DESCRIPTION:Почеток: 02:00 (Europe/Madrid) · CONCACAF Caribbean Cup
 END:VEVENT
 BEGIN:VEVENT
 UID:concacafcarib-20250821-o-m-central@sportcal
-DTSTAMP:20261218T015537Z
+DTSTAMP:20261218T081318Z
 DTSTART:20250821T000000Z
 DTEND:20250821T014500Z
 SUMMARY:O&M 2-0 Central
@@ -194,7 +174,7 @@ LOCATION:Estadio Cibao\, Santiago de los Caballeros
 END:VEVENT
 BEGIN:VEVENT
 UID:concacafcarib-20250826-robinhood-central-dia@sportcal
-DTSTAMP:20261218T015537Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20250826
 DTEND;VALUE=DATE:20250827
 SUMMARY:CENTRAL | Caribbean Cup | Група A | ✈️ | Robinhood
@@ -203,7 +183,7 @@ DESCRIPTION:Почеток: 23:00 (Europe/Madrid) · CONCACAF Caribbean Cup
 END:VEVENT
 BEGIN:VEVENT
 UID:concacafcarib-20250826-robinhood-central@sportcal
-DTSTAMP:20261218T015537Z
+DTSTAMP:20261218T081318Z
 DTSTART:20250826T210000Z
 DTEND:20250826T224500Z
 SUMMARY:Robinhood 2-2 Central
@@ -212,7 +192,7 @@ LOCATION:Dr. Ir. Franklin Essed Stadion\, Paramaribo
 END:VEVENT
 BEGIN:VEVENT
 UID:concacafcarib-20250917-central-moca-dia@sportcal
-DTSTAMP:20261218T015537Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20250917
 DTEND;VALUE=DATE:20250918
 SUMMARY:CENTRAL | Caribbean Cup | Група A | 🏟️ | Moca
@@ -221,7 +201,7 @@ DESCRIPTION:Почеток: 02:00 (Europe/Madrid) · CONCACAF Caribbean Cup
 END:VEVENT
 BEGIN:VEVENT
 UID:concacafcarib-20250917-central-moca@sportcal
-DTSTAMP:20261218T015537Z
+DTSTAMP:20261218T081318Z
 DTSTART:20250917T000000Z
 DTEND:20250917T014500Z
 SUMMARY:Central 2-0 Moca
@@ -230,7 +210,7 @@ LOCATION:Hasely Crawford Stadium\, Port of Spain
 END:VEVENT
 BEGIN:VEVENT
 UID:concacafcarib-20250924-central-mount-pleasant-dia@sportcal
-DTSTAMP:20261218T015537Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20250924
 DTEND;VALUE=DATE:20250925
 SUMMARY:CENTRAL | Caribbean Cup | Група A | 🏟️ | Mount Pleasant
@@ -239,7 +219,7 @@ DESCRIPTION:Почеток: 02:00 (Europe/Madrid) · CONCACAF Caribbean Cup
 END:VEVENT
 BEGIN:VEVENT
 UID:concacafcarib-20250924-central-mount-pleasant@sportcal
-DTSTAMP:20261218T015537Z
+DTSTAMP:20261218T081318Z
 DTSTART:20250924T000000Z
 DTEND:20250924T014500Z
 SUMMARY:Central 0-2 Mount Pleasant

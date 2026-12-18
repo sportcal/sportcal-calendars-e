@@ -4,67 +4,9 @@ PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Guadalajara · Totes les competicions
-X-WR-CALDESC:Totes les competicions: Club World Cup\, Champions Cup\, Copa 
- del Rey\, Leagues Cup\, Libertadores.
-X-SPORTCAL-COMBINED:clubworldcup,concacafcc,copadelrey,leaguescup,libertado
- res
-BEGIN:VEVENT
-UID:copadelrey-20100825-pontevedra-guadalajara-dia@sportcal
-DTSTAMP:20261217T075950Z
-DTSTART;VALUE=DATE:20100825
-DTEND;VALUE=DATE:20100826
-SUMMARY:GUADALAJARA | Errege Kopa | Lehen kanporaketa | ✈️ | Pontevedra
-  🇪🇸
-DESCRIPTION:Hasiera: 18:00 (Europe/Madrid) · Errege Kopa\nEstadioa: Pasar
- ón\, Pontevedra
-END:VEVENT
-BEGIN:VEVENT
-UID:copadelrey-20100825-pontevedra-guadalajara@sportcal
-DTSTAMP:20261217T075950Z
-DTSTART:20100825T160000Z
-DTEND:20100825T174500Z
-SUMMARY:Pontevedra 0-1 Guadalajara
-DESCRIPTION:Errege Kopa
-LOCATION:Pasarón\, Pontevedra
-END:VEVENT
-BEGIN:VEVENT
-UID:copadelrey-20100901-ceuta-guadalajara-dia@sportcal
-DTSTAMP:20261217T075950Z
-DTSTART;VALUE=DATE:20100901
-DTEND;VALUE=DATE:20100902
-SUMMARY:GUADALAJARA | Errege Kopa | Bigarren kanporaketa | ✈️ | Ceuta 
- 🇪🇸
-DESCRIPTION:Hasiera: 21:00 (Europe/Madrid) · Errege Kopa\nEstadioa: Estadi
- o Alfonso Murube\, Ceuta
-END:VEVENT
-BEGIN:VEVENT
-UID:copadelrey-20100901-ceuta-guadalajara@sportcal
-DTSTAMP:20261217T075950Z
-DTSTART:20100901T190000Z
-DTEND:20100901T204500Z
-SUMMARY:Ceuta 2-1 Guadalajara
-DESCRIPTION:Errege Kopa
-LOCATION:Estadio Alfonso Murube\, Ceuta
-END:VEVENT
-BEGIN:VEVENT
-UID:copadelrey-20110907-almeria-guadalajara-dia@sportcal
-DTSTAMP:20261217T075950Z
-DTSTART;VALUE=DATE:20110907
-DTEND;VALUE=DATE:20110908
-SUMMARY:GUADALAJARA | Errege Kopa | Bigarren kanporaketa | ✈️ | Almerí
- a 🇪🇸
-DESCRIPTION:Hasiera: 21:00 (Europe/Madrid) · Errege Kopa\nEstadioa: Juegos
-  del Mediterráneo\, Almería
-END:VEVENT
-BEGIN:VEVENT
-UID:copadelrey-20110907-almeria-guadalajara@sportcal
-DTSTAMP:20261217T075950Z
-DTSTART:20110907T190000Z
-DTEND:20110907T204500Z
-SUMMARY:Almería 2-0 Guadalajara
-DESCRIPTION:Errege Kopa
-LOCATION:Juegos del Mediterráneo\, Almería
-END:VEVENT
+X-WR-CALDESC:Totes les competicions: Club World Cup\, Champions Cup\, Leagu
+ es Cup\, Libertadores.
+X-SPORTCAL-COMBINED:clubworldcup,concacafcc,leaguescup,libertadores
 BEGIN:VEVENT
 UID:libertadores-20120208-guadalajara-deportivo-quito-dia@sportcal
 DTSTAMP:20261218T031754Z
@@ -210,25 +152,6 @@ DESCRIPTION:CONCACAF Champions Cup
 LOCATION:Estadio Omnilife\, Zapopan
 END:VEVENT
 BEGIN:VEVENT
-UID:copadelrey-20120912-huesca-guadalajara-dia@sportcal
-DTSTAMP:20261217T075950Z
-DTSTART;VALUE=DATE:20120912
-DTEND;VALUE=DATE:20120913
-SUMMARY:GUADALAJARA | Errege Kopa | Bigarren kanporaketa | ✈️ | SD Hues
- ca 🇪🇸
-DESCRIPTION:Hasiera: 21:00 (Europe/Madrid) · Errege Kopa\nEstadioa: El Alc
- oraz\, Huesca
-END:VEVENT
-BEGIN:VEVENT
-UID:copadelrey-20120912-huesca-guadalajara@sportcal
-DTSTAMP:20261217T075950Z
-DTSTART:20120912T190000Z
-DTEND:20120912T204500Z
-SUMMARY:SD Huesca 2-1 Guadalajara
-DESCRIPTION:Errege Kopa
-LOCATION:El Alcoraz\, Huesca
-END:VEVENT
-BEGIN:VEVENT
 UID:concacafcc-20120927-w-connection-guadalajara-dia@sportcal
 DTSTAMP:20261218T015731Z
 DTSTART;VALUE=DATE:20120927
@@ -263,63 +186,6 @@ DTEND:20121026T044500Z
 SUMMARY:Guadalajara 2-1 Xelajú
 DESCRIPTION:CONCACAF Champions Cup
 LOCATION:Estadio Omnilife\, Zapopan
-END:VEVENT
-BEGIN:VEVENT
-UID:copadelrey-20130904-cartagena-guadalajara-dia@sportcal
-DTSTAMP:20261217T075950Z
-DTSTART;VALUE=DATE:20130904
-DTEND;VALUE=DATE:20130905
-SUMMARY:GUADALAJARA | Errege Kopa | Lehen kanporaketa | ✈️ | FC Cartage
- na 🇪🇸
-DESCRIPTION:Hasiera: 20:30 (Europe/Madrid) · Errege Kopa\nEstadioa: Cartag
- onova\, Cartagena
-END:VEVENT
-BEGIN:VEVENT
-UID:copadelrey-20130904-cartagena-guadalajara@sportcal
-DTSTAMP:20261217T075950Z
-DTSTART:20130904T183000Z
-DTEND:20130904T201500Z
-SUMMARY:FC Cartagena 2-1 Guadalajara
-DESCRIPTION:Errege Kopa
-LOCATION:Cartagonova\, Cartagena
-END:VEVENT
-BEGIN:VEVENT
-UID:copadelrey-20140910-lleida-esportiu-guadalajara-dia@sportcal
-DTSTAMP:20261217T075950Z
-DTSTART;VALUE=DATE:20140910
-DTEND;VALUE=DATE:20140911
-SUMMARY:GUADALAJARA | Errege Kopa | Bigarren kanporaketa | ✈️ | Lleida 
- Esportiu 🇪🇸
-DESCRIPTION:Hasiera: 21:00 (Europe/Madrid) · Errege Kopa\nEstadioa: Camp d
- 'Esports\, Lleida
-END:VEVENT
-BEGIN:VEVENT
-UID:copadelrey-20140910-lleida-esportiu-guadalajara@sportcal
-DTSTAMP:20261217T075950Z
-DTSTART:20140910T190000Z
-DTEND:20140910T204500Z
-SUMMARY:Lleida Esportiu 3-0 Guadalajara
-DESCRIPTION:Errege Kopa
-LOCATION:Camp d'Esports\, Lleida
-END:VEVENT
-BEGIN:VEVENT
-UID:copadelrey-20150902-guadalajara-talavera-de-la-reina-dia@sportcal
-DTSTAMP:20261217T075950Z
-DTSTART;VALUE=DATE:20150902
-DTEND;VALUE=DATE:20150903
-SUMMARY:GUADALAJARA | Errege Kopa | Lehen kanporaketa | 🏟️ | Talavera 
- de la Reina 🇪🇸
-DESCRIPTION:Hasiera: 20:00 (Europe/Madrid) · Errege Kopa\nEstadioa: Pedro 
- Escartín\, Guadalajara
-END:VEVENT
-BEGIN:VEVENT
-UID:copadelrey-20150902-guadalajara-talavera-de-la-reina@sportcal
-DTSTAMP:20261217T075950Z
-DTSTART:20150902T180000Z
-DTEND:20150902T194500Z
-SUMMARY:Guadalajara 0-2 Talavera de la Reina
-DESCRIPTION:Errege Kopa
-LOCATION:Pedro Escartín\, Guadalajara
 END:VEVENT
 BEGIN:VEVENT
 UID:concacafcc-20180223-cibao-guadalajara-dia@sportcal
@@ -472,7 +338,7 @@ LOCATION:Estadio Akron\, Guadalajara
 END:VEVENT
 BEGIN:VEVENT
 UID:clubworldcup-20181215-kashima-antlers-guadalajara-dia@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20181215
 DTEND;VALUE=DATE:20181216
 SUMMARY:GUADALAJARA | Kluben Munduko Kopa | Bigarren kanporaketa | ✈️ |
@@ -482,7 +348,7 @@ DESCRIPTION:Hasiera: 14:00 (Europe/Madrid) · FIFA Kluben Munduko Kopa\nEst
 END:VEVENT
 BEGIN:VEVENT
 UID:clubworldcup-20181215-kashima-antlers-guadalajara@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261218T081318Z
 DTSTART:20181215T130000Z
 DTEND:20181215T144500Z
 SUMMARY:Kashima Antlers 3-2 Guadalajara
@@ -491,7 +357,7 @@ LOCATION:Hazza bin Zayed Stadium\, Al Ain
 END:VEVENT
 BEGIN:VEVENT
 UID:clubworldcup-20181218-esperance-de-tunis-guadalajara-dia@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20181218
 DTEND;VALUE=DATE:20181219
 SUMMARY:GUADALAJARA | Kluben Munduko Kopa | Match for fifth place | ✈️ 
@@ -501,7 +367,7 @@ DESCRIPTION:Hasiera: 14:30 (Europe/Madrid) · FIFA Kluben Munduko Kopa\nEst
 END:VEVENT
 BEGIN:VEVENT
 UID:clubworldcup-20181218-esperance-de-tunis-guadalajara@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261218T081318Z
 DTSTART:20181218T133000Z
 DTEND:20181218T151500Z
 SUMMARY:Espérance de Tunis 1-1 Guadalajara
@@ -510,46 +376,8 @@ DESCRIPTION:FIFA Kluben Munduko Kopa\nEspérance de Tunis won 6–5 on pena
 LOCATION:Hazza bin Zayed Stadium\, Al Ain
 END:VEVENT
 BEGIN:VEVENT
-UID:copadelrey-20221112-guadalajara-ponferradina-dia@sportcal
-DTSTAMP:20261217T075950Z
-DTSTART;VALUE=DATE:20221112
-DTEND;VALUE=DATE:20221113
-SUMMARY:GUADALAJARA | Errege Kopa | Lehen kanporaketa | 🏟️ | SD Ponfer
- radina 🇪🇸
-DESCRIPTION:Hasiera: 18:00 (Europe/Madrid) · Errege Kopa\nEstadioa: Pedro 
- Escartín\, Guadalajara
-END:VEVENT
-BEGIN:VEVENT
-UID:copadelrey-20221112-guadalajara-ponferradina@sportcal
-DTSTAMP:20261217T075950Z
-DTSTART:20221112T170000Z
-DTEND:20221112T184500Z
-SUMMARY:Guadalajara 2-1 SD Ponferradina
-DESCRIPTION:Errege Kopa
-LOCATION:Pedro Escartín\, Guadalajara
-END:VEVENT
-BEGIN:VEVENT
-UID:copadelrey-20221220-guadalajara-elche-dia@sportcal
-DTSTAMP:20261217T075950Z
-DTSTART;VALUE=DATE:20221220
-DTEND;VALUE=DATE:20221221
-SUMMARY:GUADALAJARA | Errege Kopa | Bigarren kanporaketa | 🏟️ | Elche 
- CF 🇪🇸
-DESCRIPTION:Hasiera: 19:00 (Europe/Madrid) · Errege Kopa\nEstadioa: Pedro 
- Escartín\, Guadalajara
-END:VEVENT
-BEGIN:VEVENT
-UID:copadelrey-20221220-guadalajara-elche@sportcal
-DTSTAMP:20261217T075950Z
-DTSTART:20221220T180000Z
-DTEND:20221220T194500Z
-SUMMARY:Guadalajara 0-3 Elche CF
-DESCRIPTION:Errege Kopa
-LOCATION:Pedro Escartín\, Guadalajara
-END:VEVENT
-BEGIN:VEVENT
 UID:leaguescup-20230728-guadalajara-fc-cincinnati-dia@sportcal
-DTSTAMP:20261218T015512Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20230728
 DTEND;VALUE=DATE:20230729
 SUMMARY:GUADALAJARA | Leagues Cup | Groups | 🏟️ | FC Cincinnati
@@ -558,7 +386,7 @@ DESCRIPTION:Hasiera: 02:00 (Europe/Madrid) · Leagues Cup\nEstadioa: TQL St
 END:VEVENT
 BEGIN:VEVENT
 UID:leaguescup-20230728-guadalajara-fc-cincinnati@sportcal
-DTSTAMP:20261218T015512Z
+DTSTAMP:20261218T081318Z
 DTSTART:20230728T000000Z
 DTEND:20230728T014500Z
 SUMMARY:Guadalajara 1-3 FC Cincinnati
@@ -567,7 +395,7 @@ LOCATION:TQL Stadium\, Cincinnati\, Ohio
 END:VEVENT
 BEGIN:VEVENT
 UID:leaguescup-20230801-guadalajara-sporting-kansas-city-dia@sportcal
-DTSTAMP:20261218T015512Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20230801
 DTEND;VALUE=DATE:20230802
 SUMMARY:GUADALAJARA | Leagues Cup | Groups | 🏟️ | Sporting Kansas City
@@ -576,7 +404,7 @@ DESCRIPTION:Hasiera: 05:00 (Europe/Madrid) · Leagues Cup\nEstadioa: Childr
 END:VEVENT
 BEGIN:VEVENT
 UID:leaguescup-20230801-guadalajara-sporting-kansas-city@sportcal
-DTSTAMP:20261218T015512Z
+DTSTAMP:20261218T081318Z
 DTSTART:20230801T030000Z
 DTEND:20230801T044500Z
 SUMMARY:Guadalajara 0-1 Sporting Kansas City
@@ -659,7 +487,7 @@ LOCATION:Estadio Azteca\, Mexico City
 END:VEVENT
 BEGIN:VEVENT
 UID:leaguescup-20240728-guadalajara-san-jose-earthquakes-dia@sportcal
-DTSTAMP:20261218T015512Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20240728
 DTEND;VALUE=DATE:20240729
 SUMMARY:GUADALAJARA | Leagues Cup | Groups | 🏟️ | San Jose Earthquakes
@@ -668,7 +496,7 @@ DESCRIPTION:Hasiera: 07:00 (Europe/Madrid) · Leagues Cup\nEstadioa: Levi's
 END:VEVENT
 BEGIN:VEVENT
 UID:leaguescup-20240728-guadalajara-san-jose-earthquakes@sportcal
-DTSTAMP:20261218T015512Z
+DTSTAMP:20261218T081318Z
 DTSTART:20240728T050000Z
 DTEND:20240728T064500Z
 SUMMARY:Guadalajara 1-1 San Jose Earthquakes
@@ -677,7 +505,7 @@ LOCATION:Levi's Stadium\, Santa Clara\, California
 END:VEVENT
 BEGIN:VEVENT
 UID:leaguescup-20240805-guadalajara-la-galaxy-dia@sportcal
-DTSTAMP:20261218T015512Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20240805
 DTEND;VALUE=DATE:20240806
 SUMMARY:GUADALAJARA | Leagues Cup | Groups | 🏟️ | LA Galaxy
@@ -686,7 +514,7 @@ DESCRIPTION:Hasiera: 07:30 (Europe/Madrid) · Leagues Cup\nEstadioa: Dignit
 END:VEVENT
 BEGIN:VEVENT
 UID:leaguescup-20240805-guadalajara-la-galaxy@sportcal
-DTSTAMP:20261218T015512Z
+DTSTAMP:20261218T081318Z
 DTSTART:20240805T053000Z
 DTEND:20240805T071500Z
 SUMMARY:Guadalajara 2-2 LA Galaxy
@@ -769,7 +597,7 @@ LOCATION:Estadio Ciudad de los Deportes\, Mexico City
 END:VEVENT
 BEGIN:VEVENT
 UID:leaguescup-20250801-guadalajara-new-york-red-bulls@sportcal
-DTSTAMP:20261218T015512Z
+DTSTAMP:20261218T081318Z
 DTSTART:20250731T233000Z
 DTEND:20250801T011500Z
 SUMMARY:Guadalajara 0-1 New York Red Bulls
@@ -778,7 +606,7 @@ LOCATION:Sports Illustrated Stadium\, Harrison\, New Jersey
 END:VEVENT
 BEGIN:VEVENT
 UID:leaguescup-20250801-guadalajara-new-york-red-bulls-dia@sportcal
-DTSTAMP:20261218T015512Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20250801
 DTEND;VALUE=DATE:20250802
 SUMMARY:GUADALAJARA | Leagues Cup | J1 | 🏟️ | New York Red Bulls
@@ -787,7 +615,7 @@ DESCRIPTION:Hasiera: 01:30 (Europe/Madrid) · Leagues Cup\nEstadioa: Sports
 END:VEVENT
 BEGIN:VEVENT
 UID:leaguescup-20250804-guadalajara-charlotte-fc@sportcal
-DTSTAMP:20261218T015512Z
+DTSTAMP:20261218T081318Z
 DTSTART:20250803T235000Z
 DTEND:20250804T013500Z
 SUMMARY:Guadalajara 2-2 Charlotte FC
@@ -796,7 +624,7 @@ LOCATION:Bank of America Stadium\, Charlotte\, North Carolina
 END:VEVENT
 BEGIN:VEVENT
 UID:leaguescup-20250804-guadalajara-charlotte-fc-dia@sportcal
-DTSTAMP:20261218T015512Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20250804
 DTEND;VALUE=DATE:20250805
 SUMMARY:GUADALAJARA | Leagues Cup | J2 | 🏟️ | Charlotte FC
@@ -805,7 +633,7 @@ DESCRIPTION:Hasiera: 01:50 (Europe/Madrid) · Leagues Cup\nEstadioa: Bank o
 END:VEVENT
 BEGIN:VEVENT
 UID:leaguescup-20250808-fc-cincinnati-guadalajara@sportcal
-DTSTAMP:20261218T015512Z
+DTSTAMP:20261218T081318Z
 DTSTART:20250807T230000Z
 DTEND:20250808T004500Z
 SUMMARY:FC Cincinnati 1-2 Guadalajara
@@ -814,68 +642,11 @@ LOCATION:TQL Stadium\, Cincinnati\, Ohio
 END:VEVENT
 BEGIN:VEVENT
 UID:leaguescup-20250808-fc-cincinnati-guadalajara-dia@sportcal
-DTSTAMP:20261218T015512Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20250808
 DTEND;VALUE=DATE:20250809
 SUMMARY:GUADALAJARA | Leagues Cup | J3 | ✈️ | FC Cincinnati
 DESCRIPTION:Hasiera: 01:00 (Europe/Madrid) · Leagues Cup\nEstadioa: TQL St
  adium\, Cincinnati\, Ohio
-END:VEVENT
-BEGIN:VEVENT
-UID:copadelrey-20251028-guadalajara-cacereno-dia@sportcal
-DTSTAMP:20261217T075950Z
-DTSTART;VALUE=DATE:20251028
-DTEND;VALUE=DATE:20251029
-SUMMARY:GUADALAJARA | Errege Kopa | Lehen kanporaketa - Grup 4 | 🏟️ | 
- Cacereño 🇪🇸
-DESCRIPTION:Hasiera: 20:00 (Europe/Madrid) · Errege Kopa\nEstadioa: Estadi
- o Pedro Escartín\, Guadalajara
-END:VEVENT
-BEGIN:VEVENT
-UID:copadelrey-20251028-guadalajara-cacereno@sportcal
-DTSTAMP:20261217T075950Z
-DTSTART:20251028T190000Z
-DTEND:20251028T204500Z
-SUMMARY:Guadalajara 2-1 Cacereño
-DESCRIPTION:Errege Kopa
-LOCATION:Estadio Pedro Escartín\, Guadalajara
-END:VEVENT
-BEGIN:VEVENT
-UID:copadelrey-20251202-guadalajara-ceuta-dia@sportcal
-DTSTAMP:20261217T075950Z
-DTSTART;VALUE=DATE:20251202
-DTEND;VALUE=DATE:20251203
-SUMMARY:GUADALAJARA | Errege Kopa | Bigarren kanporaketa - Grup 2 | 🏟️
-  | Ceuta 🇪🇸
-DESCRIPTION:Hasiera: 20:00 (Europe/Madrid) · Errege Kopa\nEstadioa: Estadi
- o Pedro Escartín\, Guadalajara
-END:VEVENT
-BEGIN:VEVENT
-UID:copadelrey-20251202-guadalajara-ceuta@sportcal
-DTSTAMP:20261217T075950Z
-DTSTART:20251202T190000Z
-DTEND:20251202T204500Z
-SUMMARY:Guadalajara 1-0 Ceuta
-DESCRIPTION:Errege Kopa
-LOCATION:Estadio Pedro Escartín\, Guadalajara
-END:VEVENT
-BEGIN:VEVENT
-UID:copadelrey-20251216-guadalajara-barcelona-dia@sportcal
-DTSTAMP:20261217T075950Z
-DTSTART;VALUE=DATE:20251216
-DTEND;VALUE=DATE:20251217
-SUMMARY:GUADALAJARA | Errege Kopa | Final-hamaseirenak | 🏟️ | FC Barce
- lona 🇪🇸
-DESCRIPTION:Hasiera: 21:30 (Europe/Madrid) · Errege Kopa\nEstadioa: Pedro 
- Escartín\, Guadalajara
-END:VEVENT
-BEGIN:VEVENT
-UID:copadelrey-20251216-guadalajara-barcelona@sportcal
-DTSTAMP:20261217T075950Z
-DTSTART:20251216T203000Z
-DTEND:20251216T221500Z
-SUMMARY:Guadalajara 0-2 FC Barcelona
-DESCRIPTION:Errege Kopa
-LOCATION:Pedro Escartín\, Guadalajara
 END:VEVENT
 END:VCALENDAR

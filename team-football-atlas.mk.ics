@@ -4,120 +4,9 @@ PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Atlas · Totes les competicions
-X-WR-CALDESC:Totes les competicions: Champions Cup\, Copa Argentina\, Leagu
- es Cup\, Libertadores.
-X-SPORTCAL-COMBINED:concacafcc,copaargentina,leaguescup,libertadores
-BEGIN:VEVENT
-UID:copaargentina-20110831-atlas-claypole-dia@sportcal
-DTSTAMP:20261217T075950Z
-DTSTART;VALUE=DATE:20110831
-DTEND;VALUE=DATE:20110901
-SUMMARY:ATLAS | Копа Аргентина | Прво коло | 🏟️ |
-  Claypole 🇦🇷
-DESCRIPTION:Почеток: 20:00 (Europe/Madrid) · Копа Аргент
- ина\nСтадион: Estadio Ricardo Puga\, General Rodríguez\, Buenos
-  Aires
-END:VEVENT
-BEGIN:VEVENT
-UID:copaargentina-20110831-atlas-claypole@sportcal
-DTSTAMP:20261217T075950Z
-DTSTART:20110831T180000Z
-DTEND:20110831T194500Z
-SUMMARY:Atlas 0-0 Claypole
-DESCRIPTION:Копа Аргентина\nClaypole won 5–4 on penalties.
-LOCATION:Estadio Ricardo Puga\, General Rodríguez\, Buenos Aires
-END:VEVENT
-BEGIN:VEVENT
-UID:copaargentina-20121031-atlas-yupanqui-dia@sportcal
-DTSTAMP:20261217T075950Z
-DTSTART;VALUE=DATE:20121031
-DTEND;VALUE=DATE:20121101
-SUMMARY:ATLAS | Копа Аргентина | Прво коло | 🏟️ |
-  Yupanqui 🇦🇷
-DESCRIPTION:Копа Аргентина
-END:VEVENT
-BEGIN:VEVENT
-UID:copaargentina-20121031-atlas-yupanqui@sportcal
-DTSTAMP:20261217T075950Z
-DTSTART;VALUE=DATE:20121031
-DTEND;VALUE=DATE:20121101
-SUMMARY:Atlas 1-0 Yupanqui
-DESCRIPTION:Копа Аргентина
-END:VEVENT
-BEGIN:VEVENT
-UID:copaargentina-20121107-brown-atlas-dia@sportcal
-DTSTAMP:20261217T075950Z
-DTSTART;VALUE=DATE:20121107
-DTEND;VALUE=DATE:20121108
-SUMMARY:ATLAS | Копа Аргентина | Второ коло | ✈️ 
- | Brown 🇦🇷
-DESCRIPTION:Копа Аргентина
-END:VEVENT
-BEGIN:VEVENT
-UID:copaargentina-20121107-brown-atlas@sportcal
-DTSTAMP:20261217T075950Z
-DTSTART;VALUE=DATE:20121107
-DTEND;VALUE=DATE:20121108
-SUMMARY:Brown 3-2 Atlas
-DESCRIPTION:Копа Аргентина
-END:VEVENT
-BEGIN:VEVENT
-UID:copaargentina-20131106-atlas-ituzaingo-dia@sportcal
-DTSTAMP:20261217T075950Z
-DTSTART;VALUE=DATE:20131106
-DTEND;VALUE=DATE:20131107
-SUMMARY:ATLAS | Копа Аргентина | Metropolitan Initial Round I 
- | 🏟️ | Ituzaingó 🇦🇷
-DESCRIPTION:Копа Аргентина\nСтадион: Ricardo Puga\, Gra
- l. Rodríguez\, Pcia. de Buenos Aires
-END:VEVENT
-BEGIN:VEVENT
-UID:copaargentina-20131106-atlas-ituzaingo@sportcal
-DTSTAMP:20261217T075950Z
-DTSTART;VALUE=DATE:20131106
-DTEND;VALUE=DATE:20131107
-SUMMARY:Atlas 0-0 Ituzaingó
-DESCRIPTION:Копа Аргентина\nAtlas won 7–6 on penalties.
-LOCATION:Ricardo Puga\, Gral. Rodríguez\, Pcia. de Buenos Aires
-END:VEVENT
-BEGIN:VEVENT
-UID:copaargentina-20131204-atlas-defensores-unidos-dia@sportcal
-DTSTAMP:20261217T075950Z
-DTSTART;VALUE=DATE:20131204
-DTEND;VALUE=DATE:20131205
-SUMMARY:ATLAS | Копа Аргентина | Primera C/D Zone | 🏟️ | 
- Defensores Unidos 🇦🇷
-DESCRIPTION:Копа Аргентина\nСтадион: Ricardo Puga\, Gra
- l. Rodríguez\, Pcia. de Buenos Aires
-END:VEVENT
-BEGIN:VEVENT
-UID:copaargentina-20131204-atlas-defensores-unidos@sportcal
-DTSTAMP:20261217T075950Z
-DTSTART;VALUE=DATE:20131204
-DTEND;VALUE=DATE:20131205
-SUMMARY:Atlas 0-2 Defensores Unidos
-DESCRIPTION:Копа Аргентина
-LOCATION:Ricardo Puga\, Gral. Rodríguez\, Pcia. de Buenos Aires
-END:VEVENT
-BEGIN:VEVENT
-UID:copaargentina-20141203-claypole-atlas-dia@sportcal
-DTSTAMP:20261217T075950Z
-DTSTART;VALUE=DATE:20141203
-DTEND;VALUE=DATE:20141204
-SUMMARY:ATLAS | Копа Аргентина | Round I | ✈️ | Claypole 
- 🇦🇷
-DESCRIPTION:Почеток: 21:00 (Europe/Madrid) · Копа Аргент
- ина\nСтадион: Rodolfo Capocasa\, Claypole\, Greater Buenos Aires
-END:VEVENT
-BEGIN:VEVENT
-UID:copaargentina-20141203-claypole-atlas@sportcal
-DTSTAMP:20261217T075950Z
-DTSTART:20141203T200000Z
-DTEND:20141203T214500Z
-SUMMARY:Claypole 0-3 Atlas
-DESCRIPTION:Копа Аргентина
-LOCATION:Rodolfo Capocasa\, Claypole\, Greater Buenos Aires
-END:VEVENT
+X-WR-CALDESC:Totes les competicions: Champions Cup\, Leagues Cup\, Libertad
+ ores.
+X-SPORTCAL-COMBINED:concacafcc,leaguescup,libertadores
 BEGIN:VEVENT
 UID:libertadores-20150218-atlas-santa-fe-dia@sportcal
 DTSTAMP:20261218T031754Z
@@ -173,46 +62,6 @@ DESCRIPTION:Copa Libertadores
 LOCATION:Estadio Monumental David Arellano\, Santiago
 END:VEVENT
 BEGIN:VEVENT
-UID:copaargentina-20150307-yupanqui-atlas-dia@sportcal
-DTSTAMP:20261217T075950Z
-DTSTART;VALUE=DATE:20150307
-DTEND;VALUE=DATE:20150308
-SUMMARY:ATLAS | Копа Аргентина | Round II | ✈️ | Yupanqui 
- 🇦🇷
-DESCRIPTION:Почеток: 21:00 (Europe/Madrid) · Копа Аргент
- ина\nСтадион: Juan Antonio Arias\, La Matanza\, Greater Buenos A
- ires
-END:VEVENT
-BEGIN:VEVENT
-UID:copaargentina-20150307-yupanqui-atlas@sportcal
-DTSTAMP:20261217T075950Z
-DTSTART:20150307T200000Z
-DTEND:20150307T214500Z
-SUMMARY:Yupanqui 1-2 Atlas
-DESCRIPTION:Копа Аргентина
-LOCATION:Juan Antonio Arias\, La Matanza\, Greater Buenos Aires
-END:VEVENT
-BEGIN:VEVENT
-UID:copaargentina-20150402-chacarita-juniors-atlas-dia@sportcal
-DTSTAMP:20261217T075950Z
-DTSTART;VALUE=DATE:20150402
-DTEND;VALUE=DATE:20150403
-SUMMARY:ATLAS | Копа Аргентина | Metropolitan Final Stage | 
- ✈️ | Chacarita Juniors 🇦🇷
-DESCRIPTION:Почеток: 21:30 (Europe/Madrid) · Копа Аргент
- ина\nСтадион: Chacarita Juniors\, Villa Maipú\, Greater Buenos 
- Aires
-END:VEVENT
-BEGIN:VEVENT
-UID:copaargentina-20150402-chacarita-juniors-atlas@sportcal
-DTSTAMP:20261217T075950Z
-DTSTART:20150402T193000Z
-DTEND:20150402T211500Z
-SUMMARY:Chacarita Juniors 1-0 Atlas
-DESCRIPTION:Копа Аргентина
-LOCATION:Chacarita Juniors\, Villa Maipú\, Greater Buenos Aires
-END:VEVENT
-BEGIN:VEVENT
 UID:libertadores-20150408-atlas-colo-colo-dia@sportcal
 DTSTAMP:20261218T031754Z
 DTSTART;VALUE=DATE:20150408
@@ -265,64 +114,6 @@ DTEND;VALUE=DATE:20150424
 SUMMARY:ATLAS | Libertadores | Grup 1 | ✈️ | Santa Fe 🇨🇴
 DESCRIPTION:Почеток: 00:45 (Europe/Madrid) · Copa Libertadores\nС
  тадион: Estadio El Campín\, Bogotá
-END:VEVENT
-BEGIN:VEVENT
-UID:copaargentina-20160716-estudiantes-lp-atlas-dia@sportcal
-DTSTAMP:20261217T075950Z
-DTSTART;VALUE=DATE:20160716
-DTEND;VALUE=DATE:20160717
-SUMMARY:ATLAS | Копа Аргентина | 1/32-финале | ✈️ | 
- Estudiantes (LP) 🇦🇷
-DESCRIPTION:Почеток: 22:10 (Europe/Madrid) · Копа Аргент
- ина\nСтадион: Estadio Padre Ernesto Martearena\, Salta\, Pcia. d
- e Salta
-END:VEVENT
-BEGIN:VEVENT
-UID:copaargentina-20160716-estudiantes-lp-atlas@sportcal
-DTSTAMP:20261217T075950Z
-DTSTART:20160716T201000Z
-DTEND:20160716T215500Z
-SUMMARY:Estudiantes (LP) 3-0 Atlas
-DESCRIPTION:Копа Аргентина
-LOCATION:Estadio Padre Ernesto Martearena\, Salta\, Pcia. de Salta
-END:VEVENT
-BEGIN:VEVENT
-UID:copaargentina-20170816-river-plate-atlas-dia@sportcal
-DTSTAMP:20261217T075950Z
-DTSTART;VALUE=DATE:20170816
-DTEND;VALUE=DATE:20170817
-SUMMARY:ATLAS | Копа Аргентина | 1/32-финале | ✈️ | 
- River Plate 🇦🇷
-DESCRIPTION:Почеток: 02:10 (Europe/Madrid) · Копа Аргент
- ина\nСтадион: Padre Ernesto Martearena\, Salta\, Pcia. de Salta
-END:VEVENT
-BEGIN:VEVENT
-UID:copaargentina-20170816-river-plate-atlas@sportcal
-DTSTAMP:20261217T075950Z
-DTSTART:20170816T001000Z
-DTEND:20170816T015500Z
-SUMMARY:River Plate 3-0 Atlas
-DESCRIPTION:Копа Аргентина
-LOCATION:Padre Ernesto Martearena\, Salta\, Pcia. de Salta
-END:VEVENT
-BEGIN:VEVENT
-UID:copaargentina-20190306-independiente-atlas-dia@sportcal
-DTSTAMP:20261217T075950Z
-DTSTART;VALUE=DATE:20190306
-DTEND;VALUE=DATE:20190307
-SUMMARY:ATLAS | Копа Аргентина | 1/32-финале | ✈️ | 
- Independiente 🇦🇷
-DESCRIPTION:Почеток: 23:30 (Europe/Madrid) · Копа Аргент
- ина\nСтадион: Florencio Sola\, Banfield\, Pcia. de Buenos Aires
-END:VEVENT
-BEGIN:VEVENT
-UID:copaargentina-20190306-independiente-atlas@sportcal
-DTSTAMP:20261217T075950Z
-DTSTART:20190306T223000Z
-DTEND:20190307T001500Z
-SUMMARY:Independiente 4-0 Atlas
-DESCRIPTION:Копа Аргентина
-LOCATION:Florencio Sola\, Banfield\, Pcia. de Buenos Aires
 END:VEVENT
 BEGIN:VEVENT
 UID:concacafcc-20230309-olimpia-atlas-dia@sportcal
@@ -402,7 +193,7 @@ LOCATION:Estadio Jalisco\, Guadalajara
 END:VEVENT
 BEGIN:VEVENT
 UID:leaguescup-20230724-new-york-city-fc-atlas@sportcal
-DTSTAMP:20261218T015512Z
+DTSTAMP:20261218T081318Z
 DTSTART:20230723T230000Z
 DTEND:20230724T004500Z
 SUMMARY:New York City FC 0-1 Atlas
@@ -411,7 +202,7 @@ LOCATION:Citi Field\, New York City\, New York
 END:VEVENT
 BEGIN:VEVENT
 UID:leaguescup-20230724-new-york-city-fc-atlas-dia@sportcal
-DTSTAMP:20261218T015512Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20230724
 DTEND;VALUE=DATE:20230725
 SUMMARY:ATLAS | Leagues Cup | Groups | ✈️ | New York City FC
@@ -420,7 +211,7 @@ DESCRIPTION:Почеток: 01:00 (Europe/Madrid) · Leagues Cup\nСтад
 END:VEVENT
 BEGIN:VEVENT
 UID:leaguescup-20230731-atlas-toronto-fc@sportcal
-DTSTAMP:20261218T015512Z
+DTSTAMP:20261218T081318Z
 DTSTART:20230730T233000Z
 DTEND:20230731T011500Z
 SUMMARY:Atlas 1-0 Toronto FC
@@ -429,7 +220,7 @@ LOCATION:BMO Field\, Toronto\, Ontario
 END:VEVENT
 BEGIN:VEVENT
 UID:leaguescup-20230731-atlas-toronto-fc-dia@sportcal
-DTSTAMP:20261218T015512Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20230731
 DTEND;VALUE=DATE:20230801
 SUMMARY:ATLAS | Leagues Cup | Groups | 🏟️ | Toronto FC
@@ -438,7 +229,7 @@ DESCRIPTION:Почеток: 01:30 (Europe/Madrid) · Leagues Cup\nСтад
 END:VEVENT
 BEGIN:VEVENT
 UID:leaguescup-20230804-atlas-new-england-revolution-dia@sportcal
-DTSTAMP:20261218T015512Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20230804
 DTEND;VALUE=DATE:20230805
 SUMMARY:ATLAS | Leagues Cup | 1/16-финале | 🏟️ | New England Rev
@@ -448,7 +239,7 @@ DESCRIPTION:Почеток: 02:00 (Europe/Madrid) · Leagues Cup\nСтад
 END:VEVENT
 BEGIN:VEVENT
 UID:leaguescup-20230804-atlas-new-england-revolution@sportcal
-DTSTAMP:20261218T015512Z
+DTSTAMP:20261218T081318Z
 DTSTART:20230804T000000Z
 DTEND:20230804T014500Z
 SUMMARY:Atlas 2-2 New England Revolution
@@ -457,7 +248,7 @@ LOCATION:Gillette Stadium\, Foxborough\, Massachusetts
 END:VEVENT
 BEGIN:VEVENT
 UID:leaguescup-20240728-houston-dynamo-fc-atlas-dia@sportcal
-DTSTAMP:20261218T015512Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20240728
 DTEND;VALUE=DATE:20240729
 SUMMARY:ATLAS | Leagues Cup | Groups | ✈️ | Houston Dynamo FC
@@ -466,7 +257,7 @@ DESCRIPTION:Почеток: 03:00 (Europe/Madrid) · Leagues Cup\nСтад
 END:VEVENT
 BEGIN:VEVENT
 UID:leaguescup-20240728-houston-dynamo-fc-atlas@sportcal
-DTSTAMP:20261218T015512Z
+DTSTAMP:20261218T081318Z
 DTSTART:20240728T010000Z
 DTEND:20240728T024500Z
 SUMMARY:Houston Dynamo FC 0-1 Atlas
@@ -475,7 +266,7 @@ LOCATION:Shell Energy Stadium\, Houston\, Texas
 END:VEVENT
 BEGIN:VEVENT
 UID:leaguescup-20240802-real-salt-lake-atlas-dia@sportcal
-DTSTAMP:20261218T015512Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20240802
 DTEND;VALUE=DATE:20240803
 SUMMARY:ATLAS | Leagues Cup | Groups | ✈️ | Real Salt Lake
@@ -484,7 +275,7 @@ DESCRIPTION:Почеток: 05:00 (Europe/Madrid) · Leagues Cup\nСтад
 END:VEVENT
 BEGIN:VEVENT
 UID:leaguescup-20240802-real-salt-lake-atlas@sportcal
-DTSTAMP:20261218T015512Z
+DTSTAMP:20261218T081318Z
 DTSTART:20240802T030000Z
 DTEND:20240802T044500Z
 SUMMARY:Real Salt Lake 2-1 Atlas
@@ -493,7 +284,7 @@ LOCATION:America First Field\, Sandy\, Utah
 END:VEVENT
 BEGIN:VEVENT
 UID:leaguescup-20240810-club-america-atlas-dia@sportcal
-DTSTAMP:20261218T015512Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20240810
 DTEND;VALUE=DATE:20240811
 SUMMARY:ATLAS | Leagues Cup | 1/16-финале | ✈️ | Club América
@@ -502,7 +293,7 @@ DESCRIPTION:Почеток: 07:00 (Europe/Madrid) · Leagues Cup\nСтад
 END:VEVENT
 BEGIN:VEVENT
 UID:leaguescup-20240810-club-america-atlas@sportcal
-DTSTAMP:20261218T015512Z
+DTSTAMP:20261218T081318Z
 DTSTART:20240810T050000Z
 DTEND:20240810T064500Z
 SUMMARY:Club América 2-1 Atlas
@@ -511,7 +302,7 @@ LOCATION:Snapdragon Stadium\, San Diego\, California
 END:VEVENT
 BEGIN:VEVENT
 UID:leaguescup-20250731-inter-miami-cf-atlas@sportcal
-DTSTAMP:20261218T015512Z
+DTSTAMP:20261218T081318Z
 DTSTART:20250730T233000Z
 DTEND:20250731T011500Z
 SUMMARY:Inter Miami CF 2-1 Atlas
@@ -520,7 +311,7 @@ LOCATION:Chase Stadium\, Fort Lauderdale\, Florida
 END:VEVENT
 BEGIN:VEVENT
 UID:leaguescup-20250731-inter-miami-cf-atlas-dia@sportcal
-DTSTAMP:20261218T015512Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20250731
 DTEND;VALUE=DATE:20250801
 SUMMARY:ATLAS | Leagues Cup | К1 | ✈️ | Inter Miami CF
@@ -529,7 +320,7 @@ DESCRIPTION:Почеток: 01:30 (Europe/Madrid) · Leagues Cup\nСтад
 END:VEVENT
 BEGIN:VEVENT
 UID:leaguescup-20250803-orlando-city-sc-atlas@sportcal
-DTSTAMP:20261218T015512Z
+DTSTAMP:20261218T081318Z
 DTSTART:20250802T220000Z
 DTEND:20250802T234500Z
 SUMMARY:Orlando City SC 3-1 Atlas
@@ -538,7 +329,7 @@ LOCATION:Inter&Co Stadium\, Orlando\, Florida
 END:VEVENT
 BEGIN:VEVENT
 UID:leaguescup-20250803-orlando-city-sc-atlas-dia@sportcal
-DTSTAMP:20261218T015512Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20250803
 DTEND;VALUE=DATE:20250804
 SUMMARY:ATLAS | Leagues Cup | К2 | ✈️ | Orlando City SC
@@ -547,7 +338,7 @@ DESCRIPTION:Почеток: 00:00 (Europe/Madrid) · Leagues Cup\nСтад
 END:VEVENT
 BEGIN:VEVENT
 UID:leaguescup-20250807-atlanta-united-fc-atlas@sportcal
-DTSTAMP:20261218T015512Z
+DTSTAMP:20261218T081318Z
 DTSTART:20250806T233000Z
 DTEND:20250807T011500Z
 SUMMARY:Atlanta United FC 4-1 Atlas
@@ -556,7 +347,7 @@ LOCATION:Mercedes-Benz Stadium\, Atlanta\, Georgia
 END:VEVENT
 BEGIN:VEVENT
 UID:leaguescup-20250807-atlanta-united-fc-atlas-dia@sportcal
-DTSTAMP:20261218T015512Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20250807
 DTEND;VALUE=DATE:20250808
 SUMMARY:ATLAS | Leagues Cup | К3 | ✈️ | Atlanta United FC

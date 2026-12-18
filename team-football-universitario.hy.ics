@@ -4,9 +4,8 @@ PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Universitario · Totes les competicions
-X-WR-CALDESC:Totes les competicions: Central American Cup\, Copa del Rey\, 
- Libertadores\, Sudamericana.
-X-SPORTCAL-COMBINED:concacafcac,copadelrey,libertadores,sudamericana
+X-WR-CALDESC:Totes les competicions: Libertadores\, Sudamericana.
+X-SPORTCAL-COMBINED:libertadores,sudamericana
 BEGIN:VEVENT
 UID:sudamericana-20110902-deportivo-anzoategui-universitario-dia@sportcal
 DTSTAMP:20261218T031804Z
@@ -647,25 +646,6 @@ DESCRIPTION:Copa Libertadores
 LOCATION:Estadio Nacional\, Lima
 END:VEVENT
 BEGIN:VEVENT
-UID:copadelrey-20221019-santa-amalia-universitario-dia@sportcal
-DTSTAMP:20261217T075950Z
-DTSTART;VALUE=DATE:20221019
-DTEND;VALUE=DATE:20221020
-SUMMARY:UNIVERSITARIO | Կոպա դել Ռեյ | Նախնական փուլ 
- | ✈️ | Santa Amalia 🇪🇸
-DESCRIPTION:Սկիզբ: 20:00 (Europe/Madrid) · Կոպա դել Ռեյ\nՄ
- արզադաշտ: Municipal\, Santa Amalia
-END:VEVENT
-BEGIN:VEVENT
-UID:copadelrey-20221019-santa-amalia-universitario@sportcal
-DTSTAMP:20261217T075950Z
-DTSTART:20221019T180000Z
-DTEND:20221019T194500Z
-SUMMARY:Santa Amalia 2-1 Universitario
-DESCRIPTION:Կոպա դել Ռեյ
-LOCATION:Municipal\, Santa Amalia
-END:VEVENT
-BEGIN:VEVENT
 UID:sudamericana-20230310-universitario-cienciano-dia@sportcal
 DTSTAMP:20261218T031804Z
 DTSTART;VALUE=DATE:20230310
@@ -832,83 +812,6 @@ DTEND:20230719T021500Z
 SUMMARY:Universitario 1-2 Corinthians
 DESCRIPTION:Copa Sudamericana
 LOCATION:Estadio Monumental\, Lima
-END:VEVENT
-BEGIN:VEVENT
-UID:concacafcac-20230809-coban-imperial-universitario-dia@sportcal
-DTSTAMP:20261218T015757Z
-DTSTART;VALUE=DATE:20230809
-DTEND;VALUE=DATE:20230810
-SUMMARY:UNIVERSITARIO | Central American Cup | Խումբ A | ✈️ | Cob
- án Imperial
-DESCRIPTION:Սկիզբ: 04:00 (Europe/Madrid) · CONCACAF Central American 
- Cup\nՄարզադաշտ: Estadio Doroteo Guamuch Flores\, Guatemala City
-END:VEVENT
-BEGIN:VEVENT
-UID:concacafcac-20230809-coban-imperial-universitario@sportcal
-DTSTAMP:20261218T015757Z
-DTSTART:20230809T020000Z
-DTEND:20230809T034500Z
-SUMMARY:Cobán Imperial 0-0 Universitario
-DESCRIPTION:CONCACAF Central American Cup
-LOCATION:Estadio Doroteo Guamuch Flores\, Guatemala City
-END:VEVENT
-BEGIN:VEVENT
-UID:concacafcac-20230816-universitario-jocoro@sportcal
-DTSTAMP:20261218T015757Z
-DTSTART:20230815T230000Z
-DTEND:20230816T004500Z
-SUMMARY:Universitario 4-1 Jocoro
-DESCRIPTION:CONCACAF Central American Cup
-LOCATION:Estadio Universidad Latina\, Penonomé
-END:VEVENT
-BEGIN:VEVENT
-UID:concacafcac-20230816-universitario-jocoro-dia@sportcal
-DTSTAMP:20261218T015757Z
-DTSTART;VALUE=DATE:20230816
-DTEND;VALUE=DATE:20230817
-SUMMARY:UNIVERSITARIO | Central American Cup | Խումբ A | 🏟️ | Joc
- oro
-DESCRIPTION:Սկիզբ: 01:00 (Europe/Madrid) · CONCACAF Central American 
- Cup\nՄարզադաշտ: Estadio Universidad Latina\, Penonomé
-END:VEVENT
-BEGIN:VEVENT
-UID:concacafcac-20230824-universitario-saprissa-dia@sportcal
-DTSTAMP:20261218T015757Z
-DTSTART;VALUE=DATE:20230824
-DTEND;VALUE=DATE:20230825
-SUMMARY:UNIVERSITARIO | Central American Cup | Խումբ A | 🏟️ | Sap
- rissa
-DESCRIPTION:Սկիզբ: 03:00 (Europe/Madrid) · CONCACAF Central American 
- Cup\nՄարզադաշտ: Estadio Universidad Latina\, Penonomé
-END:VEVENT
-BEGIN:VEVENT
-UID:concacafcac-20230824-universitario-saprissa@sportcal
-DTSTAMP:20261218T015757Z
-DTSTART:20230824T010000Z
-DTEND:20230824T024500Z
-SUMMARY:Universitario 0-0 Saprissa
-DESCRIPTION:CONCACAF Central American Cup
-LOCATION:Estadio Universidad Latina\, Penonomé
-END:VEVENT
-BEGIN:VEVENT
-UID:concacafcac-20230830-cartagines-universitario-dia@sportcal
-DTSTAMP:20261218T015757Z
-DTSTART;VALUE=DATE:20230830
-DTEND;VALUE=DATE:20230831
-SUMMARY:UNIVERSITARIO | Central American Cup | Խումբ A | ✈️ | Cart
- aginés
-DESCRIPTION:Սկիզբ: 02:00 (Europe/Madrid) · CONCACAF Central American 
- Cup\nՄարզադաշտ: Estadio José Rafael Fello Meza Ivankovich\, Cart
- ago
-END:VEVENT
-BEGIN:VEVENT
-UID:concacafcac-20230830-cartagines-universitario@sportcal
-DTSTAMP:20261218T015757Z
-DTSTART:20230830T000000Z
-DTEND:20230830T014500Z
-SUMMARY:Cartaginés 2-2 Universitario
-DESCRIPTION:CONCACAF Central American Cup
-LOCATION:Estadio José Rafael Fello Meza Ivankovich\, Cartago
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20240403-universitario-ldu-quito-dia@sportcal
@@ -1170,44 +1073,6 @@ DTEND:20250822T021500Z
 SUMMARY:Palmeiras 0-0 Universitario
 DESCRIPTION:Copa Libertadores
 LOCATION:Allianz Parque\, São Paulo
-END:VEVENT
-BEGIN:VEVENT
-UID:copadelrey-20250927-inter-de-valdemoro-universitario-dia@sportcal
-DTSTAMP:20261217T075950Z
-DTSTART;VALUE=DATE:20250927
-DTEND;VALUE=DATE:20250928
-SUMMARY:UNIVERSITARIO | Կոպա դել Ռեյ | Նախնական փուլ 
- - Առաջին խաղ | ✈️ | Inter de Valdemoro 🇪🇸
-DESCRIPTION:Սկիզբ: 20:00 (Europe/Madrid) · Կոպա դել Ռեյ\nՄ
- արզադաշտ: Estadio Amelia del Castillo\, Valdemoro
-END:VEVENT
-BEGIN:VEVENT
-UID:copadelrey-20250927-inter-de-valdemoro-universitario@sportcal
-DTSTAMP:20261217T075950Z
-DTSTART:20250927T180000Z
-DTEND:20250927T194500Z
-SUMMARY:Inter de Valdemoro 1-1 Universitario
-DESCRIPTION:Կոպա դել Ռեյ
-LOCATION:Estadio Amelia del Castillo\, Valdemoro
-END:VEVENT
-BEGIN:VEVENT
-UID:copadelrey-20251004-universitario-inter-de-valdemoro-dia@sportcal
-DTSTAMP:20261217T075950Z
-DTSTART;VALUE=DATE:20251004
-DTEND;VALUE=DATE:20251005
-SUMMARY:UNIVERSITARIO | Կոպա դել Ռեյ | Նախնական փուլ 
- - Պատասխան խաղ | 🏟️ | Inter de Valdemoro 🇪🇸
-DESCRIPTION:Սկիզբ: 22:00 (Europe/Madrid) · Կոպա դել Ռեյ\nՄ
- արզադաշտ: Campo Nicolás Sánchez Santana\, Las Palmas
-END:VEVENT
-BEGIN:VEVENT
-UID:copadelrey-20251004-universitario-inter-de-valdemoro@sportcal
-DTSTAMP:20261217T075950Z
-DTSTART:20251004T200000Z
-DTEND:20251004T214500Z
-SUMMARY:Universitario 1-3 Inter de Valdemoro
-DESCRIPTION:Կոպա դել Ռեյ
-LOCATION:Campo Nicolás Sánchez Santana\, Las Palmas
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20260408-deportes-tolima-universitario-dia@sportcal

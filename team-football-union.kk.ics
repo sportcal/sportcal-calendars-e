@@ -3,129 +3,12 @@ VERSION:2.0
 PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Real Unión · Totes les competicions
-X-WR-CALDESC:Totes les competicions: Copa Argentina\, Copa del Rey\, Latvia
- n Cup\, Primera Federación\, Primera Federación\, Segunda Federación\, 
- Sudamericana.
-X-SPORTCAL-COMBINED:copaargentina,copadelrey,latviancup,primerafederaciong1
- ,primerafederaciong2,segundafederacion-g2,sudamericana
-BEGIN:VEVENT
-UID:copadelrey-20100825-real-union-burgos-dia@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20100825
-DTEND;VALUE=DATE:20100826
-SUMMARY:REAL UNIÓN | Копа дель Рей | Бірінші кезең 
- | 🏟️ | Burgos 🇪🇸
-DESCRIPTION:Басталуы: 19:30 (Europe/Madrid) · Копа дель Р
- ей\nСтадион: Gal\, Irun
-END:VEVENT
-BEGIN:VEVENT
-UID:copadelrey-20100825-real-union-burgos@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART:20100825T173000Z
-DTEND:20100825T191500Z
-SUMMARY:Real Unión 1-0 Burgos
-DESCRIPTION:Копа дель Рей
-LOCATION:Gal\, Irun
-END:VEVENT
-BEGIN:VEVENT
-UID:copadelrey-20100901-teruel-real-union-dia@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20100901
-DTEND;VALUE=DATE:20100902
-SUMMARY:REAL UNIÓN | Копа дель Рей | Екінші кезең | 
- ✈️ | Teruel 🇪🇸
-DESCRIPTION:Басталуы: 20:30 (Europe/Madrid) · Копа дель Р
- ей\nСтадион: Estadio Pinilla\, Teruel
-END:VEVENT
-BEGIN:VEVENT
-UID:copadelrey-20100901-teruel-real-union@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART:20100901T183000Z
-DTEND:20100901T201500Z
-SUMMARY:Teruel 0-1 Real Unión
-DESCRIPTION:Копа дель Рей
-LOCATION:Estadio Pinilla\, Teruel
-END:VEVENT
-BEGIN:VEVENT
-UID:copadelrey-20100908-real-union-orihuela-dia@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20100908
-DTEND;VALUE=DATE:20100909
-SUMMARY:REAL UNIÓN | Копа дель Рей | Үшінші кезең | 
- 🏟️ | Orihuela 🇪🇸
-DESCRIPTION:Басталуы: 21:00 (Europe/Madrid) · Копа дель Р
- ей\nСтадион: Estadio Gal\, Irún
-END:VEVENT
-BEGIN:VEVENT
-UID:copadelrey-20100908-real-union-orihuela@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART:20100908T190000Z
-DTEND:20100908T204500Z
-SUMMARY:Real Unión 1-0 Orihuela
-DESCRIPTION:Копа дель Рей
-LOCATION:Estadio Gal\, Irún
-END:VEVENT
-BEGIN:VEVENT
-UID:copadelrey-20101027-real-union-sevilla-dia@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20101027
-DTEND;VALUE=DATE:20101028
-SUMMARY:REAL UNIÓN | Копа дель Рей | 1/16 финал - Бірі
- нші матч | 🏟️ | Sevilla FC 🇪🇸
-DESCRIPTION:Басталуы: 20:00 (Europe/Madrid) · Копа дель Р
- ей\nСтадион: Stadium Gal\, Irún
-END:VEVENT
-BEGIN:VEVENT
-UID:copadelrey-20101027-real-union-sevilla@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART:20101027T180000Z
-DTEND:20101027T194500Z
-SUMMARY:Real Unión 0-4 Sevilla FC
-DESCRIPTION:Копа дель Рей
-LOCATION:Stadium Gal\, Irún
-END:VEVENT
-BEGIN:VEVENT
-UID:copadelrey-20101110-sevilla-real-union-dia@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20101110
-DTEND;VALUE=DATE:20101111
-SUMMARY:REAL UNIÓN | Копа дель Рей | 1/16 финал - Қары
- мта матч | ✈️ | Sevilla FC 🇪🇸
-DESCRIPTION:Басталуы: 21:00 (Europe/Madrid) · Копа дель Р
- ей\nСтадион: Ramón Sánchez Pizjuán Stadium\, Seville
-END:VEVENT
-BEGIN:VEVENT
-UID:copadelrey-20101110-sevilla-real-union@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART:20101110T200000Z
-DTEND:20101110T214500Z
-SUMMARY:Sevilla FC 6-1 Real Unión
-DESCRIPTION:Копа дель Рей
-LOCATION:Ramón Sánchez Pizjuán Stadium\, Seville
-END:VEVENT
-BEGIN:VEVENT
-UID:copadelrey-20110831-noja-real-union-dia@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20110831
-DTEND;VALUE=DATE:20110901
-SUMMARY:REAL UNIÓN | Копа дель Рей | Бірінші кезең 
- | ✈️ | Noja 🇪🇸
-DESCRIPTION:Басталуы: 18:00 (Europe/Madrid) · Копа дель Р
- ей\nСтадион: La Caseta\, Noja (Cantabria)
-END:VEVENT
-BEGIN:VEVENT
-UID:copadelrey-20110831-noja-real-union@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART:20110831T160000Z
-DTEND:20110831T174500Z
-SUMMARY:Noja 2-1 Real Unión
-DESCRIPTION:Копа дель Рей
-LOCATION:La Caseta\, Noja (Cantabria)
-END:VEVENT
+X-WR-CALNAME:Unión · Totes les competicions
+X-WR-CALDESC:Totes les competicions: Copa Argentina\, Sudamericana.
+X-SPORTCAL-COMBINED:copaargentina,sudamericana
 BEGIN:VEVENT
 UID:copaargentina-20130325-union-gimnasia-y-esgrima-cdu-dia@sportcal
-DTSTAMP:20261218T081318Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20130325
 DTEND;VALUE=DATE:20130326
 SUMMARY:UNIÓN | Копа Аргентина | Zone 4 | 🏟️ | Gimnasia 
@@ -134,7 +17,7 @@ DESCRIPTION:Копа Аргентина
 END:VEVENT
 BEGIN:VEVENT
 UID:copaargentina-20130325-union-gimnasia-y-esgrima-cdu@sportcal
-DTSTAMP:20261218T081318Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20130325
 DTEND;VALUE=DATE:20130326
 SUMMARY:Unión 1-1 Gimnasia y Esgrima (CdU)
@@ -142,27 +25,8 @@ DESCRIPTION:Копа Аргентина\nGimnasia y Esgrima (CdU) won 8–7
   on penalties.
 END:VEVENT
 BEGIN:VEVENT
-UID:copadelrey-20130904-laudio-real-union-dia@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20130904
-DTEND;VALUE=DATE:20130905
-SUMMARY:REAL UNIÓN | Копа дель Рей | Бірінші кезең 
- | ✈️ | Laudio 🇪🇸
-DESCRIPTION:Басталуы: 19:30 (Europe/Madrid) · Копа дель Р
- ей\nСтадион: Ellakuri\, Laudio-Llodio
-END:VEVENT
-BEGIN:VEVENT
-UID:copadelrey-20130904-laudio-real-union@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART:20130904T173000Z
-DTEND:20130904T191500Z
-SUMMARY:Laudio 3-1 Real Unión
-DESCRIPTION:Копа дель Рей
-LOCATION:Ellakuri\, Laudio-Llodio
-END:VEVENT
-BEGIN:VEVENT
 UID:copaargentina-20140430-juventud-unida-univ-union-dia@sportcal
-DTSTAMP:20261218T081318Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20140430
 DTEND;VALUE=DATE:20140501
 SUMMARY:UNIÓN | Копа Аргентина | Final Round II | ✈️ | Ju
@@ -172,7 +36,7 @@ DESCRIPTION:Копа Аргентина\nСтадион: Estadio Provincial
 END:VEVENT
 BEGIN:VEVENT
 UID:copaargentina-20140430-juventud-unida-univ-union@sportcal
-DTSTAMP:20261218T081318Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20140430
 DTEND;VALUE=DATE:20140501
 SUMMARY:Juventud Unida Univ. 0-0 Unión
@@ -183,7 +47,7 @@ LOCATION:Estadio Provincial Juan Gilberto Funes\, La Punta\, Pcia. de San L
 END:VEVENT
 BEGIN:VEVENT
 UID:copaargentina-20150520-union-deportivo-armenio-dia@sportcal
-DTSTAMP:20261218T081318Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20150520
 DTEND;VALUE=DATE:20150521
 SUMMARY:UNIÓN | Копа Аргентина | 1/32 финал | 🏟️ | 
@@ -194,7 +58,7 @@ DESCRIPTION:Басталуы: 20:00 (Europe/Madrid) · Копа Арген
 END:VEVENT
 BEGIN:VEVENT
 UID:copaargentina-20150520-union-deportivo-armenio@sportcal
-DTSTAMP:20261218T081318Z
+DTSTAMP:20261217T075950Z
 DTSTART:20150520T180000Z
 DTEND:20150520T194500Z
 SUMMARY:Unión 2-1 Deportivo Armenio
@@ -203,7 +67,7 @@ LOCATION:Estadio Juan Domingo Perón\, Córdoba\, Pcia. de Córdoba
 END:VEVENT
 BEGIN:VEVENT
 UID:copaargentina-20150716-union-gimnasia-y-esgrima-lp-dia@sportcal
-DTSTAMP:20261218T081318Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20150716
 DTEND;VALUE=DATE:20150717
 SUMMARY:UNIÓN | Копа Аргентина | 1/16 финал | 🏟️ | 
@@ -214,7 +78,7 @@ DESCRIPTION:Басталуы: 02:10 (Europe/Madrid) · Копа Арген
 END:VEVENT
 BEGIN:VEVENT
 UID:copaargentina-20150716-union-gimnasia-y-esgrima-lp@sportcal
-DTSTAMP:20261218T081318Z
+DTSTAMP:20261217T075950Z
 DTSTART:20150716T001000Z
 DTEND:20150716T015500Z
 SUMMARY:Unión 0-0 Gimnasia y Esgrima (LP)
@@ -223,27 +87,8 @@ DESCRIPTION:Копа Аргентина\nGimnasia y Esgrima (LP) won 6–5
 LOCATION:Estadio Antonio Romero\, Formosa\, Pcia. de Formosa
 END:VEVENT
 BEGIN:VEVENT
-UID:copadelrey-20150902-ebro-real-union-dia@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20150902
-DTEND;VALUE=DATE:20150903
-SUMMARY:REAL UNIÓN | Копа дель Рей | Бірінші кезең 
- | ✈️ | Ebro 🇪🇸
-DESCRIPTION:Басталуы: 18:30 (Europe/Madrid) · Копа дель Р
- ей\nСтадион: La Almozara\, Zaragoza
-END:VEVENT
-BEGIN:VEVENT
-UID:copadelrey-20150902-ebro-real-union@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART:20150902T163000Z
-DTEND:20150902T181500Z
-SUMMARY:Ebro 2-2 Real Unión
-DESCRIPTION:Копа дель Рей\nEbro won 4–3 on penalties.
-LOCATION:La Almozara\, Zaragoza
-END:VEVENT
-BEGIN:VEVENT
 UID:copaargentina-20160518-union-atletico-parana-dia@sportcal
-DTSTAMP:20261218T081318Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20160518
 DTEND;VALUE=DATE:20160519
 SUMMARY:UNIÓN | Копа Аргентина | 1/32 финал | 🏟️ | 
@@ -254,7 +99,7 @@ DESCRIPTION:Басталуы: 02:10 (Europe/Madrid) · Копа Арген
 END:VEVENT
 BEGIN:VEVENT
 UID:copaargentina-20160518-union-atletico-parana@sportcal
-DTSTAMP:20261218T081318Z
+DTSTAMP:20261217T075950Z
 DTSTART:20160518T001000Z
 DTEND:20160518T015500Z
 SUMMARY:Unión 1-1 Atlético Paraná
@@ -263,7 +108,7 @@ LOCATION:Estadio Nuevo Monumental\, Rafaela\, Pcia. de Santa Fe
 END:VEVENT
 BEGIN:VEVENT
 UID:copaargentina-20160813-union-aconquija-union@sportcal
-DTSTAMP:20261218T081318Z
+DTSTAMP:20261217T075950Z
 DTSTART:20160812T223000Z
 DTEND:20160813T001500Z
 SUMMARY:Unión Aconquija 1-3 Unión
@@ -273,7 +118,7 @@ LOCATION:Estadio Presbítero Bartolomé Grella\, Paraná\, Pcia. de Entre R
 END:VEVENT
 BEGIN:VEVENT
 UID:copaargentina-20160813-union-aconquija-union-dia@sportcal
-DTSTAMP:20261218T081318Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20160813
 DTEND;VALUE=DATE:20160814
 SUMMARY:UNIÓN | Копа Аргентина | 1/16 финал | ✈️ | U
@@ -283,27 +128,8 @@ DESCRIPTION:Басталуы: 00:30 (Europe/Madrid) · Копа Арген
  , Pcia. de Entre Ríos
 END:VEVENT
 BEGIN:VEVENT
-UID:copadelrey-20160831-albacete-real-union-dia@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20160831
-DTEND;VALUE=DATE:20160901
-SUMMARY:REAL UNIÓN | Копа дель Рей | Бірінші кезең 
- | ✈️ | Albacete 🇪🇸
-DESCRIPTION:Басталуы: 21:00 (Europe/Madrid) · Копа дель Р
- ей\nСтадион: Carlos Belmonte\, Albacete
-END:VEVENT
-BEGIN:VEVENT
-UID:copadelrey-20160831-albacete-real-union@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART:20160831T190000Z
-DTEND:20160831T204500Z
-SUMMARY:Albacete 2-1 Real Unión
-DESCRIPTION:Копа дель Рей
-LOCATION:Carlos Belmonte\, Albacete
-END:VEVENT
-BEGIN:VEVENT
 UID:copaargentina-20160903-union-estudiantes-lp-dia@sportcal
-DTSTAMP:20261218T081318Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20160903
 DTEND;VALUE=DATE:20160904
 SUMMARY:UNIÓN | Копа Аргентина | 1/8 финал | 🏟️ | E
@@ -314,7 +140,7 @@ DESCRIPTION:Басталуы: 21:10 (Europe/Madrid) · Копа Арген
 END:VEVENT
 BEGIN:VEVENT
 UID:copaargentina-20160903-union-estudiantes-lp@sportcal
-DTSTAMP:20261218T081318Z
+DTSTAMP:20261217T075950Z
 DTSTART:20160903T191000Z
 DTEND:20160903T205500Z
 SUMMARY:Unión 0-0 Estudiantes (LP)
@@ -323,7 +149,7 @@ LOCATION:Estadio Julio Humberto Grondona\, Sarandí\, Pcia. de Buenos Aires
 END:VEVENT
 BEGIN:VEVENT
 UID:copaargentina-20161028-river-plate-union-dia@sportcal
-DTSTAMP:20261218T081318Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20161028
 DTEND;VALUE=DATE:20161029
 SUMMARY:UNIÓN | Копа Аргентина | Ширек финалдар 
@@ -334,7 +160,7 @@ DESCRIPTION:Басталуы: 02:10 (Europe/Madrid) · Копа Арген
 END:VEVENT
 BEGIN:VEVENT
 UID:copaargentina-20161028-river-plate-union@sportcal
-DTSTAMP:20261218T081318Z
+DTSTAMP:20261217T075950Z
 DTSTART:20161028T001000Z
 DTEND:20161028T015500Z
 SUMMARY:River Plate 3-0 Unión
@@ -343,7 +169,7 @@ LOCATION:José María Minella\, Mar del Plata\, Pcia. de Buenos Aires
 END:VEVENT
 BEGIN:VEVENT
 UID:copaargentina-20170629-union-nueva-chicago-dia@sportcal
-DTSTAMP:20261218T081318Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20170629
 DTEND;VALUE=DATE:20170630
 SUMMARY:UNIÓN | Копа Аргентина | 1/32 финал | 🏟️ | 
@@ -354,7 +180,7 @@ DESCRIPTION:Басталуы: 23:00 (Europe/Madrid) · Копа Арген
 END:VEVENT
 BEGIN:VEVENT
 UID:copaargentina-20170629-union-nueva-chicago@sportcal
-DTSTAMP:20261218T081318Z
+DTSTAMP:20261217T075950Z
 DTSTART:20170629T210000Z
 DTEND:20170629T224500Z
 SUMMARY:Unión 0-0 Nueva Chicago
@@ -363,7 +189,7 @@ LOCATION:Florencio Sola\, Banfield\, Pcia. de Buenos Aires
 END:VEVENT
 BEGIN:VEVENT
 UID:copaargentina-20170817-lanus-union-dia@sportcal
-DTSTAMP:20261218T081318Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20170817
 DTEND;VALUE=DATE:20170818
 SUMMARY:UNIÓN | Копа Аргентина | 1/16 финал | ✈️ | L
@@ -374,7 +200,7 @@ DESCRIPTION:Басталуы: 02:10 (Europe/Madrid) · Копа Арген
 END:VEVENT
 BEGIN:VEVENT
 UID:copaargentina-20170817-lanus-union@sportcal
-DTSTAMP:20261218T081318Z
+DTSTAMP:20261217T075950Z
 DTSTART:20170817T001000Z
 DTEND:20170817T015500Z
 SUMMARY:Lanús 1-2 Unión
@@ -382,27 +208,8 @@ DESCRIPTION:Копа Аргентина
 LOCATION:Julio Humberto Grondona\, Sarandí\, Pcia. de Buenos Aires
 END:VEVENT
 BEGIN:VEVENT
-UID:copadelrey-20170830-calahorra-real-union-dia@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20170830
-DTEND;VALUE=DATE:20170831
-SUMMARY:REAL UNIÓN | Копа дель Рей | Бірінші кезең 
- | ✈️ | Calahorra 🇪🇸
-DESCRIPTION:Басталуы: 18:00 (Europe/Madrid) · Копа дель Р
- ей\nСтадион: La Planilla\, Calahorra
-END:VEVENT
-BEGIN:VEVENT
-UID:copadelrey-20170830-calahorra-real-union@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART:20170830T160000Z
-DTEND:20170830T174500Z
-SUMMARY:Calahorra 1-0 Real Unión
-DESCRIPTION:Копа дель Рей
-LOCATION:La Planilla\, Calahorra
-END:VEVENT
-BEGIN:VEVENT
 UID:copaargentina-20171004-union-deportivo-moron-dia@sportcal
-DTSTAMP:20261218T081318Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20171004
 DTEND;VALUE=DATE:20171005
 SUMMARY:UNIÓN | Копа Аргентина | 1/8 финал | 🏟️ | D
@@ -412,7 +219,7 @@ DESCRIPTION:Басталуы: 23:00 (Europe/Madrid) · Копа Арген
 END:VEVENT
 BEGIN:VEVENT
 UID:copaargentina-20171004-union-deportivo-moron@sportcal
-DTSTAMP:20261218T081318Z
+DTSTAMP:20261217T075950Z
 DTSTART:20171004T210000Z
 DTEND:20171004T224500Z
 SUMMARY:Unión 0-0 Deportivo Morón
@@ -422,7 +229,7 @@ LOCATION:Presidente Perón\, Córdoba\, Pcia. de Córdoba
 END:VEVENT
 BEGIN:VEVENT
 UID:copaargentina-20180517-union-juventud-unida-g-dia@sportcal
-DTSTAMP:20261218T081318Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20180517
 DTEND;VALUE=DATE:20180518
 SUMMARY:UNIÓN | Копа Аргентина | 1/32 финал | 🏟️ | 
@@ -433,7 +240,7 @@ DESCRIPTION:Басталуы: 22:10 (Europe/Madrid) · Копа Арген
 END:VEVENT
 BEGIN:VEVENT
 UID:copaargentina-20180517-union-juventud-unida-g@sportcal
-DTSTAMP:20261218T081318Z
+DTSTAMP:20261217T075950Z
 DTSTART:20180517T201000Z
 DTEND:20180517T215500Z
 SUMMARY:Unión 2-0 Juventud Unida (G)
@@ -442,7 +249,7 @@ LOCATION:Presbítero Bartolomé Grella\, Paraná\, Pcia. de Entre Ríos
 END:VEVENT
 BEGIN:VEVENT
 UID:copaargentina-20180910-sarmiento-r-union@sportcal
-DTSTAMP:20261218T081318Z
+DTSTAMP:20261217T075950Z
 DTSTART:20180909T231000Z
 DTEND:20180910T005500Z
 SUMMARY:Sarmiento (R) 2-1 Unión
@@ -451,7 +258,7 @@ LOCATION:Florencio Sola\, Banfield\, Pcia. de Buenos Aires
 END:VEVENT
 BEGIN:VEVENT
 UID:copaargentina-20180910-sarmiento-r-union-dia@sportcal
-DTSTAMP:20261218T081318Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20180910
 DTEND;VALUE=DATE:20180911
 SUMMARY:UNIÓN | Копа Аргентина | 1/16 финал | ✈️ | S
@@ -462,7 +269,7 @@ DESCRIPTION:Басталуы: 01:10 (Europe/Madrid) · Копа Арген
 END:VEVENT
 BEGIN:VEVENT
 UID:sudamericana-20190321-union-independiente-del-valle-dia@sportcal
-DTSTAMP:20261218T081318Z
+DTSTAMP:20261218T031804Z
 DTSTART;VALUE=DATE:20190321
 DTEND;VALUE=DATE:20190322
 SUMMARY:UNIÓN | Sudamericana | First stage | 🏟️ | Independiente del V
@@ -472,7 +279,7 @@ DESCRIPTION:Басталуы: 01:30 (Europe/Madrid) · Copa Sudamericana\n
 END:VEVENT
 BEGIN:VEVENT
 UID:sudamericana-20190321-union-independiente-del-valle@sportcal
-DTSTAMP:20261218T081318Z
+DTSTAMP:20261218T031804Z
 DTSTART:20190321T003000Z
 DTEND:20190321T021500Z
 SUMMARY:Unión 2-0 Independiente del Valle
@@ -481,7 +288,7 @@ LOCATION:Estadio 15 de Abril\, Santa Fe
 END:VEVENT
 BEGIN:VEVENT
 UID:sudamericana-20190418-independiente-del-valle-union-dia@sportcal
-DTSTAMP:20261218T081318Z
+DTSTAMP:20261218T031804Z
 DTSTART;VALUE=DATE:20190418
 DTEND;VALUE=DATE:20190419
 SUMMARY:UNIÓN | Sudamericana | First stage | ✈️ | Independiente del Va
@@ -491,7 +298,7 @@ DESCRIPTION:Басталуы: 02:30 (Europe/Madrid) · Copa Sudamericana\n
 END:VEVENT
 BEGIN:VEVENT
 UID:sudamericana-20190418-independiente-del-valle-union@sportcal
-DTSTAMP:20261218T081318Z
+DTSTAMP:20261218T031804Z
 DTSTART:20190418T003000Z
 DTEND:20190418T021500Z
 SUMMARY:Independiente del Valle 2-0 Unión
@@ -500,7 +307,7 @@ LOCATION:Estadio Olímpico Atahualpa\, Quito
 END:VEVENT
 BEGIN:VEVENT
 UID:copaargentina-20190426-union-barracas-central@sportcal
-DTSTAMP:20261218T081318Z
+DTSTAMP:20261217T075950Z
 DTSTART:20190425T231000Z
 DTEND:20190426T005500Z
 SUMMARY:Unión 0-1 Barracas Central
@@ -509,7 +316,7 @@ LOCATION:Julio Humberto Grondona\, Sarandí\, Pcia. de Buenos Aires
 END:VEVENT
 BEGIN:VEVENT
 UID:copaargentina-20190426-union-barracas-central-dia@sportcal
-DTSTAMP:20261218T081318Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20190426
 DTEND;VALUE=DATE:20190427
 SUMMARY:UNIÓN | Копа Аргентина | 1/32 финал | 🏟️ | 
@@ -520,7 +327,7 @@ DESCRIPTION:Басталуы: 01:10 (Europe/Madrid) · Копа Арген
 END:VEVENT
 BEGIN:VEVENT
 UID:sudamericana-20200207-union-atletico-mineiro-dia@sportcal
-DTSTAMP:20261218T081318Z
+DTSTAMP:20261218T031804Z
 DTSTART;VALUE=DATE:20200207
 DTEND;VALUE=DATE:20200208
 SUMMARY:UNIÓN | Sudamericana | First stage | 🏟️ | Atlético Mineiro
@@ -529,7 +336,7 @@ DESCRIPTION:Басталуы: 01:30 (Europe/Madrid) · Copa Sudamericana\n
 END:VEVENT
 BEGIN:VEVENT
 UID:sudamericana-20200207-union-atletico-mineiro@sportcal
-DTSTAMP:20261218T081318Z
+DTSTAMP:20261218T031804Z
 DTSTART:20200207T003000Z
 DTEND:20200207T021500Z
 SUMMARY:Unión 3-0 Atlético Mineiro
@@ -538,7 +345,7 @@ LOCATION:Estadio 15 de Abril\, Santa Fe
 END:VEVENT
 BEGIN:VEVENT
 UID:sudamericana-20200221-atletico-mineiro-union-dia@sportcal
-DTSTAMP:20261218T081318Z
+DTSTAMP:20261218T031804Z
 DTSTART;VALUE=DATE:20200221
 DTEND;VALUE=DATE:20200222
 SUMMARY:UNIÓN | Sudamericana | First stage | ✈️ | Atlético Mineiro
@@ -547,7 +354,7 @@ DESCRIPTION:Басталуы: 01:30 (Europe/Madrid) · Copa Sudamericana\n
 END:VEVENT
 BEGIN:VEVENT
 UID:sudamericana-20200221-atletico-mineiro-union@sportcal
-DTSTAMP:20261218T081318Z
+DTSTAMP:20261218T031804Z
 DTSTART:20200221T003000Z
 DTEND:20200221T021500Z
 SUMMARY:Atlético Mineiro 2-0 Unión
@@ -556,7 +363,7 @@ LOCATION:Estádio Independência\, Belo Horizonte
 END:VEVENT
 BEGIN:VEVENT
 UID:copaargentina-20200306-union-dock-sud@sportcal
-DTSTAMP:20261218T081318Z
+DTSTAMP:20261217T075950Z
 DTSTART:20200305T230500Z
 DTEND:20200306T005000Z
 SUMMARY:Unión 1-1 Dock Sud
@@ -565,7 +372,7 @@ LOCATION:Nuevo Monumental\, Rafaela\, Pcia. de Santa Fe
 END:VEVENT
 BEGIN:VEVENT
 UID:copaargentina-20200306-union-dock-sud-dia@sportcal
-DTSTAMP:20261218T081318Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20200306
 DTEND;VALUE=DATE:20200307
 SUMMARY:UNIÓN | Копа Аргентина | 1/32 финал | 🏟️ | 
@@ -575,7 +382,7 @@ DESCRIPTION:Басталуы: 00:05 (Europe/Madrid) · Копа Арген
 END:VEVENT
 BEGIN:VEVENT
 UID:sudamericana-20201029-union-emelec-dia@sportcal
-DTSTAMP:20261218T081318Z
+DTSTAMP:20261218T031804Z
 DTSTART;VALUE=DATE:20201029
 DTEND;VALUE=DATE:20201030
 SUMMARY:UNIÓN | Sudamericana | Second stage | 🏟️ | Emelec
@@ -584,7 +391,7 @@ DESCRIPTION:Басталуы: 23:15 (Europe/Madrid) · Copa Sudamericana\n
 END:VEVENT
 BEGIN:VEVENT
 UID:sudamericana-20201029-union-emelec@sportcal
-DTSTAMP:20261218T081318Z
+DTSTAMP:20261218T031804Z
 DTSTART:20201029T221500Z
 DTEND:20201030T000000Z
 SUMMARY:Unión 0-1 Emelec
@@ -593,7 +400,7 @@ LOCATION:Estadio 15 de Abril\, Santa Fe
 END:VEVENT
 BEGIN:VEVENT
 UID:sudamericana-20201105-emelec-union-dia@sportcal
-DTSTAMP:20261218T081318Z
+DTSTAMP:20261218T031804Z
 DTSTART;VALUE=DATE:20201105
 DTEND;VALUE=DATE:20201106
 SUMMARY:UNIÓN | Sudamericana | Second stage | ✈️ | Emelec
@@ -602,7 +409,7 @@ DESCRIPTION:Басталуы: 23:15 (Europe/Madrid) · Copa Sudamericana\n
 END:VEVENT
 BEGIN:VEVENT
 UID:sudamericana-20201105-emelec-union@sportcal
-DTSTAMP:20261218T081318Z
+DTSTAMP:20261218T031804Z
 DTSTART:20201105T221500Z
 DTEND:20201106T000000Z
 SUMMARY:Emelec 1-2 Unión
@@ -611,7 +418,7 @@ LOCATION:Estadio George Capwell\, Guayaquil
 END:VEVENT
 BEGIN:VEVENT
 UID:sudamericana-20201124-bahia-union-dia@sportcal
-DTSTAMP:20261218T081318Z
+DTSTAMP:20261218T031804Z
 DTSTART;VALUE=DATE:20201124
 DTEND;VALUE=DATE:20201125
 SUMMARY:UNIÓN | Sudamericana | 1/8 финал | ✈️ | Bahia
@@ -620,7 +427,7 @@ DESCRIPTION:Басталуы: 23:15 (Europe/Madrid) · Copa Sudamericana\n
 END:VEVENT
 BEGIN:VEVENT
 UID:sudamericana-20201124-bahia-union@sportcal
-DTSTAMP:20261218T081318Z
+DTSTAMP:20261218T031804Z
 DTSTART:20201124T221500Z
 DTEND:20201125T000000Z
 SUMMARY:Bahia 1-0 Unión
@@ -629,7 +436,7 @@ LOCATION:Itaipava Arena Fonte Nova\, Salvador
 END:VEVENT
 BEGIN:VEVENT
 UID:sudamericana-20201201-union-bahia-dia@sportcal
-DTSTAMP:20261218T081318Z
+DTSTAMP:20261218T031804Z
 DTSTART;VALUE=DATE:20201201
 DTEND;VALUE=DATE:20201202
 SUMMARY:UNIÓN | Sudamericana | 1/8 финал | 🏟️ | Bahia
@@ -638,7 +445,7 @@ DESCRIPTION:Басталуы: 23:15 (Europe/Madrid) · Copa Sudamericana\n
 END:VEVENT
 BEGIN:VEVENT
 UID:sudamericana-20201201-union-bahia@sportcal
-DTSTAMP:20261218T081318Z
+DTSTAMP:20261218T031804Z
 DTSTART:20201201T221500Z
 DTEND:20201202T000000Z
 SUMMARY:Unión 0-0 Bahia
@@ -646,544 +453,8 @@ DESCRIPTION:Copa Sudamericana
 LOCATION:Estadio 15 de Abril\, Santa Fe
 END:VEVENT
 BEGIN:VEVENT
-UID:primerafederaciong1-20210828-real-union-internacional-de-madrid-dia@spo
- rtcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20210828
-DTEND;VALUE=DATE:20210829
-SUMMARY:REAL UNIÓN | Primera Federación · Grup 1 | Т1 | 🏟️ | Inter
- nacional de Madrid 🇪🇸
-DESCRIPTION:Primera Federación · Grup 1\nСтадион: Stadium Gal
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20210828-real-union-internacional-de-madrid@sportca
- l
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20210828
-DTEND;VALUE=DATE:20210829
-SUMMARY:Real Unión 2-1 Internacional de Madrid
-DESCRIPTION:Primera Federación · Grup 1
-LOCATION:Stadium Gal
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20210905-real-valladolid-promesas-real-union-dia@sp
- ortcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20210905
-DTEND;VALUE=DATE:20210906
-SUMMARY:REAL UNIÓN | Primera Federación · Grup 1 | Т2 | ✈️ | Real V
- alladolid Promesas 🇪🇸
-DESCRIPTION:Primera Federación · Grup 1
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20210905-real-valladolid-promesas-real-union@sportc
- al
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20210905
-DTEND;VALUE=DATE:20210906
-SUMMARY:Real Valladolid Promesas 0-2 Real Unión
-DESCRIPTION:Primera Federación · Grup 1
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20210910-real-union-celta-fortuna-dia@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20210910
-DTEND;VALUE=DATE:20210911
-SUMMARY:REAL UNIÓN | Primera Federación · Grup 1 | Т3 | 🏟️ | Celta
-  Fortuna 🇪🇸
-DESCRIPTION:Primera Federación · Grup 1\nСтадион: Stadium Gal
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20210910-real-union-celta-fortuna@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20210910
-DTEND;VALUE=DATE:20210911
-SUMMARY:Real Unión 1-4 Celta Fortuna
-DESCRIPTION:Primera Federación · Grup 1
-LOCATION:Stadium Gal
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20210919-ud-logrones-real-union-dia@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20210919
-DTEND;VALUE=DATE:20210920
-SUMMARY:REAL UNIÓN | Primera Federación · Grup 1 | Т4 | ✈️ | UD Log
- roñés 🇪🇸
-DESCRIPTION:Primera Federación · Grup 1\nСтадион: Estadio Las Gaun
- as
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20210919-ud-logrones-real-union@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20210919
-DTEND;VALUE=DATE:20210920
-SUMMARY:UD Logroñés 1-0 Real Unión
-DESCRIPTION:Primera Federación · Grup 1
-LOCATION:Estadio Las Gaunas
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20210925-real-union-cd-badajoz-dia@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20210925
-DTEND;VALUE=DATE:20210926
-SUMMARY:REAL UNIÓN | Primera Federación · Grup 1 | Т5 | 🏟️ | CD Ba
- dajoz 🇪🇸
-DESCRIPTION:Primera Federación · Grup 1\nСтадион: Stadium Gal
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20210925-real-union-cd-badajoz@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20210925
-DTEND;VALUE=DATE:20210926
-SUMMARY:Real Unión 1-2 CD Badajoz
-DESCRIPTION:Primera Federación · Grup 1
-LOCATION:Stadium Gal
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20211003-cf-rayo-majadahonda-real-union-dia@sportca
- l
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20211003
-DTEND;VALUE=DATE:20211004
-SUMMARY:REAL UNIÓN | Primera Federación · Grup 1 | Т6 | ✈️ | CF Ray
- o Majadahonda 🇪🇸
-DESCRIPTION:Primera Federación · Grup 1
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20211003-cf-rayo-majadahonda-real-union@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20211003
-DTEND;VALUE=DATE:20211004
-SUMMARY:CF Rayo Majadahonda 1-0 Real Unión
-DESCRIPTION:Primera Federación · Grup 1
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20211009-real-union-deportivo-la-coruna-dia@sportca
- l
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20211009
-DTEND;VALUE=DATE:20211010
-SUMMARY:REAL UNIÓN | Primera Federación · Grup 1 | Т7 | 🏟️ | Depor
- tivo La Coruña 🇪🇸
-DESCRIPTION:Primera Federación · Grup 1\nСтадион: Stadium Gal
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20211009-real-union-deportivo-la-coruna@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20211009
-DTEND;VALUE=DATE:20211010
-SUMMARY:Real Unión 2-1 Deportivo La Coruña
-DESCRIPTION:Primera Federación · Grup 1
-LOCATION:Stadium Gal
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20211015-cd-calahorra-real-union-dia@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20211015
-DTEND;VALUE=DATE:20211016
-SUMMARY:REAL UNIÓN | Primera Federación · Grup 1 | Т8 | ✈️ | CD Cal
- ahorra 🇪🇸
-DESCRIPTION:Primera Federación · Grup 1
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20211015-cd-calahorra-real-union@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20211015
-DTEND;VALUE=DATE:20211016
-SUMMARY:CD Calahorra 2-4 Real Unión
-DESCRIPTION:Primera Federación · Grup 1
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20211023-athletic-club-b-real-union-dia@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20211023
-DTEND;VALUE=DATE:20211024
-SUMMARY:REAL UNIÓN | Primera Federación · Grup 1 | Т9 | ✈️ | Athlet
- ic Club B 🇪🇸
-DESCRIPTION:Primera Federación · Grup 1\nСтадион: Estadio Municipa
- l de La Pintana
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20211023-athletic-club-b-real-union@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20211023
-DTEND;VALUE=DATE:20211024
-SUMMARY:Athletic Club B 0-0 Real Unión
-DESCRIPTION:Primera Federación · Grup 1
-LOCATION:Estadio Municipal de La Pintana
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20211031-real-union-racing-de-santander-dia@sportca
- l
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20211031
-DTEND;VALUE=DATE:20211101
-SUMMARY:REAL UNIÓN | Primera Federación · Grup 1 | Т10 | 🏟️ | Raci
- ng de Santander 🇪🇸
-DESCRIPTION:Primera Federación · Grup 1\nСтадион: Stadium Gal
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20211031-real-union-racing-de-santander@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20211031
-DTEND;VALUE=DATE:20211101
-SUMMARY:Real Unión 1-2 Racing de Santander
-DESCRIPTION:Primera Federación · Grup 1
-LOCATION:Stadium Gal
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20211107-ud-san-sebastian-de-los-reyes-real-union-d
- ia@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20211107
-DTEND;VALUE=DATE:20211108
-SUMMARY:REAL UNIÓN | Primera Federación · Grup 1 | Т11 | ✈️ | UD Sa
- n Sebastián de los Reyes 🇪🇸
-DESCRIPTION:Primera Federación · Grup 1
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20211107-ud-san-sebastian-de-los-reyes-real-union@s
- portcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20211107
-DTEND;VALUE=DATE:20211108
-SUMMARY:UD San Sebastián de los Reyes 0-2 Real Unión
-DESCRIPTION:Primera Federación · Grup 1
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20211113-real-union-unionistas-de-salamanca-dia@spo
- rtcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20211113
-DTEND;VALUE=DATE:20211114
-SUMMARY:REAL UNIÓN | Primera Federación · Grup 1 | Т12 | 🏟️ | Unio
- nistas de Salamanca 🇪🇸
-DESCRIPTION:Primera Federación · Grup 1\nСтадион: Stadium Gal
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20211113-real-union-unionistas-de-salamanca@sportca
- l
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20211113
-DTEND;VALUE=DATE:20211114
-SUMMARY:Real Unión 1-1 Unionistas de Salamanca
-DESCRIPTION:Primera Federación · Grup 1
-LOCATION:Stadium Gal
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20211121-sd-logrones-real-union-dia@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20211121
-DTEND;VALUE=DATE:20211122
-SUMMARY:REAL UNIÓN | Primera Federación · Grup 1 | Т13 | ✈️ | SD Lo
- groñés 🇪🇸
-DESCRIPTION:Primera Federación · Grup 1
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20211121-sd-logrones-real-union@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20211121
-DTEND;VALUE=DATE:20211122
-SUMMARY:SD Logroñés 0-2 Real Unión
-DESCRIPTION:Primera Federación · Grup 1
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20211127-real-union-zamora-cf-dia@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20211127
-DTEND;VALUE=DATE:20211128
-SUMMARY:REAL UNIÓN | Primera Federación · Grup 1 | Т14 | 🏟️ | Zamo
- ra CF 🇪🇸
-DESCRIPTION:Primera Federación · Grup 1\nСтадион: Stadium Gal
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20211127-real-union-zamora-cf@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20211127
-DTEND;VALUE=DATE:20211128
-SUMMARY:Real Unión 2-0 Zamora CF
-DESCRIPTION:Primera Federación · Grup 1
-LOCATION:Stadium Gal
-END:VEVENT
-BEGIN:VEVENT
-UID:copadelrey-20211202-cristo-atletico-real-union-dia@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20211202
-DTEND;VALUE=DATE:20211203
-SUMMARY:REAL UNIÓN | Копа дель Рей | Бірінші кезең 
- | ✈️ | Cristo Atlético 🇪🇸
-DESCRIPTION:Басталуы: 20:00 (Europe/Madrid) · Копа дель Р
- ей\nСтадион: Nueva Balastera\, Palencia
-END:VEVENT
-BEGIN:VEVENT
-UID:copadelrey-20211202-cristo-atletico-real-union@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART:20211202T190000Z
-DTEND:20211202T204500Z
-SUMMARY:Cristo Atlético 2-0 Real Unión
-DESCRIPTION:Копа дель Рей
-LOCATION:Nueva Balastera\, Palencia
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20211205-cd-tudelano-real-union-dia@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20211205
-DTEND;VALUE=DATE:20211206
-SUMMARY:REAL UNIÓN | Primera Federación · Grup 1 | Т15 | ✈️ | CD Tu
- delano 🇪🇸
-DESCRIPTION:Primera Federación · Grup 1
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20211205-cd-tudelano-real-union@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20211205
-DTEND;VALUE=DATE:20211206
-SUMMARY:CD Tudelano 0-2 Real Unión
-DESCRIPTION:Primera Federación · Grup 1
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20211211-real-union-racing-de-ferrol-dia@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20211211
-DTEND;VALUE=DATE:20211212
-SUMMARY:REAL UNIÓN | Primera Federación · Grup 1 | Т16 | 🏟️ | Raci
- ng de Ferrol 🇪🇸
-DESCRIPTION:Primera Federación · Grup 1\nСтадион: Stadium Gal
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20211211-real-union-racing-de-ferrol@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20211211
-DTEND;VALUE=DATE:20211212
-SUMMARY:Real Unión 0-3 Racing de Ferrol
-DESCRIPTION:Primera Federación · Grup 1
-LOCATION:Stadium Gal
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20211219-cf-talavera-de-la-reina-real-union-dia@spo
- rtcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20211219
-DTEND;VALUE=DATE:20211220
-SUMMARY:REAL UNIÓN | Primera Federación · Grup 1 | Т17 | ✈️ | CF Ta
- lavera de la Reina 🇪🇸
-DESCRIPTION:Primera Federación · Grup 1
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20211219-cf-talavera-de-la-reina-real-union@sportca
- l
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20211219
-DTEND;VALUE=DATE:20211220
-SUMMARY:CF Talavera de la Reina 1-3 Real Unión
-DESCRIPTION:Primera Federación · Grup 1
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20220108-real-union-extremadura-ud-dia@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20220108
-DTEND;VALUE=DATE:20220109
-SUMMARY:REAL UNIÓN | Primera Federación · Grup 1 | Т18 | 🏟️ | Extr
- emadura UD 🇪🇸
-DESCRIPTION:Primera Federación · Grup 1\nСтадион: Stadium Gal
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20220108-real-union-extremadura-ud@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20220108
-DTEND;VALUE=DATE:20220109
-SUMMARY:Real Unión 0-1 Extremadura UD
-DESCRIPTION:Primera Federación · Grup 1
-LOCATION:Stadium Gal
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20220122-cultural-leonesa-real-union-dia@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20220122
-DTEND;VALUE=DATE:20220123
-SUMMARY:REAL UNIÓN | Primera Federación · Grup 1 | Т19 | ✈️ | Cultu
- ral Leonesa 🇪🇸
-DESCRIPTION:Primera Federación · Grup 1\nСтадион: Estadio Reino de
-  León
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20220122-cultural-leonesa-real-union@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20220122
-DTEND;VALUE=DATE:20220123
-SUMMARY:Cultural Leonesa 1-1 Real Unión
-DESCRIPTION:Primera Federación · Grup 1
-LOCATION:Estadio Reino de León
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20220126-celta-fortuna-real-union-dia@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20220126
-DTEND;VALUE=DATE:20220127
-SUMMARY:REAL UNIÓN | Primera Federación · Grup 1 | Т20 | ✈️ | Celta
-  Fortuna 🇪🇸
-DESCRIPTION:Primera Federación · Grup 1
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20220126-celta-fortuna-real-union@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20220126
-DTEND;VALUE=DATE:20220127
-SUMMARY:Celta Fortuna 1-2 Real Unión
-DESCRIPTION:Primera Federación · Grup 1
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20220206-deportivo-la-coruna-real-union-dia@sportca
- l
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20220206
-DTEND;VALUE=DATE:20220207
-SUMMARY:REAL UNIÓN | Primera Federación · Grup 1 | Т22 | ✈️ | Depor
- tivo La Coruña 🇪🇸
-DESCRIPTION:Primera Federación · Grup 1
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20220206-deportivo-la-coruna-real-union@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20220206
-DTEND;VALUE=DATE:20220207
-SUMMARY:Deportivo La Coruña 1-2 Real Unión
-DESCRIPTION:Primera Federación · Grup 1
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20220212-real-union-ud-logrones-dia@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20220212
-DTEND;VALUE=DATE:20220213
-SUMMARY:REAL UNIÓN | Primera Federación · Grup 1 | Т23 | 🏟️ | UD L
- ogroñés 🇪🇸
-DESCRIPTION:Primera Federación · Grup 1\nСтадион: Stadium Gal
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20220212-real-union-ud-logrones@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20220212
-DTEND;VALUE=DATE:20220213
-SUMMARY:Real Unión 1-1 UD Logroñés
-DESCRIPTION:Primera Federación · Grup 1
-LOCATION:Stadium Gal
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20220219-real-union-sd-logrones-dia@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20220219
-DTEND;VALUE=DATE:20220220
-SUMMARY:REAL UNIÓN | Primera Federación · Grup 1 | Т24 | 🏟️ | SD L
- ogroñés 🇪🇸
-DESCRIPTION:Primera Federación · Grup 1\nСтадион: Stadium Gal
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20220219-real-union-sd-logrones@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20220219
-DTEND;VALUE=DATE:20220220
-SUMMARY:Real Unión 2-1 SD Logroñés
-DESCRIPTION:Primera Federación · Grup 1
-LOCATION:Stadium Gal
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20220227-racing-de-santander-real-union-dia@sportca
- l
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20220227
-DTEND;VALUE=DATE:20220228
-SUMMARY:REAL UNIÓN | Primera Federación · Grup 1 | Т25 | ✈️ | Racin
- g de Santander 🇪🇸
-DESCRIPTION:Primera Federación · Grup 1
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20220227-racing-de-santander-real-union@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20220227
-DTEND;VALUE=DATE:20220228
-SUMMARY:Racing de Santander 4-1 Real Unión
-DESCRIPTION:Primera Federación · Grup 1
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20220302-real-union-real-valladolid-promesas-dia@sp
- ortcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20220302
-DTEND;VALUE=DATE:20220303
-SUMMARY:REAL UNIÓN | Primera Federación · Grup 1 | Т21 | 🏟️ | Real
-  Valladolid Promesas 🇪🇸
-DESCRIPTION:Primera Federación · Grup 1\nСтадион: Stadium Gal
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20220302-real-union-real-valladolid-promesas@sportc
- al
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20220302
-DTEND;VALUE=DATE:20220303
-SUMMARY:Real Unión 2-1 Real Valladolid Promesas
-DESCRIPTION:Primera Federación · Grup 1
-LOCATION:Stadium Gal
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20220306-real-union-cd-calahorra-dia@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20220306
-DTEND;VALUE=DATE:20220307
-SUMMARY:REAL UNIÓN | Primera Federación · Grup 1 | Т26 | 🏟️ | CD C
- alahorra 🇪🇸
-DESCRIPTION:Primera Federación · Grup 1\nСтадион: Stadium Gal
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20220306-real-union-cd-calahorra@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20220306
-DTEND;VALUE=DATE:20220307
-SUMMARY:Real Unión 0-2 CD Calahorra
-DESCRIPTION:Primera Federación · Grup 1
-LOCATION:Stadium Gal
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20220312-racing-de-ferrol-real-union-dia@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20220312
-DTEND;VALUE=DATE:20220313
-SUMMARY:REAL UNIÓN | Primera Federación · Grup 1 | Т27 | ✈️ | Racin
- g de Ferrol 🇪🇸
-DESCRIPTION:Primera Federación · Grup 1\nСтадион: Municipal Stadiu
- m of A Malata
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20220312-racing-de-ferrol-real-union@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20220312
-DTEND;VALUE=DATE:20220313
-SUMMARY:Racing de Ferrol 2-1 Real Unión
-DESCRIPTION:Primera Federación · Grup 1
-LOCATION:Municipal Stadium of A Malata
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20220319-real-union-ud-san-sebastian-de-los-reyes-d
- ia@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20220319
-DTEND;VALUE=DATE:20220320
-SUMMARY:REAL UNIÓN | Primera Federación · Grup 1 | Т28 | 🏟️ | UD S
- an Sebastián de los Reyes 🇪🇸
-DESCRIPTION:Primera Federación · Grup 1\nСтадион: Stadium Gal
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20220319-real-union-ud-san-sebastian-de-los-reyes@s
- portcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20220319
-DTEND;VALUE=DATE:20220320
-SUMMARY:Real Unión 0-1 UD San Sebastián de los Reyes
-DESCRIPTION:Primera Federación · Grup 1
-LOCATION:Stadium Gal
-END:VEVENT
-BEGIN:VEVENT
 UID:copaargentina-20220323-union-sportivo-las-parejas-dia@sportcal
-DTSTAMP:20261218T081318Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20220323
 DTEND;VALUE=DATE:20220324
 SUMMARY:UNIÓN | Копа Аргентина | 1/32 финал | 🏟️ | 
@@ -1193,7 +464,7 @@ DESCRIPTION:Басталуы: 23:10 (Europe/Madrid) · Копа Арген
 END:VEVENT
 BEGIN:VEVENT
 UID:copaargentina-20220323-union-sportivo-las-parejas@sportcal
-DTSTAMP:20261218T081318Z
+DTSTAMP:20261217T075950Z
 DTSTART:20220323T221000Z
 DTEND:20220323T235500Z
 SUMMARY:Unión 1-1 Sportivo Las Parejas
@@ -1201,43 +472,8 @@ DESCRIPTION:Копа Аргентина\nUnión won 4–3 on penalties.
 LOCATION:Marcelo Bielsa\, Rosario\, Pcia. de Santa Fe
 END:VEVENT
 BEGIN:VEVENT
-UID:primerafederaciong1-20220325-cd-badajoz-real-union-dia@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20220325
-DTEND;VALUE=DATE:20220326
-SUMMARY:REAL UNIÓN | Primera Federación · Grup 1 | Т29 | ✈️ | CD Ba
- dajoz 🇪🇸
-DESCRIPTION:Primera Federación · Grup 1
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20220325-cd-badajoz-real-union@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20220325
-DTEND;VALUE=DATE:20220326
-SUMMARY:CD Badajoz 2-1 Real Unión
-DESCRIPTION:Primera Federación · Grup 1
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20220403-real-union-cultural-leonesa-dia@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20220403
-DTEND;VALUE=DATE:20220404
-SUMMARY:REAL UNIÓN | Primera Federación · Grup 1 | Т30 | 🏟️ | Cult
- ural Leonesa 🇪🇸
-DESCRIPTION:Primera Federación · Grup 1\nСтадион: Stadium Gal
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20220403-real-union-cultural-leonesa@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20220403
-DTEND;VALUE=DATE:20220404
-SUMMARY:Real Unión 1-1 Cultural Leonesa
-DESCRIPTION:Primera Federación · Grup 1
-LOCATION:Stadium Gal
-END:VEVENT
-BEGIN:VEVENT
 UID:sudamericana-20220407-union-junior@sportcal
-DTSTAMP:20261218T081318Z
+DTSTAMP:20261218T031804Z
 DTSTART:20220406T221500Z
 DTEND:20220407T000000Z
 SUMMARY:Unión 1-1 Junior
@@ -1246,7 +482,7 @@ LOCATION:Estadio 15 de Abril\, Santa Fe
 END:VEVENT
 BEGIN:VEVENT
 UID:sudamericana-20220407-union-junior-dia@sportcal
-DTSTAMP:20261218T081318Z
+DTSTAMP:20261218T031804Z
 DTSTART;VALUE=DATE:20220407
 DTEND;VALUE=DATE:20220408
 SUMMARY:UNIÓN | Sudamericana | H тобы | 🏟️ | Junior
@@ -1254,27 +490,8 @@ DESCRIPTION:Басталуы: 00:15 (Europe/Madrid) · Copa Sudamericana\n
  Стадион: Estadio 15 de Abril\, Santa Fe
 END:VEVENT
 BEGIN:VEVENT
-UID:primerafederaciong1-20220410-zamora-cf-real-union-dia@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20220410
-DTEND;VALUE=DATE:20220411
-SUMMARY:REAL UNIÓN | Primera Federación · Grup 1 | Т31 | ✈️ | Zamor
- a CF 🇪🇸
-DESCRIPTION:Primera Federación · Grup 1\nСтадион: Estadio Ruta de 
- la Plata
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20220410-zamora-cf-real-union@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20220410
-DTEND;VALUE=DATE:20220411
-SUMMARY:Zamora CF 0-1 Real Unión
-DESCRIPTION:Primera Federación · Grup 1
-LOCATION:Estadio Ruta de la Plata
-END:VEVENT
-BEGIN:VEVENT
 UID:sudamericana-20220413-oriente-petrolero-union@sportcal
-DTSTAMP:20261218T081318Z
+DTSTAMP:20261218T031804Z
 DTSTART:20220412T221500Z
 DTEND:20220413T000000Z
 SUMMARY:Oriente Petrolero 1-3 Unión
@@ -1283,7 +500,7 @@ LOCATION:Estadio Ramón Tahuichi Aguilera\, Santa Cruz de la Sierra
 END:VEVENT
 BEGIN:VEVENT
 UID:sudamericana-20220413-oriente-petrolero-union-dia@sportcal
-DTSTAMP:20261218T081318Z
+DTSTAMP:20261218T031804Z
 DTSTART;VALUE=DATE:20220413
 DTEND;VALUE=DATE:20220414
 SUMMARY:UNIÓN | Sudamericana | H тобы | ✈️ | Oriente Petrolero
@@ -1291,47 +508,8 @@ DESCRIPTION:Басталуы: 00:15 (Europe/Madrid) · Copa Sudamericana\n
  Стадион: Estadio Ramón Tahuichi Aguilera\, Santa Cruz de la Sierra
 END:VEVENT
 BEGIN:VEVENT
-UID:primerafederaciong1-20220416-real-union-athletic-club-b-dia@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20220416
-DTEND;VALUE=DATE:20220417
-SUMMARY:REAL UNIÓN | Primera Federación · Grup 1 | Т32 | 🏟️ | Athl
- etic Club B 🇪🇸
-DESCRIPTION:Primera Federación · Grup 1\nСтадион: Stadium Gal
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20220416-real-union-athletic-club-b@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20220416
-DTEND;VALUE=DATE:20220417
-SUMMARY:Real Unión 1-1 Athletic Club B
-DESCRIPTION:Primera Federación · Grup 1
-LOCATION:Stadium Gal
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20220424-unionistas-de-salamanca-real-union-dia@spo
- rtcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20220424
-DTEND;VALUE=DATE:20220425
-SUMMARY:REAL UNIÓN | Primera Federación · Grup 1 | Т33 | ✈️ | Union
- istas de Salamanca 🇪🇸
-DESCRIPTION:Primera Federación · Grup 1\nСтадион: Estadio Municipa
- l Reina Sofía
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20220424-unionistas-de-salamanca-real-union@sportca
- l
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20220424
-DTEND;VALUE=DATE:20220425
-SUMMARY:Unionistas de Salamanca 2-1 Real Unión
-DESCRIPTION:Primera Federación · Grup 1
-LOCATION:Estadio Municipal Reina Sofía
-END:VEVENT
-BEGIN:VEVENT
 UID:sudamericana-20220427-fluminense-union-dia@sportcal
-DTSTAMP:20261218T081318Z
+DTSTAMP:20261218T031804Z
 DTSTART;VALUE=DATE:20220427
 DTEND;VALUE=DATE:20220428
 SUMMARY:UNIÓN | Sudamericana | H тобы | ✈️ | Fluminense
@@ -1340,7 +518,7 @@ DESCRIPTION:Басталуы: 02:30 (Europe/Madrid) · Copa Sudamericana\n
 END:VEVENT
 BEGIN:VEVENT
 UID:sudamericana-20220427-fluminense-union@sportcal
-DTSTAMP:20261218T081318Z
+DTSTAMP:20261218T031804Z
 DTSTART:20220427T003000Z
 DTEND:20220427T021500Z
 SUMMARY:Fluminense 0-0 Unión
@@ -1348,27 +526,8 @@ DESCRIPTION:Copa Sudamericana
 LOCATION:Estádio do Maracanã\, Rio de Janeiro
 END:VEVENT
 BEGIN:VEVENT
-UID:primerafederaciong1-20220501-real-union-cf-rayo-majadahonda-dia@sportca
- l
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20220501
-DTEND;VALUE=DATE:20220502
-SUMMARY:REAL UNIÓN | Primera Federación · Grup 1 | Т34 | 🏟️ | CF R
- ayo Majadahonda 🇪🇸
-DESCRIPTION:Primera Federación · Grup 1\nСтадион: Stadium Gal
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20220501-real-union-cf-rayo-majadahonda@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20220501
-DTEND;VALUE=DATE:20220502
-SUMMARY:Real Unión 1-0 CF Rayo Majadahonda
-DESCRIPTION:Primera Federación · Grup 1
-LOCATION:Stadium Gal
-END:VEVENT
-BEGIN:VEVENT
 UID:sudamericana-20220506-union-oriente-petrolero@sportcal
-DTSTAMP:20261218T081318Z
+DTSTAMP:20261218T031804Z
 DTSTART:20220505T221500Z
 DTEND:20220506T000000Z
 SUMMARY:Unión 2-0 Oriente Petrolero
@@ -1377,7 +536,7 @@ LOCATION:Estadio 15 de Abril\, Santa Fe
 END:VEVENT
 BEGIN:VEVENT
 UID:sudamericana-20220506-union-oriente-petrolero-dia@sportcal
-DTSTAMP:20261218T081318Z
+DTSTAMP:20261218T031804Z
 DTSTART;VALUE=DATE:20220506
 DTEND;VALUE=DATE:20220507
 SUMMARY:UNIÓN | Sudamericana | H тобы | 🏟️ | Oriente Petrolero
@@ -1385,47 +544,8 @@ DESCRIPTION:Басталуы: 00:15 (Europe/Madrid) · Copa Sudamericana\n
  Стадион: Estadio 15 de Abril\, Santa Fe
 END:VEVENT
 BEGIN:VEVENT
-UID:primerafederaciong1-20220508-internacional-de-madrid-real-union-dia@spo
- rtcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20220508
-DTEND;VALUE=DATE:20220509
-SUMMARY:REAL UNIÓN | Primera Federación · Grup 1 | Т35 | ✈️ | Inter
- nacional de Madrid 🇪🇸
-DESCRIPTION:Primera Federación · Grup 1
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20220508-internacional-de-madrid-real-union@sportca
- l
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20220508
-DTEND;VALUE=DATE:20220509
-SUMMARY:Internacional de Madrid 2-0 Real Unión
-DESCRIPTION:Primera Federación · Grup 1
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20220514-real-union-cf-talavera-de-la-reina-dia@spo
- rtcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20220514
-DTEND;VALUE=DATE:20220515
-SUMMARY:REAL UNIÓN | Primera Federación · Grup 1 | Т36 | 🏟️ | CF T
- alavera de la Reina 🇪🇸
-DESCRIPTION:Primera Federación · Grup 1\nСтадион: Stadium Gal
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20220514-real-union-cf-talavera-de-la-reina@sportca
- l
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20220514
-DTEND;VALUE=DATE:20220515
-SUMMARY:Real Unión 3-1 CF Talavera de la Reina
-DESCRIPTION:Primera Federación · Grup 1
-LOCATION:Stadium Gal
-END:VEVENT
-BEGIN:VEVENT
 UID:sudamericana-20220520-union-fluminense@sportcal
-DTSTAMP:20261218T081318Z
+DTSTAMP:20261218T031804Z
 DTSTART:20220519T221500Z
 DTEND:20220520T000000Z
 SUMMARY:Unión 0-0 Fluminense
@@ -1434,7 +554,7 @@ LOCATION:Estadio 15 de Abril\, Santa Fe
 END:VEVENT
 BEGIN:VEVENT
 UID:sudamericana-20220520-union-fluminense-dia@sportcal
-DTSTAMP:20261218T081318Z
+DTSTAMP:20261218T031804Z
 DTSTART;VALUE=DATE:20220520
 DTEND;VALUE=DATE:20220521
 SUMMARY:UNIÓN | Sudamericana | H тобы | 🏟️ | Fluminense
@@ -1442,25 +562,8 @@ DESCRIPTION:Басталуы: 00:15 (Europe/Madrid) · Copa Sudamericana\n
  Стадион: Estadio 15 de Abril\, Santa Fe
 END:VEVENT
 BEGIN:VEVENT
-UID:primerafederaciong1-20220522-extremadura-ud-real-union-dia@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20220522
-DTEND;VALUE=DATE:20220523
-SUMMARY:REAL UNIÓN | Primera Federación · Grup 1 | Т37 | ✈️ | Extre
- madura UD 🇪🇸
-DESCRIPTION:Primera Federación · Grup 1
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20220522-extremadura-ud-real-union@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20220522
-DTEND;VALUE=DATE:20220523
-SUMMARY:Extremadura UD 0-2 Real Unión
-DESCRIPTION:Primera Federación · Grup 1
-END:VEVENT
-BEGIN:VEVENT
 UID:sudamericana-20220527-junior-union-dia@sportcal
-DTSTAMP:20261218T081318Z
+DTSTAMP:20261218T031804Z
 DTSTART;VALUE=DATE:20220527
 DTEND;VALUE=DATE:20220528
 SUMMARY:UNIÓN | Sudamericana | H тобы | ✈️ | Junior
@@ -1469,7 +572,7 @@ DESCRIPTION:Басталуы: 02:30 (Europe/Madrid) · Copa Sudamericana\n
 END:VEVENT
 BEGIN:VEVENT
 UID:sudamericana-20220527-junior-union@sportcal
-DTSTAMP:20261218T081318Z
+DTSTAMP:20261218T031804Z
 DTSTART:20220527T003000Z
 DTEND:20220527T021500Z
 SUMMARY:Junior 0-4 Unión
@@ -1477,26 +580,8 @@ DESCRIPTION:Copa Sudamericana
 LOCATION:Estadio Metropolitano Roberto Meléndez\, Barranquilla
 END:VEVENT
 BEGIN:VEVENT
-UID:primerafederaciong1-20220528-real-union-cd-tudelano-dia@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20220528
-DTEND;VALUE=DATE:20220529
-SUMMARY:REAL UNIÓN | Primera Federación · Grup 1 | Т38 | 🏟️ | CD T
- udelano 🇪🇸
-DESCRIPTION:Primera Federación · Grup 1\nСтадион: Stadium Gal
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20220528-real-union-cd-tudelano@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20220528
-DTEND;VALUE=DATE:20220529
-SUMMARY:Real Unión 3-1 CD Tudelano
-DESCRIPTION:Primera Federación · Grup 1
-LOCATION:Stadium Gal
-END:VEVENT
-BEGIN:VEVENT
 UID:sudamericana-20220629-nacional-union@sportcal
-DTSTAMP:20261218T081318Z
+DTSTAMP:20261218T031804Z
 DTSTART:20220628T221500Z
 DTEND:20220629T000000Z
 SUMMARY:Nacional 2-0 Unión
@@ -1505,7 +590,7 @@ LOCATION:Estadio Gran Parque Central\, Montevideo
 END:VEVENT
 BEGIN:VEVENT
 UID:sudamericana-20220629-nacional-union-dia@sportcal
-DTSTAMP:20261218T081318Z
+DTSTAMP:20261218T031804Z
 DTSTART;VALUE=DATE:20220629
 DTEND;VALUE=DATE:20220630
 SUMMARY:UNIÓN | Sudamericana | 1/8 финал | ✈️ | Nacional 🇺🇾
@@ -1514,7 +599,7 @@ DESCRIPTION:Басталуы: 00:15 (Europe/Madrid) · Copa Sudamericana\n
 END:VEVENT
 BEGIN:VEVENT
 UID:sudamericana-20220706-union-nacional@sportcal
-DTSTAMP:20261218T081318Z
+DTSTAMP:20261218T031804Z
 DTSTART:20220705T221500Z
 DTEND:20220706T000000Z
 SUMMARY:Unión 1-2 Nacional
@@ -1523,7 +608,7 @@ LOCATION:Estadio 15 de Abril\, Santa Fe
 END:VEVENT
 BEGIN:VEVENT
 UID:sudamericana-20220706-union-nacional-dia@sportcal
-DTSTAMP:20261218T081318Z
+DTSTAMP:20261218T031804Z
 DTSTART;VALUE=DATE:20220706
 DTEND;VALUE=DATE:20220707
 SUMMARY:UNIÓN | Sudamericana | 1/8 финал | 🏟️ | Nacional 🇺
@@ -1533,7 +618,7 @@ DESCRIPTION:Басталуы: 00:15 (Europe/Madrid) · Copa Sudamericana\n
 END:VEVENT
 BEGIN:VEVENT
 UID:copaargentina-20220713-banfield-union-dia@sportcal
-DTSTAMP:20261218T081318Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20220713
 DTEND;VALUE=DATE:20220714
 SUMMARY:UNIÓN | Копа Аргентина | 1/16 финал | ✈️ | B
@@ -1544,7 +629,7 @@ DESCRIPTION:Басталуы: 02:10 (Europe/Madrid) · Копа Арген
 END:VEVENT
 BEGIN:VEVENT
 UID:copaargentina-20220713-banfield-union@sportcal
-DTSTAMP:20261218T081318Z
+DTSTAMP:20261217T075950Z
 DTSTART:20220713T001000Z
 DTEND:20220713T015500Z
 SUMMARY:Banfield 2-1 Unión
@@ -1553,650 +638,8 @@ LOCATION:Único de San Nicolás\, San Nicolás de los Arroyos\, Pcia. de Bu
  enos Aires
 END:VEVENT
 BEGIN:VEVENT
-UID:primerafederaciong2-20220828-real-union-ue-cornella-dia@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20220828
-DTEND;VALUE=DATE:20220829
-SUMMARY:REAL UNIÓN | Primera Federación · Grup 2 | Т1 | 🏟️ | UE Co
- rnellà 🇪🇸
-DESCRIPTION:Primera Federación · Grup 2
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong2-20220828-real-union-ue-cornella@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20220828
-DTEND;VALUE=DATE:20220829
-SUMMARY:Real Unión 2-0 UE Cornellà
-DESCRIPTION:Primera Federación · Grup 2
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong2-20220904-cd-atletico-baleares-real-union-dia@sportc
- al
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20220904
-DTEND;VALUE=DATE:20220905
-SUMMARY:REAL UNIÓN | Primera Federación · Grup 2 | Т2 | ✈️ | CD Atl
- ético Baleares 🇪🇸
-DESCRIPTION:Primera Federación · Grup 2
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong2-20220904-cd-atletico-baleares-real-union@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20220904
-DTEND;VALUE=DATE:20220905
-SUMMARY:CD Atlético Baleares 1-1 Real Unión
-DESCRIPTION:Primera Federación · Grup 2
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong2-20220911-real-union-ud-logrones-dia@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20220911
-DTEND;VALUE=DATE:20220912
-SUMMARY:REAL UNIÓN | Primera Federación · Grup 2 | Т3 | 🏟️ | UD Lo
- groñés 🇪🇸
-DESCRIPTION:Primera Federación · Grup 2
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong2-20220911-real-union-ud-logrones@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20220911
-DTEND;VALUE=DATE:20220912
-SUMMARY:Real Unión 0-3 UD Logroñés
-DESCRIPTION:Primera Federación · Grup 2
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong2-20220918-cd-eldense-real-union-dia@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20220918
-DTEND;VALUE=DATE:20220919
-SUMMARY:REAL UNIÓN | Primera Federación · Grup 2 | Т4 | ✈️ | CD Eld
- ense 🇪🇸
-DESCRIPTION:Primera Federación · Grup 2
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong2-20220918-cd-eldense-real-union@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20220918
-DTEND;VALUE=DATE:20220919
-SUMMARY:CD Eldense 2-0 Real Unión
-DESCRIPTION:Primera Federación · Grup 2
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong2-20220925-real-union-cd-alcoyano-dia@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20220925
-DTEND;VALUE=DATE:20220926
-SUMMARY:REAL UNIÓN | Primera Federación · Grup 2 | Т5 | 🏟️ | CD Al
- coyano 🇪🇸
-DESCRIPTION:Primera Federación · Grup 2
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong2-20220925-real-union-cd-alcoyano@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20220925
-DTEND;VALUE=DATE:20220926
-SUMMARY:Real Unión 1-2 CD Alcoyano
-DESCRIPTION:Primera Federación · Grup 2
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong2-20221002-cf-la-nucia-real-union-dia@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20221002
-DTEND;VALUE=DATE:20221003
-SUMMARY:REAL UNIÓN | Primera Federación · Grup 2 | Т6 | ✈️ | CF La 
- Nucía 🇪🇸
-DESCRIPTION:Primera Federación · Grup 2
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong2-20221002-cf-la-nucia-real-union@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20221002
-DTEND;VALUE=DATE:20221003
-SUMMARY:CF La Nucía 1-1 Real Unión
-DESCRIPTION:Primera Federación · Grup 2
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong2-20221009-real-union-sd-amorebieta-dia@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20221009
-DTEND;VALUE=DATE:20221010
-SUMMARY:REAL UNIÓN | Primera Federación · Grup 2 | Т7 | 🏟️ | SD Am
- orebieta 🇪🇸
-DESCRIPTION:Primera Federación · Grup 2
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong2-20221009-real-union-sd-amorebieta@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20221009
-DTEND;VALUE=DATE:20221010
-SUMMARY:Real Unión 4-3 SD Amorebieta
-DESCRIPTION:Primera Federación · Grup 2
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong2-20221016-real-murcia-cf-real-union-dia@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20221016
-DTEND;VALUE=DATE:20221017
-SUMMARY:REAL UNIÓN | Primera Federación · Grup 2 | Т8 | ✈️ | Real M
- urcia CF 🇪🇸
-DESCRIPTION:Primera Federación · Grup 2\nСтадион: Estadio Nueva Co
- ndomina
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong2-20221016-real-murcia-cf-real-union@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20221016
-DTEND;VALUE=DATE:20221017
-SUMMARY:Real Murcia CF 0-0 Real Unión
-DESCRIPTION:Primera Federación · Grup 2
-LOCATION:Estadio Nueva Condomina
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong2-20221022-real-union-real-sociedad-b-dia@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20221022
-DTEND;VALUE=DATE:20221023
-SUMMARY:REAL UNIÓN | Primera Federación · Grup 2 | Т9 | 🏟️ | Real 
- Sociedad B 🇪🇸
-DESCRIPTION:Primera Federación · Grup 2
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong2-20221022-real-union-real-sociedad-b@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20221022
-DTEND;VALUE=DATE:20221023
-SUMMARY:Real Unión 0-1 Real Sociedad B
-DESCRIPTION:Primera Federación · Grup 2
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong2-20221030-cd-calahorra-real-union-dia@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20221030
-DTEND;VALUE=DATE:20221031
-SUMMARY:REAL UNIÓN | Primera Federación · Grup 2 | Т10 | ✈️ | CD Ca
- lahorra 🇪🇸
-DESCRIPTION:Primera Federación · Grup 2
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong2-20221030-cd-calahorra-real-union@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20221030
-DTEND;VALUE=DATE:20221031
-SUMMARY:CD Calahorra 3-0 Real Unión
-DESCRIPTION:Primera Federación · Grup 2
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong2-20221106-real-union-sd-logrones-dia@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20221106
-DTEND;VALUE=DATE:20221107
-SUMMARY:REAL UNIÓN | Primera Federación · Grup 2 | Т11 | 🏟️ | SD L
- ogroñés 🇪🇸
-DESCRIPTION:Primera Federación · Grup 2
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong2-20221106-real-union-sd-logrones@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20221106
-DTEND;VALUE=DATE:20221107
-SUMMARY:Real Unión 1-1 SD Logroñés
-DESCRIPTION:Primera Federación · Grup 2
-END:VEVENT
-BEGIN:VEVENT
-UID:copadelrey-20221113-real-union-cadiz-dia@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20221113
-DTEND;VALUE=DATE:20221114
-SUMMARY:REAL UNIÓN | Копа дель Рей | Бірінші кезең 
- | 🏟️ | Cádiz CF 🇪🇸
-DESCRIPTION:Басталуы: 18:30 (Europe/Madrid) · Копа дель Р
- ей\nСтадион: Stadium Gal\, Irun
-END:VEVENT
-BEGIN:VEVENT
-UID:copadelrey-20221113-real-union-cadiz@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART:20221113T173000Z
-DTEND:20221113T191500Z
-SUMMARY:Real Unión 3-2 Cádiz CF
-DESCRIPTION:Копа дель Рей
-LOCATION:Stadium Gal\, Irun
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong2-20221120-cf-intercity-real-union-dia@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20221120
-DTEND;VALUE=DATE:20221121
-SUMMARY:REAL UNIÓN | Primera Federación · Grup 2 | Т12 | ✈️ | CF In
- tercity 🇪🇸
-DESCRIPTION:Primera Federación · Grup 2
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong2-20221120-cf-intercity-real-union@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20221120
-DTEND;VALUE=DATE:20221121
-SUMMARY:CF Intercity 1-2 Real Unión
-DESCRIPTION:Primera Federación · Grup 2
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong2-20221127-real-union-gimnastic-de-tarragona-dia@spor
- tcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20221127
-DTEND;VALUE=DATE:20221128
-SUMMARY:REAL UNIÓN | Primera Federación · Grup 2 | Т13 | 🏟️ | Gimn
- àstic de Tarragona 🇪🇸
-DESCRIPTION:Primera Federación · Grup 2
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong2-20221127-real-union-gimnastic-de-tarragona@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20221127
-DTEND;VALUE=DATE:20221128
-SUMMARY:Real Unión 2-3 Gimnàstic de Tarragona
-DESCRIPTION:Primera Federación · Grup 2
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong2-20221204-cd-numancia-real-union-dia@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20221204
-DTEND;VALUE=DATE:20221205
-SUMMARY:REAL UNIÓN | Primera Federación · Grup 2 | Т14 | ✈️ | CD Nu
- mancia 🇪🇸
-DESCRIPTION:Primera Federación · Grup 2
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong2-20221204-cd-numancia-real-union@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20221204
-DTEND;VALUE=DATE:20221205
-SUMMARY:CD Numancia 0-2 Real Unión
-DESCRIPTION:Primera Federación · Grup 2
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong2-20221208-sabadell-real-union-dia@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20221208
-DTEND;VALUE=DATE:20221209
-SUMMARY:REAL UNIÓN | Primera Federación · Grup 2 | Т15 | ✈️ | Sabad
- ell 🇪🇸
-DESCRIPTION:Primera Federación · Grup 2
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong2-20221208-sabadell-real-union@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20221208
-DTEND;VALUE=DATE:20221209
-SUMMARY:Sabadell 0-1 Real Unión
-DESCRIPTION:Primera Federación · Grup 2
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong2-20221211-real-union-ca-osasuna-b-dia@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20221211
-DTEND;VALUE=DATE:20221212
-SUMMARY:REAL UNIÓN | Primera Federación · Grup 2 | Т16 | 🏟️ | CA O
- sasuna B 🇪🇸
-DESCRIPTION:Primera Federación · Grup 2
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong2-20221211-real-union-ca-osasuna-b@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20221211
-DTEND;VALUE=DATE:20221212
-SUMMARY:Real Unión 1-0 CA Osasuna B
-DESCRIPTION:Primera Federación · Grup 2
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong2-20221217-fc-barcelona-atletic-real-union-dia@sportc
- al
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20221217
-DTEND;VALUE=DATE:20221218
-SUMMARY:REAL UNIÓN | Primera Federación · Grup 2 | Т17 | ✈️ | FC Ba
- rcelona Atlètic 🇪🇸
-DESCRIPTION:Primera Federación · Grup 2
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong2-20221217-fc-barcelona-atletic-real-union@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20221217
-DTEND;VALUE=DATE:20221218
-SUMMARY:FC Barcelona Atlètic 2-1 Real Unión
-DESCRIPTION:Primera Federación · Grup 2
-END:VEVENT
-BEGIN:VEVENT
-UID:copadelrey-20221220-real-union-mallorca-dia@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20221220
-DTEND;VALUE=DATE:20221221
-SUMMARY:REAL UNIÓN | Копа дель Рей | Екінші кезең | 
- 🏟️ | RCD Mallorca 🇪🇸
-DESCRIPTION:Басталуы: 21:00 (Europe/Madrid) · Копа дель Р
- ей\nСтадион: Stadium Gal\, Irun
-END:VEVENT
-BEGIN:VEVENT
-UID:copadelrey-20221220-real-union-mallorca@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART:20221220T200000Z
-DTEND:20221220T214500Z
-SUMMARY:Real Unión 0-1 RCD Mallorca
-DESCRIPTION:Копа дель Рей
-LOCATION:Stadium Gal\, Irun
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong2-20230108-real-union-cd-castellon-dia@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20230108
-DTEND;VALUE=DATE:20230109
-SUMMARY:REAL UNIÓN | Primera Federación · Grup 2 | Т18 | 🏟️ | CD C
- astellón 🇪🇸
-DESCRIPTION:Primera Federación · Grup 2
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong2-20230108-real-union-cd-castellon@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20230108
-DTEND;VALUE=DATE:20230109
-SUMMARY:Real Unión 1-1 CD Castellón
-DESCRIPTION:Primera Federación · Grup 2
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong2-20230115-athletic-club-b-real-union-dia@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20230115
-DTEND;VALUE=DATE:20230116
-SUMMARY:REAL UNIÓN | Primera Federación · Grup 2 | Т19 | ✈️ | Athle
- tic Club B 🇪🇸
-DESCRIPTION:Primera Federación · Grup 2
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong2-20230115-athletic-club-b-real-union@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20230115
-DTEND;VALUE=DATE:20230116
-SUMMARY:Athletic Club B 0-1 Real Unión
-DESCRIPTION:Primera Federación · Grup 2
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong2-20230121-real-union-cd-eldense-dia@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20230121
-DTEND;VALUE=DATE:20230122
-SUMMARY:REAL UNIÓN | Primera Federación · Grup 2 | Т20 | 🏟️ | CD E
- ldense 🇪🇸
-DESCRIPTION:Primera Federación · Grup 2
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong2-20230121-real-union-cd-eldense@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20230121
-DTEND;VALUE=DATE:20230122
-SUMMARY:Real Unión 0-1 CD Eldense
-DESCRIPTION:Primera Federación · Grup 2
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong2-20230129-sd-amorebieta-real-union-dia@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20230129
-DTEND;VALUE=DATE:20230130
-SUMMARY:REAL UNIÓN | Primera Federación · Grup 2 | Т21 | ✈️ | SD Am
- orebieta 🇪🇸
-DESCRIPTION:Primera Federación · Grup 2
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong2-20230129-sd-amorebieta-real-union@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20230129
-DTEND;VALUE=DATE:20230130
-SUMMARY:SD Amorebieta 2-1 Real Unión
-DESCRIPTION:Primera Federación · Grup 2
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong2-20230204-real-union-cf-intercity-dia@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20230204
-DTEND;VALUE=DATE:20230205
-SUMMARY:REAL UNIÓN | Primera Federación · Grup 2 | Т22 | 🏟️ | CF I
- ntercity 🇪🇸
-DESCRIPTION:Primera Federación · Grup 2
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong2-20230204-real-union-cf-intercity@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20230204
-DTEND;VALUE=DATE:20230205
-SUMMARY:Real Unión 2-2 CF Intercity
-DESCRIPTION:Primera Federación · Grup 2
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong2-20230211-real-sociedad-b-real-union-dia@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20230211
-DTEND;VALUE=DATE:20230212
-SUMMARY:REAL UNIÓN | Primera Federación · Grup 2 | Т23 | ✈️ | Real 
- Sociedad B 🇪🇸
-DESCRIPTION:Primera Federación · Grup 2
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong2-20230211-real-sociedad-b-real-union@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20230211
-DTEND;VALUE=DATE:20230212
-SUMMARY:Real Sociedad B 2-0 Real Unión
-DESCRIPTION:Primera Federación · Grup 2
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong2-20230218-real-union-cd-calahorra-dia@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20230218
-DTEND;VALUE=DATE:20230219
-SUMMARY:REAL UNIÓN | Primera Federación · Grup 2 | Т24 | 🏟️ | CD C
- alahorra 🇪🇸
-DESCRIPTION:Primera Federación · Grup 2
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong2-20230218-real-union-cd-calahorra@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20230218
-DTEND;VALUE=DATE:20230219
-SUMMARY:Real Unión 1-0 CD Calahorra
-DESCRIPTION:Primera Federación · Grup 2
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong2-20230226-sd-logrones-real-union-dia@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20230226
-DTEND;VALUE=DATE:20230227
-SUMMARY:REAL UNIÓN | Primera Federación · Grup 2 | Т25 | ✈️ | SD Lo
- groñés 🇪🇸
-DESCRIPTION:Primera Federación · Grup 2
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong2-20230226-sd-logrones-real-union@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20230226
-DTEND;VALUE=DATE:20230227
-SUMMARY:SD Logroñés 1-0 Real Unión
-DESCRIPTION:Primera Federación · Grup 2
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong2-20230305-real-union-sabadell-dia@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20230305
-DTEND;VALUE=DATE:20230306
-SUMMARY:REAL UNIÓN | Primera Federación · Grup 2 | Т26 | 🏟️ | Saba
- dell 🇪🇸
-DESCRIPTION:Primera Federación · Grup 2
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong2-20230305-real-union-sabadell@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20230305
-DTEND;VALUE=DATE:20230306
-SUMMARY:Real Unión 0-1 Sabadell
-DESCRIPTION:Primera Federación · Grup 2
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong2-20230312-ca-osasuna-b-real-union-dia@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20230312
-DTEND;VALUE=DATE:20230313
-SUMMARY:REAL UNIÓN | Primera Federación · Grup 2 | Т27 | ✈️ | CA Os
- asuna B 🇪🇸
-DESCRIPTION:Primera Federación · Grup 2
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong2-20230312-ca-osasuna-b-real-union@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20230312
-DTEND;VALUE=DATE:20230313
-SUMMARY:CA Osasuna B 4-2 Real Unión
-DESCRIPTION:Primera Federación · Grup 2
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong2-20230318-real-union-fc-barcelona-atletic-dia@sportc
- al
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20230318
-DTEND;VALUE=DATE:20230319
-SUMMARY:REAL UNIÓN | Primera Federación · Grup 2 | Т28 | 🏟️ | FC B
- arcelona Atlètic 🇪🇸
-DESCRIPTION:Primera Federación · Grup 2
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong2-20230318-real-union-fc-barcelona-atletic@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20230318
-DTEND;VALUE=DATE:20230319
-SUMMARY:Real Unión 0-1 FC Barcelona Atlètic
-DESCRIPTION:Primera Federación · Grup 2
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong2-20230326-ue-cornella-real-union-dia@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20230326
-DTEND;VALUE=DATE:20230327
-SUMMARY:REAL UNIÓN | Primera Federación · Grup 2 | Т29 | ✈️ | UE Co
- rnellà 🇪🇸
-DESCRIPTION:Primera Federación · Grup 2
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong2-20230326-ue-cornella-real-union@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20230326
-DTEND;VALUE=DATE:20230327
-SUMMARY:UE Cornellà 1-1 Real Unión
-DESCRIPTION:Primera Federación · Grup 2
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong2-20230402-real-union-cd-numancia-dia@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20230402
-DTEND;VALUE=DATE:20230403
-SUMMARY:REAL UNIÓN | Primera Federación · Grup 2 | Т30 | 🏟️ | CD N
- umancia 🇪🇸
-DESCRIPTION:Primera Federación · Grup 2
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong2-20230402-real-union-cd-numancia@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20230402
-DTEND;VALUE=DATE:20230403
-SUMMARY:Real Unión 1-0 CD Numancia
-DESCRIPTION:Primera Federación · Grup 2
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong2-20230409-real-union-real-murcia-cf-dia@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20230409
-DTEND;VALUE=DATE:20230410
-SUMMARY:REAL UNIÓN | Primera Federación · Grup 2 | Т31 | 🏟️ | Real
-  Murcia CF 🇪🇸
-DESCRIPTION:Primera Federación · Grup 2
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong2-20230409-real-union-real-murcia-cf@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20230409
-DTEND;VALUE=DATE:20230410
-SUMMARY:Real Unión 1-5 Real Murcia CF
-DESCRIPTION:Primera Federación · Grup 2
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong2-20230416-ud-logrones-real-union-dia@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20230416
-DTEND;VALUE=DATE:20230417
-SUMMARY:REAL UNIÓN | Primera Federación · Grup 2 | Т32 | ✈️ | UD Lo
- groñés 🇪🇸
-DESCRIPTION:Primera Federación · Grup 2
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong2-20230416-ud-logrones-real-union@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20230416
-DTEND;VALUE=DATE:20230417
-SUMMARY:UD Logroñés 1-0 Real Unión
-DESCRIPTION:Primera Federación · Grup 2
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong2-20230422-real-union-athletic-club-b-dia@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20230422
-DTEND;VALUE=DATE:20230423
-SUMMARY:REAL UNIÓN | Primera Federación · Grup 2 | Т33 | 🏟️ | Athl
- etic Club B 🇪🇸
-DESCRIPTION:Primera Federación · Grup 2
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong2-20230422-real-union-athletic-club-b@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20230422
-DTEND;VALUE=DATE:20230423
-SUMMARY:Real Unión 2-1 Athletic Club B
-DESCRIPTION:Primera Federación · Grup 2
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong2-20230430-gimnastic-de-tarragona-real-union-dia@spor
- tcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20230430
-DTEND;VALUE=DATE:20230501
-SUMMARY:REAL UNIÓN | Primera Federación · Grup 2 | Т34 | ✈️ | Gimn
- àstic de Tarragona 🇪🇸
-DESCRIPTION:Primera Federación · Grup 2\nСтадион: Nou Estadi Costa
-  Daurada
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong2-20230430-gimnastic-de-tarragona-real-union@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20230430
-DTEND;VALUE=DATE:20230501
-SUMMARY:Gimnàstic de Tarragona 0-1 Real Unión
-DESCRIPTION:Primera Federación · Grup 2
-LOCATION:Nou Estadi Costa Daurada
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong2-20230506-cd-alcoyano-real-union-dia@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20230506
-DTEND;VALUE=DATE:20230507
-SUMMARY:REAL UNIÓN | Primera Federación · Grup 2 | Т35 | ✈️ | CD Al
- coyano 🇪🇸
-DESCRIPTION:Primera Federación · Grup 2
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong2-20230506-cd-alcoyano-real-union@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20230506
-DTEND;VALUE=DATE:20230507
-SUMMARY:CD Alcoyano 1-1 Real Unión
-DESCRIPTION:Primera Federación · Grup 2
-END:VEVENT
-BEGIN:VEVENT
 UID:copaargentina-20230510-union-almagro@sportcal
-DTSTAMP:20261218T081318Z
+DTSTAMP:20261217T075950Z
 DTSTART:20230509T230500Z
 DTEND:20230510T005000Z
 SUMMARY:Unión 1-1 Almagro
@@ -2206,7 +649,7 @@ LOCATION:Único de San Nicolás\, San Nicolás de los Arroyos\, Pcia. de Bu
 END:VEVENT
 BEGIN:VEVENT
 UID:copaargentina-20230510-union-almagro-dia@sportcal
-DTSTAMP:20261218T081318Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20230510
 DTEND;VALUE=DATE:20230511
 SUMMARY:UNIÓN | Копа Аргентина | 1/32 финал | 🏟️ | 
@@ -2216,635 +659,8 @@ DESCRIPTION:Басталуы: 01:05 (Europe/Madrid) · Копа Арген
  oyos\, Pcia. de Buenos Aires
 END:VEVENT
 BEGIN:VEVENT
-UID:primerafederaciong2-20230514-real-union-cd-atletico-baleares-dia@sportc
- al
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20230514
-DTEND;VALUE=DATE:20230515
-SUMMARY:REAL UNIÓN | Primera Federación · Grup 2 | Т36 | 🏟️ | CD A
- tlético Baleares 🇪🇸
-DESCRIPTION:Primera Federación · Grup 2
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong2-20230514-real-union-cd-atletico-baleares@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20230514
-DTEND;VALUE=DATE:20230515
-SUMMARY:Real Unión 2-0 CD Atlético Baleares
-DESCRIPTION:Primera Federación · Grup 2
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong2-20230520-cd-castellon-real-union-dia@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20230520
-DTEND;VALUE=DATE:20230521
-SUMMARY:REAL UNIÓN | Primera Federación · Grup 2 | Т37 | ✈️ | CD Ca
- stellón 🇪🇸
-DESCRIPTION:Primera Federación · Grup 2
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong2-20230520-cd-castellon-real-union@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20230520
-DTEND;VALUE=DATE:20230521
-SUMMARY:CD Castellón 1-1 Real Unión
-DESCRIPTION:Primera Federación · Grup 2
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong2-20230527-real-union-cf-la-nucia-dia@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20230527
-DTEND;VALUE=DATE:20230528
-SUMMARY:REAL UNIÓN | Primera Federación · Grup 2 | Т38 | 🏟️ | CF L
- a Nucía 🇪🇸
-DESCRIPTION:Primera Federación · Grup 2
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong2-20230527-real-union-cf-la-nucia@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20230527
-DTEND;VALUE=DATE:20230528
-SUMMARY:Real Unión 2-0 CF La Nucía
-DESCRIPTION:Primera Federación · Grup 2
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20230827-real-union-sabadell-dia@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20230827
-DTEND;VALUE=DATE:20230828
-SUMMARY:REAL UNIÓN | Primera Federación · Grup 1 | Т1 | 🏟️ | Sabad
- ell 🇪🇸
-DESCRIPTION:Primera Federación · Grup 1\nСтадион: Stadium Gal
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20230827-real-union-sabadell@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20230827
-DTEND;VALUE=DATE:20230828
-SUMMARY:Real Unión 2-1 Sabadell
-DESCRIPTION:Primera Federación · Grup 1
-LOCATION:Stadium Gal
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20230903-fc-barcelona-atletic-real-union-dia@sportc
- al
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20230903
-DTEND;VALUE=DATE:20230904
-SUMMARY:REAL UNIÓN | Primera Federación · Grup 1 | Т2 | ✈️ | FC Bar
- celona Atlètic 🇪🇸
-DESCRIPTION:Primera Federación · Grup 1
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20230903-fc-barcelona-atletic-real-union@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20230903
-DTEND;VALUE=DATE:20230904
-SUMMARY:FC Barcelona Atlètic 2-1 Real Unión
-DESCRIPTION:Primera Federación · Grup 1
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20230910-real-union-cf-rayo-majadahonda-dia@sportca
- l
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20230910
-DTEND;VALUE=DATE:20230911
-SUMMARY:REAL UNIÓN | Primera Federación · Grup 1 | Т3 | 🏟️ | CF Ra
- yo Majadahonda 🇪🇸
-DESCRIPTION:Primera Federación · Grup 1\nСтадион: Stadium Gal
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20230910-real-union-cf-rayo-majadahonda@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20230910
-DTEND;VALUE=DATE:20230911
-SUMMARY:Real Unión 4-0 CF Rayo Majadahonda
-DESCRIPTION:Primera Federación · Grup 1
-LOCATION:Stadium Gal
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20230916-cd-arenteiro-real-union-dia@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20230916
-DTEND;VALUE=DATE:20230917
-SUMMARY:REAL UNIÓN | Primera Federación · Grup 1 | Т4 | ✈️ | CD Are
- nteiro 🇪🇸
-DESCRIPTION:Primera Federación · Grup 1
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20230916-cd-arenteiro-real-union@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20230916
-DTEND;VALUE=DATE:20230917
-SUMMARY:CD Arenteiro 2-3 Real Unión
-DESCRIPTION:Primera Federación · Grup 1
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20230924-real-union-cd-teruel-dia@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20230924
-DTEND;VALUE=DATE:20230925
-SUMMARY:REAL UNIÓN | Primera Federación · Grup 1 | Т5 | 🏟️ | CD Te
- ruel 🇪🇸
-DESCRIPTION:Primera Federación · Grup 1\nСтадион: Stadium Gal
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20230924-real-union-cd-teruel@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20230924
-DTEND;VALUE=DATE:20230925
-SUMMARY:Real Unión 3-2 CD Teruel
-DESCRIPTION:Primera Federación · Grup 1
-LOCATION:Stadium Gal
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20231001-unionistas-de-salamanca-real-union-dia@spo
- rtcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20231001
-DTEND;VALUE=DATE:20231002
-SUMMARY:REAL UNIÓN | Primera Federación · Grup 1 | Т6 | ✈️ | Unioni
- stas de Salamanca 🇪🇸
-DESCRIPTION:Primera Federación · Grup 1\nСтадион: Estadio Municipa
- l Reina Sofía
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20231001-unionistas-de-salamanca-real-union@sportca
- l
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20231001
-DTEND;VALUE=DATE:20231002
-SUMMARY:Unionistas de Salamanca 1-0 Real Unión
-DESCRIPTION:Primera Federación · Grup 1
-LOCATION:Estadio Municipal Reina Sofía
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20231008-real-union-sd-tarazona-dia@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20231008
-DTEND;VALUE=DATE:20231009
-SUMMARY:REAL UNIÓN | Primera Federación · Grup 1 | Т7 | 🏟️ | SD Ta
- razona 🇪🇸
-DESCRIPTION:Primera Federación · Grup 1\nСтадион: Stadium Gal
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20231008-real-union-sd-tarazona@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20231008
-DTEND;VALUE=DATE:20231009
-SUMMARY:Real Unión 1-0 SD Tarazona
-DESCRIPTION:Primera Federación · Grup 1
-LOCATION:Stadium Gal
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20231014-celta-fortuna-real-union-dia@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20231014
-DTEND;VALUE=DATE:20231015
-SUMMARY:REAL UNIÓN | Primera Federación · Grup 1 | Т8 | ✈️ | Celta 
- Fortuna 🇪🇸
-DESCRIPTION:Primera Federación · Grup 1
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20231014-celta-fortuna-real-union@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20231014
-DTEND;VALUE=DATE:20231015
-SUMMARY:Celta Fortuna 3-0 Real Unión
-DESCRIPTION:Primera Federación · Grup 1
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20231022-real-union-sd-ponferradina-dia@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20231022
-DTEND;VALUE=DATE:20231023
-SUMMARY:REAL UNIÓN | Primera Federación · Grup 1 | Т9 | 🏟️ | SD Po
- nferradina 🇪🇸
-DESCRIPTION:Primera Federación · Grup 1\nСтадион: Stadium Gal
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20231022-real-union-sd-ponferradina@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20231022
-DTEND;VALUE=DATE:20231023
-SUMMARY:Real Unión 1-1 SD Ponferradina
-DESCRIPTION:Primera Federación · Grup 1
-LOCATION:Stadium Gal
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20231029-cd-lugo-real-union-dia@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20231029
-DTEND;VALUE=DATE:20231030
-SUMMARY:REAL UNIÓN | Primera Federación · Grup 1 | Т10 | ✈️ | CD Lu
- go 🇪🇸
-DESCRIPTION:Primera Federación · Grup 1\nСтадион: Estadio Anxo Car
- ro
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20231029-cd-lugo-real-union@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20231029
-DTEND;VALUE=DATE:20231030
-SUMMARY:CD Lugo 2-0 Real Unión
-DESCRIPTION:Primera Federación · Grup 1
-LOCATION:Estadio Anxo Carro
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20231105-real-union-deportivo-la-coruna-dia@sportca
- l
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20231105
-DTEND;VALUE=DATE:20231106
-SUMMARY:REAL UNIÓN | Primera Federación · Grup 1 | Т11 | 🏟️ | Depo
- rtivo La Coruña 🇪🇸
-DESCRIPTION:Primera Federación · Grup 1\nСтадион: Stadium Gal
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20231105-real-union-deportivo-la-coruna@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20231105
-DTEND;VALUE=DATE:20231106
-SUMMARY:Real Unión 3-0 Deportivo La Coruña
-DESCRIPTION:Primera Federación · Grup 1
-LOCATION:Stadium Gal
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20231111-ue-cornella-real-union-dia@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20231111
-DTEND;VALUE=DATE:20231112
-SUMMARY:REAL UNIÓN | Primera Federación · Grup 1 | Т12 | ✈️ | UE Co
- rnellà 🇪🇸
-DESCRIPTION:Primera Federación · Grup 1
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20231111-ue-cornella-real-union@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20231111
-DTEND;VALUE=DATE:20231112
-SUMMARY:UE Cornellà 3-1 Real Unión
-DESCRIPTION:Primera Federación · Grup 1
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20231118-real-union-gimnastic-de-tarragona-dia@spor
- tcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20231118
-DTEND;VALUE=DATE:20231119
-SUMMARY:REAL UNIÓN | Primera Federación · Grup 1 | Т13 | 🏟️ | Gimn
- àstic de Tarragona 🇪🇸
-DESCRIPTION:Primera Federación · Grup 1\nСтадион: Stadium Gal
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20231118-real-union-gimnastic-de-tarragona@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20231118
-DTEND;VALUE=DATE:20231119
-SUMMARY:Real Unión 1-1 Gimnàstic de Tarragona
-DESCRIPTION:Primera Federación · Grup 1
-LOCATION:Stadium Gal
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20231126-real-union-sd-logrones-dia@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20231126
-DTEND;VALUE=DATE:20231127
-SUMMARY:REAL UNIÓN | Primera Federación · Grup 1 | Т14 | 🏟️ | SD L
- ogroñés 🇪🇸
-DESCRIPTION:Primera Federación · Grup 1\nСтадион: Stadium Gal
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20231126-real-union-sd-logrones@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20231126
-DTEND;VALUE=DATE:20231127
-SUMMARY:Real Unión 0-1 SD Logroñés
-DESCRIPTION:Primera Federación · Grup 1
-LOCATION:Stadium Gal
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20231202-cultural-leonesa-real-union-dia@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20231202
-DTEND;VALUE=DATE:20231203
-SUMMARY:REAL UNIÓN | Primera Federación · Grup 1 | Т15 | ✈️ | Cultu
- ral Leonesa 🇪🇸
-DESCRIPTION:Primera Federación · Grup 1\nСтадион: Estadio Reino de
-  León
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20231202-cultural-leonesa-real-union@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20231202
-DTEND;VALUE=DATE:20231203
-SUMMARY:Cultural Leonesa 2-0 Real Unión
-DESCRIPTION:Primera Federación · Grup 1
-LOCATION:Estadio Reino de León
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20231210-real-union-ca-osasuna-b-dia@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20231210
-DTEND;VALUE=DATE:20231211
-SUMMARY:REAL UNIÓN | Primera Federación · Grup 1 | Т16 | 🏟️ | CA O
- sasuna B 🇪🇸
-DESCRIPTION:Primera Federación · Grup 1\nСтадион: Stadium Gal
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20231210-real-union-ca-osasuna-b@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20231210
-DTEND;VALUE=DATE:20231211
-SUMMARY:Real Unión 2-3 CA Osasuna B
-DESCRIPTION:Primera Federación · Grup 1
-LOCATION:Stadium Gal
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20231217-real-sociedad-b-real-union-dia@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20231217
-DTEND;VALUE=DATE:20231218
-SUMMARY:REAL UNIÓN | Primera Federación · Grup 1 | Т17 | ✈️ | Real 
- Sociedad B 🇪🇸
-DESCRIPTION:Primera Federación · Grup 1
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20231217-real-sociedad-b-real-union@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20231217
-DTEND;VALUE=DATE:20231218
-SUMMARY:Real Sociedad B 2-2 Real Unión
-DESCRIPTION:Primera Federación · Grup 1
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20240103-real-union-sestao-river-dia@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20240103
-DTEND;VALUE=DATE:20240104
-SUMMARY:REAL UNIÓN | Primera Federación · Grup 1 | Т18 | 🏟️ | Sest
- ao River 🇪🇸
-DESCRIPTION:Primera Federación · Grup 1\nСтадион: Stadium Gal
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20240103-real-union-sestao-river@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20240103
-DTEND;VALUE=DATE:20240104
-SUMMARY:Real Unión 4-2 Sestao River
-DESCRIPTION:Primera Federación · Grup 1
-LOCATION:Stadium Gal
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20240114-cf-fuenlabrada-real-union-dia@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20240114
-DTEND;VALUE=DATE:20240115
-SUMMARY:REAL UNIÓN | Primera Federación · Grup 1 | Т19 | ✈️ | CF Fu
- enlabrada 🇪🇸
-DESCRIPTION:Primera Federación · Grup 1
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20240114-cf-fuenlabrada-real-union@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20240114
-DTEND;VALUE=DATE:20240115
-SUMMARY:CF Fuenlabrada 0-0 Real Unión
-DESCRIPTION:Primera Federación · Grup 1
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20240121-real-union-cd-arenteiro-dia@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20240121
-DTEND;VALUE=DATE:20240122
-SUMMARY:REAL UNIÓN | Primera Federación · Grup 1 | Т20 | 🏟️ | CD A
- renteiro 🇪🇸
-DESCRIPTION:Primera Federación · Grup 1\nСтадион: Stadium Gal
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20240121-real-union-cd-arenteiro@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20240121
-DTEND;VALUE=DATE:20240122
-SUMMARY:Real Unión 1-2 CD Arenteiro
-DESCRIPTION:Primera Federación · Grup 1
-LOCATION:Stadium Gal
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20240127-sd-tarazona-real-union-dia@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20240127
-DTEND;VALUE=DATE:20240128
-SUMMARY:REAL UNIÓN | Primera Federación · Grup 1 | Т21 | ✈️ | SD Ta
- razona 🇪🇸
-DESCRIPTION:Primera Federación · Grup 1
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20240127-sd-tarazona-real-union@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20240127
-DTEND;VALUE=DATE:20240128
-SUMMARY:SD Tarazona 0-1 Real Unión
-DESCRIPTION:Primera Federación · Grup 1
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20240203-real-union-cd-lugo-dia@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20240203
-DTEND;VALUE=DATE:20240204
-SUMMARY:REAL UNIÓN | Primera Federación · Grup 1 | Т22 | 🏟️ | CD L
- ugo 🇪🇸
-DESCRIPTION:Primera Federación · Grup 1\nСтадион: Stadium Gal
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20240203-real-union-cd-lugo@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20240203
-DTEND;VALUE=DATE:20240204
-SUMMARY:Real Unión 0-0 CD Lugo
-DESCRIPTION:Primera Federación · Grup 1
-LOCATION:Stadium Gal
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20240210-gimnastic-de-tarragona-real-union-dia@spor
- tcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20240210
-DTEND;VALUE=DATE:20240211
-SUMMARY:REAL UNIÓN | Primera Federación · Grup 1 | Т23 | ✈️ | Gimn
- àstic de Tarragona 🇪🇸
-DESCRIPTION:Primera Federación · Grup 1
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20240210-gimnastic-de-tarragona-real-union@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20240210
-DTEND;VALUE=DATE:20240211
-SUMMARY:Gimnàstic de Tarragona 2-1 Real Unión
-DESCRIPTION:Primera Federación · Grup 1
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20240218-real-union-celta-fortuna-dia@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20240218
-DTEND;VALUE=DATE:20240219
-SUMMARY:REAL UNIÓN | Primera Federación · Grup 1 | Т24 | 🏟️ | Celt
- a Fortuna 🇪🇸
-DESCRIPTION:Primera Federación · Grup 1\nСтадион: Stadium Gal
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20240218-real-union-celta-fortuna@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20240218
-DTEND;VALUE=DATE:20240219
-SUMMARY:Real Unión 1-1 Celta Fortuna
-DESCRIPTION:Primera Federación · Grup 1
-LOCATION:Stadium Gal
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20240224-sabadell-real-union-dia@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20240224
-DTEND;VALUE=DATE:20240225
-SUMMARY:REAL UNIÓN | Primera Federación · Grup 1 | Т25 | ✈️ | Sabad
- ell 🇪🇸
-DESCRIPTION:Primera Federación · Grup 1
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20240224-sabadell-real-union@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20240224
-DTEND;VALUE=DATE:20240225
-SUMMARY:Sabadell 1-0 Real Unión
-DESCRIPTION:Primera Federación · Grup 1
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20240303-real-union-fc-barcelona-atletic-dia@sportc
- al
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20240303
-DTEND;VALUE=DATE:20240304
-SUMMARY:REAL UNIÓN | Primera Federación · Grup 1 | Т26 | 🏟️ | FC B
- arcelona Atlètic 🇪🇸
-DESCRIPTION:Primera Federación · Grup 1\nСтадион: Stadium Gal
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20240303-real-union-fc-barcelona-atletic@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20240303
-DTEND;VALUE=DATE:20240304
-SUMMARY:Real Unión 0-0 FC Barcelona Atlètic
-DESCRIPTION:Primera Federación · Grup 1
-LOCATION:Stadium Gal
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20240309-cf-rayo-majadahonda-real-union-dia@sportca
- l
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20240309
-DTEND;VALUE=DATE:20240310
-SUMMARY:REAL UNIÓN | Primera Federación · Grup 1 | Т27 | ✈️ | CF Ra
- yo Majadahonda 🇪🇸
-DESCRIPTION:Primera Federación · Grup 1
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20240309-cf-rayo-majadahonda-real-union@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20240309
-DTEND;VALUE=DATE:20240310
-SUMMARY:CF Rayo Majadahonda 1-1 Real Unión
-DESCRIPTION:Primera Federación · Grup 1
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20240317-real-union-real-sociedad-b-dia@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20240317
-DTEND;VALUE=DATE:20240318
-SUMMARY:REAL UNIÓN | Primera Federación · Grup 1 | Т28 | 🏟️ | Real
-  Sociedad B 🇪🇸
-DESCRIPTION:Primera Federación · Grup 1\nСтадион: Stadium Gal
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20240317-real-union-real-sociedad-b@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20240317
-DTEND;VALUE=DATE:20240318
-SUMMARY:Real Unión 1-3 Real Sociedad B
-DESCRIPTION:Primera Federación · Grup 1
-LOCATION:Stadium Gal
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20240323-sd-logrones-real-union-dia@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20240323
-DTEND;VALUE=DATE:20240324
-SUMMARY:REAL UNIÓN | Primera Federación · Grup 1 | Т29 | ✈️ | SD Lo
- groñés 🇪🇸
-DESCRIPTION:Primera Federación · Grup 1
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20240323-sd-logrones-real-union@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20240323
-DTEND;VALUE=DATE:20240324
-SUMMARY:SD Logroñés 1-1 Real Unión
-DESCRIPTION:Primera Federación · Grup 1
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20240330-cd-teruel-real-union-dia@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20240330
-DTEND;VALUE=DATE:20240331
-SUMMARY:REAL UNIÓN | Primera Federación · Grup 1 | Т30 | ✈️ | CD Te
- ruel 🇪🇸
-DESCRIPTION:Primera Federación · Grup 1
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20240330-cd-teruel-real-union@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20240330
-DTEND;VALUE=DATE:20240331
-SUMMARY:CD Teruel 2-1 Real Unión
-DESCRIPTION:Primera Federación · Grup 1
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20240406-real-union-ue-cornella-dia@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20240406
-DTEND;VALUE=DATE:20240407
-SUMMARY:REAL UNIÓN | Primera Federación · Grup 1 | Т31 | 🏟️ | UE C
- ornellà 🇪🇸
-DESCRIPTION:Primera Federación · Grup 1\nСтадион: Stadium Gal
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20240406-real-union-ue-cornella@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20240406
-DTEND;VALUE=DATE:20240407
-SUMMARY:Real Unión 1-0 UE Cornellà
-DESCRIPTION:Primera Federación · Grup 1
-LOCATION:Stadium Gal
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20240413-sestao-river-real-union-dia@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20240413
-DTEND;VALUE=DATE:20240414
-SUMMARY:REAL UNIÓN | Primera Federación · Grup 1 | Т32 | ✈️ | Sesta
- o River 🇪🇸
-DESCRIPTION:Primera Federación · Grup 1
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20240413-sestao-river-real-union@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20240413
-DTEND;VALUE=DATE:20240414
-SUMMARY:Sestao River 3-1 Real Unión
-DESCRIPTION:Primera Federación · Grup 1
-END:VEVENT
-BEGIN:VEVENT
 UID:copaargentina-20240418-union-gimnasia-y-esgrima-m-dia@sportcal
-DTSTAMP:20261218T081318Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20240418
 DTEND;VALUE=DATE:20240419
 SUMMARY:UNIÓN | Копа Аргентина | 1/32 финал | 🏟️ | 
@@ -2854,7 +670,7 @@ DESCRIPTION:Басталуы: 02:15 (Europe/Madrid) · Копа Арген
 END:VEVENT
 BEGIN:VEVENT
 UID:copaargentina-20240418-union-gimnasia-y-esgrima-m@sportcal
-DTSTAMP:20261218T081318Z
+DTSTAMP:20261217T075950Z
 DTSTART:20240418T001500Z
 DTEND:20240418T020000Z
 SUMMARY:Unión 1-2 Gimnasia y Esgrima (M)
@@ -2862,604 +678,8 @@ DESCRIPTION:Копа Аргентина
 LOCATION:Eva Perón\, Junín\, Pcia. de Buenos Aires
 END:VEVENT
 BEGIN:VEVENT
-UID:primerafederaciong1-20240421-real-union-unionistas-de-salamanca-dia@spo
- rtcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20240421
-DTEND;VALUE=DATE:20240422
-SUMMARY:REAL UNIÓN | Primera Federación · Grup 1 | Т33 | 🏟️ | Unio
- nistas de Salamanca 🇪🇸
-DESCRIPTION:Primera Federación · Grup 1\nСтадион: Stadium Gal
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20240421-real-union-unionistas-de-salamanca@sportca
- l
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20240421
-DTEND;VALUE=DATE:20240422
-SUMMARY:Real Unión 3-1 Unionistas de Salamanca
-DESCRIPTION:Primera Federación · Grup 1
-LOCATION:Stadium Gal
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20240427-ca-osasuna-b-real-union-dia@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20240427
-DTEND;VALUE=DATE:20240428
-SUMMARY:REAL UNIÓN | Primera Federación · Grup 1 | Т34 | ✈️ | CA Os
- asuna B 🇪🇸
-DESCRIPTION:Primera Federación · Grup 1
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20240427-ca-osasuna-b-real-union@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20240427
-DTEND;VALUE=DATE:20240428
-SUMMARY:CA Osasuna B 2-1 Real Unión
-DESCRIPTION:Primera Federación · Grup 1
-END:VEVENT
-BEGIN:VEVENT
-UID:latviancup-20240504-union-beitar-riga-mariners-dia@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20240504
-DTEND;VALUE=DATE:20240505
-SUMMARY:UNION | Латвия кубогы | Алдын ала кезең | 
- 🏟️ | Beitar/Riga Mariners 🇱🇻
-DESCRIPTION:Латвия кубогы
-END:VEVENT
-BEGIN:VEVENT
-UID:latviancup-20240504-union-beitar-riga-mariners@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20240504
-DTEND;VALUE=DATE:20240505
-SUMMARY:Union 0-2 Beitar/Riga Mariners
-DESCRIPTION:Латвия кубогы
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20240504-real-union-cultural-leonesa-dia@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20240504
-DTEND;VALUE=DATE:20240505
-SUMMARY:REAL UNIÓN | Primera Federación · Grup 1 | Т35 | 🏟️ | Cult
- ural Leonesa 🇪🇸
-DESCRIPTION:Primera Federación · Grup 1\nСтадион: Stadium Gal
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20240504-real-union-cultural-leonesa@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20240504
-DTEND;VALUE=DATE:20240505
-SUMMARY:Real Unión 0-0 Cultural Leonesa
-DESCRIPTION:Primera Federación · Grup 1
-LOCATION:Stadium Gal
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20240512-sd-ponferradina-real-union-dia@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20240512
-DTEND;VALUE=DATE:20240513
-SUMMARY:REAL UNIÓN | Primera Federación · Grup 1 | Т36 | ✈️ | SD Po
- nferradina 🇪🇸
-DESCRIPTION:Primera Federación · Grup 1\nСтадион: Estadio El Toral
- ín
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20240512-sd-ponferradina-real-union@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20240512
-DTEND;VALUE=DATE:20240513
-SUMMARY:SD Ponferradina 2-1 Real Unión
-DESCRIPTION:Primera Federación · Grup 1
-LOCATION:Estadio El Toralín
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20240518-real-union-cf-fuenlabrada-dia@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20240518
-DTEND;VALUE=DATE:20240519
-SUMMARY:REAL UNIÓN | Primera Federación · Grup 1 | Т37 | 🏟️ | CF F
- uenlabrada 🇪🇸
-DESCRIPTION:Primera Federación · Grup 1\nСтадион: Stadium Gal
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20240518-real-union-cf-fuenlabrada@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20240518
-DTEND;VALUE=DATE:20240519
-SUMMARY:Real Unión 2-1 CF Fuenlabrada
-DESCRIPTION:Primera Federación · Grup 1
-LOCATION:Stadium Gal
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20240525-deportivo-la-coruna-real-union-dia@sportca
- l
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20240525
-DTEND;VALUE=DATE:20240526
-SUMMARY:REAL UNIÓN | Primera Federación · Grup 1 | Т38 | ✈️ | Depor
- tivo La Coruña 🇪🇸
-DESCRIPTION:Primera Federación · Grup 1
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20240525-deportivo-la-coruna-real-union@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20240525
-DTEND;VALUE=DATE:20240526
-SUMMARY:Deportivo La Coruña 3-1 Real Unión
-DESCRIPTION:Primera Federación · Grup 1
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20240825-fc-barcelona-atletic-real-union-dia@sportc
- al
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20240825
-DTEND;VALUE=DATE:20240826
-SUMMARY:REAL UNIÓN | Primera Federación · Grup 1 | Т1 | ✈️ | FC Bar
- celona Atlètic 🇪🇸
-DESCRIPTION:Primera Federación · Grup 1
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20240825-fc-barcelona-atletic-real-union@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20240825
-DTEND;VALUE=DATE:20240826
-SUMMARY:FC Barcelona Atlètic 1-1 Real Unión
-DESCRIPTION:Primera Federación · Grup 1
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20240901-real-union-celta-fortuna-dia@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20240901
-DTEND;VALUE=DATE:20240902
-SUMMARY:REAL UNIÓN | Primera Federación · Grup 1 | Т2 | 🏟️ | Celta
-  Fortuna 🇪🇸
-DESCRIPTION:Primera Federación · Grup 1\nСтадион: Stadium Gal
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20240901-real-union-celta-fortuna@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20240901
-DTEND;VALUE=DATE:20240902
-SUMMARY:Real Unión 3-2 Celta Fortuna
-DESCRIPTION:Primera Federación · Grup 1
-LOCATION:Stadium Gal
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20240907-ca-osasuna-b-real-union-dia@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20240907
-DTEND;VALUE=DATE:20240908
-SUMMARY:REAL UNIÓN | Primera Federación · Grup 1 | Т3 | ✈️ | CA Osa
- suna B 🇪🇸
-DESCRIPTION:Primera Federación · Grup 1
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20240907-ca-osasuna-b-real-union@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20240907
-DTEND;VALUE=DATE:20240908
-SUMMARY:CA Osasuna B 1-2 Real Unión
-DESCRIPTION:Primera Federación · Grup 1
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20240915-real-union-sd-amorebieta-dia@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20240915
-DTEND;VALUE=DATE:20240916
-SUMMARY:REAL UNIÓN | Primera Federación · Grup 1 | Т4 | 🏟️ | SD Am
- orebieta 🇪🇸
-DESCRIPTION:Primera Federación · Grup 1\nСтадион: Stadium Gal
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20240915-real-union-sd-amorebieta@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20240915
-DTEND;VALUE=DATE:20240916
-SUMMARY:Real Unión 1-1 SD Amorebieta
-DESCRIPTION:Primera Federación · Grup 1
-LOCATION:Stadium Gal
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20240928-real-union-sestao-river-dia@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20240928
-DTEND;VALUE=DATE:20240929
-SUMMARY:REAL UNIÓN | Primera Federación · Grup 1 | Т6 | 🏟️ | Sesta
- o River 🇪🇸
-DESCRIPTION:Primera Federación · Grup 1\nСтадион: Stadium Gal
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20240928-real-union-sestao-river@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20240928
-DTEND;VALUE=DATE:20240929
-SUMMARY:Real Unión 2-1 Sestao River
-DESCRIPTION:Primera Federación · Grup 1
-LOCATION:Stadium Gal
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20241002-sd-tarazona-real-union-dia@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20241002
-DTEND;VALUE=DATE:20241003
-SUMMARY:REAL UNIÓN | Primera Federación · Grup 1 | Т5 | ✈️ | SD Tar
- azona 🇪🇸
-DESCRIPTION:Primera Federación · Grup 1
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20241002-sd-tarazona-real-union@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20241002
-DTEND;VALUE=DATE:20241003
-SUMMARY:SD Tarazona 0-0 Real Unión
-DESCRIPTION:Primera Federación · Grup 1
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20241006-fc-andorra-real-union-dia@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20241006
-DTEND;VALUE=DATE:20241007
-SUMMARY:REAL UNIÓN | Primera Federación · Grup 1 | Т7 | ✈️ | FC And
- orra 🇪🇸
-DESCRIPTION:Primera Federación · Grup 1
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20241006-fc-andorra-real-union@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20241006
-DTEND;VALUE=DATE:20241007
-SUMMARY:FC Andorra 2-0 Real Unión
-DESCRIPTION:Primera Federación · Grup 1
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20241013-real-union-barakaldo-cf-dia@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20241013
-DTEND;VALUE=DATE:20241014
-SUMMARY:REAL UNIÓN | Primera Federación · Grup 1 | Т8 | 🏟️ | Barak
- aldo CF 🇪🇸
-DESCRIPTION:Primera Federación · Grup 1\nСтадион: Stadium Gal
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20241013-real-union-barakaldo-cf@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20241013
-DTEND;VALUE=DATE:20241014
-SUMMARY:Real Unión 1-1 Barakaldo CF
-DESCRIPTION:Primera Federación · Grup 1
-LOCATION:Stadium Gal
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20241020-gimnastica-segoviana-real-union-dia@sportc
- al
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20241020
-DTEND;VALUE=DATE:20241021
-SUMMARY:REAL UNIÓN | Primera Federación · Grup 1 | Т9 | ✈️ | Gimná
- stica Segoviana 🇪🇸
-DESCRIPTION:Primera Federación · Grup 1
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20241020-gimnastica-segoviana-real-union@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20241020
-DTEND;VALUE=DATE:20241021
-SUMMARY:Gimnástica Segoviana 3-0 Real Unión
-DESCRIPTION:Primera Federación · Grup 1
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20241026-real-union-gimnastic-de-tarragona-dia@spor
- tcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20241026
-DTEND;VALUE=DATE:20241027
-SUMMARY:REAL UNIÓN | Primera Federación · Grup 1 | Т10 | 🏟️ | Gimn
- àstic de Tarragona 🇪🇸
-DESCRIPTION:Primera Federación · Grup 1\nСтадион: Stadium Gal
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20241026-real-union-gimnastic-de-tarragona@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20241026
-DTEND;VALUE=DATE:20241027
-SUMMARY:Real Unión 1-0 Gimnàstic de Tarragona
-DESCRIPTION:Primera Federación · Grup 1
-LOCATION:Stadium Gal
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20241103-unionistas-de-salamanca-real-union-dia@spo
- rtcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20241103
-DTEND;VALUE=DATE:20241104
-SUMMARY:REAL UNIÓN | Primera Federación · Grup 1 | Т11 | ✈️ | Union
- istas de Salamanca 🇪🇸
-DESCRIPTION:Primera Federación · Grup 1\nСтадион: Estadio Municipa
- l Reina Sofía
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20241103-unionistas-de-salamanca-real-union@sportca
- l
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20241103
-DTEND;VALUE=DATE:20241104
-SUMMARY:Unionistas de Salamanca 4-1 Real Unión
-DESCRIPTION:Primera Federación · Grup 1
-LOCATION:Estadio Municipal Reina Sofía
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20241109-real-union-sd-ponferradina-dia@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20241109
-DTEND;VALUE=DATE:20241110
-SUMMARY:REAL UNIÓN | Primera Federación · Grup 1 | Т12 | 🏟️ | SD P
- onferradina 🇪🇸
-DESCRIPTION:Primera Federación · Grup 1\nСтадион: Stadium Gal
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20241109-real-union-sd-ponferradina@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20241109
-DTEND;VALUE=DATE:20241110
-SUMMARY:Real Unión 2-2 SD Ponferradina
-DESCRIPTION:Primera Federación · Grup 1
-LOCATION:Stadium Gal
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20241116-real-sociedad-b-real-union-dia@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20241116
-DTEND;VALUE=DATE:20241117
-SUMMARY:REAL UNIÓN | Primera Federación · Grup 1 | Т13 | ✈️ | Real 
- Sociedad B 🇪🇸
-DESCRIPTION:Primera Federación · Grup 1
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20241116-real-sociedad-b-real-union@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20241116
-DTEND;VALUE=DATE:20241117
-SUMMARY:Real Sociedad B 5-0 Real Unión
-DESCRIPTION:Primera Federación · Grup 1
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20241124-real-union-ourense-cf-dia@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20241124
-DTEND;VALUE=DATE:20241125
-SUMMARY:REAL UNIÓN | Primera Federación · Grup 1 | Т14 | 🏟️ | Oure
- nse CF 🇪🇸
-DESCRIPTION:Primera Federación · Grup 1\nСтадион: Stadium Gal
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20241124-real-union-ourense-cf@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20241124
-DTEND;VALUE=DATE:20241125
-SUMMARY:Real Unión 0-1 Ourense CF
-DESCRIPTION:Primera Federación · Grup 1
-LOCATION:Stadium Gal
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20241201-cd-lugo-real-union-dia@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20241201
-DTEND;VALUE=DATE:20241202
-SUMMARY:REAL UNIÓN | Primera Federación · Grup 1 | Т15 | ✈️ | CD Lu
- go 🇪🇸
-DESCRIPTION:Primera Federación · Grup 1\nСтадион: Estadio Anxo Car
- ro
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20241201-cd-lugo-real-union@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20241201
-DTEND;VALUE=DATE:20241202
-SUMMARY:CD Lugo 3-1 Real Unión
-DESCRIPTION:Primera Federación · Grup 1
-LOCATION:Estadio Anxo Carro
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20241207-real-union-athletic-club-b-dia@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20241207
-DTEND;VALUE=DATE:20241208
-SUMMARY:REAL UNIÓN | Primera Federación · Grup 1 | Т16 | 🏟️ | Athl
- etic Club B 🇪🇸
-DESCRIPTION:Primera Federación · Grup 1\nСтадион: Stadium Gal
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20241207-real-union-athletic-club-b@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20241207
-DTEND;VALUE=DATE:20241208
-SUMMARY:Real Unión 3-1 Athletic Club B
-DESCRIPTION:Primera Federación · Grup 1
-LOCATION:Stadium Gal
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20241214-cd-arenteiro-real-union-dia@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20241214
-DTEND;VALUE=DATE:20241215
-SUMMARY:REAL UNIÓN | Primera Federación · Grup 1 | Т17 | ✈️ | CD Ar
- enteiro 🇪🇸
-DESCRIPTION:Primera Federación · Grup 1
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20241214-cd-arenteiro-real-union@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20241214
-DTEND;VALUE=DATE:20241215
-SUMMARY:CD Arenteiro 3-0 Real Unión
-DESCRIPTION:Primera Federación · Grup 1
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20241222-real-union-cultural-leonesa-dia@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20241222
-DTEND;VALUE=DATE:20241223
-SUMMARY:REAL UNIÓN | Primera Federación · Grup 1 | Т18 | 🏟️ | Cult
- ural Leonesa 🇪🇸
-DESCRIPTION:Primera Federación · Grup 1\nСтадион: Stadium Gal
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20241222-real-union-cultural-leonesa@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20241222
-DTEND;VALUE=DATE:20241223
-SUMMARY:Real Unión 0-1 Cultural Leonesa
-DESCRIPTION:Primera Federación · Grup 1
-LOCATION:Stadium Gal
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20250112-real-union-zamora-cf-dia@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20250112
-DTEND;VALUE=DATE:20250113
-SUMMARY:REAL UNIÓN | Primera Federación · Grup 1 | Т19 | 🏟️ | Zamo
- ra CF 🇪🇸
-DESCRIPTION:Primera Federación · Grup 1\nСтадион: Stadium Gal
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20250112-real-union-zamora-cf@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20250112
-DTEND;VALUE=DATE:20250113
-SUMMARY:Real Unión 1-2 Zamora CF
-DESCRIPTION:Primera Federación · Grup 1
-LOCATION:Stadium Gal
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20250117-sestao-river-real-union-dia@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20250117
-DTEND;VALUE=DATE:20250118
-SUMMARY:REAL UNIÓN | Primera Federación · Grup 1 | Т20 | ✈️ | Sesta
- o River 🇪🇸
-DESCRIPTION:Primera Federación · Grup 1
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20250117-sestao-river-real-union@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20250117
-DTEND;VALUE=DATE:20250118
-SUMMARY:Sestao River 0-1 Real Unión
-DESCRIPTION:Primera Federación · Grup 1
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20250125-real-union-gimnastica-segoviana-dia@sportc
- al
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20250125
-DTEND;VALUE=DATE:20250126
-SUMMARY:REAL UNIÓN | Primera Federación · Grup 1 | Т21 | 🏟️ | Gimn
- ástica Segoviana 🇪🇸
-DESCRIPTION:Primera Federación · Grup 1\nСтадион: Stadium Gal
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20250125-real-union-gimnastica-segoviana@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20250125
-DTEND;VALUE=DATE:20250126
-SUMMARY:Real Unión 5-0 Gimnástica Segoviana
-DESCRIPTION:Primera Federación · Grup 1
-LOCATION:Stadium Gal
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20250202-barakaldo-cf-real-union-dia@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20250202
-DTEND;VALUE=DATE:20250203
-SUMMARY:REAL UNIÓN | Primera Federación · Grup 1 | Т22 | ✈️ | Barak
- aldo CF 🇪🇸
-DESCRIPTION:Primera Federación · Grup 1\nСтадион: Estadio Nuevo La
- sesarre
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20250202-barakaldo-cf-real-union@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20250202
-DTEND;VALUE=DATE:20250203
-SUMMARY:Barakaldo CF 0-2 Real Unión
-DESCRIPTION:Primera Federación · Grup 1
-LOCATION:Estadio Nuevo Lasesarre
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20250209-real-union-unionistas-de-salamanca-dia@spo
- rtcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20250209
-DTEND;VALUE=DATE:20250210
-SUMMARY:REAL UNIÓN | Primera Federación · Grup 1 | Т23 | 🏟️ | Unio
- nistas de Salamanca 🇪🇸
-DESCRIPTION:Primera Federación · Grup 1\nСтадион: Stadium Gal
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20250209-real-union-unionistas-de-salamanca@sportca
- l
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20250209
-DTEND;VALUE=DATE:20250210
-SUMMARY:Real Unión 3-2 Unionistas de Salamanca
-DESCRIPTION:Primera Federación · Grup 1
-LOCATION:Stadium Gal
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20250216-celta-fortuna-real-union-dia@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20250216
-DTEND;VALUE=DATE:20250217
-SUMMARY:REAL UNIÓN | Primera Federación · Grup 1 | Т24 | ✈️ | Celta
-  Fortuna 🇪🇸
-DESCRIPTION:Primera Federación · Grup 1
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20250216-celta-fortuna-real-union@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20250216
-DTEND;VALUE=DATE:20250217
-SUMMARY:Celta Fortuna 2-1 Real Unión
-DESCRIPTION:Primera Federación · Grup 1
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20250222-real-union-real-sociedad-b-dia@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20250222
-DTEND;VALUE=DATE:20250223
-SUMMARY:REAL UNIÓN | Primera Federación · Grup 1 | Т25 | 🏟️ | Real
-  Sociedad B 🇪🇸
-DESCRIPTION:Primera Federación · Grup 1\nСтадион: Stadium Gal
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20250222-real-union-real-sociedad-b@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20250222
-DTEND;VALUE=DATE:20250223
-SUMMARY:Real Unión 0-1 Real Sociedad B
-DESCRIPTION:Primera Federación · Grup 1
-LOCATION:Stadium Gal
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20250301-sd-amorebieta-real-union-dia@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20250301
-DTEND;VALUE=DATE:20250302
-SUMMARY:REAL UNIÓN | Primera Federación · Grup 1 | Т26 | ✈️ | SD Am
- orebieta 🇪🇸
-DESCRIPTION:Primera Federación · Grup 1
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20250301-sd-amorebieta-real-union@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20250301
-DTEND;VALUE=DATE:20250302
-SUMMARY:SD Amorebieta 1-0 Real Unión
-DESCRIPTION:Primera Federación · Grup 1
-END:VEVENT
-BEGIN:VEVENT
 UID:copaargentina-20250305-union-colegiales-dia@sportcal
-DTSTAMP:20261218T081318Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20250305
 DTEND;VALUE=DATE:20250306
 SUMMARY:UNIÓN | Копа Аргентина | 1/32 финал | 🏟️ | 
@@ -3470,7 +690,7 @@ DESCRIPTION:Басталуы: 23:15 (Europe/Madrid) · Копа Арген
 END:VEVENT
 BEGIN:VEVENT
 UID:copaargentina-20250305-union-colegiales@sportcal
-DTSTAMP:20261218T081318Z
+DTSTAMP:20261217T075950Z
 DTSTART:20250305T221500Z
 DTEND:20250306T000000Z
 SUMMARY:Unión 3-1 Colegiales
@@ -3479,80 +699,8 @@ LOCATION:Único de San Nicolás\, San Nicolás de los Arroyos\, Pcia. de Bu
  enos Aires
 END:VEVENT
 BEGIN:VEVENT
-UID:primerafederaciong1-20250309-real-union-cd-arenteiro-dia@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20250309
-DTEND;VALUE=DATE:20250310
-SUMMARY:REAL UNIÓN | Primera Federación · Grup 1 | Т27 | 🏟️ | CD A
- renteiro 🇪🇸
-DESCRIPTION:Primera Federación · Grup 1\nСтадион: Stadium Gal
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20250309-real-union-cd-arenteiro@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20250309
-DTEND;VALUE=DATE:20250310
-SUMMARY:Real Unión 1-0 CD Arenteiro
-DESCRIPTION:Primera Federación · Grup 1
-LOCATION:Stadium Gal
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20250316-ourense-cf-real-union-dia@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20250316
-DTEND;VALUE=DATE:20250317
-SUMMARY:REAL UNIÓN | Primera Federación · Grup 1 | Т28 | ✈️ | Ouren
- se CF 🇪🇸
-DESCRIPTION:Primera Federación · Grup 1
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20250316-ourense-cf-real-union@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20250316
-DTEND;VALUE=DATE:20250317
-SUMMARY:Ourense CF 1-0 Real Unión
-DESCRIPTION:Primera Federación · Grup 1
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20250322-cultural-leonesa-real-union-dia@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20250322
-DTEND;VALUE=DATE:20250323
-SUMMARY:REAL UNIÓN | Primera Federación · Grup 1 | Т29 | ✈️ | Cultu
- ral Leonesa 🇪🇸
-DESCRIPTION:Primera Federación · Grup 1\nСтадион: Estadio Reino de
-  León
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20250322-cultural-leonesa-real-union@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20250322
-DTEND;VALUE=DATE:20250323
-SUMMARY:Cultural Leonesa 1-1 Real Unión
-DESCRIPTION:Primera Federación · Grup 1
-LOCATION:Estadio Reino de León
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20250328-real-union-fc-andorra-dia@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20250328
-DTEND;VALUE=DATE:20250329
-SUMMARY:REAL UNIÓN | Primera Federación · Grup 1 | Т30 | 🏟️ | FC A
- ndorra 🇪🇸
-DESCRIPTION:Primera Federación · Grup 1\nСтадион: Stadium Gal
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20250328-real-union-fc-andorra@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20250328
-DTEND;VALUE=DATE:20250329
-SUMMARY:Real Unión 0-0 FC Andorra
-DESCRIPTION:Primera Federación · Grup 1
-LOCATION:Stadium Gal
-END:VEVENT
-BEGIN:VEVENT
 UID:sudamericana-20250402-union-cruzeiro@sportcal
-DTSTAMP:20261218T081318Z
+DTSTAMP:20261218T031804Z
 DTSTART:20250401T220000Z
 DTEND:20250401T234500Z
 SUMMARY:Unión 1-0 Cruzeiro
@@ -3561,7 +709,7 @@ LOCATION:Estadio 15 de Abril\, Santa Fe
 END:VEVENT
 BEGIN:VEVENT
 UID:sudamericana-20250402-union-cruzeiro-dia@sportcal
-DTSTAMP:20261218T081318Z
+DTSTAMP:20261218T031804Z
 DTSTART;VALUE=DATE:20250402
 DTEND;VALUE=DATE:20250403
 SUMMARY:UNIÓN | Sudamericana | E тобы | 🏟️ | Cruzeiro 🇧🇷
@@ -3569,27 +717,8 @@ DESCRIPTION:Басталуы: 00:00 (Europe/Madrid) · Copa Sudamericana\n
  Стадион: Estadio 15 de Abril\, Santa Fe
 END:VEVENT
 BEGIN:VEVENT
-UID:primerafederaciong1-20250406-sd-ponferradina-real-union-dia@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20250406
-DTEND;VALUE=DATE:20250407
-SUMMARY:REAL UNIÓN | Primera Federación · Grup 1 | Т31 | ✈️ | SD Po
- nferradina 🇪🇸
-DESCRIPTION:Primera Federación · Grup 1\nСтадион: Estadio El Toral
- ín
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20250406-sd-ponferradina-real-union@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20250406
-DTEND;VALUE=DATE:20250407
-SUMMARY:SD Ponferradina 3-1 Real Unión
-DESCRIPTION:Primera Federación · Grup 1
-LOCATION:Estadio El Toralín
-END:VEVENT
-BEGIN:VEVENT
 UID:sudamericana-20250410-palestino-union@sportcal
-DTSTAMP:20261218T081318Z
+DTSTAMP:20261218T031804Z
 DTSTART:20250409T220000Z
 DTEND:20250409T234500Z
 SUMMARY:Palestino 2-0 Unión
@@ -3598,7 +727,7 @@ LOCATION:Estadio Nacional Julio Martínez Prádanos\, Santiago
 END:VEVENT
 BEGIN:VEVENT
 UID:sudamericana-20250410-palestino-union-dia@sportcal
-DTSTAMP:20261218T081318Z
+DTSTAMP:20261218T031804Z
 DTSTART;VALUE=DATE:20250410
 DTEND;VALUE=DATE:20250411
 SUMMARY:UNIÓN | Sudamericana | E тобы | ✈️ | Palestino
@@ -3606,45 +735,8 @@ DESCRIPTION:Басталуы: 00:00 (Europe/Madrid) · Copa Sudamericana\n
  Стадион: Estadio Nacional Julio Martínez Prádanos\, Santiago
 END:VEVENT
 BEGIN:VEVENT
-UID:primerafederaciong1-20250413-real-union-cd-lugo-dia@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20250413
-DTEND;VALUE=DATE:20250414
-SUMMARY:REAL UNIÓN | Primera Federación · Grup 1 | Т32 | 🏟️ | CD L
- ugo 🇪🇸
-DESCRIPTION:Primera Federación · Grup 1\nСтадион: Stadium Gal
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20250413-real-union-cd-lugo@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20250413
-DTEND;VALUE=DATE:20250414
-SUMMARY:Real Unión 3-0 CD Lugo
-DESCRIPTION:Primera Federación · Grup 1
-LOCATION:Stadium Gal
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20250420-real-union-fc-barcelona-atletic-dia@sportc
- al
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20250420
-DTEND;VALUE=DATE:20250421
-SUMMARY:REAL UNIÓN | Primera Federación · Grup 1 | Т33 | 🏟️ | FC B
- arcelona Atlètic 🇪🇸
-DESCRIPTION:Primera Federación · Grup 1\nСтадион: Stadium Gal
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20250420-real-union-fc-barcelona-atletic@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20250420
-DTEND;VALUE=DATE:20250421
-SUMMARY:Real Unión 1-3 FC Barcelona Atlètic
-DESCRIPTION:Primera Federación · Grup 1
-LOCATION:Stadium Gal
-END:VEVENT
-BEGIN:VEVENT
 UID:sudamericana-20250424-mushuc-runa-union-dia@sportcal
-DTSTAMP:20261218T081318Z
+DTSTAMP:20261218T031804Z
 DTSTART;VALUE=DATE:20250424
 DTEND;VALUE=DATE:20250425
 SUMMARY:UNIÓN | Sudamericana | E тобы | ✈️ | Mushuc Runa
@@ -3653,7 +745,7 @@ DESCRIPTION:Басталуы: 04:00 (Europe/Madrid) · Copa Sudamericana\n
 END:VEVENT
 BEGIN:VEVENT
 UID:sudamericana-20250424-mushuc-runa-union@sportcal
-DTSTAMP:20261218T081318Z
+DTSTAMP:20261218T031804Z
 DTSTART:20250424T020000Z
 DTEND:20250424T034500Z
 SUMMARY:Mushuc Runa 3-0 Unión
@@ -3661,44 +753,8 @@ DESCRIPTION:Copa Sudamericana
 LOCATION:Estadio Olímpico Fernando Guerrero\, Riobamba
 END:VEVENT
 BEGIN:VEVENT
-UID:primerafederaciong1-20250427-gimnastic-de-tarragona-real-union-dia@spor
- tcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20250427
-DTEND;VALUE=DATE:20250428
-SUMMARY:REAL UNIÓN | Primera Federación · Grup 1 | Т34 | ✈️ | Gimn
- àstic de Tarragona 🇪🇸
-DESCRIPTION:Primera Federación · Grup 1
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20250427-gimnastic-de-tarragona-real-union@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20250427
-DTEND;VALUE=DATE:20250428
-SUMMARY:Gimnàstic de Tarragona 4-1 Real Unión
-DESCRIPTION:Primera Federación · Grup 1
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20250503-real-union-sd-tarazona-dia@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20250503
-DTEND;VALUE=DATE:20250504
-SUMMARY:REAL UNIÓN | Primera Federación · Grup 1 | Т35 | 🏟️ | SD T
- arazona 🇪🇸
-DESCRIPTION:Primera Federación · Grup 1\nСтадион: Stadium Gal
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20250503-real-union-sd-tarazona@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20250503
-DTEND;VALUE=DATE:20250504
-SUMMARY:Real Unión 1-0 SD Tarazona
-DESCRIPTION:Primera Federación · Grup 1
-LOCATION:Stadium Gal
-END:VEVENT
-BEGIN:VEVENT
 UID:sudamericana-20250508-union-palestino@sportcal
-DTSTAMP:20261218T081318Z
+DTSTAMP:20261218T031804Z
 DTSTART:20250507T220000Z
 DTEND:20250507T234500Z
 SUMMARY:Unión 1-2 Palestino
@@ -3707,7 +763,7 @@ LOCATION:Estadio 15 de Abril\, Santa Fe
 END:VEVENT
 BEGIN:VEVENT
 UID:sudamericana-20250508-union-palestino-dia@sportcal
-DTSTAMP:20261218T081318Z
+DTSTAMP:20261218T031804Z
 DTSTART;VALUE=DATE:20250508
 DTEND;VALUE=DATE:20250509
 SUMMARY:UNIÓN | Sudamericana | E тобы | 🏟️ | Palestino
@@ -3715,27 +771,8 @@ DESCRIPTION:Басталуы: 00:00 (Europe/Madrid) · Copa Sudamericana\n
  Стадион: Estadio 15 de Abril\, Santa Fe
 END:VEVENT
 BEGIN:VEVENT
-UID:primerafederaciong1-20250511-zamora-cf-real-union-dia@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20250511
-DTEND;VALUE=DATE:20250512
-SUMMARY:REAL UNIÓN | Primera Federación · Grup 1 | Т36 | ✈️ | Zamor
- a CF 🇪🇸
-DESCRIPTION:Primera Federación · Grup 1\nСтадион: Estadio Ruta de 
- la Plata
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20250511-zamora-cf-real-union@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20250511
-DTEND;VALUE=DATE:20250512
-SUMMARY:Zamora CF 1-0 Real Unión
-DESCRIPTION:Primera Federación · Grup 1
-LOCATION:Estadio Ruta de la Plata
-END:VEVENT
-BEGIN:VEVENT
 UID:sudamericana-20250514-union-mushuc-runa-dia@sportcal
-DTSTAMP:20261218T081318Z
+DTSTAMP:20261218T031804Z
 DTSTART;VALUE=DATE:20250514
 DTEND;VALUE=DATE:20250515
 SUMMARY:UNIÓN | Sudamericana | E тобы | 🏟️ | Mushuc Runa
@@ -3744,7 +781,7 @@ DESCRIPTION:Басталуы: 02:30 (Europe/Madrid) · Copa Sudamericana\n
 END:VEVENT
 BEGIN:VEVENT
 UID:sudamericana-20250514-union-mushuc-runa@sportcal
-DTSTAMP:20261218T081318Z
+DTSTAMP:20261218T031804Z
 DTSTART:20250514T003000Z
 DTEND:20250514T021500Z
 SUMMARY:Unión 0-1 Mushuc Runa
@@ -3752,45 +789,8 @@ DESCRIPTION:Copa Sudamericana
 LOCATION:Estadio 15 de Abril\, Santa Fe
 END:VEVENT
 BEGIN:VEVENT
-UID:primerafederaciong1-20250517-real-union-ca-osasuna-b-dia@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20250517
-DTEND;VALUE=DATE:20250518
-SUMMARY:REAL UNIÓN | Primera Federación · Grup 1 | Т37 | 🏟️ | CA O
- sasuna B 🇪🇸
-DESCRIPTION:Primera Federación · Grup 1\nСтадион: Stadium Gal
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20250517-real-union-ca-osasuna-b@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20250517
-DTEND;VALUE=DATE:20250518
-SUMMARY:Real Unión 1-1 CA Osasuna B
-DESCRIPTION:Primera Federación · Grup 1
-LOCATION:Stadium Gal
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20250524-athletic-club-b-real-union-dia@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20250524
-DTEND;VALUE=DATE:20250525
-SUMMARY:REAL UNIÓN | Primera Federación · Grup 1 | Т38 | ✈️ | Athle
- tic Club B 🇪🇸
-DESCRIPTION:Primera Federación · Grup 1\nСтадион: Estadio Municipa
- l de La Pintana
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20250524-athletic-club-b-real-union@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20250524
-DTEND;VALUE=DATE:20250525
-SUMMARY:Athletic Club B 4-2 Real Unión
-DESCRIPTION:Primera Federación · Grup 1
-LOCATION:Estadio Municipal de La Pintana
-END:VEVENT
-BEGIN:VEVENT
 UID:sudamericana-20250529-cruzeiro-union-dia@sportcal
-DTSTAMP:20261218T081318Z
+DTSTAMP:20261218T031804Z
 DTSTART;VALUE=DATE:20250529
 DTEND;VALUE=DATE:20250530
 SUMMARY:UNIÓN | Sudamericana | E тобы | ✈️ | Cruzeiro 🇧🇷
@@ -3799,7 +799,7 @@ DESCRIPTION:Басталуы: 02:30 (Europe/Madrid) · Copa Sudamericana\n
 END:VEVENT
 BEGIN:VEVENT
 UID:sudamericana-20250529-cruzeiro-union@sportcal
-DTSTAMP:20261218T081318Z
+DTSTAMP:20261218T031804Z
 DTSTART:20250529T003000Z
 DTEND:20250529T021500Z
 SUMMARY:Cruzeiro 0-0 Unión
@@ -3808,7 +808,7 @@ LOCATION:Mineirão\, Belo Horizonte
 END:VEVENT
 BEGIN:VEVENT
 UID:copaargentina-20250628-rosario-central-union-dia@sportcal
-DTSTAMP:20261218T081318Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20250628
 DTEND;VALUE=DATE:20250629
 SUMMARY:UNIÓN | Копа Аргентина | 1/16 финал | ✈️ | R
@@ -3819,7 +819,7 @@ DESCRIPTION:Басталуы: 18:00 (Europe/Madrid) · Копа Арген
 END:VEVENT
 BEGIN:VEVENT
 UID:copaargentina-20250628-rosario-central-union@sportcal
-DTSTAMP:20261218T081318Z
+DTSTAMP:20261217T075950Z
 DTSTART:20250628T160000Z
 DTEND:20250628T174500Z
 SUMMARY:Rosario Central 0-0 Unión
@@ -3829,7 +829,7 @@ LOCATION:Único de San Nicolás\, San Nicolás de los Arroyos\, Pcia. de Bu
 END:VEVENT
 BEGIN:VEVENT
 UID:copaargentina-20250829-union-river-plate-dia@sportcal
-DTSTAMP:20261218T081318Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20250829
 DTEND;VALUE=DATE:20250830
 SUMMARY:UNIÓN | Копа Аргентина | 1/8 финал | 🏟️ | R
@@ -3839,7 +839,7 @@ DESCRIPTION:Басталуы: 02:15 (Europe/Madrid) · Копа Арген
 END:VEVENT
 BEGIN:VEVENT
 UID:copaargentina-20250829-union-river-plate@sportcal
-DTSTAMP:20261218T081318Z
+DTSTAMP:20261217T075950Z
 DTSTART:20250829T001500Z
 DTEND:20250829T020000Z
 SUMMARY:Unión 0-0 River Plate
@@ -3848,511 +848,8 @@ DESCRIPTION:Копа Аргентина\nRiver Plate won 4–3 on penalties
 LOCATION:Malvinas Argentinas\, Mendoza\, Pcia. de Mendoza
 END:VEVENT
 BEGIN:VEVENT
-UID:segundafederacion-g2-20250907-sd-amorebieta-real-union-dia@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20250907
-DTEND;VALUE=DATE:20250908
-SUMMARY:REAL UNIÓN | Segunda Federación · Grup 2 | Т1 | ✈️ | SD Amo
- rebieta 🇪🇸
-DESCRIPTION:Segunda Federación · Grup 2
-END:VEVENT
-BEGIN:VEVENT
-UID:segundafederacion-g2-20250907-sd-amorebieta-real-union@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20250907
-DTEND;VALUE=DATE:20250908
-SUMMARY:SD Amorebieta 0-1 Real Unión
-DESCRIPTION:Segunda Federación · Grup 2
-END:VEVENT
-BEGIN:VEVENT
-UID:segundafederacion-g2-20250914-real-union-cd-tudelano-dia@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20250914
-DTEND;VALUE=DATE:20250915
-SUMMARY:REAL UNIÓN | Segunda Federación · Grup 2 | Т2 | 🏟️ | CD Tu
- delano 🇪🇸
-DESCRIPTION:Segunda Federación · Grup 2
-END:VEVENT
-BEGIN:VEVENT
-UID:segundafederacion-g2-20250914-real-union-cd-tudelano@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20250914
-DTEND;VALUE=DATE:20250915
-SUMMARY:Real Unión 0-0 CD Tudelano
-DESCRIPTION:Segunda Federación · Grup 2
-END:VEVENT
-BEGIN:VEVENT
-UID:segundafederacion-g2-20250920-real-union-ud-mutilvera-dia@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20250920
-DTEND;VALUE=DATE:20250921
-SUMMARY:REAL UNIÓN | Segunda Federación · Grup 2 | Т3 | 🏟️ | UD Mu
- tilvera 🇪🇸
-DESCRIPTION:Segunda Federación · Grup 2
-END:VEVENT
-BEGIN:VEVENT
-UID:segundafederacion-g2-20250920-real-union-ud-mutilvera@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20250920
-DTEND;VALUE=DATE:20250921
-SUMMARY:Real Unión 3-1 UD Mutilvera
-DESCRIPTION:Segunda Federación · Grup 2
-END:VEVENT
-BEGIN:VEVENT
-UID:segundafederacion-g2-20250927-sd-beasain-real-union-dia@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20250927
-DTEND;VALUE=DATE:20250928
-SUMMARY:REAL UNIÓN | Segunda Federación · Grup 2 | Т4 | ✈️ | SD Bea
- sain 🇪🇸
-DESCRIPTION:Segunda Federación · Grup 2
-END:VEVENT
-BEGIN:VEVENT
-UID:segundafederacion-g2-20250927-sd-beasain-real-union@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20250927
-DTEND;VALUE=DATE:20250928
-SUMMARY:SD Beasain 1-1 Real Unión
-DESCRIPTION:Segunda Federación · Grup 2
-END:VEVENT
-BEGIN:VEVENT
-UID:segundafederacion-g2-20251004-real-union-ud-logrones-dia@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20251004
-DTEND;VALUE=DATE:20251005
-SUMMARY:REAL UNIÓN | Segunda Federación · Grup 2 | Т5 | 🏟️ | UD Lo
- groñés 🇪🇸
-DESCRIPTION:Segunda Federación · Grup 2
-END:VEVENT
-BEGIN:VEVENT
-UID:segundafederacion-g2-20251004-real-union-ud-logrones@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20251004
-DTEND;VALUE=DATE:20251005
-SUMMARY:Real Unión 1-1 UD Logroñés
-DESCRIPTION:Segunda Federación · Grup 2
-END:VEVENT
-BEGIN:VEVENT
-UID:segundafederacion-g2-20251011-cd-ebro-real-union-dia@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20251011
-DTEND;VALUE=DATE:20251012
-SUMMARY:REAL UNIÓN | Segunda Federación · Grup 2 | Т6 | ✈️ | CD Ebr
- o 🇪🇸
-DESCRIPTION:Segunda Federación · Grup 2\nСтадион: Campo Municipal 
- de Fútbol La Almozara
-END:VEVENT
-BEGIN:VEVENT
-UID:segundafederacion-g2-20251011-cd-ebro-real-union@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20251011
-DTEND;VALUE=DATE:20251012
-SUMMARY:CD Ebro 0-0 Real Unión
-DESCRIPTION:Segunda Federación · Grup 2
-LOCATION:Campo Municipal de Fútbol La Almozara
-END:VEVENT
-BEGIN:VEVENT
-UID:segundafederacion-g2-20251018-real-union-sestao-river-dia@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20251018
-DTEND;VALUE=DATE:20251019
-SUMMARY:REAL UNIÓN | Segunda Federación · Grup 2 | Т7 | 🏟️ | Sesta
- o River 🇪🇸
-DESCRIPTION:Segunda Federación · Grup 2
-END:VEVENT
-BEGIN:VEVENT
-UID:segundafederacion-g2-20251018-real-union-sestao-river@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20251018
-DTEND;VALUE=DATE:20251019
-SUMMARY:Real Unión 0-2 Sestao River
-DESCRIPTION:Segunda Federación · Grup 2
-END:VEVENT
-BEGIN:VEVENT
-UID:segundafederacion-g2-20251025-sd-eibar-b-real-union-dia@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20251025
-DTEND;VALUE=DATE:20251026
-SUMMARY:REAL UNIÓN | Segunda Federación · Grup 2 | Т8 | ✈️ | SD Eib
- ar B 🇪🇸
-DESCRIPTION:Segunda Federación · Grup 2
-END:VEVENT
-BEGIN:VEVENT
-UID:segundafederacion-g2-20251025-sd-eibar-b-real-union@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20251025
-DTEND;VALUE=DATE:20251026
-SUMMARY:SD Eibar B 0-1 Real Unión
-DESCRIPTION:Segunda Federación · Grup 2
-END:VEVENT
-BEGIN:VEVENT
-UID:segundafederacion-g2-20251102-real-union-sd-gernika-dia@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20251102
-DTEND;VALUE=DATE:20251103
-SUMMARY:REAL UNIÓN | Segunda Federación · Grup 2 | Т9 | 🏟️ | SD Ge
- rnika 🇪🇸
-DESCRIPTION:Segunda Federación · Grup 2
-END:VEVENT
-BEGIN:VEVENT
-UID:segundafederacion-g2-20251102-real-union-sd-gernika@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20251102
-DTEND;VALUE=DATE:20251103
-SUMMARY:Real Unión 1-1 SD Gernika
-DESCRIPTION:Segunda Federación · Grup 2
-END:VEVENT
-BEGIN:VEVENT
-UID:segundafederacion-g2-20251109-cd-basconia-real-union-dia@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20251109
-DTEND;VALUE=DATE:20251110
-SUMMARY:REAL UNIÓN | Segunda Federación · Grup 2 | Т10 | ✈️ | CD Ba
- sconia 🇪🇸
-DESCRIPTION:Segunda Federación · Grup 2
-END:VEVENT
-BEGIN:VEVENT
-UID:segundafederacion-g2-20251109-cd-basconia-real-union@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20251109
-DTEND;VALUE=DATE:20251110
-SUMMARY:CD Basconia 0-1 Real Unión
-DESCRIPTION:Segunda Federación · Grup 2
-END:VEVENT
-BEGIN:VEVENT
-UID:segundafederacion-g2-20251116-real-union-sd-logrones-dia@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20251116
-DTEND;VALUE=DATE:20251117
-SUMMARY:REAL UNIÓN | Segunda Federación · Grup 2 | Т11 | 🏟️ | SD L
- ogroñés 🇪🇸
-DESCRIPTION:Segunda Federación · Grup 2
-END:VEVENT
-BEGIN:VEVENT
-UID:segundafederacion-g2-20251116-real-union-sd-logrones@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20251116
-DTEND;VALUE=DATE:20251117
-SUMMARY:Real Unión 2-1 SD Logroñés
-DESCRIPTION:Segunda Federación · Grup 2
-END:VEVENT
-BEGIN:VEVENT
-UID:segundafederacion-g2-20251123-deportivo-alaves-b-real-union-dia@sportca
- l
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20251123
-DTEND;VALUE=DATE:20251124
-SUMMARY:REAL UNIÓN | Segunda Federación · Grup 2 | Т12 | ✈️ | Depor
- tivo Alavés B 🇪🇸
-DESCRIPTION:Segunda Federación · Grup 2
-END:VEVENT
-BEGIN:VEVENT
-UID:segundafederacion-g2-20251123-deportivo-alaves-b-real-union@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20251123
-DTEND;VALUE=DATE:20251124
-SUMMARY:Deportivo Alavés B 1-1 Real Unión
-DESCRIPTION:Segunda Federación · Grup 2
-END:VEVENT
-BEGIN:VEVENT
-UID:segundafederacion-g2-20251129-real-union-utebo-fc-dia@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20251129
-DTEND;VALUE=DATE:20251130
-SUMMARY:REAL UNIÓN | Segunda Federación · Grup 2 | Т13 | 🏟️ | Uteb
- o FC 🇪🇸
-DESCRIPTION:Segunda Federación · Grup 2
-END:VEVENT
-BEGIN:VEVENT
-UID:segundafederacion-g2-20251129-real-union-utebo-fc@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20251129
-DTEND;VALUE=DATE:20251130
-SUMMARY:Real Unión 4-1 Utebo FC
-DESCRIPTION:Segunda Federación · Grup 2
-END:VEVENT
-BEGIN:VEVENT
-UID:segundafederacion-g2-20251207-cd-alfaro-real-union-dia@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20251207
-DTEND;VALUE=DATE:20251208
-SUMMARY:REAL UNIÓN | Segunda Federación · Grup 2 | Т14 | ✈️ | CD Al
- faro 🇪🇸
-DESCRIPTION:Segunda Federación · Grup 2
-END:VEVENT
-BEGIN:VEVENT
-UID:segundafederacion-g2-20251207-cd-alfaro-real-union@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20251207
-DTEND;VALUE=DATE:20251208
-SUMMARY:CD Alfaro 1-2 Real Unión
-DESCRIPTION:Segunda Federación · Grup 2
-END:VEVENT
-BEGIN:VEVENT
-UID:segundafederacion-g2-20251214-real-union-deportivo-aragon-dia@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20251214
-DTEND;VALUE=DATE:20251215
-SUMMARY:REAL UNIÓN | Segunda Federación · Grup 2 | Т15 | 🏟️ | Depo
- rtivo Aragón 🇪🇸
-DESCRIPTION:Segunda Federación · Grup 2
-END:VEVENT
-BEGIN:VEVENT
-UID:segundafederacion-g2-20251214-real-union-deportivo-aragon@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20251214
-DTEND;VALUE=DATE:20251215
-SUMMARY:Real Unión 5-1 Deportivo Aragón
-DESCRIPTION:Segunda Federación · Grup 2
-END:VEVENT
-BEGIN:VEVENT
-UID:segundafederacion-g2-20251221-naxara-cd-real-union-dia@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20251221
-DTEND;VALUE=DATE:20251222
-SUMMARY:REAL UNIÓN | Segunda Federación · Grup 2 | Т16 | ✈️ | Náxa
- ra CD 🇪🇸
-DESCRIPTION:Segunda Federación · Grup 2\nСтадион: La Salera
-END:VEVENT
-BEGIN:VEVENT
-UID:segundafederacion-g2-20251221-naxara-cd-real-union@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20251221
-DTEND;VALUE=DATE:20251222
-SUMMARY:Náxara CD 1-3 Real Unión
-DESCRIPTION:Segunda Federación · Grup 2
-LOCATION:La Salera
-END:VEVENT
-BEGIN:VEVENT
-UID:segundafederacion-g2-20260104-real-union-sd-ejea-dia@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20260104
-DTEND;VALUE=DATE:20260105
-SUMMARY:REAL UNIÓN | Segunda Federación · Grup 2 | Т17 | 🏟️ | SD E
- jea 🇪🇸
-DESCRIPTION:Segunda Federación · Grup 2
-END:VEVENT
-BEGIN:VEVENT
-UID:segundafederacion-g2-20260104-real-union-sd-ejea@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20260104
-DTEND;VALUE=DATE:20260105
-SUMMARY:Real Unión 3-0 SD Ejea
-DESCRIPTION:Segunda Federación · Grup 2
-END:VEVENT
-BEGIN:VEVENT
-UID:segundafederacion-g2-20260111-cd-tudelano-real-union-dia@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20260111
-DTEND;VALUE=DATE:20260112
-SUMMARY:REAL UNIÓN | Segunda Federación · Grup 2 | Т18 | ✈️ | CD Tu
- delano 🇪🇸
-DESCRIPTION:Segunda Federación · Grup 2\nСтадион: Estadio Ciudad d
- e Tudela
-END:VEVENT
-BEGIN:VEVENT
-UID:segundafederacion-g2-20260111-cd-tudelano-real-union@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20260111
-DTEND;VALUE=DATE:20260112
-SUMMARY:CD Tudelano 1-2 Real Unión
-DESCRIPTION:Segunda Federación · Grup 2
-LOCATION:Estadio Ciudad de Tudela
-END:VEVENT
-BEGIN:VEVENT
-UID:segundafederacion-g2-20260117-real-union-cd-basconia-dia@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20260117
-DTEND;VALUE=DATE:20260118
-SUMMARY:REAL UNIÓN | Segunda Federación · Grup 2 | Т19 | 🏟️ | CD B
- asconia 🇪🇸
-DESCRIPTION:Segunda Federación · Grup 2
-END:VEVENT
-BEGIN:VEVENT
-UID:segundafederacion-g2-20260117-real-union-cd-basconia@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20260117
-DTEND;VALUE=DATE:20260118
-SUMMARY:Real Unión 1-2 CD Basconia
-DESCRIPTION:Segunda Federación · Grup 2
-END:VEVENT
-BEGIN:VEVENT
-UID:segundafederacion-g2-20260124-sd-logrones-real-union-dia@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20260124
-DTEND;VALUE=DATE:20260125
-SUMMARY:REAL UNIÓN | Segunda Federación · Grup 2 | Т20 | ✈️ | SD Lo
- groñés 🇪🇸
-DESCRIPTION:Segunda Federación · Grup 2\nСтадион: Estadio Las Gaun
- as
-END:VEVENT
-BEGIN:VEVENT
-UID:segundafederacion-g2-20260124-sd-logrones-real-union@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20260124
-DTEND;VALUE=DATE:20260125
-SUMMARY:SD Logroñés 0-0 Real Unión
-DESCRIPTION:Segunda Federación · Grup 2
-LOCATION:Estadio Las Gaunas
-END:VEVENT
-BEGIN:VEVENT
-UID:segundafederacion-g2-20260131-real-union-deportivo-alaves-b-dia@sportca
- l
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20260131
-DTEND;VALUE=DATE:20260201
-SUMMARY:REAL UNIÓN | Segunda Federación · Grup 2 | Т21 | 🏟️ | Depo
- rtivo Alavés B 🇪🇸
-DESCRIPTION:Segunda Federación · Grup 2
-END:VEVENT
-BEGIN:VEVENT
-UID:segundafederacion-g2-20260131-real-union-deportivo-alaves-b@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20260131
-DTEND;VALUE=DATE:20260201
-SUMMARY:Real Unión 0-0 Deportivo Alavés B
-DESCRIPTION:Segunda Federación · Grup 2
-END:VEVENT
-BEGIN:VEVENT
-UID:segundafederacion-g2-20260207-sd-gernika-real-union-dia@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20260207
-DTEND;VALUE=DATE:20260208
-SUMMARY:REAL UNIÓN | Segunda Federación · Grup 2 | Т22 | ✈️ | SD Ge
- rnika 🇪🇸
-DESCRIPTION:Segunda Federación · Grup 2
-END:VEVENT
-BEGIN:VEVENT
-UID:segundafederacion-g2-20260207-sd-gernika-real-union@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20260207
-DTEND;VALUE=DATE:20260208
-SUMMARY:SD Gernika 2-3 Real Unión
-DESCRIPTION:Segunda Federación · Grup 2
-END:VEVENT
-BEGIN:VEVENT
-UID:segundafederacion-g2-20260215-sestao-river-real-union-dia@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20260215
-DTEND;VALUE=DATE:20260216
-SUMMARY:REAL UNIÓN | Segunda Federación · Grup 2 | Т23 | ✈️ | Sesta
- o River 🇪🇸
-DESCRIPTION:Segunda Federación · Grup 2
-END:VEVENT
-BEGIN:VEVENT
-UID:segundafederacion-g2-20260215-sestao-river-real-union@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20260215
-DTEND;VALUE=DATE:20260216
-SUMMARY:Sestao River 1-2 Real Unión
-DESCRIPTION:Segunda Federación · Grup 2
-END:VEVENT
-BEGIN:VEVENT
-UID:segundafederacion-g2-20260221-real-union-sd-eibar-b-dia@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20260221
-DTEND;VALUE=DATE:20260222
-SUMMARY:REAL UNIÓN | Segunda Federación · Grup 2 | Т24 | 🏟️ | SD E
- ibar B 🇪🇸
-DESCRIPTION:Segunda Federación · Grup 2
-END:VEVENT
-BEGIN:VEVENT
-UID:segundafederacion-g2-20260221-real-union-sd-eibar-b@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20260221
-DTEND;VALUE=DATE:20260222
-SUMMARY:Real Unión 2-1 SD Eibar B
-DESCRIPTION:Segunda Federación · Grup 2
-END:VEVENT
-BEGIN:VEVENT
-UID:segundafederacion-g2-20260228-ud-mutilvera-real-union-dia@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20260228
-DTEND;VALUE=DATE:20260301
-SUMMARY:REAL UNIÓN | Segunda Federación · Grup 2 | Т25 | ✈️ | UD Mu
- tilvera 🇪🇸
-DESCRIPTION:Segunda Federación · Grup 2
-END:VEVENT
-BEGIN:VEVENT
-UID:segundafederacion-g2-20260228-ud-mutilvera-real-union@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20260228
-DTEND;VALUE=DATE:20260301
-SUMMARY:UD Mutilvera 1-3 Real Unión
-DESCRIPTION:Segunda Federación · Grup 2
-END:VEVENT
-BEGIN:VEVENT
-UID:segundafederacion-g2-20260308-real-union-sd-beasain-dia@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20260308
-DTEND;VALUE=DATE:20260309
-SUMMARY:REAL UNIÓN | Segunda Federación · Grup 2 | Т26 | 🏟️ | SD B
- easain 🇪🇸
-DESCRIPTION:Segunda Federación · Grup 2
-END:VEVENT
-BEGIN:VEVENT
-UID:segundafederacion-g2-20260308-real-union-sd-beasain@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20260308
-DTEND;VALUE=DATE:20260309
-SUMMARY:Real Unión 4-0 SD Beasain
-DESCRIPTION:Segunda Federación · Grup 2
-END:VEVENT
-BEGIN:VEVENT
-UID:segundafederacion-g2-20260315-ud-logrones-real-union-dia@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20260315
-DTEND;VALUE=DATE:20260316
-SUMMARY:REAL UNIÓN | Segunda Federación · Grup 2 | Т27 | ✈️ | UD Lo
- groñés 🇪🇸
-DESCRIPTION:Segunda Federación · Grup 2
-END:VEVENT
-BEGIN:VEVENT
-UID:segundafederacion-g2-20260315-ud-logrones-real-union@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20260315
-DTEND;VALUE=DATE:20260316
-SUMMARY:UD Logroñés 4-0 Real Unión
-DESCRIPTION:Segunda Federación · Grup 2
-END:VEVENT
-BEGIN:VEVENT
-UID:segundafederacion-g2-20260321-real-union-cd-ebro-dia@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20260321
-DTEND;VALUE=DATE:20260322
-SUMMARY:REAL UNIÓN | Segunda Federación · Grup 2 | Т28 | 🏟️ | CD E
- bro 🇪🇸
-DESCRIPTION:Segunda Federación · Grup 2
-END:VEVENT
-BEGIN:VEVENT
-UID:segundafederacion-g2-20260321-real-union-cd-ebro@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20260321
-DTEND;VALUE=DATE:20260322
-SUMMARY:Real Unión 4-0 CD Ebro
-DESCRIPTION:Segunda Federación · Grup 2
-END:VEVENT
-BEGIN:VEVENT
-UID:segundafederacion-g2-20260329-utebo-fc-real-union-dia@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20260329
-DTEND;VALUE=DATE:20260330
-SUMMARY:REAL UNIÓN | Segunda Federación · Grup 2 | Т29 | ✈️ | Utebo
-  FC 🇪🇸
-DESCRIPTION:Segunda Federación · Grup 2\nСтадион: Santa Ana
-END:VEVENT
-BEGIN:VEVENT
-UID:segundafederacion-g2-20260329-utebo-fc-real-union@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20260329
-DTEND;VALUE=DATE:20260330
-SUMMARY:Utebo FC 2-3 Real Unión
-DESCRIPTION:Segunda Federación · Grup 2
-LOCATION:Santa Ana
-END:VEVENT
-BEGIN:VEVENT
 UID:copaargentina-20260331-union-agropecuario-argentino-dia@sportcal
-DTSTAMP:20261218T081318Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260331
 DTEND;VALUE=DATE:20260401
 SUMMARY:UNIÓN | Копа Аргентина | 1/32 финал | 🏟️ | 
@@ -4362,7 +859,7 @@ DESCRIPTION:Басталуы: 02:15 (Europe/Madrid) · Копа Арген
 END:VEVENT
 BEGIN:VEVENT
 UID:copaargentina-20260331-union-agropecuario-argentino@sportcal
-DTSTAMP:20261218T081318Z
+DTSTAMP:20261217T075950Z
 DTSTART:20260331T001500Z
 DTEND:20260331T020000Z
 SUMMARY:Unión 2-0 Agropecuario Argentino
@@ -4370,93 +867,8 @@ DESCRIPTION:Копа Аргентина
 LOCATION:Marcelo Bielsa\, Rosario\, Pcia. de Santa Fe
 END:VEVENT
 BEGIN:VEVENT
-UID:segundafederacion-g2-20260405-real-union-naxara-cd-dia@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20260405
-DTEND;VALUE=DATE:20260406
-SUMMARY:REAL UNIÓN | Segunda Federación · Grup 2 | Т30 | 🏟️ | Náx
- ara CD 🇪🇸
-DESCRIPTION:Segunda Federación · Grup 2
-END:VEVENT
-BEGIN:VEVENT
-UID:segundafederacion-g2-20260405-real-union-naxara-cd@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20260405
-DTEND;VALUE=DATE:20260406
-SUMMARY:Real Unión 3-0 Náxara CD
-DESCRIPTION:Segunda Federación · Grup 2
-END:VEVENT
-BEGIN:VEVENT
-UID:segundafederacion-g2-20260411-sd-ejea-real-union-dia@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20260411
-DTEND;VALUE=DATE:20260412
-SUMMARY:REAL UNIÓN | Segunda Federación · Grup 2 | Т31 | ✈️ | SD Ej
- ea 🇪🇸
-DESCRIPTION:Segunda Federación · Grup 2
-END:VEVENT
-BEGIN:VEVENT
-UID:segundafederacion-g2-20260411-sd-ejea-real-union@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20260411
-DTEND;VALUE=DATE:20260412
-SUMMARY:SD Ejea 3-2 Real Unión
-DESCRIPTION:Segunda Federación · Grup 2
-END:VEVENT
-BEGIN:VEVENT
-UID:segundafederacion-g2-20260418-real-union-sd-amorebieta-dia@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20260418
-DTEND;VALUE=DATE:20260419
-SUMMARY:REAL UNIÓN | Segunda Federación · Grup 2 | Т32 | 🏟️ | SD A
- morebieta 🇪🇸
-DESCRIPTION:Segunda Federación · Grup 2
-END:VEVENT
-BEGIN:VEVENT
-UID:segundafederacion-g2-20260418-real-union-sd-amorebieta@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20260418
-DTEND;VALUE=DATE:20260419
-SUMMARY:Real Unión 3-3 SD Amorebieta
-DESCRIPTION:Segunda Federación · Grup 2
-END:VEVENT
-BEGIN:VEVENT
-UID:segundafederacion-g2-20260426-deportivo-aragon-real-union-dia@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20260426
-DTEND;VALUE=DATE:20260427
-SUMMARY:REAL UNIÓN | Segunda Federación · Grup 2 | Т33 | ✈️ | Depor
- tivo Aragón 🇪🇸
-DESCRIPTION:Segunda Federación · Grup 2
-END:VEVENT
-BEGIN:VEVENT
-UID:segundafederacion-g2-20260426-deportivo-aragon-real-union@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20260426
-DTEND;VALUE=DATE:20260427
-SUMMARY:Deportivo Aragón 3-1 Real Unión
-DESCRIPTION:Segunda Federación · Grup 2
-END:VEVENT
-BEGIN:VEVENT
-UID:segundafederacion-g2-20260501-real-union-cd-alfaro-dia@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20260501
-DTEND;VALUE=DATE:20260502
-SUMMARY:REAL UNIÓN | Segunda Federación · Grup 2 | Т34 | 🏟️ | CD A
- lfaro 🇪🇸
-DESCRIPTION:Segunda Federación · Grup 2
-END:VEVENT
-BEGIN:VEVENT
-UID:segundafederacion-g2-20260501-real-union-cd-alfaro@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20260501
-DTEND;VALUE=DATE:20260502
-SUMMARY:Real Unión 2-0 CD Alfaro
-DESCRIPTION:Segunda Federación · Grup 2
-END:VEVENT
-BEGIN:VEVENT
 UID:copaargentina-20260523-union-independiente@sportcal
-DTSTAMP:20261218T081318Z
+DTSTAMP:20261217T075950Z
 DTSTART:20260522T230000Z
 DTEND:20260523T004500Z
 SUMMARY:Unión 0-2 Independiente
@@ -4465,772 +877,12 @@ LOCATION:Marcelo Bielsa\, Rosario\, Pcia. de Santa Fe
 END:VEVENT
 BEGIN:VEVENT
 UID:copaargentina-20260523-union-independiente-dia@sportcal
-DTSTAMP:20261218T081318Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260523
 DTEND;VALUE=DATE:20260524
 SUMMARY:UNIÓN | Копа Аргентина | 1/16 финал | 🏟️ | 
  Independiente 🇦🇷
 DESCRIPTION:Басталуы: 01:00 (Europe/Madrid) · Копа Арген
  тина\nСтадион: Marcelo Bielsa\, Rosario\, Pcia. de Santa Fe
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20260830-real-union-cd-coria-dia@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20260830
-DTEND;VALUE=DATE:20260831
-SUMMARY:REAL UNIÓN | Primera Federación · Grup 1 | Т1 | 🏟️ | CD Co
- ria 🇪🇸
-DESCRIPTION:Primera Federación · Grup 1\nСтадион: Stadium Gal
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20260830-real-union-cd-coria@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20260830
-DTEND;VALUE=DATE:20260831
-SUMMARY:Real Unión 4-1 CD Coria
-DESCRIPTION:Primera Federación · Grup 1
-LOCATION:Stadium Gal
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20260905-unionistas-de-salamanca-real-union-dia@spo
- rtcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20260905
-DTEND;VALUE=DATE:20260906
-SUMMARY:REAL UNIÓN | Primera Federación · Grup 1 | Т2 | ✈️ | Unioni
- stas de Salamanca 🇪🇸
-DESCRIPTION:Primera Federación · Grup 1\nСтадион: Estadio Municipa
- l Reina Sofía
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20260905-unionistas-de-salamanca-real-union@sportca
- l
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20260905
-DTEND;VALUE=DATE:20260906
-SUMMARY:Unionistas de Salamanca 2-4 Real Unión
-DESCRIPTION:Primera Federación · Grup 1
-LOCATION:Estadio Municipal Reina Sofía
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20260913-racing-de-ferrol-real-union-dia@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20260913
-DTEND;VALUE=DATE:20260914
-SUMMARY:REAL UNIÓN | Primera Federación · Grup 1 | Т3 | ✈️ | Racing
-  de Ferrol 🇪🇸
-DESCRIPTION:Primera Federación · Grup 1\nСтадион: Municipal Stadiu
- m of A Malata
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20260913-racing-de-ferrol-real-union@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20260913
-DTEND;VALUE=DATE:20260914
-SUMMARY:Racing de Ferrol 3-2 Real Unión
-DESCRIPTION:Primera Federación · Grup 1
-LOCATION:Municipal Stadium of A Malata
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20260919-real-union-cd-mirandes-dia@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20260919
-DTEND;VALUE=DATE:20260920
-SUMMARY:REAL UNIÓN | Primera Federación · Grup 1 | Т4 | 🏟️ | CD Mi
- randés 🇪🇸
-DESCRIPTION:Primera Federación · Grup 1\nСтадион: Stadium Gal
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20260919-real-union-cd-mirandes@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20260919
-DTEND;VALUE=DATE:20260920
-SUMMARY:Real Unión 2-2 CD Mirandés
-DESCRIPTION:Primera Federación · Grup 1
-LOCATION:Stadium Gal
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20260926-rc-deportivo-fabril-real-union-dia@sportca
- l
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20260926
-DTEND;VALUE=DATE:20260927
-SUMMARY:REAL UNIÓN | Primera Federación · Grup 1 | Т5 | ✈️ | RC Dep
- ortivo Fabril 🇪🇸
-DESCRIPTION:Primera Federación · Grup 1\nСтадион: Cidade Deportiva
-  de Abegondo
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20260926-rc-deportivo-fabril-real-union@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20260926
-DTEND;VALUE=DATE:20260927
-SUMMARY:RC Deportivo Fabril 2-0 Real Unión
-DESCRIPTION:Primera Federación · Grup 1
-LOCATION:Cidade Deportiva de Abegondo
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20261003-real-union-ud-ourense-dia@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20261003
-DTEND;VALUE=DATE:20261004
-SUMMARY:REAL UNIÓN | Primera Federación · Grup 1 | Т6 | 🏟️ | UD Ou
- rense 🇪🇸
-DESCRIPTION:Primera Federación · Grup 1\nСтадион: Stadium Gal
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20261003-real-union-ud-ourense@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20261003
-DTEND;VALUE=DATE:20261004
-SUMMARY:Real Unión 1-1 UD Ourense
-DESCRIPTION:Primera Federación · Grup 1
-LOCATION:Stadium Gal
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20261011-athletic-club-b-real-union-dia@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20261011
-DTEND;VALUE=DATE:20261012
-SUMMARY:REAL UNIÓN | Primera Federación · Grup 1 | Т7 | ✈️ | Athlet
- ic Club B 🇪🇸
-DESCRIPTION:Primera Federación · Grup 1\nСтадион: Estadio Municipa
- l de La Pintana
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20261011-athletic-club-b-real-union@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20261011
-DTEND;VALUE=DATE:20261012
-SUMMARY:Athletic Club B 0-0 Real Unión
-DESCRIPTION:Primera Federación · Grup 1
-LOCATION:Estadio Municipal de La Pintana
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20261017-cd-extremadura-real-union-dia@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20261017
-DTEND;VALUE=DATE:20261018
-SUMMARY:REAL UNIÓN | Primera Federación · Grup 1 | Т8 | ✈️ | CD Ext
- remadura 🇪🇸
-DESCRIPTION:Primera Federación · Grup 1\nСтадион: Estadio Francisc
- o de la Hera
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20261017-cd-extremadura-real-union@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20261017
-DTEND;VALUE=DATE:20261018
-SUMMARY:CD Extremadura 2-2 Real Unión
-DESCRIPTION:Primera Federación · Grup 1
-LOCATION:Estadio Francisco de la Hera
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20261023-real-union-cd-lugo-dia@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20261023
-DTEND;VALUE=DATE:20261024
-SUMMARY:REAL UNIÓN | Primera Federación · Grup 1 | Т9 | 🏟️ | CD Lu
- go 🇪🇸
-DESCRIPTION:Primera Federación · Grup 1\nСтадион: Stadium Gal
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20261023-real-union-cd-lugo@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20261023
-DTEND;VALUE=DATE:20261024
-SUMMARY:Real Unión 4-1 CD Lugo
-DESCRIPTION:Primera Federación · Grup 1
-LOCATION:Stadium Gal
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20261031-real-union-real-aviles-cf-dia@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20261031
-DTEND;VALUE=DATE:20261101
-SUMMARY:REAL UNIÓN | Primera Federación · Grup 1 | Т10 | 🏟️ | Real
-  Avilés CF 🇪🇸
-DESCRIPTION:Primera Federación · Grup 1\nСтадион: Stadium Gal
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20261031-real-union-real-aviles-cf@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20261031
-DTEND;VALUE=DATE:20261101
-SUMMARY:Real Unión 0-3 Real Avilés CF
-DESCRIPTION:Primera Federación · Grup 1
-LOCATION:Stadium Gal
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20261107-barakaldo-cf-real-union-dia@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20261107
-DTEND;VALUE=DATE:20261108
-SUMMARY:REAL UNIÓN | Primera Federación · Grup 1 | Т11 | ✈️ | Barak
- aldo CF 🇪🇸
-DESCRIPTION:Primera Federación · Grup 1\nСтадион: Estadio Nuevo La
- sesarre
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20261107-barakaldo-cf-real-union@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20261107
-DTEND;VALUE=DATE:20261108
-SUMMARY:Barakaldo CF 2-0 Real Unión
-DESCRIPTION:Primera Federación · Grup 1
-LOCATION:Estadio Nuevo Lasesarre
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20261114-real-union-cultural-leonesa-dia@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20261114
-DTEND;VALUE=DATE:20261115
-SUMMARY:REAL UNIÓN | Primera Federación · Grup 1 | Т12 | 🏟️ | Cult
- ural Leonesa 🇪🇸
-DESCRIPTION:Primera Federación · Grup 1\nСтадион: Stadium Gal
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20261114-real-union-cultural-leonesa@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20261114
-DTEND;VALUE=DATE:20261115
-SUMMARY:Real Unión 1-0 Cultural Leonesa
-DESCRIPTION:Primera Federación · Grup 1
-LOCATION:Stadium Gal
-END:VEVENT
-BEGIN:VEVENT
-UID:copadelrey-20261118-portugalete-real-union-dia@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20261118
-DTEND;VALUE=DATE:20261119
-SUMMARY:REAL UNIÓN | Копа дель Рей | Бірінші кезең 
- - Grup 2 | ✈️ | Portugalete 🇪🇸
-DESCRIPTION:Басталуы: 19:00 (Europe/Madrid) · Копа дель Р
- ей\nСтадион: La Florida\, Portugalete
-END:VEVENT
-BEGIN:VEVENT
-UID:copadelrey-20261118-portugalete-real-union@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART:20261118T180000Z
-DTEND:20261118T194500Z
-SUMMARY:Portugalete 0-0 Real Unión
-DESCRIPTION:Копа дель Рей
-LOCATION:La Florida\, Portugalete
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20261122-ad-merida-real-union-dia@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20261122
-DTEND;VALUE=DATE:20261123
-SUMMARY:REAL UNIÓN | Primera Federación · Grup 1 | Т13 | ✈️ | AD M
- érida 🇪🇸
-DESCRIPTION:Primera Federación · Grup 1\nСтадион: Estadio Romano
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20261122-ad-merida-real-union@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20261122
-DTEND;VALUE=DATE:20261123
-SUMMARY:AD Mérida 1-1 Real Unión
-DESCRIPTION:Primera Federación · Grup 1
-LOCATION:Estadio Romano
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20261128-real-union-arenas-de-getxo-dia@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20261128
-DTEND;VALUE=DATE:20261129
-SUMMARY:REAL UNIÓN | Primera Federación · Grup 1 | Т14 | 🏟️ | Aren
- as de Getxo 🇪🇸
-DESCRIPTION:Primera Federación · Grup 1\nСтадион: Stadium Gal
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20261128-real-union-arenas-de-getxo@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20261128
-DTEND;VALUE=DATE:20261129
-SUMMARY:Real Unión 1-1 Arenas de Getxo
-DESCRIPTION:Primera Federación · Grup 1
-LOCATION:Stadium Gal
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20261206-cp-cacereno-real-union-dia@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20261206
-DTEND;VALUE=DATE:20261207
-SUMMARY:REAL UNIÓN | Primera Federación · Grup 1 | Т15 | ✈️ | CP Ca
- cereño 🇪🇸
-DESCRIPTION:Primera Federación · Grup 1\nСтадион: Estadio Príncip
- e Felipe
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20261206-cp-cacereno-real-union@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20261206
-DTEND;VALUE=DATE:20261207
-SUMMARY:CP Cacereño 0-2 Real Unión
-DESCRIPTION:Primera Federación · Grup 1
-LOCATION:Estadio Príncipe Felipe
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20261212-real-union-pontevedra-cf-dia@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20261212
-DTEND;VALUE=DATE:20261213
-SUMMARY:REAL UNIÓN | Primera Federación · Grup 1 | Т16 | 🏟️ | Pont
- evedra CF 🇪🇸
-DESCRIPTION:Primera Federación · Grup 1\nСтадион: Stadium Gal
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20261212-real-union-pontevedra-cf@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20261212
-DTEND;VALUE=DATE:20261213
-SUMMARY:Real Unión 2-0 Pontevedra CF
-DESCRIPTION:Primera Federación · Grup 1
-LOCATION:Stadium Gal
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20261218-ud-logrones-real-union-dia@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261219
-SUMMARY:REAL UNIÓN | Primera Federación · Grup 1 | Т17 | ✈️ | UD Lo
- groñés 🇪🇸
-DESCRIPTION:Уақыты растауды күтуде · Primera Federaci
- ón · Grup 1
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20261218-ud-logrones-real-union@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261219
-SUMMARY:UD Logroñés - Real Unión · TBD
-DESCRIPTION:Растау күтілуде: басталу уақыты әл
- і ресми емес. · Primera Federación · Grup 1
-LOCATION:Estadio Las Gaunas
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20270103-zamora-cf-real-union-dia@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20270103
-DTEND;VALUE=DATE:20270104
-SUMMARY:REAL UNIÓN | Primera Federación · Grup 1 | Т18 | ✈️ | Zamor
- a CF 🇪🇸
-DESCRIPTION:Уақыты растауды күтуде · Primera Federaci
- ón · Grup 1
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20270103-zamora-cf-real-union@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20270103
-DTEND;VALUE=DATE:20270104
-SUMMARY:Zamora CF - Real Unión · TBD
-DESCRIPTION:Растау күтілуде: басталу уақыты әл
- і ресми емес. · Primera Federación · Grup 1
-LOCATION:Estadio Ruta de la Plata
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20270110-real-union-sd-ponferradina-dia@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20270110
-DTEND;VALUE=DATE:20270111
-SUMMARY:REAL UNIÓN | Primera Federación · Grup 1 | Т19 | 🏟️ | SD P
- onferradina 🇪🇸
-DESCRIPTION:Уақыты растауды күтуде · Primera Federaci
- ón · Grup 1
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20270110-real-union-sd-ponferradina@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20270110
-DTEND;VALUE=DATE:20270111
-SUMMARY:Real Unión - SD Ponferradina · TBD
-DESCRIPTION:Растау күтілуде: басталу уақыты әл
- і ресми емес. · Primera Federación · Grup 1
-LOCATION:Stadium Gal
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20270117-real-aviles-cf-real-union-dia@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20270117
-DTEND;VALUE=DATE:20270118
-SUMMARY:REAL UNIÓN | Primera Federación · Grup 1 | Т20 | ✈️ | Real 
- Avilés CF 🇪🇸
-DESCRIPTION:Уақыты растауды күтуде · Primera Federaci
- ón · Grup 1
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20270117-real-aviles-cf-real-union@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20270117
-DTEND;VALUE=DATE:20270118
-SUMMARY:Real Avilés CF - Real Unión · TBD
-DESCRIPTION:Растау күтілуде: басталу уақыты әл
- і ресми емес. · Primera Federación · Grup 1
-LOCATION:Estadio Román Suárez Puerta
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20270124-real-union-cd-extremadura-dia@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20270124
-DTEND;VALUE=DATE:20270125
-SUMMARY:REAL UNIÓN | Primera Federación · Grup 1 | Т21 | 🏟️ | CD E
- xtremadura 🇪🇸
-DESCRIPTION:Уақыты растауды күтуде · Primera Federaci
- ón · Grup 1
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20270124-real-union-cd-extremadura@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20270124
-DTEND;VALUE=DATE:20270125
-SUMMARY:Real Unión - CD Extremadura · TBD
-DESCRIPTION:Растау күтілуде: басталу уақыты әл
- і ресми емес. · Primera Federación · Grup 1
-LOCATION:Stadium Gal
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20270131-ud-ourense-real-union-dia@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20270131
-DTEND;VALUE=DATE:20270201
-SUMMARY:REAL UNIÓN | Primera Federación · Grup 1 | Т22 | ✈️ | UD Ou
- rense 🇪🇸
-DESCRIPTION:Уақыты растауды күтуде · Primera Federaci
- ón · Grup 1
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20270131-ud-ourense-real-union@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20270131
-DTEND;VALUE=DATE:20270201
-SUMMARY:UD Ourense - Real Unión · TBD
-DESCRIPTION:Растау күтілуде: басталу уақыты әл
- і ресми емес. · Primera Federación · Grup 1
-LOCATION:Estadio do Couto
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20270206-real-union-unionistas-de-salamanca-dia@spo
- rtcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20270206
-DTEND;VALUE=DATE:20270207
-SUMMARY:REAL UNIÓN | Primera Federación · Grup 1 | Т23 | 🏟️ | Unio
- nistas de Salamanca 🇪🇸
-DESCRIPTION:Уақыты растауды күтуде · Primera Federaci
- ón · Grup 1
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20270206-real-union-unionistas-de-salamanca@sportca
- l
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20270206
-DTEND;VALUE=DATE:20270207
-SUMMARY:Real Unión - Unionistas de Salamanca · TBD
-DESCRIPTION:Растау күтілуде: басталу уақыты әл
- і ресми емес. · Primera Federación · Grup 1
-LOCATION:Stadium Gal
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20270214-cd-coria-real-union-dia@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20270214
-DTEND;VALUE=DATE:20270215
-SUMMARY:REAL UNIÓN | Primera Federación · Grup 1 | Т24 | ✈️ | CD Co
- ria 🇪🇸
-DESCRIPTION:Уақыты растауды күтуде · Primera Federaci
- ón · Grup 1
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20270214-cd-coria-real-union@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20270214
-DTEND;VALUE=DATE:20270215
-SUMMARY:CD Coria - Real Unión · TBD
-DESCRIPTION:Растау күтілуде: басталу уақыты әл
- і ресми емес. · Primera Federación · Grup 1
-LOCATION:Estadio La Isla
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20270221-real-union-rc-deportivo-fabril-dia@sportca
- l
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20270221
-DTEND;VALUE=DATE:20270222
-SUMMARY:REAL UNIÓN | Primera Federación · Grup 1 | Т25 | 🏟️ | RC D
- eportivo Fabril 🇪🇸
-DESCRIPTION:Уақыты растауды күтуде · Primera Federaci
- ón · Grup 1
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20270221-real-union-rc-deportivo-fabril@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20270221
-DTEND;VALUE=DATE:20270222
-SUMMARY:Real Unión - RC Deportivo Fabril · TBD
-DESCRIPTION:Растау күтілуде: басталу уақыты әл
- і ресми емес. · Primera Federación · Grup 1
-LOCATION:Stadium Gal
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20270228-arenas-de-getxo-real-union-dia@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20270228
-DTEND;VALUE=DATE:20270301
-SUMMARY:REAL UNIÓN | Primera Federación · Grup 1 | Т26 | ✈️ | Arena
- s de Getxo 🇪🇸
-DESCRIPTION:Уақыты растауды күтуде · Primera Federaci
- ón · Grup 1
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20270228-arenas-de-getxo-real-union@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20270228
-DTEND;VALUE=DATE:20270301
-SUMMARY:Arenas de Getxo - Real Unión · TBD
-DESCRIPTION:Растау күтілуде: басталу уақыты әл
- і ресми емес. · Primera Federación · Grup 1
-LOCATION:Campo Municipal de Gobela
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20270307-real-union-cp-cacereno-dia@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20270307
-DTEND;VALUE=DATE:20270308
-SUMMARY:REAL UNIÓN | Primera Federación · Grup 1 | Т27 | 🏟️ | CP C
- acereño 🇪🇸
-DESCRIPTION:Уақыты растауды күтуде · Primera Federaci
- ón · Grup 1
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20270307-real-union-cp-cacereno@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20270307
-DTEND;VALUE=DATE:20270308
-SUMMARY:Real Unión - CP Cacereño · TBD
-DESCRIPTION:Растау күтілуде: басталу уақыты әл
- і ресми емес. · Primera Federación · Grup 1
-LOCATION:Stadium Gal
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20270314-real-union-athletic-club-b-dia@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20270314
-DTEND;VALUE=DATE:20270315
-SUMMARY:REAL UNIÓN | Primera Federación · Grup 1 | Т28 | 🏟️ | Athl
- etic Club B 🇪🇸
-DESCRIPTION:Уақыты растауды күтуде · Primera Federaci
- ón · Grup 1
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20270314-real-union-athletic-club-b@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20270314
-DTEND;VALUE=DATE:20270315
-SUMMARY:Real Unión - Athletic Club B · TBD
-DESCRIPTION:Растау күтілуде: басталу уақыты әл
- і ресми емес. · Primera Federación · Grup 1
-LOCATION:Stadium Gal
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20270321-cd-mirandes-real-union-dia@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20270321
-DTEND;VALUE=DATE:20270322
-SUMMARY:REAL UNIÓN | Primera Federación · Grup 1 | Т29 | ✈️ | CD Mi
- randés 🇪🇸
-DESCRIPTION:Уақыты растауды күтуде · Primera Federaci
- ón · Grup 1
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20270321-cd-mirandes-real-union@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20270321
-DTEND;VALUE=DATE:20270322
-SUMMARY:CD Mirandés - Real Unión · TBD
-DESCRIPTION:Растау күтілуде: басталу уақыты әл
- і ресми емес. · Primera Federación · Grup 1
-LOCATION:Estadio Municipal de Anduva
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20270328-real-union-racing-de-ferrol-dia@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20270328
-DTEND;VALUE=DATE:20270329
-SUMMARY:REAL UNIÓN | Primera Federación · Grup 1 | Т30 | 🏟️ | Raci
- ng de Ferrol 🇪🇸
-DESCRIPTION:Уақыты растауды күтуде · Primera Federaci
- ón · Grup 1
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20270328-real-union-racing-de-ferrol@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20270328
-DTEND;VALUE=DATE:20270329
-SUMMARY:Real Unión - Racing de Ferrol · TBD
-DESCRIPTION:Растау күтілуде: басталу уақыты әл
- і ресми емес. · Primera Federación · Grup 1
-LOCATION:Stadium Gal
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20270404-sd-ponferradina-real-union-dia@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20270404
-DTEND;VALUE=DATE:20270405
-SUMMARY:REAL UNIÓN | Primera Federación · Grup 1 | Т31 | ✈️ | SD Po
- nferradina 🇪🇸
-DESCRIPTION:Уақыты растауды күтуде · Primera Federaci
- ón · Grup 1
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20270404-sd-ponferradina-real-union@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20270404
-DTEND;VALUE=DATE:20270405
-SUMMARY:SD Ponferradina - Real Unión · TBD
-DESCRIPTION:Растау күтілуде: басталу уақыты әл
- і ресми емес. · Primera Federación · Grup 1
-LOCATION:Estadio El Toralín
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20270411-real-union-barakaldo-cf-dia@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20270411
-DTEND;VALUE=DATE:20270412
-SUMMARY:REAL UNIÓN | Primera Federación · Grup 1 | Т32 | 🏟️ | Bara
- kaldo CF 🇪🇸
-DESCRIPTION:Уақыты растауды күтуде · Primera Federaci
- ón · Grup 1
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20270411-real-union-barakaldo-cf@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20270411
-DTEND;VALUE=DATE:20270412
-SUMMARY:Real Unión - Barakaldo CF · TBD
-DESCRIPTION:Растау күтілуде: басталу уақыты әл
- і ресми емес. · Primera Federación · Grup 1
-LOCATION:Stadium Gal
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20270418-cultural-leonesa-real-union-dia@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20270418
-DTEND;VALUE=DATE:20270419
-SUMMARY:REAL UNIÓN | Primera Federación · Grup 1 | Т33 | ✈️ | Cultu
- ral Leonesa 🇪🇸
-DESCRIPTION:Уақыты растауды күтуде · Primera Federaci
- ón · Grup 1
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20270418-cultural-leonesa-real-union@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20270418
-DTEND;VALUE=DATE:20270419
-SUMMARY:Cultural Leonesa - Real Unión · TBD
-DESCRIPTION:Растау күтілуде: басталу уақыты әл
- і ресми емес. · Primera Federación · Grup 1
-LOCATION:Estadio Reino de León
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20270425-real-union-zamora-cf-dia@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20270425
-DTEND;VALUE=DATE:20270426
-SUMMARY:REAL UNIÓN | Primera Federación · Grup 1 | Т34 | 🏟️ | Zamo
- ra CF 🇪🇸
-DESCRIPTION:Уақыты растауды күтуде · Primera Federaci
- ón · Grup 1
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20270425-real-union-zamora-cf@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20270425
-DTEND;VALUE=DATE:20270426
-SUMMARY:Real Unión - Zamora CF · TBD
-DESCRIPTION:Растау күтілуде: басталу уақыты әл
- і ресми емес. · Primera Federación · Grup 1
-LOCATION:Stadium Gal
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20270502-cd-lugo-real-union-dia@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20270502
-DTEND;VALUE=DATE:20270503
-SUMMARY:REAL UNIÓN | Primera Federación · Grup 1 | Т35 | ✈️ | CD Lu
- go 🇪🇸
-DESCRIPTION:Уақыты растауды күтуде · Primera Federaci
- ón · Grup 1
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20270502-cd-lugo-real-union@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20270502
-DTEND;VALUE=DATE:20270503
-SUMMARY:CD Lugo - Real Unión · TBD
-DESCRIPTION:Растау күтілуде: басталу уақыты әл
- і ресми емес. · Primera Federación · Grup 1
-LOCATION:Estadio Anxo Carro
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20270509-real-union-ad-merida-dia@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20270509
-DTEND;VALUE=DATE:20270510
-SUMMARY:REAL UNIÓN | Primera Federación · Grup 1 | Т36 | 🏟️ | AD M
- érida 🇪🇸
-DESCRIPTION:Уақыты растауды күтуде · Primera Federaci
- ón · Grup 1
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20270509-real-union-ad-merida@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20270509
-DTEND;VALUE=DATE:20270510
-SUMMARY:Real Unión - AD Mérida · TBD
-DESCRIPTION:Растау күтілуде: басталу уақыты әл
- і ресми емес. · Primera Federación · Grup 1
-LOCATION:Stadium Gal
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20270516-pontevedra-cf-real-union-dia@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20270516
-DTEND;VALUE=DATE:20270517
-SUMMARY:REAL UNIÓN | Primera Federación · Grup 1 | Т37 | ✈️ | Ponte
- vedra CF 🇪🇸
-DESCRIPTION:Уақыты растауды күтуде · Primera Federaci
- ón · Grup 1
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20270516-pontevedra-cf-real-union@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20270516
-DTEND;VALUE=DATE:20270517
-SUMMARY:Pontevedra CF - Real Unión · TBD
-DESCRIPTION:Растау күтілуде: басталу уақыты әл
- і ресми емес. · Primera Federación · Grup 1
-LOCATION:Pasarón Stadium
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20270523-real-union-ud-logrones-dia@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20270523
-DTEND;VALUE=DATE:20270524
-SUMMARY:REAL UNIÓN | Primera Federación · Grup 1 | Т38 | 🏟️ | UD L
- ogroñés 🇪🇸
-DESCRIPTION:Уақыты растауды күтуде · Primera Federaci
- ón · Grup 1
-END:VEVENT
-BEGIN:VEVENT
-UID:primerafederaciong1-20270523-real-union-ud-logrones@sportcal
-DTSTAMP:20261218T081318Z
-DTSTART;VALUE=DATE:20270523
-DTEND;VALUE=DATE:20270524
-SUMMARY:Real Unión - UD Logroñés · TBD
-DESCRIPTION:Растау күтілуде: басталу уақыты әл
- і ресми емес. · Primera Federación · Grup 1
-LOCATION:Stadium Gal
 END:VEVENT
 END:VCALENDAR

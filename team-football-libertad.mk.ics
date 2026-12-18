@@ -4,9 +4,8 @@ PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Libertad · Totes les competicions
-X-WR-CALDESC:Totes les competicions: Copa Argentina\, Libertadores\, Sudame
- ricana.
-X-SPORTCAL-COMBINED:copaargentina,libertadores,sudamericana
+X-WR-CALDESC:Totes les competicions: Libertadores\, Sudamericana.
+X-SPORTCAL-COMBINED:libertadores,sudamericana
 BEGIN:VEVENT
 UID:libertadores-20110216-san-luis-libertad-dia@sportcal
 DTSTAMP:20261218T031754Z
@@ -192,23 +191,6 @@ SUMMARY:LIBERTAD | Libertadores | Четвртфиналиња | 🏟️ |
  Vélez Sarsfield
 DESCRIPTION:Почеток: 00:30 (Europe/Madrid) · Copa Libertadores\nС
  тадион: Estadio Defensores del Chaco\, Asunción
-END:VEVENT
-BEGIN:VEVENT
-UID:copaargentina-20110908-libertad-ben-hur-dia@sportcal
-DTSTAMP:20261217T075950Z
-DTSTART;VALUE=DATE:20110908
-DTEND;VALUE=DATE:20110909
-SUMMARY:LIBERTAD | Копа Аргентина | Interior Zone | 🏟️ | 
- Ben Hur 🇦🇷
-DESCRIPTION:Копа Аргентина
-END:VEVENT
-BEGIN:VEVENT
-UID:copaargentina-20110908-libertad-ben-hur@sportcal
-DTSTAMP:20261217T075950Z
-DTSTART;VALUE=DATE:20110908
-DTEND;VALUE=DATE:20110909
-SUMMARY:Libertad 2-0 Ben Hur
-DESCRIPTION:Копа Аргентина
 END:VEVENT
 BEGIN:VEVENT
 UID:sudamericana-20110914-la-equidad-libertad-dia@sportcal
@@ -3023,24 +3005,6 @@ DTEND:20250822T021500Z
 SUMMARY:River Plate 1-1 Libertad
 DESCRIPTION:Copa Libertadores\nRiver Plate won 3–1 on penalties.
 LOCATION:Estadio Monumental\, Buenos Aires
-END:VEVENT
-BEGIN:VEVENT
-UID:sudamericana-20260305-deportivo-cuenca-libertad-dia@sportcal
-DTSTAMP:20261218T031804Z
-DTSTART;VALUE=DATE:20260305
-DTEND;VALUE=DATE:20260306
-SUMMARY:LIBERTAD | Sudamericana | First stage | ✈️ | Deportivo Cuenca
-DESCRIPTION:Почеток: 03:00 (Europe/Madrid) · Copa Sudamericana\nС
- тадион: Estadio Alejandro Serrano Aguilar\, Cuenca
-END:VEVENT
-BEGIN:VEVENT
-UID:sudamericana-20260305-deportivo-cuenca-libertad@sportcal
-DTSTAMP:20261218T031804Z
-DTSTART:20260305T020000Z
-DTEND:20260305T034500Z
-SUMMARY:Deportivo Cuenca 3-0 Libertad
-DESCRIPTION:Copa Sudamericana
-LOCATION:Estadio Alejandro Serrano Aguilar\, Cuenca
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20260410-universidad-central-libertad@sportcal

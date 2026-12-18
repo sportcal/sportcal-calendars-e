@@ -4,13 +4,13 @@ PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:River Plate · Totes les competicions
-X-WR-CALDESC:Totes les competicions: Club World Cup\, Copa Argentina\, Copa
-  do Brasil\, Intercontinental Cup\, Libertadores\, Recopa\, Sudamericana.
-X-SPORTCAL-COMBINED:clubworldcup,copaargentina,copadobrasil,intercontinenta
- l,libertadores,recopasud,sudamericana
+X-WR-CALDESC:Totes les competicions: Club World Cup\, Copa Argentina\, Inte
+ rcontinental Cup\, Libertadores\, Recopa\, Sudamericana.
+X-SPORTCAL-COMBINED:clubworldcup,copaargentina,intercontinental,libertadore
+ s,recopasud,sudamericana
 BEGIN:VEVENT
 UID:intercontinental-19861214-fcsb-river-plate-dia@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:19861214
 DTEND;VALUE=DATE:19861215
 SUMMARY:RIVER | Copa Intercontinental | Final | ✈️ | FCSB
@@ -19,7 +19,7 @@ DESCRIPTION:Inicio: 03:00 (Europe/Madrid) · Copa Intercontinental da FIFA\
 END:VEVENT
 BEGIN:VEVENT
 UID:intercontinental-19861214-fcsb-river-plate@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261218T081318Z
 DTSTART:19861214T020000Z
 DTEND:19861214T034500Z
 SUMMARY:FCSB 0-1 River Plate
@@ -28,7 +28,7 @@ LOCATION:National Stadium\, Tokyo
 END:VEVENT
 BEGIN:VEVENT
 UID:intercontinental-19961126-juventus-river-plate-dia@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:19961126
 DTEND;VALUE=DATE:19961127
 SUMMARY:RIVER | Copa Intercontinental | Final | ✈️ | Juventus 🇮🇹
@@ -37,50 +37,12 @@ DESCRIPTION:Inicio: 11:10 (Europe/Madrid) · Copa Intercontinental da FIFA\
 END:VEVENT
 BEGIN:VEVENT
 UID:intercontinental-19961126-juventus-river-plate@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261218T081318Z
 DTSTART:19961126T101000Z
 DTEND:19961126T115500Z
 SUMMARY:Juventus 1-0 River Plate
 DESCRIPTION:Copa Intercontinental da FIFA
 LOCATION:National Stadium\, Tokyo
-END:VEVENT
-BEGIN:VEVENT
-UID:copadobrasil-20110223-river-plate-botafogo-dia@sportcal
-DTSTAMP:20261217T075950Z
-DTSTART;VALUE=DATE:20110223
-DTEND;VALUE=DATE:20110224
-SUMMARY:RIVER | Copa do Brasil | First phase - Grup 25 | 🏟️ | Botafogo
-  🇧🇷
-DESCRIPTION:Copa do Brasil\nEstadio: Estádio Estadual Lourival Baptista (B
- atistão)\, Aracaju
-END:VEVENT
-BEGIN:VEVENT
-UID:copadobrasil-20110223-river-plate-botafogo@sportcal
-DTSTAMP:20261217T075950Z
-DTSTART;VALUE=DATE:20110223
-DTEND;VALUE=DATE:20110224
-SUMMARY:River Plate 1-0 Botafogo
-DESCRIPTION:Copa do Brasil
-LOCATION:Estádio Estadual Lourival Baptista (Batistão)\, Aracaju
-END:VEVENT
-BEGIN:VEVENT
-UID:copadobrasil-20110303-botafogo-river-plate-dia@sportcal
-DTSTAMP:20261217T075950Z
-DTSTART;VALUE=DATE:20110303
-DTEND;VALUE=DATE:20110304
-SUMMARY:RIVER | Copa do Brasil | First phase - Grup 25 | ✈️ | Botafogo 
- 🇧🇷
-DESCRIPTION:Copa do Brasil\nEstadio: Estádio Olímpico João Havelange (En
- genhão)\, Rio de Janeiro
-END:VEVENT
-BEGIN:VEVENT
-UID:copadobrasil-20110303-botafogo-river-plate@sportcal
-DTSTAMP:20261217T075950Z
-DTSTART;VALUE=DATE:20110303
-DTEND;VALUE=DATE:20110304
-SUMMARY:Botafogo 1-0 River Plate
-DESCRIPTION:Copa do Brasil
-LOCATION:Estádio Olímpico João Havelange (Engenhão)\, Rio de Janeiro
 END:VEVENT
 BEGIN:VEVENT
 UID:copaargentina-20120604-river-plate-racing@sportcal
@@ -1034,7 +996,7 @@ DESCRIPTION:Inicio: 00:45 (Europe/Madrid) · Copa Sudamericana\nEstadio: Es
 END:VEVENT
 BEGIN:VEVENT
 UID:clubworldcup-20151216-sanfrecce-hiroshima-river-plate-dia@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20151216
 DTEND;VALUE=DATE:20151217
 SUMMARY:RIVER | Mundial de Clubs | Semifinais | ✈️ | Sanfrecce Hiroshim
@@ -1044,7 +1006,7 @@ DESCRIPTION:Inicio: 11:30 (Europe/Madrid) · Mundial de Clubs da FIFA\nEsta
 END:VEVENT
 BEGIN:VEVENT
 UID:clubworldcup-20151216-sanfrecce-hiroshima-river-plate@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261218T081318Z
 DTSTART:20151216T103000Z
 DTEND:20151216T121500Z
 SUMMARY:Sanfrecce Hiroshima 0-1 River Plate
@@ -1053,7 +1015,7 @@ LOCATION:Nagai Stadium\, Osaka
 END:VEVENT
 BEGIN:VEVENT
 UID:clubworldcup-20151220-river-plate-fc-barcelona-dia@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20151220
 DTEND;VALUE=DATE:20151221
 SUMMARY:RIVER | Mundial de Clubs | Final | 🏟️ | FC Barcelona 🇪🇸
@@ -1062,7 +1024,7 @@ DESCRIPTION:Mundial de Clubs da FIFA\nEstadio: International Stadium Yokoha
 END:VEVENT
 BEGIN:VEVENT
 UID:clubworldcup-20151220-river-plate-fc-barcelona@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20151220
 DTEND;VALUE=DATE:20151221
 SUMMARY:River Plate 0-3 FC Barcelona
@@ -2191,7 +2153,7 @@ LOCATION:Santiago Bernabéu Stadium\, Madrid
 END:VEVENT
 BEGIN:VEVENT
 UID:clubworldcup-20181218-river-plate-al-ain-dia@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20181218
 DTEND;VALUE=DATE:20181219
 SUMMARY:RIVER | Mundial de Clubs | Semifinais | 🏟️ | Al Ain
@@ -2200,7 +2162,7 @@ DESCRIPTION:Inicio: 17:30 (Europe/Madrid) · Mundial de Clubs da FIFA\nEsta
 END:VEVENT
 BEGIN:VEVENT
 UID:clubworldcup-20181218-river-plate-al-ain@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261218T081318Z
 DTSTART:20181218T163000Z
 DTEND:20181218T181500Z
 SUMMARY:River Plate 2-2 Al Ain
@@ -2209,7 +2171,7 @@ LOCATION:Hazza bin Zayed Stadium\, Al Ain
 END:VEVENT
 BEGIN:VEVENT
 UID:clubworldcup-20181222-kashima-antlers-river-plate-dia@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20181222
 DTEND;VALUE=DATE:20181223
 SUMMARY:RIVER | Mundial de Clubs | Match for third place | ✈️ | Kashima
@@ -2219,7 +2181,7 @@ DESCRIPTION:Inicio: 14:30 (Europe/Madrid) · Mundial de Clubs da FIFA\nEsta
 END:VEVENT
 BEGIN:VEVENT
 UID:clubworldcup-20181222-kashima-antlers-river-plate@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261218T081318Z
 DTSTART:20181222T133000Z
 DTEND:20181222T151500Z
 SUMMARY:Kashima Antlers 0-4 River Plate
@@ -4392,7 +4354,7 @@ LOCATION:Estadio Monumental\, Buenos Aires
 END:VEVENT
 BEGIN:VEVENT
 UID:clubworldcup-20250617-river-plate-urawa-red-diamonds-dia@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20250617
 DTEND;VALUE=DATE:20250618
 SUMMARY:RIVER | Mundial de Clubs | Grupo E | 🏟️ | Urawa Red Diamonds
@@ -4401,7 +4363,7 @@ DESCRIPTION:Inicio: 21:00 (Europe/Madrid) · Mundial de Clubs da FIFA\nEsta
 END:VEVENT
 BEGIN:VEVENT
 UID:clubworldcup-20250617-river-plate-urawa-red-diamonds@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261218T081318Z
 DTSTART:20250617T190000Z
 DTEND:20250617T204500Z
 SUMMARY:River Plate 3-1 Urawa Red Diamonds
@@ -4410,7 +4372,7 @@ LOCATION:Lumen Field\, Seattle
 END:VEVENT
 BEGIN:VEVENT
 UID:clubworldcup-20250622-river-plate-monterrey-dia@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20250622
 DTEND;VALUE=DATE:20250623
 SUMMARY:RIVER | Mundial de Clubs | Grupo E | 🏟️ | Monterrey
@@ -4419,7 +4381,7 @@ DESCRIPTION:Inicio: 03:00 (Europe/Madrid) · Mundial de Clubs da FIFA\nEsta
 END:VEVENT
 BEGIN:VEVENT
 UID:clubworldcup-20250622-river-plate-monterrey@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261218T081318Z
 DTSTART:20250622T010000Z
 DTEND:20250622T024500Z
 SUMMARY:River Plate 0-0 Monterrey
@@ -4428,7 +4390,7 @@ LOCATION:Rose Bowl\, Pasadena
 END:VEVENT
 BEGIN:VEVENT
 UID:clubworldcup-20250626-inter-river-plate-dia@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20250626
 DTEND;VALUE=DATE:20250627
 SUMMARY:RIVER | Mundial de Clubs | Grupo E | ✈️ | Inter 🇮🇹
@@ -4437,7 +4399,7 @@ DESCRIPTION:Inicio: 03:00 (Europe/Madrid) · Mundial de Clubs da FIFA\nEsta
 END:VEVENT
 BEGIN:VEVENT
 UID:clubworldcup-20250626-inter-river-plate@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261218T081318Z
 DTSTART:20250626T010000Z
 DTEND:20250626T024500Z
 SUMMARY:Inter 2-0 River Plate

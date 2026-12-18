@@ -4,9 +4,8 @@ PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:San José · Totes les competicions
-X-WR-CALDESC:Totes les competicions: Copa del Rey\, Libertadores\, Sudameri
- cana.
-X-SPORTCAL-COMBINED:copadelrey,libertadores,sudamericana
+X-WR-CALDESC:Totes les competicions: Libertadores\, Sudamericana.
+X-SPORTCAL-COMBINED:libertadores,sudamericana
 BEGIN:VEVENT
 UID:sudamericana-20110804-san-jose-nacional@sportcal
 DTSTAMP:20261218T031804Z
@@ -477,43 +476,5 @@ DTEND:20200130T000000Z
 SUMMARY:Guaraní 4-0 San José
 DESCRIPTION:Copa Libertadores
 LOCATION:Estadio Luis Alfonso Giagni\, Villa Elisa
-END:VEVENT
-BEGIN:VEVENT
-UID:copadelrey-20260927-auriense-san-jose-dia@sportcal
-DTSTAMP:20261217T075950Z
-DTSTART;VALUE=DATE:20260927
-DTEND;VALUE=DATE:20260928
-SUMMARY:SAN JOSÉ | Կոպա դել Ռեյ | Նախնական փուլ - Ա
- ռաջին խաղ | ✈️ | Auriense 🇪🇸
-DESCRIPTION:Սկիզբ: 12:00 (Europe/Madrid) · Կոպա դել Ռեյ\nՄ
- արզադաշտ: Campo de Oira\, Ourense
-END:VEVENT
-BEGIN:VEVENT
-UID:copadelrey-20260927-auriense-san-jose@sportcal
-DTSTAMP:20261217T075950Z
-DTSTART:20260927T100000Z
-DTEND:20260927T114500Z
-SUMMARY:Auriense 2-0 San José
-DESCRIPTION:Կոպա դել Ռեյ
-LOCATION:Campo de Oira\, Ourense
-END:VEVENT
-BEGIN:VEVENT
-UID:copadelrey-20261004-san-jose-auriense-dia@sportcal
-DTSTAMP:20261217T075950Z
-DTSTART;VALUE=DATE:20261004
-DTEND;VALUE=DATE:20261005
-SUMMARY:SAN JOSÉ | Կոպա դել Ռեյ | Նախնական փուլ - Պ
- ատասխան խաղ | 🏟️ | Auriense 🇪🇸
-DESCRIPTION:Սկիզբ: 16:00 (Europe/Madrid) · Կոպա դել Ռեյ\nՄ
- արզադաշտ: San Juan de Garray\, Soria
-END:VEVENT
-BEGIN:VEVENT
-UID:copadelrey-20261004-san-jose-auriense@sportcal
-DTSTAMP:20261217T075950Z
-DTSTART:20261004T140000Z
-DTEND:20261004T154500Z
-SUMMARY:San José 1-0 Auriense
-DESCRIPTION:Կոպա դել Ռեյ
-LOCATION:San Juan de Garray\, Soria
 END:VEVENT
 END:VCALENDAR

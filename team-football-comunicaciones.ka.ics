@@ -4,9 +4,8 @@ PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Comunicaciones · Totes les competicions
-X-WR-CALDESC:Totes les competicions: Central American Cup\, Champions Cup\,
-  Copa Argentina.
-X-SPORTCAL-COMBINED:concacafcac,concacafcc,copaargentina
+X-WR-CALDESC:Totes les competicions: Central American Cup\, Champions Cup.
+X-SPORTCAL-COMBINED:concacafcac,concacafcc
 BEGIN:VEVENT
 UID:concacafcc-20110817-seattle-sounders-fc-comunicaciones-dia@sportcal
 DTSTAMP:20261218T015731Z
@@ -45,24 +44,6 @@ SUMMARY:COMUNICACIONES | Champions Cup | ჯგუფი D | 🏟️ | Here
 DESCRIPTION:დაწყება: 01:00 (Europe/Madrid) · CONCACAF Champi
  ons Cup\nსტადიონი: Estadio Cementos Progreso\, Guatemala C
  ity
-END:VEVENT
-BEGIN:VEVENT
-UID:copaargentina-20110914-comunicaciones-deportivo-espanol-dia@sportcal
-DTSTAMP:20261217T075950Z
-DTSTART;VALUE=DATE:20110914
-DTEND;VALUE=DATE:20110915
-SUMMARY:COMUNICACIONES | კოპა არგენტინა | Metropo
- litan Zone | 🏟️ | Deportivo Español 🇦🇷
-DESCRIPTION:კოპა არგენტინა
-END:VEVENT
-BEGIN:VEVENT
-UID:copaargentina-20110914-comunicaciones-deportivo-espanol@sportcal
-DTSTAMP:20261217T075950Z
-DTSTART;VALUE=DATE:20110914
-DTEND;VALUE=DATE:20110915
-SUMMARY:Comunicaciones 0-0 Deportivo Español
-DESCRIPTION:კოპა არგენტინა\nComunicaciones won 5
- –3 on penalties.
 END:VEVENT
 BEGIN:VEVENT
 UID:concacafcc-20110915-comunicaciones-monterrey-dia@sportcal
@@ -115,23 +96,6 @@ DESCRIPTION:დაწყება: 06:00 (Europe/Madrid) · CONCACAF Champi
  ity
 END:VEVENT
 BEGIN:VEVENT
-UID:copaargentina-20110928-comunicaciones-colegiales-dia@sportcal
-DTSTAMP:20261217T075950Z
-DTSTART;VALUE=DATE:20110928
-DTEND;VALUE=DATE:20110929
-SUMMARY:COMUNICACIONES | კოპა არგენტინა | Მე
- ოთხე რაუნდი | 🏟️ | Colegiales 🇦🇷
-DESCRIPTION:კოპა არგენტინა
-END:VEVENT
-BEGIN:VEVENT
-UID:copaargentina-20110928-comunicaciones-colegiales@sportcal
-DTSTAMP:20261217T075950Z
-DTSTART;VALUE=DATE:20110928
-DTEND;VALUE=DATE:20110929
-SUMMARY:Comunicaciones 1-2 Colegiales
-DESCRIPTION:კოპა არგენტინა
-END:VEVENT
-BEGIN:VEVENT
 UID:concacafcc-20110928-comunicaciones-seattle-sounders-fc@sportcal
 DTSTAMP:20261218T015731Z
 DTSTART:20110928T040000Z
@@ -159,23 +123,6 @@ DTEND:20111020T054500Z
 SUMMARY:Herediano 4-1 Comunicaciones
 DESCRIPTION:CONCACAF Champions Cup
 LOCATION:Estadio Alejandro Morera Soto\, Alajuela
-END:VEVENT
-BEGIN:VEVENT
-UID:copaargentina-20121106-comunicaciones-liniers-dia@sportcal
-DTSTAMP:20261217T075950Z
-DTSTART;VALUE=DATE:20121106
-DTEND;VALUE=DATE:20121107
-SUMMARY:COMUNICACIONES | კოპა არგენტინა | Მე
- ორე რაუნდი | 🏟️ | Liniers 🇦🇷
-DESCRIPTION:კოპა არგენტინა
-END:VEVENT
-BEGIN:VEVENT
-UID:copaargentina-20121106-comunicaciones-liniers@sportcal
-DTSTAMP:20261217T075950Z
-DTSTART;VALUE=DATE:20121106
-DTEND;VALUE=DATE:20121107
-SUMMARY:Comunicaciones 0-1 Liniers
-DESCRIPTION:კოპა არგენტინა
 END:VEVENT
 BEGIN:VEVENT
 UID:concacafcc-20130823-comunicaciones-toluca-dia@sportcal
@@ -252,26 +199,6 @@ DESCRIPTION:CONCACAF Champions Cup
 LOCATION:Estadio Nemesio Díez\, Toluca
 END:VEVENT
 BEGIN:VEVENT
-UID:copaargentina-20131127-deportivo-moron-comunicaciones-dia@sportcal
-DTSTAMP:20261217T075950Z
-DTSTART;VALUE=DATE:20131127
-DTEND;VALUE=DATE:20131128
-SUMMARY:COMUNICACIONES | კოპა არგენტინა | Primera
-  B Metropolitana Zone | ✈️ | Deportivo Morón 🇦🇷
-DESCRIPTION:კოპა არგენტინა\nსტადიონ
- ი: Nuevo Francisco Urbano\, Morón\, Pcia. de Buenos Aires
-END:VEVENT
-BEGIN:VEVENT
-UID:copaargentina-20131127-deportivo-moron-comunicaciones@sportcal
-DTSTAMP:20261217T075950Z
-DTSTART;VALUE=DATE:20131127
-DTEND;VALUE=DATE:20131128
-SUMMARY:Deportivo Morón 0-0 Comunicaciones
-DESCRIPTION:კოპა არგენტინა\nDeportivo Morón won 
- 5–4 on penalties.
-LOCATION:Nuevo Francisco Urbano\, Morón\, Pcia. de Buenos Aires
-END:VEVENT
-BEGIN:VEVENT
 UID:concacafcc-20140808-comunicaciones-puerto-rico-bayamon-dia@sportcal
 DTSTAMP:20261218T015731Z
 DTSTART;VALUE=DATE:20140808
@@ -346,89 +273,6 @@ DTEND:20141022T024500Z
 SUMMARY:Club América 2-0 Comunicaciones
 DESCRIPTION:CONCACAF Champions Cup
 LOCATION:Estadio Azteca\, Mexico City
-END:VEVENT
-BEGIN:VEVENT
-UID:copaargentina-20141129-comunicaciones-sportivo-italiano-dia@sportcal
-DTSTAMP:20261217T075950Z
-DTSTART;VALUE=DATE:20141129
-DTEND;VALUE=DATE:20141130
-SUMMARY:COMUNICACIONES | კოპა არგენტინა | Round I
-  | 🏟️ | Sportivo Italiano 🇦🇷
-DESCRIPTION:დაწყება: 21:00 (Europe/Madrid) · კოპა 
- არგენტინა\nსტადიონი: Alfredo Ramos\, Agr
- onomía\, Buenos Aires
-END:VEVENT
-BEGIN:VEVENT
-UID:copaargentina-20141129-comunicaciones-sportivo-italiano@sportcal
-DTSTAMP:20261217T075950Z
-DTSTART:20141129T200000Z
-DTEND:20141129T214500Z
-SUMMARY:Comunicaciones 3-0 Sportivo Italiano
-DESCRIPTION:კოპა არგენტინა
-LOCATION:Alfredo Ramos\, Agronomía\, Buenos Aires
-END:VEVENT
-BEGIN:VEVENT
-UID:copaargentina-20150402-comunicaciones-liniers-dia@sportcal
-DTSTAMP:20261217T075950Z
-DTSTART;VALUE=DATE:20150402
-DTEND;VALUE=DATE:20150403
-SUMMARY:COMUNICACIONES | კოპა არგენტინა | Metropo
- litan Final Stage | 🏟️ | Liniers 🇦🇷
-DESCRIPTION:დაწყება: 20:00 (Europe/Madrid) · კოპა 
- არგენტინა\nსტადიონი: Alfredo Ramos\, Agr
- onomía\, Buenos Aires
-END:VEVENT
-BEGIN:VEVENT
-UID:copaargentina-20150402-comunicaciones-liniers@sportcal
-DTSTAMP:20261217T075950Z
-DTSTART:20150402T180000Z
-DTEND:20150402T194500Z
-SUMMARY:Comunicaciones 0-0 Liniers
-DESCRIPTION:კოპა არგენტინა\nComunicaciones won 3
- –2 on penalties.
-LOCATION:Alfredo Ramos\, Agronomía\, Buenos Aires
-END:VEVENT
-BEGIN:VEVENT
-UID:copaargentina-20150603-aldosivi-comunicaciones-dia@sportcal
-DTSTAMP:20261217T075950Z
-DTSTART;VALUE=DATE:20150603
-DTEND;VALUE=DATE:20150604
-SUMMARY:COMUNICACIONES | კოპა არგენტინა | 1/32 
- ფინალი | ✈️ | Aldosivi 🇦🇷
-DESCRIPTION:დაწყება: 19:00 (Europe/Madrid) · კოპა 
- არგენტინა\nსტადიონი: Ciudad de Vicente L
- ópez\, Florida\, Greater Buenos Aires
-END:VEVENT
-BEGIN:VEVENT
-UID:copaargentina-20150603-aldosivi-comunicaciones@sportcal
-DTSTAMP:20261217T075950Z
-DTSTART:20150603T170000Z
-DTEND:20150603T184500Z
-SUMMARY:Aldosivi 0-0 Comunicaciones
-DESCRIPTION:კოპა არგენტინა\nComunicaciones won 6
- –5 on penalties.
-LOCATION:Ciudad de Vicente López\, Florida\, Greater Buenos Aires
-END:VEVENT
-BEGIN:VEVENT
-UID:copaargentina-20150812-atlanta-comunicaciones-dia@sportcal
-DTSTAMP:20261217T075950Z
-DTSTART;VALUE=DATE:20150812
-DTEND;VALUE=DATE:20150813
-SUMMARY:COMUNICACIONES | კოპა არგენტინა | 1/16 
- ფინალი | ✈️ | Atlanta 🇦🇷
-DESCRIPTION:დაწყება: 20:00 (Europe/Madrid) · კოპა 
- არგენტინა\nსტადიონი: Tomás A. Ducó\, P
- arque Patricios\, Buenos Aires
-END:VEVENT
-BEGIN:VEVENT
-UID:copaargentina-20150812-atlanta-comunicaciones@sportcal
-DTSTAMP:20261217T075950Z
-DTSTART:20150812T180000Z
-DTEND:20150812T194500Z
-SUMMARY:Atlanta 1-1 Comunicaciones
-DESCRIPTION:კოპა არგენტინა\nAtlanta won 7–6 on 
- penalties.
-LOCATION:Tomás A. Ducó\, Parque Patricios\, Buenos Aires
 END:VEVENT
 BEGIN:VEVENT
 UID:concacafcc-20150819-la-galaxy-comunicaciones-dia@sportcal
@@ -548,26 +392,6 @@ DESCRIPTION:CONCACAF Champions Cup\nClub América won 5–3 on penalties.
 LOCATION:Estadio Azteca\, Mexico City
 END:VEVENT
 BEGIN:VEVENT
-UID:copaargentina-20210310-atletico-tucuman-comunicaciones-dia@sportcal
-DTSTAMP:20261217T075950Z
-DTSTART;VALUE=DATE:20210310
-DTEND;VALUE=DATE:20210311
-SUMMARY:COMUNICACIONES | კოპა არგენტინა | 1/32 
- ფინალი | ✈️ | Atlético Tucumán 🇦🇷
-DESCRIPTION:დაწყება: 23:20 (Europe/Madrid) · კოპა 
- არგენტინა\nსტადიონი: Presidente Perón\,
-  Córdoba\, Pcia. de Córdoba
-END:VEVENT
-BEGIN:VEVENT
-UID:copaargentina-20210310-atletico-tucuman-comunicaciones@sportcal
-DTSTAMP:20261217T075950Z
-DTSTART:20210310T222000Z
-DTEND:20210311T000500Z
-SUMMARY:Atlético Tucumán 3-0 Comunicaciones
-DESCRIPTION:კოპა არგენტინა
-LOCATION:Presidente Perón\, Córdoba\, Pcia. de Córdoba
-END:VEVENT
-BEGIN:VEVENT
 UID:concacafcc-20220218-comunicaciones-colorado-rapids-dia@sportcal
 DTSTAMP:20261218T015731Z
 DTSTART;VALUE=DATE:20220218
@@ -646,26 +470,6 @@ DTEND:20220316T034500Z
 SUMMARY:Comunicaciones 4-2 New York City FC
 DESCRIPTION:CONCACAF Champions Cup
 LOCATION:Estadio Doroteo Guamuch Flores\, Guatemala City
-END:VEVENT
-BEGIN:VEVENT
-UID:copaargentina-20230524-central-cordoba-sde-comunicaciones-dia@sportcal
-DTSTAMP:20261217T075950Z
-DTSTART;VALUE=DATE:20230524
-DTEND;VALUE=DATE:20230525
-SUMMARY:COMUNICACIONES | კოპა არგენტინა | 1/32 
- ფინალი | ✈️ | Central Córdoba (SdE) 🇦🇷
-DESCRIPTION:დაწყება: 19:00 (Europe/Madrid) · კოპა 
- არგენტინა\nსტადიონი: Carlos Augusto Merc
- ado Luna\, La Rioja\, Pcia. de La Rioja
-END:VEVENT
-BEGIN:VEVENT
-UID:copaargentina-20230524-central-cordoba-sde-comunicaciones@sportcal
-DTSTAMP:20261217T075950Z
-DTSTART:20230524T170000Z
-DTEND:20230524T184500Z
-SUMMARY:Central Córdoba (SdE) 3-0 Comunicaciones
-DESCRIPTION:კოპა არგენტინა
-LOCATION:Carlos Augusto Mercado Luna\, La Rioja\, Pcia. de La Rioja
 END:VEVENT
 BEGIN:VEVENT
 UID:concacafcac-20230803-comunicaciones-real-espana-dia@sportcal
@@ -839,17 +643,6 @@ DESCRIPTION:დაწყება: 03:00 (Europe/Madrid) · CONCACAF Champi
  ala City
 END:VEVENT
 BEGIN:VEVENT
-UID:copaargentina-20240207-deportivo-riestra-comunicaciones-dia@sportcal
-DTSTAMP:20261217T075950Z
-DTSTART;VALUE=DATE:20240207
-DTEND;VALUE=DATE:20240208
-SUMMARY:COMUNICACIONES | კოპა არგენტინა | 1/32 
- ფინალი | ✈️ | Deportivo Riestra 🇦🇷
-DESCRIPTION:დაწყება: 21:00 (Europe/Madrid) · კოპა 
- არგენტინა\nსტადიონი: Alfredo Beranger\, 
- Turdera\, Pcia. de Buenos Aires
-END:VEVENT
-BEGIN:VEVENT
 UID:concacafcc-20240207-comunicaciones-monterrey@sportcal
 DTSTAMP:20261218T015731Z
 DTSTART:20240207T020000Z
@@ -857,15 +650,6 @@ DTEND:20240207T034500Z
 SUMMARY:Comunicaciones 1-4 Monterrey
 DESCRIPTION:CONCACAF Champions Cup
 LOCATION:Estadio Doroteo Guamuch Flores\, Guatemala City
-END:VEVENT
-BEGIN:VEVENT
-UID:copaargentina-20240207-deportivo-riestra-comunicaciones@sportcal
-DTSTAMP:20261217T075950Z
-DTSTART:20240207T200000Z
-DTEND:20240207T214500Z
-SUMMARY:Deportivo Riestra 1-0 Comunicaciones
-DESCRIPTION:კოპა არგენტინა
-LOCATION:Alfredo Beranger\, Turdera\, Pcia. de Buenos Aires
 END:VEVENT
 BEGIN:VEVENT
 UID:concacafcc-20240216-monterrey-comunicaciones-dia@sportcal

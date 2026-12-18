@@ -4,13 +4,12 @@ PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Nacional · Totes les competicions
-X-WR-CALDESC:Totes les competicions: Copa do Brasil\, Europa League\, Inter
- continental Cup\, Libertadores\, Sudamericana\, Taça da Liga.
-X-SPORTCAL-COMBINED:copadobrasil,europa,intercontinental,libertadores,sudam
- ericana,tacadaliga
+X-WR-CALDESC:Totes les competicions: Intercontinental Cup\, Libertadores\, 
+ Sudamericana.
+X-SPORTCAL-COMBINED:intercontinental,libertadores,sudamericana
 BEGIN:VEVENT
 UID:intercontinental-19711215-panathinaikos-nacional-dia@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:19711215
 DTEND;VALUE=DATE:19711216
 SUMMARY:NACIONAL | Tazza Interkontinentali | Finali - L-ewwel leg | ✈️ 
@@ -20,7 +19,7 @@ DESCRIPTION:Tazza Interkontinentali tal-FIFA\nStadjum: Karaiskakis Stadium\
 END:VEVENT
 BEGIN:VEVENT
 UID:intercontinental-19711215-panathinaikos-nacional@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:19711215
 DTEND;VALUE=DATE:19711216
 SUMMARY:Panathinaikos 1-1 Nacional
@@ -29,7 +28,7 @@ LOCATION:Karaiskakis Stadium\, Piraeus
 END:VEVENT
 BEGIN:VEVENT
 UID:intercontinental-19711228-nacional-panathinaikos-dia@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:19711228
 DTEND;VALUE=DATE:19711229
 SUMMARY:NACIONAL | Tazza Interkontinentali | Finali - It-tieni leg | 🏟
@@ -39,7 +38,7 @@ DESCRIPTION:Tazza Interkontinentali tal-FIFA\nStadjum: Estadio Centenario\,
 END:VEVENT
 BEGIN:VEVENT
 UID:intercontinental-19711228-nacional-panathinaikos@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:19711228
 DTEND;VALUE=DATE:19711229
 SUMMARY:Nacional 2-1 Panathinaikos
@@ -48,7 +47,7 @@ LOCATION:Estadio Centenario\, Montevideo
 END:VEVENT
 BEGIN:VEVENT
 UID:intercontinental-19810211-nottingham-forest-nacional-dia@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:19810211
 DTEND;VALUE=DATE:19810212
 SUMMARY:NACIONAL | Tazza Interkontinentali | Finali | ✈️ | Nottingham F
@@ -58,7 +57,7 @@ DESCRIPTION:Tazza Interkontinentali tal-FIFA\nStadjum: National Stadium\, T
 END:VEVENT
 BEGIN:VEVENT
 UID:intercontinental-19810211-nottingham-forest-nacional@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:19810211
 DTEND;VALUE=DATE:19810212
 SUMMARY:Nottingham Forest 0-1 Nacional
@@ -67,7 +66,7 @@ LOCATION:National Stadium\, Tokyo
 END:VEVENT
 BEGIN:VEVENT
 UID:intercontinental-19881211-psv-nacional-dia@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:19881211
 DTEND;VALUE=DATE:19881212
 SUMMARY:NACIONAL | Tazza Interkontinentali | Finali | ✈️ | PSV 🇳🇱
@@ -76,193 +75,13 @@ DESCRIPTION:Bidu tal-logħba: 04:00 (Europe/Madrid) · Tazza Interkontinent
 END:VEVENT
 BEGIN:VEVENT
 UID:intercontinental-19881211-psv-nacional@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261218T081318Z
 DTSTART:19881211T030000Z
 DTEND:19881211T044500Z
 SUMMARY:PSV 2-2 Nacional
 DESCRIPTION:Tazza Interkontinentali tal-FIFA\nNacional won 7–6 on penalti
  es.
 LOCATION:National Stadium\, Tokyo
-END:VEVENT
-BEGIN:VEVENT
-UID:europa-20040916-sevilla-fc-nacional-dia@sportcal
-DTSTAMP:20261217T075950Z
-DTSTART;VALUE=DATE:20040916
-DTEND;VALUE=DATE:20040917
-SUMMARY:NACIONAL | Lig Ewropa | L-ewwel rawnd | ✈️ | Sevilla FC
-DESCRIPTION:Bidu tal-logħba: 21:00 (Europe/Madrid) · Lig Ewropa tal-UEFA\
- nStadjum: Ramón Sánchez Pizjuán Stadium\, Seville
-END:VEVENT
-BEGIN:VEVENT
-UID:europa-20040916-sevilla-fc-nacional@sportcal
-DTSTAMP:20261217T075950Z
-DTSTART:20040916T190000Z
-DTEND:20040916T204500Z
-SUMMARY:Sevilla FC 2-0 Nacional
-DESCRIPTION:Lig Ewropa tal-UEFA
-LOCATION:Ramón Sánchez Pizjuán Stadium\, Seville
-END:VEVENT
-BEGIN:VEVENT
-UID:europa-20040930-nacional-sevilla-fc-dia@sportcal
-DTSTAMP:20261217T075950Z
-DTSTART;VALUE=DATE:20040930
-DTEND;VALUE=DATE:20041001
-SUMMARY:NACIONAL | Lig Ewropa | L-ewwel rawnd | 🏟️ | Sevilla FC
-DESCRIPTION:Bidu tal-logħba: 21:00 (Europe/Madrid) · Lig Ewropa tal-UEFA\
- nStadjum: Estádio dos Barreiros\, Funchal
-END:VEVENT
-BEGIN:VEVENT
-UID:europa-20040930-nacional-sevilla-fc@sportcal
-DTSTAMP:20261217T075950Z
-DTSTART:20040930T190000Z
-DTEND:20040930T204500Z
-SUMMARY:Nacional 1-2 Sevilla FC
-DESCRIPTION:Lig Ewropa tal-UEFA
-LOCATION:Estádio dos Barreiros\, Funchal
-END:VEVENT
-BEGIN:VEVENT
-UID:europa-20060914-rapid-bucuresti-nacional-dia@sportcal
-DTSTAMP:20261217T075950Z
-DTSTART;VALUE=DATE:20060914
-DTEND;VALUE=DATE:20060915
-SUMMARY:NACIONAL | Lig Ewropa | L-ewwel rawnd | ✈️ | Rapid București
-DESCRIPTION:Bidu tal-logħba: 19:00 (Europe/Madrid) · Lig Ewropa tal-UEFA\
- nStadjum: Stadionul Giulești-Valentin Stănescu\, Bucharest
-END:VEVENT
-BEGIN:VEVENT
-UID:europa-20060914-rapid-bucuresti-nacional@sportcal
-DTSTAMP:20261217T075950Z
-DTSTART:20060914T170000Z
-DTEND:20060914T184500Z
-SUMMARY:Rapid București 1-0 Nacional
-DESCRIPTION:Lig Ewropa tal-UEFA
-LOCATION:Stadionul Giulești-Valentin Stănescu\, Bucharest
-END:VEVENT
-BEGIN:VEVENT
-UID:europa-20060928-nacional-rapid-bucuresti-dia@sportcal
-DTSTAMP:20261217T075950Z
-DTSTART;VALUE=DATE:20060928
-DTEND;VALUE=DATE:20060929
-SUMMARY:NACIONAL | Lig Ewropa | L-ewwel rawnd | 🏟️ | Rapid București
-DESCRIPTION:Bidu tal-logħba: 21:00 (Europe/Madrid) · Lig Ewropa tal-UEFA\
- nStadjum: Estádio dos Barreiros\, Funchal
-END:VEVENT
-BEGIN:VEVENT
-UID:europa-20060928-nacional-rapid-bucuresti@sportcal
-DTSTAMP:20261217T075950Z
-DTSTART:20060928T190000Z
-DTEND:20060928T204500Z
-SUMMARY:Nacional 1-2 Rapid București
-DESCRIPTION:Lig Ewropa tal-UEFA
-LOCATION:Estádio dos Barreiros\, Funchal
-END:VEVENT
-BEGIN:VEVENT
-UID:europa-20090917-nacional-werder-bremen-dia@sportcal
-DTSTAMP:20261217T075950Z
-DTSTART;VALUE=DATE:20090917
-DTEND;VALUE=DATE:20090918
-SUMMARY:NACIONAL | Lig Ewropa | Ġ1 | 🏟️ | Werder Bremen
-DESCRIPTION:Bidu tal-logħba: 21:05 (Europe/Madrid) · Lig Ewropa tal-UEFA\
- nStadjum: Estádio da Madeira\, Funchal
-END:VEVENT
-BEGIN:VEVENT
-UID:europa-20090917-nacional-werder-bremen@sportcal
-DTSTAMP:20261217T075950Z
-DTSTART:20090917T190500Z
-DTEND:20090917T205000Z
-SUMMARY:Nacional 2-3 Werder Bremen
-DESCRIPTION:Lig Ewropa tal-UEFA
-LOCATION:Estádio da Madeira\, Funchal
-END:VEVENT
-BEGIN:VEVENT
-UID:europa-20091001-austria-wien-nacional-dia@sportcal
-DTSTAMP:20261217T075950Z
-DTSTART;VALUE=DATE:20091001
-DTEND;VALUE=DATE:20091002
-SUMMARY:NACIONAL | Lig Ewropa | Ġ2 | ✈️ | Austria Wien
-DESCRIPTION:Bidu tal-logħba: 19:00 (Europe/Madrid) · Lig Ewropa tal-UEFA\
- nStadjum: Franz Horr Stadium\, Vienna
-END:VEVENT
-BEGIN:VEVENT
-UID:europa-20091001-austria-wien-nacional@sportcal
-DTSTAMP:20261217T075950Z
-DTSTART:20091001T170000Z
-DTEND:20091001T184500Z
-SUMMARY:Austria Wien 1-1 Nacional
-DESCRIPTION:Lig Ewropa tal-UEFA
-LOCATION:Franz Horr Stadium\, Vienna
-END:VEVENT
-BEGIN:VEVENT
-UID:europa-20091022-athletic-bilbao-nacional-dia@sportcal
-DTSTAMP:20261217T075950Z
-DTSTART;VALUE=DATE:20091022
-DTEND;VALUE=DATE:20091023
-SUMMARY:NACIONAL | Lig Ewropa | Ġ3 | ✈️ | Athletic Club 🇪🇸
-DESCRIPTION:Bidu tal-logħba: 19:00 (Europe/Madrid) · Lig Ewropa tal-UEFA\
- nStadjum: San Mamés\, Bilbao
-END:VEVENT
-BEGIN:VEVENT
-UID:europa-20091022-athletic-bilbao-nacional@sportcal
-DTSTAMP:20261217T075950Z
-DTSTART:20091022T170000Z
-DTEND:20091022T184500Z
-SUMMARY:Athletic Club 2-1 Nacional
-DESCRIPTION:Lig Ewropa tal-UEFA
-LOCATION:San Mamés\, Bilbao
-END:VEVENT
-BEGIN:VEVENT
-UID:europa-20091105-nacional-athletic-bilbao-dia@sportcal
-DTSTAMP:20261217T075950Z
-DTSTART;VALUE=DATE:20091105
-DTEND;VALUE=DATE:20091106
-SUMMARY:NACIONAL | Lig Ewropa | Ġ4 | 🏟️ | Athletic Club 🇪🇸
-DESCRIPTION:Bidu tal-logħba: 21:05 (Europe/Madrid) · Lig Ewropa tal-UEFA\
- nStadjum: Estádio da Madeira\, Funchal
-END:VEVENT
-BEGIN:VEVENT
-UID:europa-20091105-nacional-athletic-bilbao@sportcal
-DTSTAMP:20261217T075950Z
-DTSTART:20091105T200500Z
-DTEND:20091105T215000Z
-SUMMARY:Nacional 1-1 Athletic Club
-DESCRIPTION:Lig Ewropa tal-UEFA
-LOCATION:Estádio da Madeira\, Funchal
-END:VEVENT
-BEGIN:VEVENT
-UID:europa-20091203-werder-bremen-nacional-dia@sportcal
-DTSTAMP:20261217T075950Z
-DTSTART;VALUE=DATE:20091203
-DTEND;VALUE=DATE:20091204
-SUMMARY:NACIONAL | Lig Ewropa | Ġ5 | ✈️ | Werder Bremen
-DESCRIPTION:Bidu tal-logħba: 19:00 (Europe/Madrid) · Lig Ewropa tal-UEFA\
- nStadjum: Weserstadion\, Bremen
-END:VEVENT
-BEGIN:VEVENT
-UID:europa-20091203-werder-bremen-nacional@sportcal
-DTSTAMP:20261217T075950Z
-DTSTART:20091203T180000Z
-DTEND:20091203T194500Z
-SUMMARY:Werder Bremen 4-1 Nacional
-DESCRIPTION:Lig Ewropa tal-UEFA
-LOCATION:Weserstadion\, Bremen
-END:VEVENT
-BEGIN:VEVENT
-UID:europa-20091216-nacional-austria-wien-dia@sportcal
-DTSTAMP:20261217T075950Z
-DTSTART;VALUE=DATE:20091216
-DTEND;VALUE=DATE:20091217
-SUMMARY:NACIONAL | Lig Ewropa | Ġ6 | 🏟️ | Austria Wien
-DESCRIPTION:Bidu tal-logħba: 21:05 (Europe/Madrid) · Lig Ewropa tal-UEFA\
- nStadjum: Estádio da Madeira\, Funchal
-END:VEVENT
-BEGIN:VEVENT
-UID:europa-20091216-nacional-austria-wien@sportcal
-DTSTAMP:20261217T075950Z
-DTSTART:20091216T200500Z
-DTEND:20091216T215000Z
-SUMMARY:Nacional 5-1 Austria Wien
-DESCRIPTION:Lig Ewropa tal-UEFA
-LOCATION:Estádio da Madeira\, Funchal
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20110216-america-nacional-dia@sportcal
@@ -481,63 +300,6 @@ SUMMARY:NACIONAL | Sudamericana | Second stage | 🏟️ | Universidad de C
  hile 🇨🇱
 DESCRIPTION:Bidu tal-logħba: 00:15 (Europe/Madrid) · Copa Sudamericana\nS
  tadjum: Estadio Gran Parque Central\, Montevideo
-END:VEVENT
-BEGIN:VEVENT
-UID:tacadaliga-20120103-nacional-braga-dia@sportcal
-DTSTAMP:20261217T075950Z
-DTSTART;VALUE=DATE:20120103
-DTEND;VALUE=DATE:20120104
-SUMMARY:NACIONAL | Taça da Liga | Groups - Grupp C | 🏟️ | Braga 🇵
- 🇹
-DESCRIPTION:Bidu tal-logħba: 20:15 (Europe/Madrid) · Taça da Liga\nStadj
- um: Estádio da Madeira\, Madeira\, Portugal
-END:VEVENT
-BEGIN:VEVENT
-UID:tacadaliga-20120103-nacional-braga@sportcal
-DTSTAMP:20261217T075950Z
-DTSTART:20120103T191500Z
-DTEND:20120103T210000Z
-SUMMARY:Nacional 1-2 Braga
-DESCRIPTION:Taça da Liga
-LOCATION:Estádio da Madeira\, Madeira\, Portugal
-END:VEVENT
-BEGIN:VEVENT
-UID:tacadaliga-20120118-nacional-portimonense-dia@sportcal
-DTSTAMP:20261217T075950Z
-DTSTART;VALUE=DATE:20120118
-DTEND;VALUE=DATE:20120119
-SUMMARY:NACIONAL | Taça da Liga | Groups - Grupp C | 🏟️ | Portimonens
- e 🇵🇹
-DESCRIPTION:Bidu tal-logħba: 17:00 (Europe/Madrid) · Taça da Liga\nStadj
- um: Estádio da Madeira\, Madeira\, Portugal
-END:VEVENT
-BEGIN:VEVENT
-UID:tacadaliga-20120118-nacional-portimonense@sportcal
-DTSTAMP:20261217T075950Z
-DTSTART:20120118T160000Z
-DTEND:20120118T174500Z
-SUMMARY:Nacional 0-0 Portimonense
-DESCRIPTION:Taça da Liga
-LOCATION:Estádio da Madeira\, Madeira\, Portugal
-END:VEVENT
-BEGIN:VEVENT
-UID:tacadaliga-20120204-penafiel-nacional-dia@sportcal
-DTSTAMP:20261217T075950Z
-DTSTART;VALUE=DATE:20120204
-DTEND;VALUE=DATE:20120205
-SUMMARY:NACIONAL | Taça da Liga | Groups - Grupp C | ✈️ | Penafiel 
- 🇵🇹
-DESCRIPTION:Bidu tal-logħba: 19:30 (Europe/Madrid) · Taça da Liga\nStadj
- um: Estádio Municipal 25 de Abril\, Penafiel\, Portugal
-END:VEVENT
-BEGIN:VEVENT
-UID:tacadaliga-20120204-penafiel-nacional@sportcal
-DTSTAMP:20261217T075950Z
-DTSTART:20120204T183000Z
-DTEND:20120204T201500Z
-SUMMARY:Penafiel 1-2 Nacional
-DESCRIPTION:Taça da Liga
-LOCATION:Estádio Municipal 25 de Abril\, Penafiel\, Portugal
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20120208-nacional-cruz-azul-dia@sportcal
@@ -830,63 +592,6 @@ DESCRIPTION:Bidu tal-logħba: 01:15 (Europe/Madrid) · Copa Sudamericana\nS
  tadjum: Estadio Centenario\, Montevideo
 END:VEVENT
 BEGIN:VEVENT
-UID:tacadaliga-20121219-nacional-porto-dia@sportcal
-DTSTAMP:20261217T075950Z
-DTSTART;VALUE=DATE:20121219
-DTEND;VALUE=DATE:20121220
-SUMMARY:NACIONAL | Taça da Liga | It-tielet rawnd - Grupp A | 🏟️ | Po
- rto 🇵🇹
-DESCRIPTION:Bidu tal-logħba: 19:00 (Europe/Madrid) · Taça da Liga\nStadj
- um: Estádio da Madeira\, Madeira
-END:VEVENT
-BEGIN:VEVENT
-UID:tacadaliga-20121219-nacional-porto@sportcal
-DTSTAMP:20261217T075950Z
-DTSTART:20121219T180000Z
-DTEND:20121219T194500Z
-SUMMARY:Nacional 0-2 Porto
-DESCRIPTION:Taça da Liga
-LOCATION:Estádio da Madeira\, Madeira
-END:VEVENT
-BEGIN:VEVENT
-UID:tacadaliga-20121230-vitoria-de-setubal-nacional-dia@sportcal
-DTSTAMP:20261217T075950Z
-DTSTART;VALUE=DATE:20121230
-DTEND;VALUE=DATE:20121231
-SUMMARY:NACIONAL | Taça da Liga | It-tielet rawnd - Grupp A | ✈️ | Vit
- ória de Setúbal 🇵🇹
-DESCRIPTION:Bidu tal-logħba: 16:00 (Europe/Madrid) · Taça da Liga\nStadj
- um: Estádio do Bonfim\, Setúbal
-END:VEVENT
-BEGIN:VEVENT
-UID:tacadaliga-20121230-vitoria-de-setubal-nacional@sportcal
-DTSTAMP:20261217T075950Z
-DTSTART:20121230T150000Z
-DTEND:20121230T164500Z
-SUMMARY:Vitória de Setúbal 3-1 Nacional
-DESCRIPTION:Taça da Liga
-LOCATION:Estádio do Bonfim\, Setúbal
-END:VEVENT
-BEGIN:VEVENT
-UID:tacadaliga-20130109-nacional-estoril-dia@sportcal
-DTSTAMP:20261217T075950Z
-DTSTART;VALUE=DATE:20130109
-DTEND;VALUE=DATE:20130110
-SUMMARY:NACIONAL | Taça da Liga | It-tielet rawnd - Grupp A | 🏟️ | Es
- toril 🇵🇹
-DESCRIPTION:Bidu tal-logħba: 18:30 (Europe/Madrid) · Taça da Liga\nStadj
- um: Estádio da Madeira\, Madeira
-END:VEVENT
-BEGIN:VEVENT
-UID:tacadaliga-20130109-nacional-estoril@sportcal
-DTSTAMP:20261217T075950Z
-DTSTART:20130109T173000Z
-DTEND:20130109T191500Z
-SUMMARY:Nacional 1-0 Estoril
-DESCRIPTION:Taça da Liga
-LOCATION:Estádio da Madeira\, Madeira
-END:VEVENT
-BEGIN:VEVENT
 UID:libertadores-20130212-nacional-barcelona-sc-dia@sportcal
 DTSTAMP:20261218T031754Z
 DTSTART;VALUE=DATE:20130212
@@ -1105,63 +810,6 @@ DESCRIPTION:Bidu tal-logħba: 00:30 (Europe/Madrid) · Copa Sudamericana\nS
  tadjum: Estadio Defensores del Chaco\, Asunción
 END:VEVENT
 BEGIN:VEVENT
-UID:tacadaliga-20131230-nacional-benfica-dia@sportcal
-DTSTAMP:20261217T075950Z
-DTSTART;VALUE=DATE:20131230
-DTEND;VALUE=DATE:20131231
-SUMMARY:NACIONAL | Taça da Liga | It-tielet rawnd - Grupp D | 🏟️ | Be
- nfica 🇵🇹
-DESCRIPTION:Bidu tal-logħba: 21:45 (Europe/Madrid) · Taça da Liga\nStadj
- um: Estádio da Madeira\, Funchal\, Madeira
-END:VEVENT
-BEGIN:VEVENT
-UID:tacadaliga-20131230-nacional-benfica@sportcal
-DTSTAMP:20261217T075950Z
-DTSTART:20131230T204500Z
-DTEND:20131230T223000Z
-SUMMARY:Nacional 0-1 Benfica
-DESCRIPTION:Taça da Liga
-LOCATION:Estádio da Madeira\, Funchal\, Madeira
-END:VEVENT
-BEGIN:VEVENT
-UID:tacadaliga-20140115-nacional-gil-vicente-dia@sportcal
-DTSTAMP:20261217T075950Z
-DTSTART;VALUE=DATE:20140115
-DTEND;VALUE=DATE:20140116
-SUMMARY:NACIONAL | Taça da Liga | It-tielet rawnd - Grupp D | 🏟️ | Gi
- l Vicente 🇵🇹
-DESCRIPTION:Bidu tal-logħba: 17:00 (Europe/Madrid) · Taça da Liga\nStadj
- um: Estádio da Madeira\, Funchal\, Madeira
-END:VEVENT
-BEGIN:VEVENT
-UID:tacadaliga-20140115-nacional-gil-vicente@sportcal
-DTSTAMP:20261217T075950Z
-DTSTART:20140115T160000Z
-DTEND:20140115T174500Z
-SUMMARY:Nacional 2-2 Gil Vicente
-DESCRIPTION:Taça da Liga
-LOCATION:Estádio da Madeira\, Funchal\, Madeira
-END:VEVENT
-BEGIN:VEVENT
-UID:tacadaliga-20140126-leixoes-nacional-dia@sportcal
-DTSTAMP:20261217T075950Z
-DTSTART;VALUE=DATE:20140126
-DTEND;VALUE=DATE:20140127
-SUMMARY:NACIONAL | Taça da Liga | It-tielet rawnd - Grupp D | ✈️ | Lei
- xões 🇵🇹
-DESCRIPTION:Bidu tal-logħba: 16:00 (Europe/Madrid) · Taça da Liga\nStadj
- um: Estádio do Mar\, Matosinhos
-END:VEVENT
-BEGIN:VEVENT
-UID:tacadaliga-20140126-leixoes-nacional@sportcal
-DTSTAMP:20261217T075950Z
-DTSTART:20140126T150000Z
-DTEND:20140126T164500Z
-SUMMARY:Leixões 0-2 Nacional
-DESCRIPTION:Taça da Liga
-LOCATION:Estádio do Mar\, Matosinhos
-END:VEVENT
-BEGIN:VEVENT
 UID:libertadores-20140129-oriente-petrolero-nacional@sportcal
 DTSTAMP:20261218T031754Z
 DTSTART:20140128T230000Z
@@ -1288,25 +936,6 @@ DESCRIPTION:Copa Libertadores
 LOCATION:Estadio Atanasio Girardot\, Medellín
 END:VEVENT
 BEGIN:VEVENT
-UID:copadobrasil-20140313-sao-luiz-nacional@sportcal
-DTSTAMP:20261217T075950Z
-DTSTART:20140312T233000Z
-DTEND:20140313T011500Z
-SUMMARY:São Luiz 2-2 Nacional
-DESCRIPTION:Copa do Brasil
-LOCATION:Estádio 19 de Outubro\, Ijuí
-END:VEVENT
-BEGIN:VEVENT
-UID:copadobrasil-20140313-sao-luiz-nacional-dia@sportcal
-DTSTAMP:20261217T075950Z
-DTSTART;VALUE=DATE:20140313
-DTEND;VALUE=DATE:20140314
-SUMMARY:NACIONAL | Copa do Brasil | L-ewwel rawnd | ✈️ | São Luiz 🇧
- 🇷
-DESCRIPTION:Bidu tal-logħba: 00:30 (Europe/Madrid) · Copa do Brasil\nStad
- jum: Estádio 19 de Outubro\, Ijuí
-END:VEVENT
-BEGIN:VEVENT
 UID:libertadores-20140313-nacional-atletico-mineiro-dia@sportcal
 DTSTAMP:20261218T031754Z
 DTSTART;VALUE=DATE:20140313
@@ -1397,16 +1026,6 @@ DESCRIPTION:Copa Libertadores
 LOCATION:Estadio Centenario\, Montevideo
 END:VEVENT
 BEGIN:VEVENT
-UID:copadobrasil-20140410-nacional-sao-luiz-dia@sportcal
-DTSTAMP:20261217T075950Z
-DTSTART;VALUE=DATE:20140410
-DTEND;VALUE=DATE:20140411
-SUMMARY:NACIONAL | Copa do Brasil | L-ewwel rawnd | 🏟️ | São Luiz 
- 🇧🇷
-DESCRIPTION:Bidu tal-logħba: 02:30 (Europe/Madrid) · Copa do Brasil\nStad
- jum: Arena da Amazônia\, Manaus
-END:VEVENT
-BEGIN:VEVENT
 UID:libertadores-20140410-nacional-santa-fe-dia@sportcal
 DTSTAMP:20261218T031754Z
 DTSTART;VALUE=DATE:20140410
@@ -1414,15 +1033,6 @@ DTEND;VALUE=DATE:20140411
 SUMMARY:NACIONAL | Libertadores | Grup 4 | 🏟️ | Santa Fe 🇨🇴
 DESCRIPTION:Bidu tal-logħba: 22:30 (Europe/Madrid) · Copa Libertadores\nS
  tadjum: Estadio Defensores del Chaco\, Asunción
-END:VEVENT
-BEGIN:VEVENT
-UID:copadobrasil-20140410-nacional-sao-luiz@sportcal
-DTSTAMP:20261217T075950Z
-DTSTART:20140410T003000Z
-DTEND:20140410T021500Z
-SUMMARY:Nacional 2-1 São Luiz
-DESCRIPTION:Copa do Brasil
-LOCATION:Arena da Amazônia\, Manaus
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20140410-nacional-santa-fe@sportcal
@@ -1488,25 +1098,6 @@ DTEND:20140430T023000Z
 SUMMARY:Vélez Sarsfield 2-2 Nacional
 DESCRIPTION:Copa Libertadores
 LOCATION:Estadio José Amalfitani\, Buenos Aires
-END:VEVENT
-BEGIN:VEVENT
-UID:copadobrasil-20140501-nacional-corinthians-dia@sportcal
-DTSTAMP:20261217T075950Z
-DTSTART;VALUE=DATE:20140501
-DTEND;VALUE=DATE:20140502
-SUMMARY:NACIONAL | Copa do Brasil | It-tieni rawnd | 🏟️ | Corinthians 
- 🇧🇷
-DESCRIPTION:Bidu tal-logħba: 03:00 (Europe/Madrid) · Copa do Brasil\nStad
- jum: Arena da Amazônia\, Manaus
-END:VEVENT
-BEGIN:VEVENT
-UID:copadobrasil-20140501-nacional-corinthians@sportcal
-DTSTAMP:20261217T075950Z
-DTSTART:20140501T010000Z
-DTEND:20140501T024500Z
-SUMMARY:Nacional 0-3 Corinthians
-DESCRIPTION:Copa do Brasil
-LOCATION:Arena da Amazônia\, Manaus
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20140508-nacional-arsenal@sportcal
@@ -1619,63 +1210,6 @@ DESCRIPTION:Copa Libertadores
 LOCATION:Estadio Pedro Bidegain\, Buenos Aires
 END:VEVENT
 BEGIN:VEVENT
-UID:tacadaliga-20141230-benfica-nacional-dia@sportcal
-DTSTAMP:20261217T075950Z
-DTSTART;VALUE=DATE:20141230
-DTEND;VALUE=DATE:20141231
-SUMMARY:NACIONAL | Taça da Liga | It-tielet rawnd - Grupp A | ✈️ | Ben
- fica 🇵🇹
-DESCRIPTION:Bidu tal-logħba: 22:15 (Europe/Madrid) · Taça da Liga\nStadj
- um: Estádio da Luz\, Lisbon
-END:VEVENT
-BEGIN:VEVENT
-UID:tacadaliga-20141230-benfica-nacional@sportcal
-DTSTAMP:20261217T075950Z
-DTSTART:20141230T211500Z
-DTEND:20141230T230000Z
-SUMMARY:Benfica 1-0 Nacional
-DESCRIPTION:Taça da Liga
-LOCATION:Estádio da Luz\, Lisbon
-END:VEVENT
-BEGIN:VEVENT
-UID:tacadaliga-20150114-nacional-moreirense-dia@sportcal
-DTSTAMP:20261217T075950Z
-DTSTART;VALUE=DATE:20150114
-DTEND;VALUE=DATE:20150115
-SUMMARY:NACIONAL | Taça da Liga | It-tielet rawnd - Grupp A | 🏟️ | Mo
- reirense 🇵🇹
-DESCRIPTION:Bidu tal-logħba: 17:00 (Europe/Madrid) · Taça da Liga\nStadj
- um: Estádio da Madeira\, Funchal
-END:VEVENT
-BEGIN:VEVENT
-UID:tacadaliga-20150114-nacional-moreirense@sportcal
-DTSTAMP:20261217T075950Z
-DTSTART:20150114T160000Z
-DTEND:20150114T174500Z
-SUMMARY:Nacional 1-1 Moreirense
-DESCRIPTION:Taça da Liga
-LOCATION:Estádio da Madeira\, Funchal
-END:VEVENT
-BEGIN:VEVENT
-UID:tacadaliga-20150121-arouca-nacional-dia@sportcal
-DTSTAMP:20261217T075950Z
-DTSTART;VALUE=DATE:20150121
-DTEND;VALUE=DATE:20150122
-SUMMARY:NACIONAL | Taça da Liga | It-tielet rawnd - Grupp A | ✈️ | Aro
- uca 🇵🇹
-DESCRIPTION:Bidu tal-logħba: 17:00 (Europe/Madrid) · Taça da Liga\nStadj
- um: Estádio Municipal de Arouca\, Arouca
-END:VEVENT
-BEGIN:VEVENT
-UID:tacadaliga-20150121-arouca-nacional@sportcal
-DTSTAMP:20261217T075950Z
-DTSTART:20150121T160000Z
-DTEND:20150121T174500Z
-SUMMARY:Arouca 1-0 Nacional
-DESCRIPTION:Taça da Liga
-LOCATION:Estádio Municipal de Arouca\, Arouca
-END:VEVENT
-BEGIN:VEVENT
 UID:libertadores-20150205-palestino-nacional-dia@sportcal
 DTSTAMP:20261218T031754Z
 DTSTART;VALUE=DATE:20150205
@@ -1710,43 +1244,6 @@ DTEND:20150213T000000Z
 SUMMARY:Nacional 2-1 Palestino
 DESCRIPTION:Copa Libertadores
 LOCATION:Estadio Gran Parque Central\, Montevideo
-END:VEVENT
-BEGIN:VEVENT
-UID:copadobrasil-20150403-nacional-bahia-dia@sportcal
-DTSTAMP:20261217T075950Z
-DTSTART;VALUE=DATE:20150403
-DTEND;VALUE=DATE:20150404
-SUMMARY:NACIONAL | Copa do Brasil | L-ewwel rawnd | 🏟️ | Bahia 🇧
- 🇷
-DESCRIPTION:Bidu tal-logħba: 02:50 (Europe/Madrid) · Copa do Brasil\nStad
- jum: Arena da Amazônia\, Manaus
-END:VEVENT
-BEGIN:VEVENT
-UID:copadobrasil-20150403-nacional-bahia@sportcal
-DTSTAMP:20261217T075950Z
-DTSTART:20150403T005000Z
-DTEND:20150403T023500Z
-SUMMARY:Nacional 0-0 Bahia
-DESCRIPTION:Copa do Brasil
-LOCATION:Arena da Amazônia\, Manaus
-END:VEVENT
-BEGIN:VEVENT
-UID:copadobrasil-20150417-bahia-nacional@sportcal
-DTSTAMP:20261217T075950Z
-DTSTART:20150416T223000Z
-DTEND:20150417T001500Z
-SUMMARY:Bahia 3-2 Nacional
-DESCRIPTION:Copa do Brasil
-LOCATION:Estádio Fonte Nova\, Salvador
-END:VEVENT
-BEGIN:VEVENT
-UID:copadobrasil-20150417-bahia-nacional-dia@sportcal
-DTSTAMP:20261217T075950Z
-DTSTART;VALUE=DATE:20150417
-DTEND;VALUE=DATE:20150418
-SUMMARY:NACIONAL | Copa do Brasil | L-ewwel rawnd | ✈️ | Bahia 🇧🇷
-DESCRIPTION:Bidu tal-logħba: 00:30 (Europe/Madrid) · Copa do Brasil\nStad
- jum: Estádio Fonte Nova\, Salvador
 END:VEVENT
 BEGIN:VEVENT
 UID:sudamericana-20150812-oriente-petrolero-nacional-dia@sportcal
@@ -1898,84 +1395,6 @@ DESCRIPTION:Copa Sudamericana
 LOCATION:Estadio El Campín\, Bogotá
 END:VEVENT
 BEGIN:VEVENT
-UID:tacadaliga-20151010-tondela-nacional-dia@sportcal
-DTSTAMP:20261217T075950Z
-DTSTART;VALUE=DATE:20151010
-DTEND;VALUE=DATE:20151011
-SUMMARY:NACIONAL | Taça da Liga | It-tieni rawnd | ✈️ | Tondela 🇵
- 🇹
-DESCRIPTION:Bidu tal-logħba: 17:00 (Europe/Madrid) · Taça da Liga\nStadj
- um: Estádio João Cardoso\, Tondela
-END:VEVENT
-BEGIN:VEVENT
-UID:tacadaliga-20151010-tondela-nacional@sportcal
-DTSTAMP:20261217T075950Z
-DTSTART:20151010T150000Z
-DTEND:20151010T164500Z
-SUMMARY:Tondela 0-0 Nacional
-DESCRIPTION:Taça da Liga\nNacional won 7–6 on penalties.
-LOCATION:Estádio João Cardoso\, Tondela
-END:VEVENT
-BEGIN:VEVENT
-UID:tacadaliga-20151229-benfica-nacional-dia@sportcal
-DTSTAMP:20261217T075950Z
-DTSTART;VALUE=DATE:20151229
-DTEND;VALUE=DATE:20151230
-SUMMARY:NACIONAL | Taça da Liga | It-tielet rawnd - Grupp B | ✈️ | Ben
- fica 🇵🇹
-DESCRIPTION:Bidu tal-logħba: 20:45 (Europe/Madrid) · Taça da Liga\nStadj
- um: Estádio da Luz\, Lisbon
-END:VEVENT
-BEGIN:VEVENT
-UID:tacadaliga-20151229-benfica-nacional@sportcal
-DTSTAMP:20261217T075950Z
-DTSTART:20151229T194500Z
-DTEND:20151229T213000Z
-SUMMARY:Benfica 1-0 Nacional
-DESCRIPTION:Taça da Liga
-LOCATION:Estádio da Luz\, Lisbon
-END:VEVENT
-BEGIN:VEVENT
-UID:tacadaliga-20160120-moreirense-nacional-dia@sportcal
-DTSTAMP:20261217T075950Z
-DTSTART;VALUE=DATE:20160120
-DTEND;VALUE=DATE:20160121
-SUMMARY:NACIONAL | Taça da Liga | It-tielet rawnd - Grupp B | ✈️ | Mor
- eirense 🇵🇹
-DESCRIPTION:Bidu tal-logħba: 16:00 (Europe/Madrid) · Taça da Liga\nStadj
- um: Parque de Jogos Comendador Joaquim de Almeida Freitas\, Moreira de Có
- negos
-END:VEVENT
-BEGIN:VEVENT
-UID:tacadaliga-20160120-moreirense-nacional@sportcal
-DTSTAMP:20261217T075950Z
-DTSTART:20160120T150000Z
-DTEND:20160120T164500Z
-SUMMARY:Moreirense 0-0 Nacional
-DESCRIPTION:Taça da Liga
-LOCATION:Parque de Jogos Comendador Joaquim de Almeida Freitas\, Moreira de
-  Cónegos
-END:VEVENT
-BEGIN:VEVENT
-UID:tacadaliga-20160126-nacional-oriental-dia@sportcal
-DTSTAMP:20261217T075950Z
-DTSTART;VALUE=DATE:20160126
-DTEND;VALUE=DATE:20160127
-SUMMARY:NACIONAL | Taça da Liga | It-tielet rawnd - Grupp B | 🏟️ | Or
- iental 🇵🇹
-DESCRIPTION:Bidu tal-logħba: 17:00 (Europe/Madrid) · Taça da Liga\nStadj
- um: Estádio da Madeira\, Funchal\, Madeira
-END:VEVENT
-BEGIN:VEVENT
-UID:tacadaliga-20160126-nacional-oriental@sportcal
-DTSTAMP:20261217T075950Z
-DTSTART:20160126T160000Z
-DTEND:20160126T174500Z
-SUMMARY:Nacional 1-0 Oriental
-DESCRIPTION:Taça da Liga
-LOCATION:Estádio da Madeira\, Funchal\, Madeira
-END:VEVENT
-BEGIN:VEVENT
 UID:libertadores-20160225-rosario-central-nacional-dia@sportcal
 DTSTAMP:20261218T031754Z
 DTSTART;VALUE=DATE:20160225
@@ -2084,42 +1503,6 @@ DESCRIPTION:Copa Libertadores
 LOCATION:Gran Parque Central\, Montevideo
 END:VEVENT
 BEGIN:VEVENT
-UID:copadobrasil-20160420-dom-bosco-nacional-dia@sportcal
-DTSTAMP:20261217T075950Z
-DTSTART;VALUE=DATE:20160420
-DTEND;VALUE=DATE:20160421
-SUMMARY:NACIONAL | Copa do Brasil | L-ewwel rawnd | ✈️ | Dom Bosco 🇧
- 🇷
-DESCRIPTION:Copa do Brasil\nStadjum: Arena Pantanal\, Cuiabá
-END:VEVENT
-BEGIN:VEVENT
-UID:copadobrasil-20160420-dom-bosco-nacional@sportcal
-DTSTAMP:20261217T075950Z
-DTSTART;VALUE=DATE:20160420
-DTEND;VALUE=DATE:20160421
-SUMMARY:Dom Bosco 2-0 Nacional
-DESCRIPTION:Copa do Brasil
-LOCATION:Arena Pantanal\, Cuiabá
-END:VEVENT
-BEGIN:VEVENT
-UID:copadobrasil-20160427-nacional-dom-bosco-dia@sportcal
-DTSTAMP:20261217T075950Z
-DTSTART;VALUE=DATE:20160427
-DTEND;VALUE=DATE:20160428
-SUMMARY:NACIONAL | Copa do Brasil | L-ewwel rawnd | 🏟️ | Dom Bosco 
- 🇧🇷
-DESCRIPTION:Copa do Brasil\nStadjum: Arena da Amazônia\, Manaus
-END:VEVENT
-BEGIN:VEVENT
-UID:copadobrasil-20160427-nacional-dom-bosco@sportcal
-DTSTAMP:20261217T075950Z
-DTSTART;VALUE=DATE:20160427
-DTEND;VALUE=DATE:20160428
-SUMMARY:Nacional 1-1 Dom Bosco
-DESCRIPTION:Copa do Brasil
-LOCATION:Arena da Amazônia\, Manaus
-END:VEVENT
-BEGIN:VEVENT
 UID:libertadores-20160428-nacional-corinthians-dia@sportcal
 DTSTAMP:20261218T031754Z
 DTSTART;VALUE=DATE:20160428
@@ -2193,25 +1576,6 @@ DTEND;VALUE=DATE:20160521
 SUMMARY:NACIONAL | Libertadores | Kwarti tal-finali | ✈️ | Boca Juniors
 DESCRIPTION:Bidu tal-logħba: 01:15 (Europe/Madrid) · Copa Libertadores\nS
  tadjum: Estadio Alberto J. Armando\, Buenos Aires
-END:VEVENT
-BEGIN:VEVENT
-UID:tacadaliga-20161025-pacos-de-ferreira-nacional-dia@sportcal
-DTSTAMP:20261217T075950Z
-DTSTART;VALUE=DATE:20161025
-DTEND;VALUE=DATE:20161026
-SUMMARY:NACIONAL | Taça da Liga | It-tieni rawnd | ✈️ | Paços de Ferr
- eira 🇵🇹
-DESCRIPTION:Bidu tal-logħba: 16:30 (Europe/Madrid) · Taça da Liga\nStadj
- um: Estádio Capital do Móvel\, Paços de Ferreira
-END:VEVENT
-BEGIN:VEVENT
-UID:tacadaliga-20161025-pacos-de-ferreira-nacional@sportcal
-DTSTAMP:20261217T075950Z
-DTSTART:20161025T143000Z
-DTEND:20161025T161500Z
-SUMMARY:Paços de Ferreira 4-0 Nacional
-DESCRIPTION:Taça da Liga
-LOCATION:Estádio Capital do Móvel\, Paços de Ferreira
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20170310-lanus-nacional-dia@sportcal
@@ -2396,25 +1760,6 @@ DESCRIPTION:Copa Sudamericana
 LOCATION:Estadio Defensores del Chaco\, Asunción
 END:VEVENT
 BEGIN:VEVENT
-UID:tacadaliga-20170723-cova-da-piedade-nacional-dia@sportcal
-DTSTAMP:20261217T075950Z
-DTSTART;VALUE=DATE:20170723
-DTEND;VALUE=DATE:20170724
-SUMMARY:NACIONAL | Taça da Liga | L-ewwel rawnd | ✈️ | Cova da Piedade
-  🇵🇹
-DESCRIPTION:Bidu tal-logħba: 17:00 (Europe/Madrid) · Taça da Liga\nStadj
- um: Estádio Municipal José Martins Vieira\, Cova da Piedade
-END:VEVENT
-BEGIN:VEVENT
-UID:tacadaliga-20170723-cova-da-piedade-nacional@sportcal
-DTSTAMP:20261217T075950Z
-DTSTART:20170723T150000Z
-DTEND:20170723T164500Z
-SUMMARY:Cova da Piedade 3-2 Nacional
-DESCRIPTION:Taça da Liga
-LOCATION:Estádio Municipal José Martins Vieira\, Cova da Piedade
-END:VEVENT
-BEGIN:VEVENT
 UID:sudamericana-20170803-olimpia-nacional-dia@sportcal
 DTSTAMP:20261218T031804Z
 DTSTART;VALUE=DATE:20170803
@@ -2541,25 +1886,6 @@ DTEND;VALUE=DATE:20180202
 SUMMARY:NACIONAL | Libertadores | Second stage | ✈️ | Chapecoense
 DESCRIPTION:Bidu tal-logħba: 00:45 (Europe/Madrid) · Copa Libertadores\nS
  tadjum: Arena Condá\, Chapecó
-END:VEVENT
-BEGIN:VEVENT
-UID:copadobrasil-20180206-nacional-ponte-preta-dia@sportcal
-DTSTAMP:20261217T075950Z
-DTSTART;VALUE=DATE:20180206
-DTEND;VALUE=DATE:20180207
-SUMMARY:NACIONAL | Copa do Brasil | First Stage | 🏟️ | Ponte Preta 
- 🇧🇷
-DESCRIPTION:Bidu tal-logħba: 23:15 (Europe/Madrid) · Copa do Brasil\nStad
- jum: Arena da Amazônia\, Manaus
-END:VEVENT
-BEGIN:VEVENT
-UID:copadobrasil-20180206-nacional-ponte-preta@sportcal
-DTSTAMP:20261217T075950Z
-DTSTART:20180206T221500Z
-DTEND:20180207T000000Z
-SUMMARY:Nacional 0-0 Ponte Preta
-DESCRIPTION:Copa do Brasil
-LOCATION:Arena da Amazônia\, Manaus
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20180208-nacional-chapecoense@sportcal
@@ -2778,25 +2104,6 @@ DESCRIPTION:Copa Sudamericana
 LOCATION:Estadio Defensores del Chaco\, Asunción
 END:VEVENT
 BEGIN:VEVENT
-UID:tacadaliga-20180729-nacional-boavista-dia@sportcal
-DTSTAMP:20261217T075950Z
-DTSTART;VALUE=DATE:20180729
-DTEND;VALUE=DATE:20180730
-SUMMARY:NACIONAL | Taça da Liga | It-tieni rawnd | 🏟️ | Boavista 🇵
- 🇹
-DESCRIPTION:Bidu tal-logħba: 20:45 (Europe/Madrid) · Taça da Liga\nStadj
- um: Estádio da Madeira\, Funchal
-END:VEVENT
-BEGIN:VEVENT
-UID:tacadaliga-20180729-nacional-boavista@sportcal
-DTSTAMP:20261217T075950Z
-DTSTART:20180729T184500Z
-DTEND:20180729T203000Z
-SUMMARY:Nacional 2-1 Boavista
-DESCRIPTION:Taça da Liga
-LOCATION:Estádio da Madeira\, Funchal
-END:VEVENT
-BEGIN:VEVENT
 UID:sudamericana-20180802-nacional-botafogo@sportcal
 DTSTAMP:20261218T031804Z
 DTSTART:20180801T223000Z
@@ -2869,25 +2176,6 @@ DESCRIPTION:Bidu tal-logħba: 00:30 (Europe/Madrid) · Copa Sudamericana\nS
  tadjum: Estadio Pedro Bidegain\, Buenos Aires
 END:VEVENT
 BEGIN:VEVENT
-UID:tacadaliga-20180916-nacional-vitoria-de-setubal-dia@sportcal
-DTSTAMP:20261217T075950Z
-DTSTART;VALUE=DATE:20180916
-DTEND;VALUE=DATE:20180917
-SUMMARY:NACIONAL | Taça da Liga | It-tielet rawnd - Grupp B | 🏟️ | Vi
- tória de Setúbal 🇵🇹
-DESCRIPTION:Bidu tal-logħba: 16:00 (Europe/Madrid) · Taça da Liga\nStadj
- um: Estádio da Madeira\, Funchal
-END:VEVENT
-BEGIN:VEVENT
-UID:tacadaliga-20180916-nacional-vitoria-de-setubal@sportcal
-DTSTAMP:20261217T075950Z
-DTSTART:20180916T140000Z
-DTEND:20180916T154500Z
-SUMMARY:Nacional 3-3 Vitória de Setúbal
-DESCRIPTION:Taça da Liga
-LOCATION:Estádio da Madeira\, Funchal
-END:VEVENT
-BEGIN:VEVENT
 UID:sudamericana-20180926-nacional-san-lorenzo-dia@sportcal
 DTSTAMP:20261218T031804Z
 DTSTART;VALUE=DATE:20180926
@@ -2924,25 +2212,6 @@ DESCRIPTION:Bidu tal-logħba: 00:30 (Europe/Madrid) · Copa Sudamericana\nS
  tadjum: Estádio Olímpico Nilton Santos\, Rio de Janeiro
 END:VEVENT
 BEGIN:VEVENT
-UID:tacadaliga-20181030-braga-nacional-dia@sportcal
-DTSTAMP:20261217T075950Z
-DTSTART;VALUE=DATE:20181030
-DTEND;VALUE=DATE:20181031
-SUMMARY:NACIONAL | Taça da Liga | It-tielet rawnd - Grupp B | ✈️ | Bra
- ga 🇵🇹
-DESCRIPTION:Bidu tal-logħba: 21:15 (Europe/Madrid) · Taça da Liga\nStadj
- um: Estádio Municipal de Braga\, Braga
-END:VEVENT
-BEGIN:VEVENT
-UID:tacadaliga-20181030-braga-nacional@sportcal
-DTSTAMP:20261217T075950Z
-DTSTART:20181030T201500Z
-DTEND:20181030T220000Z
-SUMMARY:Braga 5-0 Nacional
-DESCRIPTION:Taça da Liga
-LOCATION:Estádio Municipal de Braga\, Braga
-END:VEVENT
-BEGIN:VEVENT
 UID:sudamericana-20181031-nacional-fluminense-dia@sportcal
 DTSTAMP:20261218T031804Z
 DTSTART;VALUE=DATE:20181031
@@ -2959,25 +2228,6 @@ DTEND:20181101T001500Z
 SUMMARY:Nacional 0-1 Fluminense
 DESCRIPTION:Copa Sudamericana
 LOCATION:Estadio Gran Parque Central\, Montevideo
-END:VEVENT
-BEGIN:VEVENT
-UID:tacadaliga-20181228-tondela-nacional-dia@sportcal
-DTSTAMP:20261217T075950Z
-DTSTART;VALUE=DATE:20181228
-DTEND;VALUE=DATE:20181229
-SUMMARY:NACIONAL | Taça da Liga | It-tielet rawnd - Grupp B | ✈️ | Ton
- dela 🇵🇹
-DESCRIPTION:Bidu tal-logħba: 20:00 (Europe/Madrid) · Taça da Liga\nStadj
- um: Estádio João Cardoso\, Tondela
-END:VEVENT
-BEGIN:VEVENT
-UID:tacadaliga-20181228-tondela-nacional@sportcal
-DTSTAMP:20261217T075950Z
-DTSTART:20181228T190000Z
-DTEND:20181228T204500Z
-SUMMARY:Tondela 2-1 Nacional
-DESCRIPTION:Taça da Liga
-LOCATION:Estádio João Cardoso\, Tondela
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20190123-delfin-nacional@sportcal
@@ -3160,25 +2410,6 @@ SUMMARY:NACIONAL | Libertadores | Ottavi tal-finali | ✈️ | Internaciona
  l
 DESCRIPTION:Bidu tal-logħba: 00:15 (Europe/Madrid) · Copa Libertadores\nS
  tadjum: Estádio Beira-Rio\, Porto Alegre
-END:VEVENT
-BEGIN:VEVENT
-UID:tacadaliga-20190803-nacional-chaves-dia@sportcal
-DTSTAMP:20261217T075950Z
-DTSTART;VALUE=DATE:20190803
-DTEND;VALUE=DATE:20190804
-SUMMARY:NACIONAL | Taça da Liga | It-tieni rawnd | 🏟️ | Chaves 🇵
- 🇹
-DESCRIPTION:Bidu tal-logħba: 17:00 (Europe/Madrid) · Taça da Liga\nStadj
- um: Estádio da Madeira\, Funchal
-END:VEVENT
-BEGIN:VEVENT
-UID:tacadaliga-20190803-nacional-chaves@sportcal
-DTSTAMP:20261217T075950Z
-DTSTART:20190803T150000Z
-DTEND:20190803T164500Z
-SUMMARY:Nacional 2-2 Chaves
-DESCRIPTION:Taça da Liga\nChaves won 4–3 on penalties.
-LOCATION:Estádio da Madeira\, Funchal
 END:VEVENT
 BEGIN:VEVENT
 UID:sudamericana-20200213-bahia-nacional-dia@sportcal
@@ -3580,25 +2811,6 @@ DESCRIPTION:Copa Sudamericana
 LOCATION:Estadio Campeón del Siglo\, Montevideo
 END:VEVENT
 BEGIN:VEVENT
-UID:tacadaliga-20210725-nacional-estoril-dia@sportcal
-DTSTAMP:20261217T075950Z
-DTSTART;VALUE=DATE:20210725
-DTEND;VALUE=DATE:20210726
-SUMMARY:NACIONAL | Taça da Liga | L-ewwel rawnd | 🏟️ | Estoril 🇵
- 🇹
-DESCRIPTION:Bidu tal-logħba: 19:00 (Europe/Madrid) · Taça da Liga\nStadj
- um: Estádio da Madeira\, Funchal
-END:VEVENT
-BEGIN:VEVENT
-UID:tacadaliga-20210725-nacional-estoril@sportcal
-DTSTAMP:20261217T075950Z
-DTSTART:20210725T170000Z
-DTEND:20210725T184500Z
-SUMMARY:Nacional 1-2 Estoril
-DESCRIPTION:Taça da Liga
-LOCATION:Estádio da Madeira\, Funchal
-END:VEVENT
-BEGIN:VEVENT
 UID:sudamericana-20220310-nacional-guairena-dia@sportcal
 DTSTAMP:20261218T031804Z
 DTSTART;VALUE=DATE:20220310
@@ -3817,63 +3029,6 @@ DESCRIPTION:Bidu tal-logħba: 00:15 (Europe/Madrid) · Copa Sudamericana\nS
  tadjum: Estádio Serra Dourada\, Goiânia
 END:VEVENT
 BEGIN:VEVENT
-UID:tacadaliga-20221119-nacional-portimonense-dia@sportcal
-DTSTAMP:20261217T075950Z
-DTSTART;VALUE=DATE:20221119
-DTEND;VALUE=DATE:20221120
-SUMMARY:NACIONAL | Taça da Liga | Fażi tal-gruppi - Grupp E | 🏟️ | P
- ortimonense 🇵🇹
-DESCRIPTION:Bidu tal-logħba: 16:30 (Europe/Madrid) · Taça da Liga\nStadj
- um: Estádio da Madeira\, Funchal
-END:VEVENT
-BEGIN:VEVENT
-UID:tacadaliga-20221119-nacional-portimonense@sportcal
-DTSTAMP:20261217T075950Z
-DTSTART:20221119T153000Z
-DTEND:20221119T171500Z
-SUMMARY:Nacional 2-0 Portimonense
-DESCRIPTION:Taça da Liga
-LOCATION:Estádio da Madeira\, Funchal
-END:VEVENT
-BEGIN:VEVENT
-UID:tacadaliga-20221127-gil-vicente-nacional-dia@sportcal
-DTSTAMP:20261217T075950Z
-DTSTART;VALUE=DATE:20221127
-DTEND;VALUE=DATE:20221128
-SUMMARY:NACIONAL | Taça da Liga | Fażi tal-gruppi - Grupp E | ✈️ | Gi
- l Vicente 🇵🇹
-DESCRIPTION:Bidu tal-logħba: 16:00 (Europe/Madrid) · Taça da Liga\nStadj
- um: Estádio Cidade de Barcelos\, Barcelos
-END:VEVENT
-BEGIN:VEVENT
-UID:tacadaliga-20221127-gil-vicente-nacional@sportcal
-DTSTAMP:20261217T075950Z
-DTSTART:20221127T150000Z
-DTEND:20221127T164500Z
-SUMMARY:Gil Vicente 2-0 Nacional
-DESCRIPTION:Taça da Liga
-LOCATION:Estádio Cidade de Barcelos\, Barcelos
-END:VEVENT
-BEGIN:VEVENT
-UID:tacadaliga-20221214-sporting-de-covilha-nacional-dia@sportcal
-DTSTAMP:20261217T075950Z
-DTSTART;VALUE=DATE:20221214
-DTEND;VALUE=DATE:20221215
-SUMMARY:NACIONAL | Taça da Liga | Fażi tal-gruppi - Grupp E | ✈️ | Sp
- orting de Covilhã 🇵🇹
-DESCRIPTION:Bidu tal-logħba: 21:45 (Europe/Madrid) · Taça da Liga\nStadj
- um: Estádio Municipal José dos Santos Pinto\, Covilhã
-END:VEVENT
-BEGIN:VEVENT
-UID:tacadaliga-20221214-sporting-de-covilha-nacional@sportcal
-DTSTAMP:20261217T075950Z
-DTSTART:20221214T204500Z
-DTEND:20221214T223000Z
-SUMMARY:Sporting de Covilhã 1-2 Nacional
-DESCRIPTION:Taça da Liga
-LOCATION:Estádio Municipal José dos Santos Pinto\, Covilhã
-END:VEVENT
-BEGIN:VEVENT
 UID:libertadores-20230208-sport-huancayo-nacional-dia@sportcal
 DTSTAMP:20261218T031754Z
 DTSTART;VALUE=DATE:20230208
@@ -4056,44 +3211,6 @@ DESCRIPTION:Bidu tal-logħba: 00:00 (Europe/Madrid) · Copa Libertadores\nS
  tadjum: Estadio Gran Parque Central\, Montevideo
 END:VEVENT
 BEGIN:VEVENT
-UID:tacadaliga-20230722-nacional-penafiel-dia@sportcal
-DTSTAMP:20261217T075950Z
-DTSTART;VALUE=DATE:20230722
-DTEND;VALUE=DATE:20230723
-SUMMARY:NACIONAL | Taça da Liga | L-ewwel rawnd | 🏟️ | Penafiel 🇵
- 🇹
-DESCRIPTION:Bidu tal-logħba: 16:30 (Europe/Madrid) · Taça da Liga\nStadj
- um: Estádio da Madeira\, Funchal
-END:VEVENT
-BEGIN:VEVENT
-UID:tacadaliga-20230722-nacional-penafiel@sportcal
-DTSTAMP:20261217T075950Z
-DTSTART:20230722T143000Z
-DTEND:20230722T161500Z
-SUMMARY:Nacional 0-0 Penafiel
-DESCRIPTION:Taça da Liga\nNacional won 5–3 on penalties.
-LOCATION:Estádio da Madeira\, Funchal
-END:VEVENT
-BEGIN:VEVENT
-UID:tacadaliga-20230730-uniao-de-leiria-nacional-dia@sportcal
-DTSTAMP:20261217T075950Z
-DTSTART;VALUE=DATE:20230730
-DTEND;VALUE=DATE:20230731
-SUMMARY:NACIONAL | Taça da Liga | It-tieni rawnd | ✈️ | União de Leir
- ia 🇵🇹
-DESCRIPTION:Bidu tal-logħba: 12:00 (Europe/Madrid) · Taça da Liga\nStadj
- um: Estádio Municipal de Leiria\, Leiria
-END:VEVENT
-BEGIN:VEVENT
-UID:tacadaliga-20230730-uniao-de-leiria-nacional@sportcal
-DTSTAMP:20261217T075950Z
-DTSTART:20230730T100000Z
-DTEND:20230730T114500Z
-SUMMARY:União de Leiria 3-3 Nacional
-DESCRIPTION:Taça da Liga\nNacional won 5–4 on penalties.
-LOCATION:Estádio Municipal de Leiria\, Leiria
-END:VEVENT
-BEGIN:VEVENT
 UID:libertadores-20230803-nacional-boca-juniors-dia@sportcal
 DTSTAMP:20261218T031754Z
 DTSTART;VALUE=DATE:20230803
@@ -4129,44 +3246,6 @@ DTEND:20230810T014500Z
 SUMMARY:Boca Juniors 2-2 Nacional
 DESCRIPTION:Copa Libertadores\nBoca Juniors won 4–2 on penalties.
 LOCATION:Estadio Alberto J. Armando\, Buenos Aires
-END:VEVENT
-BEGIN:VEVENT
-UID:tacadaliga-20230928-casa-pia-nacional-dia@sportcal
-DTSTAMP:20261217T075950Z
-DTSTART;VALUE=DATE:20230928
-DTEND;VALUE=DATE:20230929
-SUMMARY:NACIONAL | Taça da Liga | It-tielet rawnd - Grupp A | ✈️ | Cas
- a Pia 🇵🇹
-DESCRIPTION:Bidu tal-logħba: 21:15 (Europe/Madrid) · Taça da Liga\nStadj
- um: Estádio Pina Manique\, Lisbon
-END:VEVENT
-BEGIN:VEVENT
-UID:tacadaliga-20230928-casa-pia-nacional@sportcal
-DTSTAMP:20261217T075950Z
-DTSTART:20230928T191500Z
-DTEND:20230928T210000Z
-SUMMARY:Casa Pia 2-1 Nacional
-DESCRIPTION:Taça da Liga
-LOCATION:Estádio Pina Manique\, Lisbon
-END:VEVENT
-BEGIN:VEVENT
-UID:tacadaliga-20231222-nacional-braga-dia@sportcal
-DTSTAMP:20261217T075950Z
-DTSTART;VALUE=DATE:20231222
-DTEND;VALUE=DATE:20231223
-SUMMARY:NACIONAL | Taça da Liga | It-tielet rawnd - Grupp A | 🏟️ | Br
- aga 🇵🇹
-DESCRIPTION:Bidu tal-logħba: 21:15 (Europe/Madrid) · Taça da Liga\nStadj
- um: Estádio da Madeira\, Funchal
-END:VEVENT
-BEGIN:VEVENT
-UID:tacadaliga-20231222-nacional-braga@sportcal
-DTSTAMP:20261217T075950Z
-DTSTART:20231222T201500Z
-DTEND:20231222T220000Z
-SUMMARY:Nacional 1-3 Braga
-DESCRIPTION:Taça da Liga
-LOCATION:Estádio da Madeira\, Funchal
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20240209-aucas-nacional-dia@sportcal
@@ -4603,25 +3682,6 @@ DTEND;VALUE=DATE:20240824
 SUMMARY:NACIONAL | Libertadores | Ottavi tal-finali | ✈️ | São Paulo
 DESCRIPTION:Bidu tal-logħba: 00:00 (Europe/Madrid) · Copa Libertadores\nS
  tadjum: Estádio do Morumbi\, São Paulo
-END:VEVENT
-BEGIN:VEVENT
-UID:tacadaliga-20241029-sporting-cp-nacional-dia@sportcal
-DTSTAMP:20261217T075950Z
-DTSTART;VALUE=DATE:20241029
-DTEND;VALUE=DATE:20241030
-SUMMARY:NACIONAL | Taça da Liga | Kwarti tal-finali | ✈️ | Sporting CP
-  🇵🇹
-DESCRIPTION:Bidu tal-logħba: 21:15 (Europe/Madrid) · Taça da Liga\nStadj
- um: Estádio de Alvalade\, Lisbon
-END:VEVENT
-BEGIN:VEVENT
-UID:tacadaliga-20241029-sporting-cp-nacional@sportcal
-DTSTAMP:20261217T075950Z
-DTSTART:20241029T201500Z
-DTEND:20241029T220000Z
-SUMMARY:Sporting CP 3-1 Nacional
-DESCRIPTION:Taça da Liga
-LOCATION:Estádio de Alvalade\, Lisbon
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20250206-nacional-alianza-lima-dia@sportcal
