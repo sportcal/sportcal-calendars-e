@@ -4,11 +4,489 @@ PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Cruz Azul · Totes les competicions
-X-WR-CALDESC:Totes les competicions: Club World Cup\, Intercontinental Cup.
-X-SPORTCAL-COMBINED:clubworldcup,intercontinental
+X-WR-CALDESC:Totes les competicions: Club World Cup\, Champions Cup\, Inter
+ continental Cup\, Leagues Cup.
+X-SPORTCAL-COMBINED:clubworldcup,concacafcc,intercontinental,leaguescup
+BEGIN:VEVENT
+UID:concacafcc-20100728-san-francisco-cruz-azul-dia@sportcal
+DTSTAMP:20261218T015731Z
+DTSTART;VALUE=DATE:20100728
+DTEND;VALUE=DATE:20100729
+SUMMARY:CRUZ AZUL | Champions Cup | Ronda prèvia – Anada | ✈️ | San 
+ Francisco
+DESCRIPTION:Пачатак: 05:00 (Europe/Madrid) · CONCACAF Champions Cup
+ \nСтадыён: Estadio Agustín Sánchez\, La Chorrera
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafcc-20100728-san-francisco-cruz-azul@sportcal
+DTSTAMP:20261218T015731Z
+DTSTART:20100728T030000Z
+DTEND:20100728T044500Z
+SUMMARY:San Francisco 2-3 Cruz Azul
+DESCRIPTION:CONCACAF Champions Cup
+LOCATION:Estadio Agustín Sánchez\, La Chorrera
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafcc-20100804-cruz-azul-san-francisco-dia@sportcal
+DTSTAMP:20261218T015731Z
+DTSTART;VALUE=DATE:20100804
+DTEND;VALUE=DATE:20100805
+SUMMARY:CRUZ AZUL | Champions Cup | Ronda prèvia – Tornada | 🏟️ | S
+ an Francisco
+DESCRIPTION:Пачатак: 03:00 (Europe/Madrid) · CONCACAF Champions Cup
+ \nСтадыён: Estadio Azul\, Mexico DF
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafcc-20100804-cruz-azul-san-francisco@sportcal
+DTSTAMP:20261218T015731Z
+DTSTART:20100804T010000Z
+DTEND:20100804T024500Z
+SUMMARY:Cruz Azul 6-0 San Francisco
+DESCRIPTION:CONCACAF Champions Cup
+LOCATION:Estadio Azul\, Mexico DF
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafcc-20100818-toronto-fc-cruz-azul-dia@sportcal
+DTSTAMP:20261218T015731Z
+DTSTART;VALUE=DATE:20100818
+DTEND;VALUE=DATE:20100819
+SUMMARY:CRUZ AZUL | Champions Cup | Група A | ✈️ | Toronto FC
+DESCRIPTION:Пачатак: 02:00 (Europe/Madrid) · CONCACAF Champions Cup
+ \nСтадыён: BMO Field\, Toronto
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafcc-20100818-toronto-fc-cruz-azul@sportcal
+DTSTAMP:20261218T015731Z
+DTSTART:20100818T000000Z
+DTEND:20100818T014500Z
+SUMMARY:Toronto FC 2-1 Cruz Azul
+DESCRIPTION:CONCACAF Champions Cup
+LOCATION:BMO Field\, Toronto
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafcc-20100826-cruz-azul-real-salt-lake-dia@sportcal
+DTSTAMP:20261218T015731Z
+DTSTART;VALUE=DATE:20100826
+DTEND;VALUE=DATE:20100827
+SUMMARY:CRUZ AZUL | Champions Cup | Група A | 🏟️ | Real Salt Lake
+DESCRIPTION:Пачатак: 03:00 (Europe/Madrid) · CONCACAF Champions Cup
+ \nСтадыён: Estadio Azul\, Mexico City
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafcc-20100826-cruz-azul-real-salt-lake@sportcal
+DTSTAMP:20261218T015731Z
+DTSTART:20100826T010000Z
+DTEND:20100826T024500Z
+SUMMARY:Cruz Azul 5-4 Real Salt Lake
+DESCRIPTION:CONCACAF Champions Cup
+LOCATION:Estadio Azul\, Mexico City
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafcc-20100916-arabe-unido-cruz-azul-dia@sportcal
+DTSTAMP:20261218T015731Z
+DTSTART;VALUE=DATE:20100916
+DTEND;VALUE=DATE:20100917
+SUMMARY:CRUZ AZUL | Champions Cup | Група A | ✈️ | Árabe Unido
+DESCRIPTION:Пачатак: 05:00 (Europe/Madrid) · CONCACAF Champions Cup
+ \nСтадыён: Estadio Rommel Fernández\, Panama City
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafcc-20100916-arabe-unido-cruz-azul@sportcal
+DTSTAMP:20261218T015731Z
+DTSTART:20100916T030000Z
+DTEND:20100916T044500Z
+SUMMARY:Árabe Unido 0-6 Cruz Azul
+DESCRIPTION:CONCACAF Champions Cup
+LOCATION:Estadio Rommel Fernández\, Panama City
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafcc-20100922-cruz-azul-toronto-fc-dia@sportcal
+DTSTAMP:20261218T015731Z
+DTSTART;VALUE=DATE:20100922
+DTEND;VALUE=DATE:20100923
+SUMMARY:CRUZ AZUL | Champions Cup | Група A | 🏟️ | Toronto FC
+DESCRIPTION:Пачатак: 05:00 (Europe/Madrid) · CONCACAF Champions Cup
+ \nСтадыён: Estadio Azul\, Mexico City
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafcc-20100922-cruz-azul-toronto-fc@sportcal
+DTSTAMP:20261218T015731Z
+DTSTART:20100922T030000Z
+DTEND:20100922T044500Z
+SUMMARY:Cruz Azul 0-0 Toronto FC
+DESCRIPTION:CONCACAF Champions Cup
+LOCATION:Estadio Azul\, Mexico City
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafcc-20100929-cruz-azul-arabe-unido-dia@sportcal
+DTSTAMP:20261218T015731Z
+DTSTART;VALUE=DATE:20100929
+DTEND;VALUE=DATE:20100930
+SUMMARY:CRUZ AZUL | Champions Cup | Група A | 🏟️ | Árabe Unido
+DESCRIPTION:Пачатак: 03:00 (Europe/Madrid) · CONCACAF Champions Cup
+ \nСтадыён: Estadio Azul\, Mexico City
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafcc-20100929-cruz-azul-arabe-unido@sportcal
+DTSTAMP:20261218T015731Z
+DTSTART:20100929T010000Z
+DTEND:20100929T024500Z
+SUMMARY:Cruz Azul 2-0 Árabe Unido
+DESCRIPTION:CONCACAF Champions Cup
+LOCATION:Estadio Azul\, Mexico City
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafcc-20101020-real-salt-lake-cruz-azul-dia@sportcal
+DTSTAMP:20261218T015731Z
+DTSTART;VALUE=DATE:20101020
+DTEND;VALUE=DATE:20101021
+SUMMARY:CRUZ AZUL | Champions Cup | Група A | ✈️ | Real Salt Lake
+DESCRIPTION:Пачатак: 06:00 (Europe/Madrid) · CONCACAF Champions Cup
+ \nСтадыён: Rio Tinto Stadium\, Sandy
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafcc-20101020-real-salt-lake-cruz-azul@sportcal
+DTSTAMP:20261218T015731Z
+DTSTART:20101020T040000Z
+DTEND:20101020T054500Z
+SUMMARY:Real Salt Lake 3-1 Cruz Azul
+DESCRIPTION:CONCACAF Champions Cup
+LOCATION:Rio Tinto Stadium\, Sandy
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafcc-20110223-cruz-azul-santos-laguna-dia@sportcal
+DTSTAMP:20261218T015731Z
+DTSTART;VALUE=DATE:20110223
+DTEND;VALUE=DATE:20110224
+SUMMARY:CRUZ AZUL | Champions Cup | Quarts de final – Anada | 🏟️ | S
+ antos Laguna
+DESCRIPTION:Пачатак: 05:00 (Europe/Madrid) · CONCACAF Champions Cup
+ \nСтадыён: Estadio Azul\, Mexico City
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafcc-20110223-cruz-azul-santos-laguna@sportcal
+DTSTAMP:20261218T015731Z
+DTSTART:20110223T040000Z
+DTEND:20110223T054500Z
+SUMMARY:Cruz Azul 2-0 Santos Laguna
+DESCRIPTION:CONCACAF Champions Cup
+LOCATION:Estadio Azul\, Mexico City
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafcc-20110302-santos-laguna-cruz-azul-dia@sportcal
+DTSTAMP:20261218T015731Z
+DTSTART;VALUE=DATE:20110302
+DTEND;VALUE=DATE:20110303
+SUMMARY:CRUZ AZUL | Champions Cup | Quarts de final – Tornada | ✈️ | 
+ Santos Laguna
+DESCRIPTION:Пачатак: 03:00 (Europe/Madrid) · CONCACAF Champions Cup
+ \nСтадыён: Nuevo Estadio Corona\, Torreón
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafcc-20110302-santos-laguna-cruz-azul@sportcal
+DTSTAMP:20261218T015731Z
+DTSTART:20110302T020000Z
+DTEND:20110302T034500Z
+SUMMARY:Santos Laguna 1-3 Cruz Azul
+DESCRIPTION:CONCACAF Champions Cup
+LOCATION:Nuevo Estadio Corona\, Torreón
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafcc-20110317-monterrey-cruz-azul-dia@sportcal
+DTSTAMP:20261218T015731Z
+DTSTART;VALUE=DATE:20110317
+DTEND;VALUE=DATE:20110318
+SUMMARY:CRUZ AZUL | Champions Cup | Semifinals – Anada | ✈️ | Monterr
+ ey
+DESCRIPTION:Пачатак: 05:00 (Europe/Madrid) · CONCACAF Champions Cup
+ \nСтадыён: Estadio Tecnológico\, Monterrey
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafcc-20110317-monterrey-cruz-azul@sportcal
+DTSTAMP:20261218T015731Z
+DTSTART:20110317T040000Z
+DTEND:20110317T054500Z
+SUMMARY:Monterrey 2-1 Cruz Azul
+DESCRIPTION:CONCACAF Champions Cup
+LOCATION:Estadio Tecnológico\, Monterrey
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafcc-20110407-cruz-azul-monterrey-dia@sportcal
+DTSTAMP:20261218T015731Z
+DTSTART;VALUE=DATE:20110407
+DTEND;VALUE=DATE:20110408
+SUMMARY:CRUZ AZUL | Champions Cup | Semifinals – Tornada | 🏟️ | Mont
+ errey
+DESCRIPTION:Пачатак: 03:00 (Europe/Madrid) · CONCACAF Champions Cup
+ \nСтадыён: Estadio Azul\, Mexico City
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafcc-20110407-cruz-azul-monterrey@sportcal
+DTSTAMP:20261218T015731Z
+DTSTART:20110407T010000Z
+DTEND:20110407T024500Z
+SUMMARY:Cruz Azul 1-1 Monterrey
+DESCRIPTION:CONCACAF Champions Cup
+LOCATION:Estadio Azul\, Mexico City
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafcc-20130823-cruz-azul-herediano-dia@sportcal
+DTSTAMP:20261218T015731Z
+DTSTART;VALUE=DATE:20130823
+DTEND;VALUE=DATE:20130824
+SUMMARY:CRUZ AZUL | Champions Cup | Grup 3 | 🏟️ | Herediano
+DESCRIPTION:Пачатак: 03:00 (Europe/Madrid) · CONCACAF Champions Cup
+ \nСтадыён: Estadio Azul\, Mexico City
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafcc-20130823-cruz-azul-herediano@sportcal
+DTSTAMP:20261218T015731Z
+DTSTART:20130823T010000Z
+DTEND:20130823T024500Z
+SUMMARY:Cruz Azul 3-0 Herediano
+DESCRIPTION:CONCACAF Champions Cup
+LOCATION:Estadio Azul\, Mexico City
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafcc-20130829-valencia-haiti-cruz-azul-dia@sportcal
+DTSTAMP:20261218T015731Z
+DTSTART;VALUE=DATE:20130829
+DTEND;VALUE=DATE:20130830
+SUMMARY:CRUZ AZUL | Champions Cup | Grup 3 | ✈️ | Valencia
+DESCRIPTION:Пачатак: 02:00 (Europe/Madrid) · CONCACAF Champions Cup
+ \nСтадыён: Stade Sylvio Cator\, Port-au-Prince
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafcc-20130829-valencia-haiti-cruz-azul@sportcal
+DTSTAMP:20261218T015731Z
+DTSTART:20130829T000000Z
+DTEND:20130829T014500Z
+SUMMARY:Valencia 1-2 Cruz Azul
+DESCRIPTION:CONCACAF Champions Cup
+LOCATION:Stade Sylvio Cator\, Port-au-Prince
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafcc-20130925-cruz-azul-valencia-haiti-dia@sportcal
+DTSTAMP:20261218T015731Z
+DTSTART;VALUE=DATE:20130925
+DTEND;VALUE=DATE:20130926
+SUMMARY:CRUZ AZUL | Champions Cup | Grup 3 | 🏟️ | Valencia
+DESCRIPTION:Пачатак: 03:00 (Europe/Madrid) · CONCACAF Champions Cup
+ \nСтадыён: Estadio Azul\, Mexico City
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafcc-20130925-cruz-azul-valencia-haiti@sportcal
+DTSTAMP:20261218T015731Z
+DTSTART:20130925T010000Z
+DTEND:20130925T024500Z
+SUMMARY:Cruz Azul 3-0 Valencia
+DESCRIPTION:CONCACAF Champions Cup
+LOCATION:Estadio Azul\, Mexico City
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafcc-20131023-herediano-cruz-azul-dia@sportcal
+DTSTAMP:20261218T015731Z
+DTSTART;VALUE=DATE:20131023
+DTEND;VALUE=DATE:20131024
+SUMMARY:CRUZ AZUL | Champions Cup | Grup 3 | ✈️ | Herediano
+DESCRIPTION:Пачатак: 06:00 (Europe/Madrid) · CONCACAF Champions Cup
+ \nСтадыён: Estadio Eladio Rosabal Cordero\, Heredia
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafcc-20131023-herediano-cruz-azul@sportcal
+DTSTAMP:20261218T015731Z
+DTSTART:20131023T040000Z
+DTEND:20131023T054500Z
+SUMMARY:Herediano 1-2 Cruz Azul
+DESCRIPTION:CONCACAF Champions Cup
+LOCATION:Estadio Eladio Rosabal Cordero\, Heredia
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafcc-20140313-sporting-kansas-city-cruz-azul-dia@sportcal
+DTSTAMP:20261218T015731Z
+DTSTART;VALUE=DATE:20140313
+DTEND;VALUE=DATE:20140314
+SUMMARY:CRUZ AZUL | Champions Cup | Quarts de final – Anada | ✈️ | Sp
+ orting Kansas City
+DESCRIPTION:Пачатак: 02:00 (Europe/Madrid) · CONCACAF Champions Cup
+ \nСтадыён: Sporting Park\, Kansas City
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafcc-20140313-sporting-kansas-city-cruz-azul@sportcal
+DTSTAMP:20261218T015731Z
+DTSTART:20140313T010000Z
+DTEND:20140313T024500Z
+SUMMARY:Sporting Kansas City 1-0 Cruz Azul
+DESCRIPTION:CONCACAF Champions Cup
+LOCATION:Sporting Park\, Kansas City
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafcc-20140320-cruz-azul-sporting-kansas-city-dia@sportcal
+DTSTAMP:20261218T015731Z
+DTSTART;VALUE=DATE:20140320
+DTEND;VALUE=DATE:20140321
+SUMMARY:CRUZ AZUL | Champions Cup | Quarts de final – Tornada | 🏟️ |
+  Sporting Kansas City
+DESCRIPTION:Пачатак: 05:00 (Europe/Madrid) · CONCACAF Champions Cup
+ \nСтадыён: Estadio Azul\, Mexico City
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafcc-20140320-cruz-azul-sporting-kansas-city@sportcal
+DTSTAMP:20261218T015731Z
+DTSTART:20140320T040000Z
+DTEND:20140320T054500Z
+SUMMARY:Cruz Azul 5-1 Sporting Kansas City
+DESCRIPTION:CONCACAF Champions Cup
+LOCATION:Estadio Azul\, Mexico City
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafcc-20140402-tijuana-cruz-azul-dia@sportcal
+DTSTAMP:20261218T015731Z
+DTSTART;VALUE=DATE:20140402
+DTEND;VALUE=DATE:20140403
+SUMMARY:CRUZ AZUL | Champions Cup | Semifinals – Anada | ✈️ | Tijuana
+DESCRIPTION:Пачатак: 07:00 (Europe/Madrid) · CONCACAF Champions Cup
+ \nСтадыён: Estadio Caliente\, Tijuana
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafcc-20140402-tijuana-cruz-azul@sportcal
+DTSTAMP:20261218T015731Z
+DTSTART:20140402T050000Z
+DTEND:20140402T064500Z
+SUMMARY:Tijuana 1-0 Cruz Azul
+DESCRIPTION:CONCACAF Champions Cup
+LOCATION:Estadio Caliente\, Tijuana
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafcc-20140410-cruz-azul-tijuana-dia@sportcal
+DTSTAMP:20261218T015731Z
+DTSTART;VALUE=DATE:20140410
+DTEND;VALUE=DATE:20140411
+SUMMARY:CRUZ AZUL | Champions Cup | Semifinals – Tornada | 🏟️ | Tiju
+ ana
+DESCRIPTION:Пачатак: 03:00 (Europe/Madrid) · CONCACAF Champions Cup
+ \nСтадыён: Estadio Azul\, Mexico City
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafcc-20140410-cruz-azul-tijuana@sportcal
+DTSTAMP:20261218T015731Z
+DTSTART:20140410T010000Z
+DTEND:20140410T024500Z
+SUMMARY:Cruz Azul 2-0 Tijuana
+DESCRIPTION:CONCACAF Champions Cup
+LOCATION:Estadio Azul\, Mexico City
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafcc-20140416-cruz-azul-toluca-dia@sportcal
+DTSTAMP:20261218T015731Z
+DTSTART;VALUE=DATE:20140416
+DTEND;VALUE=DATE:20140417
+SUMMARY:CRUZ AZUL | Champions Cup | Finals – Anada | 🏟️ | Toluca
+DESCRIPTION:Пачатак: 03:00 (Europe/Madrid) · CONCACAF Champions Cup
+ \nСтадыён: Estadio Azul\, Mexico City
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafcc-20140416-cruz-azul-toluca@sportcal
+DTSTAMP:20261218T015731Z
+DTSTART:20140416T010000Z
+DTEND:20140416T024500Z
+SUMMARY:Cruz Azul 0-0 Toluca
+DESCRIPTION:CONCACAF Champions Cup
+LOCATION:Estadio Azul\, Mexico City
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafcc-20140424-toluca-cruz-azul-dia@sportcal
+DTSTAMP:20261218T015731Z
+DTSTART;VALUE=DATE:20140424
+DTEND;VALUE=DATE:20140425
+SUMMARY:CRUZ AZUL | Champions Cup | Finals – Tornada | ✈️ | Toluca
+DESCRIPTION:Пачатак: 03:00 (Europe/Madrid) · CONCACAF Champions Cup
+ \nСтадыён: Estadio Nemesio Díez\, Toluca
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafcc-20140424-toluca-cruz-azul@sportcal
+DTSTAMP:20261218T015731Z
+DTSTART:20140424T010000Z
+DTEND:20140424T024500Z
+SUMMARY:Toluca 1-1 Cruz Azul
+DESCRIPTION:CONCACAF Champions Cup
+LOCATION:Estadio Nemesio Díez\, Toluca
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafcc-20140806-cruz-azul-alajuelense-dia@sportcal
+DTSTAMP:20261218T015731Z
+DTSTART;VALUE=DATE:20140806
+DTEND;VALUE=DATE:20140807
+SUMMARY:CRUZ AZUL | Champions Cup | Grup 6 | 🏟️ | Alajuelense
+DESCRIPTION:Пачатак: 03:00 (Europe/Madrid) · CONCACAF Champions Cup
+ \nСтадыён: Estadio Azul\, Mexico City
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafcc-20140806-cruz-azul-alajuelense@sportcal
+DTSTAMP:20261218T015731Z
+DTSTART:20140806T010000Z
+DTEND:20140806T024500Z
+SUMMARY:Cruz Azul 1-1 Alajuelense
+DESCRIPTION:CONCACAF Champions Cup
+LOCATION:Estadio Azul\, Mexico City
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafcc-20140820-chorrillo-cruz-azul-dia@sportcal
+DTSTAMP:20261218T015731Z
+DTSTART;VALUE=DATE:20140820
+DTEND;VALUE=DATE:20140821
+SUMMARY:CRUZ AZUL | Champions Cup | Grup 6 | ✈️ | Chorrillo
+DESCRIPTION:Пачатак: 05:00 (Europe/Madrid) · CONCACAF Champions Cup
+ \nСтадыён: Estadio Maracaná\, Panama City
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafcc-20140820-chorrillo-cruz-azul@sportcal
+DTSTAMP:20261218T015731Z
+DTSTART:20140820T030000Z
+DTEND:20140820T044500Z
+SUMMARY:Chorrillo 1-0 Cruz Azul
+DESCRIPTION:CONCACAF Champions Cup
+LOCATION:Estadio Maracaná\, Panama City
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafcc-20140917-cruz-azul-chorrillo-dia@sportcal
+DTSTAMP:20261218T015731Z
+DTSTART;VALUE=DATE:20140917
+DTEND;VALUE=DATE:20140918
+SUMMARY:CRUZ AZUL | Champions Cup | Grup 6 | 🏟️ | Chorrillo
+DESCRIPTION:Пачатак: 03:00 (Europe/Madrid) · CONCACAF Champions Cup
+ \nСтадыён: Estadio Azul\, Mexico City
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafcc-20140917-cruz-azul-chorrillo@sportcal
+DTSTAMP:20261218T015731Z
+DTSTART:20140917T010000Z
+DTEND:20140917T024500Z
+SUMMARY:Cruz Azul 3-0 Chorrillo
+DESCRIPTION:CONCACAF Champions Cup
+LOCATION:Estadio Azul\, Mexico City
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafcc-20141022-alajuelense-cruz-azul-dia@sportcal
+DTSTAMP:20261218T015731Z
+DTSTART;VALUE=DATE:20141022
+DTEND;VALUE=DATE:20141023
+SUMMARY:CRUZ AZUL | Champions Cup | Grup 6 | ✈️ | Alajuelense
+DESCRIPTION:Пачатак: 06:00 (Europe/Madrid) · CONCACAF Champions Cup
+ \nСтадыён: Estadio Alejandro Morera Soto\, Alajuela
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafcc-20141022-alajuelense-cruz-azul@sportcal
+DTSTAMP:20261218T015731Z
+DTSTART:20141022T040000Z
+DTEND:20141022T054500Z
+SUMMARY:Alajuelense 1-1 Cruz Azul
+DESCRIPTION:CONCACAF Champions Cup
+LOCATION:Estadio Alejandro Morera Soto\, Alajuela
+END:VEVENT
 BEGIN:VEVENT
 UID:clubworldcup-20141213-cruz-azul-western-sydney-wanderers-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20141213
 DTEND;VALUE=DATE:20141214
 SUMMARY:CRUZ AZUL | Клубны чэмпіянат свету | Чвэрц
@@ -19,7 +497,7 @@ DESCRIPTION:Пачатак: 19:30 (Europe/Madrid) · Клубны чэмп
 END:VEVENT
 BEGIN:VEVENT
 UID:clubworldcup-20141213-cruz-azul-western-sydney-wanderers@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART:20141213T183000Z
 DTEND:20141213T201500Z
 SUMMARY:Cruz Azul 3-1 Western Sydney Wanderers
@@ -28,7 +506,7 @@ LOCATION:Prince Moulay Abdellah Stadium\, Rabat
 END:VEVENT
 BEGIN:VEVENT
 UID:clubworldcup-20141216-cruz-azul-real-madrid-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20141216
 DTEND;VALUE=DATE:20141217
 SUMMARY:CRUZ AZUL | Клубны чэмпіянат свету | Паўфі
@@ -39,7 +517,7 @@ DESCRIPTION:Пачатак: 19:30 (Europe/Madrid) · Клубны чэмп
 END:VEVENT
 BEGIN:VEVENT
 UID:clubworldcup-20141216-cruz-azul-real-madrid@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART:20141216T183000Z
 DTEND:20141216T201500Z
 SUMMARY:Cruz Azul 0-4 Real Madrid
@@ -48,7 +526,7 @@ LOCATION:Stade de Marrakech\, Marrakesh
 END:VEVENT
 BEGIN:VEVENT
 UID:clubworldcup-20141220-cruz-azul-auckland-city-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20141220
 DTEND;VALUE=DATE:20141221
 SUMMARY:CRUZ AZUL | Клубны чэмпіянат свету | Match for 
@@ -59,7 +537,7 @@ DESCRIPTION:Пачатак: 16:30 (Europe/Madrid) · Клубны чэмп
 END:VEVENT
 BEGIN:VEVENT
 UID:clubworldcup-20141220-cruz-azul-auckland-city@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART:20141220T153000Z
 DTEND:20141220T171500Z
 SUMMARY:Cruz Azul 1-1 Auckland City
@@ -68,8 +546,639 @@ DESCRIPTION:Клубны чэмпіянат свету ФІФА\nAuckland C
 LOCATION:Stade de Marrakech\, Marrakesh
 END:VEVENT
 BEGIN:VEVENT
+UID:concacafcc-20200219-portmore-united-cruz-azul-dia@sportcal
+DTSTAMP:20261218T015731Z
+DTSTART;VALUE=DATE:20200219
+DTEND;VALUE=DATE:20200220
+SUMMARY:CRUZ AZUL | Champions Cup | 1/8 фіналу | ✈️ | Portmore Un
+ ited
+DESCRIPTION:Пачатак: 02:00 (Europe/Madrid) · CONCACAF Champions Cup
+ \nСтадыён: National Stadium\, Kingston
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafcc-20200219-portmore-united-cruz-azul@sportcal
+DTSTAMP:20261218T015731Z
+DTSTART:20200219T010000Z
+DTEND:20200219T024500Z
+SUMMARY:Portmore United 1-2 Cruz Azul
+DESCRIPTION:CONCACAF Champions Cup
+LOCATION:National Stadium\, Kingston
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafcc-20200226-cruz-azul-portmore-united-dia@sportcal
+DTSTAMP:20261218T015731Z
+DTSTART;VALUE=DATE:20200226
+DTEND;VALUE=DATE:20200227
+SUMMARY:CRUZ AZUL | Champions Cup | 1/8 фіналу | 🏟️ | Portmore U
+ nited
+DESCRIPTION:Пачатак: 05:00 (Europe/Madrid) · CONCACAF Champions Cup
+ \nСтадыён: Estadio Azteca\, Mexico City
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafcc-20200226-cruz-azul-portmore-united@sportcal
+DTSTAMP:20261218T015731Z
+DTSTART:20200226T040000Z
+DTEND:20200226T054500Z
+SUMMARY:Cruz Azul 4-0 Portmore United
+DESCRIPTION:CONCACAF Champions Cup
+LOCATION:Estadio Azteca\, Mexico City
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafcc-20201217-los-angeles-fc-cruz-azul-dia@sportcal
+DTSTAMP:20261218T015731Z
+DTSTART;VALUE=DATE:20201217
+DTEND;VALUE=DATE:20201218
+SUMMARY:CRUZ AZUL | Champions Cup | Чвэрцьфіналы | ✈️ | Los
+  Angeles FC
+DESCRIPTION:Пачатак: 04:30 (Europe/Madrid) · CONCACAF Champions Cup
+ \nСтадыён: Exploria Stadium\, Orlando
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafcc-20201217-los-angeles-fc-cruz-azul@sportcal
+DTSTAMP:20261218T015731Z
+DTSTART:20201217T033000Z
+DTEND:20201217T051500Z
+SUMMARY:Los Angeles FC 2-1 Cruz Azul
+DESCRIPTION:CONCACAF Champions Cup
+LOCATION:Exploria Stadium\, Orlando
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafcc-20210407-arcahaie-cruz-azul-dia@sportcal
+DTSTAMP:20261218T015731Z
+DTSTART;VALUE=DATE:20210407
+DTEND;VALUE=DATE:20210408
+SUMMARY:CRUZ AZUL | Champions Cup | 1/8 фіналу | ✈️ | Arcahaie
+DESCRIPTION:Пачатак: 04:00 (Europe/Madrid) · CONCACAF Champions Cup
+ \nСтадыён: Estadio Olimpico Felix Sanchez\, Santo Domingo (Dominica
+ n Republic)
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafcc-20210407-arcahaie-cruz-azul@sportcal
+DTSTAMP:20261218T015731Z
+DTSTART:20210407T020000Z
+DTEND:20210407T034500Z
+SUMMARY:Arcahaie 0-0 Cruz Azul
+DESCRIPTION:CONCACAF Champions Cup
+LOCATION:Estadio Olimpico Felix Sanchez\, Santo Domingo (Dominican Republic
+ )
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafcc-20210414-cruz-azul-arcahaie-dia@sportcal
+DTSTAMP:20261218T015731Z
+DTSTART;VALUE=DATE:20210414
+DTEND;VALUE=DATE:20210415
+SUMMARY:CRUZ AZUL | Champions Cup | 1/8 фіналу | 🏟️ | Arcahaie
+DESCRIPTION:Пачатак: 05:00 (Europe/Madrid) · CONCACAF Champions Cup
+ \nСтадыён: Estadio Azteca\, Mexico City
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafcc-20210414-cruz-azul-arcahaie@sportcal
+DTSTAMP:20261218T015731Z
+DTSTART:20210414T030000Z
+DTEND:20210414T044500Z
+SUMMARY:Cruz Azul 8-0 Arcahaie
+DESCRIPTION:CONCACAF Champions Cup
+LOCATION:Estadio Azteca\, Mexico City
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafcc-20210428-toronto-fc-cruz-azul-dia@sportcal
+DTSTAMP:20261218T015731Z
+DTSTART;VALUE=DATE:20210428
+DTEND;VALUE=DATE:20210429
+SUMMARY:CRUZ AZUL | Champions Cup | Чвэрцьфіналы | ✈️ | Tor
+ onto FC
+DESCRIPTION:Пачатак: 04:00 (Europe/Madrid) · CONCACAF Champions Cup
+ \nСтадыён: Raymond James Stadium\, Tampa (United States)
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafcc-20210428-toronto-fc-cruz-azul@sportcal
+DTSTAMP:20261218T015731Z
+DTSTART:20210428T020000Z
+DTEND:20210428T034500Z
+SUMMARY:Toronto FC 1-3 Cruz Azul
+DESCRIPTION:CONCACAF Champions Cup
+LOCATION:Raymond James Stadium\, Tampa (United States)
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafcc-20210505-cruz-azul-toronto-fc-dia@sportcal
+DTSTAMP:20261218T015731Z
+DTSTART;VALUE=DATE:20210505
+DTEND;VALUE=DATE:20210506
+SUMMARY:CRUZ AZUL | Champions Cup | Чвэрцьфіналы | 🏟️ | To
+ ronto FC
+DESCRIPTION:Пачатак: 05:15 (Europe/Madrid) · CONCACAF Champions Cup
+ \nСтадыён: Estadio Azteca\, Mexico City
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafcc-20210505-cruz-azul-toronto-fc@sportcal
+DTSTAMP:20261218T015731Z
+DTSTART:20210505T031500Z
+DTEND:20210505T050000Z
+SUMMARY:Cruz Azul 1-0 Toronto FC
+DESCRIPTION:CONCACAF Champions Cup
+LOCATION:Estadio Azteca\, Mexico City
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafcc-20210812-monterrey-cruz-azul-dia@sportcal
+DTSTAMP:20261218T015731Z
+DTSTART;VALUE=DATE:20210812
+DTEND;VALUE=DATE:20210813
+SUMMARY:CRUZ AZUL | Champions Cup | Паўфіналы | ✈️ | Monterrey
+DESCRIPTION:Пачатак: 03:00 (Europe/Madrid) · CONCACAF Champions Cup
+ \nСтадыён: Estadio BBVA\, Guadalupe
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafcc-20210812-monterrey-cruz-azul@sportcal
+DTSTAMP:20261218T015731Z
+DTSTART:20210812T010000Z
+DTEND:20210812T024500Z
+SUMMARY:Monterrey 1-0 Cruz Azul
+DESCRIPTION:CONCACAF Champions Cup
+LOCATION:Estadio BBVA\, Guadalupe
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafcc-20210917-cruz-azul-monterrey-dia@sportcal
+DTSTAMP:20261218T015731Z
+DTSTART;VALUE=DATE:20210917
+DTEND;VALUE=DATE:20210918
+SUMMARY:CRUZ AZUL | Champions Cup | Паўфіналы | 🏟️ | Monterre
+ y
+DESCRIPTION:Пачатак: 05:00 (Europe/Madrid) · CONCACAF Champions Cup
+ \nСтадыён: Estadio Azteca\, Mexico City
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafcc-20210917-cruz-azul-monterrey@sportcal
+DTSTAMP:20261218T015731Z
+DTSTART:20210917T030000Z
+DTEND:20210917T044500Z
+SUMMARY:Cruz Azul 1-4 Monterrey
+DESCRIPTION:CONCACAF Champions Cup
+LOCATION:Estadio Azteca\, Mexico City
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafcc-20220217-forge-fc-cruz-azul-dia@sportcal
+DTSTAMP:20261218T015731Z
+DTSTART;VALUE=DATE:20220217
+DTEND;VALUE=DATE:20220218
+SUMMARY:CRUZ AZUL | Champions Cup | 1/8 фіналу | ✈️ | Forge FC
+DESCRIPTION:Пачатак: 01:00 (Europe/Madrid) · CONCACAF Champions Cup
+ \nСтадыён: Tim Hortons Field\, Hamilton
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafcc-20220217-forge-fc-cruz-azul@sportcal
+DTSTAMP:20261218T015731Z
+DTSTART:20220217T000000Z
+DTEND:20220217T014500Z
+SUMMARY:Forge FC 0-1 Cruz Azul
+DESCRIPTION:CONCACAF Champions Cup
+LOCATION:Tim Hortons Field\, Hamilton
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafcc-20220225-cruz-azul-forge-fc-dia@sportcal
+DTSTAMP:20261218T015731Z
+DTSTART;VALUE=DATE:20220225
+DTEND;VALUE=DATE:20220226
+SUMMARY:CRUZ AZUL | Champions Cup | 1/8 фіналу | 🏟️ | Forge FC
+DESCRIPTION:Пачатак: 03:30 (Europe/Madrid) · CONCACAF Champions Cup
+ \nСтадыён: Estadio Azteca\, Mexico City
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafcc-20220225-cruz-azul-forge-fc@sportcal
+DTSTAMP:20261218T015731Z
+DTSTART:20220225T023000Z
+DTEND:20220225T041500Z
+SUMMARY:Cruz Azul 3-1 Forge FC
+DESCRIPTION:CONCACAF Champions Cup
+LOCATION:Estadio Azteca\, Mexico City
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafcc-20220310-cruz-azul-cf-montreal-dia@sportcal
+DTSTAMP:20261218T015731Z
+DTSTART;VALUE=DATE:20220310
+DTEND;VALUE=DATE:20220311
+SUMMARY:CRUZ AZUL | Champions Cup | Чвэрцьфіналы | 🏟️ | CF
+  Montréal
+DESCRIPTION:Пачатак: 05:00 (Europe/Madrid) · CONCACAF Champions Cup
+ \nСтадыён: Estadio Azteca\, Mexico City
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafcc-20220310-cruz-azul-cf-montreal@sportcal
+DTSTAMP:20261218T015731Z
+DTSTART:20220310T040000Z
+DTEND:20220310T054500Z
+SUMMARY:Cruz Azul 1-0 CF Montréal
+DESCRIPTION:CONCACAF Champions Cup
+LOCATION:Estadio Azteca\, Mexico City
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafcc-20220317-cf-montreal-cruz-azul-dia@sportcal
+DTSTAMP:20261218T015731Z
+DTSTART;VALUE=DATE:20220317
+DTEND;VALUE=DATE:20220318
+SUMMARY:CRUZ AZUL | Champions Cup | Чвэрцьфіналы | ✈️ | CF 
+ Montréal
+DESCRIPTION:Пачатак: 01:00 (Europe/Madrid) · CONCACAF Champions Cup
+ \nСтадыён: Olympic Stadium\, Montreal
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafcc-20220317-cf-montreal-cruz-azul@sportcal
+DTSTAMP:20261218T015731Z
+DTSTART:20220317T000000Z
+DTEND:20220317T014500Z
+SUMMARY:CF Montréal 1-1 Cruz Azul
+DESCRIPTION:CONCACAF Champions Cup
+LOCATION:Olympic Stadium\, Montreal
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafcc-20220406-pumas-unam-cruz-azul-dia@sportcal
+DTSTAMP:20261218T015731Z
+DTSTART;VALUE=DATE:20220406
+DTEND;VALUE=DATE:20220407
+SUMMARY:CRUZ AZUL | Champions Cup | Паўфіналы | ✈️ | Pumas UNA
+ M
+DESCRIPTION:Пачатак: 05:00 (Europe/Madrid) · CONCACAF Champions Cup
+ \nСтадыён: Estadio Olímpico Universitario\, Mexico City
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafcc-20220406-pumas-unam-cruz-azul@sportcal
+DTSTAMP:20261218T015731Z
+DTSTART:20220406T030000Z
+DTEND:20220406T044500Z
+SUMMARY:Pumas UNAM 2-1 Cruz Azul
+DESCRIPTION:CONCACAF Champions Cup
+LOCATION:Estadio Olímpico Universitario\, Mexico City
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafcc-20220413-cruz-azul-pumas-unam-dia@sportcal
+DTSTAMP:20261218T015731Z
+DTSTART;VALUE=DATE:20220413
+DTEND;VALUE=DATE:20220414
+SUMMARY:CRUZ AZUL | Champions Cup | Паўфіналы | 🏟️ | Pumas UN
+ AM
+DESCRIPTION:Пачатак: 05:00 (Europe/Madrid) · CONCACAF Champions Cup
+ \nСтадыён: Estadio Azteca\, Mexico City
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafcc-20220413-cruz-azul-pumas-unam@sportcal
+DTSTAMP:20261218T015731Z
+DTSTART:20220413T030000Z
+DTEND:20220413T044500Z
+SUMMARY:Cruz Azul 0-0 Pumas UNAM
+DESCRIPTION:CONCACAF Champions Cup
+LOCATION:Estadio Azteca\, Mexico City
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguescup-20230722-cruz-azul-inter-miami-cf-dia@sportcal
+DTSTAMP:20261218T015512Z
+DTSTART;VALUE=DATE:20230722
+DTEND;VALUE=DATE:20230723
+SUMMARY:CRUZ AZUL | Leagues Cup | Groups | 🏟️ | Inter Miami CF
+DESCRIPTION:Пачатак: 02:00 (Europe/Madrid) · Leagues Cup\nСтад
+ ыён: DRV PNK Stadium\, Fort Lauderdale\, Florida
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguescup-20230722-cruz-azul-inter-miami-cf@sportcal
+DTSTAMP:20261218T015512Z
+DTSTART:20230722T000000Z
+DTEND:20230722T014500Z
+SUMMARY:Cruz Azul 1-2 Inter Miami CF
+DESCRIPTION:Leagues Cup
+LOCATION:DRV PNK Stadium\, Fort Lauderdale\, Florida
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguescup-20230730-cruz-azul-atlanta-united-fc-dia@sportcal
+DTSTAMP:20261218T015512Z
+DTSTART;VALUE=DATE:20230730
+DTEND;VALUE=DATE:20230731
+SUMMARY:CRUZ AZUL | Leagues Cup | Groups | 🏟️ | Atlanta United FC
+DESCRIPTION:Пачатак: 02:00 (Europe/Madrid) · Leagues Cup\nСтад
+ ыён: Mercedes-Benz Stadium\, Atlanta\, Georgia
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguescup-20230730-cruz-azul-atlanta-united-fc@sportcal
+DTSTAMP:20261218T015512Z
+DTSTART:20230730T000000Z
+DTEND:20230730T014500Z
+SUMMARY:Cruz Azul 1-1 Atlanta United FC
+DESCRIPTION:Leagues Cup\nCruz Azul won 5–4 on penalties.
+LOCATION:Mercedes-Benz Stadium\, Atlanta\, Georgia
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguescup-20230804-charlotte-fc-cruz-azul-dia@sportcal
+DTSTAMP:20261218T015512Z
+DTSTART;VALUE=DATE:20230804
+DTEND;VALUE=DATE:20230805
+SUMMARY:CRUZ AZUL | Leagues Cup | 1/16 фіналу | ✈️ | Charlotte FC
+DESCRIPTION:Пачатак: 03:30 (Europe/Madrid) · Leagues Cup\nСтад
+ ыён: Toyota Stadium\, Frisco\, Texas
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguescup-20230804-charlotte-fc-cruz-azul@sportcal
+DTSTAMP:20261218T015512Z
+DTSTART:20230804T013000Z
+DTEND:20230804T031500Z
+SUMMARY:Charlotte FC 0-0 Cruz Azul
+DESCRIPTION:Leagues Cup\nCharlotte FC won 4–3 on penalties.
+LOCATION:Toyota Stadium\, Frisco\, Texas
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguescup-20240801-charlotte-fc-cruz-azul-dia@sportcal
+DTSTAMP:20261218T015512Z
+DTSTART;VALUE=DATE:20240801
+DTEND;VALUE=DATE:20240802
+SUMMARY:CRUZ AZUL | Leagues Cup | Groups | ✈️ | Charlotte FC
+DESCRIPTION:Пачатак: 02:00 (Europe/Madrid) · Leagues Cup\nСтад
+ ыён: Bank of America Stadium\, Charlotte\, North Carolina
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguescup-20240801-charlotte-fc-cruz-azul@sportcal
+DTSTAMP:20261218T015512Z
+DTSTART:20240801T000000Z
+DTEND:20240801T014500Z
+SUMMARY:Charlotte FC 0-0 Cruz Azul
+DESCRIPTION:Leagues Cup\nCharlotte FC won 4–2 on penalties.
+LOCATION:Bank of America Stadium\, Charlotte\, North Carolina
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguescup-20240805-philadelphia-union-cruz-azul-dia@sportcal
+DTSTAMP:20261218T015512Z
+DTSTART;VALUE=DATE:20240805
+DTEND;VALUE=DATE:20240806
+SUMMARY:CRUZ AZUL | Leagues Cup | Groups | ✈️ | Philadelphia Union
+DESCRIPTION:Пачатак: 02:00 (Europe/Madrid) · Leagues Cup\nСтад
+ ыён: Subaru Park\, Chester\, Pennsylvania
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguescup-20240805-philadelphia-union-cruz-azul@sportcal
+DTSTAMP:20261218T015512Z
+DTSTART:20240805T000000Z
+DTEND:20240805T014500Z
+SUMMARY:Philadelphia Union 1-1 Cruz Azul
+DESCRIPTION:Leagues Cup\nCruz Azul won 3–5 on penalties.
+LOCATION:Subaru Park\, Chester\, Pennsylvania
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguescup-20240810-orlando-city-sc-cruz-azul@sportcal
+DTSTAMP:20261218T015512Z
+DTSTART:20240809T233000Z
+DTEND:20240810T011500Z
+SUMMARY:Orlando City SC 0-0 Cruz Azul
+DESCRIPTION:Leagues Cup\nCruz Azul won 4–5 on penalties.
+LOCATION:Inter&Co Stadium\, Orlando\, Florida
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguescup-20240810-orlando-city-sc-cruz-azul-dia@sportcal
+DTSTAMP:20261218T015512Z
+DTSTART;VALUE=DATE:20240810
+DTEND;VALUE=DATE:20240811
+SUMMARY:CRUZ AZUL | Leagues Cup | 1/16 фіналу | ✈️ | Orlando City
+  SC
+DESCRIPTION:Пачатак: 01:30 (Europe/Madrid) · Leagues Cup\nСтад
+ ыён: Inter&Co Stadium\, Orlando\, Florida
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguescup-20240814-cruz-azul-mazatlan-dia@sportcal
+DTSTAMP:20261218T015512Z
+DTSTART;VALUE=DATE:20240814
+DTEND;VALUE=DATE:20240815
+SUMMARY:CRUZ AZUL | Leagues Cup | 1/8 фіналу | 🏟️ | Mazatlán
+DESCRIPTION:Пачатак: 02:00 (Europe/Madrid) · Leagues Cup\nСтад
+ ыён: Audi Field\, Washington\, D.C.
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguescup-20240814-cruz-azul-mazatlan@sportcal
+DTSTAMP:20261218T015512Z
+DTSTART:20240814T000000Z
+DTEND:20240814T014500Z
+SUMMARY:Cruz Azul 2-2 Mazatlán
+DESCRIPTION:Leagues Cup\nMazatlán won 1–3 on penalties.
+LOCATION:Audi Field\, Washington\, D.C.
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafcc-20250205-real-hope-cruz-azul-dia@sportcal
+DTSTAMP:20261218T015731Z
+DTSTART;VALUE=DATE:20250205
+DTEND;VALUE=DATE:20250206
+SUMMARY:CRUZ AZUL | Champions Cup | Round one | ✈️ | Real Hope
+DESCRIPTION:Пачатак: 01:00 (Europe/Madrid) · CONCACAF Champions Cup
+ \nСтадыён: Estadio Cibao FC\, Santiago de los Caballeros (Dominican
+  Republic)
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafcc-20250205-real-hope-cruz-azul@sportcal
+DTSTAMP:20261218T015731Z
+DTSTART:20250205T000000Z
+DTEND:20250205T014500Z
+SUMMARY:Real Hope 0-2 Cruz Azul
+DESCRIPTION:CONCACAF Champions Cup
+LOCATION:Estadio Cibao FC\, Santiago de los Caballeros (Dominican Republic)
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafcc-20250212-cruz-azul-real-hope-dia@sportcal
+DTSTAMP:20261218T015731Z
+DTSTART;VALUE=DATE:20250212
+DTEND;VALUE=DATE:20250213
+SUMMARY:CRUZ AZUL | Champions Cup | Round one | 🏟️ | Real Hope
+DESCRIPTION:Пачатак: 05:00 (Europe/Madrid) · CONCACAF Champions Cup
+ \nСтадыён: Estadio Olímpico Universitario\, Mexico City
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafcc-20250212-cruz-azul-real-hope@sportcal
+DTSTAMP:20261218T015731Z
+DTSTART:20250212T040000Z
+DTEND:20250212T054500Z
+SUMMARY:Cruz Azul 5-0 Real Hope
+DESCRIPTION:CONCACAF Champions Cup
+LOCATION:Estadio Olímpico Universitario\, Mexico City
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafcc-20250306-seattle-sounders-fc-cruz-azul-dia@sportcal
+DTSTAMP:20261218T015731Z
+DTSTART;VALUE=DATE:20250306
+DTEND;VALUE=DATE:20250307
+SUMMARY:CRUZ AZUL | Champions Cup | 1/8 фіналу | ✈️ | Seattle Sou
+ nders FC
+DESCRIPTION:Пачатак: 07:30 (Europe/Madrid) · CONCACAF Champions Cup
+ \nСтадыён: Lumen Field\, Seattle
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafcc-20250306-seattle-sounders-fc-cruz-azul@sportcal
+DTSTAMP:20261218T015731Z
+DTSTART:20250306T063000Z
+DTEND:20250306T081500Z
+SUMMARY:Seattle Sounders FC 0-0 Cruz Azul
+DESCRIPTION:CONCACAF Champions Cup
+LOCATION:Lumen Field\, Seattle
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafcc-20250312-cruz-azul-seattle-sounders-fc-dia@sportcal
+DTSTAMP:20261218T015731Z
+DTSTART;VALUE=DATE:20250312
+DTEND;VALUE=DATE:20250313
+SUMMARY:CRUZ AZUL | Champions Cup | 1/8 фіналу | 🏟️ | Seattle So
+ unders FC
+DESCRIPTION:Пачатак: 03:30 (Europe/Madrid) · CONCACAF Champions Cup
+ \nСтадыён: Estadio Olímpico Universitario\, Mexico City
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafcc-20250312-cruz-azul-seattle-sounders-fc@sportcal
+DTSTAMP:20261218T015731Z
+DTSTART:20250312T023000Z
+DTEND:20250312T041500Z
+SUMMARY:Cruz Azul 4-1 Seattle Sounders FC
+DESCRIPTION:CONCACAF Champions Cup
+LOCATION:Estadio Olímpico Universitario\, Mexico City
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafcc-20250402-club-america-cruz-azul-dia@sportcal
+DTSTAMP:20261218T015731Z
+DTSTART;VALUE=DATE:20250402
+DTEND;VALUE=DATE:20250403
+SUMMARY:CRUZ AZUL | Champions Cup | Чвэрцьфіналы | ✈️ | Clu
+ b América
+DESCRIPTION:Пачатак: 05:15 (Europe/Madrid) · CONCACAF Champions Cup
+ \nСтадыён: Estadio Ciudad de los Deportes\, Mexico City
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafcc-20250402-club-america-cruz-azul@sportcal
+DTSTAMP:20261218T015731Z
+DTSTART:20250402T031500Z
+DTEND:20250402T050000Z
+SUMMARY:Club América 0-0 Cruz Azul
+DESCRIPTION:CONCACAF Champions Cup
+LOCATION:Estadio Ciudad de los Deportes\, Mexico City
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafcc-20250409-cruz-azul-club-america-dia@sportcal
+DTSTAMP:20261218T015731Z
+DTSTART;VALUE=DATE:20250409
+DTEND;VALUE=DATE:20250410
+SUMMARY:CRUZ AZUL | Champions Cup | Чвэрцьфіналы | 🏟️ | Cl
+ ub América
+DESCRIPTION:Пачатак: 07:30 (Europe/Madrid) · CONCACAF Champions Cup
+ \nСтадыён: Estadio Olímpico Universitario\, Mexico City
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafcc-20250409-cruz-azul-club-america@sportcal
+DTSTAMP:20261218T015731Z
+DTSTART:20250409T053000Z
+DTEND:20250409T071500Z
+SUMMARY:Cruz Azul 2-1 Club América
+DESCRIPTION:CONCACAF Champions Cup
+LOCATION:Estadio Olímpico Universitario\, Mexico City
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafcc-20250424-tigres-cruz-azul-dia@sportcal
+DTSTAMP:20261218T015731Z
+DTSTART;VALUE=DATE:20250424
+DTEND;VALUE=DATE:20250425
+SUMMARY:CRUZ AZUL | Champions Cup | Паўфіналы | ✈️ | Tigres
+DESCRIPTION:Пачатак: 06:00 (Europe/Madrid) · CONCACAF Champions Cup
+ \nСтадыён: Estadio Universitario\, San Nicolás de los Garza
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafcc-20250424-tigres-cruz-azul@sportcal
+DTSTAMP:20261218T015731Z
+DTSTART:20250424T040000Z
+DTEND:20250424T054500Z
+SUMMARY:Tigres 1-1 Cruz Azul
+DESCRIPTION:CONCACAF Champions Cup
+LOCATION:Estadio Universitario\, San Nicolás de los Garza
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafcc-20250502-cruz-azul-tigres-dia@sportcal
+DTSTAMP:20261218T015731Z
+DTSTART;VALUE=DATE:20250502
+DTEND;VALUE=DATE:20250503
+SUMMARY:CRUZ AZUL | Champions Cup | Паўфіналы | 🏟️ | Tigres
+DESCRIPTION:Пачатак: 06:00 (Europe/Madrid) · CONCACAF Champions Cup
+ \nСтадыён: Estadio Olímpico Universitario\, Mexico City
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafcc-20250502-cruz-azul-tigres@sportcal
+DTSTAMP:20261218T015731Z
+DTSTART:20250502T040000Z
+DTEND:20250502T054500Z
+SUMMARY:Cruz Azul 1-0 Tigres
+DESCRIPTION:CONCACAF Champions Cup
+LOCATION:Estadio Olímpico Universitario\, Mexico City
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafcc-20250602-cruz-azul-vancouver-whitecaps-fc-dia@sportcal
+DTSTAMP:20261218T015731Z
+DTSTART;VALUE=DATE:20250602
+DTEND;VALUE=DATE:20250603
+SUMMARY:CRUZ AZUL | Champions Cup | Match | 🏟️ | Vancouver Whitecaps F
+ C
+DESCRIPTION:Пачатак: 05:00 (Europe/Madrid) · CONCACAF Champions Cup
+ \nСтадыён: Estadio Olímpico Universitario\, Mexico City
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafcc-20250602-cruz-azul-vancouver-whitecaps-fc@sportcal
+DTSTAMP:20261218T015731Z
+DTSTART:20250602T030000Z
+DTEND:20250602T044500Z
+SUMMARY:Cruz Azul 5-0 Vancouver Whitecaps FC
+DESCRIPTION:CONCACAF Champions Cup
+LOCATION:Estadio Olímpico Universitario\, Mexico City
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguescup-20250801-cruz-azul-seattle-sounders-fc-dia@sportcal
+DTSTAMP:20261218T015512Z
+DTSTART;VALUE=DATE:20250801
+DTEND;VALUE=DATE:20250802
+SUMMARY:CRUZ AZUL | Leagues Cup | Т1 | 🏟️ | Seattle Sounders FC
+DESCRIPTION:Пачатак: 07:30 (Europe/Madrid) · Leagues Cup\nСтад
+ ыён: Lumen Field\, Seattle\, Washington
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguescup-20250801-cruz-azul-seattle-sounders-fc@sportcal
+DTSTAMP:20261218T015512Z
+DTSTART:20250801T053000Z
+DTEND:20250801T071500Z
+SUMMARY:Cruz Azul 0-7 Seattle Sounders FC
+DESCRIPTION:Leagues Cup
+LOCATION:Lumen Field\, Seattle\, Washington
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguescup-20250804-la-galaxy-cruz-azul-dia@sportcal
+DTSTAMP:20261218T015512Z
+DTSTART;VALUE=DATE:20250804
+DTEND;VALUE=DATE:20250805
+SUMMARY:CRUZ AZUL | Leagues Cup | Т2 | ✈️ | LA Galaxy
+DESCRIPTION:Пачатак: 07:30 (Europe/Madrid) · Leagues Cup\nСтад
+ ыён: Dignity Health Sports Park\, Carson\, California
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguescup-20250804-la-galaxy-cruz-azul@sportcal
+DTSTAMP:20261218T015512Z
+DTSTART:20250804T053000Z
+DTEND:20250804T071500Z
+SUMMARY:LA Galaxy 1-1 Cruz Azul
+DESCRIPTION:Leagues Cup\nCruz Azul won 7–8 on penalties.
+LOCATION:Dignity Health Sports Park\, Carson\, California
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguescup-20250808-cruz-azul-colorado-rapids-dia@sportcal
+DTSTAMP:20261218T015512Z
+DTSTART;VALUE=DATE:20250808
+DTEND;VALUE=DATE:20250809
+SUMMARY:CRUZ AZUL | Leagues Cup | Т3 | 🏟️ | Colorado Rapids
+DESCRIPTION:Пачатак: 05:30 (Europe/Madrid) · Leagues Cup\nСтад
+ ыён: Dignity Health Sports Park\, Carson\, California
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguescup-20250808-cruz-azul-colorado-rapids@sportcal
+DTSTAMP:20261218T015512Z
+DTSTART:20250808T033000Z
+DTEND:20250808T051500Z
+SUMMARY:Cruz Azul 2-2 Colorado Rapids
+DESCRIPTION:Leagues Cup\nCruz Azul won 5–4 on penalties.
+LOCATION:Dignity Health Sports Park\, Carson\, California
+END:VEVENT
+BEGIN:VEVENT
 UID:intercontinental-20251210-cruz-azul-flamengo-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20251210
 DTEND;VALUE=DATE:20251211
 SUMMARY:CRUZ AZUL | Міжкантынентальны кубак | Дру
@@ -80,11 +1189,121 @@ DESCRIPTION:Пачатак: 18:00 (Europe/Madrid) · Міжкантынен
 END:VEVENT
 BEGIN:VEVENT
 UID:intercontinental-20251210-cruz-azul-flamengo@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART:20251210T170000Z
 DTEND:20251210T184500Z
 SUMMARY:Cruz Azul 1-2 Flamengo
 DESCRIPTION:Міжкантынентальны кубак ФІФА
 LOCATION:Ahmad bin Ali Stadium\, Al Rayyan
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafcc-20260205-vancouver-fc-cruz-azul-dia@sportcal
+DTSTAMP:20261218T015731Z
+DTSTART;VALUE=DATE:20260205
+DTEND;VALUE=DATE:20260206
+SUMMARY:CRUZ AZUL | Champions Cup | Round one | ✈️ | Vancouver FC
+DESCRIPTION:Пачатак: 07:00 (Europe/Madrid) · CONCACAF Champions Cup
+ \nСтадыён: Willoughby Stadium\, Langley
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafcc-20260205-vancouver-fc-cruz-azul@sportcal
+DTSTAMP:20261218T015731Z
+DTSTART:20260205T060000Z
+DTEND:20260205T074500Z
+SUMMARY:Vancouver FC 0-3 Cruz Azul
+DESCRIPTION:CONCACAF Champions Cup
+LOCATION:Willoughby Stadium\, Langley
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafcc-20260212-cruz-azul-vancouver-fc-dia@sportcal
+DTSTAMP:20261218T015731Z
+DTSTART;VALUE=DATE:20260212
+DTEND;VALUE=DATE:20260213
+SUMMARY:CRUZ AZUL | Champions Cup | Round one | 🏟️ | Vancouver FC
+DESCRIPTION:CONCACAF Champions Cup\nСтадыён: Estadio Cuauhtémoc\, P
+ uebla
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafcc-20260212-cruz-azul-vancouver-fc@sportcal
+DTSTAMP:20261218T015731Z
+DTSTART;VALUE=DATE:20260212
+DTEND;VALUE=DATE:20260213
+SUMMARY:Cruz Azul 5-0 Vancouver FC
+DESCRIPTION:CONCACAF Champions Cup
+LOCATION:Estadio Cuauhtémoc\, Puebla
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafcc-20260311-monterrey-cruz-azul-dia@sportcal
+DTSTAMP:20261218T015731Z
+DTSTART;VALUE=DATE:20260311
+DTEND;VALUE=DATE:20260312
+SUMMARY:CRUZ AZUL | Champions Cup | 1/8 фіналу | ✈️ | Monterrey
+DESCRIPTION:Пачатак: 04:00 (Europe/Madrid) · CONCACAF Champions Cup
+ \nСтадыён: Estadio BBVA\, Monterrey
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafcc-20260311-monterrey-cruz-azul@sportcal
+DTSTAMP:20261218T015731Z
+DTSTART:20260311T030000Z
+DTEND:20260311T044500Z
+SUMMARY:Monterrey 2-3 Cruz Azul
+DESCRIPTION:CONCACAF Champions Cup
+LOCATION:Estadio BBVA\, Monterrey
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafcc-20260317-cruz-azul-monterrey-dia@sportcal
+DTSTAMP:20261218T015731Z
+DTSTART;VALUE=DATE:20260317
+DTEND;VALUE=DATE:20260318
+SUMMARY:CRUZ AZUL | Champions Cup | 1/8 фіналу | 🏟️ | Monterrey
+DESCRIPTION:CONCACAF Champions Cup\nСтадыён: Estadio Cuauhtémoc\, P
+ uebla
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafcc-20260317-cruz-azul-monterrey@sportcal
+DTSTAMP:20261218T015731Z
+DTSTART;VALUE=DATE:20260317
+DTEND;VALUE=DATE:20260318
+SUMMARY:Cruz Azul 1-1 Monterrey
+DESCRIPTION:CONCACAF Champions Cup
+LOCATION:Estadio Cuauhtémoc\, Puebla
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafcc-20260408-los-angeles-fc-cruz-azul-dia@sportcal
+DTSTAMP:20261218T015731Z
+DTSTART;VALUE=DATE:20260408
+DTEND;VALUE=DATE:20260409
+SUMMARY:CRUZ AZUL | Champions Cup | Чвэрцьфіналы | ✈️ | Los
+  Angeles FC
+DESCRIPTION:Пачатак: 07:00 (Europe/Madrid) · CONCACAF Champions Cup
+ \nСтадыён: BMO Stadium\, Los Angeles
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafcc-20260408-los-angeles-fc-cruz-azul@sportcal
+DTSTAMP:20261218T015731Z
+DTSTART:20260408T050000Z
+DTEND:20260408T064500Z
+SUMMARY:Los Angeles FC 3-0 Cruz Azul
+DESCRIPTION:CONCACAF Champions Cup
+LOCATION:BMO Stadium\, Los Angeles
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafcc-20260414-cruz-azul-los-angeles-fc-dia@sportcal
+DTSTAMP:20261218T015731Z
+DTSTART;VALUE=DATE:20260414
+DTEND;VALUE=DATE:20260415
+SUMMARY:CRUZ AZUL | Champions Cup | Чвэрцьфіналы | 🏟️ | Lo
+ s Angeles FC
+DESCRIPTION:CONCACAF Champions Cup\nСтадыён: Estadio Cuauhtémoc\, P
+ uebla
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafcc-20260414-cruz-azul-los-angeles-fc@sportcal
+DTSTAMP:20261218T015731Z
+DTSTART;VALUE=DATE:20260414
+DTEND;VALUE=DATE:20260415
+SUMMARY:Cruz Azul 1-1 Los Angeles FC
+DESCRIPTION:CONCACAF Champions Cup
+LOCATION:Estadio Cuauhtémoc\, Puebla
 END:VEVENT
 END:VCALENDAR

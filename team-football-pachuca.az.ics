@@ -4,8 +4,9 @@ PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Pachuca · Totes les competicions
-X-WR-CALDESC:Totes les competicions: Club World Cup\, Intercontinental Cup.
-X-SPORTCAL-COMBINED:clubworldcup,intercontinental
+X-WR-CALDESC:Totes les competicions: Club World Cup\, Champions Cup\, Inter
+ continental Cup\, Leagues Cup.
+X-SPORTCAL-COMBINED:clubworldcup,concacafcc,intercontinental,leaguescup
 BEGIN:VEVENT
 UID:clubworldcup-20071209-etoile-du-sahel-pachuca-dia@sportcal
 DTSTAMP:20261217T075950Z
@@ -122,6 +123,296 @@ DESCRIPTION:FIFA Klublararası Dünya Kuboku\nPachuca won 4–2 on penaltie
 LOCATION:Zayed Sports City Stadium\, Abu Dhabi
 END:VEVENT
 BEGIN:VEVENT
+UID:concacafcc-20140807-pachuca-real-espana-dia@sportcal
+DTSTAMP:20261218T015731Z
+DTSTART;VALUE=DATE:20140807
+DTEND;VALUE=DATE:20140808
+SUMMARY:PACHUCA | Champions Cup | Grup 1 | 🏟️ | Real España
+DESCRIPTION:Başlanğıc: 03:00 (Europe/Madrid) · CONCACAF Champions Cup\n
+ Stadion: Estadio Hidalgo\, Pachuca
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafcc-20140807-pachuca-real-espana@sportcal
+DTSTAMP:20261218T015731Z
+DTSTART:20140807T010000Z
+DTEND:20140807T024500Z
+SUMMARY:Pachuca 4-1 Real España
+DESCRIPTION:CONCACAF Champions Cup
+LOCATION:Estadio Hidalgo\, Pachuca
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafcc-20140828-municipal-pachuca-dia@sportcal
+DTSTAMP:20261218T015731Z
+DTSTART;VALUE=DATE:20140828
+DTEND;VALUE=DATE:20140829
+SUMMARY:PACHUCA | Champions Cup | Grup 1 | ✈️ | Municipal
+DESCRIPTION:Başlanğıc: 06:00 (Europe/Madrid) · CONCACAF Champions Cup\n
+ Stadion: Estadio Mateo Flores\, Guatemala City
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafcc-20140828-municipal-pachuca@sportcal
+DTSTAMP:20261218T015731Z
+DTSTART:20140828T040000Z
+DTEND:20140828T054500Z
+SUMMARY:Municipal 3-7 Pachuca
+DESCRIPTION:CONCACAF Champions Cup
+LOCATION:Estadio Mateo Flores\, Guatemala City
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafcc-20140925-pachuca-municipal-dia@sportcal
+DTSTAMP:20261218T015731Z
+DTSTART;VALUE=DATE:20140925
+DTEND;VALUE=DATE:20140926
+SUMMARY:PACHUCA | Champions Cup | Grup 1 | 🏟️ | Municipal
+DESCRIPTION:Başlanğıc: 03:00 (Europe/Madrid) · CONCACAF Champions Cup\n
+ Stadion: Estadio Hidalgo\, Pachuca
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafcc-20140925-pachuca-municipal@sportcal
+DTSTAMP:20261218T015731Z
+DTSTART:20140925T010000Z
+DTEND:20140925T024500Z
+SUMMARY:Pachuca 4-1 Municipal
+DESCRIPTION:CONCACAF Champions Cup
+LOCATION:Estadio Hidalgo\, Pachuca
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafcc-20141023-real-espana-pachuca-dia@sportcal
+DTSTAMP:20261218T015731Z
+DTSTART;VALUE=DATE:20141023
+DTEND;VALUE=DATE:20141024
+SUMMARY:PACHUCA | Champions Cup | Grup 1 | ✈️ | Real España
+DESCRIPTION:Başlanğıc: 06:00 (Europe/Madrid) · CONCACAF Champions Cup\n
+ Stadion: Estadio Francisco Morazán\, San Pedro Sula
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafcc-20141023-real-espana-pachuca@sportcal
+DTSTAMP:20261218T015731Z
+DTSTART:20141023T040000Z
+DTEND:20141023T054500Z
+SUMMARY:Real España 3-2 Pachuca
+DESCRIPTION:CONCACAF Champions Cup
+LOCATION:Estadio Francisco Morazán\, San Pedro Sula
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafcc-20150225-pachuca-cf-montreal-dia@sportcal
+DTSTAMP:20261218T015731Z
+DTSTART;VALUE=DATE:20150225
+DTEND;VALUE=DATE:20150226
+SUMMARY:PACHUCA | Champions Cup | Quarts de final – Anada | 🏟️ | CF 
+ Montréal
+DESCRIPTION:Başlanğıc: 05:00 (Europe/Madrid) · CONCACAF Champions Cup\n
+ Stadion: Estadio Hidalgo\, Pachuca
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafcc-20150225-pachuca-cf-montreal@sportcal
+DTSTAMP:20261218T015731Z
+DTSTART:20150225T040000Z
+DTEND:20150225T054500Z
+SUMMARY:Pachuca 2-2 CF Montréal
+DESCRIPTION:CONCACAF Champions Cup
+LOCATION:Estadio Hidalgo\, Pachuca
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafcc-20150304-cf-montreal-pachuca-dia@sportcal
+DTSTAMP:20261218T015731Z
+DTSTART;VALUE=DATE:20150304
+DTEND;VALUE=DATE:20150305
+SUMMARY:PACHUCA | Champions Cup | Quarts de final – Tornada | ✈️ | CF
+  Montréal
+DESCRIPTION:Başlanğıc: 02:00 (Europe/Madrid) · CONCACAF Champions Cup\n
+ Stadion: Olympic Stadium\, Montreal
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafcc-20150304-cf-montreal-pachuca@sportcal
+DTSTAMP:20261218T015731Z
+DTSTART:20150304T010000Z
+DTEND:20150304T024500Z
+SUMMARY:CF Montréal 1-1 Pachuca
+DESCRIPTION:CONCACAF Champions Cup
+LOCATION:Olympic Stadium\, Montreal
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafcc-20160803-pachuca-olimpia-dia@sportcal
+DTSTAMP:20261218T015731Z
+DTSTART;VALUE=DATE:20160803
+DTEND;VALUE=DATE:20160804
+SUMMARY:PACHUCA | Champions Cup | Qrup E | 🏟️ | Olimpia 🇵🇾
+DESCRIPTION:Başlanğıc: 05:00 (Europe/Madrid) · CONCACAF Champions Cup\n
+ Stadion: Estadio Hidalgo\, Pachuca
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafcc-20160803-pachuca-olimpia@sportcal
+DTSTAMP:20261218T015731Z
+DTSTART:20160803T030000Z
+DTEND:20160803T044500Z
+SUMMARY:Pachuca 1-0 Olimpia
+DESCRIPTION:CONCACAF Champions Cup
+LOCATION:Estadio Hidalgo\, Pachuca
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafcc-20160824-pachuca-police-united-dia@sportcal
+DTSTAMP:20261218T015731Z
+DTSTART;VALUE=DATE:20160824
+DTEND;VALUE=DATE:20160825
+SUMMARY:PACHUCA | Champions Cup | Qrup E | 🏟️ | Police United
+DESCRIPTION:Başlanğıc: 05:00 (Europe/Madrid) · CONCACAF Champions Cup\n
+ Stadion: Estadio Hidalgo\, Pachuca
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafcc-20160824-pachuca-police-united@sportcal
+DTSTAMP:20261218T015731Z
+DTSTART:20160824T030000Z
+DTEND:20160824T044500Z
+SUMMARY:Pachuca 3-0 Police United
+DESCRIPTION:CONCACAF Champions Cup
+LOCATION:Estadio Hidalgo\, Pachuca
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafcc-20160914-police-united-pachuca-dia@sportcal
+DTSTAMP:20261218T015731Z
+DTSTART;VALUE=DATE:20160914
+DTEND;VALUE=DATE:20160915
+SUMMARY:PACHUCA | Champions Cup | Qrup E | ✈️ | Police United
+DESCRIPTION:Başlanğıc: 06:00 (Europe/Madrid) · CONCACAF Champions Cup\n
+ Stadion: FFB Stadium\, Belmopan
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafcc-20160914-police-united-pachuca@sportcal
+DTSTAMP:20261218T015731Z
+DTSTART:20160914T040000Z
+DTEND:20160914T054500Z
+SUMMARY:Police United 0-11 Pachuca
+DESCRIPTION:CONCACAF Champions Cup
+LOCATION:FFB Stadium\, Belmopan
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafcc-20161020-olimpia-pachuca-dia@sportcal
+DTSTAMP:20261218T015731Z
+DTSTART;VALUE=DATE:20161020
+DTEND;VALUE=DATE:20161021
+SUMMARY:PACHUCA | Champions Cup | Qrup E | ✈️ | Olimpia 🇵🇾
+DESCRIPTION:Başlanğıc: 06:00 (Europe/Madrid) · CONCACAF Champions Cup\n
+ Stadion: Estadio Tiburcio Carías Andino\, Tegucigalpa
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafcc-20161020-olimpia-pachuca@sportcal
+DTSTAMP:20261218T015731Z
+DTSTART:20161020T040000Z
+DTEND:20161020T054500Z
+SUMMARY:Olimpia 4-4 Pachuca
+DESCRIPTION:CONCACAF Champions Cup
+LOCATION:Estadio Tiburcio Carías Andino\, Tegucigalpa
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafcc-20170222-saprissa-pachuca-dia@sportcal
+DTSTAMP:20261218T015731Z
+DTSTART;VALUE=DATE:20170222
+DTEND;VALUE=DATE:20170223
+SUMMARY:PACHUCA | Champions Cup | 1/4 final | ✈️ | Saprissa
+DESCRIPTION:Başlanğıc: 04:00 (Europe/Madrid) · CONCACAF Champions Cup\n
+ Stadion: Estadio Ricardo Saprissa Aymá\, San Juan de Tibás
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafcc-20170222-saprissa-pachuca@sportcal
+DTSTAMP:20261218T015731Z
+DTSTART:20170222T030000Z
+DTEND:20170222T044500Z
+SUMMARY:Saprissa 0-0 Pachuca
+DESCRIPTION:CONCACAF Champions Cup
+LOCATION:Estadio Ricardo Saprissa Aymá\, San Juan de Tibás
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafcc-20170301-pachuca-saprissa-dia@sportcal
+DTSTAMP:20261218T015731Z
+DTSTART;VALUE=DATE:20170301
+DTEND;VALUE=DATE:20170302
+SUMMARY:PACHUCA | Champions Cup | 1/4 final | 🏟️ | Saprissa
+DESCRIPTION:Başlanğıc: 05:00 (Europe/Madrid) · CONCACAF Champions Cup\n
+ Stadion: Estadio Hidalgo\, Pachuca
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafcc-20170301-pachuca-saprissa@sportcal
+DTSTAMP:20261218T015731Z
+DTSTART:20170301T040000Z
+DTEND:20170301T054500Z
+SUMMARY:Pachuca 4-0 Saprissa
+DESCRIPTION:CONCACAF Champions Cup
+LOCATION:Estadio Hidalgo\, Pachuca
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafcc-20170316-fc-dallas-pachuca-dia@sportcal
+DTSTAMP:20261218T015731Z
+DTSTART;VALUE=DATE:20170316
+DTEND;VALUE=DATE:20170317
+SUMMARY:PACHUCA | Champions Cup | Yarımfinal | ✈️ | FC Dallas
+DESCRIPTION:Başlanğıc: 02:00 (Europe/Madrid) · CONCACAF Champions Cup\n
+ Stadion: Toyota Stadium\, Frisco
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafcc-20170316-fc-dallas-pachuca@sportcal
+DTSTAMP:20261218T015731Z
+DTSTART:20170316T010000Z
+DTEND:20170316T024500Z
+SUMMARY:FC Dallas 2-1 Pachuca
+DESCRIPTION:CONCACAF Champions Cup
+LOCATION:Toyota Stadium\, Frisco
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafcc-20170405-pachuca-fc-dallas-dia@sportcal
+DTSTAMP:20261218T015731Z
+DTSTART;VALUE=DATE:20170405
+DTEND;VALUE=DATE:20170406
+SUMMARY:PACHUCA | Champions Cup | Yarımfinal | 🏟️ | FC Dallas
+DESCRIPTION:Başlanğıc: 05:00 (Europe/Madrid) · CONCACAF Champions Cup\n
+ Stadion: Estadio Hidalgo\, Pachuca
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafcc-20170405-pachuca-fc-dallas@sportcal
+DTSTAMP:20261218T015731Z
+DTSTART:20170405T030000Z
+DTEND:20170405T044500Z
+SUMMARY:Pachuca 3-1 FC Dallas
+DESCRIPTION:CONCACAF Champions Cup
+LOCATION:Estadio Hidalgo\, Pachuca
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafcc-20170419-tigres-pachuca-dia@sportcal
+DTSTAMP:20261218T015731Z
+DTSTART;VALUE=DATE:20170419
+DTEND;VALUE=DATE:20170420
+SUMMARY:PACHUCA | Champions Cup | İlk oyun | ✈️ | Tigres
+DESCRIPTION:Başlanğıc: 04:00 (Europe/Madrid) · CONCACAF Champions Cup\n
+ Stadion: Estadio Universitario\, San Nicolás de los Garza
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafcc-20170419-tigres-pachuca@sportcal
+DTSTAMP:20261218T015731Z
+DTSTART:20170419T020000Z
+DTEND:20170419T034500Z
+SUMMARY:Tigres 1-1 Pachuca
+DESCRIPTION:CONCACAF Champions Cup
+LOCATION:Estadio Universitario\, San Nicolás de los Garza
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafcc-20170427-pachuca-tigres-dia@sportcal
+DTSTAMP:20261218T015731Z
+DTSTART;VALUE=DATE:20170427
+DTEND;VALUE=DATE:20170428
+SUMMARY:PACHUCA | Champions Cup | Cavab oyunu | 🏟️ | Tigres
+DESCRIPTION:Başlanğıc: 04:00 (Europe/Madrid) · CONCACAF Champions Cup\n
+ Stadion: Estadio Hidalgo\, Pachuca
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafcc-20170427-pachuca-tigres@sportcal
+DTSTAMP:20261218T015731Z
+DTSTART:20170427T020000Z
+DTEND:20170427T034500Z
+SUMMARY:Pachuca 1-0 Tigres
+DESCRIPTION:CONCACAF Champions Cup
+LOCATION:Estadio Hidalgo\, Pachuca
+END:VEVENT
+BEGIN:VEVENT
 UID:clubworldcup-20171209-pachuca-wydad-casablanca-dia@sportcal
 DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20171209
@@ -177,6 +468,240 @@ DTEND:20171216T154500Z
 SUMMARY:Al-Jazira 1-4 Pachuca
 DESCRIPTION:FIFA Klublararası Dünya Kuboku
 LOCATION:Zayed Sports City Stadium\, Abu Dhabi
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafcc-20230310-motagua-pachuca-dia@sportcal
+DTSTAMP:20261218T015731Z
+DTSTART;VALUE=DATE:20230310
+DTEND;VALUE=DATE:20230311
+SUMMARY:PACHUCA | Champions Cup | 1/8 final | ✈️ | Motagua
+DESCRIPTION:Başlanğıc: 03:00 (Europe/Madrid) · CONCACAF Champions Cup\n
+ Stadion: Estadio Olímpico Metropolitano\, San Pedro Sula
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafcc-20230310-motagua-pachuca@sportcal
+DTSTAMP:20261218T015731Z
+DTSTART:20230310T020000Z
+DTEND:20230310T034500Z
+SUMMARY:Motagua 0-0 Pachuca
+DESCRIPTION:CONCACAF Champions Cup
+LOCATION:Estadio Olímpico Metropolitano\, San Pedro Sula
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafcc-20230317-pachuca-motagua-dia@sportcal
+DTSTAMP:20261218T015731Z
+DTSTART;VALUE=DATE:20230317
+DTEND;VALUE=DATE:20230318
+SUMMARY:PACHUCA | Champions Cup | 1/8 final | 🏟️ | Motagua
+DESCRIPTION:Başlanğıc: 05:15 (Europe/Madrid) · CONCACAF Champions Cup\n
+ Stadion: Estadio Hidalgo\, Pachuca
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafcc-20230317-pachuca-motagua@sportcal
+DTSTAMP:20261218T015731Z
+DTSTART:20230317T041500Z
+DTEND:20230317T060000Z
+SUMMARY:Pachuca 1-1 Motagua
+DESCRIPTION:CONCACAF Champions Cup
+LOCATION:Estadio Hidalgo\, Pachuca
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguescup-20230803-pachuca-houston-dynamo-fc-dia@sportcal
+DTSTAMP:20261218T015512Z
+DTSTART;VALUE=DATE:20230803
+DTEND;VALUE=DATE:20230804
+SUMMARY:PACHUCA | Leagues Cup | 1/16 final | 🏟️ | Houston Dynamo FC
+DESCRIPTION:Başlanğıc: 04:00 (Europe/Madrid) · Leagues Cup\nStadion: Sh
+ ell Energy Stadium\, Houston\, Texas
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguescup-20230803-pachuca-houston-dynamo-fc@sportcal
+DTSTAMP:20261218T015512Z
+DTSTART:20230803T020000Z
+DTEND:20230803T034500Z
+SUMMARY:Pachuca 0-0 Houston Dynamo FC
+DESCRIPTION:Leagues Cup\nHouston Dynamo FC won 3–5 on penalties.
+LOCATION:Shell Energy Stadium\, Houston\, Texas
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafcc-20240306-philadelphia-union-pachuca@sportcal
+DTSTAMP:20261218T015731Z
+DTSTART:20240305T230000Z
+DTEND:20240306T004500Z
+SUMMARY:Philadelphia Union 0-0 Pachuca
+DESCRIPTION:CONCACAF Champions Cup
+LOCATION:Subaru Park\, Chester
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafcc-20240306-philadelphia-union-pachuca-dia@sportcal
+DTSTAMP:20261218T015731Z
+DTSTART;VALUE=DATE:20240306
+DTEND;VALUE=DATE:20240307
+SUMMARY:PACHUCA | Champions Cup | 1/8 final | ✈️ | Philadelphia Union
+DESCRIPTION:Başlanğıc: 00:00 (Europe/Madrid) · CONCACAF Champions Cup\n
+ Stadion: Subaru Park\, Chester
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafcc-20240313-pachuca-philadelphia-union-dia@sportcal
+DTSTAMP:20261218T015731Z
+DTSTART;VALUE=DATE:20240313
+DTEND;VALUE=DATE:20240314
+SUMMARY:PACHUCA | Champions Cup | 1/8 final | 🏟️ | Philadelphia Union
+DESCRIPTION:Başlanğıc: 03:15 (Europe/Madrid) · CONCACAF Champions Cup\n
+ Stadion: Estadio Hidalgo\, Pachuca
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafcc-20240313-pachuca-philadelphia-union@sportcal
+DTSTAMP:20261218T015731Z
+DTSTART:20240313T021500Z
+DTEND:20240313T040000Z
+SUMMARY:Pachuca 6-0 Philadelphia Union
+DESCRIPTION:CONCACAF Champions Cup
+LOCATION:Estadio Hidalgo\, Pachuca
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafcc-20240404-herediano-pachuca-dia@sportcal
+DTSTAMP:20261218T015731Z
+DTSTART;VALUE=DATE:20240404
+DTEND;VALUE=DATE:20240405
+SUMMARY:PACHUCA | Champions Cup | 1/4 final | ✈️ | Herediano
+DESCRIPTION:Başlanğıc: 06:00 (Europe/Madrid) · CONCACAF Champions Cup\n
+ Stadion: Estadio Nacional\, San José
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafcc-20240404-herediano-pachuca@sportcal
+DTSTAMP:20261218T015731Z
+DTSTART:20240404T040000Z
+DTEND:20240404T054500Z
+SUMMARY:Herediano 0-5 Pachuca
+DESCRIPTION:CONCACAF Champions Cup
+LOCATION:Estadio Nacional\, San José
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafcc-20240411-pachuca-herediano-dia@sportcal
+DTSTAMP:20261218T015731Z
+DTSTART;VALUE=DATE:20240411
+DTEND;VALUE=DATE:20240412
+SUMMARY:PACHUCA | Champions Cup | 1/4 final | 🏟️ | Herediano
+DESCRIPTION:Başlanğıc: 04:15 (Europe/Madrid) · CONCACAF Champions Cup\n
+ Stadion: Estadio Hidalgo\, Pachuca
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafcc-20240411-pachuca-herediano@sportcal
+DTSTAMP:20261218T015731Z
+DTSTART:20240411T021500Z
+DTEND:20240411T040000Z
+SUMMARY:Pachuca 2-1 Herediano
+DESCRIPTION:CONCACAF Champions Cup
+LOCATION:Estadio Hidalgo\, Pachuca
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafcc-20240424-club-america-pachuca-dia@sportcal
+DTSTAMP:20261218T015731Z
+DTSTART;VALUE=DATE:20240424
+DTEND;VALUE=DATE:20240425
+SUMMARY:PACHUCA | Champions Cup | Yarımfinal | ✈️ | Club América
+DESCRIPTION:Başlanğıc: 06:15 (Europe/Madrid) · CONCACAF Champions Cup\n
+ Stadion: Estadio Azteca\, Mexico City
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafcc-20240424-club-america-pachuca@sportcal
+DTSTAMP:20261218T015731Z
+DTSTART:20240424T041500Z
+DTEND:20240424T060000Z
+SUMMARY:Club América 1-1 Pachuca
+DESCRIPTION:CONCACAF Champions Cup
+LOCATION:Estadio Azteca\, Mexico City
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafcc-20240501-pachuca-club-america-dia@sportcal
+DTSTAMP:20261218T015731Z
+DTSTART;VALUE=DATE:20240501
+DTEND;VALUE=DATE:20240502
+SUMMARY:PACHUCA | Champions Cup | Yarımfinal | 🏟️ | Club América
+DESCRIPTION:Başlanğıc: 05:15 (Europe/Madrid) · CONCACAF Champions Cup\n
+ Stadion: Estadio Hidalgo\, Pachuca
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafcc-20240501-pachuca-club-america@sportcal
+DTSTAMP:20261218T015731Z
+DTSTART:20240501T031500Z
+DTEND:20240501T050000Z
+SUMMARY:Pachuca 2-1 Club América
+DESCRIPTION:CONCACAF Champions Cup
+LOCATION:Estadio Hidalgo\, Pachuca
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafcc-20240602-pachuca-columbus-crew-dia@sportcal
+DTSTAMP:20261218T015731Z
+DTSTART;VALUE=DATE:20240602
+DTEND;VALUE=DATE:20240603
+SUMMARY:PACHUCA | Champions Cup | Match | 🏟️ | Columbus Crew
+DESCRIPTION:Başlanğıc: 05:15 (Europe/Madrid) · CONCACAF Champions Cup\n
+ Stadion: Estadio Hidalgo\, Pachuca
+END:VEVENT
+BEGIN:VEVENT
+UID:concacafcc-20240602-pachuca-columbus-crew@sportcal
+DTSTAMP:20261218T015731Z
+DTSTART:20240602T031500Z
+DTEND:20240602T050000Z
+SUMMARY:Pachuca 3-0 Columbus Crew
+DESCRIPTION:CONCACAF Champions Cup
+LOCATION:Estadio Hidalgo\, Pachuca
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguescup-20240731-pachuca-new-york-red-bulls-dia@sportcal
+DTSTAMP:20261218T015512Z
+DTSTART;VALUE=DATE:20240731
+DTEND;VALUE=DATE:20240801
+SUMMARY:PACHUCA | Leagues Cup | Groups | 🏟️ | New York Red Bulls
+DESCRIPTION:Başlanğıc: 02:00 (Europe/Madrid) · Leagues Cup\nStadion: Re
+ d Bull Arena\, Harrison\, New Jersey
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguescup-20240731-pachuca-new-york-red-bulls@sportcal
+DTSTAMP:20261218T015512Z
+DTSTART:20240731T000000Z
+DTEND:20240731T014500Z
+SUMMARY:Pachuca 1-1 New York Red Bulls
+DESCRIPTION:Leagues Cup\nPachuca won 5–4 on penalties.
+LOCATION:Red Bull Arena\, Harrison\, New Jersey
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguescup-20240805-pachuca-toronto-fc-dia@sportcal
+DTSTAMP:20261218T015512Z
+DTSTART;VALUE=DATE:20240805
+DTEND;VALUE=DATE:20240806
+SUMMARY:PACHUCA | Leagues Cup | Groups | 🏟️ | Toronto FC
+DESCRIPTION:Başlanğıc: 02:00 (Europe/Madrid) · Leagues Cup\nStadion: BM
+ O Field\, Toronto\, Ontario
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguescup-20240805-pachuca-toronto-fc@sportcal
+DTSTAMP:20261218T015512Z
+DTSTART:20240805T000000Z
+DTEND:20240805T014500Z
+SUMMARY:Pachuca 1-2 Toronto FC
+DESCRIPTION:Leagues Cup
+LOCATION:BMO Field\, Toronto\, Ontario
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguescup-20240809-tigres-pachuca-dia@sportcal
+DTSTAMP:20261218T015512Z
+DTSTART;VALUE=DATE:20240809
+DTEND;VALUE=DATE:20240810
+SUMMARY:PACHUCA | Leagues Cup | 1/16 final | ✈️ | Tigres
+DESCRIPTION:Başlanğıc: 04:00 (Europe/Madrid) · Leagues Cup\nStadion: Q2
+  Stadium\, Austin\, Texas
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguescup-20240809-tigres-pachuca@sportcal
+DTSTAMP:20261218T015512Z
+DTSTART:20240809T020000Z
+DTEND:20240809T034500Z
+SUMMARY:Tigres 1-0 Pachuca
+DESCRIPTION:Leagues Cup
+LOCATION:Q2 Stadium\, Austin\, Texas
 END:VEVENT
 BEGIN:VEVENT
 UID:intercontinental-20241211-botafogo-pachuca-dia@sportcal
@@ -289,5 +814,77 @@ DTEND:20250627T024500Z
 SUMMARY:Al Hilal 2-0 Pachuca
 DESCRIPTION:FIFA Klublararası Dünya Kuboku
 LOCATION:Geodis Park\, Nashville
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguescup-20250730-pachuca-san-diego-fc-dia@sportcal
+DTSTAMP:20261218T015512Z
+DTSTART;VALUE=DATE:20250730
+DTEND;VALUE=DATE:20250731
+SUMMARY:PACHUCA | Leagues Cup | T1 | 🏟️ | San Diego FC
+DESCRIPTION:Başlanğıc: 08:00 (Europe/Madrid) · Leagues Cup\nStadion: Sn
+ apdragon Stadium\, San Diego\, California
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguescup-20250730-pachuca-san-diego-fc@sportcal
+DTSTAMP:20261218T015512Z
+DTSTART:20250730T060000Z
+DTEND:20250730T074500Z
+SUMMARY:Pachuca 3-2 San Diego FC
+DESCRIPTION:Leagues Cup
+LOCATION:Snapdragon Stadium\, San Diego\, California
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguescup-20250802-los-angeles-fc-pachuca-dia@sportcal
+DTSTAMP:20261218T015512Z
+DTSTART;VALUE=DATE:20250802
+DTEND;VALUE=DATE:20250803
+SUMMARY:PACHUCA | Leagues Cup | T2 | ✈️ | Los Angeles FC
+DESCRIPTION:Başlanğıc: 07:30 (Europe/Madrid) · Leagues Cup\nStadion: BM
+ O Stadium\, Los Angeles\, California
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguescup-20250802-los-angeles-fc-pachuca@sportcal
+DTSTAMP:20261218T015512Z
+DTSTART:20250802T053000Z
+DTEND:20250802T071500Z
+SUMMARY:Los Angeles FC 1-1 Pachuca
+DESCRIPTION:Leagues Cup\nLos Angeles FC won 4–2 on penalties.
+LOCATION:BMO Stadium\, Los Angeles\, California
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguescup-20250806-houston-dynamo-fc-pachuca-dia@sportcal
+DTSTAMP:20261218T015512Z
+DTSTART;VALUE=DATE:20250806
+DTEND;VALUE=DATE:20250807
+SUMMARY:PACHUCA | Leagues Cup | T3 | ✈️ | Houston Dynamo FC
+DESCRIPTION:Başlanğıc: 03:30 (Europe/Madrid) · Leagues Cup\nStadion: Sh
+ ell Energy Stadium\, Houston\, Texas
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguescup-20250806-houston-dynamo-fc-pachuca@sportcal
+DTSTAMP:20261218T015512Z
+DTSTART:20250806T013000Z
+DTEND:20250806T031500Z
+SUMMARY:Houston Dynamo FC 1-2 Pachuca
+DESCRIPTION:Leagues Cup
+LOCATION:Shell Energy Stadium\, Houston\, Texas
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguescup-20250821-la-galaxy-pachuca-dia@sportcal
+DTSTAMP:20261218T015512Z
+DTSTART;VALUE=DATE:20250821
+DTEND;VALUE=DATE:20250822
+SUMMARY:PACHUCA | Leagues Cup | 1/4 final | ✈️ | LA Galaxy
+DESCRIPTION:Başlanğıc: 08:45 (Europe/Madrid) · Leagues Cup\nStadion: Di
+ gnity Health Sports Park\, Carson\, California
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguescup-20250821-la-galaxy-pachuca@sportcal
+DTSTAMP:20261218T015512Z
+DTSTART:20250821T064500Z
+DTEND:20250821T083000Z
+SUMMARY:LA Galaxy 2-1 Pachuca
+DESCRIPTION:Leagues Cup
+LOCATION:Dignity Health Sports Park\, Carson\, California
 END:VEVENT
 END:VCALENDAR
