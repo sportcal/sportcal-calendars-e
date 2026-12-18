@@ -4,11 +4,11 @@ PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Valencia · Totes les competicions
-X-WR-CALDESC:Totes les competicions: Champions\, Copa del Rey\, Cup Winners
- ' Cup\, Emirates Cup\, Europa League\, Fairs Cup\, Lliga\, Supercopa\, Tro
- feu Taronja\, UEFA Super Cup.
-X-SPORTCAL-COMBINED:champions,copadelrey,cupwinnerscup,emiratescup,europa,f
- airscup,laliga,supercopa,trofeunaranja,uefasupercup
+X-WR-CALDESC:Totes les competicions: AFC CL Two\, Champions\, Copa del Rey\
+ , Cup Winners' Cup\, Emirates Cup\, Europa League\, Fairs Cup\, Lliga\, Su
+ percopa\, Trofeu Taronja\, UEFA Super Cup.
+X-SPORTCAL-COMBINED:afccltwo,champions,copadelrey,cupwinnerscup,emiratescup
+ ,europa,fairscup,laliga,supercopa,trofeunaranja,uefasupercup
 BEGIN:VEVENT
 UID:fairscup-19610913-valencia-nottingham-forest-dia@sportcal
 DTSTAMP:20261217T075950Z
@@ -790,7 +790,7 @@ DESCRIPTION:Inter-Cities Fairs Cup
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19670920-valencia-crusaders-dia@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261217T161226Z
 DTSTART;VALUE=DATE:19670920
 DTEND;VALUE=DATE:19670921
 SUMMARY:VALENCIA | Cup Winners' Cup | Першы раўнд | 🏟️ | Cru
@@ -800,7 +800,7 @@ DESCRIPTION:European Cup Winners' Cup\nСтадыён: Mestalla Stadium\, V
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19670920-valencia-crusaders@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261217T161226Z
 DTSTART;VALUE=DATE:19670920
 DTEND;VALUE=DATE:19670921
 SUMMARY:Valencia 4-0 Crusaders
@@ -809,7 +809,7 @@ LOCATION:Mestalla Stadium\, Valencia
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19671011-crusaders-valencia-dia@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261217T161226Z
 DTSTART;VALUE=DATE:19671011
 DTEND;VALUE=DATE:19671012
 SUMMARY:VALENCIA | Cup Winners' Cup | Першы раўнд | ✈️ | Crus
@@ -818,7 +818,7 @@ DESCRIPTION:European Cup Winners' Cup\nСтадыён: The Oval\, Belfast
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19671011-crusaders-valencia@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261217T161226Z
 DTSTART;VALUE=DATE:19671011
 DTEND;VALUE=DATE:19671012
 SUMMARY:Crusaders 2-4 Valencia
@@ -827,7 +827,7 @@ LOCATION:The Oval\, Belfast
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19671130-valencia-fcsb-dia@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261217T161226Z
 DTSTART;VALUE=DATE:19671130
 DTEND;VALUE=DATE:19671201
 SUMMARY:VALENCIA | Cup Winners' Cup | Другі раўнд | 🏟️ | FCS
@@ -837,7 +837,7 @@ DESCRIPTION:European Cup Winners' Cup\nСтадыён: Mestalla Stadium\, V
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19671130-valencia-fcsb@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261217T161226Z
 DTSTART;VALUE=DATE:19671130
 DTEND;VALUE=DATE:19671201
 SUMMARY:Valencia 3-0 FCSB
@@ -846,7 +846,7 @@ LOCATION:Mestalla Stadium\, Valencia
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19671214-fcsb-valencia-dia@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261217T161226Z
 DTSTART;VALUE=DATE:19671214
 DTEND;VALUE=DATE:19671215
 SUMMARY:VALENCIA | Cup Winners' Cup | Другі раўнд | ✈️ | FCSB
@@ -855,7 +855,7 @@ DESCRIPTION:European Cup Winners' Cup\nСтадыён: Stadionul Republicii
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19671214-fcsb-valencia@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261217T161226Z
 DTSTART;VALUE=DATE:19671214
 DTEND;VALUE=DATE:19671215
 SUMMARY:FCSB 1-0 Valencia
@@ -864,7 +864,7 @@ LOCATION:Stadionul Republicii\, Bucharest
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19680214-valencia-bayern-munchen-dia@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261217T161226Z
 DTSTART;VALUE=DATE:19680214
 DTEND;VALUE=DATE:19680215
 SUMMARY:VALENCIA | Cup Winners' Cup | Чвэрцьфіналы | 🏟️ | 
@@ -874,7 +874,7 @@ DESCRIPTION:European Cup Winners' Cup\nСтадыён: Mestalla Stadium\, V
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19680214-valencia-bayern-munchen@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261217T161226Z
 DTSTART;VALUE=DATE:19680214
 DTEND;VALUE=DATE:19680215
 SUMMARY:Valencia 1-1 Bayern München
@@ -883,7 +883,7 @@ LOCATION:Mestalla Stadium\, Valencia
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19680313-bayern-munchen-valencia-dia@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261217T161226Z
 DTSTART;VALUE=DATE:19680313
 DTEND;VALUE=DATE:19680314
 SUMMARY:VALENCIA | Cup Winners' Cup | Чвэрцьфіналы | ✈️ | B
@@ -893,7 +893,7 @@ DESCRIPTION:European Cup Winners' Cup\nСтадыён: Grünwalder Stadion\
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19680313-bayern-munchen-valencia@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261217T161226Z
 DTSTART;VALUE=DATE:19680313
 DTEND;VALUE=DATE:19680314
 SUMMARY:Bayern München 1-0 Valencia
@@ -15730,6 +15730,24 @@ SUMMARY:Valencia 0-0 Cádiz CF
 DESCRIPTION:Вынік: 0 – 0 · Стадыён: Mestalla · Ла Ліг
  а
 LOCATION:Mestalla\, Valencia
+END:VEVENT
+BEGIN:VEVENT
+UID:afccltwo-20220405-valencia-paro-dia@sportcal
+DTSTAMP:20261218T025802Z
+DTSTART;VALUE=DATE:20220405
+DTEND;VALUE=DATE:20220406
+SUMMARY:VALENCIA | AFC CL Two | South Asia Zone | 🏟️ | Paro
+DESCRIPTION:Пачатак: 19:00 (Europe/Madrid) · AFC Champions League T
+ wo\nСтадыён: National Football Stadium\, Malé
+END:VEVENT
+BEGIN:VEVENT
+UID:afccltwo-20220405-valencia-paro@sportcal
+DTSTAMP:20261218T025802Z
+DTSTART:20220405T170000Z
+DTEND:20220405T184500Z
+SUMMARY:Valencia 2-1 Paro
+DESCRIPTION:AFC Champions League Two
+LOCATION:National Football Stadium\, Malé
 END:VEVENT
 BEGIN:VEVENT
 UID:laliga-hist-20220411-rayo-vallecano-valencia-dia@sportcal

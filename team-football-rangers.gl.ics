@@ -4,11 +4,11 @@ PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Rangers · Totes les competicions
-X-WR-CALDESC:Totes les competicions: CAF CL\, Champions\, Cup Winners' Cup\
- , Europa League\, Fairs Cup\, Finnish Cup\, Championship\, League One\, Le
- ague Cup\, Premiership\, Scottish Cup.
-X-SPORTCAL-COMBINED:cafcl,champions,cupwinnerscup,europa,fairscup,finnishcu
- p,scotchamp,scotleague1,scotleaguecup,scotprem,scottishcup
+X-WR-CALDESC:Totes les competicions: AFC CL Elite\, CAF CL\, Champions\, Cu
+ p Winners' Cup\, Europa League\, Fairs Cup\, Finnish Cup\, Championship\, 
+ League One\, League Cup\, Premiership\, Scottish Cup.
+X-SPORTCAL-COMBINED:afccl,cafcl,champions,cupwinnerscup,europa,fairscup,fin
+ nishcup,scotchamp,scotleague1,scotleaguecup,scotprem,scottishcup
 BEGIN:VEVENT
 UID:champions-19561024-rangers-ogc-nice-dia@sportcal
 DTSTAMP:20261217T075950Z
@@ -10326,6 +10326,24 @@ DTEND:20230812T154500Z
 SUMMARY:Rangers 4-0 Livingston FC
 DESCRIPTION:Premiership escocesa
 LOCATION:Ibrox Stadium\, Glasgow
+END:VEVENT
+BEGIN:VEVENT
+UID:afccl-20230815-rangers-hai-phong-dia@sportcal
+DTSTAMP:20261218T025747Z
+DTSTART;VALUE=DATE:20230815
+DTEND;VALUE=DATE:20230816
+SUMMARY:RANGERS | AFC CL Elite | East Region | 🏟️ | Hai Phong
+DESCRIPTION:Inicio: 13:30 (Europe/Madrid) · AFC Champions League Elite\nEs
+ tadio: Mong Kok Stadium\, Hong Kong
+END:VEVENT
+BEGIN:VEVENT
+UID:afccl-20230815-rangers-hai-phong@sportcal
+DTSTAMP:20261218T025747Z
+DTSTART:20230815T113000Z
+DTEND:20230815T131500Z
+SUMMARY:Rangers 1-4 Hai Phong
+DESCRIPTION:AFC Champions League Elite
+LOCATION:Mong Kok Stadium\, Hong Kong
 END:VEVENT
 BEGIN:VEVENT
 UID:scotprem-20230826-ross-county-fc-rangers-dia@sportcal

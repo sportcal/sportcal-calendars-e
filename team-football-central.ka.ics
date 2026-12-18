@@ -4,8 +4,9 @@ PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Central · Totes les competicions
-X-WR-CALDESC:Totes les competicions: Caribbean Cup\, Champions Cup.
-X-SPORTCAL-COMBINED:concacafcarib,concacafcc
+X-WR-CALDESC:Totes les competicions: Caribbean Cup\, Champions Cup\, Copa d
+ o Brasil.
+X-SPORTCAL-COMBINED:concacafcarib,concacafcc,copadobrasil
 BEGIN:VEVENT
 UID:concacafcc-20150807-la-galaxy-central-dia@sportcal
 DTSTAMP:20261218T015731Z
@@ -156,6 +157,26 @@ DTEND:20161020T024500Z
 SUMMARY:Sporting Kansas City 3-1 Central
 DESCRIPTION:CONCACAF Champions Cup
 LOCATION:Children's Mercy Park\, Kansas City
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20190207-central-ceara-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20190207
+DTEND;VALUE=DATE:20190208
+SUMMARY:CENTRAL | კოპა დო ბრაზილი | First Stage |
+  🏟️ | Ceará 🇧🇷
+DESCRIPTION:დაწყება: 02:15 (Europe/Madrid) · კოპა 
+ დო ბრაზილი\nსტადიონი: Lacerdão\, Caruar
+ u
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20190207-central-ceara@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20190207T011500Z
+DTEND:20190207T030000Z
+SUMMARY:Central 1-1 Ceará
+DESCRIPTION:კოპა დო ბრაზილი
+LOCATION:Lacerdão\, Caruaru
 END:VEVENT
 BEGIN:VEVENT
 UID:concacafcarib-20250821-o-m-central-dia@sportcal

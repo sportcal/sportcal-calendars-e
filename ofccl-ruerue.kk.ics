@@ -1,0 +1,45 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:RueRue · OFC CL
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:ofccl-20220618-ruerue-galaxy-dia@sportcal
+DTSTAMP:20261218T025847Z
+DTSTART;VALUE=DATE:20220618
+DTEND;VALUE=DATE:20220619
+SUMMARY:RUERUE | OFC CL | National playoffs | 🏟️ | Galaxy
+DESCRIPTION:Басталуы: 05:00 (Europe/Madrid) · OFC Champions League
+ \nСтадион: Luganville Soccer City Stadium\, Luganville
+END:VEVENT
+BEGIN:VEVENT
+UID:ofccl-20220618-ruerue-galaxy@sportcal
+DTSTAMP:20261218T025847Z
+DTSTART:20220618T030000Z
+DTEND:20220618T044500Z
+SUMMARY:RueRue 0-0 Galaxy
+DESCRIPTION:OFC Champions League
+LOCATION:Luganville Soccer City Stadium\, Luganville
+END:VEVENT
+BEGIN:VEVENT
+UID:ofccl-20220625-galaxy-ruerue-dia@sportcal
+DTSTAMP:20261218T025847Z
+DTSTART;VALUE=DATE:20220625
+DTEND;VALUE=DATE:20220626
+SUMMARY:RUERUE | OFC CL | National playoffs | ✈️ | Galaxy
+DESCRIPTION:Басталуы: 05:00 (Europe/Madrid) · OFC Champions League
+ \nСтадион: Korman Stadium\, Port Vila
+END:VEVENT
+BEGIN:VEVENT
+UID:ofccl-20220625-galaxy-ruerue@sportcal
+DTSTAMP:20261218T025847Z
+DTSTART:20220625T030000Z
+DTEND:20220625T044500Z
+SUMMARY:Galaxy 5-0 RueRue
+DESCRIPTION:OFC Champions League
+LOCATION:Korman Stadium\, Port Vila
+END:VEVENT
+END:VCALENDAR
